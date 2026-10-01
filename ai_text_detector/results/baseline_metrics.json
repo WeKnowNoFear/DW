@@ -1,0 +1,19 @@
+{
+    "model": "TF-IDF + Logistic Regression",
+    "dev": {
+        "accuracy": 0.6258,
+        "precision": 0.8044530493707648,
+        "recall": 0.3324,
+        "f1": 0.47042173789980185,
+        "roc_auc": 0.6258,
+        "matthews_corrcoef": 0.31072012607859095
+    },
+    "test": {
+        "accuracy": 0.8380602240896359,
+        "precision": 0.8588309891630159,
+        "recall": 0.8277222222222222,
+        "f1": 0.8429897023876881,
+        "roc_auc": 0.8386091445427728,
+        "matthews_corrcoef": 0.6764086978663335
+    }
+}
