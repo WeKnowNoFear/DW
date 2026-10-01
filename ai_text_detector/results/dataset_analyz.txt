@@ -1,0 +1,84 @@
+Columns:
+['id', 'source', 'task', 'split', 'text', 'phishing_label', 'ai_label', 'features', 'meta']
+
+Missing values:
+text        0
+ai_label    0
+dtype: int64
+
+AI label distribution:
+ai_label
+0    82123
+1    76906
+Name: count, dtype: Int64
+
+AI label percentages:
+ai_label
+0    51.640267
+1    48.359733
+Name: proportion, dtype: Float64
+
+Split distribution:
+split
+train    119757
+test      34272
+dev        5000
+Name: count, dtype: int64
+
+Text length statistics:
+count    159029.000000
+mean       2683.171466
+std        3587.601919
+min          10.000000
+25%        1292.000000
+50%        1825.000000
+75%        2814.000000
+max      198470.000000
+Name: text, dtype: float64
+
+Empty texts:
+0
+
+Duplicate texts:
+3072
+
+AI label by split:
+ai_label         0         1
+split
+dev       0.500000  0.500000
+test      0.474790  0.525210
+train     0.528996  0.471004
+
+Source by split:
+source  semeval2024_task8_A
+split
+dev                    5000
+test                  34272
+train                119757
+
+Task by split:
+task   ai_detection
+split
+dev            5000
+test          34272
+train        119757
+
+Duplicate texts across splits:
+Train ∩ Dev: 0
+Train ∩ Test: 0
+Dev ∩ Test: 0
+
+Text length by split:
+          count         mean          std  ...     50%     75%       max
+split                                      ...
+dev      5000.0  2063.011000  3623.934292  ...  1163.0  1817.0  104923.0
+test    34272.0  2414.285685  1017.275065  ...  2398.0  2915.0   17000.0
+train  119757.0  2786.013519  4024.922554  ...  1712.0  2742.0  198470.0
+
+[3 rows x 8 columns]
+
+Text length by AI label:
+            count         mean          std  ...     50%     75%       max
+ai_label                                     ...
+0         82123.0  3298.843625  4797.201468  ...  1867.0  3387.0  198470.0
+1         76906.0  2025.734533  1097.169611  ...  1785.0  2559.0   17000.0
