@@ -1,0 +1,526 @@
+{
+    "shape": {
+        "rows": 159029,
+        "columns": 9
+    },
+    "columns": [
+        "id",
+        "source",
+        "task",
+        "split",
+        "text",
+        "phishing_label",
+        "ai_label",
+        "features",
+        "meta"
+    ],
+    "dtypes": {
+        "id": "object",
+        "source": "object",
+        "task": "object",
+        "split": "object",
+        "text": "object",
+        "phishing_label": "Int64",
+        "ai_label": "Int64",
+        "features": "object",
+        "meta": "object"
+    },
+    "missing_values": {
+        "id": 0,
+        "source": 0,
+        "task": 0,
+        "split": 0,
+        "text": 0,
+        "phishing_label": 159029,
+        "ai_label": 0,
+        "features": 159029,
+        "meta": 0
+    },
+    "label_distribution": {
+        "0": {
+            "count": 82123,
+            "percentage": 51.64026686956467
+        },
+        "1": {
+            "count": 76906,
+            "percentage": 48.35973313043533
+        }
+    },
+    "split_distribution": {
+        "train": {
+            "count": 119757,
+            "percentage": 75.30513302605185
+        },
+        "test": {
+            "count": 34272,
+            "percentage": 21.55078633456791
+        },
+        "dev": {
+            "count": 5000,
+            "percentage": 3.1440806393802387
+        }
+    },
+    "label_by_split": {
+        "dev": {
+            "0": 2500,
+            "1": 2500
+        },
+        "test": {
+            "0": 16272,
+            "1": 18000
+        },
+        "train": {
+            "0": 63351,
+            "1": 56406
+        }
+    },
+    "label_percentage_by_split": {
+        "dev": {
+            "0": 50.0,
+            "1": 50.0
+        },
+        "test": {
+            "0": 47.47899159663865,
+            "1": 52.52100840336135
+        },
+        "train": {
+            "0": 52.89962173401137,
+            "1": 47.10037826598863
+        }
+    },
+    "text_length": {
+        "count": 159029.0,
+        "mean": 2683.171465581749,
+        "std": 3587.601919218108,
+        "min": 10.0,
+        "25%": 1292.0,
+        "50%": 1825.0,
+        "75%": 2814.0,
+        "max": 198470.0
+    },
+    "text_length_by_split": {
+        "dev": {
+            "count": 5000.0,
+            "mean": 2063.011,
+            "std": 3623.9342919028495,
+            "min": 32.0,
+            "25%": 933.75,
+            "50%": 1163.0,
+            "75%": 1817.0,
+            "max": 104923.0
+        },
+        "test": {
+            "count": 34272.0,
+            "mean": 2414.285685107376,
+            "std": 1017.2750652447935,
+            "min": 76.0,
+            "25%": 1681.75,
+            "50%": 2398.0,
+            "75%": 2915.0,
+            "max": 17000.0
+        },
+        "train": {
+            "count": 119757.0,
+            "mean": 2786.013519042728,
+            "std": 4024.922553827179,
+            "min": 10.0,
+            "25%": 1262.0,
+            "50%": 1712.0,
+            "75%": 2742.0,
+            "max": 198470.0
+        }
+    },
+    "text_length_by_label": {
+        "0": {
+            "count": 82123.0,
+            "mean": 3298.8436248066923,
+            "std": 4797.201468418016,
+            "min": 10.0,
+            "25%": 1320.0,
+            "50%": 1867.0,
+            "75%": 3387.0,
+            "max": 198470.0
+        },
+        "1": {
+            "count": 76906.0,
+            "mean": 2025.7345330663406,
+            "std": 1097.1696105362237,
+            "min": 42.0,
+            "25%": 1252.25,
+            "50%": 1785.0,
+            "75%": 2559.0,
+            "max": 17000.0
+        }
+    },
+    "text_length_by_split_and_label": {
+        "('dev', 0)": {
+            "count": 2500.0,
+            "mean": 3127.1428,
+            "std": 4880.068496919076,
+            "min": 32.0,
+            "25%": 1196.75,
+            "50%": 1692.0,
+            "75%": 3069.0,
+            "max": 104923.0
+        },
+        "('dev', 1)": {
+            "count": 2500.0,
+            "mean": 998.8792,
+            "std": 436.2648188935726,
+            "min": 119.0,
+            "25%": 832.0,
+            "50%": 971.0,
+            "75%": 1124.25,
+            "max": 3840.0
+        },
+        "('test', 0)": {
+            "count": 16272.0,
+            "mean": 2358.0524213372664,
+            "std": 1084.5913359162523,
+            "min": 1000.0,
+            "25%": 1534.0,
+            "50%": 2083.5,
+            "75%": 2895.0,
+            "max": 7750.0
+        },
+        "('test', 1)": {
+            "count": 18000.0,
+            "mean": 2465.1205555555557,
+            "std": 949.5035148059418,
+            "min": 76.0,
+            "25%": 1993.0,
+            "50%": 2570.0,
+            "75%": 2924.0,
+            "max": 17000.0
+        },
+        "('train', 0)": {
+            "count": 63351.0,
+            "mean": 3547.2660100077346,
+            "std": 5319.834821119622,
+            "min": 10.0,
+            "25%": 1285.0,
+            "50%": 1804.0,
+            "75%": 3724.0,
+            "max": 198470.0
+        },
+        "('train', 1)": {
+            "count": 56406.0,
+            "mean": 1931.0316632982308,
+            "std": 1108.0848467567375,
+            "min": 42.0,
+            "25%": 1230.0,
+            "50%": 1648.0,
+            "75%": 2234.0,
+            "max": 14807.0
+        }
+    },
+    "source": {
+        "semeval2024_task8_A": 159029
+    },
+    "sources_by_split": {
+        "dev": {
+            "semeval2024_task8_A": 5000
+        },
+        "test": {
+            "semeval2024_task8_A": 34272
+        },
+        "train": {
+            "semeval2024_task8_A": 119757
+        }
+    },
+    "sources_by_label": {
+        "0": {
+            "semeval2024_task8_A": 82123
+        },
+        "1": {
+            "semeval2024_task8_A": 76906
+        }
+    },
+    "task": {
+        "ai_detection": 159029
+    },
+    "features": {
+        "non_null": 0,
+        "null": 159029
+    },
+    "meta_fields": [
+        "orig_id",
+        "source",
+        "domain",
+        "model",
+        "text_source"
+    ],
+    "meta_shape": {
+        "rows": 159029,
+        "columns": 5
+    },
+        "source": {
+            "None": 34272,
+            "reddit": 28500,
+            "wikihow": 28499,
+            "arxiv": 28497,
+            "wikipedia": 26530,
+            "peerread": 12731
+        },
+        "domain": {
+            "None": 124757,
+            "outfox": 34272
+        },
+        "model": {
+            "human": 82123,
+            "davinci": 17343,
+            "chatGPT": 17339,
+            "dolly": 17046,
+            "cohere": 16678,
+            "bloomz": 5500,
+            "GPT4": 3000
+        },
+        "text_source": {
+            "outfox": 34272,
+            "reddit": 28500,
+            "wikihow": 28499,
+            "arxiv": 28497,
+            "wikipedia": 26530,
+            "peerread": 12731
+        }
+    },
+    "meta_by_split_and_label": {
+        "source": {
+            "('dev', 0)": {
+                "arxiv": 500,
+                "peerread": 500,
+                "reddit": 500,
+                "wikihow": 500,
+                "wikipedia": 500
+            },
+            "('dev', 1)": {
+                "arxiv": 500,
+                "peerread": 500,
+                "reddit": 500,
+                "wikihow": 500,
+                "wikipedia": 500
+            },
+            "('train', 0)": {
+                "arxiv": 15498,
+                "peerread": 2357,
+                "reddit": 15500,
+                "wikihow": 15499,
+                "wikipedia": 14497
+            },
+            "('train', 1)": {
+                "arxiv": 11999,
+                "peerread": 9374,
+                "reddit": 12000,
+                "wikihow": 12000,
+                "wikipedia": 11033
+            }
+        },
+        "model": {
+            "('dev', 0)": {
+                "GPT4": 0,
+                "bloomz": 0,
+                "chatGPT": 0,
+                "cohere": 0,
+                "davinci": 0,
+                "dolly": 0,
+                "human": 2500
+            },
+            "('dev', 1)": {
+                "GPT4": 0,
+                "bloomz": 2500,
+                "chatGPT": 0,
+                "cohere": 0,
+                "davinci": 0,
+                "dolly": 0,
+                "human": 0
+            },
+            "('test', 0)": {
+                "GPT4": 0,
+                "bloomz": 0,
+                "chatGPT": 0,
+                "cohere": 0,
+                "davinci": 0,
+                "dolly": 0,
+                "human": 16272
+            },
+            "('test', 1)": {
+                "GPT4": 3000,
+                "bloomz": 3000,
+                "chatGPT": 3000,
+                "cohere": 3000,
+                "davinci": 3000,
+                "dolly": 3000,
+                "human": 0
+            },
+            "('train', 0)": {
+                "GPT4": 0,
+                "bloomz": 0,
+                "chatGPT": 0,
+                "cohere": 0,
+                "davinci": 0,
+                "dolly": 0,
+                "human": 63351
+            },
+            "('train', 1)": {
+                "GPT4": 0,
+                "bloomz": 0,
+                "chatGPT": 14339,
+                "cohere": 13678,
+                "davinci": 14343,
+                "dolly": 14046,
+                "human": 0
+            }
+        },
+        "domain": {
+            "('test', 0)": {
+                "outfox": 16272
+            },
+            "('test', 1)": {
+                "outfox": 18000
+            }
+        },
+        "text_source": {
+            "('dev', 0)": {
+                "arxiv": 500,
+                "outfox": 0,
+                "peerread": 500,
+                "reddit": 500,
+                "wikihow": 500,
+                "wikipedia": 500
+            },
+            "('dev', 1)": {
+                "arxiv": 500,
+                "outfox": 0,
+                "peerread": 500,
+                "reddit": 500,
+                "wikihow": 500,
+                "wikipedia": 500
+            },
+            "('test', 0)": {
+                "arxiv": 0,
+                "outfox": 16272,
+                "peerread": 0,
+                "reddit": 0,
+                "wikihow": 0,
+                "wikipedia": 0
+            },
+            "('test', 1)": {
+                "arxiv": 0,
+                "outfox": 18000,
+                "peerread": 0,
+                "reddit": 0,
+                "wikihow": 0,
+                "wikipedia": 0
+            },
+            "('train', 0)": {
+                "arxiv": 15498,
+                "outfox": 0,
+                "peerread": 2357,
+                "reddit": 15500,
+                "wikihow": 15499,
+                "wikipedia": 14497
+            },
+            "('train', 1)": {
+                "arxiv": 11999,
+                "outfox": 0,
+                "peerread": 9374,
+                "reddit": 12000,
+                "wikihow": 12000,
+                "wikipedia": 11033
+            }
+        }
+    },
+    "duplicates": {
+        "total_rows": 159029,
+        "unique_texts": 155957,
+        "rows_belonging_to_duplicated_texts": 6120,
+        "duplicate_extra_rows": 3072
+    },
+    "split_intersections": {
+        "train_vs_dev": 0,
+        "train_vs_test": 0,
+        "dev_vs_test": 0
+    },
+    "longest_texts": [
+        {
+            "id": "semeval_train_74129",
+            "split": "train",
+            "ai_label": 0,
+            "text_length": 198470,
+            "source": "semeval2024_task8_A"
+        },
+        {
+            "id": "semeval_train_71963",
+            "split": "train",
+            "ai_label": 0,
+            "text_length": 174588,
+            "source": "semeval2024_task8_A"
+        },
+        {
+            "id": "semeval_train_73418",
+            "split": "train",
+            "ai_label": 0,
+            "text_length": 147393,
+            "source": "semeval2024_task8_A"
+        },
+        {
+            "id": "semeval_train_72052",
+            "split": "train",
+            "ai_label": 0,
+            "text_length": 133597,
+            "source": "semeval2024_task8_A"
+        },
+        {
+            "id": "semeval_train_79218",
+            "split": "train",
+            "ai_label": 0,
+            "text_length": 123032,
+            "source": "semeval2024_task8_A"
+        },
+        {
+            "id": "semeval_train_81350",
+            "split": "train",
+            "ai_label": 0,
+            "text_length": 119865,
+            "source": "semeval2024_task8_A"
+        },
+        {
+            "id": "semeval_train_76488",
+            "split": "train",
+            "ai_label": 0,
+            "text_length": 117520,
+            "source": "semeval2024_task8_A"
+        },
+        {
+            "id": "semeval_train_80431",
+            "split": "train",
+            "ai_label": 0,
+            "text_length": 112369,
+            "source": "semeval2024_task8_A"
+        },
+        {
+            "id": "semeval_train_77617",
+            "split": "train",
+            "ai_label": 0,
+            "text_length": 108097,
+            "source": "semeval2024_task8_A"
+        },
+        {
+            "id": "semeval_train_72200",
+            "split": "train",
+            "ai_label": 0,
+            "text_length": 107713,
+            "source": "semeval2024_task8_A"
+        }
+    ],
+    "summary": {
+        "rows": 159029,
+        "columns": 9,
+        "human": 82123,
+        "ai_generated": 76906,
+        "train": 119757,
+        "dev": 5000,
+        "test": 34272,
+        "unique_texts": 155957
+    }
+}
