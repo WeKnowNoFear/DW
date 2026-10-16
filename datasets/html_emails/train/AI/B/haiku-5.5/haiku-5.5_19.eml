@@ -1,0 +1,76 @@
+From: Brisk ID <noreply@briskid.com>
+To: customer@example.com
+Subject: Your subscription price is changing on December 1
+Date: Wed, 07 Oct 2026 14:20:31 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!doctype html>
+<html>
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <title>Brisk ID</title>
+    <style>
+        .mail-address a,
+        .mail-address a[href] {
+            text-decoration: none !important;
+            color: #000000 !important;
+        }
+    </style>
+</head>
+<body>
+    <table cellpadding="0" cellspacing="0" align="center" width="770px"
+           style="font-family: Arial, sans-serif; color: #000000; background-color: #f8f8f8; font-size: 14px;">
+        <tr>
+            <td style="padding-top: 60px; padding-right: 70px; padding-bottom: 60px; padding-left: 70px;">
+                <div style="margin-left: 30px; margin-bottom: 15px; font-family: Arial, sans-serif; font-size: 22px; font-weight: 700; color: #0b7a4b;">Brisk ID</div>
+                <table width="100%" cellpadding="0" cellspacing="0" align="center"
+                       style="border-color: #e6e6e6; border-width: 1px; border-style: solid; background-color: #fff;
+                              padding-top: 25px; padding-right: 0; padding-bottom: 50px; padding-left: 30px;">
+                    <tr>
+                        <td style="padding: 0 30px 30px;">
+                            <p style="font-family: Arial, sans-serif; color: #000000; font-size: 19px; margin-top: 14px;
+                                margin-bottom: 0;">
+                                Hello,
+                            </p>
+
+                            <p style="font-family: Arial, sans-serif; color: #000000; font-size: 14px; line-height: 17px;
+                                margin-top: 30px; margin-bottom: 0;">
+                                The price of your <b>Brisk Plus</b> subscription for the account <b>customer@example.com</b> is changing.
+                                Starting <b>December 1, 2026</b>, the monthly price will change from <b>$4.99</b> to <b>$6.49</b>.
+                            </p>
+
+                            <p style="font-family: Arial, sans-serif; color: #000000; font-size: 14px; line-height: 17px;
+                                margin-top: 30px; margin-bottom: 0;">
+                                Nothing changes before that date, and your current price stays the same until the end of the billing period in November.
+                            </p>
+
+                            <p style="font-family: Arial, sans-serif; color: #000000; font-size: 16px; line-height: 20px;
+                                margin-top: 20px; margin-bottom: 16px; font-weight: 600;">
+                                <a href="https://briskid.com/account/subscriptions?utm_source=email&utm_medium=mail&utm_campaign=price_change" style="color: #0b7a4b;" target="_blank" rel="noopener noreferrer">Manage subscription</a>
+                            </p>
+
+                            <p style="font-family: Arial, sans-serif; color: #000000; font-size: 14px; line-height: 17px;
+                                margin-top: 30px; margin-bottom: 0;">
+                                You can cancel your subscription at any time in account settings. If you have questions, contact us.
+                            </p>
+
+                            <p style="font-family: Arial, sans-serif; color: #000000; font-size: 15px; font-style: italic; margin-top: 30px; margin-bottom: 0;">
+                                Thank you for being with us.<br><br> Sincerely,<br> Brisk ID team
+                            </p>
+                        </td>
+                    </tr>
+                </table>
+                <table width="100%" cellpadding="0" cellspacing="0" align="center">
+                    <tr>
+                        <td style="font-family: Arial, sans-serif; font-size: 12px; color: #888888; padding-top: 12px; padding-right: 30px; padding-left: 30px;">
+                            Please do not respond to this message. You can contact Brisk ID support using the <a href='https://briskid.com/support?utm_source=email&utm_medium=mail&utm_campaign=price_change' style="color: #000000;">contact form</a>.
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>

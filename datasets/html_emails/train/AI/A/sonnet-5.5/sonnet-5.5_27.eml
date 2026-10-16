@@ -1,0 +1,89 @@
+From: Bright Smile Dental <appointments@brightsmiledental.com>
+To: customer@example.com
+Subject: Reminder: your appointment on Tuesday, Oct 14 at 10:30 AM
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Appointment Reminder</title>
+<style>
+  body { margin:0; padding:0; background:#eef6f8; font-family:'Segoe UI',Helvetica,Arial,sans-serif; color:#24363b; }
+  .container { width:560px; max-width:100%; background:#ffffff; }
+  h1 { margin:0 0 10px; font-size:24px; color:#0e5c6d; }
+  p { margin:0 0 14px; font-size:15px; line-height:1.6; }
+  .btn { display:inline-block; padding:14px 28px; font-size:15px; font-weight:600; text-decoration:none; border-radius:6px; }
+  .btn-primary { background:#0e8aa3; color:#ffffff !important; }
+  .btn-secondary { background:#ffffff; color:#0e5c6d !important; border:2px solid #0e8aa3; padding:12px 26px; }
+  .label { font-size:11px; letter-spacing:1px; text-transform:uppercase; color:#6d8a91; }
+  .val { font-size:16px; font-weight:600; color:#24363b; }
+  @media (max-width:580px) { .pad { padding:24px 20px !important; } .stack { display:block !important; width:100% !important; padding:0 0 10px !important; } }
+</style>
+</head>
+<body>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#eef6f8;">
+<tr><td align="center" style="padding:24px 10px;">
+<table class="container" role="presentation" width="560" cellpadding="0" cellspacing="0" border="0">
+
+  <tr><td align="center" style="background:#0e8aa3;padding:22px;">
+    <a href="https://brightsmiledental.com" style="text-decoration:none;color:#ffffff;font-size:22px;font-weight:700;letter-spacing:.5px;">Bright Smile Dental</a>
+  </td></tr>
+
+  <tr><td class="pad" style="padding:32px 40px 8px;">
+    <h1>See you soon!</h1>
+    <p>Hi there, this is a friendly reminder about your upcoming visit to Bright Smile Dental.</p>
+  </td></tr>
+
+  <tr><td class="pad" style="padding:0 40px 8px;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#f3fafc;border:1px solid #cfe6ec;border-radius:8px;">
+      <tr><td style="padding:20px 24px;">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+          <tr>
+            <td style="padding-bottom:14px;"><div class="label">Date</div><div class="val">Tuesday, October 14, 2026</div></td>
+            <td style="padding-bottom:14px;"><div class="label">Time</div><div class="val">10:30 AM</div></td>
+          </tr>
+          <tr>
+            <td><div class="label">Dentist</div><div class="val">Dr. Priya Patel</div></td>
+            <td><div class="label">Visit</div><div class="val">Routine check-up and cleaning</div></td>
+          </tr>
+        </table>
+      </td></tr>
+    </table>
+  </td></tr>
+
+  <tr><td class="pad" style="padding:24px 40px 8px;">
+    <p>Please let us know whether you can make it.</p>
+    <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+      <tr>
+        <td class="stack" style="padding-right:10px;"><a class="btn btn-primary" href="https://brightsmiledental.com/appointments/confirm?id=BSD-48213">Confirm appointment</a></td>
+        <td class="stack"><a class="btn btn-secondary" href="https://brightsmiledental.com/appointments/reschedule?id=BSD-48213">Reschedule</a></td>
+      </tr>
+    </table>
+  </td></tr>
+
+  <tr><td class="pad" style="padding:24px 40px 8px;">
+    <p style="font-size:14px;margin-bottom:6px;"><strong>Before your visit</strong></p>
+    <ul style="margin:0 0 14px;padding-left:20px;font-size:14px;line-height:1.7;color:#3d5157;">
+      <li>Please arrive 10 minutes early to complete any paperwork.</li>
+      <li>Bring your insurance card and a photo ID.</li>
+      <li>If you have a medical condition or new medication, let us know.</li>
+    </ul>
+    <p style="font-size:14px;">Need to cancel? Please give us at least 24 hours notice so we can offer your slot to another patient.</p>
+  </td></tr>
+
+  <tr><td class="pad" style="padding:20px 40px 30px;border-top:1px solid #e1edf0;font-size:13px;line-height:1.7;color:#6d8a91;">
+    <strong style="color:#24363b;">Bright Smile Dental</strong><br>
+    1420 Maple Avenue, Suite 3, Madison, WI 53703<br>
+    Phone: (608) 555-0123 &middot; <a href="https://brightsmiledental.com/contact" style="color:#0e8aa3;">brightsmiledental.com/contact</a><br><br>
+    This is an automated appointment reminder. <a href="https://brightsmiledental.com/preferences" style="color:#6d8a91;">Manage reminder preferences</a>
+  </td></tr>
+</table>
+</td></tr>
+</table>
+</body>
+</html>

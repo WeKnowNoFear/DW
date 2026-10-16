@@ -1,0 +1,201 @@
+From: "Quillx Project" <releases@quillx.dev>
+To: developer@example.com
+Subject: Quillx v3.0 released: new plugin API, 2x faster rendering
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quillx v3.0 Released</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; background-color: #f6f8fa; margin: 0; padding: 0; }
+        .container { max-width: 680px; margin: 0 auto; background-color: #ffffff; }
+        .header { background: linear-gradient(135deg, #0d47a1 0%, #1565c0 100%); padding: 45px 30px; text-align: center; color: white; }
+        .header h1 { margin: 0; font-size: 32px; font-weight: bold; letter-spacing: -0.5px; }
+        .version-badge { display: inline-block; background-color: rgba(255,255,255,0.2); padding: 6px 14px; border-radius: 20px; font-size: 14px; margin-top: 12px; font-weight: 500; }
+        .content { padding: 40px 30px; }
+        .intro { color: #24292e; line-height: 1.7; font-size: 15px; margin-bottom: 30px; }
+        .highlight-box { background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%); border-left: 5px solid #1565c0; padding: 20px; border-radius: 6px; margin: 25px 0; }
+        .highlight-box strong { color: #0d47a1; }
+        .highlight-text { color: #1565c0; line-height: 1.6; }
+        .features-section { margin: 35px 0; }
+        .section-title { font-size: 20px; font-weight: 600; color: #0d47a1; margin: 25px 0 15px 0; border-bottom: 2px solid #e1e4e8; padding-bottom: 10px; }
+        .feature-item { background-color: #fafbfc; padding: 18px; margin: 12px 0; border-radius: 6px; border-left: 3px solid #1565c0; }
+        .feature-title { font-weight: 600; color: #24292e; font-size: 16px; }
+        .feature-description { color: #586069; font-size: 14px; margin-top: 6px; line-height: 1.5; }
+        .feature-code { background-color: #f6f8fa; padding: 10px; border-radius: 4px; font-family: 'Monaco', 'Courier New', monospace; font-size: 13px; color: #24292e; margin-top: 8px; overflow-x: auto; }
+        .stats-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 20px 0; }
+        .stat-box { background-color: #f6f8fa; padding: 15px; text-align: center; border-radius: 6px; border: 1px solid #e1e4e8; }
+        .stat-number { font-size: 24px; font-weight: bold; color: #1565c0; }
+        .stat-label { color: #586069; font-size: 13px; margin-top: 4px; }
+        .migration-guide { background-color: #fff8e1; border-left: 4px solid #f57f17; padding: 18px; border-radius: 6px; margin: 20px 0; }
+        .migration-title { font-weight: 600; color: #e65100; margin-bottom: 10px; }
+        .migration-link { color: #1565c0; text-decoration: none; font-weight: 500; }
+        .migration-link:hover { text-decoration: underline; }
+        .contributors { background-color: #f0f8ff; padding: 20px; border-radius: 6px; margin: 25px 0; }
+        .contributors-title { font-weight: 600; color: #0d47a1; margin-bottom: 12px; }
+        .contributor-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; }
+        .contributor { font-size: 13px; color: #586069; }
+        .button { display: inline-block; padding: 10px 20px; text-decoration: none; border-radius: 4px; font-weight: 600; margin: 8px 5px 8px 0; }
+        .button-primary { background-color: #1565c0; color: white; }
+        .button-secondary { background-color: #e1e4e8; color: #24292e; }
+        .button-github { background-color: #24292e; color: white; }
+        .button-container { margin: 25px 0; }
+        .changelog-section { background-color: #fafbfc; padding: 20px; border-radius: 6px; margin: 20px 0; }
+        .changelog-title { font-weight: 600; color: #0d47a1; margin-bottom: 12px; }
+        .changelog-item { color: #586069; font-size: 13px; margin: 6px 0; padding-left: 18px; position: relative; }
+        .changelog-item::before { content: '•'; position: absolute; left: 0; color: #1565c0; font-weight: bold; }
+        .cta-box { background: linear-gradient(135deg, #bbdefb 0%, #90caf9 100%); padding: 25px; border-radius: 8px; text-align: center; margin: 30px 0; }
+        .cta-text { color: #0d47a1; font-size: 15px; font-weight: 500; line-height: 1.6; }
+        .footer { background-color: #f6f8fa; padding: 25px; text-align: center; font-size: 12px; color: #586069; border-top: 1px solid #e1e4e8; }
+        .social-links { margin-top: 15px; }
+        .social-links a { margin: 0 12px; color: #1565c0; text-decoration: none; font-weight: 500; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📝 Quillx</h1>
+            <p style="margin: 10px 0 0 0; font-size: 16px; opacity: 0.95;">Rich text editor library</p>
+            <div class="version-badge">✨ v3.0 is here!</div>
+        </div>
+
+        <div class="content">
+            <div class="intro">
+                <p>Hey there, developer! 👋</p>
+                <p>We're thrilled to announce <strong>Quillx v3.0</strong> — our biggest release yet. After months of development and community feedback, we've rebuilt the core to be faster, more extensible, and more powerful than ever before.</p>
+            </div>
+
+            <div class="highlight-box">
+                <strong>🚀 Major Highlights:</strong>
+                <div class="highlight-text">
+                    ✓ All-new Plugin API for maximum extensibility<br>
+                    ✓ 2x faster rendering performance<br>
+                    ✓ Full TypeScript support<br>
+                    ✓ Improved accessibility<br>
+                    ✓ Better memory management
+                </div>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <div class="stat-number">2x</div>
+                    <div class="stat-label">Faster Rendering</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">50+</div>
+                    <div class="stat-label">Plugin Examples</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">TypeScript</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">WCAG 2.1</div>
+                    <div class="stat-label">AA Compliant</div>
+                </div>
+            </div>
+
+            <div class="features-section">
+                <div class="section-title">✨ What's New</div>
+
+                <div class="feature-item">
+                    <div class="feature-title">New Plugin API</div>
+                    <div class="feature-description">
+                        Create custom plugins with ease using our intuitive new API. Hooks for lifecycle events, formatting, and rendering give you complete control over editor behavior.
+                    </div>
+                    <div class="feature-code">import { createPlugin } from 'quillx';\n\nconst myPlugin = createPlugin({\n  name: 'my-plugin',\n  onReady: (editor) => { /* ... */ }\n});</div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-title">Performance Improvements</div>
+                    <div class="feature-description">
+                        Rendering is now up to 2x faster thanks to optimized virtual DOM diffing and intelligent change detection. Large documents are handled with ease.
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-title">Full TypeScript Support</div>
+                    <div class="feature-description">
+                        Complete type definitions throughout the library. Better IDE autocomplete, error checking, and documentation for a smoother development experience.
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-title">Accessibility Enhancements</div>
+                    <div class="feature-description">
+                        Full WCAG 2.1 AA compliance. Better keyboard navigation, screen reader support, and semantic HTML output for truly accessible rich text editing.
+                    </div>
+                </div>
+            </div>
+
+            <div class="migration-guide">
+                <div class="migration-title">📚 Migration Guide Available</div>
+                <p style="margin: 8px 0; color: #e65100; font-size: 14px;">
+                    Upgrading from v2.x? We've prepared a comprehensive <a href="https://quillx.dev/docs/v3/migration" class="migration-link">migration guide</a> to help you transition smoothly. Most apps upgrade in minutes.
+                </p>
+            </div>
+
+            <div class="changelog-section">
+                <div class="changelog-title">📝 Key Changes</div>
+                <div class="changelog-item">Plugin system completely redesigned for extensibility</div>
+                <div class="changelog-item">Virtual DOM rendering engine rewritten from scratch</div>
+                <div class="changelog-item">All imports are now ES6 modules</div>
+                <div class="changelog-item">Legacy IE support removed (targets modern browsers)</div>
+                <div class="changelog-item">Bundle size reduced by 35%</div>
+                <div class="changelog-item">50+ community-contributed plugins now available</div>
+            </div>
+
+            <div class="contributors">
+                <div class="contributors-title">🙌 Thanks to Our Contributors</div>
+                <p style="color: #586069; font-size: 13px; margin-bottom: 12px;">Quillx v3.0 was made possible by 180+ community contributions from developers around the world:</p>
+                <div class="contributor-list">
+                    <div class="contributor">@alice_zhang (45 commits)</div>
+                    <div class="contributor">@bob_chen (38 commits)</div>
+                    <div class="contributor">@carol_west (32 commits)</div>
+                    <div class="contributor">@david_kumar (28 commits)</div>
+                    <div class="contributor">@emma_silva (24 commits)</div>
+                    <div class="contributor">@frank_mueller (19 commits)</div>
+                </div>
+                <p style="color: #0d47a1; font-size: 13px; margin-top: 12px; font-weight: 500;">
+                    <a href="https://github.com/quillx/quillx/graphs/contributors" style="color: #1565c0; text-decoration: none;">View all 180+ contributors →</a>
+                </p>
+            </div>
+
+            <div class="cta-box">
+                <div class="cta-text">
+                    Ready to upgrade? Start with our v3.0 documentation and explore the new capabilities.
+                </div>
+            </div>
+
+            <div class="button-container">
+                <center>
+                    <a href="https://quillx.dev/docs/v3" class="button button-primary">📖 Read the Docs</a>
+                    <a href="https://github.com/quillx/quillx" class="button button-github">⭐ GitHub</a>
+                    <a href="https://quillx.dev/playground" class="button button-secondary">🎮 Try the Playground</a>
+                </center>
+            </div>
+
+            <p style="color: #586069; font-size: 14px; text-align: center; margin-top: 30px; line-height: 1.6;">
+                Questions? Join our <a href="https://discord.gg/quillx" style="color: #1565c0; text-decoration: none;">Discord community</a> or check the <a href="https://quillx.dev/faq" style="color: #1565c0; text-decoration: none;">FAQ</a>.
+            </p>
+        </div>
+
+        <div class="footer">
+            <p><strong>Quillx Project</strong> — The modern rich text editor for developers</p>
+            <div class="social-links">
+                <a href="https://quillx.dev">Website</a> |
+                <a href="https://github.com/quillx/quillx">GitHub</a> |
+                <a href="https://twitter.com/quillxdev">Twitter</a> |
+                <a href="https://discord.gg/quillx">Discord</a>
+            </div>
+            <p style="margin-top: 15px;">© 2026 Quillx. Released under MIT License.</p>
+        </div>
+    </div>
+</body>
+</html>

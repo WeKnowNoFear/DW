@@ -1,0 +1,240 @@
+From: CloudVault Security <security@cloudvault.net>
+To: customer@example.com
+Subject: Security alert: new sign-in to your CloudVault account
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en">
+<head>
+  <meta charset=3D"utf-8">
+  <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1.=
+0">
+  <title>New sign-in to your CloudVault account</title>
+  <style>
+    body { margin: 0; padding: 0; background-color: #f2f4f7; }
+    table { border-collapse: collapse; }
+    a { color: #2563eb; }
+    @media only screen and (max-width: 600px) {
+      .container { width: 100% !important; }
+      .px { padding-left: 24px !important; padding-right: 24px !important; }
+      .btn-cell { display: block !important; width: 100% !important; padding:=
+ 0 0 12px 0 !important; }
+      .btn-link { display: block !important; }
+    }
+  </style>
+</head>
+<body style=3D"margin:0; padding:0; background-color:#f2f4f7;">
+
+  <div style=3D"display:none; max-height:0; overflow:hidden; opacity:0; font-=
+size:1px; line-height:1px; color:#f2f4f7;">
+    We noticed a new sign-in from Chrome on Windows in Berlin, Germany. Was t=
+his you?
+  </div>
+
+  <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=
+=3D"0" border=3D"0" style=3D"background-color:#f2f4f7;">
+    <tr>
+      <td align=3D"center" style=3D"padding:36px 12px;">
+
+        <table role=3D"presentation" class=3D"container" width=3D"560" cellpa=
+dding=3D"0" cellspacing=3D"0" border=3D"0" style=3D"width:560px; max-width:56=
+0px; background-color:#ffffff; border-radius:10px; border:1px solid #e3e7ed;">
+
+          <!-- Logo -->
+          <tr>
+            <td class=3D"px" style=3D"padding:28px 40px 0 40px; font-family:'=
+Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+              <a href=3D"https://cloudvault.us8.list-manage.com/track/click?u=
+=3Da16f012fb5688291972076ab3&amp;id=3D7133a21cd1&amp;e=3D2d5b94e276" style=3D=
+"text-decoration:none; font-size:20px; font-weight:700; color:#0f172a;">
+                <span style=3D"color:#2563eb;">&#9729;</span> CloudVault
+              </a>
+            </td>
+          </tr>
+
+          <!-- Alert icon + heading -->
+          <tr>
+            <td class=3D"px" style=3D"padding:28px 40px 8px 40px; font-family=
+:'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+              <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0=
+" border=3D"0">
+                <tr>
+                  <td style=3D"width:44px; height:44px; background-color:#fff=
+4e5; border-radius:50%; text-align:center; vertical-align:middle; font-size:2=
+2px;">&#128274;</td>
+                </tr>
+              </table>
+              <h1 style=3D"margin:18px 0 10px 0; font-size:22px; line-height:=
+30px; font-weight:700; color:#0f172a;">
+                New sign-in to your account
+              </h1>
+              <p style=3D"margin:0; font-size:15px; line-height:24px; color:#=
+475569;">
+                We noticed a new sign-in to your CloudVault account <strong s=
+tyle=3D"color:#0f172a;">customer@example.com</strong>. If this was you, there=
+&rsquo;s nothing else you need to do.
+              </p>
+            </td>
+          </tr>
+
+          <!-- Sign-in details -->
+          <tr>
+            <td class=3D"px" style=3D"padding:24px 40px;">
+              <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" c=
+ellspacing=3D"0" border=3D"0" style=3D"background-color:#f8fafc; border:1px s=
+olid #e3e7ed; border-radius:8px; font-family:'Segoe UI', Roboto, Helvetica, A=
+rial, sans-serif; font-size:14px;">
+                <tr>
+                  <td width=3D"38%" style=3D"padding:14px 18px; border-bottom=
+:1px solid #e3e7ed; color:#64748b;">Device</td>
+                  <td style=3D"padding:14px 18px; border-bottom:1px solid #e3=
+e7ed; color:#0f172a; font-weight:600;">Windows PC</td>
+                </tr>
+                <tr>
+                  <td style=3D"padding:14px 18px; border-bottom:1px solid #e3=
+e7ed; color:#64748b;">Browser</td>
+                  <td style=3D"padding:14px 18px; border-bottom:1px solid #e3=
+e7ed; color:#0f172a; font-weight:600;">Google Chrome</td>
+                </tr>
+                <tr>
+                  <td style=3D"padding:14px 18px; border-bottom:1px solid #e3=
+e7ed; color:#64748b;">Location</td>
+                  <td style=3D"padding:14px 18px; border-bottom:1px solid #e3=
+e7ed; color:#0f172a; font-weight:600;">Berlin, Germany <span style=3D"font-we=
+ight:normal; color:#64748b;">(approximate)</span></td>
+                </tr>
+                <tr>
+                  <td style=3D"padding:14px 18px; border-bottom:1px solid #e3=
+e7ed; color:#64748b;">IP address</td>
+                  <td style=3D"padding:14px 18px; border-bottom:1px solid #e3=
+e7ed; color:#0f172a; font-weight:600;">203.0.113.24</td>
+                </tr>
+                <tr>
+                  <td style=3D"padding:14px 18px; color:#64748b;">Time</td>
+                  <td style=3D"padding:14px 18px; color:#0f172a; font-weight:=
+600;">October 1, 2026 at 09:57 UTC</td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Question -->
+          <tr>
+            <td class=3D"px" style=3D"padding:0 40px 16px 40px; font-family:'=
+Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+              <p style=3D"margin:0; font-size:16px; font-weight:700; color:#0=
+f172a;">Was this you?</p>
+            </td>
+          </tr>
+
+          <!-- Buttons -->
+          <tr>
+            <td class=3D"px" style=3D"padding:0 40px 28px 40px;">
+              <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0=
+" border=3D"0" width=3D"100%">
+                <tr>
+                  <td class=3D"btn-cell" width=3D"50%" style=3D"padding-right=
+:6px;">
+                    <table role=3D"presentation" cellpadding=3D"0" cellspacin=
+g=3D"0" border=3D"0" width=3D"100%">
+                      <tr>
+                        <td align=3D"center" style=3D"border:2px solid #cbd5e=
+1; border-radius:8px;">
+                          <a class=3D"btn-link" href=3D"https://cloudvault.us=
+8.list-manage.com/track/click?u=3Da16f012fb5688291972076ab3&amp;id=3D7aa4a298=
+48&amp;e=3D2d5b94e276" target=3D"_blank" style=3D"display:block; padding:13px=
+ 16px; font-family:'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-siz=
+e:15px; font-weight:600; color:#0f172a; text-decoration:none;">
+                            Yes, it was me
+                          </a>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                  <td class=3D"btn-cell" width=3D"50%" style=3D"padding-left:=
+6px;">
+                    <table role=3D"presentation" cellpadding=3D"0" cellspacin=
+g=3D"0" border=3D"0" width=3D"100%">
+                      <tr>
+                        <td align=3D"center" bgcolor=3D"#dc2626" style=3D"bor=
+der:2px solid #dc2626; border-radius:8px;">
+                          <a class=3D"btn-link" href=3D"https://cloudvault.us=
+8.list-manage.com/track/click?u=3Da16f012fb5688291972076ab3&amp;id=3D98b379c5=
+2f&amp;e=3D2d5b94e276" target=3D"_blank" style=3D"display:block; padding:13px=
+ 16px; font-family:'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-siz=
+e:15px; font-weight:600; color:#ffffff; text-decoration:none;">
+                            Secure my account
+                          </a>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- What to do -->
+          <tr>
+            <td class=3D"px" style=3D"padding:0 40px 32px 40px; font-family:'=
+Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:14px; line-height:=
+22px; color:#475569;">
+              <p style=3D"margin:0 0 12px 0;">
+                <strong style=3D"color:#0f172a;">Don&rsquo;t recognize this a=
+ctivity?</strong> Click &ldquo;Secure my account&rdquo; right away. We&rsquo;=
+ll help you change your password, sign out of all other sessions and review y=
+our recent activity.
+              </p>
+              <p style=3D"margin:0;">
+                For extra protection, we recommend turning on <a href=3D"http=
+s://cloudvault.us8.list-manage.com/track/click?u=3Da16f012fb5688291972076ab3&=
+amp;id=3D501ee9dd39&amp;e=3D2d5b94e276" style=3D"color:#2563eb;">two-step ver=
+ification</a>.
+              </p>
+            </td>
+          </tr>
+
+          <!-- Footer inside card -->
+          <tr>
+            <td class=3D"px" style=3D"padding:20px 40px 28px 40px; border-top=
+:1px solid #e3e7ed; font-family:'Segoe UI', Roboto, Helvetica, Arial, sans-se=
+rif; font-size:12px; line-height:19px; color:#94a3b8;">
+              <p style=3D"margin:0 0 8px 0;">
+                You received this email to let you know about important chang=
+es to your CloudVault account and services. CloudVault will never ask you for=
+ your password by email.
+              </p>
+              <p style=3D"margin:0;">
+                &copy; 2026 CloudVault &middot;
+                <a href=3D"https://cloudvault.us8.list-manage.com/track/click=
+?u=3Da16f012fb5688291972076ab3&amp;id=3Dcfc1eff470&amp;e=3D2d5b94e276" style=
+=3D"color:#94a3b8; text-decoration:underline;">Security Help</a> &middot;
+                <a href=3D"https://cloudvault.us8.list-manage.com/track/click=
+?u=3Da16f012fb5688291972076ab3&amp;id=3Dccfa2ca0a7&amp;e=3D2d5b94e276" style=
+=3D"color:#94a3b8; text-decoration:underline;">Privacy</a>
+              </p>
+            </td>
+          </tr>
+
+        </table>
+
+      </td>
+    </tr>
+  </table>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" border=3D"0"><tr><td align=3D"center" style=3D"padding:20px;font-family:Ar=
+ial,sans-serif;font-size:11px;line-height:150%;color:#8a8a8a">You received th=
+is email because you subscribed to cloudvault.<br><a href=3D"https://cloudvau=
+lt.us8.list-manage.com/track/click?u=3Da16f012fb5688291972076ab3&amp;id=3D80b=
+2f5471f&amp;e=3D2d5b94e276" style=3D"color:#8a8a8a">Unsubscribe</a> | <a href=
+=3D"https://cloudvault.us8.list-manage.com/track/click?u=3Da16f012fb568829197=
+2076ab3&amp;id=3D723ade7551&amp;e=3D2d5b94e276" style=3D"color:#8a8a8a">Manag=
+e preferences</a></td></tr></table><img src=3D"https://cloudvault.us8.list-ma=
+nage.com/track/open.php?u=3Da16f012fb5688291972076ab3&amp;id=3Da201b5b6e3&amp=
+;e=3D2d5b94e276" width=3D"1" height=3D"1" border=3D"0" alt=3D"" style=3D"heig=
+ht:1px !important;width:1px !important;border-width:0 !important;margin:0 !im=
+portant;padding:0 !important"></body>
+</html>

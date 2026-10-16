@@ -1,0 +1,90 @@
+From: Linzenvel <noreply@linzenvel.com>
+To: customer@example.com
+Subject: Reset your Linzenvel password
+Date: Sat, 10 Oct 2026 12:38:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>Reset your Linzenvel password</title>
+<style type="text/css">
+  body { margin:0; padding:0; background-color:#ecfeff; }
+  table, td { border-collapse:collapse; mso-table-lspace:0pt; mso-table-rspace:0pt; }
+  img { border:0; display:block; outline:none; text-decoration:none; }
+  @media only screen and (max-width:620px) {
+    .container { width:100% !important; max-width:100% !important; }
+    .px { padding-left:20px !important; padding-right:20px !important; }
+  }
+</style>
+</head>
+<body style="margin:0;padding:0;background-color:#ecfeff;font-family:Arial,Helvetica,sans-serif;">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;">We received a request to reset your Linzenvel password. The link expires in 60 minutes.</div>
+
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#ecfeff;">
+  <tr>
+    <td align="center" style="padding:24px 12px;">
+
+      <table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:600px;background-color:#ffffff;border-radius:8px;">
+
+        <tr>
+          <td class="px" style="padding:28px 40px 12px 40px;">
+            <span style="font-size:22px;font-weight:bold;color:#0e7490;">Linzenvel</span>
+            <span style="font-size:14px;color:#6b7280;">&nbsp;&middot;&nbsp;Dental clinic</span>
+          </td>
+        </tr>
+
+        <tr>
+          <td class="px" style="padding:12px 40px 0 40px;">
+            <h1 style="margin:0 0 16px 0;font-size:24px;line-height:30px;font-weight:bold;color:#164e63;">Reset your password</h1>
+            <p style="margin:0 0 14px 0;font-size:16px;line-height:24px;color:#374151;">Hello,</p>
+            <p style="margin:0 0 14px 0;font-size:16px;line-height:24px;color:#374151;">We received a request to reset the password for your Linzenvel account. Click the button below to choose a new one.</p>
+          </td>
+        </tr>
+
+        <tr>
+          <td class="px" align="left" style="padding:8px 40px 20px 40px;">
+            <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td align="center" bgcolor="#0e7490" style="border-radius:6px;">
+                  <a href="https://linzenvel.com/reset-password?token=REPLACE_ME" target="_blank" style="display:inline-block;padding:13px 28px;font-size:16px;font-weight:bold;line-height:20px;color:#ffffff;text-decoration:none;border-radius:6px;">Reset password</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <tr>
+          <td class="px" style="padding:0 40px 16px 40px;">
+            <p style="margin:0 0 14px 0;font-size:14px;line-height:22px;color:#4b5563;">The link is valid for <strong>60 minutes</strong>. If the button does not work, copy this address into your browser:<br>
+            <a href="https://linzenvel.com/reset-password?token=REPLACE_ME" style="color:#0e7490;word-break:break-all;">https://linzenvel.com/reset-password?token=REPLACE_ME</a></p>
+            <p style="margin:0 0 14px 0;font-size:14px;line-height:22px;color:#4b5563;">Didn&rsquo;t request this change? You can safely ignore this email. Your password will stay the same.</p>
+          </td>
+        </tr>
+
+        <tr>
+          <td class="px" style="padding:0 40px;">
+            <div style="height:1px;background-color:#e5e7eb;line-height:1px;font-size:1px;">&nbsp;</div>
+          </td>
+        </tr>
+
+        <tr>
+          <td class="px" style="padding:18px 40px 28px 40px;font-size:13px;line-height:20px;color:#6b7280;">
+            Need help? Reply through <a href="https://linzenvel.com/contact" style="color:#0e7490;text-decoration:none;">our contact form</a> or call the front desk during opening hours.<br><br>
+            You are receiving this email because a password reset was requested for a Linzenvel account.<br><br>
+            &copy; 2026 Linzenvel Dental Clinic &middot; <a href="https://linzenvel.com" style="color:#6b7280;text-decoration:underline;">linzenvel.com</a>
+          </td>
+        </tr>
+
+      </table>
+
+    </td>
+  </tr>
+</table>
+</body>
+</html>

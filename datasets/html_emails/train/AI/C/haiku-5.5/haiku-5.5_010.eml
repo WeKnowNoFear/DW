@@ -1,0 +1,70 @@
+From: Rima <noreply@rima.com>
+To: customer@example.com
+Subject: Вход в аккаунт Rima с нового устройства
+Date: Sat, 10 Oct 2026 09:20:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Вход с нового устройства</title>
+<style>
+  body { margin: 0; padding: 0; background-color: #f3f4f6; }
+  table { border-collapse: collapse; }
+  @media only screen and (max-width: 620px) {
+    .container { width: 100% !important; }
+    .px { padding-left: 20px !important; padding-right: 20px !important; }
+    .btn { display: block !important; width: 100% !important; box-sizing: border-box; }
+  }
+</style>
+</head>
+<body>
+<div style="display:none;max-height:0;overflow:hidden;">Мы заметили вход в ваш аккаунт Rima с нового устройства.</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#f3f4f6;">
+<tr><td align="center" style="padding:24px 12px;">
+<table role="presentation" class="container" width="580" cellpadding="0" cellspacing="0" style="width:580px;max-width:580px;background-color:#ffffff;border-radius:10px;">
+<tr><td class="px" style="padding:26px 36px;border-bottom:1px solid #e5e7eb;font-family:Arial,Helvetica,sans-serif;">
+<span style="font-size:20px;font-weight:bold;color:#7c3aed;">Rima</span>
+<span style="font-size:13px;color:#6b7280;">&nbsp;&middot;&nbsp;онлайн-школа английского</span>
+</td></tr>
+<tr><td class="px" style="padding:32px 36px 8px 36px;font-family:Arial,Helvetica,sans-serif;">
+<h1 style="margin:0 0 14px 0;font-size:24px;line-height:30px;color:#111827;">Новый вход в аккаунт</h1>
+<p style="margin:0 0 18px 0;font-size:15px;line-height:23px;color:#374151;">Здравствуйте, %%first_name%%! Мы заметили вход в ваш аккаунт с нового устройства.</p>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#f9fafb;border:1px solid #e5e7eb;border-radius:8px;margin-bottom:22px;">
+<tr><td style="padding:16px 20px;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:24px;color:#374151;">
+<strong>Устройство:</strong> %%device%%<br>
+<strong>Браузер:</strong> %%browser%%<br>
+<strong>Местоположение:</strong> %%city%%, %%country%%<br>
+<strong>Время:</strong> %%login_datetime%%
+</td></tr></table>
+</td></tr>
+<tr><td class="px" style="padding:0 36px 12px 36px;font-family:Arial,Helvetica,sans-serif;">
+<p style="margin:0 0 22px 0;font-size:15px;line-height:23px;color:#374151;">Если это были вы, ничего делать не нужно. Если нет, смените пароль и завершите все сеансы.</p>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
+<td class="btn" align="left" style="padding-right:10px;">
+<table role="presentation" cellpadding="0" cellspacing="0"><tr><td style="border-radius:6px;background-color:#7c3aed;">
+<a href="https://rima.com/security/confirm" target="_blank" style="display:inline-block;padding:12px 22px;font-size:15px;font-weight:bold;color:#ffffff;text-decoration:none;border-radius:6px;">Это были я</a>
+</td></tr></table>
+</td>
+<td class="btn" align="left">
+<table role="presentation" cellpadding="0" cellspacing="0"><tr><td style="border-radius:6px;border:1px solid #7c3aed;">
+<a href="https://rima.com/security/report" target="_blank" style="display:inline-block;padding:11px 22px;font-size:15px;font-weight:bold;color:#7c3aed;text-decoration:none;border-radius:6px;">Это не я</a>
+</td></tr></table>
+</td>
+</tr></table>
+</td></tr>
+<tr><td class="px" style="padding:24px 36px 28px 36px;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:18px;color:#6b7280;">
+<div style="border-top:1px solid #e5e7eb;padding-top:18px;">
+Вы получили это письмо, потому что на ваш аккаунт Rima включены уведомления о безопасности. Отключить их нельзя, но можно настроить каналы в <a href="https://rima.com/account" style="color:#7c3aed;">личном кабинете</a>.<br><br>
+Служба поддержки: <a href="mailto:support@rima.com" style="color:#7c3aed;">support@rima.com</a> &middot; rima.com
+</div>
+</td></tr>
+</table>
+</td></tr>
+</table>
+</body>
+</html>

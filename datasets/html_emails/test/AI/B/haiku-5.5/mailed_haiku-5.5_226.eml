@@ -1,0 +1,178 @@
+From: Juniper Bakehouse <noreply@juniper-bakehouse.com>
+To: customer@example.com
+Subject: Your account email address has been changed
+Date: Fri, 09 Oct 2026 09:05:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en">
+<head>
+    <meta charset=3D"utf-8">
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width">
+    <meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge">
+    <meta name=3D"x-apple-disable-message-reformatting">
+    <meta name=3D"format-detection" content=3D"telephone=3Dno,address=3Dno,em=
+ail=3Dno,date=3Dno,url=3Dno">
+    <meta name=3D"color-scheme" content=3D"light dark">
+    <meta name=3D"supported-color-schemes" content=3D"light dark">
+    <title>Your account email address has been changed</title>
+    <style>
+        :root { color-scheme: light dark; supported-color-schemes: light dark=
+; }
+        html, body { margin: 0 auto !important; padding: 0 !important; height=
+: 100% !important; width: 100% !important; }
+        * { -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; }
+        table, td { mso-table-lspace: 0pt !important; mso-table-rspace: 0pt !=
+important; }
+        table { border-spacing: 0 !important; border-collapse: collapse !impo=
+rtant; table-layout: fixed !important; margin: 0 auto !important; }
+        img { -ms-interpolation-mode: bicubic; }
+        a { text-decoration: none; }
+        .button-td, .button-a { transition: all 100ms ease-in; }
+        .button-td-primary:hover, .button-a-primary:hover { background: #5555=
+55 !important; border-color: #555555 !important; }
+        @media screen and (max-width: 600px) {
+            .email-container p { font-size: 17px !important; }
+        }
+        @media (prefers-color-scheme: dark) {
+            .email-bg { background: #111111 !important; }
+            .darkmode-bg { background: #222222 !important; }
+            h1, h2, h3, p, li, .darkmode-text { color: #F7F7F9 !important; }
+            td.button-td-primary, td.button-td-primary a { background: #fffff=
+f !important; border-color: #ffffff !important; color: #222222 !important; }
+            .footer td { color: #aaaaaa !important; }
+        }
+    </style>
+</head>
+<body width=3D"100%" style=3D"margin: 0; padding: 0 !important; mso-line-heig=
+ht-rule: exactly; background-color: #222222;" class=3D"email-bg">
+<center role=3D"article" aria-roledescription=3D"email" lang=3D"en" style=3D"=
+width: 100%; background-color: #222222;" class=3D"email-bg">
+    <div style=3D"max-height:0; overflow:hidden; mso-hide:all;" aria-hidden=
+=3D"true">Your sign-in email was changed to a new address. If this wasn't you=
+, contact us today.</div>
+    <div style=3D"display: none; font-size: 1px; line-height: 1px; max-height=
+: 0px; max-width: 0px; opacity: 0; overflow: hidden; mso-hide: all; font-fami=
+ly: sans-serif;">
+        &zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nb=
+sp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;
+    </div>
+    <div style=3D"max-width: 600px; margin: 0 auto;" class=3D"email-container=
+">
+        <table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" bord=
+er=3D"0" width=3D"100%" style=3D"margin: 0 auto;">
+            <tr>
+                <td style=3D"padding: 20px 0; text-align: center;">
+                    <img src=3D"https://images.juniper-bakehouse.com/email/lo=
+go-juniper.png" width=3D"180" height=3D"48" alt=3D"Juniper Bakehouse" border=
+=3D"0" style=3D"height: auto; background: #222222; font-family: sans-serif; f=
+ont-size: 15px; line-height: 15px; color: #F7F7F9;">
+                </td>
+            </tr>
+            <tr>
+                <td style=3D"background-color: #ffffff;" class=3D"darkmode-bg=
+">
+                    <table role=3D"presentation" cellspacing=3D"0" cellpaddin=
+g=3D"0" border=3D"0" width=3D"100%">
+                        <tr>
+                            <td style=3D"padding: 30px 20px 10px 20px; font-f=
+amily: sans-serif; font-size: 15px; line-height: 20px; color: #555555;">
+                                <h1 style=3D"margin: 0 0 10px 0; font-family:=
+ sans-serif; font-size: 25px; line-height: 30px; color: #333333; font-weight:=
+ normal;">Your email address was changed</h1>
+                                <p style=3D"margin: 0;">Hi Anna, the email ad=
+dress on your Juniper Bakehouse account was changed on 9 October 2026. Your s=
+ign-in and order updates will now go to the new address.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style=3D"padding: 10px 20px 20px 20px; font-f=
+amily: sans-serif; font-size: 15px; line-height: 20px; color: #555555;">
+                                <table role=3D"presentation" cellspacing=3D"0=
+" cellpadding=3D"0" border=3D"0" width=3D"100%" style=3D"background-color: #f=
+4efe6;">
+                                    <tr>
+                                        <td style=3D"padding: 14px 16px; font=
+-family: sans-serif; font-size: 14px; line-height: 20px; color: #333333;">
+                                            <p style=3D"margin: 0 0 6px 0;"><=
+strong>Previous address:</strong> a.k.*****@mail.example</p>
+                                            <p style=3D"margin: 0;"><strong>N=
+ew address:</strong> a.k.*****@work.example</p>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style=3D"padding: 0 20px 20px 20px; font-fami=
+ly: sans-serif; font-size: 15px; line-height: 20px; color: #555555;">
+                                <p style=3D"margin: 0 0 10px 0;">If you made =
+this change, you don't need to do anything else.</p>
+                                <p style=3D"margin: 0;">If you did not, pleas=
+e reset your password and let us know straight away so we can secure your acc=
+ount.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style=3D"padding: 0 20px 30px 20px;">
+                                <table align=3D"center" role=3D"presentation"=
+ cellspacing=3D"0" cellpadding=3D"0" border=3D"0" style=3D"margin: auto;">
+                                    <tr>
+                                        <td class=3D"button-td button-td-prim=
+ary" style=3D"border-radius: 4px; background: #5a3e2b;">
+                                            <a class=3D"button-a button-a-pri=
+mary" href=3D"https://ef596cddb5.r.eu-west-1.d.sendibm4.com/mk/cl/f/MqR-Z7cf8=
+8hSautTZIqhZhC-cdiWCuRW0nuYIdncy7VPgFmHzZugKH5VVj1kDAxkU1g-6Gi4VysUwPSj5WNoxb=
+eXFt8zXiUMAsUdl-cKjFDUD64yv8TXG7ZfvBiBd8pNMUw8TM8iB79S" style=3D"background: =
+#5a3e2b; border: 1px solid #5a3e2b; font-family: sans-serif; font-size: 15px;=
+ line-height: 15px; text-decoration: none; padding: 13px 17px; color: #ffffff=
+; display: block; border-radius: 4px;">Secure my account</a>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td style=3D"background-color: #ffffff; padding: 0 20px 30px =
+20px;" class=3D"darkmode-bg">
+                    <table role=3D"presentation" cellspacing=3D"0" cellpaddin=
+g=3D"0" border=3D"0" width=3D"100%">
+                        <tr>
+                            <td style=3D"padding-top: 16px; border-top: 1px s=
+olid #e5e0d6; font-family: sans-serif; font-size: 15px; line-height: 20px; co=
+lor: #555555;">
+                                <p style=3D"margin: 0;">Fresh sourdough and w=
+eekend pastries are back on the shop page. Thank you for baking with us!</p>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" bord=
+er=3D"0" width=3D"100%" style=3D"margin: auto;" class=3D"footer">
+            <tr>
+                <td style=3D"padding: 20px; font-family: sans-serif; font-siz=
+e: 12px; line-height: 15px; text-align: center; color: #aaaaaa;">
+                    Juniper Bakehouse Ltd.<br>
+                    14 Millbrook Court, Bristol BS1 6QR, United Kingdom<br>
+                    <br>
+                    <a href=3D"#" style=3D"color: #aaaaaa; text-decoration: u=
+nderline;">Manage notifications</a> &middot; <a href=3D"#" style=3D"color: #a=
+aaaaa; text-decoration: underline;">Unsubscribe</a>
+                </td>
+            </tr>
+        </table>
+    </div>
+</center>
+<img src=3D"https://ef596cddb5.r.eu-west-1.d.sendibm4.com/mk/op/u3_Rj2NqQuei_=
+PqTGadcv5-MYRDnOVh3pkXjnw-pkCM_WZQozySb3cLpleQKy-3tESlhU7OEJbWUK0JcbSXuk4snCC=
+-LWQWwqvtEv2GZQm5ZuB" width=3D"1" height=3D"1" border=3D"0" alt=3D"" style=3D=
+"height:1px !important;width:1px !important;border-width:0 !important;margin:=
+0 !important;padding:0 !important"></body>
+</html>

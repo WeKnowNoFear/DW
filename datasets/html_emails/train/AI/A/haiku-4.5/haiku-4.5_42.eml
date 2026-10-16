@@ -1,0 +1,80 @@
+From: Clean Oceans Trust <donations@cleanoceans.org>
+To: donor@example.com
+Subject: Your Donation Receipt - Thank You!
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donation Receipt - Clean Oceans Trust</title>
+</head>
+<body style="font-family: 'Segoe UI', Arial, sans-serif; margin: 0; padding: 20px; background-color: #ecf4f9;">
+    <table style="max-width: 600px; margin: 0 auto; background-color: white; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 12px rgba(0,0,0,0.1);">
+        <tr>
+            <td style="padding: 40px 30px; background: linear-gradient(135deg, #0066cc 0%, #00a3e0 100%); text-align: center;">
+                <h1 style="color: white; margin: 0; font-size: 28px;">Clean Oceans Trust</h1>
+                <p style="color: #e0f2ff; margin: 8px 0 0 0; font-size: 14px;">Making a Difference Together</p>
+            </td>
+        </tr>
+        <tr>
+            <td style="padding: 30px;">
+                <div style="background-color: #f0f8ff; padding: 25px; border-radius: 6px; margin-bottom: 25px; border-left: 4px solid #00a3e0;">
+                    <h2 style="color: #0066cc; margin-top: 0; font-size: 24px;">Thank You for Your Generosity!</h2>
+                    <p style="color: #333; margin: 10px 0 0 0; font-size: 16px; line-height: 1.6;">Your donation of <strong>$50.00</strong> is making waves. Together, we're protecting marine ecosystems and creating a cleaner future for our oceans.</p>
+                </div>
+
+                <h3 style="color: #0066cc; font-size: 18px; margin-top: 25px; margin-bottom: 15px;">Donation Receipt</h3>
+
+                <table style="width: 100%; border-collapse: collapse; margin-bottom: 25px; background-color: #fafafa; border: 1px solid #ddd;">
+                    <tr style="border-bottom: 1px solid #ddd;">
+                        <td style="padding: 12px 15px; color: #666; font-weight: 600; width: 50%;">Receipt Number</td>
+                        <td style="padding: 12px 15px; color: #333;">COT-2026-1001-4287</td>
+                    </tr>
+                    <tr style="border-bottom: 1px solid #ddd;">
+                        <td style="padding: 12px 15px; color: #666; font-weight: 600;">Donation Date</td>
+                        <td style="padding: 12px 15px; color: #333;">October 1, 2026</td>
+                    </tr>
+                    <tr style="border-bottom: 1px solid #ddd;">
+                        <td style="padding: 12px 15px; color: #666; font-weight: 600;">Donation Amount</td>
+                        <td style="padding: 12px 15px; color: #333; font-size: 18px; font-weight: bold; color: #00a3e0;">$50.00 USD</td>
+                    </tr>
+                    <tr style="border-bottom: 1px solid #ddd;">
+                        <td style="padding: 12px 15px; color: #666; font-weight: 600;">Donation Type</td>
+                        <td style="padding: 12px 15px; color: #333;">One-time Contribution</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 12px 15px; color: #666; font-weight: 600;">Status</td>
+                        <td style="padding: 12px 15px; color: #00a3e0; font-weight: bold;">Received</td>
+                    </tr>
+                </table>
+
+                <div style="background-color: #f9f9f9; padding: 20px; border-radius: 6px; margin-bottom: 25px;">
+                    <h4 style="color: #0066cc; margin-top: 0;">Tax Information</h4>
+                    <p style="color: #666; margin: 0; line-height: 1.6; font-size: 14px;">
+                        Clean Oceans Trust is a 501(c)(3) nonprofit organization. Your donation is tax-deductible to the full extent allowed by law. Our Tax ID is 45-3821456. Please retain this receipt for your tax records.
+                    </p>
+                </div>
+
+                <p style="color: #666; line-height: 1.6; margin-bottom: 20px;">
+                    Your contribution supports our mission to protect marine life, reduce ocean pollution, and restore coastal habitats. With your help, we're making an impact.
+                </p>
+
+                <center style="margin-top: 30px; margin-bottom: 25px;">
+                    <a href="https://cleanoceans.org/donate" style="display: inline-block; padding: 12px 30px; background-color: #00a3e0; color: white; text-decoration: none; border-radius: 4px; font-weight: bold; margin-right: 10px;">Share Your Impact</a>
+                    <a href="https://cleanoceans.org/projects" style="display: inline-block; padding: 12px 30px; background-color: #666; color: white; text-decoration: none; border-radius: 4px; font-weight: bold;">View Our Projects</a>
+                </center>
+
+                <p style="color: #999; font-size: 12px; text-align: center; margin-top: 25px; border-top: 1px solid #ddd; padding-top: 15px;">
+                    © 2026 Clean Oceans Trust | cleanoceans.org<br>
+                    Questions? Contact us at donations@cleanoceans.org
+                </p>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>

@@ -1,0 +1,97 @@
+From: MailNest Security <security@mailnest.com>
+To: user@example.com
+Subject: Your Password Was Changed
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Changed Notification</title>
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; margin: 0; padding: 0; background: #f8f9fa; }
+        .container { max-width: 600px; margin: 0 auto; background: #ffffff; }
+        .header { background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%); color: white; padding: 30px 25px; text-align: center; }
+        .header h1 { margin: 0; font-size: 24px; }
+        .content { padding: 30px 25px; }
+        .alert-box { background: #e8f5e9; border-left: 4px solid #4caf50; padding: 18px 20px; margin-bottom: 25px; }
+        .alert-title { font-size: 16px; font-weight: 600; color: #2e7d32; margin: 0 0 8px 0; }
+        .alert-text { font-size: 14px; color: #333; margin: 0; }
+        .message-section { background: #f5f5f5; padding: 20px; border-radius: 4px; margin-bottom: 25px; }
+        .message-section h2 { font-size: 16px; color: #333; margin: 0 0 15px 0; }
+        .message-section p { margin: 0 0 10px 0; font-size: 14px; color: #555; line-height: 1.6; }
+        .message-section p:last-child { margin-bottom: 0; }
+        .check-activity { background: #fff3cd; border-left: 4px solid #ffc107; padding: 18px 20px; margin: 25px 0; }
+        .check-activity h3 { margin: 0 0 10px 0; font-size: 14px; font-weight: 600; color: #856404; }
+        .check-activity p { margin: 0; font-size: 13px; color: #856404; }
+        .action-section { margin: 30px 0; }
+        .action-section h3 { font-size: 16px; color: #333; margin: 0 0 15px 0; }
+        .reset-link { background: #2a5298; color: white; padding: 12px 30px; text-decoration: none; display: inline-block; border-radius: 4px; font-weight: 600; }
+        .reset-link:hover { background: #1e3c72; }
+        .button-group { margin: 25px 0; }
+        .secondary-link { color: #2a5298; text-decoration: none; font-size: 14px; }
+        .secondary-link:hover { text-decoration: underline; }
+        .footer-text { font-size: 12px; color: #999; margin-top: 30px; padding-top: 20px; border-top: 1px solid #ddd; }
+        .footer-text p { margin: 5px 0; }
+        .footer { background: #f8f9fa; padding: 20px 25px; text-align: center; font-size: 12px; color: #999; border-top: 1px solid #ddd; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>MailNest</h1>
+        </div>
+
+        <div class="content">
+            <div class="alert-box">
+                <p class="alert-title">✓ Password Changed Successfully</p>
+                <p class="alert-text">Your MailNest password was changed on October 1, 2026 at 9:45 AM EST.</p>
+            </div>
+
+            <div class="message-section">
+                <h2>Was this you?</h2>
+                <p>If you made this change, no further action is needed. Your account is secure.</p>
+                <p style="font-weight: 600; color: #333;">If you did NOT change your password, we recommend taking action immediately.</p>
+            </div>
+
+            <div class="check-activity">
+                <h3>⚠ Unusual Activity Detected?</h3>
+                <p>If you don't recognize this password change, your account may have been compromised. Reset your password immediately and review your account activity.</p>
+            </div>
+
+            <div class="action-section">
+                <h3>What to do if this wasn't you:</h3>
+                <ol style="margin: 0 0 20px 0; padding-left: 20px; font-size: 14px; color: #555;">
+                    <li style="margin-bottom: 8px;">Click the button below to reset your password</li>
+                    <li style="margin-bottom: 8px;">Review your account activity and connected apps</li>
+                    <li style="margin-bottom: 8px;">Enable two-factor authentication for added security</li>
+                    <li>Contact our support team if you need assistance</li>
+                </ol>
+
+                <p style="text-align: center;">
+                    <a href="https://mailnest.com/account/reset-password" class="reset-link">Reset Password</a>
+                </p>
+            </div>
+
+            <p style="font-size: 13px; color: #666; margin-top: 25px;">
+                <a href="https://mailnest.com/account/activity" class="secondary-link">View Your Account Activity</a> &nbsp; | &nbsp;
+                <a href="https://mailnest.com/account/security" class="secondary-link">Security Settings</a> &nbsp; | &nbsp;
+                <a href="https://mailnest.com/help" class="secondary-link">Need Help?</a>
+            </p>
+
+            <div class="footer-text">
+                <p>If you did not authorize this change, please contact MailNest support immediately at support@mailnest.com or call 1-800-MAILNEST.</p>
+                <p style="margin-top: 15px;"><strong>Do not share this email with anyone.</strong> MailNest will never ask for your password via email.</p>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>MailNest Security | <a href="https://mailnest.com" style="color: #2a5298; text-decoration: none;">mailnest.com</a></p>
+        </div>
+    </div>
+</body>
+</html>

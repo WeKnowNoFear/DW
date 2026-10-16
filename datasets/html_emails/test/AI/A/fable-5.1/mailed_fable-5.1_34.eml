@@ -1,0 +1,153 @@
+From: The Curious Engineer <hello@curiousengineer.fm>
+To: customer@example.com
+Subject: New episode #112: The future of batteries with Dr. Lena Ortiz
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en">
+<head>
+<meta charset=3D"utf-8">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1.0">
+<title>Episode 112: The Curious Engineer</title>
+<style>
+  body { margin: 0; padding: 0; background-color: #14161c; font-family: "Sego=
+e UI", Roboto, Arial, sans-serif; color: #e9eaee; }
+  .container { max-width: 600px; margin: 0 auto; background-color: #1d2029; b=
+order-radius: 12px; overflow: hidden; }
+  .header { padding: 24px 32px; text-align: center; }
+  .logo { color: #f7b733; font-size: 20px; font-weight: 800; text-decoration:=
+ none; letter-spacing: 1px; }
+  .cover img { display: block; width: 100%; height: auto; border: 0; }
+  .content { padding: 32px; }
+  .ep { color: #f7b733; font-size: 13px; font-weight: 700; letter-spacing: 2p=
+x; text-transform: uppercase; margin: 0 0 8px; }
+  h1 { font-size: 28px; line-height: 1.25; margin: 0 0 12px; color: #ffffff; }
+  .meta { font-size: 14px; color: #9aa0b0; margin: 0 0 20px; }
+  p { font-size: 15px; line-height: 1.7; margin: 0 0 16px; color: #cfd2db; }
+  h2 { font-size: 17px; color: #ffffff; margin: 24px 0 10px; }
+  ul { padding-left: 20px; margin: 0 0 20px; }
+  li { font-size: 15px; line-height: 1.6; color: #cfd2db; margin-bottom: 6px;=
+ }
+  .guest { background-color: #262a36; border-radius: 10px; padding: 18px; }
+  .guest img { border-radius: 50%; display: block; }
+  .btn { display: block; text-align: center; padding: 14px 20px; border-radiu=
+s: 30px; font-weight: 700; font-size: 15px; text-decoration: none; margin-bot=
+tom: 12px; }
+  .spotify { background-color: #1db954; color: #ffffff !important; }
+  .apple { background-color: #9b4dff; color: #ffffff !important; }
+  .web { background-color: transparent; color: #f7b733 !important; border: 2p=
+x solid #f7b733; }
+  .footer { padding: 24px 32px; font-size: 12px; color: #7d8292; text-align: =
+center; line-height: 1.6; }
+  .footer a { color: #9aa0b0; }
+</style>
+</head>
+<body>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" border=3D"0" style=3D"background-color:#14161c; padding: 24px 0;">
+  <tr>
+    <td align=3D"center">
+      <table role=3D"presentation" class=3D"container" width=3D"100%" cellpad=
+ding=3D"0" cellspacing=3D"0" border=3D"0">
+        <tr><td class=3D"header"><a href=3D"https://29ba79131c.r.eu-west-1.d.=
+sendibm18.com/mk/cl/f/1H4b6y8c4IzI4Sfcwg0PReKwiXPk3zS-_ta7nF0k3MVYCqjYkpRuJr4=
+ieFhhd9UE9lKvu8ZfF3vYJJCDq6RT9GqWs-65Acrz2fEn2Ue5VSj_CreOj-7k6GGHwBppiJh9Fmm4=
+S1CwZ9cI" class=3D"logo">&#127911; THE CURIOUS ENGINEER</a></td></tr>
+        <tr>
+          <td class=3D"cover">
+            <a href=3D"https://29ba79131c.r.eu-west-1.d.sendibm18.com/mk/cl/f=
+/S351BLYQG7qqAgydQC_eT2-3huczG4wFFlru4hkb7hzNJNf78yCLSyYPCOZOYybSfOuZ00-WV0Id=
+ZabAdF7Nfd3CrIJIhDmDFy87IvIvPl4_U2QYQG0pkXQH3EWhTvGP5Rl4fWKUt_Wk"><img src=3D=
+"https://curiousengineer.fm/images/episodes/112-cover.jpg" width=3D"600" alt=
+=3D"Episode 112 cover art: The Battery Revolution with Dr. Lena Ortiz"></a>
+          </td>
+        </tr>
+        <tr>
+          <td class=3D"content">
+            <p class=3D"ep">Episode 112 &middot; Out now</p>
+            <h1>The Battery Revolution: What Comes After Lithium-Ion?</h1>
+            <p class=3D"meta">with Dr. Lena Ortiz &middot; 58 min</p>
+
+            <p>Batteries power our phones, our cars, and increasingly our ele=
+ctrical grid &mdash; but the chemistry inside them hasn't changed as fast as =
+the world around them. This week, materials scientist Dr. Lena Ortiz joins us=
+ to unpack where battery technology is heading and what it will take to get t=
+here.</p>
+
+            <h2>In this episode</h2>
+            <ul>
+              <li>Why solid-state batteries are so hard to manufacture at sca=
+le</li>
+              <li>Sodium-ion vs. lithium-ion: cheaper, safer, but good enough=
+?</li>
+              <li>How battery recycling could reshape the supply chain</li>
+              <li>What engineers get wrong about energy density</li>
+              <li>Lena's advice for students entering the energy storage fiel=
+d</li>
+            </ul>
+
+            <table role=3D"presentation" width=3D"100%" class=3D"guest" cellp=
+adding=3D"0" cellspacing=3D"0" border=3D"0">
+              <tr>
+                <td width=3D"90" valign=3D"top">
+                  <img src=3D"https://curiousengineer.fm/images/guests/lena-o=
+rtiz.jpg" width=3D"72" height=3D"72" alt=3D"Dr. Lena Ortiz">
+                </td>
+                <td valign=3D"top">
+                  <p style=3D"margin: 0 0 4px; color: #ffffff;"><strong>Dr. L=
+ena Ortiz</strong></p>
+                  <p style=3D"margin: 0; font-size: 14px;">Electrochemist and=
+ battery researcher focused on next-generation energy storage materials and s=
+ustainable cell design.</p>
+                </td>
+              </tr>
+            </table>
+
+            <h2>Listen now</h2>
+            <a href=3D"https://29ba79131c.r.eu-west-1.d.sendibm18.com/mk/cl/f=
+/XSSFrxZ3Gw2Qj73rmqY1EOaO9aQn8-00BMxCzrAET3u-B8mlktaZaLTMd3wAhikAKv1VQkr4yJjR=
+9mNZD8dbzQSv6gZQdk78t-EBAv81moFmFDWSJt5Ek1MTD8Z3oGnhlE-MxU_km0_m" class=3D"bt=
+n spotify">&#9654; Listen on Spotify</a>
+            <a href=3D"https://29ba79131c.r.eu-west-1.d.sendibm18.com/mk/cl/f=
+/Nqv5UMmgO5O0QMsd0W4nxIIIDMPHsd2c-GyzxMuilry1uBt65-_zpCObDS9HFFRdy4ZCaHd7LnYZ=
+EmAY8L0zFgFLIX7fq-Wb18eHgzALyb3dFOTWIjX5xgb3psvncBs3BibkFg0uW0vt" class=3D"bt=
+n apple">&#9654; Listen on Apple Podcasts</a>
+            <a href=3D"https://29ba79131c.r.eu-west-1.d.sendibm18.com/mk/cl/f=
+/ypnvwZ14TVSCy8AP9_EMYEmRroG6Oz1BAeFVH6tVGrppIRSWp-dLmbtfmkkGe6rIAiiae-dU-F_9=
+Fz5mJfYjKFxwdzuUMKepF_v-83FmmOiF0YUnEc38kADGDKYCjK4XovNeXsA5QLgI" class=3D"bt=
+n web">Show notes &amp; transcript at curiousengineer.fm</a>
+
+            <p style=3D"margin-top: 20px;">Enjoying the show? Leaving a ratin=
+g or review helps other curious engineers find us. Thanks for listening!</p>
+            <p>&mdash; The Curious Engineer team</p>
+          </td>
+        </tr>
+        <tr>
+          <td class=3D"footer">
+            You're receiving this because you subscribed to new episode alert=
+s at <a href=3D"https://29ba79131c.r.eu-west-1.d.sendibm18.com/mk/cl/f/--9Fvh=
+qMnJ0PI_pAZ1Gy0osik9BjaOukQ0x_AjqDJsvXG9X1PgFbiRc5-ydVR_5oHB3m4iPkqhKWNLLZq8H=
+iB-M1ZDM3MhT7Oua6wN1zniEIzClytbn3c8WsXRd2NdB0MaZ5uuT7xFiq">curiousengineer.fm=
+</a>.<br>
+            <a href=3D"https://29ba79131c.r.eu-west-1.d.sendibm18.com/mk/cl/f=
+/ne5xWNt-xPiZe1H7-kZPASJEG3NbP-il_k96e9YyxtA4yrASoKtDPMLFxKbYFrzm3tWw8a0UfuiC=
+2gfXfCk8Ir-HKpWENLv1xVcLjpPUZS92mcuEH2gaWSPGTXzyOtPx1jOxWmgO2rRf">Preferences=
+</a> &middot; <a href=3D"https://29ba79131c.r.eu-west-1.d.sendibm18.com/mk/cl=
+/f/2WfyXgv0OpWDOA9yqALxhcaG_1ZGOu3d7DffPvBCWyoGQI0kUxxSVPnY_O-_2k3IhJuobcb2qp=
+wAV2AYE4AlIhMJRx0WXJU7ht0pNbGfVHnt-CAKUgUWyUBL91wBYsttWh7pDO8W0LFP">Unsubscri=
+be</a>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+<img src=3D"https://29ba79131c.r.eu-west-1.d.sendibm18.com/mk/op/YTmDM7PNDIX5=
+68D6iUx_zChg2r94s6liFPZJ-iv3-C1Qh8AFpGd8Gba2Fu3sfwnvCcb2oucRBhXQYEDUzWUzfrHj3=
+O-rC3LazdX-Phm5QOONbL" width=3D"1" height=3D"1" border=3D"0" alt=3D"" style=
+=3D"height:1px !important;width:1px !important;border-width:0 !important;marg=
+in:0 !important;padding:0 !important"></body>
+</html>

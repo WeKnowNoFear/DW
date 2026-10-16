@@ -1,0 +1,203 @@
+From: Tidewell Analytics <billing@tidewell.app>
+To: customer@example.com
+Subject: Payment received - October receipt
+Date: Sat, 17 Oct 2026 09:05:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!doctype html>
+<html>
+<head>
+  <meta charset=3D"UTF-8">
+  <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1,=
+ shrink-to-fit=3Dno">
+  <meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge">
+  <meta name=3D"description" content=3D"Payment received - Tidewell Analytics=
+">
+  <title>Payment received - Tidewell Analytics</title>
+  <style>
+    html, body { margin: 0 auto !important; padding: 0 !important; width: 100=
+% !important; font-family: sans-serif; line-height: 1.4; -webkit-font-smoothi=
+ng: antialiased; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; }
+    * { -ms-text-size-adjust: 100%; }
+    table, td { mso-table-lspace: 0pt !important; mso-table-rspace: 0pt !impo=
+rtant; }
+    img { display: block; border: none; max-width: 100%; -ms-interpolation-mo=
+de: bicubic; }
+    a { text-decoration: none; }
+    @media only screen and (max-width: 480px) {
+      .card { width: 100% !important; }
+    }
+  </style>
+</head>
+<body leftmargin=3D"0" marginwidth=3D"0" topmargin=3D"0" marginheight=3D"0" o=
+ffset=3D"0" bgcolor=3D"#F3F5F9" style=3D"margin: 0; padding: 0 !important; ms=
+o-line-height-rule: exactly; background: #F3F5F9;">
+  <table role=3D"presentation" align=3D"center" valign=3D"top" border=3D"0" c=
+ellpadding=3D"0" cellspacing=3D"0" height=3D"100%" width=3D"100%" bgcolor=3D"=
+#F3F5F9" style=3D"border-spacing: 0; border-collapse: collapse; padding: 0; m=
+argin: 0; width: 100%; background: #F3F5F9;">
+    <tr>
+      <td height=3D"30" style=3D"height: 30px;">&nbsp;</td>
+    </tr>
+    <tr>
+      <td align=3D"center" valign=3D"top">
+        <table role=3D"presentation" align=3D"center" border=3D"0" cellpaddin=
+g=3D"0" cellspacing=3D"0" width=3D"600" bgcolor=3D"#ffffff" class=3D"card" st=
+yle=3D"max-width: 600px; width: 100%; background: #ffffff; border-radius: 6px=
+;">
+          <tr>
+            <td height=3D"5" style=3D"height: 5px; background-color: #0F6E8C;=
+ background-image: linear-gradient(-45deg, #0F6E8C, #13A3C9);">&nbsp;</td>
+          </tr>
+          <tr>
+            <td height=3D"36" style=3D"height: 36px;">&nbsp;</td>
+          </tr>
+          <tr>
+            <td align=3D"center">
+              <table role=3D"presentation" width=3D"440" cellpadding=3D"0" ce=
+llspacing=3D"0" border=3D"0" style=3D"max-width: 440px; width: 100%;">
+                <tr>
+                  <td align=3D"center" style=3D"font-family: Arial, Helvetica=
+, sans-serif; font-size: 20px; font-weight: bold; color: #0F6E8C;">TIDEWELL A=
+NALYTICS</td>
+                </tr>
+                <tr>
+                  <td height=3D"24" style=3D"height: 24px;">&nbsp;</td>
+                </tr>
+                <tr>
+                  <td align=3D"center" style=3D"font-family: Arial, Helvetica=
+, sans-serif; font-size: 24px; font-weight: bold; color: #010E28;">Thanks, yo=
+ur payment went through</td>
+                </tr>
+                <tr>
+                  <td height=3D"10" style=3D"height: 10px;">&nbsp;</td>
+                </tr>
+                <tr>
+                  <td align=3D"center" style=3D"font-family: Arial, Helvetica=
+, sans-serif; font-size: 15px; line-height: 20px; color: #5B6987;">Receipt fo=
+r your Team plan, billing period 1 Oct - 31 Oct 2026.</td>
+                </tr>
+                <tr>
+                  <td height=3D"30" style=3D"height: 30px;">&nbsp;</td>
+                </tr>
+                <tr>
+                  <td>
+                    <table role=3D"presentation" width=3D"100%" cellpadding=
+=3D"0" cellspacing=3D"0" border=3D"0" style=3D"font-family: Arial, Helvetica,=
+ sans-serif; font-size: 14px; color: #010E28; border-top: 1px solid #E4E8F0;">
+                      <tr>
+                        <td style=3D"padding: 12px 0; border-bottom: 1px soli=
+d #E4E8F0; color: #5B6987;">Team plan (up to 10 seats)</td>
+                        <td align=3D"right" style=3D"padding: 12px 0; border-=
+bottom: 1px solid #E4E8F0;">$48.00</td>
+                      </tr>
+                      <tr>
+                        <td style=3D"padding: 12px 0; border-bottom: 1px soli=
+d #E4E8F0; color: #5B6987;">Extra data retention (90 days)</td>
+                        <td align=3D"right" style=3D"padding: 12px 0; border-=
+bottom: 1px solid #E4E8F0;">$6.00</td>
+                      </tr>
+                      <tr>
+                        <td style=3D"padding: 12px 0; border-bottom: 1px soli=
+d #E4E8F0; color: #5B6987;">Tax (VAT 0%)</td>
+                        <td align=3D"right" style=3D"padding: 12px 0; border-=
+bottom: 1px solid #E4E8F0;">$0.00</td>
+                      </tr>
+                      <tr>
+                        <td style=3D"padding: 14px 0; font-weight: bold;">Tot=
+al paid</td>
+                        <td align=3D"right" style=3D"padding: 14px 0; font-we=
+ight: bold; color: #0F6E8C;">$54.00</td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+                <tr>
+                  <td height=3D"12" style=3D"height: 12px;">&nbsp;</td>
+                </tr>
+                <tr>
+                  <td style=3D"font-family: Arial, Helvetica, sans-serif; fon=
+t-size: 13px; line-height: 19px; color: #5B6987;">Paid with Visa ending in 42=
+42 on 17 October 2026. Invoice number TW-2026-10-04417.</td>
+                </tr>
+                <tr>
+                  <td height=3D"30" style=3D"height: 30px;">&nbsp;</td>
+                </tr>
+                <tr>
+                  <td align=3D"center">
+                    <table role=3D"presentation" cellpadding=3D"0" cellspacin=
+g=3D"0" border=3D"0" width=3D"260">
+                      <tr>
+                        <td align=3D"center" bgcolor=3D"#0F6E8C" style=3D"bac=
+kground-color: #0F6E8C; border-radius: 4px; height: 46px; font-family: Arial,=
+ Helvetica, sans-serif; font-size: 15px; font-weight: bold;">
+                          <a href=3D"https://b6c6a3216b.r.eu-west-1.d.sendibm=
+17.com/mk/cl/f/z5UZESXSElEST2Mvr86wzZiEkIFNqaGvNC63HGdfbWfysxWAoNPW2tPxwTnWMW=
+QCalyMGdN55TlUvO0XxOtTCfwl09yaM5058FhkAKJhDhmgzLgxwQQhZi8rqBTDgCC09FvmX1kqXno=
+x" target=3D"_blank" style=3D"display: block; color: #ffffff; text-decoration=
+: none; line-height: 46px;">Download invoice (PDF)</a>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+                <tr>
+                  <td height=3D"36" style=3D"height: 36px;">&nbsp;</td>
+                </tr>
+                <tr>
+                  <td style=3D"font-family: Arial, Helvetica, sans-serif; fon=
+t-size: 14px; line-height: 20px; color: #5B6987;">Questions about this charge=
+? Reply to this email or write to billing@tidewell.app and we will get back t=
+o you within one business day.</td>
+                </tr>
+                <tr>
+                  <td height=3D"30" style=3D"height: 30px;">&nbsp;</td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+        <table role=3D"presentation" align=3D"center" border=3D"0" cellpaddin=
+g=3D"0" cellspacing=3D"0" width=3D"600" style=3D"max-width: 600px; width: 100=
+%;">
+          <tr>
+            <td height=3D"30" style=3D"height: 30px;">&nbsp;</td>
+          </tr>
+          <tr>
+            <td align=3D"center" style=3D"font-family: Arial, Helvetica, sans=
+-serif; font-size: 12px; line-height: 16px; color: #99A1B3; text-align: cente=
+r;">
+              Tidewell Analytics Ltd., 22 Quay Lane, Bristol BS1 4XE, United =
+Kingdom<br>
+              <a href=3D"https://b6c6a3216b.r.eu-west-1.d.sendibm17.com/mk/cl=
+/f/NytBuQP6LLNQ1EVCVGjhzv37621ppEamGKMLogN1c2C6YYiHGgXOD6CaiBmhQ6n3MClPX38MK5=
+QYsl-QKc3O-attLQSt6_pEbS82neoUVpAyLmvziTgAF8-9G8M38E1cbgyqeWYDj87o" style=3D"=
+font-weight: bold; color: #99A1B3;">Privacy Policy</a> /
+              <a href=3D"https://b6c6a3216b.r.eu-west-1.d.sendibm17.com/mk/cl=
+/f/qtgMKqJpW1f-vTRyKQ-SYCLxs59zHGDzByZsIgacmdA80kN7yAxqhZzCVCJnaEHTSShnHRAh-B=
+gdwrag44F93PVVeKNYxwbyZQ8SFfwnxcqgujDwZJaknY1rt4EhlTPTe72mFgPUcgo5" style=3D"=
+font-weight: bold; color: #99A1B3;">Terms</a>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" border=3D"0"><tr><td align=3D"center" style=3D"padding:20px;font-family:Ar=
+ial,sans-serif;font-size:11px;line-height:150%;color:#8a8a8a">You received th=
+is email because you subscribed to tidewell.<br><a href=3D"https://b6c6a3216b=
+.r.eu-west-1.d.sendibm17.com/mk/cl/f/2vef7u6abUsRK0ze2N3WxKyJoEHsQTLTVwtl3-rq=
+FMdw6U6y2E6OPCrIWXZ_WjB0k6D00RGhzP36MrjrzcLzlkDelsjTUfeo8urP20Ij9HtJeWJfYPbXI=
+EMU9TvEtM8ilI3q58sag6Mz" style=3D"color:#8a8a8a">Unsubscribe</a> | <a href=3D=
+"https://b6c6a3216b.r.eu-west-1.d.sendibm17.com/mk/cl/f/OVykbY3YlwnWJpCxdYAO6=
+tjsQl2bDdUvmRrV8LoxtkOzI3kl56Qq5yQ0wAwXoebx8ezpNMuSoholfbaUA4gWp9qwBrqF-L1jwv=
+d7g5Aj-i9P7YxB4W_UWZC6YE5zyQG7sJdiiUmbR1Wo" style=3D"color:#8a8a8a">Manage pr=
+eferences</a></td></tr></table><img src=3D"https://b6c6a3216b.r.eu-west-1.d.s=
+endibm17.com/mk/op/QVVyOjEPuh6Y1-0Gr_QLXYqzMIYxr68Xk9aS9dphjAMzMs11NBmtoPotlZ=
+Hsgbga5W4uaV5ocmaEVFhHH90_y9pZL-b_KssFUevpyChxBuiM27" width=3D"1" height=3D"1=
+" border=3D"0" alt=3D"" style=3D"height:1px !important;width:1px !important;b=
+order-width:0 !important;margin:0 !important;padding:0 !important"></body>
+</html>

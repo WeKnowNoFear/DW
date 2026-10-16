@@ -1,0 +1,62 @@
+From: PhotoForge <billing@photoforge.io>
+To: noah.bennett@example.com
+Subject: Your PhotoForge Pro subscription renews in 7 days
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your PhotoForge Pro subscription renews soon</title>
+<style>
+  body { margin:0; padding:0; background:#f0f1f5; font-family: -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color:#1c1e26; }
+  @media only screen and (max-width:480px) { .pad { padding:24px 20px !important; } }
+</style>
+</head>
+<body>
+<div style="display:none;max-height:0;overflow:hidden;">Your annual plan renews on October 8 for $119.99. No action needed to keep your access.</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#f0f1f5;">
+<tr><td align="center" style="padding:24px 12px;">
+<table role="presentation" width="560" cellpadding="0" cellspacing="0" border="0" style="max-width:560px;width:100%;background:#ffffff;border-radius:10px;">
+  <tr><td style="padding:26px 36px 0 36px;">
+    <a href="https://photoforge.io" style="font-size:22px;font-weight:700;color:#e8541e;text-decoration:none;">PhotoForge <span style="color:#1c1e26;">Pro</span></a>
+  </td></tr>
+  <tr><td class="pad" style="padding:24px 36px 8px 36px;">
+    <h1 style="margin:0 0 14px 0;font-size:24px;line-height:1.3;">Your subscription renews in 7 days</h1>
+    <p style="margin:0;font-size:16px;line-height:1.65;color:#464a58;">Hi Noah, this is a friendly reminder that your annual PhotoForge Pro subscription will renew automatically. You don't need to do anything to keep your access.</p>
+  </td></tr>
+  <tr><td class="pad" style="padding:16px 36px;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#f7f8fa;border:1px solid #e4e6ec;border-radius:8px;font-size:15px;">
+      <tr><td style="padding:14px 18px;color:#6a6f80;border-bottom:1px solid #e4e6ec;">Plan</td><td align="right" style="padding:14px 18px;border-bottom:1px solid #e4e6ec;font-weight:600;">PhotoForge Pro (Annual)</td></tr>
+      <tr><td style="padding:14px 18px;color:#6a6f80;border-bottom:1px solid #e4e6ec;">Renewal date</td><td align="right" style="padding:14px 18px;border-bottom:1px solid #e4e6ec;font-weight:600;">October 8, 2026</td></tr>
+      <tr><td style="padding:14px 18px;color:#6a6f80;border-bottom:1px solid #e4e6ec;">Amount</td><td align="right" style="padding:14px 18px;border-bottom:1px solid #e4e6ec;font-weight:600;">$119.99</td></tr>
+      <tr><td style="padding:14px 18px;color:#6a6f80;">Payment method</td><td align="right" style="padding:14px 18px;font-weight:600;">Visa ending in 4821</td></tr>
+    </table>
+  </td></tr>
+  <tr><td align="center" style="padding:12px 36px 8px 36px;">
+    <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>
+      <td align="center" bgcolor="#e8541e" style="border-radius:6px;">
+        <a href="https://photoforge.io/account/subscription" style="display:inline-block;padding:14px 30px;font-size:15px;font-weight:600;color:#ffffff;text-decoration:none;">Manage subscription</a>
+      </td>
+    </tr></table>
+  </td></tr>
+  <tr><td align="center" class="pad" style="padding:8px 36px 8px 36px;font-size:14px;">
+    <a href="https://photoforge.io/account/billing" style="color:#e8541e;">Update billing details</a>
+  </td></tr>
+  <tr><td class="pad" style="padding:16px 36px 28px 36px;font-size:14px;line-height:1.65;color:#6a6f80;">
+    Want to make changes? You can switch plans, update your card or cancel any time before October 8 from your account. Need a hand? Our team is at <a href="https://photoforge.io/support" style="color:#e8541e;">photoforge.io/support</a>.
+  </td></tr>
+  <tr><td align="center" style="background:#f7f8fa;padding:22px 36px;border-radius:0 0 10px 10px;font-size:12px;line-height:1.7;color:#8d92a3;">
+    PhotoForge Labs, 900 Mission Street, San Francisco, CA 94103<br>
+    You're receiving this billing notice because you have an active PhotoForge Pro subscription.<br>
+    <a href="https://photoforge.io/account/notifications" style="color:#8d92a3;">Notification settings</a>
+  </td></tr>
+</table>
+</td></tr>
+</table>
+</body>
+</html>

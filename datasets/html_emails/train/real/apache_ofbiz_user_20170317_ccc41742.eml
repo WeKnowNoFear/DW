@@ -1,0 +1,109 @@
+Return-Path: <user-return-51056-archive-asf-public=cust-asf.ponee.io@ofbiz.apache.org>
+X-Original-To: archive-asf-public-internal@cust-asf2.ponee.io
+Delivered-To: archive-asf-public-internal@cust-asf2.ponee.io
+Received: from cust-asf.ponee.io (cust-asf.ponee.io [163.172.22.183])
+	by cust-asf2.ponee.io (Postfix) with ESMTP id D9D84200C49
+	for <archive-asf-public-internal@cust-asf2.ponee.io>; Fri, 17 Mar 2017 20:19:05 +0100 (CET)
+Received: by cust-asf.ponee.io (Postfix)
+	id D8690160B80; Fri, 17 Mar 2017 19:19:05 +0000 (UTC)
+Delivered-To: archive-asf-public@cust-asf.ponee.io
+Received: from mail.apache.org (hermes.apache.org [140.211.11.3])
+	by cust-asf.ponee.io (Postfix) with SMTP id 2E7C0160B70
+	for <archive-asf-public@cust-asf.ponee.io>; Fri, 17 Mar 2017 20:19:05 +0100 (CET)
+Received: (qmail 1814 invoked by uid 500); 17 Mar 2017 19:19:04 -0000
+Mailing-List: contact user-help@ofbiz.apache.org; run by ezmlm
+Precedence: bulk
+List-Help: <mailto:user-help@ofbiz.apache.org>
+List-Unsubscribe: <mailto:user-unsubscribe@ofbiz.apache.org>
+List-Post: <mailto:user@ofbiz.apache.org>
+List-Id: <user.ofbiz.apache.org>
+Reply-To: user@ofbiz.apache.org
+Delivered-To: mailing list user@ofbiz.apache.org
+Received: (qmail 1783 invoked by uid 99); 17 Mar 2017 19:19:03 -0000
+Received: from pnap-us-west-generic-nat.apache.org (HELO spamd1-us-west.apache.org) (209.188.14.142)
+    by apache.org (qpsmtpd/0.29) with ESMTP; Fri, 17 Mar 2017 19:19:03 +0000
+Received: from localhost (localhost [127.0.0.1])
+	by spamd1-us-west.apache.org (ASF Mail Server at spamd1-us-west.apache.org) with ESMTP id 4913DC1315
+	for <user@ofbiz.apache.org>; Fri, 17 Mar 2017 19:19:03 +0000 (UTC)
+X-Virus-Scanned: Debian amavisd-new at spamd1-us-west.apache.org
+X-Spam-Flag: NO
+X-Spam-Score: 1.867
+X-Spam-Level: *
+X-Spam-Status: No, score=1.867 tagged_above=-999 required=6.31
+	tests=[DC_IMAGE_SPAM_HTML=0.141, DC_IMAGE_SPAM_TEXT=0.123,
+	DC_PNG_UNO_LARGO=0.001, DKIM_SIGNED=0.1, DKIM_VALID=-0.1,
+	DKIM_VALID_AU=-0.1, HTML_MESSAGE=2, RCVD_IN_DNSWL_LOW=-0.7,
+	RCVD_IN_MSPIKE_H2=-0.096, RCVD_IN_SORBS_SPAM=0.5,
+	RP_MATCHES_RCVD=-0.001, SPF_PASS=-0.001] autolearn=disabled
+Authentication-Results: spamd1-us-west.apache.org (amavisd-new);
+	dkim=pass (2048-bit key) header.d=comcast.net
+Received: from mx1-lw-us.apache.org ([10.40.0.8])
+	by localhost (spamd1-us-west.apache.org [10.40.0.7]) (amavisd-new, port 10024)
+	with ESMTP id 1bhQxnRAlgVT for <user@ofbiz.apache.org>;
+	Fri, 17 Mar 2017 19:18:59 +0000 (UTC)
+Received: from resqmta-ch2-12v.sys.comcast.net (resqmta-ch2-12v.sys.comcast.net [69.252.207.44])
+	by mx1-lw-us.apache.org (ASF Mail Server at mx1-lw-us.apache.org) with ESMTPS id 23D965F46F
+	for <user@ofbiz.apache.org>; Fri, 17 Mar 2017 19:18:59 +0000 (UTC)
+Received: from resomta-ch2-19v.sys.comcast.net ([69.252.207.115])
+	by resqmta-ch2-12v.sys.comcast.net with SMTP
+	id oxKQcd6PFUZfBoxLNcSwNH; Fri, 17 Mar 2017 19:15:21 +0000
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=comcast.net;
+	s=q20161114; t=1489778121;
+	bh=599jpEtj0twtuU2ldUz6rfv6DypXwqGiq+yk1cPsnOs=;
+	h=Received:Received:Date:From:To:Message-ID:Subject:MIME-Version:
+	 Content-Type;
+	b=ckD56aESYoOGfCuCS/CPeeVwE+g2mZvjxjnXHpQ4vRW6vezTBwB7WJ9UR/tvjvsHO
+	 +ESxPi0TF7JdGrpviJ6sxhmLAwK6Xz3Lm5CioG86ZmRNC7/zEabHmv73TFPywgGvX0
+	 L9Kh8WuG3vAdvF3ABB6oMJRM/e3edbcn88WszUwLhG67jv1K8lot+gVtfLNe0/dYFf
+	 0VPjQeQL5P7Z6U+FRREwqV4ZoedOz2Kwj0Ecm2ORd/CXDLLpitp8yXHWjNU3LMkMJQ
+	 r+GE7Wfp/eT4YByW2MDIKpx8EAaBceiG1UOQAT0NZ39nk7K9mJmpSGkjq/kEFIR9t/
+	 /1nBx5WZtBgyg==
+Received: from resmail-po-525v.sys.comcast.net ([162.150.178.25])
+	by resomta-ch2-19v.sys.comcast.net with SMTP
+	id oxLMc45cTa1xFoxLMcQbI8; Fri, 17 Mar 2017 19:15:20 +0000
+Date: Fri, 17 Mar 2017 19:15:20 +0000 (UTC)
+From: stimits@comcast.net
+To: user@ofbiz.apache.org
+Message-ID: <309158441.4228244.1489778120291.JavaMail.zimbra@comcast.net>
+Subject: Mouse Hover-Over Menus
+MIME-Version: 1.0
+Content-Type: multipart/mixed;
+	boundary="----=_Part_4228241_903037099.1489778120285"
+X-Originating-IP: [2601:283:8001:8584::4fc4]
+X-Mailer: Zimbra 8.0.7_GA_6031 (zclient/8.0.0_BETA1_1111)
+Thread-Topic: Mouse Hover-Over Menus
+Thread-Index: gWpw2ouB0NGXWDDOX74VJo5PtlP9Lw==
+X-CMAE-Envelope: MS4wfK6SKl6GJuo358muiMC/QYzRM/bCHtz78ShaW/2iBWKGkcIFWxI6a2Ie/enbxiAG1hf6mN4ChYW3hbhOQ4JqD3akpWY7MO8FQw6zNoCIgrAcQ+bnCclZ
+ ZkfOzp+DbtIpk3dz6Hj5NBR97KN8o1+WOK+lcwmRC71G4ohWgnFxo8ufzWz/kkysMBXjZfqOK9IkoCisLLkj8MEz3qAyFfuiLPQ=
+archived-at: Fri, 17 Mar 2017 19:19:06 -0000
+
+------=_Part_4228241_903037099.1489778120285
+Content-Type: multipart/alternative;
+	boundary="----=_Part_4228242_1077589544.1489778120285"
+
+------=_Part_4228242_1077589544.1489778120285
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 7bit
+
+Hi,
+ 
+Attached is an ofbiz screenshot taken from firefox.
+ 
+I'm wondering why some menus are visible but not accessible. In the upper left corner there is a hierarchical list of where the user is currently at. In the attached screenshot this is "Applications > Order Manager", and the mouse is hovering over "Order Manager", which shows subsets of what looks like links (e.g., "Requests", "Quotes"...). Moving the mouse to click on anything causes those links to go away...it's like chasing a rainbow. Is this a bug, and those links were intended to be reachable, or is the mouse hover over of those links merely information?
+ 
+Thanks!
+------=_Part_4228242_1077589544.1489778120285
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 7bit
+
+<div>Hi,</div>
+<div>&nbsp;</div>
+<div>Attached is an ofbiz screenshot taken from firefox.</div>
+<div>&nbsp;</div>
+<div>I'm wondering why some menus are visible but not accessible. In the upper left corner there is a hierarchical list of where the user is currently at. In the attached screenshot this is "Applications &gt; Order Manager", and the mouse is hovering over "Order Manager", which shows subsets of what looks like links (e.g., "Requests", "Quotes"...). Moving the mouse to click on anything causes those links to go away...it's like chasing a rainbow. Is this a bug, and those links were intended to be reachable, or is the mouse hover over of those links merely information?</div>
+<div>&nbsp;</div>
+<div>Thanks!</div>
+------=_Part_4228242_1077589544.1489778120285--
+
+------=_Part_4228241_903037099.1489778120285--
+

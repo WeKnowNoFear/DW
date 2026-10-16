@@ -1,0 +1,172 @@
+Return-Path: <user-return-60771-archive-asf-public=cust-asf.ponee.io@cassandra.apache.org>
+X-Original-To: archive-asf-public@cust-asf.ponee.io
+Delivered-To: archive-asf-public@cust-asf.ponee.io
+Received: from mail.apache.org (hermes.apache.org [140.211.11.3])
+	by mx-eu-01.ponee.io (Postfix) with SMTP id 6888318064D
+	for <archive-asf-public@cust-asf.ponee.io>; Sat, 14 Apr 2018 18:30:25 +0200 (CEST)
+Received: (qmail 59395 invoked by uid 500); 14 Apr 2018 16:30:23 -0000
+Mailing-List: contact user-help@cassandra.apache.org; run by ezmlm
+Precedence: bulk
+List-Help: <mailto:user-help@cassandra.apache.org>
+List-Unsubscribe: <mailto:user-unsubscribe@cassandra.apache.org>
+List-Post: <mailto:user@cassandra.apache.org>
+List-Id: <user.cassandra.apache.org>
+Reply-To: user@cassandra.apache.org
+Delivered-To: mailing list user@cassandra.apache.org
+Received: (qmail 59385 invoked by uid 99); 14 Apr 2018 16:30:23 -0000
+Received: from pnap-us-west-generic-nat.apache.org (HELO spamd3-us-west.apache.org) (209.188.14.142)
+    by apache.org (qpsmtpd/0.29) with ESMTP; Sat, 14 Apr 2018 16:30:23 +0000
+Received: from localhost (localhost [127.0.0.1])
+	by spamd3-us-west.apache.org (ASF Mail Server at spamd3-us-west.apache.org) with ESMTP id D846E18035D
+	for <user@cassandra.apache.org>; Sat, 14 Apr 2018 16:30:22 +0000 (UTC)
+X-Virus-Scanned: Debian amavisd-new at spamd3-us-west.apache.org
+X-Spam-Flag: NO
+X-Spam-Score: 2.247
+X-Spam-Level: **
+X-Spam-Status: No, score=2.247 tagged_above=-999 required=6.31
+	tests=[DKIM_SIGNED=0.1, DKIM_VALID=-0.1,
+	HEADER_FROM_DIFFERENT_DOMAINS=0.249, HTML_MESSAGE=2,
+	RCVD_IN_DNSWL_NONE=-0.0001, RCVD_IN_MSPIKE_H2=-0.001, SPF_PASS=-0.001]
+	autolearn=disabled
+Authentication-Results: spamd3-us-west.apache.org (amavisd-new);
+	dkim=pass (2048-bit key) header.d=jonhaddad-com.20150623.gappssmtp.com
+Received: from mx1-lw-eu.apache.org ([10.40.0.8])
+	by localhost (spamd3-us-west.apache.org [10.40.0.10]) (amavisd-new, port 10024)
+	with ESMTP id Fk17af-bxFWB for <user@cassandra.apache.org>;
+	Sat, 14 Apr 2018 16:30:21 +0000 (UTC)
+Received: from mail-io0-f174.google.com (mail-io0-f174.google.com [209.85.223.174])
+	by mx1-lw-eu.apache.org (ASF Mail Server at mx1-lw-eu.apache.org) with ESMTPS id 97AB95F5FA
+	for <user@cassandra.apache.org>; Sat, 14 Apr 2018 16:30:20 +0000 (UTC)
+Received: by mail-io0-f174.google.com with SMTP id d7so13486609ioc.11
+        for <user@cassandra.apache.org>; Sat, 14 Apr 2018 09:30:20 -0700 (PDT)
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=jonhaddad-com.20150623.gappssmtp.com; s=20150623;
+        h=mime-version:references:in-reply-to:from:date:message-id:subject:to;
+        bh=66UhZGpAu3t93yN5YkO29OXhsRRwljotDxkCbndEmd0=;
+        b=cToGeSbU3Y0c230hzb5fZJQvhh4fPCUcVONrcZD/b2RtQU1INA6tXwRE92XfLfDQuT
+         vCI//okdZQb1CwoP01xqcU3DnyHqKFA/6gHx7RV+PSioFZnLhac6KDT6ixEh91vgaWTB
+         Vyf4AmiIbx7ZoPjTIAJk64ZaMWEvNWPo93fO3OZ7sYXBvOszp1B+xp6rfrsGTjs5mAgD
+         lufdNSeu1qR7gqo4gUtgRH//SqJD1KMemOs/iW9Ymua95O0NNOOvmCkmA/Qz2ydtZcv7
+         SvdD3/4kW4UyMYePohOYEmP91g6S3nfv+Z0S3DoUBMruO3FiV3yFfrK5f9uWzF2+nDKw
+         dIow==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20161025;
+        h=x-gm-message-state:mime-version:references:in-reply-to:from:date
+         :message-id:subject:to;
+        bh=66UhZGpAu3t93yN5YkO29OXhsRRwljotDxkCbndEmd0=;
+        b=dYvtc/l9UXzPx71kH/yg+4K0UyBSUeWPqCCipfYoltYWZovo0h9newicPCUIUcTNe2
+         PGaXRsIjOZ6YICUTD17gccJkBX842D2BzXVyn4R8wFysnKBfyRRaDVs7Pe7WtQoimAHc
+         tctX63vLUXXvOYwW05kCNSpFVT0rQOE+eHZ0N2VxiePOLPrO3MafNwhkopSIuCm4P+j4
+         ALknyNjCKRCOZeX8pk/FwKAkxxtSYRb8pfILcotWXY80NlgMquiY7L2avtkq1Q4oaZdL
+         VS/pb7BwjioTt3zbKce1pdttgGtuItvWYrNKIXU7dd68oKMh2/ShJXVgS1mDdw8FEflY
+         RAaA==
+X-Gm-Message-State: ALQs6tAKz3mzAnrOzpx1LVyBC892qeWJbmHpO90c0gTpAaTV+YYBqAxT
+	s/Hfxm2uWrwcbWy+0SsW46kVUHFyjtChfc793tQ=
+X-Google-Smtp-Source: AIpwx4/Z8c//TZUwRCnLP9qtlNpjTx66997wwwPXYUaSbCyZwh6pyYj4pv44shV4apO88UF+Y/3jhxbB8UnNm3deTmc=
+X-Received: by 10.107.12.230 with SMTP id 99mr17233771iom.117.1523723412711;
+ Sat, 14 Apr 2018 09:30:12 -0700 (PDT)
+MIME-Version: 1.0
+References: <CAHEGkNMLJzEMMhAKb_jo57q9aXvY__N2cyRUdDUVL==a_G3u+w@mail.gmail.com>
+ <CAA=6J0_ZG7tJ2kMr4cQ1XpyaG_O4zDHKEOxrBMh7-rOAG_8EdA@mail.gmail.com>
+In-Reply-To: <CAA=6J0_ZG7tJ2kMr4cQ1XpyaG_O4zDHKEOxrBMh7-rOAG_8EdA@mail.gmail.com>
+From: Jonathan Haddad <jon@jonhaddad.com>
+Date: Sat, 14 Apr 2018 16:30:01 +0000
+Message-ID: <CACUnPaAv2BK8CmS-WTQj2eYDnKGs84=sUNmcqGTZPR9oNHCOYQ@mail.gmail.com>
+Subject: Re: Cassandra datastax cerrification
+To: user@cassandra.apache.org
+Content-Type: multipart/alternative; boundary="001a113f8efcc02f4a0569d1808b"
+
+--001a113f8efcc02f4a0569d1808b
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+The original question was about prepping. I think that might be a question
+best suited for datastax, since you=E2=80=99re paying them for the cert.
+On Sat, Apr 14, 2018 at 9:02 AM Ben Bromhead <ben@instaclustr.com> wrote:
+
+> Certification is only as good as the organizations that recognize it.
+> Identify what you want to get out of certification, whether that
+> certificate will get what you want and make a decision based on that. The
+> delivered content can be the best in the world, but if no one recognizes =
+it
+> then the certification element becomes meaningless.
+>
+> I would be asking any certification provider which companies actually
+> accept it or recognize it as a demonstration of skill. Especially if you
+> are going to pay money for it.
+>
+> On the other hand if you are just looking to build knowledge / get some
+> classroom experience then you can look at the various options with a more
+> subjective approach.
+>
+> This is just my 2c based on a past life in the IT Security world where
+> "certifications" are a massive business and acceptance of certifications
+> can vary place to place and not a commentary on any of the certification
+> providers you directly mentioned :)
+>
+>
+> On Sat, Apr 14, 2018 at 11:09 AM Abdul Patel <abd786.ap@gmail.com> wrote:
+>
+>> Hi All,
+>>
+>> I am preparing for cassandra certification(dba) orielly has stopped the
+>> cassandra cerrification so the best bet is datastax now ..as per my
+>> knwledge ds201 and 220 should be enough for cerrification and also i am
+>> reading definitive guide on cassandra ..any other material required ? An=
+y
+>> practise test websites? As certification is costly and wanna clear in on=
+e
+>> go ...
+>>
+> --
+> Ben Bromhead
+> CTO | Instaclustr <https://www.instaclustr.com/>
+> +1 650 284 9692
+> Reliability at Scale
+> Cassandra, Spark, Elasticsearch on AWS, Azure, GCP and Softlayer
+>
+
+--001a113f8efcc02f4a0569d1808b
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+The original question was about prepping. I think that might be a question =
+best suited for datastax, since you=E2=80=99re paying them for the cert. <b=
+r><div class=3D"gmail_quote"><div dir=3D"ltr">On Sat, Apr 14, 2018 at 9:02 =
+AM Ben Bromhead &lt;<a href=3D"mailto:ben@instaclustr.com">ben@instaclustr.=
+com</a>&gt; wrote:<br></div><blockquote class=3D"gmail_quote" style=3D"marg=
+in:0 0 0 .8ex;border-left:1px #ccc solid;padding-left:1ex"><div dir=3D"ltr"=
+><div><div><div>Certification is only as good as the organizations that rec=
+ognize it. Identify what you want to get out of certification, whether that=
+ certificate will get what you want and make a decision based on that. The =
+delivered content can be the best in the world, but if no one recognizes it=
+ then the certification element becomes meaningless.<br><br></div>I would b=
+e asking any certification provider which companies actually accept it or r=
+ecognize it as a demonstration of skill. Especially if you are going to pay=
+ money for it. <br><br></div>On the other hand if you are just looking to b=
+uild knowledge / get some classroom experience then you can look at the var=
+ious options with a more subjective approach.<br><br></div>This is just my =
+2c based on a past life in the IT Security world where &quot;certifications=
+&quot; are a massive business and acceptance of certifications can vary pla=
+ce to place and not a commentary on any of the certification providers you =
+directly mentioned :)</div><div dir=3D"ltr"><br><div><div><div><div><br><di=
+v class=3D"gmail_quote"><div dir=3D"ltr">On Sat, Apr 14, 2018 at 11:09 AM A=
+bdul Patel &lt;<a href=3D"mailto:abd786.ap@gmail.com" target=3D"_blank">abd=
+786.ap@gmail.com</a>&gt; wrote:<br></div><blockquote class=3D"gmail_quote" =
+style=3D"margin:0 0 0 .8ex;border-left:1px #ccc solid;padding-left:1ex">Hi =
+All,<div><br></div><div>I am preparing for cassandra certification(dba) ori=
+elly has stopped the cassandra cerrification so the best bet is datastax no=
+w ..as per my knwledge ds201 and 220 should be enough for cerrification and=
+ also i am reading definitive guide on cassandra ..any other material requi=
+red ? Any practise test websites? As certification is costly and wanna clea=
+r in one go ...</div>
+</blockquote></div></div></div></div></div></div>-- <br><div dir=3D"ltr" cl=
+ass=3D"m_-1277028528636543257gmail_signature" data-smartmail=3D"gmail_signa=
+ture"><div dir=3D"ltr"><div>Ben Bromhead</div>CTO |=C2=A0<a href=3D"https:/=
+/www.instaclustr.com/" target=3D"_blank">Instaclustr</a><div>+1 650 284 969=
+2</div><div>Reliability at Scale</div><div>Cassandra, Spark, Elasticsearch =
+on AWS, Azure, GCP and Softlayer</div></div></div>
+</blockquote></div>
+
+--001a113f8efcc02f4a0569d1808b--
+

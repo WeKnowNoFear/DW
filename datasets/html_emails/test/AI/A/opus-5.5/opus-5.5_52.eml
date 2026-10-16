@@ -1,0 +1,176 @@
+From: ИТ-Сибирь 2026 <info@it-siberia.ru>
+To: customer@example.com
+Subject: Регистрация подтверждена: ИТ-Сибирь 2026, 20–21 ноября, Новосибирск
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Регистрация на ИТ-Сибирь 2026 подтверждена</title>
+<style>
+  body { margin: 0; padding: 0; background: #eef2f7; }
+  a { text-decoration: none; }
+  @media only screen and (max-width: 620px) {
+    .container { width: 100% !important; }
+    .px { padding-left: 20px !important; padding-right: 20px !important; }
+    .stack { display: block !important; width: 100% !important; box-sizing: border-box; }
+    .label { padding-bottom: 0 !important; }
+  }
+</style>
+</head>
+<body style="margin:0;padding:0;background:#eef2f7;">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;mso-hide:all;">Ждём вас 20–21 ноября в Новосибирске. Номер регистрации ITS26-04817 — сохраните это письмо.</div>
+
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#eef2f7;">
+  <tr>
+    <td align="center" style="padding:24px 12px;">
+
+      <table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:600px;background:#ffffff;border-radius:12px;overflow:hidden;font-family:Arial,Helvetica,sans-serif;color:#1f2a3c;">
+
+        <!-- Шапка -->
+        <tr>
+          <td class="px" style="padding:28px 40px;background-color:#0d2a4a;background-image:linear-gradient(135deg,#0d2a4a 0%,#14507a 60%,#1c7aa8 100%);">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td style="font-size:22px;font-weight:bold;color:#ffffff;letter-spacing:0.5px;">
+                  <a href="https://it-siberia.ru" style="color:#ffffff;">ИТ-Сибирь <span style="color:#7fd3ff;">2026</span></a>
+                </td>
+                <td align="right" style="font-size:13px;color:#a9cfea;">20–21 ноября &middot; Новосибирск</td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <!-- Подтверждение -->
+        <tr>
+          <td class="px" align="center" style="padding:40px 40px 10px;">
+            <table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center">
+              <tr>
+                <td align="center" valign="middle" width="64" height="64" style="width:64px;height:64px;border-radius:32px;background:#e3f6ec;color:#1e9e5a;font-size:32px;font-weight:bold;line-height:64px;">&#10003;</td>
+              </tr>
+            </table>
+            <h1 style="margin:20px 0 10px;font-size:26px;line-height:32px;color:#1f2a3c;">Регистрация подтверждена!</h1>
+            <p style="margin:0;font-size:16px;line-height:24px;color:#4a5568;">Здравствуйте! Спасибо, что зарегистрировались на&nbsp;конференцию <strong>«ИТ-Сибирь 2026»</strong>. Ваше место забронировано — ждём вас в&nbsp;Новосибирске.</p>
+          </td>
+        </tr>
+
+        <!-- Карточка билета -->
+        <tr>
+          <td class="px" style="padding:28px 40px 10px;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:1px solid #d9e2ec;border-radius:10px;border-left:5px solid #1c7aa8;">
+              <tr>
+                <td style="padding:20px 24px;">
+                  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="font-size:15px;line-height:22px;">
+                    <tr>
+                      <td class="stack label" width="42%" style="padding:6px 0;color:#718096;">Номер регистрации</td>
+                      <td class="stack" style="padding:6px 0;font-weight:bold;font-family:'Courier New',Courier,monospace;font-size:17px;color:#0d2a4a;">ITS26-04817</td>
+                    </tr>
+                    <tr>
+                      <td class="stack label" style="padding:6px 0;color:#718096;">Тип билета</td>
+                      <td class="stack" style="padding:6px 0;font-weight:bold;">Участник, 2 дня</td>
+                    </tr>
+                    <tr>
+                      <td class="stack label" style="padding:6px 0;color:#718096;">Даты</td>
+                      <td class="stack" style="padding:6px 0;font-weight:bold;">20–21 ноября 2026 (пятница–суббота)</td>
+                    </tr>
+                    <tr>
+                      <td class="stack label" style="padding:6px 0;color:#718096;">Время</td>
+                      <td class="stack" style="padding:6px 0;font-weight:bold;">Регистрация с 9:00, открытие в 10:00 (НСК)</td>
+                    </tr>
+                    <tr>
+                      <td class="stack label" style="padding:6px 0;color:#718096;">Место</td>
+                      <td class="stack" style="padding:6px 0;font-weight:bold;">Новосибирск, конгресс-холл «Обь-Тех»,<br>ул. Инженерная, 30</td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <!-- Кнопки -->
+        <tr>
+          <td class="px" align="center" style="padding:24px 40px 8px;">
+            <a href="https://it-siberia.ru/calendar/its2026.ics" style="display:inline-block;background:#1c7aa8;color:#ffffff;font-size:16px;font-weight:bold;padding:14px 32px;border-radius:8px;margin:0 6px 10px;">&#128197; Добавить в календарь</a>
+            <a href="https://it-siberia.ru/program?utm_source=email&amp;utm_campaign=confirmation" style="display:inline-block;background:#ffffff;color:#1c7aa8;font-size:16px;font-weight:bold;padding:12px 30px;border-radius:8px;border:2px solid #1c7aa8;margin:0 6px 10px;">Программа конференции</a>
+            <p style="margin:6px 0 0;font-size:13px;color:#718096;">Также можно добавить в <a href="https://it-siberia.ru/calendar/google" style="color:#1c7aa8;text-decoration:underline;">Google Календарь</a> или <a href="https://it-siberia.ru/calendar/outlook" style="color:#1c7aa8;text-decoration:underline;">Outlook</a></p>
+          </td>
+        </tr>
+
+        <!-- Треки -->
+        <tr>
+          <td class="px" style="padding:30px 40px 6px;">
+            <h2 style="margin:0 0 14px;font-size:19px;color:#1f2a3c;">Что вас ждёт</h2>
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="font-size:14px;line-height:20px;">
+              <tr>
+                <td class="stack" width="50%" valign="top" style="padding:0 8px 12px 0;">
+                  <div style="background:#f3f8fc;border-radius:8px;padding:14px 16px;"><strong style="color:#14507a;">Разработка</strong><br><span style="color:#4a5568;">Backend, frontend, архитектура высоконагруженных систем</span></div>
+                </td>
+                <td class="stack" width="50%" valign="top" style="padding:0 0 12px 8px;">
+                  <div style="background:#f3f8fc;border-radius:8px;padding:14px 16px;"><strong style="color:#14507a;">Data &amp; AI</strong><br><span style="color:#4a5568;">ML в продакшене, LLM, аналитика данных</span></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="stack" width="50%" valign="top" style="padding:0 8px 12px 0;">
+                  <div style="background:#f3f8fc;border-radius:8px;padding:14px 16px;"><strong style="color:#14507a;">DevOps и инфраструктура</strong><br><span style="color:#4a5568;">Kubernetes, наблюдаемость, безопасность</span></div>
+                </td>
+                <td class="stack" width="50%" valign="top" style="padding:0 0 12px 8px;">
+                  <div style="background:#f3f8fc;border-radius:8px;padding:14px 16px;"><strong style="color:#14507a;">Продукт и команды</strong><br><span style="color:#4a5568;">Управление, найм, развитие инженеров</span></div>
+                </td>
+              </tr>
+            </table>
+            <p style="margin:4px 0 0;font-size:14px;line-height:21px;color:#4a5568;">Более 60 докладов, 4 параллельных потока, выставка партнёров и вечерняя афтепати в первый день. Полное расписание — на&nbsp;странице <a href="https://it-siberia.ru/program" style="color:#1c7aa8;text-decoration:underline;">программы</a>.</p>
+          </td>
+        </tr>
+
+        <!-- Памятка -->
+        <tr>
+          <td class="px" style="padding:26px 40px 10px;">
+            <h2 style="margin:0 0 12px;font-size:19px;color:#1f2a3c;">Перед конференцией</h2>
+            <ul style="margin:0;padding:0 0 0 20px;font-size:14px;line-height:22px;color:#4a5568;">
+              <li style="margin-bottom:6px;">Для получения бейджа назовите номер регистрации на стойке или покажите это письмо.</li>
+              <li style="margin-bottom:6px;">Возьмите с собой документ, удостоверяющий личность.</li>
+              <li style="margin-bottom:6px;">Выбрать доклады и составить личное расписание можно в <a href="https://it-siberia.ru/account" style="color:#1c7aa8;text-decoration:underline;">личном кабинете участника</a>.</li>
+              <li>За неделю до начала мы пришлём напоминание и схему проезда.</li>
+            </ul>
+          </td>
+        </tr>
+
+        <!-- Контакты -->
+        <tr>
+          <td class="px" style="padding:24px 40px 34px;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#f7f9fb;border-radius:8px;">
+              <tr>
+                <td style="padding:16px 20px;font-size:14px;line-height:21px;color:#4a5568;">
+                  Остались вопросы? Пишите на <a href="mailto:support@it-siberia.ru" style="color:#1c7aa8;font-weight:bold;">support@it-siberia.ru</a> или звоните +7 (383) 312-45-67 (пн–пт, 9:00–18:00 НСК).<br>
+                  Если планы изменились, отменить участие можно в <a href="https://it-siberia.ru/account/registration" style="color:#1c7aa8;text-decoration:underline;">личном кабинете</a>.
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <!-- Подвал -->
+        <tr>
+          <td class="px" align="center" style="padding:22px 40px 28px;background:#0d2a4a;font-size:12px;line-height:19px;color:#a9cfea;">
+            <p style="margin:0 0 8px;">
+              <a href="https://it-siberia.ru" style="color:#ffffff;">it-siberia.ru</a> &nbsp;&middot;&nbsp;
+              <a href="https://it-siberia.ru/speakers" style="color:#ffffff;">Спикеры</a> &nbsp;&middot;&nbsp;
+              <a href="https://it-siberia.ru/venue" style="color:#ffffff;">Как добраться</a>
+            </p>
+            <p style="margin:0;">Вы получили это письмо, так как зарегистрировались на конференцию «ИТ-Сибирь 2026».<br>&copy; 2026 Оргкомитет конференции «ИТ-Сибирь»</p>
+          </td>
+        </tr>
+
+      </table>
+
+    </td>
+  </tr>
+</table>
+</body>
+</html>

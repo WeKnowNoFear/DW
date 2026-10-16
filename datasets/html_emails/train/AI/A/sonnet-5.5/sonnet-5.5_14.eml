@@ -1,0 +1,98 @@
+From: Second Chance Paws <news@secondchancepaws.org>
+To: morgan.ellis@example.com
+Subject: October at Second Chance Paws: meet Biscuit, Juniper and Otis
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Second Chance Paws - October Newsletter</title>
+<style>
+  body { margin:0; padding:0; background:#fdf3e7; font-family: 'Trebuchet MS', Verdana, Arial, sans-serif; color:#4a3b32; }
+  img { border:0; display:block; }
+  @media only screen and (max-width:520px) {
+    .col { display:block !important; width:100% !important; padding:0 0 20px 0 !important; }
+    .pad { padding:24px 20px !important; }
+    .dogimg { width:100% !important; height:auto !important; }
+  }
+</style>
+</head>
+<body>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#fdf3e7;">
+<tr><td align="center" style="padding:20px 10px;">
+<table role="presentation" width="620" cellpadding="0" cellspacing="0" border="0" style="max-width:620px;width:100%;background:#ffffff;border-radius:14px;">
+  <tr><td align="center" style="background:#e9803f;padding:28px 20px;border-radius:14px 14px 0 0;">
+    <div style="font-size:30px;">&#128062;</div>
+    <div style="font-size:28px;font-weight:bold;color:#ffffff;">Second Chance Paws</div>
+    <div style="font-size:14px;color:#ffe9d6;margin-top:4px;">October Newsletter &middot; Every pet deserves a home</div>
+  </td></tr>
+
+  <tr><td class="pad" style="padding:32px 36px 12px 36px;">
+    <h1 style="margin:0 0 12px 0;font-size:24px;color:#b4551a;">Hello, friend of the shelter!</h1>
+    <p style="margin:0;font-size:16px;line-height:1.7;">Autumn is here, and so are the wagging tails. September was a record month: <strong>31 animals</strong> went home with their forever families. Thank you for every share, every walk, and every donation that made it possible.</p>
+  </td></tr>
+
+  <tr><td class="pad" style="padding:12px 36px 0 36px;">
+    <h2 style="margin:0 0 14px 0;font-size:21px;color:#b4551a;">Featured Adoptable Dogs</h2>
+  </td></tr>
+  <tr><td style="padding:0 36px 8px 36px;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+      <td class="col" width="33%" valign="top" align="center" style="padding-right:10px;">
+        <img class="dogimg" src="https://secondchancepaws.org/images/news/biscuit.jpg" width="160" height="160" alt="Biscuit, a golden beagle mix" style="border-radius:12px;">
+        <div style="font-size:17px;font-weight:bold;margin-top:8px;">Biscuit</div>
+        <div style="font-size:13px;color:#7a665a;line-height:1.5;">Beagle mix &middot; 3 yrs<br>Sweet, curious, loves belly rubs</div>
+        <a href="https://secondchancepaws.org/adopt/biscuit" style="font-size:13px;color:#e9803f;font-weight:bold;">Meet Biscuit</a>
+      </td>
+      <td class="col" width="33%" valign="top" align="center" style="padding:0 5px;">
+        <img class="dogimg" src="https://secondchancepaws.org/images/news/juniper.jpg" width="160" height="160" alt="Juniper, a shy black lab" style="border-radius:12px;">
+        <div style="font-size:17px;font-weight:bold;margin-top:8px;">Juniper</div>
+        <div style="font-size:13px;color:#7a665a;line-height:1.5;">Black Lab &middot; 5 yrs<br>Gentle soul, great with kids</div>
+        <a href="https://secondchancepaws.org/adopt/juniper" style="font-size:13px;color:#e9803f;font-weight:bold;">Meet Juniper</a>
+      </td>
+      <td class="col" width="33%" valign="top" align="center" style="padding-left:10px;">
+        <img class="dogimg" src="https://secondchancepaws.org/images/news/otis.jpg" width="160" height="160" alt="Otis, a scruffy terrier" style="border-radius:12px;">
+        <div style="font-size:17px;font-weight:bold;margin-top:8px;">Otis</div>
+        <div style="font-size:13px;color:#7a665a;line-height:1.5;">Terrier mix &middot; 1 yr<br>Playful, energetic, smart</div>
+        <a href="https://secondchancepaws.org/adopt/otis" style="font-size:13px;color:#e9803f;font-weight:bold;">Meet Otis</a>
+      </td>
+    </tr></table>
+    <p align="center" style="margin:8px 0 0 0;font-size:14px;"><a href="https://secondchancepaws.org/adopt" style="color:#b4551a;">See all adoptable pets &rarr;</a></p>
+  </td></tr>
+
+  <tr><td class="pad" style="padding:20px 36px 8px 36px;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#eef6ea;border-radius:12px;">
+      <tr><td style="padding:22px 24px;">
+        <h2 style="margin:0 0 8px 0;font-size:21px;color:#3f7a3a;">&#127810; Volunteer Day: Saturday, October 17</h2>
+        <p style="margin:0 0 12px 0;font-size:15px;line-height:1.65;">Join us from 9 AM to 2 PM for dog walking, kennel refreshes, and our fall yard clean-up. Lunch is on us, and no experience is needed. Just wear closed-toe shoes and bring your smile.</p>
+        <a href="https://secondchancepaws.org/volunteer/day" style="font-size:15px;color:#3f7a3a;font-weight:bold;">Sign up to volunteer &rarr;</a>
+      </td></tr>
+    </table>
+  </td></tr>
+
+  <tr><td class="pad" align="center" style="padding:20px 36px 12px 36px;">
+    <h2 style="margin:0 0 10px 0;font-size:21px;color:#b4551a;">Help Us Keep the Tails Wagging</h2>
+    <p style="margin:0 0 18px 0;font-size:15px;line-height:1.7;">Winter is our toughest season. Heating, vet care and extra food add up fast. A gift of <strong>$25</strong> covers a month of food for one dog, and <strong>$60</strong> pays for a full vaccination and microchip package.</p>
+    <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>
+      <td align="center" bgcolor="#e9803f" style="border-radius:30px;">
+        <a href="https://secondchancepaws.org/donate" style="display:inline-block;padding:15px 40px;font-size:17px;font-weight:bold;color:#ffffff;text-decoration:none;border-radius:30px;">Donate Today</a>
+      </td>
+    </tr></table>
+    <p style="margin:12px 0 0 0;font-size:12px;color:#8a776b;">Second Chance Paws is a 501(c)(3) nonprofit. Donations are tax-deductible.</p>
+  </td></tr>
+
+  <tr><td align="center" style="background:#fbe6d2;padding:24px;border-radius:0 0 14px 14px;font-size:12px;line-height:1.7;color:#7a665a;">
+    Second Chance Paws &middot; 88 Meadowbrook Road, Asheville, NC 28801<br>
+    <a href="https://secondchancepaws.org" style="color:#b4551a;">secondchancepaws.org</a> &middot;
+    <a href="https://secondchancepaws.org/email/preferences" style="color:#b4551a;">Preferences</a> &middot;
+    <a href="https://secondchancepaws.org/email/unsubscribe" style="color:#b4551a;">Unsubscribe</a>
+  </td></tr>
+</table>
+</td></tr>
+</table>
+</body>
+</html>

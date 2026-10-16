@@ -1,0 +1,338 @@
+Delivered-To: sasacuvahin@gmail.com
+Received: by 2002:a05:7108:4441:0:0:0:0 with SMTP id x1csp285213gdu;
+        Sat, 17 Sep 2022 03:47:48 -0700 (PDT)
+X-Google-Smtp-Source: AMsMyM6rg88iT0ulSvctr8e09tkHTdBtoOKjToWHNx22HvGWXE+kOjoO+pRkvA02+IkFAiVltnhr
+X-Received: by 2002:a05:620a:2416:b0:6ce:a1c1:70dc with SMTP id d22-20020a05620a241600b006cea1c170dcmr7028224qkn.270.1663411668190;
+        Sat, 17 Sep 2022 03:47:48 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1663411668; cv=none;
+        d=google.com; s=arc-20160816;
+        b=EFnacV9jJXGEE1fbnBQ1Lp3soWWMEF/VUPN+n4VwUx+y78twhQDYrvuvujMu4foojB
+         hqSuXsqsMv4YjhyFHHg7Dxa6NuCOIq1pXeTfkrmF/VdKeELtnNqAGExdLOO5SKTaCmk4
+         A4ptVJFL9BAbi+Nd53cbwjoiqLj52krR2YdKwbpCz1trNxT1zHW3fljgz8zvGdpQTZOw
+         LT/00hVsUnw9xlBw0lA/i2IWcqyb/kzQWP2h6k5ZWtEH2CXJdBw23cZQGURMWnxtls8Z
+         UAcLok4xPrhmQ5IvWjciXy2HOnqHTm1ALEd5/9u0HNxXK8LO/GYEK6fAHZ+UJnf0krHx
+         bMXQ==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20160816;
+        h=to:subject:message-id:mime-version:from:date
+         :content-transfer-encoding:dkim-signature:dkim-signature;
+        bh=WxDPOeaBJxV8yF8HujSvf0IjvsOpQPViZRQq7lz0dCM=;
+        b=ruwyz6fMgquEaKEODODvjLKXcQMN07XbJhyWC7cG0ng03FMhB8Uo70dHawctvMPWkz
+         0d0nWhaeu+jHmr81PBOBeTcZaNWJv22uTyhzkZ0B5sch8pdZJbZ0uAD5kCfckS0JDFU9
+         AwGc+f2GqXfMFJPqPbBIdxZzy0wpp2unIwd/etC1Yx5WGBNPdoS8iOX8Y9Sm6U9cWXJp
+         mF+skX8INSyyDIS+rXi6MvMHI3g6My9Bc9Gk2hG1zeglC1/Y/yDYGn3UJV3FS+OdMtlZ
+         k37zEWuLlYFMUyZmb94JOjkqGNf1mCVeuXi7TqwIFEUi/YTrYXzm+3xMCRMm8hqd4lHV
+         wfLA==
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@geoguessr.com header.s=s1 header.b=n9WCf4gP;
+       dkim=pass header.i=@sendgrid.info header.s=smtpapi header.b=kkjo00m5;
+       spf=pass (google.com: domain of bounces+1423945-785e-sasacuvahin=gmail.com@em1069.geoguessr.com designates 167.89.52.47 as permitted sender) smtp.mailfrom="bounces+1423945-785e-sasacuvahin=gmail.com@em1069.geoguessr.com";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=geoguessr.com
+Return-Path: <bounces+1423945-785e-sasacuvahin=gmail.com@em1069.geoguessr.com>
+Received: from xtrwpqnf.outbound-mail.sendgrid.net (xtrwpqnf.outbound-mail.sendgrid.net. [167.89.52.47])
+        by mx.google.com with ESMTPS id x8-20020a05620a258800b006ce7334ac99si6484588qko.636.2022.09.17.03.47.47
+        for <sasacuvahin@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Sat, 17 Sep 2022 03:47:48 -0700 (PDT)
+Received-SPF: pass (google.com: domain of bounces+1423945-785e-sasacuvahin=gmail.com@em1069.geoguessr.com designates 167.89.52.47 as permitted sender) client-ip=167.89.52.47;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@geoguessr.com header.s=s1 header.b=n9WCf4gP;
+       dkim=pass header.i=@sendgrid.info header.s=smtpapi header.b=kkjo00m5;
+       spf=pass (google.com: domain of bounces+1423945-785e-sasacuvahin=gmail.com@em1069.geoguessr.com designates 167.89.52.47 as permitted sender) smtp.mailfrom="bounces+1423945-785e-sasacuvahin=gmail.com@em1069.geoguessr.com";
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=geoguessr.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=geoguessr.com;
+	h=content-transfer-encoding:content-type:from:mime-version:subject:
+	x-feedback-id:to:cc;
+	s=s1; bh=WxDPOeaBJxV8yF8HujSvf0IjvsOpQPViZRQq7lz0dCM=;
+	b=n9WCf4gPBJV4eguXwRKhrBxr+4BbtqFe1T+UFhUUceMlFUd/z7XC7v+nVg1wmyBg4n/k
+	YspOlq7qgwQB1yjQ/yaoyep+prGEQMYcis2SwPpIXbv1W0gB/x06UVpg9OTLNLfDFLHL1g
+	o+WfN1Y+UbPGSbJZOOAYmaqFpjHmk5r05MZRD3hnbxpRYhMYeKel6PddVfMevyiXiE7jXH
+	OxYHoQsnkW07MSXtlwAhmf0Nt0rXvdJ39fPMHDnBoAqy+DRvqsMJYig0m1jGkhDLiHjInF
+	gK6/SuodV+cGv2okdcGE7VGJ3KqJo2RyGgKqxwR+JeS/wdCC2fXdyftWflTBYz/Q==
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=sendgrid.info;
+	h=content-transfer-encoding:content-type:from:mime-version:subject:
+	x-feedback-id:to:cc;
+	s=smtpapi; bh=WxDPOeaBJxV8yF8HujSvf0IjvsOpQPViZRQq7lz0dCM=;
+	b=kkjo00m5SfGScb774jPKtrpg2AgxvZt6bAHK33wcYHUwrxjZVlFZ7Dhn9CmpMmPL6xH/
+	16BenUKwQWT36xb/APiWdPuyzACEWhdxjikh8LPklvSZdW9YaK2dmFZqmdHtvvaEITS+75
+	y7AY1/z0UxPNMCf628OzKs0Uj8UizIaMw=
+Received: by filterdrecv-6bd55546d5-6ql2k with SMTP id filterdrecv-6bd55546d5-6ql2k-1-6325A5D3-17
+        2022-09-17 10:47:47.295043104 +0000 UTC m=+393917.830697510
+Received: from MTQyMzk0NQ (unknown)
+	by geopod-ismtpd-1-2 (SG) with HTTP
+	id kxqPE3e7Tn-bGz3Ot-FOOg
+	Sat, 17 Sep 2022 10:47:47.183 +0000 (UTC)
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=us-ascii
+Date: Sat, 17 Sep 2022 10:47:47 +0000 (UTC)
+From: GeoGuessr <noreply@geoguessr.com>
+Mime-Version: 1.0
+Message-ID: <kxqPE3e7Tn-bGz3Ot-FOOg@geopod-ismtpd-1-2>
+Subject: Have you tried these features yet?
+X-Feedback-ID: 1423945:SG
+X-SG-EID: 
+ =?us-ascii?Q?AH3oYm+IhXW8QuTjNLGyZDhdd56eGyXRzIGcEz6zrmsSg7MkvTCCZMIvFR=2FDzq?=
+ =?us-ascii?Q?7VkZrwhqW6jgyiL3h=2FtH1=2FtnrKwVXnCe67KPdjC?=
+ =?us-ascii?Q?j5pM+cbKIpoQzqig3wiRwZO5FtRw7Jaut8fXuU=2F?=
+ =?us-ascii?Q?O4xCg3vdHB0S2EnzRlt5v9ToLWdfkx2dludT5NF?=
+ =?us-ascii?Q?fTPpdBZGDYtcNXiCoo69X33OBbZPBVZlYcDuZK7?=
+ =?us-ascii?Q?JpezIjbPiu4Z=2FW820210O6oxBuihRwZ0FY+che?=
+X-SG-ID: 
+ =?us-ascii?Q?N2C25iY2uzGMFz6rgvQsb8+WJS8HtJtzCprCzyMY9AimXZRagpCl2b+rRaer=2FP?=
+ =?us-ascii?Q?XysHOQefBkTn5ghWj3Tjdskw=3D=3D?=
+To: sasacuvahin@gmail.com
+X-Entity-ID: WURK3Foc/w7Ap64Nzk/iCw==
+
+<!DOCTYPE html><html lang=3D"en">
+					  <head>
+						<meta http-equiv=3D"Content-Type" content=3D"text/html charset=3DUTF-=
+8" />
+						<title>Have you tried these features yet?</title>
+						<style>
+						  @media (prefers-color-scheme: dark) {
+							.bg{
+								background-color: #000000;
+								}
+
+								.text{
+									color: #ffffff;
+								}
+
+								.link{
+									color: #ffffff;
+								}
+							}
+
+							@media (prefers-color-scheme: light) {
+								.bg{
+									background-color: #ffffff;
+								}
+
+								.text{
+									color: #10101C;
+								}
+
+								.link{
+									color: #00344a;
+								}
+							}
+						</style>
+					  </head>
+					  <body style=3D"margin:0;padding:0;" class=3D"bg">
+						<div
+						  style=3D"max-width: 700px;margin: 0 auto;font-family:OpenSans,Arial=
+;" class=3D"text"
+						>
+						  <div style=3D"padding-top:20px;padding-bottom:20px;" class=3D"bg">
+							<div
+							  style=3D"text-align:center;margin:0;background-image:url('https://=
+www.geoguessr.com/static/email/mail-background-gradient.png');background-re=
+peat:no-repeat;background-position: top center;"
+							>
+							  <img
+								alt=3D"GeoGuessr"
+								style=3D"margin-top:-10px;"
+								src=3D"https://www.geoguessr.com/static/email/badge_pin.png"
+							  />
+							</div>
+
+						=09
+							  <div style=3D"padding:0 20px; margin-top: -20px;">
+								  <h1
+									style=3D"text-align:center;font-size: 22px;line-height:24px;paddin=
+g: 0 30px;" class=3D"text"
+								  >
+									Not found what you are looking for?
+								  </h1>
+								  <p style=3D"text-align:center;font-size:18px;line-height:28px;mar=
+gin-bottom:15px;margin-top:0" class=3D"text">
+									We offer a lot of different game modes on the site. Here is just s=
+ome that might peak your interest.
+								  </p>
+							  </div>
+						=09
+
+						=09
+							  <div style=3D"text-align: center; margin-top: 40px; margin-bottom:=
+ 40px;">
+								<a
+								  href=3D"http://url3138.geoguessr.com/ls/click?upn=3DeX6TIsSZcM-2F=
+ANSAQ5y53ukQTNLC55qi6ZQH6hH6nVc7pCLbtCg8cDqukIvNYL2QMvDMuiPlkm3oEeNTrTrx8WF=
+YU5hn0jrjGD-2FrDWuIaN-2FuwWWTrLCDxDWb3cLzJI182NzDC2dVRqFXa2NXAXreBZmBT6J8TY=
+w5E6qnPjbGCo7E-3D2lcY_88PYzD7Hs4W2DRL7n71m0LdaG8KYSGOwjMTTg9RL8qEaAOHmTG8Wt=
+CjC5I3qZpcROI3OI02B06B0FyfPS0kkys-2FkZ6lSJkrpPqLw9QTjgBBxIH9lJOFvcfTD4P6SF-=
+2FrI6bziCipwSL4xf98g5KqMivoOAH-2FR1CSFSfu9w2xY0cx-2BMswTkTU2817yNCH7pPMWElI=
+3MQQjBicrKQJN-2BMUyBwcxs8XN-2Bb2-2FLbTy1f-2B-2FR32yqCss8OfOOlBN5wzWIFRO"
+								  style=3D"font-size: 16px;font-style:italic;display:inline-block;c=
+olor:#ffffff;background-color: #6CB928;text-transform: uppercase;text-decor=
+ation: none;border-radius: 30px;font-weight: 800;padding: 12px 36px;font-se=
+: 1;"
+								  target=3D"_blank"
+								>
+								  Check it out
+								</a>
+							  </div>
+						=09
+
+						=09
+							  <div style=3D"padding: 10px 20px 0 20px; margin-top: 30px; border-=
+top: solid 1px #10101C33;">
+							=09
+								<div style=3D"padding: 10px 0">
+								 =20
+								  <h2
+									style=3D"text-align:left;margin: 15px 0 5px 0;font-size: 24px;line=
+-height:36px;" class=3D"text"
+								  >
+									Classic
+								  </h2>
+								  <p style=3D"margin: 0 0 10px 0; text-align: left; font-size: 18px=
+; line-height: 28px;" class=3D"text">
+									Play on your own and see how big of a streak you can build on Coun=
+try or US States. Or why not explore the world at your own pace in Explorer=
+ Mode.
+								  </p>
+								 =20
+								</div>
+							=09
+								<div style=3D"padding: 10px 0">
+								 =20
+								  <h2
+									style=3D"text-align:left;margin: 15px 0 5px 0;font-size: 24px;line=
+-height:36px;" class=3D"text"
+								  >
+									Play with Friends
+								  </h2>
+								  <p style=3D"margin: 0 0 10px 0; text-align: left; font-size: 18px=
+; line-height: 28px;" class=3D"text">
+									Create your own private party and invite your friends to play.
+								  </p>
+								 =20
+								</div>
+							=09
+								<div style=3D"padding: 10px 0">
+								 =20
+								  <h2
+									style=3D"text-align:left;margin: 15px 0 5px 0;font-size: 24px;line=
+-height:36px;" class=3D"text"
+								  >
+									Host a Quiz
+								  </h2>
+								  <p style=3D"margin: 0 0 10px 0; text-align: left; font-size: 18px=
+; line-height: 28px;" class=3D"text">
+									Create a quiz event with both locations and questions and invite a=
+nyone to play. No account is needed to participate!
+								  </p>
+								 =20
+								</div>
+							=09
+								<div style=3D"padding: 10px 0">
+								 =20
+								  <h2
+									style=3D"text-align:left;margin: 15px 0 5px 0;font-size: 24px;line=
+-height:36px;" class=3D"text"
+								  >
+									Competitive
+								  </h2>
+								  <p style=3D"margin: 0 0 10px 0; text-align: left; font-size: 18px=
+; line-height: 28px;" class=3D"text">
+									Compete against players all over the world to see who is the best =
+in our multiplayer modes.
+								  </p>
+								 =20
+								</div>
+							=09
+							  </div>
+						=09
+
+						=09
+							  <div style=3D"background-color:#cccccc; height: 1px; width: 100%; =
+margin-top: 40px;"></div>
+							  <div style=3D"text-align: center; margin-top: 40px; margin-bottom:=
+ 40px;">
+								<a
+								  href=3D"http://url3138.geoguessr.com/ls/click?upn=3DeX6TIsSZcM-2F=
+ANSAQ5y53ukQTNLC55qi6ZQH6hH6nVc7pCLbtCg8cDqukIvNYL2QMvDMuiPlkm3oEeNTrTrx8WF=
+YU5hn0jrjGD-2FrDWuIaN-2FuwWWTrLCDxDWb3cLzJI182NzDC2dVRqFXa2NXAXreBZmBT6J8TY=
+w5E6qnPjbGCo7E-3DMoNx_88PYzD7Hs4W2DRL7n71m0LdaG8KYSGOwjMTTg9RL8qEaAOHmTG8Wt=
+CjC5I3qZpcRln3Djkq7UfN5RUH7X-2FsthckcIXkGbsYJzqX35TSgT5ugj3IRO0eV606F-2BxA-=
+2FNYKjAWKMHCWqSC6riYQJyvNQNpA137x8mOGEBlopDnJzAadlr179Sl6cJrXt8y9bDdID-2FkV=
+XTaqj8-2BWt1tj9P7kZUhB-2FXOBHNkioNUssHkCuPZ7c6DdQbvtufGXvED-2Ft5Wjs"
+								  style=3D"font-size: 16px;font-style:italic;display: inline-block;=
+ color: #ffffff;background-color: #6CB928;text-transform: uppercase;text-de=
+coration: none;border-radius: 30px;font-weight: 800;padding: 12px 36px;font=
+-se: 1;"
+								  target=3D"_blank"
+								>
+								  Check it out
+								</a>
+							  </div>
+						=09
+
+						=09
+						  </div>
+						</div>
+						<div
+						  style=3D"margin-top: 40px;background-color:#282828;padding: 30px 20=
+px;text-align: center;font-family:OpenSans,Arial;color:#10101C;"
+						>
+						  <img
+							alt=3D"GeoGuessr logo"
+							src=3D"https://www.geoguessr.com/static/logo-small.png"
+							style=3D"width: 182px; height: 35px;"
+						  />
+						  <p style=3D"font-size:14px;color:#ffffff;line-height:20px;margin-bo=
+ttom:10px;">
+							Find us at <a href=3D"http://url3138.geoguessr.com/ls/click?upn=3DeX=
+6TIsSZcM-2FANSAQ5y53ukQTNLC55qi6ZQH6hH6nVc6vSyydkwzzoAs-2BIOfZc9Fomoox_88PY=
+zD7Hs4W2DRL7n71m0LdaG8KYSGOwjMTTg9RL8qEaAOHmTG8WtCjC5I3qZpcROhg9janhccWjMgs=
+uX6W4npp6JX3F5D4wWD7aRTNC6HVhZA8S5-2B9ipR-2B-2FMcWAfo2akL7on7peUwktzMBrOkE5=
+OhrH4Q8hBIT-2FQKnaBYJI5Bfbh9yhct-2FBlDDvTZce5nya3r4LAzswd-2FWp2hlRoTDQuUuwk=
+K1tMIKcys3eqAj00rCSoNUm4S99sXBs-2F9zOJMo7" style=3D"color: #ffffff;">GeoGue=
+ssr.com</a> or follow us on <a href=3D"http://url3138.geoguessr.com/ls/clic=
+k?upn=3DeX6TIsSZcM-2FANSAQ5y53unf07gHO4nXge-2FEhz6r72CO3JpwxI6LZZP2-2B-2B1c=
+uD1Soq4Zo_88PYzD7Hs4W2DRL7n71m0LdaG8KYSGOwjMTTg9RL8qEaAOHmTG8WtCjC5I3qZpcRS=
+Amp3DnKl6HWmgIyEzE-2FQDIANSD3iJyH1r2P3KUaWe1DHuCVVZNRsOd7180wjCiAasUNX2aVEd=
+9IELf2rnR2rxcQYD7g7QAvHotymaMfdS3hovodTbv2V1gq-2FNTjplP7hJ1lC4iuAjRKZght0Tr=
+VaypHvg0OwqHuPk2yUWz-2ByM7oMO1WzKQM1XrX-2BLhWJV1e" style=3D"color: #ffffff;=
+">Twitter</a> and <a href=3D"http://url3138.geoguessr.com/ls/click?upn=3DeX=
+6TIsSZcM-2FANSAQ5y53us-2BwUWdNRkGt65vzDIt-2BNPDN-2FKUx1eW2xamu5CZ8sMQTnfLA_=
+88PYzD7Hs4W2DRL7n71m0LdaG8KYSGOwjMTTg9RL8qEaAOHmTG8WtCjC5I3qZpcRVyxbCLnSEia=
+vN1DvxS0HTPSMD-2BGgNM-2FZmaHHYxfutDTeyWaP01aHrgqPDrpKdZ7F4qELfJp4T2N9qIvRUu=
+UhJk26jIpo-2BAI-2B0qTfUq-2B4lygB7XqdyFG1rCoeG9CJkB5rtGI4jaB-2B955ZRep1YdOOw=
+oySVOTOO6j4nTMIuLa1RyN3soUkqW7rSb-2BZnKRZm5Tb" style=3D"color: #ffffff;">In=
+stagram</a>. Not interested in emails from us? <a href=3D"http://url3138.ge=
+oguessr.com/ls/click?upn=3DeX6TIsSZcM-2FANSAQ5y53ukQTNLC55qi6ZQH6hH6nVc7AGI=
+hpf74HIhF3AOD80lS6uoFx2rEg0zfniQWkByB7lWhfKtvzYWvzyew-2Fsg6Z1-2F8-3D78Xk_88=
+PYzD7Hs4W2DRL7n71m0LdaG8KYSGOwjMTTg9RL8qEaAOHmTG8WtCjC5I3qZpcRYGZnIcNw7Odl7=
+uQ-2BlOExWcxS04K7638V2nFezhM1pdTPU4jQN9jKxEagIvzi7oNZm-2B9Lg0TC0ea9rs-2F1JQ=
+D-2FRb0y9EoOGicZVlXJoYpx7WQbE1qtXnA-2BrnmyN7FCl1HRiLn91q-2BwZZTUSDqJeqNgRx-=
+2FiDH5swR-2Fddipt1flnQkH6wfi7JQMxqHjEYZZuUxdI" style=3D"color: #ffffff;">Un=
+subscribe here!</a>. <br /><br /> Psst, you know you can play unlimited on =
+our Apps for iOS and Android that you find in <a href=3D"http://url3138.geo=
+guessr.com/ls/click?upn=3DeX6TIsSZcM-2FANSAQ5y53usZBw7WzDIxCYoS1wcmTg8gapzc=
+POhSimXNQZ4whFYoRCLRi6GZCqGYPXamBKp3nbQ-3D-3D78J7_88PYzD7Hs4W2DRL7n71m0LdaG=
+8KYSGOwjMTTg9RL8qEaAOHmTG8WtCjC5I3qZpcRJpSve3oqboC5-2B2UC4cHjOgLe9Uu5xm-2Bb=
+5epeCSs-2BYAzkZ472trXZn-2FR3PkWE0uSAmh-2FJ8oLnU1wtCEh2JGbKSN30QSP6HPhNR7-2F=
+EepkI1SlMdjEBN-2Frhnn5YEOgCDJLOUP03cias9cg35JqgoKJqx5T4ptzM6M8YX493XalDpkt5=
+bTOU2-2F1dIbMaKsXXPh5q" target=3D"_blank" style=3D"color: #ffffff;">App Sto=
+re</a> and <a href=3D"http://url3138.geoguessr.com/ls/click?upn=3DeX6TIsSZc=
+M-2FANSAQ5y53uto6tvtSfnHEqM1CpS8N7CjQtLITssfk8pux2gnloWS4gwMcDpbPBZKzAuRhlS=
+ZABc-2BNWz0499fqeJpsR20Ohag-3DGziP_88PYzD7Hs4W2DRL7n71m0LdaG8KYSGOwjMTTg9RL=
+8qEaAOHmTG8WtCjC5I3qZpcRy2KNXmGejexUCU5Me64zbDe5uPgyPQ0H6J8WGcyVgix99k7gl-2=
+FuTISMGQZaYBxpiGVE73TsJh95GOGIeV7MH6qvg5r-2B3yFTOtR5s6LiNOKUfD0mlzSuKTRpwIk=
+asOsAca5z1SkUWSjjaFgXCkg79ITNwQv7ggI6fns0AS7Xc51sQP8Ixk-2BKmjNWO2cqi6jSC" t=
+arget=3D"_blank" style=3D"color: #ffffff;">Google Play</a> as well right?
+						  </p>
+						</div>
+					  <img src=3D"http://url3138.geoguessr.com/wf/open?upn=3DnU-2BmDQLUvhA=
+HQ11jH46f-2BPFIx0m0sEHlBo1Tzqr0ovRQNpQ2-2BV1Cn4DAaL-2BJgzYWLVcFtZ5-2BiKaPaz=
+cFpnA-2Bbjqp8NznoJIUQ3TRZCJB31tP9A7W20VXnT1v7bTyxg-2FmleU9fIrA-2Fa5onXmGV-2=
+F9azcpAYpfz1iRzqYZaBoVPFhSrm-2FHphRZUAvbP5lE-2Bh9FBqd5u3nIJe9TooWOs59mhfq5m=
+p9Tbv2TO-2F-2Ft-2FnOJCS79rswNvvXAjRfoQRtPFJKoT" alt=3D"" width=3D"1" height=
+=3D"1" border=3D"0" style=3D"height:1px !important;width:1px !important;bor=
+der-width:0 !important;margin-top:0 !important;margin-bottom:0 !important;m=
+argin-right:0 !important;margin-left:0 !important;padding-top:0 !important;=
+padding-bottom:0 !important;padding-right:0 !important;padding-left:0 !impo=
+rtant;"/></body>
+					</html>
+				=09=

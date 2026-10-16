@@ -1,0 +1,29 @@
+From: Берёзка Хаб <noreply@berezka-hub.ru>
+To: customer@example.com
+Subject: Аккаунт будет удалён из-за неактивности через 30 дней
+Date: Sat, 10 Oct 2026 07:55:02 +0300
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<html>
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <title>Аккаунт Берёзка Хаб</title>
+  </head>
+  <body style="margin:0; padding:20px; background-color:#ffffff; font-family:Arial, Helvetica, sans-serif; font-size:14px; color:#222222;">
+    <p style="font-size:18px; font-weight:bold; color:#2e6b2e; margin:0 0 16px;">Берёзка Хаб</p>
+    <p style="margin:0 0 12px;">Здравствуйте!</p>
+    <p style="margin:0 0 12px;">Мы заметили, что вы давно не заходили в свой аккаунт Берёзка Хаб. Согласно правилам сервиса, аккаунт с отсутствием входа более 12 месяцев будет <strong>удалён через 30 дней</strong>, то есть примерно <strong>9 ноября 2026 года</strong>.</p>
+    <p style="margin:0 0 12px;">Что будет удалено: личный кабинет, история заказов и сохранённые адреса. Баланс бонусов, если он есть, будет сохранён ещё 14 дней после удаления.</p>
+    <p style="margin:0 0 12px;">Чтобы сохранить аккаунт, достаточно просто войти в него:</p>
+    <p style="margin:0 0 20px;">
+      <a href="https://berezka-hub.ru/login?return=/account" target="_blank" style="display:inline-block; padding:12px 24px; background-color:#2e6b2e; color:#ffffff; text-decoration:none; border-radius:4px; font-weight:bold;">Войти в аккаунт</a>
+    </p>
+    <p style="margin:0 0 12px;">Если вы не хотите, чтобы аккаунт удалялся, можете ничего не делать — но тогда после удаления восстановить данные будет невозможно.</p>
+    <p style="margin:0 0 12px;">Спасибо, что вы с нами!<br>Команда Берёзка Хаб</p>
+    <hr style="border:0; border-top:1px solid #dddddd; margin:24px 0 12px;">
+    <p style="font-size:11px; color:#888888; margin:0;">Вы получили это письмо, потому что указали этот адрес при регистрации. Это служебное уведомление, оно не является рекламой.<br>
+    ООО «Берёзка Хаб», 603000, г. Нижний Новгород, ул. Лесная, 9. <a href="https://berezka-hub.ru/help/privacy" style="color:#888888;">Политика конфиденциальности</a></p>
+  </body>
+</html>

@@ -1,0 +1,476 @@
+From: newsletter@raw.githubusercontent.com
+Subject: Oxygen Survey
+X-Source-URL: =?utf-8?q?https=3A//raw=2Egithubusercontent=2Ecom/sendwithus/t?=
+ =?utf-8?q?emplates/5b250273e8344328fe3062f5cc254067858b6ba0/templates/oxyge?=
+ =?utf-8?q?n/survey=2Ehtml?=
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3=
+.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns=3D"http://www.w3.org/1999/xhtml">
+<head>
+  <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8" />
+  <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1"=
+ />
+  <title>Oxygen Survey</title>
+
+  <style type=3D"text/css">
+    /* Take care of image borders and formatting, client hacks */
+    img { max-width: 600px; outline: none; text-decoration: none; -ms-interpo=
+lation-mode: bicubic;}
+    a img { border: none; }
+    table { border-collapse: collapse !important;}
+    #outlook a { padding:0; }
+    .ReadMsgBody { width: 100%; }
+    .ExternalClass { width: 100%; }
+    .backgroundTable { margin: 0 auto; padding: 0; width: 100% !important; }
+    table td { border-collapse: collapse; }
+    .ExternalClass * { line-height: 115%; }
+    .container-for-gmail-android { min-width: 600px; }
+
+
+    /* General styling */
+    * {
+      font-family: Helvetica, Arial, sans-serif;
+    }
+
+    body {
+      -webkit-font-smoothing: antialiased;
+      -webkit-text-size-adjust: none;
+      width: 100% !important;
+      margin: 0 !important;
+      height: 100%;
+      color: #676767;
+    }
+
+    td {
+      font-family: Helvetica, Arial, sans-serif;
+      font-size: 14px;
+      color: #777777;
+      text-align: center;
+      line-height: 21px;
+    }
+
+    a {
+      color: #676767;
+      text-decoration: none !important;
+    }
+
+    .pull-left {
+      text-align: left;
+    }
+
+    .pull-right {
+      text-align: right;
+    }
+
+    .header-lg,
+    .header-md,
+    .header-sm {
+      font-size: 32px;
+      font-weight: 700;
+      line-height: normal;
+      padding: 35px 0 0;
+      color: #4d4d4d;
+    }
+
+    .header-md {
+      font-size: 24px;
+    }
+
+    .header-sm {
+      padding: 5px 0;
+      font-size: 18px;
+      line-height: 1.3;
+      padding-bottom: 30px;
+      font-weight: 400;
+    }
+
+    .content-padding {
+      padding: 20px 0 30px;
+    }
+
+    .mobile-header-padding-right {
+      width: 290px;
+      text-align: right;
+      padding-left: 10px;
+    }
+
+    .mobile-header-padding-left {
+      width: 290px;
+      text-align: left;
+      padding-left: 10px;
+    }
+
+    .free-text {
+      width: 100% !important;
+      padding: 10px 60px 0px;
+    }
+
+    .block-rounded {
+      border-radius: 5px;
+      border: 1px solid #e5e5e5;
+      vertical-align: top;
+    }
+
+    .button {
+      padding: 55px 0 0;
+    }
+
+    .info-block {
+      padding: 0 20px;
+      width: 260px;
+    }
+
+    .mini-block-container {
+      padding: 30px 50px;
+      width: 500px;
+    }
+
+    .mini-block {
+      background-color: #ffffff;
+      width: 498px;
+      border: 1px solid #cccccc;
+      border-radius: 5px;
+      padding: 25px 60px 60px;
+    }
+
+    .block-rounded {
+      width: 260px;
+    }
+
+    .info-img {
+      width: 258px;
+      border-radius: 5px 5px 0 0;
+    }
+
+    .force-width-img {
+      width: 480px;
+      height: 1px !important;
+    }
+
+    .force-width-full {
+      width: 600px;
+      height: 1px !important;
+    }
+
+    .user-img img {
+      width: 82px;
+      border-radius: 5px;
+      border: 1px solid #cccccc;
+    }
+
+    .user-img {
+      width: 92px;
+      text-align: left;
+    }
+
+    .user-msg {
+      width: 236px;
+      font-size: 14px;
+      text-align: left;
+      font-style: italic;
+    }
+
+    .code-block {
+      padding: 10px 0;
+      border: 1px solid #cccccc;
+      width: 20px;
+      color: #4d4d4d;
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    .center-txt {
+      padding-left: 40px;
+    }
+
+    .force-width-gmail {
+      min-width:600px;
+      height: 0px !important;
+      line-height: 1px !important;
+      font-size: 1px !important;
+    }
+
+  </style>
+
+  <style type=3D"text/css" media=3D"screen">
+    @import url(http://fonts.googleapis.com/css?family=3DOxygen:400,700);
+  </style>
+
+  <style type=3D"text/css" media=3D"screen">
+    @media screen {
+      /* Thanks Outlook 2013! */
+      * {
+        font-family: 'Oxygen', 'Helvetica Neue', 'Arial', 'sans-serif' !impor=
+tant;
+      }
+    }
+  </style>
+
+  <style type=3D"text/css" media=3D"only screen and (max-width: 480px)">
+    /* Mobile styles */
+    @media only screen and (max-width: 480px) {
+
+      table[class*=3D"container-for-gmail-android"] {
+        min-width: 290px !important;
+        width: 100% !important;
+      }
+
+      table[class=3D"w320"] {
+        width: 320px !important;
+      }
+
+      img[class=3D"force-width-gmail"] {
+        display: none !important;
+        width: 0 !important;
+        height: 0 !important;
+      }
+
+      td[class*=3D"mobile-header-padding-left"] {
+        width: 160px !important;
+        padding-left: 0 !important;
+      }
+
+      td[class*=3D"mobile-header-padding-right"] {
+        width: 160px !important;
+        padding-right: 0 !important;
+      }
+
+      td[class=3D"header-lg"] {
+        font-size: 24px !important;
+        padding: 10px 50px 0 !important;
+      }
+
+      td[class=3D"header-md"] {
+        font-size: 18px !important;
+        padding-bottom: 5px !important;
+      }
+
+      td[class=3D"content-padding"] {
+        padding: 5px 0 30px !important;
+      }
+
+       td[class=3D"button"] {
+        padding: 5px !important;
+      }
+
+      td[class*=3D"free-text"] {
+        padding: 10px 18px 30px !important;
+      }
+
+      img[class=3D"force-width-img"],
+      img[class=3D"force-width-full"] {
+        display: none !important;
+      }
+
+      td[class=3D"info-block"] {
+        display: block !important;
+        width: 280px !important;
+        padding-bottom: 40px !important;
+      }
+
+      td[class=3D"info-img"],
+      img[class=3D"info-img"] {
+        width: 278px !important;
+      }
+
+      td[class=3D"mini-block-container"] {
+        padding: 8px 20px !important;
+        width: 280px !important;
+      }
+
+      td[class=3D"mini-block"] {
+        padding: 20px !important;
+      }
+
+      td[class=3D"user-img"] {
+        display: block !important;
+        text-align: center !important;
+        width: 100% !important;
+        padding-bottom: 10px;
+      }
+
+      td[class=3D"user-msg"] {
+        display: block !important;
+        padding-bottom: 20px !important;
+      }
+
+      td[class=3D"center-txt"] {
+        padding-left: 3px !important;
+      }
+    }
+  </style>
+</head>
+
+<body bgcolor=3D"#f7f7f7">
+<table align=3D"center" cellpadding=3D"0" cellspacing=3D"0" class=3D"containe=
+r-for-gmail-android" width=3D"100%">
+  <tr>
+    <td align=3D"left" valign=3D"top" width=3D"100%" style=3D"background:repe=
+at-x url(http://s3.amazonaws.com/swu-filepicker/4E687TRe69Ld95IDWyEg_bg_top_0=
+2.jpg) #ffffff;">
+      <center>
+      <img src=3D"http://s3.amazonaws.com/swu-filepicker/SBb2fQPrQ5ezxmqUTgCr=
+_transparent.png" class=3D"force-width-gmail">
+        <table cellspacing=3D"0" cellpadding=3D"0" width=3D"100%" bgcolor=3D"=
+#ffffff" background=3D"http://s3.amazonaws.com/swu-filepicker/4E687TRe69Ld95I=
+DWyEg_bg_top_02.jpg" style=3D"background-color:transparent">
+          <tr>
+            <td width=3D"100%" height=3D"80" valign=3D"top" style=3D"text-ali=
+gn: center; vertical-align:middle;">
+            <!--[if gte mso 9]>
+            <v:rect xmlns:v=3D"urn:schemas-microsoft-com:vml" fill=3D"true" s=
+troke=3D"false" style=3D"mso-width-percent:1000;height:80px; v-text-anchor:mi=
+ddle;">
+              <v:fill type=3D"tile" src=3D"http://s3.amazonaws.com/swu-filepi=
+cker/4E687TRe69Ld95IDWyEg_bg_top_02.jpg" color=3D"#ffffff" />
+              <v:textbox inset=3D"0,0,0,0">
+            <![endif]-->
+              <center>
+                <table cellpadding=3D"0" cellspacing=3D"0" width=3D"600" clas=
+s=3D"w320">
+                  <tr>
+                    <td class=3D"pull-left mobile-header-padding-left" style=
+=3D"vertical-align: middle;">
+                      <a href=3D""><img width=3D"137" height=3D"47" src=3D"ht=
+tp://s3.amazonaws.com/swu-filepicker/0zxBZVuORSxdc9ZCqotL_logo_03.gif" alt=3D=
+"logo"></a>
+                    </td>
+                    <td class=3D"pull-right mobile-header-padding-right" styl=
+e=3D"color: #4d4d4d;">
+                      <a href=3D""><img width=3D"44" height=3D"47" src=3D"htt=
+p://s3.amazonaws.com/swu-filepicker/k8D8A7SLRuetZspHxsJk_social_08.gif" alt=
+=3D"twitter" /></a>
+                      <a href=3D""><img width=3D"38" height=3D"47" src=3D"htt=
+p://s3.amazonaws.com/swu-filepicker/LMPMj7JSRoCWypAvzaN3_social_09.gif" alt=
+=3D"facebook" /></a>
+                      <a href=3D""><img width=3D"40" height=3D"47" src=3D"htt=
+p://s3.amazonaws.com/swu-filepicker/hR33ye5FQXuDDarXCGIW_social_10.gif" alt=
+=3D"rss" /></a>
+                    </td>
+                  </tr>
+                </table>
+              </center>
+              <!--[if gte mso 9]>
+              </v:textbox>
+            </v:rect>
+            <![endif]-->
+            </td>
+          </tr>
+        </table>
+      </center>
+    </td>
+  </tr>
+  <tr>
+    <td align=3D"center" valign=3D"top" width=3D"100%" style=3D"background-co=
+lor: #f7f7f7;" class=3D"content-padding">
+      <center>
+        <table cellspacing=3D"0" cellpadding=3D"0" width=3D"600" class=3D"w32=
+0">
+          <tr>
+            <td class=3D"header-lg">
+              Let us know what you think!
+            </td>
+          </tr>
+          <tr>
+            <td class=3D"free-text">
+              Your opinion is very important to us and can help us improve ou=
+r services. Please take a moment and let us know how satisfied you are with o=
+ur services.
+            </td>
+          </tr>
+          <tr>
+            <td class=3D"mini-block-container">
+              <table cellspacing=3D"0" cellpadding=3D"0" width=3D"100%"  styl=
+e=3D"border-collapse:separate !important;">
+                <tr>
+                  <td class=3D"mini-block">
+                    <table cellspacing=3D"0" cellpadding=3D"0" width=3D"100%">
+                      <tr>
+                        <td class=3D"header-sm">
+                          Click a star to rate our services
+                        </td>
+                      </tr>
+                      <tr>
+                        <td>
+                          <table cellspacing=3D"0" cellpadding=3D"0" width=3D=
+"100%">
+                            <tr>
+                              <td>
+                                <a href=3D""><img src=3D"http://s3.amazonaws.=
+com/swu-filepicker/JJ7YmPzNQJujBPJq6yVi_star_03.jpg" alt=3D"1" /></a>
+                              </td>
+                              <td>
+                                <a href=3D""><img src=3D"http://s3.amazonaws.=
+com/swu-filepicker/JJ7YmPzNQJujBPJq6yVi_star_03.jpg" alt=3D"1" /></a>
+                              </td>
+                              <td>
+                                <a href=3D""><img src=3D"http://s3.amazonaws.=
+com/swu-filepicker/JJ7YmPzNQJujBPJq6yVi_star_03.jpg" alt=3D"1" /></a>
+                              </td>
+                              <td>
+                                <a href=3D""><img src=3D"http://s3.amazonaws.=
+com/swu-filepicker/JJ7YmPzNQJujBPJq6yVi_star_03.jpg" alt=3D"1" /></a>
+                              </td>
+                              <td>
+                                <a href=3D""><img src=3D"http://s3.amazonaws.=
+com/swu-filepicker/JJ7YmPzNQJujBPJq6yVi_star_03.jpg" alt=3D"1" /></a>
+                              </td>
+                            </tr>
+                          </table>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td>
+                          <table cellpadding=3D"0" cellspacing=3D"0" width=3D=
+"100%">
+                            <tr>
+                              <td style=3D"text-align: left; font-weight:bold=
+;">
+                                Unsatisfied
+                              </td>
+                              <td class=3D"center-txt" style=3D"text-align: l=
+eft; font-weight:bold;">
+                                Neutral
+                              </td>
+                              <td style=3D"text-align: right; font-weight:bol=
+d;">
+                                Satisfied
+                              </td>
+                            </tr>
+                          </table>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </center>
+    </td>
+  </tr>
+  <tr>
+    <td align=3D"center" valign=3D"top" width=3D"100%" style=3D"background-co=
+lor: #ffffff; border-top:1px solid #cccccc; height: 100px;">
+      <center>
+        <table cellspacing=3D"0" cellpadding=3D"0" width=3D"600" class=3D"w32=
+0">
+          <tr>
+            <td style=3D"padding: 25px 0 25px">
+              <strong>Awesome Inc</strong><br />
+              1234 Awesome St <br />
+              Wonderland <br /><br />
+            </td>
+          </tr>
+        </table>
+      </center>
+    </td>
+  </tr>
+</table>
+</body>
+</html>

@@ -1,0 +1,92 @@
+From: Kestrel Ledger <noreply@kestrelledger.io>
+To: customer@example.com
+Subject: Your password was changed successfully
+Date: Mon, 05 Oct 2026 10:12:44 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>Password changed</title>
+  <style type="text/css">
+body { margin: 0; padding: 0; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; }
+table { border-spacing: 0; }
+table td { border-collapse: collapse; }
+img { -ms-interpolation-mode: bicubic; border: 0; }
+a[x-apple-data-detectors] { color: inherit !important; text-decoration: none !important; }
+@media screen and (max-width: 599px) {
+  .force-row, .container { width: 100% !important; max-width: 100% !important; }
+}
+@media screen and (max-width: 400px) {
+  .container-padding { padding-left: 12px !important; padding-right: 12px !important; }
+}
+  </style>
+</head>
+<body style="margin:0; padding:0;" bgcolor="#F0F0F0" leftmargin="0" topmargin="0" marginwidth="0" marginheight="0">
+
+<div style="display:none;max-height:0;overflow:hidden;">Your Kestrel Ledger password was changed on 5 Oct 2026 at 10:11 UTC.</div>
+
+<table border="0" width="100%" height="100%" cellpadding="0" cellspacing="0" bgcolor="#F0F0F0">
+  <tr>
+    <td align="center" valign="top" bgcolor="#F0F0F0" style="background-color: #F0F0F0;">
+
+      <br>
+
+      <table border="0" width="600" cellpadding="0" cellspacing="0" class="container" style="width:600px;max-width:600px">
+        <tr>
+          <td class="container-padding header" align="left" style="font-family:Helvetica, Arial, sans-serif;font-size:22px;font-weight:bold;padding-bottom:12px;color:#1F4E79;padding-left:24px;padding-right:24px">
+            Kestrel Ledger
+          </td>
+        </tr>
+        <tr>
+          <td class="container-padding content" align="left" style="padding-left:24px;padding-right:24px;padding-top:12px;padding-bottom:12px;background-color:#ffffff">
+            <br>
+
+            <div class="title" style="font-family:Helvetica, Arial, sans-serif;font-size:18px;font-weight:600;color:#374550">Your password was changed</div>
+            <br>
+
+            <div class="body-text" style="font-family:Helvetica, Arial, sans-serif;font-size:14px;line-height:20px;text-align:left;color:#333333">
+              Hi there,
+              <br><br>
+              The password for your Kestrel Ledger account was changed successfully on <strong>5 October 2026 at 10:11 UTC</strong> from a browser on Windows in Tallinn, Estonia.
+              <br><br>
+              If this was you, no action is needed.
+              <br><br>
+              If you did not make this change, please contact our support team right away so we can secure your account and sign out other sessions.
+              <br><br>
+            </div>
+
+            <table border="0" cellpadding="0" cellspacing="0" style="margin-bottom:12px">
+              <tr>
+                <td align="center" bgcolor="#1F4E79" style="border-radius:4px;padding:12px 22px;font-family:Helvetica, Arial, sans-serif;font-size:14px;font-weight:bold">
+                  <a href="https://kestrelledger.io/support/account-security" target="_blank" style="color:#ffffff;text-decoration:none;">Contact support</a>
+                </td>
+              </tr>
+            </table>
+
+          </td>
+        </tr>
+        <tr>
+          <td class="container-padding footer-text" align="left" style="font-family:Helvetica, Arial, sans-serif;font-size:12px;line-height:16px;color:#aaaaaa;padding-left:24px;padding-right:24px">
+            <br>
+            This is an automated security notice from Kestrel Ledger. Please do not reply to this message.
+            <br><br>
+            <strong>Kestrel Ledger OÜ</strong><br>
+            Narva mnt 7, 10117 Tallinn, Estonia<br>
+            <a href="https://kestrelledger.io" style="color:#aaaaaa">kestrelledger.io</a> &middot; <a href="https://kestrelledger.io/privacy" style="color:#aaaaaa">Privacy</a>
+            <br><br>
+          </td>
+        </tr>
+      </table>
+
+    </td>
+  </tr>
+</table>
+
+</body>
+</html>

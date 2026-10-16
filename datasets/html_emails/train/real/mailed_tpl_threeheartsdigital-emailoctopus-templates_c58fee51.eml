@@ -1,0 +1,699 @@
+From: newsletter@raw.githubusercontent.com
+Subject: Karakol Blog - a template from EmailOctopus
+X-Source-URL: =?utf-8?q?https=3A//raw=2Egithubusercontent=2Ecom/threeheartsd?=
+ =?utf-8?q?igital/emailoctopus-templates/1e9919d6558619b1f8ab3ea2e221d31913c?=
+ =?utf-8?q?8380f/karakol/blog=2Ehtml?=
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3=
+.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns:v=3D"urn:schemas-microsoft-com:vml">
+
+<head>
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8" =
+/>
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width; initial-scale=3D=
+1.0; maximum-scale=3D1.0;" />
+    <meta name=3D"viewport" content=3D"width=3D600,initial-scale =3D 2.3,user=
+-scalable=3Dno">
+    <!--[if !mso]><!-- -->
+    <link href=3D"https://fonts.googleapis.com/css?family=3DTitillium+Web" re=
+l=3D"stylesheet">
+    <link href=3D"https://fonts.googleapis.com/css?family=3DSource+Sans+Pro" =
+rel=3D"stylesheet">
+    <!--<![endif]-->
+
+    <title>Karakol Blog - a template from EmailOctopus</title>
+
+    <style type=3D"text/css">
+        html,
+        body {
+            -webkit-font-smoothing: antialiased;
+            width: 100%;
+            padding: 0;
+            margin: 0;
+        }
+
+        @media only screen and (max-width: 640px) {
+            /*------ top header ------ */
+            .header-main {
+                font-size: 22px !important;
+            }
+            .main-section-header {
+                font-size: 28px !important;
+            }
+            .show {
+                display: block !important;
+            }
+            .hide {
+                display: none !important;
+            }
+            .align-center {
+                text-align: center !important;
+            }
+            .main-image img {
+                width: 440px !important;
+                height: auto !important;
+            }
+            .container590 {
+                width: 440px !important;
+            }
+            .half-container {
+                width: 220px !important;
+            }
+            .main-button {
+                width: 220px !important;
+            }
+            .section-img img {
+                width: 320px !important;
+                height: auto !important;
+            }
+        }
+
+        @media only screen and (max-width: 479px) {
+            .header-main {
+                font-size: 20px !important;
+            }
+            .main-section-header {
+                font-size: 26px !important;
+            }
+            .container590 {
+                width: 280px !important;
+            }
+            .container590 {
+                width: 280px !important;
+            }
+            .half-container {
+                width: 130px !important;
+            }
+            .section-img img {
+                width: 280px !important;
+                height: auto !important;
+            }
+        }
+    </style>
+    <!--[if gte mso 9]><style type=3D=E2=80=9Dtext/css=E2=80=9D>
+        .outlook-font {
+        font-family: arial, sans-serif!important;
+        }
+        </style>
+    <![endif]-->
+
+
+
+</head>
+
+
+<body leftmargin=3D"0" topmargin=3D"0" marginwidth=3D"0" marginheight=3D"0">
+    <!-- =3D=3D=3D=3D=3D=3D=3D Pre-header =3D=3D=3D=3D=3D=3D=3D -->
+    <table style=3D"display:none!important;">
+        <tr>
+            <td>
+                <div style=3D"overflow:hidden;display:none;font-size:1px;colo=
+r:#ffffff;line-height:1px;font-family:Arial;maxheight:0px;max-width:0px;opaci=
+ty:0;">
+                    Pre-header for the newsletter template
+                </div>
+            </td>
+        </tr>
+    </table>
+    <!-- =3D=3D=3D=3D=3D=3D=3D Pre-header end =3D=3D=3D=3D=3D=3D=3D -->
+
+    <!-- =3D=3D=3D=3D=3D=3D=3D Header =3D=3D=3D=3D=3D=3D=3D -->
+
+
+    <table border=3D"0" width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" bg=
+color=3D"5c9085">
+
+        <tr>
+            <td align=3D"center" style=3D"background-image: url(http://i.imgu=
+r.com/ymD1KR0.jpg); background-size: cover; background-position: top center; =
+background-repeat: no-repeat;" background=3D"http://i.imgur.com/ymD1KR0.jpg">
+
+                <table border=3D"0" align=3D"center" width=3D"590" cellpaddin=
+g=3D"0" cellspacing=3D"0" class=3D"container590">
+
+                    <tr>
+                        <td height=3D"25" style=3D"font-size: 25px; line-heig=
+ht: 25px;">&nbsp;</td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <table border=3D"0" align=3D"left" cellpadding=3D=
+"0" cellspacing=3D"0" style=3D"border-collapse:collapse; mso-table-lspace:0pt=
+; mso-table-rspace:0pt;" class=3D"container590">
+
+                                <tr>
+                                    <td align=3D"center">
+                                        <table border=3D"0" cellpadding=3D"0"=
+ cellspacing=3D"0" align=3D"center">
+
+                                            <tr>
+                                                <td align=3D"center">
+                                                    <a href=3D"https://click.=
+mailerlite.com/link/c/wnFYz1Us4OB8IBfX1ViQ5xXWge1tW_AVPJyhTrWjxSsUy-16g4XRTot=
+9xBkoPaOeyUzFCWN9Re21kIVNgG1aTvk3D2bq0E0D6W0psyrVdyp9EL" style=3D"display: bl=
+ock; border-style: none !important; border: 0 !important;"><img width=3D"200"=
+ border=3D"0" style=3D"display: block; width: 200px;" src=3D"http://i.imgur.c=
+om/zsjieJb.png" alt=3D"" /></a>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+
+                            </table>
+
+                            <table border=3D"0" align=3D"left" width=3D"5" ce=
+llpadding=3D"0" cellspacing=3D"0" style=3D"border-collapse:collapse; mso-tabl=
+e-lspace:0pt; mso-table-rspace:0pt;" class=3D"container590">
+                                <tr>
+                                    <td width=3D"5" height=3D"10" style=3D"fo=
+nt-size: 10px; line-height: 10px;">&nbsp;</td>
+                                </tr>
+                            </table>
+
+                            <table border=3D"0" align=3D"right" cellpadding=
+=3D"0" width=3D"360" cellspacing=3D"0" style=3D"border-collapse:collapse; mso=
+-table-lspace:0pt; mso-table-rspace:0pt;" class=3D"hide">
+                                <tr>
+                                    <td align=3D"center" class=3D"outlook-fon=
+t" style=3D"color: #ddefff; font-size: 14px; font-family: 'Titillium Web', He=
+lvetica Neue, Calibri, sans-serif; line-height: 24px;">
+                                        <div style=3D" line-height: 24px;">
+
+                                            <a href=3D"" style=3D"color: #dde=
+fff; text-decoration: none;">Features</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=
+&nbsp;&nbsp;&nbsp;&nbsp;<a href=3D"" style=3D"color: #ddefff; text-decoration=
+: none;">Testimonials</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbs=
+p;&nbsp;<a
+                                                href=3D"" style=3D"color: #dd=
+efff; text-decoration: none;">Contact</a>
+
+                                        </div>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    <tr class=3D"hide">
+                        <td height=3D"35" style=3D"font-size: 35px; line-heig=
+ht: 35px;">&nbsp;</td>
+                    </tr>
+                    <tr>
+                        <td height=3D"50" style=3D"font-size: 50px; line-heig=
+ht: 50px;">&nbsp;</td>
+                    </tr>
+
+                    <tr>
+                        <td align=3D"center">
+                            <table border=3D"0" width=3D"500" align=3D"center=
+" cellpadding=3D"0" cellspacing=3D"0" style=3D"border-collapse:collapse; mso-=
+table-lspace:0pt; mso-table-rspace:0pt;" class=3D"container590">
+
+                                <tr>
+                                    <td align=3D"center" style=3D"color: #fff=
+fff; font-size: 45px; font-family: 'Titillium Web', Helvetica Neue, Calibri, =
+sans-serif; line-height: 35px;" class=3D"main-section-header outlook-font">
+                                        <div style=3D"line-height: 35px">
+
+                                            NEW ON THE BLOG
+
+                                        </div>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td height=3D"20" style=3D"font-size: 20p=
+x; line-height: 20px;">&nbsp;</td>
+                                </tr>
+
+                                <tr>
+                                    <td align=3D"center" class=3D"outlook-fon=
+t" style=3D"color: #eaf5ff; font-size: 15px; font-family: 'Titillium Web', He=
+lvetica Neue, Calibri, sans-serif; line-height: 24px;">
+
+                                        <div style=3D"line-height: 24px">
+
+                                            This month on the Karakol blog, w=
+e cover how we grew to 1000 customers whilst bootstrapping our business.
+
+                                        </div>
+                                    </td>
+                                </tr>
+
+                            </table>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td height=3D"60" style=3D"font-size: 60px; line-heig=
+ht: 60px;">&nbsp;</td>
+                    </tr>
+
+
+                </table>
+            </td>
+        </tr>
+
+    </table>
+
+    <!-- =3D=3D=3D=3D=3D=3D=3D Header End =3D=3D=3D=3D=3D=3D=3D -->
+
+    <!-- =3D=3D=3D=3D=3D=3D=3D Blog 1 Section =3D=3D=3D=3D=3D=3D=3D -->
+    <table border=3D"0" width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" bg=
+color=3D"ffffff">
+
+        <tbody>
+            <tr>
+                <td height=3D"50" style=3D"font-size: 50px; line-height: 50px=
+;">&nbsp;</td>
+            </tr>
+
+            <tr>
+                <td align=3D"center">
+                    <table border=3D"0" align=3D"center" width=3D"590" cellpa=
+dding=3D"0" cellspacing=3D"0" class=3D"container590">
+
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <table border=3D"0" width=3D"590" align=
+=3D"left" cellpadding=3D"0" cellspacing=3D"0" style=3D"border-collapse:collap=
+se; mso-table-lspace:0pt; mso-table-rspace:0pt;" class=3D"container590">
+                                        <tbody>
+                                            <tr>
+                                                <td align=3D"center" class=3D=
+"section-img">
+                                                    <a href=3D"" style=3D" bo=
+rder-style: none !important; border: 0 !important;"><img src=3D"http://i.imgu=
+r.com/ISCrSZ9.jpg" style=3D"display: block; width: 590px;" width=3D"590" bord=
+er=3D"0" alt=3D""></a>
+                                                </td>
+                                            </tr>
+
+                                            <tr>
+                                                <td height=3D"20" style=3D"fo=
+nt-size: 20px; line-height: 20px;">&nbsp;</td>
+                                            </tr>
+
+                                            <tr>
+                                                <td align=3D"left" style=3D"c=
+olor: #212a2e; font-size: 18px; font-family: 'Source Sans Pro', Helvetica, Ca=
+libri, sans-serif; font-weight: 500; line-height: 24px;" class=3D"align-cente=
+r outlook-font">
+                                                    A round-up of some of the=
+ top design trends in email marketing for 2016
+                                                </td>
+                                            </tr>
+
+                                            <tr>
+                                                <td height=3D"15" style=3D"fo=
+nt-size: 15px; line-height: 15px;">&nbsp;</td>
+                                            </tr>
+
+                                            <tr>
+                                                <td align=3D"left" style=3D"c=
+olor: #838383; font-family: 'Source Sans Pro', Helvetica, Calibri, sans-serif=
+; line-height: 20px;font-size:14px;" class=3D"align-center outlook-font">
+
+                                                    <div style=3D"line-height=
+: 20px">
+
+                                                        Email design has move=
+d forward over the past few years, dramatically. Thanks to some incredibly cl=
+ever workarounds, a lot of effort and the growth of mobile devices we=E2=80=
+=99re beginning to see some spectacular looking emails.
+
+                                                    </div>
+                                                </td>
+                                            </tr>
+
+                                            <tr>
+                                                <td height=3D"15" style=3D"fo=
+nt-size: 15px; line-height: 15px;">&nbsp;</td>
+                                            </tr>
+
+                                            <tr>
+                                                <td align=3D"left">
+                                                    <table border=3D"0" align=
+=3D"left" cellpadding=3D"0" cellspacing=3D"0" class=3D"container590">
+                                                        <tbody>
+                                                            <tr>
+                                                                <td align=3D"=
+center">
+                                                                    <table al=
+ign=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0">
+                                                                        <tbod=
+y>
+                                                                            <=
+tr>
+                                                                             =
+   <td align=3D"center" style=3D"color: #5c9085; font-family: 'Source Sans Pr=
+o', Helvetica, Calibri, sans-serif; line-height: 22px;" class=3D"outlook-font=
+">
+                                                                             =
+       <div style=3D"line-height: 22px;">
+                                                                             =
+           <a href=3D"" style=3D"color: #5c9085; text-decoration: none;">Read=
+ more</a>
+                                                                             =
+       </div>
+                                                                             =
+   </td>
+                                                                            <=
+/tr>
+                                                                        </tbo=
+dy>
+                                                                    </table>
+                                                                </td>
+                                                            </tr>
+                                                        </tbody>
+                                                    </table>
+                                                </td>
+                                            </tr>
+
+                                        </tbody>
+                                    </table>
+
+                                </td>
+                            </tr>
+
+                        </tbody>
+                    </table>
+                </td>
+            </tr>
+
+        </tbody>
+    </table>
+
+    <!-- =3D=3D=3D=3D=3D=3D=3D End Blog 1 Section =3D=3D=3D=3D=3D=3D=3D -->
+
+
+    <!-- =3D=3D=3D=3D=3D=3D=3D Blog 2 Section =3D=3D=3D=3D=3D=3D=3D -->
+    <table border=3D"0" width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" bg=
+color=3D"ffffff">
+
+        <tbody>
+            <tr>
+                <td height=3D"50" style=3D"font-size: 50px; line-height: 50px=
+;">&nbsp;</td>
+            </tr>
+
+            <tr>
+                <td align=3D"center">
+                    <table border=3D"0" align=3D"center" width=3D"590" cellpa=
+dding=3D"0" cellspacing=3D"0" class=3D"container590">
+
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <table border=3D"0" width=3D"264" align=
+=3D"left" cellpadding=3D"0" cellspacing=3D"0" style=3D"border-collapse:collap=
+se; mso-table-lspace:0pt; mso-table-rspace:0pt;" class=3D"container590">
+                                        <tbody>
+                                            <tr>
+                                                <td align=3D"center" class=3D=
+"section-img">
+                                                    <a href=3D"" style=3D" bo=
+rder-style: none !important; border: 0 !important;"><img src=3D"http://i.imgu=
+r.com/BwEn0Gz.jpg?1" style=3D"display: block; width: 264px;" width=3D"264" bo=
+rder=3D"0" alt=3D""></a>
+                                                </td>
+                                            </tr>
+
+                                            <tr>
+                                                <td height=3D"20" style=3D"fo=
+nt-size: 20px; line-height: 20px;">&nbsp;</td>
+                                            </tr>
+
+                                            <tr>
+                                                <td align=3D"left" style=3D"c=
+olor: #212a2e; font-size: 18px; font-family: 'Source Sans Pro', Helvetica, Ca=
+libri, sans-serif; font-weight: 500; line-height: 24px;" class=3D"align-cente=
+r outlook-font">
+                                                    How we saved $8,470 on ou=
+r startup=E2=80=99s tools
+                                                </td>
+                                            </tr>
+
+                                            <tr>
+                                                <td height=3D"15" style=3D"fo=
+nt-size: 15px; line-height: 15px;">&nbsp;</td>
+                                            </tr>
+
+                                            <tr>
+                                                <td align=3D"left" style=3D"c=
+olor: #838383; font-family: 'Source Sans Pro', Helvetica, Calibri, sans-serif=
+; line-height: 20px;font-size:14px;" class=3D"align-center outlook-font">
+
+                                                    <div style=3D"line-height=
+: 20px">
+
+                                                        Lorem ipsum dolor sit=
+ amet consectetur adipiscing elit Morbi in felis dictum vo=03erra lacus in bi=
+bendum nunc Etiam eu dictum magna vvamus et vehi
+
+                                                    </div>
+                                                </td>
+                                            </tr>
+
+                                            <tr>
+                                                <td height=3D"15" style=3D"fo=
+nt-size: 15px; line-height: 15px;">&nbsp;</td>
+                                            </tr>
+
+                                            <tr>
+                                                <td align=3D"left">
+                                                    <table border=3D"0" align=
+=3D"left" cellpadding=3D"0" cellspacing=3D"0" class=3D"container590">
+                                                        <tbody>
+                                                            <tr>
+                                                                <td align=3D"=
+center">
+                                                                    <table al=
+ign=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0">
+                                                                        <tbod=
+y>
+                                                                            <=
+tr>
+                                                                             =
+   <td align=3D"center" class=3D"outlook-font" style=3D"color: #5c9085; font-=
+family: 'Source Sans Pro', Helvetica, Calibri, sans-serif; line-height: 22px;=
+">
+                                                                             =
+       <div style=3D"line-height: 22px;">
+                                                                             =
+           <a href=3D"" style=3D"color: #5c9085; text-decoration: none;">Read=
+ more</a>
+                                                                             =
+       </div>
+                                                                             =
+   </td>
+                                                                            <=
+/tr>
+                                                                        </tbo=
+dy>
+                                                                    </table>
+                                                                </td>
+                                                            </tr>
+                                                        </tbody>
+                                                    </table>
+                                                </td>
+                                            </tr>
+
+                                        </tbody>
+                                    </table>
+
+                                    <table border=3D"0" width=3D"5" align=3D"=
+left" cellpadding=3D"0" cellspacing=3D"0" style=3D"border-collapse:collapse; =
+mso-table-lspace:0pt; mso-table-rspace:0pt;" class=3D"container590">
+                                        <tbody>
+                                            <tr>
+                                                <td width=3D"5" height=3D"50"=
+ style=3D"font-size: 50px; line-height: 50px;"></td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+
+                                    <table border=3D"0" width=3D"262" align=
+=3D"right" cellpadding=3D"0" cellspacing=3D"0" style=3D"border-collapse:colla=
+pse; mso-table-lspace:0pt; mso-table-rspace:0pt;" class=3D"container590">
+                                        <tbody>
+                                            <tr>
+                                                <td align=3D"center" class=3D=
+"section-img">
+                                                    <a href=3D"" style=3D" bo=
+rder-style: none !important; border: 0 !important;"><img src=3D"http://i.imgu=
+r.com/VMQAy2m.jpg" style=3D"display: block; width: 264px;" width=3D"264" bord=
+er=3D"0" alt=3D""></a>
+                                                </td>
+                                            </tr>
+
+                                            <tr>
+                                                <td height=3D"20" style=3D"fo=
+nt-size: 20px; line-height: 20px;">&nbsp;</td>
+                                            </tr>
+
+                                            <tr>
+                                                <td align=3D"left" style=3D"c=
+olor: #212a2e; font-size: 18px; font-family: 'Source Sans Pro', Helvetica, Ca=
+libri, sans-serif; font-weight: 500; line-height: 24px;" class=3D"align-cente=
+r outlook-font">
+
+                                                    <div style=3D"line-height=
+: 24px">
+
+                                                        Changes in iOS 10 Mai=
+l, and how they=E2=80=99ll affect email marketers
+
+                                                    </div>
+                                                </td>
+                                            </tr>
+
+                                            <tr>
+                                                <td height=3D"15" style=3D"fo=
+nt-size: 15px; line-height: 15px;">&nbsp;</td>
+                                            </tr>
+
+                                            <tr>
+                                                <td align=3D"left" style=3D"c=
+olor: #838383; font-family: 'Source Sans Pro', Helvetica, Calibri, sans-serif=
+; line-height: 20px;font-size:14px;" class=3D"align-center outlook-font">
+                                                    <div style=3D"line-height=
+: 20px">
+
+                                                        Lorem ipsum dolor sit=
+ amet consectetur adipiscing elit Morbi in felis dictum vo=03erra lacus in bi=
+bendum nunc Etiam eu dictum magna vvamus et vehi
+
+                                                    </div>
+                                                </td>
+                                            </tr>
+
+                                            <tr>
+                                                <td height=3D"15" style=3D"fo=
+nt-size: 15px; line-height: 15px;">&nbsp;</td>
+                                            </tr>
+
+                                            <tr>
+                                                <td align=3D"left">
+                                                    <table border=3D"0" align=
+=3D"left" cellpadding=3D"0" cellspacing=3D"0" class=3D"container590">
+                                                        <tbody>
+                                                            <tr>
+                                                                <td align=3D"=
+center">
+                                                                    <table al=
+ign=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0">
+                                                                        <tbod=
+y>
+                                                                            <=
+tr>
+                                                                             =
+   <td align=3D"center" class=3D"outlook-font" style=3D"color: #5c9085; font-=
+family: 'Source Sans Pro', Helvetica, Calibri, sans-serif; line-height: 22px;=
+">
+                                                                             =
+       <div style=3D"line-height: 22px;">
+                                                                             =
+           <a href=3D"" style=3D"color: #5c9085; text-decoration: none;">Read=
+ more</a>
+                                                                             =
+       </div>
+                                                                             =
+   </td>
+                                                                            <=
+/tr>
+                                                                        </tbo=
+dy>
+                                                                    </table>
+                                                                </td>
+                                                            </tr>
+                                                        </tbody>
+                                                    </table>
+                                                </td>
+                                            </tr>
+
+                                        </tbody>
+                                    </table>
+                                </td>
+                            </tr>
+
+                        </tbody>
+                    </table>
+                </td>
+            </tr>
+
+            <tr>
+                <td height=3D"60" style=3D"font-size: 60px; line-height: 60px=
+;">&nbsp;</td>
+            </tr>
+
+        </tbody>
+    </table>
+
+    <!-- =3D=3D=3D=3D=3D=3D=3D End Blog 2 Section =3D=3D=3D=3D=3D=3D=3D -->
+
+    <!-- =3D=3D=3D=3D=3D=3D=3D Footer =3D=3D=3D=3D=3D=3D -->
+    <table border=3D"0" width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" bg=
+color=3D"f8f9fa">
+
+        <tr>
+            <td height=3D"25" style=3D"font-size: 25px; line-height: 25px;">&=
+nbsp;</td>
+        </tr>
+
+        <tr>
+            <td align=3D"center">
+
+                <table border=3D"0" align=3D"center" width=3D"590" cellpaddin=
+g=3D"0" cellspacing=3D"0" class=3D"container590">
+                    <tr>
+                        <td align=3D"center" style=3D"color: #9c9c9c; font-si=
+ze: 13px; font-family: 'Titillium Web', Helvetica Neue, Calibri, sans-serif; =
+line-height: 24px;" class=3D"outlook-font align-center">
+                            Address Line 1,</br>
+                            Address Line 2,</br>
+                            Zip Code
+                        </td>
+                    </tr>
+                    <tr>
+                        <td height=3D"30" style=3D"font-size: 30px; line-heig=
+ht: 30px;">&nbsp;</td>
+                    </tr>
+                    <tr>
+                        <td align=3D"center" style=3D"color: #9c9c9c; font-si=
+ze: 13px; font-family: 'Titillium Web', Helvetica Neue, Calibri, sans-serif; =
+line-height: 24px;" class=3D"outlook-font align-center">
+                            You're receiving this email because you've signed=
+ up to receive updates from Karakol. If you'd prefer not to receive updates y=
+ou can <a href=3D"https://click.mailerlite.com/link/c/JJiNb4nzY1Esujel4ftRISN=
+w2Go-RvahxakpU46X5ZxiIoSys3_worWk5aGMCx783sswF9h6XzGfUagapFsAHYZWGrnJ_oxPhGrX=
+irIDUfJJFP" style=3D"color:#9c9c9c;">unsubscribe from all </a>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+
+        <tr>
+            <td height=3D"25" style=3D"font-size: 25px; line-height: 25px;">&=
+nbsp;</td>
+        </tr>
+
+    </table>
+    <!-- =3D=3D=3D=3D=3D=3D=3D Footer End =3D=3D=3D=3D=3D=3D -->
+
+
+<img src=3D"https://click.mailerlite.com/link/o/QWUkBB10bjWyUnRID1Waem_gvX0VD=
+otEewFimWU5d-X7KkPCeqK5DQmg3DE1FY8X7MTzmDtfCrvCVC_wt81dCneZfCJ7fzLcsqSFqOMJxl=
+aYD4" width=3D"1" height=3D"1" border=3D"0" alt=3D"" style=3D"height:1px !imp=
+ortant;width:1px !important;border-width:0 !important;margin:0 !important;pad=
+ding:0 !important"></body>
+
+</html>

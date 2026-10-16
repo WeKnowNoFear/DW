@@ -1,0 +1,87 @@
+From: Bright Smile Dental <appointments@brightsmiledental.com>
+To: customer@example.com
+Subject: Reminder: Your appointment with Dr. Patel on Tuesday, Oct 14 at 10:30 AM
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Appointment Reminder</title>
+<style>
+  body { margin: 0; padding: 0; background-color: #eef6f8; font-family: Arial, Helvetica, sans-serif; color: #263238; }
+  .container { max-width: 600px; margin: 0 auto; background-color: #ffffff; }
+  .header { background-color: #1a8fa3; padding: 24px; text-align: center; }
+  .header a { color: #ffffff; font-size: 24px; font-weight: bold; text-decoration: none; }
+  .content { padding: 32px 36px; }
+  h1 { font-size: 22px; color: #1a8fa3; margin: 0 0 16px; }
+  p { font-size: 15px; line-height: 1.6; margin: 0 0 16px; }
+  .card { background-color: #f3fafb; border: 1px solid #cfe8ec; border-radius: 10px; padding: 20px 24px; margin: 24px 0; }
+  .card td { font-size: 15px; padding: 6px 0; vertical-align: top; }
+  .label { color: #607d8b; width: 110px; }
+  .btn { display: inline-block; padding: 14px 26px; border-radius: 6px; font-weight: bold; font-size: 15px; text-decoration: none; margin: 6px; }
+  .btn-primary { background-color: #1a8fa3; color: #ffffff !important; }
+  .btn-secondary { background-color: #ffffff; color: #1a8fa3 !important; border: 2px solid #1a8fa3; }
+  .tips { font-size: 14px; color: #455a64; }
+  .tips li { margin-bottom: 6px; line-height: 1.5; }
+  .footer { background-color: #f5f7f8; padding: 24px 36px; font-size: 12px; color: #78909c; text-align: center; line-height: 1.6; }
+  .footer a { color: #78909c; }
+</style>
+</head>
+<body>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#eef6f8; padding: 24px 0;">
+  <tr>
+    <td align="center">
+      <table role="presentation" class="container" width="100%" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+          <td class="header"><a href="https://brightsmiledental.com">&#128513; Bright Smile Dental</a></td>
+        </tr>
+        <tr>
+          <td class="content">
+            <h1>Your appointment is coming up</h1>
+            <p>Hello,</p>
+            <p>This is a friendly reminder of your upcoming visit at Bright Smile Dental. We look forward to seeing you!</p>
+
+            <div class="card">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                <tr><td class="label">Date</td><td><strong>Tuesday, October 14</strong></td></tr>
+                <tr><td class="label">Time</td><td><strong>10:30 AM</strong></td></tr>
+                <tr><td class="label">Dentist</td><td>Dr. Patel</td></tr>
+                <tr><td class="label">Location</td><td>Bright Smile Dental<br>245 Maple Avenue, Suite 200</td></tr>
+              </table>
+            </div>
+
+            <p>Please let us know whether you can make it:</p>
+            <p style="text-align: center; margin: 24px 0;">
+              <a href="https://brightsmiledental.com/appointments/confirm" class="btn btn-primary">Confirm appointment</a>
+              <a href="https://brightsmiledental.com/appointments/reschedule" class="btn btn-secondary">Reschedule</a>
+            </p>
+
+            <p><strong>Before your visit</strong></p>
+            <ul class="tips">
+              <li>Please arrive 10 minutes early to check in.</li>
+              <li>Bring your insurance card and a photo ID.</li>
+              <li>Let us know about any changes to your health or medications.</li>
+            </ul>
+
+            <p>If you need to cancel, we kindly ask for at least 24 hours' notice so we can offer the time to another patient. You can also reach us at (555) 123-4567.</p>
+            <p>See you soon!<br>The Bright Smile Dental Team</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="footer">
+            Bright Smile Dental &middot; 245 Maple Avenue, Suite 200<br>
+            <a href="https://brightsmiledental.com">brightsmiledental.com</a> &middot; <a href="https://brightsmiledental.com/privacy">Privacy Policy</a><br>
+            You received this reminder because you have an upcoming appointment with us.
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+</body>
+</html>

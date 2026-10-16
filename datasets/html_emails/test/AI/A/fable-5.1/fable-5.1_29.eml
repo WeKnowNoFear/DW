@@ -1,0 +1,115 @@
+From: SkyTrail Travel <bookings@skytrail.travel>
+To: customer@example.com
+Subject: Booking confirmed: Lisbon to Prague, Nov 3 (Ref K7XQ2M)
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your booking is confirmed</title>
+<style>
+  body { margin: 0; padding: 0; background-color: #edf1f5; font-family: "Segoe UI", Roboto, Arial, sans-serif; color: #1c2a3a; }
+  .container { max-width: 620px; margin: 0 auto; background-color: #ffffff; }
+  .header { background-color: #0f2c4c; padding: 22px 30px; }
+  .header a { color: #ffffff; font-size: 22px; font-weight: 700; text-decoration: none; }
+  .header span { color: #5cc8ff; }
+  .banner { background-color: #e6f6ee; padding: 18px 30px; color: #1b7a4a; font-size: 16px; font-weight: 600; }
+  .section { padding: 24px 30px; border-bottom: 1px solid #edf1f5; }
+  h2 { font-size: 14px; text-transform: uppercase; letter-spacing: 1px; color: #6b7c8f; margin: 0 0 14px; }
+  p { font-size: 15px; line-height: 1.6; margin: 0 0 12px; }
+  .ref { font-size: 28px; font-weight: 700; letter-spacing: 4px; color: #0f2c4c; }
+  .flight td { font-size: 15px; }
+  .city { font-size: 26px; font-weight: 700; color: #0f2c4c; }
+  .muted { color: #6b7c8f; font-size: 13px; }
+  .info td { padding: 6px 0; font-size: 14px; vertical-align: top; }
+  .info .label { color: #6b7c8f; width: 45%; }
+  .btn { display: inline-block; background-color: #ff7a45; color: #ffffff !important; padding: 14px 30px; border-radius: 6px; font-weight: 700; font-size: 15px; text-decoration: none; }
+  .footer { padding: 24px 30px; font-size: 12px; color: #8696a8; text-align: center; line-height: 1.6; background-color: #f6f8fa; }
+  .footer a { color: #8696a8; }
+</style>
+</head>
+<body>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#edf1f5; padding: 24px 0;">
+  <tr>
+    <td align="center">
+      <table role="presentation" class="container" width="100%" cellpadding="0" cellspacing="0" border="0">
+        <tr><td class="header"><a href="https://skytrail.travel">Sky<span>Trail</span> Travel</a></td></tr>
+        <tr><td class="banner">&#10004; Your flight is booked! Have a great trip.</td></tr>
+        <tr>
+          <td class="section">
+            <p>Thank you for booking with SkyTrail Travel. Your reservation is confirmed and your e-ticket is ready. Please keep this email for your records.</p>
+            <p class="muted" style="margin: 16px 0 4px;">Booking reference</p>
+            <div class="ref">K7XQ2M</div>
+          </td>
+        </tr>
+        <tr>
+          <td class="section">
+            <h2>Flight details</h2>
+            <table role="presentation" width="100%" class="flight" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td width="40%" valign="top">
+                  <div class="city">LIS</div>
+                  <div>Lisbon</div>
+                  <div class="muted">Humberto Delgado Airport</div>
+                  <div style="margin-top: 8px;"><strong>08:15</strong></div>
+                  <div class="muted">Tue, 3 Nov 2026</div>
+                </td>
+                <td width="20%" align="center" valign="middle" style="color:#5cc8ff; font-size: 22px;">&#9992;<div class="muted">3h 25m<br>Direct</div></td>
+                <td width="40%" valign="top" align="right">
+                  <div class="city">PRG</div>
+                  <div>Prague</div>
+                  <div class="muted">V&aacute;clav Havel Airport</div>
+                  <div style="margin-top: 8px;"><strong>12:40</strong></div>
+                  <div class="muted">Tue, 3 Nov 2026</div>
+                </td>
+              </tr>
+            </table>
+            <p class="muted" style="margin-top: 16px;">Flight ST 2417 &middot; Economy &middot; Times shown are local</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="section">
+            <h2>Passenger</h2>
+            <table role="presentation" width="100%" class="info" cellpadding="0" cellspacing="0" border="0">
+              <tr><td class="label">Name</td><td><strong>Alex Morgan</strong></td></tr>
+              <tr><td class="label">Ticket number</td><td>176-2384719056</td></tr>
+              <tr><td class="label">Seat</td><td>14C (Aisle)</td></tr>
+              <tr><td class="label">Fare class</td><td>Economy Standard</td></tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td class="section">
+            <h2>Baggage allowance</h2>
+            <table role="presentation" width="100%" class="info" cellpadding="0" cellspacing="0" border="0">
+              <tr><td class="label">Personal item</td><td>1 &times; small bag (40 &times; 30 &times; 15 cm)</td></tr>
+              <tr><td class="label">Cabin bag</td><td>1 &times; 8 kg (55 &times; 40 &times; 20 cm)</td></tr>
+              <tr><td class="label">Checked baggage</td><td>1 &times; 23 kg</td></tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td class="section" style="text-align: center;">
+            <p>Need to add bags, choose a different seat, or update passenger details?</p>
+            <a href="https://skytrail.travel/manage-booking?ref=K7XQ2M" class="btn">Manage booking</a>
+            <p class="muted" style="margin-top: 16px;">Online check-in opens 48 hours before departure. Please arrive at the airport at least 2 hours before your flight.</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="footer">
+            Questions? Visit our <a href="https://skytrail.travel/help">Help Center</a>.<br>
+            SkyTrail Travel &middot; <a href="https://skytrail.travel/terms">Terms &amp; Conditions</a> &middot; <a href="https://skytrail.travel/privacy">Privacy</a><br>
+            This is a transactional email about your booking.
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+</body>
+</html>

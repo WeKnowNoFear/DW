@@ -1,0 +1,126 @@
+From: SkyTrail Travel <bookings@skytrail.travel>
+To: michael.thompson@email.com
+Subject: Flight Confirmation - Lisbon to Prague | Booking K7XQ2M
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Flight Booking Confirmation</title>
+</head>
+<body style="margin: 0; padding: 0; font-family: 'Segoe UI', Roboto, Arial, sans-serif; background-color: #f5f6f7;">
+    <div style="max-width: 600px; margin: 0 auto; background-color: #ffffff;">
+        <!-- Header -->
+        <div style="background: linear-gradient(135deg, #1a3a52 0%, #2d5a7b 100%); padding: 30px 20px; text-align: center;">
+            <h1 style="color: #ffffff; margin: 0; font-size: 26px; font-weight: 600;">SkyTrail</h1>
+            <p style="color: #a0c4d4; margin: 5px 0 0 0; font-size: 13px;">Your Journey Awaits</p>
+        </div>
+
+        <!-- Confirmation Banner -->
+        <div style="background-color: #d4edda; border-bottom: 2px solid #28a745; padding: 15px 30px; text-align: center;">
+            <p style="color: #155724; margin: 0; font-size: 14px; font-weight: 600;">✓ Booking Confirmed</p>
+        </div>
+
+        <!-- Main Content -->
+        <div style="padding: 35px 30px;">
+            <h2 style="color: #1a3a52; font-size: 22px; margin: 0 0 5px 0;">Your Flight is Booked!</h2>
+            <p style="color: #666; margin: 0 0 25px 0; font-size: 14px;">Confirmation #: <strong>K7XQ2M</strong></p>
+
+            <!-- Flight Summary -->
+            <div style="background: linear-gradient(135deg, #f0f4f8 0%, #d9e8f5 100%); border-radius: 8px; padding: 25px; margin: 25px 0;">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+                    <div>
+                        <p style="color: #1a3a52; margin: 0 0 5px 0; font-size: 24px; font-weight: 700;">LIS</p>
+                        <p style="color: #666; margin: 0; font-size: 13px;">Lisbon</p>
+                    </div>
+                    <div style="text-align: center; flex: 1; margin: 0 15px;">
+                        <div style="border-top: 2px solid #2d5a7b; margin: 10px 0;"></div>
+                        <p style="color: #2d5a7b; margin: 5px 0; font-size: 12px; font-weight: 600;">2h 30min</p>
+                    </div>
+                    <div style="text-align: right;">
+                        <p style="color: #1a3a52; margin: 0 0 5px 0; font-size: 24px; font-weight: 700;">PRG</p>
+                        <p style="color: #666; margin: 0; font-size: 13px;">Prague</p>
+                    </div>
+                </div>
+                <div style="border-top: 1px solid #b3d9e8; padding-top: 20px;">
+                    <p style="color: #1a3a52; margin: 0 0 15px 0; font-weight: 600; font-size: 14px;">Saturday, November 3, 2026</p>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                        <div>
+                            <p style="color: #666; margin: 0 0 5px 0; font-size: 12px; font-weight: 600; text-transform: uppercase;">Departure</p>
+                            <p style="color: #1a3a52; margin: 0 0 3px 0; font-size: 18px; font-weight: 700;">08:45</p>
+                            <p style="color: #666; margin: 0; font-size: 13px;">Humberto Delgado Airport</p>
+                        </div>
+                        <div>
+                            <p style="color: #666; margin: 0 0 5px 0; font-size: 12px; font-weight: 600; text-transform: uppercase;">Arrival</p>
+                            <p style="color: #1a3a52; margin: 0 0 3px 0; font-size: 18px; font-weight: 700;">11:15</p>
+                            <p style="color: #666; margin: 0; font-size: 13px;">Václav Havel Airport</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Flight Details -->
+            <div style="margin: 25px 0;">
+                <h3 style="color: #1a3a52; font-size: 15px; margin: 0 0 15px 0; font-weight: 600;">Flight Details</h3>
+                <div style="background-color: #f8f9fa; border-radius: 6px; overflow: hidden;">
+                    <div style="border-bottom: 1px solid #e0e0e0; padding: 12px 15px;">
+                        <p style="color: #666; margin: 0 0 3px 0; font-size: 12px; font-weight: 600;">AIRLINE & FLIGHT</p>
+                        <p style="color: #1a3a52; margin: 0; font-size: 14px; font-weight: 600;">SkyTrail Airlines | ST 2847</p>
+                    </div>
+                    <div style="border-bottom: 1px solid #e0e0e0; padding: 12px 15px;">
+                        <p style="color: #666; margin: 0 0 3px 0; font-size: 12px; font-weight: 600;">AIRCRAFT</p>
+                        <p style="color: #1a3a52; margin: 0; font-size: 14px;">Airbus A320</p>
+                    </div>
+                    <div style="border-bottom: 1px solid #e0e0e0; padding: 12px 15px;">
+                        <p style="color: #666; margin: 0 0 3px 0; font-size: 12px; font-weight: 600;">SEAT</p>
+                        <p style="color: #1a3a52; margin: 0; font-size: 14px; font-weight: 600;">12C (Window)</p>
+                    </div>
+                    <div style="padding: 12px 15px;">
+                        <p style="color: #666; margin: 0 0 3px 0; font-size: 12px; font-weight: 600;">CLASS</p>
+                        <p style="color: #1a3a52; margin: 0; font-size: 14px;">Economy</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Passenger Information -->
+            <h3 style="color: #1a3a52; font-size: 15px; margin: 25px 0 15px 0; font-weight: 600;">Passenger Information</h3>
+            <div style="background-color: #f8f9fa; border-radius: 6px; padding: 15px;">
+                <p style="color: #1a3a52; margin: 0; font-size: 14px; font-weight: 600;">Michael Thompson</p>
+                <p style="color: #666; margin: 5px 0 0 0; font-size: 13px;">Passport: Required for international travel</p>
+            </div>
+
+            <!-- Baggage Allowance -->
+            <div style="background-color: #fff3cd; border-left: 4px solid #ffc107; padding: 15px; margin: 25px 0;">
+                <h3 style="color: #856404; margin: 0 0 10px 0; font-size: 14px; font-weight: 600;">Baggage Allowance</h3>
+                <ul style="color: #856404; margin: 0; padding-left: 20px; font-size: 13px; line-height: 1.6;">
+                    <li><strong>Carry-on:</strong> 1 bag (55cm x 40cm x 20cm) + 1 personal item</li>
+                    <li><strong>Checked baggage:</strong> 1 bag (20 kg / 44 lbs)</li>
+                    <li>Additional baggage available for purchase</li>
+                </ul>
+            </div>
+
+            <!-- Check-in Reminder -->
+            <div style="background-color: #e7f3ff; border-left: 4px solid #0284c7; padding: 15px; margin: 25px 0;">
+                <p style="color: #0c4a6e; margin: 0; font-size: 13px; line-height: 1.6;"><strong>Check-in opens 24 hours before departure.</strong> We recommend arriving at the airport 2 hours before your flight. Check in online or at the airport counter.</p>
+            </div>
+
+            <!-- CTA Button -->
+            <div style="text-align: center; margin: 30px 0;">
+                <a href="https://skytrail.travel/bookings/K7XQ2M/manage" style="background-color: #2d5a7b; color: #ffffff; padding: 12px 40px; text-decoration: none; border-radius: 4px; font-weight: 600; display: inline-block; font-size: 15px;">MANAGE MY BOOKING</a>
+            </div>
+
+            <p style="color: #666; font-size: 13px; line-height: 1.6; margin: 25px 0 0 0;">Need help? Contact our support team at <a href="mailto:support@skytrail.travel" style="color: #2d5a7b; text-decoration: none;">support@skytrail.travel</a> or call <strong>+1 (555) 234-5678</strong>.</p>
+        </div>
+
+        <!-- Footer -->
+        <div style="background-color: #f8f9fa; padding: 20px 30px; text-align: center; border-top: 1px solid #e0e0e0;">
+            <p style="color: #666; font-size: 12px; margin: 0 0 8px 0;">SkyTrail Travel | Making Travel Easy</p>
+            <p style="color: #999; font-size: 11px; margin: 0;">© 2026 SkyTrail Travel Corp. | <a href="https://skytrail.travel/privacy" style="color: #2d5a7b; text-decoration: none;">Privacy</a> | <a href="https://skytrail.travel/terms" style="color: #2d5a7b; text-decoration: none;">Terms</a> | <a href="https://skytrail.travel/faq" style="color: #2d5a7b; text-decoration: none;">FAQ</a></p>
+        </div>
+    </div>
+</body>
+</html>

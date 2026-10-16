@@ -1,0 +1,88 @@
+From: The Long Read Weekly <editor@longreadweekly.com>
+To: subscriber@example.com
+Subject: The Long Read Weekly - This Week's Essential Essays
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Long Read Weekly</title>
+</head>
+<body style="font-family: Georgia, 'Times New Roman', serif; margin: 0; padding: 20px; background-color: #f9f7f4;">
+    <table style="max-width: 700px; margin: 0 auto; background-color: white; border-radius: 2px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.08);">
+        <tr>
+            <td style="padding: 50px 40px; background-color: #2c2416; text-align: center;">
+                <h1 style="color: #e8dcc8; margin: 0; font-size: 48px; font-weight: normal; letter-spacing: 4px;">THE LONG READ</h1>
+                <p style="color: #a89968; margin: 12px 0 0 0; font-size: 12px; letter-spacing: 2px; font-style: italic;">WEEKLY</p>
+                <p style="color: #7a6d5f; margin: 15px 0 0 0; font-size: 13px;">October 1, 2026</p>
+            </td>
+        </tr>
+        <tr>
+            <td style="padding: 0;">
+                <div style="padding: 40px; background-color: #e8dcc8; text-align: center; border-bottom: 1px solid #d4c9b8;">
+                    <p style="color: #2c2416; margin: 0; font-size: 13px; letter-spacing: 1px;">THIS WEEK'S FEATURED ESSAY</p>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td style="padding: 40px;">
+                <div style="margin-bottom: 40px;">
+                    <div style="background-color: #f0ebe3; padding: 0; border-radius: 2px; overflow: hidden; margin-bottom: 20px;">
+                        <img src="https://images.unsplash.com/photo-1507842217343-583f7270bfba?w=600&h=300&fit=crop" alt="Featured image" style="width: 100%; height: auto; display: block;">
+                    </div>
+
+                    <h2 style="color: #2c2416; font-size: 32px; margin: 0 0 15px 0; line-height: 1.3; font-weight: normal;">The Lost Art of Sustained Attention</h2>
+                    <p style="color: #7a6d5f; margin: 0 0 20px 0; font-size: 14px; line-height: 1.8;">
+                        In an age of infinite scrolling and algorithmic feeds, philosopher Catherine Wei explores how our capacity for deep reading has fundamentally changed—and what we might be losing in the process. A meditation on silence, solitude, and the future of human thought.
+                    </p>
+                    <a href="https://longreadweekly.com/articles/lost-art-attention" style="display: inline-block; color: #a89968; text-decoration: none; font-size: 13px; font-weight: bold; letter-spacing: 1px;">READ THE FULL ESSAY →</a>
+                </div>
+
+                <div style="border-top: 2px solid #e8dcc8; padding-top: 40px;">
+                    <h3 style="color: #2c2416; font-size: 18px; margin: 0 0 30px 0; letter-spacing: 2px; font-weight: normal;">MORE THIS WEEK</h3>
+
+                    <div style="margin-bottom: 30px; padding-bottom: 30px; border-bottom: 1px solid #e8dcc8;">
+                        <h4 style="color: #2c2416; font-size: 18px; margin: 0 0 8px 0; font-weight: normal;">The Rise of Vertical Farming</h4>
+                        <p style="color: #7a6d5f; margin: 0 0 10px 0; font-size: 13px;">How urban agriculture is reshaping our relationship with food production and sustainability.</p>
+                        <a href="https://longreadweekly.com/articles/vertical-farming" style="color: #a89968; text-decoration: none; font-size: 12px; font-weight: bold;">Read More →</a>
+                    </div>
+
+                    <div style="margin-bottom: 30px; padding-bottom: 30px; border-bottom: 1px solid #e8dcc8;">
+                        <h4 style="color: #2c2416; font-size: 18px; margin: 0 0 8px 0; font-weight: normal;">Reimagining Public Libraries for the Digital Age</h4>
+                        <p style="color: #7a6d5f; margin: 0 0 10px 0; font-size: 13px;">A look at how libraries worldwide are evolving as community hubs beyond books.</p>
+                        <a href="https://longreadweekly.com/articles/public-libraries" style="color: #a89968; text-decoration: none; font-size: 12px; font-weight: bold;">Read More →</a>
+                    </div>
+
+                    <div style="padding-bottom: 30px;">
+                        <h4 style="color: #2c2416; font-size: 18px; margin: 0 0 8px 0; font-weight: normal;">The Psychology of Solitude</h4>
+                        <p style="color: #7a6d5f; margin: 0 0 10px 0; font-size: 13px;">What recent research reveals about the mental and creative benefits of being alone.</p>
+                        <a href="https://longreadweekly.com/articles/psychology-solitude" style="color: #a89968; text-decoration: none; font-size: 12px; font-weight: bold;">Read More →</a>
+                    </div>
+                </div>
+
+                <div style="background-color: #f9f7f4; padding: 25px; border-radius: 2px; margin-top: 30px; border-left: 3px solid #a89968;">
+                    <h4 style="color: #2c2416; margin-top: 0; margin-bottom: 10px; font-size: 14px; font-weight: bold;">Editor's Note</h4>
+                    <p style="color: #666; margin: 0; font-size: 13px; line-height: 1.7;">
+                        This week we've curated stories about the spaces—both physical and mental—we inhabit. From the rise of vertical gardens to the quiet power of solitude, each essay reminds us that the most profound insights often come when we slow down and pay attention. Thank you for being here.
+                    </p>
+                    <p style="color: #999; margin: 15px 0 0 0; font-size: 12px;">— Margaret Stone, Editor</p>
+                </div>
+
+                <center style="margin-top: 35px;">
+                    <a href="https://longreadweekly.com/archive" style="display: inline-block; padding: 12px 30px; background-color: #2c2416; color: #e8dcc8; text-decoration: none; border-radius: 2px; font-size: 13px; font-weight: bold; letter-spacing: 1px;">VIEW THE ARCHIVE</a>
+                </center>
+
+                <div style="text-align: center; margin-top: 40px; padding-top: 30px; border-top: 1px solid #e8dcc8;">
+                    <p style="color: #999; font-size: 11px; margin: 0 0 5px 0;">© 2026 The Long Read Weekly</p>
+                    <p style="color: #999; font-size: 11px; margin: 0;">longreadweekly.com</p>
+                </div>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>

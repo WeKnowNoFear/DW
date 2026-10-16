@@ -1,0 +1,233 @@
+From: Penwise <noreply@penwise.com>
+To: customer@example.com
+Subject: A new phone number was added to your account
+Date: Tue, 06 Oct 2026 16:48:02 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en">
+<head>
+  <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8" />
+  <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1.=
+0" />
+  <meta name=3D"x-apple-disable-message-reformatting" content=3D"" />
+  <title>A new phone number was added</title>
+
+  <style type=3D"text/css">
+    body, table, td, a {
+      -webkit-text-size-adjust: 100%;
+      -ms-text-size-adjust: 100%;
+    }
+
+    table, td {
+      mso-table-lspace: 0pt;
+      mso-table-rspace: 0pt;
+    }
+
+    img {
+      border: 0;
+      outline: none;
+      text-decoration: none;
+    }
+
+    @media only screen and (max-width: 480px) {
+      .outer {
+        padding: 20px 16px !important;
+      }
+
+      .brand {
+        font-size: 22px !important;
+      }
+    }
+  </style>
+</head>
+
+<body style=3D"margin: 0; padding: 0; background-color: #ffffff; font-family:=
+ Arial, Helvetica, sans-serif; font-size: 16px; line-height: 24px; color: #15=
+1620;">
+
+  <!-- Preheader -->
+  <div style=3D"display: none; font-size: 1px; line-height: 1px; max-height: =
+0; max-width: 0; opacity: 0; overflow: hidden; mso-hide: all;">
+    A phone number ending in 4417 was linked to your Penwise account.
+  </div>
+
+  <!-- SES open tracking -->
+  <img alt=3D"" src=3D"https://r.mail.penwise.com/OP0/010101a3d9e41f07-c2a85b=
+3e-7f10-4b9d-8e64-1a0c5d2f9b78-000000/Yg4TrNv0Qm7KxBe2LsWp5ZoHcDa1Ju=3D452" s=
+tyle=3D"display: none; width: 1px; height: 1px;">
+
+  <table role=3D"presentation" width=3D"100%" border=3D"0" cellpadding=3D"0" =
+cellspacing=3D"0" style=3D"width: 100%; background-color: #ffffff;">
+    <tr>
+      <td class=3D"outer" align=3D"center" style=3D"padding: 24px 32px;">
+
+        <table role=3D"presentation" width=3D"100%" border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" style=3D"width: 100%; max-width: 650px; margin: 0 au=
+to;">
+
+          <!-- Brand header -->
+          <tr>
+            <td align=3D"center" style=3D"padding: 0 0 20px; border-bottom: 1=
+px solid #eeeeef;">
+              <table role=3D"presentation" border=3D"0" cellpadding=3D"0" cel=
+lspacing=3D"0" style=3D"margin: 0 auto;">
+                <tr>
+                  <td valign=3D"middle" style=3D"padding-right: 6px;">
+                    <img src=3D"https://penwise.com/assets/email/logo-32.png"=
+ width=3D"32" height=3D"32" alt=3D"" style=3D"display: block;" />
+                  </td>
+                  <td class=3D"brand" valign=3D"middle" style=3D"font-size: 2=
+8px; line-height: 32px; font-weight: 700; color: #0a0a0a;">
+                    Penwise
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Intro copy -->
+          <tr>
+            <td style=3D"padding-top: 20px; font-size: 16px; line-height: 24p=
+x; color: #242637;">
+
+              <p style=3D"margin: 0 0 14px;">
+                Hi there,
+              </p>
+
+              <p style=3D"margin: 0 0 14px;">
+                A new phone number was added to your Penwise account on <stro=
+ng>October 6, 2026 at 16:45 UTC</strong>. Phone numbers are used to verify si=
+gn-ins and recover access.
+              </p>
+
+            </td>
+          </tr>
+
+          <!-- Details block -->
+          <tr>
+            <td style=3D"padding: 8px 0 20px;">
+              <table role=3D"presentation" width=3D"100%" border=3D"0" cellpa=
+dding=3D"0" cellspacing=3D"0" style=3D"border: 1px solid #e8e9ec; border-radi=
+us: 12px;">
+                <tr>
+                  <td style=3D"padding: 16px 20px; font-size: 14px; line-heig=
+ht: 20px; color: #242637;">
+                    <div style=3D"color: #82838f;">New number</div>
+                    <div style=3D"font-weight: 700; color: #0a0a0a;">+1 (=E2=
+=80=A2=E2=80=A2=E2=80=A2) =E2=80=A2=E2=80=A2=E2=80=A2-4417</div>
+                  </td>
+                </tr>
+                <tr>
+                  <td style=3D"border-top: 1px solid #e8e9ec; padding: 16px 2=
+0px; font-size: 14px; line-height: 20px; color: #242637;">
+                    <div style=3D"color: #82838f;">Added from</div>
+                    <div style=3D"font-weight: 700; color: #0a0a0a;">Penwise =
+web app, Chicago, United States</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- CTA -->
+          <tr>
+            <td align=3D"center" style=3D"padding: 4px 0 22px;">
+              <table role=3D"presentation" border=3D"0" cellpadding=3D"0" cel=
+lspacing=3D"0" style=3D"margin: 0 auto;">
+                <tr>
+                  <td align=3D"center" bgcolor=3D"#2563eb" style=3D"backgroun=
+d-color: #2563eb; border-radius: 999px; mso-padding-alt: 14px 28px;">
+                    <a href=3D"https://click.mailerlite.com/link/c/Avmi0yI_bp=
+ZUGpEIqB1Bm80l8BboNimmfLaQ08Q0Hh_XpNgIxml1ABJhp3ZFBmDAC8yZj_LHzV-NIRzprIi_Vn1=
+L7dK3McgoJkzF-gI7vYroXE" target=3D"_blank" style=3D"display: inline-block; pa=
+dding: 14px 28px; border: 1px solid #2563eb; border-radius: 999px; background=
+-color: #2563eb; font-family: Arial, Helvetica, sans-serif; font-size: 17px; =
+line-height: 22px; font-weight: 700; color: #ffffff; text-decoration: none; t=
+ext-align: center; mso-padding-alt: 0;">
+                      Review security settings
+                    </a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Body copy -->
+          <tr>
+            <td style=3D"font-size: 16px; line-height: 24px; color: #242637;">
+
+              <p style=3D"margin: 0 0 14px;">
+                <strong>Not you?</strong> Remove the number and change your p=
+assword right away. If you can't sign in, use the support link in the same se=
+ttings page.
+              </p>
+
+              <p style=3D"margin: 22px 0 0;">
+                Thanks,<br />
+                The Penwise Team
+              </p>
+
+            </td>
+          </tr>
+
+          <!-- Divider -->
+          <tr>
+            <td style=3D"padding: 28px 0 22px;">
+              <table role=3D"presentation" width=3D"100%" border=3D"0" cellpa=
+dding=3D"0" cellspacing=3D"0">
+                <tr>
+                  <td style=3D"border-top: 1px solid #e8e9ec; font-size: 1px;=
+ line-height: 1px;">&#160;</td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Footer links -->
+          <tr>
+            <td align=3D"center">
+              <table role=3D"presentation" border=3D"0" cellpadding=3D"0" cel=
+lspacing=3D"0" style=3D"margin: 0 auto;">
+                <tr>
+                  <td style=3D"padding: 0 20px;">
+                    <a href=3D"https://click.mailerlite.com/link/c/iR771lT7KC=
+SPnCWGEcmXKVr34uNEL-ekNv5mguW_NscXYeI0E3KAhGI73_6mO4Xf0-aclwccsMzikebuUBBNCZR=
+K5bwp0xDXQQ279iJ3V5IMRu" target=3D"_blank" style=3D"color: #242637; text-deco=
+ration: underline;">Help center</a>
+                  </td>
+                  <td style=3D"padding: 0 20px;">
+                    <a href=3D"https://click.mailerlite.com/link/c/uOgCAY7ftv=
+7yUS685s4tR0y9M0WFJeUOA-xVBEjBNaFYf8z-7kRgXjFgXIfgxa_zyDgKgL_Ml2otD0VuzyDP_O5=
+GLVuT6IvC_5xdHEBJQAcCVn" target=3D"_blank" style=3D"color: #242637; text-deco=
+ration: underline;">X</a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Notice -->
+          <tr>
+            <td align=3D"center" style=3D"padding-top: 20px; font-size: 14px;=
+ line-height: 21px; color: #82838f;">
+              This is a security notice, so it can't be unsubscribed from.<br=
+ />
+              Penwise Labs Inc., 210 Pine St, Seattle, WA 98101
+            </td>
+          </tr>
+
+        </table>
+
+      </td>
+    </tr>
+  </table>
+
+<img src=3D"https://click.mailerlite.com/link/o/JX87oESdFUIBz2YTjFvaX36xm2vO3=
+R5GAM6QTag2ieO7t1PsGYkPYPMDpcTka2U1W4FrvXQTAAnrFpTwFbcRk20TsALDiJWR6Li1LMYxIC=
+pLzQ" width=3D"1" height=3D"1" border=3D"0" alt=3D"" style=3D"height:1px !imp=
+ortant;width:1px !important;border-width:0 !important;margin:0 !important;pad=
+ding:0 !important"></body>
+</html>

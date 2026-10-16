@@ -1,0 +1,93 @@
+From: Lyrasol <noreply@lyrasol.app>
+To: customer@example.com
+Subject: You're invited: live meditation webinar on Oct 24
+Date: Sat, 10 Oct 2026 10:20:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="x-apple-disable-message-reformatting">
+  <title>You're invited: live meditation webinar on Oct 24</title>
+  <style>
+    body { margin: 0; padding: 0; background-color: #f5f3ef; }
+    table { border-collapse: collapse; }
+    img { border: 0; display: block; }
+    a { color: #6d5bd0; }
+    @media only screen and (max-width: 620px) {
+      .container { width: 100% !important; }
+      .px { padding-left: 22px !important; padding-right: 22px !important; }
+    }
+  </style>
+</head>
+<body style="margin:0; padding:0; background-color:#f5f3ef;">
+  <div style="display:none; max-height:0; overflow:hidden; font-size:1px; line-height:1px; color:#f5f3ef;">
+    Join our free live session on calm focus with Lyrasol. Saturday, October 24, 18:00 UTC.
+  </div>
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f5f3ef;">
+    <tr>
+      <td align="center" style="padding: 32px 12px;">
+        <table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px; max-width:600px; background-color:#ffffff; border-radius:12px;">
+          <tr>
+            <td class="px" style="padding: 28px 40px 0 40px; font-family: Arial, Helvetica, sans-serif;">
+              <p style="margin:0; font-size:20px; font-weight:bold; color:#3b3572; letter-spacing:0.5px;">Lyrasol</p>
+            </td>
+          </tr>
+          <tr>
+            <td class="px" style="padding: 26px 40px 8px 40px; font-family: Arial, Helvetica, sans-serif;">
+              <p style="margin:0 0 10px 0; font-size:13px; font-weight:bold; color:#6d5bd0; text-transform:uppercase; letter-spacing:1px;">Live webinar</p>
+              <h1 style="margin:0 0 14px 0; font-size:26px; line-height:32px; color:#1f1b3a; font-weight:bold;">Finding calm focus in a busy day</h1>
+              <p style="margin:0 0 16px 0; font-size:15px; line-height:24px; color:#4b5563;">
+                Hello,
+              </p>
+              <p style="margin:0 0 16px 0; font-size:15px; line-height:24px; color:#4b5563;">
+                You are invited to a free 45-minute webinar with our lead teacher. We will practice a short breathing routine, talk about simple ways to stay present at work, and answer your questions live.
+              </p>
+            </td>
+          </tr>
+          <tr>
+            <td class="px" style="padding: 4px 40px 20px 40px; font-family: Arial, Helvetica, sans-serif;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f4f1fb; border-radius:10px;">
+                <tr>
+                  <td style="padding:18px 20px; font-family: Arial, Helvetica, sans-serif; font-size:14px; line-height:22px; color:#1f1b3a;">
+                    <strong>Date:</strong> Saturday, October 24, 2026<br>
+                    <strong>Time:</strong> 18:00 UTC (45 minutes)<br>
+                    <strong>Format:</strong> Online, live, with Q&amp;A<br>
+                    <strong>Price:</strong> Free for Lyrasol members and guests
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td class="px" align="left" style="padding: 4px 40px 28px 40px; font-family: Arial, Helvetica, sans-serif;">
+              <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td align="center" bgcolor="#6d5bd0" style="border-radius:8px;">
+                    <a href="https://lyrasol.app/webinars/calm-focus" target="_blank" style="display:inline-block; padding:14px 28px; font-family: Arial, Helvetica, sans-serif; font-size:16px; font-weight:bold; color:#ffffff; text-decoration:none; border-radius:8px;">Save my seat</a>
+                  </td>
+                </tr>
+              </table>
+              <p style="margin:16px 0 0 0; font-size:13px; line-height:20px; color:#6b7280;">
+                Seats are limited. The recording will be sent to everyone who registers, even if you cannot attend live.
+              </p>
+            </td>
+          </tr>
+          <tr>
+            <td class="px" style="padding: 20px 40px 28px 40px; background-color:#faf9f6; border-radius:0 0 12px 12px; font-family: Arial, Helvetica, sans-serif; font-size:12px; line-height:18px; color:#6b7280; text-align:center;">
+              <p style="margin:0 0 6px 0;">Lyrasol, meditation app · <a href="https://lyrasol.app" style="color:#6b7280;">lyrasol.app</a></p>
+              <p style="margin:0 0 6px 0;"><a href="https://lyrasol.app/settings/email" style="color:#6b7280;">Email preferences</a> &nbsp;·&nbsp; <a href="https://lyrasol.app/unsubscribe" style="color:#6b7280;">Unsubscribe</a></p>
+              <p style="margin:0;">&copy; 2026 Lyrasol</p>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

@@ -1,0 +1,135 @@
+From: Byte Sized <digest@bytesized.dev>
+To: marco.rossi@protonmail.com
+Subject: Byte Sized #87: Rust in the kernel, SQLite tricks, and the death of the junior dev myth
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Byte Sized #87</title>
+<style>
+  @media screen and (max-width:600px){
+    .container{width:100% !important;}
+    .px{padding-left:20px !important;padding-right:20px !important;}
+  }
+</style>
+</head>
+<body style="margin:0;padding:0;background-color:#f5f5f2;">
+<div style="display:none;max-height:0;overflow:hidden;">Five links worth your coffee break this week.</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f5f5f2;">
+  <tr>
+    <td align="center" style="padding:28px 10px;">
+      <table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:600px;background-color:#ffffff;border:1px solid #e4e4de;">
+        <tr>
+          <td class="px" style="padding:28px 40px 20px 40px;border-bottom:3px solid #111111;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td style="font-family:'SFMono-Regular',Menlo,Consolas,'Courier New',monospace;font-size:22px;font-weight:bold;color:#111111;">
+                  <a href="https://bytesized.dev" style="color:#111111;text-decoration:none;">&lt;byte_sized/&gt;</a>
+                </td>
+                <td align="right" style="font-family:'SFMono-Regular',Menlo,Consolas,'Courier New',monospace;font-size:12px;color:#777777;">
+                  Issue #87 · Oct 1, 2026
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td class="px" style="padding:28px 40px 8px 40px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">
+            <p style="margin:0 0 8px 0;font-size:16px;line-height:25px;color:#333333;">Hey there 👋</p>
+            <p style="margin:0;font-size:16px;line-height:25px;color:#333333;">Five things I read this week that are worth your time. As always, ~2 minutes each to skim, longer if you fall down the rabbit hole.</p>
+          </td>
+        </tr>
+
+        <!-- Link 1 -->
+        <tr>
+          <td class="px" style="padding:24px 40px 0 40px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">
+            <p style="margin:0 0 4px 0;font-family:Menlo,Consolas,'Courier New',monospace;font-size:12px;color:#e0592a;font-weight:bold;">01 · SYSTEMS</p>
+            <a href="https://bytesized.dev/r/87-1" style="font-size:18px;line-height:25px;font-weight:bold;color:#111111;text-decoration:none;">What it actually took to ship Rust drivers in the kernel</a>
+            <p style="margin:6px 0 0 0;font-size:15px;line-height:23px;color:#555555;">A maintainer's candid write-up on the review process, the unsafe boundaries and the cultural friction. Less hype, more trade-offs.</p>
+            <p style="margin:6px 0 0 0;font-size:12px;color:#999999;">lwn.net · 12 min read</p>
+          </td>
+        </tr>
+        <!-- Link 2 -->
+        <tr>
+          <td class="px" style="padding:24px 40px 0 40px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">
+            <p style="margin:0 0 4px 0;font-family:Menlo,Consolas,'Courier New',monospace;font-size:12px;color:#e0592a;font-weight:bold;">02 · DATABASES</p>
+            <a href="https://bytesized.dev/r/87-2" style="font-size:18px;line-height:25px;font-weight:bold;color:#111111;text-decoration:none;">SQLite pragmas you should probably be setting</a>
+            <p style="margin:6px 0 0 0;font-size:15px;line-height:23px;color:#555555;">WAL mode, busy timeouts, mmap size — a short checklist that turns SQLite from "toy" into a serious production database for most apps.</p>
+            <p style="margin:6px 0 0 0;font-size:12px;color:#999999;">blog · 6 min read</p>
+          </td>
+        </tr>
+        <!-- Link 3 -->
+        <tr>
+          <td class="px" style="padding:24px 40px 0 40px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">
+            <p style="margin:0 0 4px 0;font-family:Menlo,Consolas,'Courier New',monospace;font-size:12px;color:#e0592a;font-weight:bold;">03 · CAREER</p>
+            <a href="https://bytesized.dev/r/87-3" style="font-size:18px;line-height:25px;font-weight:bold;color:#111111;text-decoration:none;">No, AI didn't kill the junior developer</a>
+            <p style="margin:6px 0 0 0;font-size:15px;line-height:23px;color:#555555;">Hiring data from 400 engineering teams suggests the junior role is changing shape, not disappearing. Mentorship matters more than ever.</p>
+            <p style="margin:6px 0 0 0;font-size:12px;color:#999999;">newsletter · 9 min read</p>
+          </td>
+        </tr>
+        <!-- Link 4 -->
+        <tr>
+          <td class="px" style="padding:24px 40px 0 40px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">
+            <p style="margin:0 0 4px 0;font-family:Menlo,Consolas,'Courier New',monospace;font-size:12px;color:#e0592a;font-weight:bold;">04 · FRONTEND</p>
+            <a href="https://bytesized.dev/r/87-4" style="font-size:18px;line-height:25px;font-weight:bold;color:#111111;text-decoration:none;">CSS anchor positioning is finally everywhere</a>
+            <p style="margin:6px 0 0 0;font-size:15px;line-height:23px;color:#555555;">Tooltips and popovers without a single line of JavaScript positioning logic. Interactive demos included.</p>
+            <p style="margin:6px 0 0 0;font-size:12px;color:#999999;">web.dev · 7 min read</p>
+          </td>
+        </tr>
+        <!-- Link 5 -->
+        <tr>
+          <td class="px" style="padding:24px 40px 28px 40px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">
+            <p style="margin:0 0 4px 0;font-family:Menlo,Consolas,'Courier New',monospace;font-size:12px;color:#e0592a;font-weight:bold;">05 · TOOLING</p>
+            <a href="https://bytesized.dev/r/87-5" style="font-size:18px;line-height:25px;font-weight:bold;color:#111111;text-decoration:none;">I replaced my Makefiles with a 40-line script</a>
+            <p style="margin:6px 0 0 0;font-size:15px;line-height:23px;color:#555555;">A pragmatic take on task runners: when Make is the right tool, when it's not, and what a minimal alternative looks like.</p>
+            <p style="margin:6px 0 0 0;font-size:12px;color:#999999;">github · 4 min read</p>
+          </td>
+        </tr>
+
+        <!-- Sponsor -->
+        <tr>
+          <td class="px" style="padding:0 40px 28px 40px;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#fff8e6;border:1px dashed #e8c66a;">
+              <tr>
+                <td style="padding:20px 22px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">
+                  <p style="margin:0 0 8px 0;font-family:Menlo,Consolas,'Courier New',monospace;font-size:11px;letter-spacing:1px;color:#9a7a1c;text-transform:uppercase;">Sponsored</p>
+                  <p style="margin:0 0 6px 0;font-size:16px;font-weight:bold;color:#111111;">Stackwatch — logs, traces and metrics in one tab</p>
+                  <p style="margin:0 0 12px 0;font-size:14px;line-height:22px;color:#555555;">Set up observability in under 5 minutes with OpenTelemetry. Free for up to 50 GB/month — no credit card required.</p>
+                  <a href="https://bytesized.dev/sponsor/stackwatch-87" style="font-size:14px;font-weight:bold;color:#e0592a;text-decoration:none;">Try Stackwatch free &rarr;</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <tr>
+          <td class="px" style="padding:0 40px 28px 40px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">
+            <p style="margin:0 0 6px 0;font-size:15px;line-height:23px;color:#333333;">That's it for this week. Found something great? Just reply — the best reader submissions make the next issue.</p>
+            <p style="margin:0;font-size:15px;line-height:23px;color:#333333;">— Lena, Byte Sized</p>
+          </td>
+        </tr>
+
+        <!-- Footer -->
+        <tr>
+          <td class="px" align="center" style="padding:22px 40px;background-color:#111111;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">
+            <p style="margin:0 0 8px 0;font-size:12px;line-height:18px;color:#aaaaaa;">
+              <a href="https://bytesized.dev/archive" style="color:#ffffff;text-decoration:none;">Archive</a> &nbsp;·&nbsp;
+              <a href="https://bytesized.dev/sponsor" style="color:#ffffff;text-decoration:none;">Sponsor an issue</a> &nbsp;·&nbsp;
+              <a href="https://bytesized.dev/share?ref=87" style="color:#ffffff;text-decoration:none;">Share with a friend</a>
+            </p>
+            <p style="margin:0;font-size:12px;line-height:18px;color:#888888;">You're receiving this because you subscribed at bytesized.dev.<br>
+              <a href="https://bytesized.dev/unsubscribe?id=mr-48213" style="color:#aaaaaa;text-decoration:underline;">Unsubscribe</a> · <a href="https://bytesized.dev/preferences" style="color:#aaaaaa;text-decoration:underline;">Update preferences</a></p>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+</body>
+</html>

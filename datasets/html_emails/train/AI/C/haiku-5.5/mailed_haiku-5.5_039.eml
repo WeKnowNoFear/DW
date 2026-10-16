@@ -1,0 +1,156 @@
+From: Nextro <noreply@nextro.io>
+To: customer@example.com
+Subject: We couldn't process your payment
+Date: Mon, 12 Oct 2026 10:25:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en">
+<head>
+<meta charset=3D"UTF-8">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1">
+<meta name=3D"x-apple-disable-message-reformatting">
+<title>We couldn't process your payment</title>
+<style>
+body { margin: 0; padding: 0; background-color: #f5f5f4; }
+table { border-collapse: collapse; }
+a { color: #7c3aed; }
+@media only screen and (max-width: 620px) {
+  .container { width: 100% !important; }
+  .px { padding-left: 20px !important; padding-right: 20px !important; }
+  .btn { width: 100% !important; }
+}
+</style>
+</head>
+<body style=3D"margin:0; padding:0; background-color:#f5f5f4; font-family:Ari=
+al, Helvetica, sans-serif; color:#1f2937;">
+<div style=3D"display:none; max-height:0; overflow:hidden;">Your card was dec=
+lined. Update your payment method within 7 days to keep your access.</div>
+
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" border=3D"0" style=3D"background-color:#f5f5f4;">
+  <tr>
+    <td align=3D"center" style=3D"padding:28px 12px;">
+      <table role=3D"presentation" class=3D"container" width=3D"600" cellpadd=
+ing=3D"0" cellspacing=3D"0" border=3D"0" style=3D"width:600px; max-width:600p=
+x; background-color:#ffffff; border-radius:8px;">
+
+        <tr>
+          <td class=3D"px" style=3D"padding:24px 40px; border-bottom:1px soli=
+d #e7e5e4;">
+            <span style=3D"font-size:22px; font-weight:bold; color:#7c3aed;">=
+Nextro</span>
+          </td>
+        </tr>
+
+        <tr>
+          <td class=3D"px" style=3D"padding:32px 40px 8px 40px;">
+            <h1 style=3D"margin:0 0 16px 0; font-size:24px; line-height:1.3; =
+color:#1c1917;">Your payment didn't go through</h1>
+            <p style=3D"margin:0 0 16px 0; font-size:16px; line-height:1.6; c=
+olor:#44403c;">
+              Hi, we tried to renew your Nextro subscription, but your bank d=
+eclined the payment. Your courses are still available for now. Please update =
+your payment method within 7 days to avoid interruption.
+            </p>
+          </td>
+        </tr>
+
+        <tr>
+          <td class=3D"px" style=3D"padding:8px 40px 20px 40px;">
+            <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cel=
+lspacing=3D"0" border=3D"0" style=3D"background-color:#fafaf9; border:1px sol=
+id #e7e5e4; border-radius:6px;">
+              <tr>
+                <td style=3D"padding:14px 18px; font-size:14px; color:#78716c=
+;">Plan</td>
+                <td style=3D"padding:14px 18px; font-size:14px; color:#1c1917=
+; font-weight:bold; text-align:right;">Full Stack Bootcamp, monthly</td>
+              </tr>
+              <tr>
+                <td style=3D"padding:14px 18px; font-size:14px; color:#78716c=
+; border-top:1px solid #e7e5e4;">Amount due</td>
+                <td style=3D"padding:14px 18px; font-size:14px; color:#1c1917=
+; font-weight:bold; text-align:right; border-top:1px solid #e7e5e4;">$79.00</=
+td>
+              </tr>
+              <tr>
+                <td style=3D"padding:14px 18px; font-size:14px; color:#78716c=
+; border-top:1px solid #e7e5e4;">Access ends</td>
+                <td style=3D"padding:14px 18px; font-size:14px; color:#1c1917=
+; font-weight:bold; text-align:right; border-top:1px solid #e7e5e4;">October =
+19, 2026</td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <tr>
+          <td class=3D"px" style=3D"padding:0 40px 12px 40px;">
+            <p style=3D"margin:0 0 16px 0; font-size:15px; line-height:1.6; c=
+olor:#44403c;">
+              Common reasons for a declined payment are an expired card, insu=
+fficient funds or a bank security check. Updating your card usually takes les=
+s than a minute.
+            </p>
+          </td>
+        </tr>
+
+        <tr>
+          <td class=3D"px" align=3D"center" style=3D"padding:8px 40px 32px 40=
+px;">
+            <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" =
+border=3D"0" class=3D"btn">
+              <tr>
+                <td align=3D"center" style=3D"background-color:#7c3aed; borde=
+r-radius:6px;">
+                  <a href=3D"https://click.mailerlite.com/link/c/iKfBPkS5Cea8=
+L0UqJDMykkNVcZNODBMP0tJbnCR3H1KbTrtvM9LysC0vvOQQkmJeWIgbaX8K7mjtenin3sxgSVYJo=
+aD6b9eMswmbQ0ium9SvUG" target=3D"_blank" style=3D"display:inline-block; paddi=
+ng:14px 30px; font-size:16px; font-weight:bold; color:#ffffff; text-decoratio=
+n:none;">Update payment method</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <tr>
+          <td class=3D"px" style=3D"padding:20px 40px; background-color:#fafa=
+f9; border-top:1px solid #e7e5e4; border-radius:0 0 8px 8px;">
+            <p style=3D"margin:0 0 6px 0; font-size:13px; line-height:1.5; co=
+lor:#78716c; text-align:center;">
+              Questions about billing? Reply to this email or visit our <a hr=
+ef=3D"https://click.mailerlite.com/link/c/-h4AULI6qVmqpqc0UPab9enMBaVM4kZBJHp=
+OnDXmtNez2dpx8x6an-2fvGbqZEP26VRumehZri239fysD6qTayLegk8fN5ZKfbFlWgWdys0lxG" =
+style=3D"color:#78716c;">billing help page</a>.
+            </p>
+            <p style=3D"margin:0; font-size:12px; line-height:1.5; color:#a8a=
+29e; text-align:center;">
+              Nextro. You receive this email because you have an active subsc=
+ription.
+            </p>
+          </td>
+        </tr>
+
+      </table>
+    </td>
+  </tr>
+</table>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" border=3D"0"><tr><td align=3D"center" style=3D"padding:20px;font-family:Ar=
+ial,sans-serif;font-size:11px;line-height:150%;color:#8a8a8a">You received th=
+is email because you subscribed to nextro.<br><a href=3D"https://click.mailer=
+lite.com/link/c/HyC5NS13v9CG9f4rK3xQ-21qhRQdW9rqDXbERvyBk1r99dr_GwxFnyk6mrEh3=
+SSyzTn5MWLXN3-nK6nMDVl1o-vIaOFG65syiCDzWmKBLO2MX_" style=3D"color:#8a8a8a">Un=
+subscribe</a> | <a href=3D"https://click.mailerlite.com/link/c/jlRyV9CbAAGiWb=
+MXvg9eRejJr9OUvZEUHgQ_dkF0FvHCIQ7lV20kLqRhH0kZn9jBx-oJ-nkOXEb1g03kymxoq6G1WEP=
+nWkryK2ojrYAAyee3Ss" style=3D"color:#8a8a8a">Manage preferences</a></td></tr>=
+</table><img src=3D"https://click.mailerlite.com/link/o/tDaaIXCMk1TO2l3kIfqiv=
+dzbw6B2zWR08VZXTGxePtu5OaMK1PW5eo1sTMjZTMiJLoWWcSxT4CJRbBfAsHIhbiOGuukMzuAa8J=
+7KSyIaph7Lgs" width=3D"1" height=3D"1" border=3D"0" alt=3D"" style=3D"height:=
+1px !important;width:1px !important;border-width:0 !important;margin:0 !impor=
+tant;padding:0 !important"></body>
+</html>

@@ -1,0 +1,97 @@
+From: Кедр Сервис <noreply@kedr-service.ru>
+To: customer@example.com
+Subject: Код подтверждения для входа
+Date: Sat, 10 Oct 2026 12:31:00 +0300
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html>
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+        <meta property="og:title" content="Код подтверждения для входа" />
+        <title>Код подтверждения для входа</title>
+        <style type="text/css">
+            #outlook a { padding: 0; }
+            body { width: 100% !important; -webkit-text-size-adjust: none; margin: 0; padding: 0; }
+            img { border: 0; height: auto; line-height: 100%; outline: none; text-decoration: none; }
+            table td { border-collapse: collapse; }
+            #backgroundTable { height: 100% !important; margin: 0; padding: 0; width: 100% !important; }
+            body, #backgroundTable { background-color: #F4F7F5; }
+            #templateContainer { border: 1px solid #D5E0D9; }
+            h1, .h1 { color: #1E2B24; display: block; font-family: Arial, sans-serif; font-size: 26px; font-weight: bold; line-height: 110%; margin: 0 0 12px 0; text-align: left; }
+            .bodyContent div { color: #3C4A42; font-family: Arial, sans-serif; font-size: 15px; line-height: 160%; text-align: left; }
+            .code { color: #1E2B24; font-family: 'Courier New', Courier, monospace; font-size: 36px; font-weight: bold; letter-spacing: 8px; }
+            .footerContent div { color: #7C8A82; font-family: Arial, sans-serif; font-size: 12px; line-height: 150%; text-align: left; }
+            .footerContent div a { color: #2E7D5B; text-decoration: underline; }
+            #templateHeader { background-color: #2E7D5B; }
+            .headerContent { color: #FFFFFF; font-family: Arial, sans-serif; font-size: 22px; font-weight: bold; padding: 22px 0; text-align: center; }
+            .bodyContent { background-color: #FFFFFF; }
+            #templateFooter { background-color: #F4F7F5; }
+            @media only screen and (max-width: 480px) {
+                .code { font-size: 30px !important; letter-spacing: 5px !important; }
+            }
+        </style>
+    </head>
+    <body leftmargin="0" marginwidth="0" topmargin="0" marginheight="0" offset="0">
+        <center>
+            <table border="0" cellpadding="0" cellspacing="0" height="100%" width="100%" id="backgroundTable">
+                <tr>
+                    <td align="center" valign="top">
+                        <table border="0" cellpadding="0" cellspacing="0" width="600" id="templateContainer">
+                            <tr>
+                                <td align="center" valign="top">
+                                    <table border="0" cellpadding="0" cellspacing="0" width="600" id="templateHeader">
+                                        <tr>
+                                            <td class="headerContent">Кедр Сервис</td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td align="center" valign="top">
+                                    <table border="0" cellpadding="0" cellspacing="0" width="600" class="bodyContent">
+                                        <tr>
+                                            <td valign="top" style="padding: 36px 40px;">
+                                                <div>
+                                                    <h1 class="h1">Код для входа</h1>
+                                                    <p style="margin: 0 0 18px 0;">Здравствуйте! Чтобы войти в личный кабинет Кедр Сервис, введите этот код на странице входа:</p>
+                                                    <table border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #F4F7F5; border: 1px solid #D5E0D9;">
+                                                        <tr>
+                                                            <td align="center" style="padding: 22px 10px;">
+                                                                <span class="code">482 913</span>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                    <p style="margin: 18px 0 8px 0;">Код действует <strong>10 минут</strong>. Никому его не сообщайте, в том числе сотрудникам сервиса.</p>
+                                                    <p style="margin: 0 0 18px 0;">Если вы не пытались войти, просто проигнорируйте это письмо. Пароль от аккаунта никто не увидит и не изменит.</p>
+                                                    <p style="margin: 0;">Запрос получен 10 октября 2026 в 12:31 по московскому времени, с устройства Android в Казани.</p>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td align="center" valign="top">
+                                    <table border="0" cellpadding="0" cellspacing="0" width="600" id="templateFooter">
+                                        <tr>
+                                            <td valign="top" class="footerContent" style="padding: 24px 40px;">
+                                                <div>
+                                                    ООО «Кедр Сервис», 420097, Казань, ул. Сибирский тракт, 7<br />
+                                                    Письмо отправлено автоматически, отвечать на него не нужно.<br />
+                                                    <a href="https://kedr-service.ru/help">Помощь</a> | <a href="https://kedr-service.ru/security">Безопасность аккаунта</a>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+        </center>
+    </body>
+</html>

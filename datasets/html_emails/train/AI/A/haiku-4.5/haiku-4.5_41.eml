@@ -1,0 +1,83 @@
+From: Lotus Flow <events@lotusflow.yoga>
+To: subscriber@example.com
+Subject: November Class Schedule - New Teacher Spotlight
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lotus Flow - November Classes</title>
+</head>
+<body style="font-family: Georgia, serif; margin: 0; padding: 20px; background-color: #f5f1e8;">
+    <table style="max-width: 600px; margin: 0 auto; background-color: white; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+        <tr>
+            <td style="padding: 40px 30px; background: linear-gradient(135deg, #8b7355 0%, #d4a574 100%); text-align: center;">
+                <h1 style="color: white; margin: 0; font-size: 32px;">Lotus Flow</h1>
+                <p style="color: #f5f1e8; margin: 8px 0 0 0; font-size: 14px;">November Class Schedule</p>
+            </td>
+        </tr>
+        <tr>
+            <td style="padding: 30px;">
+                <h2 style="color: #8b7355; font-size: 24px; margin-top: 0;">Welcome to November!</h2>
+                <p style="color: #555; line-height: 1.6; margin-bottom: 25px;">Discover our full November schedule and meet our newest instructor joining the Lotus Flow family.</p>
+
+                <div style="background-color: #f9f6f2; padding: 20px; border-left: 4px solid #d4a574; margin-bottom: 25px; border-radius: 4px;">
+                    <h3 style="color: #8b7355; margin-top: 0;">Meet Sarah Chen</h3>
+                    <p style="color: #666; margin: 0; line-height: 1.6;">Sarah is a certified yoga instructor with 8 years of experience in vinyasa flow and mindfulness meditation. She brings warmth, precision, and a passion for helping students find their inner peace. Join her for "Flow & Meditation" every Monday at 6 PM starting November 4th.</p>
+                </div>
+
+                <h3 style="color: #8b7355; font-size: 18px; margin-top: 25px; margin-bottom: 15px;">November Class Schedule</h3>
+                <table style="width: 100%; border-collapse: collapse; margin-bottom: 25px;">
+                    <tr style="background-color: #8b7355;">
+                        <th style="padding: 12px; text-align: left; color: white; border-bottom: 2px solid #8b7355;">Class</th>
+                        <th style="padding: 12px; text-align: left; color: white; border-bottom: 2px solid #8b7355;">Day</th>
+                        <th style="padding: 12px; text-align: left; color: white; border-bottom: 2px solid #8b7355;">Time</th>
+                        <th style="padding: 12px; text-align: left; color: white; border-bottom: 2px solid #8b7355;">Instructor</th>
+                    </tr>
+                    <tr style="background-color: #fafaf8;">
+                        <td style="padding: 12px; border-bottom: 1px solid #e8e4dd;">Gentle Yoga</td>
+                        <td style="padding: 12px; border-bottom: 1px solid #e8e4dd;">Mon, Wed</td>
+                        <td style="padding: 12px; border-bottom: 1px solid #e8e4dd;">9:00 AM</td>
+                        <td style="padding: 12px; border-bottom: 1px solid #e8e4dd;">Maria</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 12px; border-bottom: 1px solid #e8e4dd;">Flow & Meditation</td>
+                        <td style="padding: 12px; border-bottom: 1px solid #e8e4dd;">Mon, Thu</td>
+                        <td style="padding: 12px; border-bottom: 1px solid #e8e4dd;">6:00 PM</td>
+                        <td style="padding: 12px; border-bottom: 1px solid #e8e4dd;">Sarah</td>
+                    </tr>
+                    <tr style="background-color: #fafaf8;">
+                        <td style="padding: 12px; border-bottom: 1px solid #e8e4dd;">Vinyasa Power</td>
+                        <td style="padding: 12px; border-bottom: 1px solid #e8e4dd;">Tue, Fri</td>
+                        <td style="padding: 12px; border-bottom: 1px solid #e8e4dd;">5:30 PM</td>
+                        <td style="padding: 12px; border-bottom: 1px solid #e8e4dd;">James</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 12px; border-bottom: 1px solid #e8e4dd;">Restorative Yoga</td>
+                        <td style="padding: 12px; border-bottom: 1px solid #e8e4dd;">Sat</td>
+                        <td style="padding: 12px; border-bottom: 1px solid #e8e4dd;">10:00 AM</td>
+                        <td style="padding: 12px; border-bottom: 1px solid #e8e4dd;">Maria</td>
+                    </tr>
+                    <tr style="background-color: #fafaf8;">
+                        <td style="padding: 12px;">Private Sessions</td>
+                        <td style="padding: 12px;">By Request</td>
+                        <td style="padding: 12px;">Flexible</td>
+                        <td style="padding: 12px;">All</td>
+                    </tr>
+                </table>
+
+                <center style="margin-top: 30px;">
+                    <a href="https://lotusflow.yoga/book" style="display: inline-block; padding: 14px 40px; background-color: #d4a574; color: white; text-decoration: none; border-radius: 4px; font-weight: bold; font-size: 16px;">Book a Class</a>
+                </center>
+
+                <p style="color: #999; font-size: 12px; text-align: center; margin-top: 25px;">© 2026 Lotus Flow. All rights reserved. | lotusflow.yoga</p>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>

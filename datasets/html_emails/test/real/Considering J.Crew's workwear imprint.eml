@@ -1,0 +1,1927 @@
+Delivered-To: sasacuvahin269@gmail.com
+Received: by 2002:a05:7208:53d4:b0:10d:ced4:6daf with SMTP id u20csp4701823rbd;
+        Mon, 5 Oct 2026 13:38:28 -0700 (PDT)
+X-Received: by 2002:a05:7300:c7c2:b0:351:433a:acfd with SMTP id 5a478bee46e88-351433aaef4mr1146500eec.38.1791232707594;
+        Mon, 05 Oct 2026 13:38:27 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1791232707; cv=none;
+        d=google.com; s=arc-20260327;
+        b=cuECCXhepWFcaVhjEEUVqzwnih1TgAxlxAlegLxbgeKa24QgUsd4qYnpLfrvvljDSk
+         1oGLZ4rDgGUE15lL4OxX+Fkrft3MIKLHCwUGHKv8u/mpTs8gtlMxD2S4s6U9CEwIuxiQ
+         VT87JC9/xG7F3JojofK0pWRe7AZBN4/NEbEZWKuYPhxE3tdWOlEUatBjtOaCHN7hWA/1
+         y4d9YfvevXyM27h4D7NVRncTwzIPllqGrb/VtQWtyGiWruiCLPZXSczliNxAn2g4RdtU
+         GO8BLyM572wtdB0ltTXtDAWh4xvhiIN/lqCSVgM3uuJVQ7pWqviO9Wn9Mm9+W82IXISj
+         gjVA==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=reply-to:subject:mime-version:date:to:list-unsubscribe-post
+         :list-unsubscribe:message-id:from:dkim-signature;
+        bh=NuRCqNUnNK6Y3Euort2hfNM7el8yacHD/rpcIwQMI1o=;
+        fh=MC6kh9XPLNhTtMy0ttcNwTqGCMd1RoPQz4K/YcbMwp4=;
+        b=jckLn6NH1xXvq5VsE2xBpI6NpnEjz1FfghZlha/pR7XV9wia6DNsSzuBXtpPaS46DB
+         3o7klj6qxbY5d/1wT8Ipa3z5ZjvoKm8bFT7Ix+qapEMKCZS6MozPkU7805qXfYBgaeSH
+         6Oyd3+tyhh2ULplVDqZWVDuOx24k9yCC272Sy78DumqM+t+qUOUYGLAdFO57VDn2cHBi
+         8muTc/+l6qCdTDcUnSSdbyUAuoRZtSUvx/WI+wfBJkbajMUdsrd3RQgbSE1xqs6UNoSh
+         05lunQNoOE4WhawH8s6NK62x+04Mvcl0IYplYteBk0hPwPnbNPEzJiq9KFlajHAS01a/
+         /+Xg==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@email.insidehook.com header.s=scph0324 header.b=NaxKDxbq;
+       spf=pass (google.com: domain of msprvs1=20738rkfj7xwh=bounces-266693-1207@email.insidehook.com designates 137.22.236.146 as permitted sender) smtp.mailfrom="msprvs1=20738rKFJ7Xwh=bounces-266693-1207@email.insidehook.com";
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=email.insidehook.com
+Return-Path: <msprvs1=20738rKFJ7Xwh=bounces-266693-1207@email.insidehook.com>
+Received: from h63umvww.email.insidehook.com (h63umvww.email.insidehook.com. [137.22.236.146])
+        by mx.google.com with ESMTPS id 5a478bee46e88-35146a444f2si913909eec.41.2026.10.05.13.38.27
+        for <sasacuvahin269@gmail.com>
+        (version=TLS1_2 cipher=ECDHE-ECDSA-AES128-GCM-SHA256 bits=128/128);
+        Mon, 05 Oct 2026 13:38:27 -0700 (PDT)
+Received-SPF: pass (google.com: domain of msprvs1=20738rkfj7xwh=bounces-266693-1207@email.insidehook.com designates 137.22.236.146 as permitted sender) client-ip=137.22.236.146;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@email.insidehook.com header.s=scph0324 header.b=NaxKDxbq;
+       spf=pass (google.com: domain of msprvs1=20738rkfj7xwh=bounces-266693-1207@email.insidehook.com designates 137.22.236.146 as permitted sender) smtp.mailfrom="msprvs1=20738rKFJ7Xwh=bounces-266693-1207@email.insidehook.com";
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=email.insidehook.com
+X-MSFBL: MrAERgcgp+/TUyzZFWHtEFE6E5Rgi3jZsVbuvydC6n0=|eyJjdXN0b21lcl9pZCI
+	6IjI2NjY5MyIsInIiOiJzYXNhY3V2YWhpbjI2OUBnbWFpbC5jb20iLCJzdWJhY2N
+	vdW50X2lkIjoiMTIwNyIsInRlbmFudF9pZCI6InNwYyIsIm1lc3NhZ2VfaWQiOiI
+	2YWJlYzMwYWM0NmFhZGFkNzBlZSJ9
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+	d=email.insidehook.com; s=scph0324; t=1791232707;
+	i=@email.insidehook.com;
+	bh=NuRCqNUnNK6Y3Euort2hfNM7el8yacHD/rpcIwQMI1o=;
+	h=From:Message-ID:List-Unsubscribe:List-Unsubscribe-Post:To:Date:
+	 Content-Type:Subject:From:To:Cc:Subject:Feedback-Id;
+	b=NaxKDxbqm5Yr3CRxnLRVIoTORJjYBVQHQZtwY8jyrR83QjTiJb/TdTLdiHbMnPv53
+	 zsLqzFrrleDDG06//6a5AOUz8vZd/jOLRYjKQS0KKBlOU7WjpKauSCeSBak09jwI9X
+	 KW6GFF+emvlDxgkAFKciEYNRu7uL+YtMXb1uVrNk=
+Received: from [10.90.46.139] ([10.90.46.139])
+	by i-02dde23a729d907ed.mta1vrest.sd.prd.sparkpost (ecelerity 5.3.0.76435 r(msys-ecelerity:tags/5.3.0.19)) with REST
+	id EE/07-17137-3CA04CA6; Mon, 05 Oct 2026 20:38:27 +0000
+From: "Paolo Sandoval at The Goods" <today@email.insidehook.com>
+Message-ID: <EE.07.17137.3CA04CA6@i-02dde23a729d907ed.mta1vrest.sd.prd.sparkpost>
+List-Unsubscribe: <https://07.emailinboundprocessing.com/enc_user/list_unsubscribe?d=%241%24iXQmHreSx61QIN7BjcMi2A%3D%3D%244PCNQJMrJmFuCy%2FgHDqyBt5yn3Z8z6v7quJAVbhdpvBxMXzwkPV%2Br2vVpix0%0ASr%2FSP%2BuxQzb2o8nu9cUQI9ll8vA34q2Q5PcjeEg08GfmfMbaAoiUeW8NyHXs%0AMfQe%2FtU71vT1djA0Yfm5ttc9FAoA1HkUi12X%2FJdoLGn5KxkK%2FsDIV2WX3pD0%0AqS4815zhS%2BpQzYcXtZ4VbIwj7c%2FWFG2jH88yFbKdp8Eic6%2F6YzYocLnzVvmx%0ABh8lO7pVYnIZs4CKF1rgHrR0sa6yli4IlAwJ1xZzjptRwFskKJIiqQ4czifV%0Ao1ydzdANXDhjIRwLO7lXgy6FBDOyaFQ62JmaUMP0cH8XWmrl4Aqa8PF3IxRJ%0A4kULUqI%2BL3vWKNJCw01r%2BBP6&1=1>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+To: sasacuvahin269@gmail.com
+Date: Mon, 05 Oct 2026 20:38:27 +0000
+Content-Type: multipart/alternative; boundary="_----pvDTHcLw91WpW5QsZUq/MQ===_0E/07-17137-3CA04CA6"
+MIME-Version: 1.0
+Subject: Considering J.Crew's workwear imprint
+Reply-To: tips@insidehook.com
+
+--_----pvDTHcLw91WpW5QsZUq/MQ===_0E/07-17137-3CA04CA6
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset="UTF-8"
+
+PLUS: The best menswear drops of the week and more=0A=0AInsideHook =0A( htt=
+ps://click.insidehook.com/f/a/IHXFrcHXn5kTWtTTS9W2NQ~~/AAQRxRA~/x1X72BlESCb=
+Ovj8Fp89P_lJjEiixqBFowAGLbsHn8EiYBQFqEhqZngVgS4za6Mmk1Z8Sah2crrzBcFHuLLiyCN=
+PyT3Ep6Q-HlYOVsM1qPaQCjuAVMdWiRdEVB_G3EQQXT5wDacKoP8W_Yum473988CKZZbqZBXm9S=
+Y_copy0k5MpYUNYWu-9oO9u1tunux5R1BKEAi8JMKuSozHuRUBBHvGR-UJHWhskvCOt1_dUHVSS=
+RZWRbMavTbxcePGUVx_1ZrFsGC3n_WCkxEwiCyodRAnZGUzy7coBIS0QbJxme7uK3LGdj89HuS6=
+xEYzf4IYP )=0A=0A=0Afrom InsideHook=0A=0A=E2=80=8B=0A=0AOctober 5, 2026=0A=
+=0A=E2=80=8B=0A=0APaolo Sandoval is the editor of The Goods. He reports on =
+style,=0Agrooming, retail, trends, celebrity and media.=0A=0AMake sure this=
+ email lands in your inbox =0A( https://click.insidehook.com/f/a/bLlgx8xaGM=
+AuOXGwtqSA_w~~/AAQRxRA~/QQsLj5T0drWx7OvUvPH4k7Py2f5h_cLkjbS3M8748AU3GzxhPc7=
+Sn82LafmTI13PRWY8O_YXoFF-9dQIWpC28HRnR3AWriR9UB4j3WgUTf0dUH7bmy5z2zgaF_D7QD=
+nBaPj_it7007SwZ08vnmHlB1G8LMJrrRUj4e6LoXChq3GjimTqY3T-Tgu2DqbF9ZB0wQDjKN8X_=
+9auaTyIkw70Za_tfevsRjy_SmNeFCUFPXz1fdh5ntUzIrRfSpMij72mH4a448Uc3pK_Me5nmpRh=
+bPMsbIVXhh1XCFa6MesnQVoZ_oTL6-DoiAYvuNspCGEMRxWqiG_BopG2PzTZJ6hhOJCXzso9r8S=
+5L-gCo23qze8~ )=0A, not spam.=0A=0A=E2=80=8B=0A=0AWas this email forwarded =
+to you=3F Click here to subscribe =0A( https://click.insidehook.com/f/a/qu5=
+L_Dwk9JMrEoOaVgiKGw~~/AAQRxRA~/VPpvaiYOsis-8Cpwfeg92-6LoKTQLLjuYutKh2xZY9UZ=
+EDZxTk5eUTKfP6dUQhGzPbwv5rOvYfP8TTZQ8w5cTa9yC9Fx4EeP6v_VfSGSIiNGE_m2Wz4cqb6=
+xlXHhyBcbHVD755nh1FAKnquFls7bpyY8TIi5oY7ExuOUaM-kT2Wh8uQ_u6cvN2TTcmHKdp8ikC=
+9rzLTb305xRY8juC1keEE2yvi4MRKCdPymf5j1JhBRBpbTC4OdAEKeEkXzAK8u6e9xQoL_CQWvi=
+TLxPt03kXejake3Rpz5uKJWoiHjaDxxPXU1UjgGTH1H5CKhHXDFy0J1RJOq2f6vk0beAiVyTw~~=
+ )=0A.=0A=0A*************=0AEditor's Note=0A*************=0A=0AI=E2=80=99m =
+dating myself, but my entry point into fashion was, as I=0Aimagine is the c=
+ase for many men around my age, via the online=0Asneaker culture of the ear=
+ly-to-mid 2010s.=0A=0AI am not proud to admit this, but such was the case: =
+In general,=0Amy intrigue with any sort of style-forward apparel was largel=
+y=0Apredicated on what looked good with Nike or Adidas footwear. I=0Awas mu=
+ch more enamored with Jordans and Y**zys than anything Kris=0AVan Assche wa=
+s doing at Dior (not that I could afford or access=0Aeither) and therefore =
+more interested in whether or not my jeans=0Acould be easily pinrolled than=
+ where they came from.=0A=0AThat being said, it was impossible for me to ig=
+nore Wallace &=0ABarnes during this time. I=E2=80=99m not exactly sure how =
+I clocked the=0AJ.Crew sub-label =E2=80=94 probably through the knolling-st=
+yle fit=0Alayouts that used to dominate Instagram =E2=80=94 but I quickly b=
+ecame=0Afamiliar with its intensely lumberjackian workwear aesthetic and,=
+=0Ain time, desperate to pair one of the brand=E2=80=99s signature=0Abox-ch=
+ecked flannels with a pair of "Bred" Jordans.=0A=0AI=E2=80=99ve long grown =
+out of my sneaker days, but the imprint has stuck=0Awith me, which is why I=
+ was so excited to see =E2=80=98em relaunch last=0Ayear, after a few years =
+on hiatus. Now, W&B is back again, with a=0Asimple, very wearable fall caps=
+ule that might be its best ever.=0AI=E2=80=99ve got more for you below.=0A=
+=0A=E2=80=94 Paolo Sandoval, Editor, The Goods=0A=0A=E2=80=8B=0A=0AYou've N=
+ever Seen a Levi's Jacket Like This=0ABy Paolo Sandoval=0A=0ALevi's=0A=0AAs=
+ I covered last week, there's no more ubiquitous denim =E2=80=94=0Acertainl=
+y not here in the US-of-A =E2=80=94 than Levi's. Walk a block in=0Aany majo=
+r metro area, and you're bound to see a pair of the=0Abrand's infamous blue=
+ jeans walking down the street, or maybe one=0Aof its denim trucker jackets=
+, a decades-old staple for men and=0Awomen alike.=0A=0AThat being said, if =
+you saw the latest collab with=0Autilitarian-leaning Japanese label Sacai =
+=E2=80=94 the brainchild of=0AChitose Abe =E2=80=94 you might not immediate=
+ly clock it as Levi's. This=0Ais in no way a diss, simply a matter of fact.=
+ Comprised of four=0Astyles (two jacket styles and two jeans), the new Levi=
+'s x Sacai=0Ais light-years ahead of the average 501 in terms of both swag =
+and=0Adesign. The jackets feature futuristic cuts and premium add-ons,=0Ali=
+ke sherpa and leather, while the duo of unisex denim trousers,=0Aa flare-le=
+g style and a relaxed-fitting cut, offer an integrated=0Abelt.=0A=0AYou can=
+ shop Levi's latest collaboration below, or find more=0Amenswear drops at t=
+he button.=0A=0AThe Best New Menswear =0A( https://click.insidehook.com/f/a=
+/-ghMyZ4TMgddQFFeOgFAvg~~/AAQRxRA~/YgQ7T9h6-wDwHzOS93WnsAlFDozVOkci4I8z1j9C=
+9czx3TxdT7xEJSlz-obaK_7SRN9HtFd2GBxJ7o8Sjh83Lfy9zcb-fBwwAsyQ9TOyYj1Twuvatsy=
+bDDQy8Gs1aSC4Wd2XyeyHseyS6JUqoZrBdmxaMaBQQEa3icH2UCD1szlPEKHOtLeGdgk8JeOaTW=
+uy5FZl9YNGSJVFYOlAlfUAoRBFiyXbTTvvpOj3Q93YpcCqkhJMGDOBAtHmPDA9nKKCc86yLiADr=
+Bz9fV4t7xR1r8XCs7eBsl-b2qrpfOYArAKNu7Y18Irh6ainIF-R0aVKeIc-QHozDjPQWmHTysqd=
+VYYLWVjzUwZb4PHgw1Yv9Q8~ )=0A=0A=0AShop the Drops=0A=0ALevi=E2=80=99s x Sac=
+ai Sherpa Jacket =0A( https://click.insidehook.com/f/a/4TKD7kWMombF6swuoFqm=
+Gw~~/AAQRxRA~/DEF5hraTterXoX9y76Uj8PA1D7pkWUqInmZPii0qO0gsNy9nNiK9LR6WYdG_U=
+iQynIvgKxvzRU2AQ5vsP5K33j7CHZu93zPxD2Mzs5AlTu_DkWNedcI1Z8qcRjO1TlhuVHkK_X2N=
+zO6AMsSS4kFFWY4z2GJNF6ZS1wM32-L4eF2WZ714alSPfRutVmc6QafVskqg3tXJs4UFyAE4JQA=
+X3SFiFtxB4CViw27qzbldhA_P-xdRwZMspAWiS5r1-lNqQtF1ivnf9RsRYWDRyn7TVgs-0_sR65=
+NiOKGoBiVpQ4BkNskV3dGz8FWAUKyJ5Y78_z8fBVOLVuLqFZYNyPXkf_WWZwWJrWGkxPJ36SG2G=
+GR2TCe8laf4GAQFcDSBzGfRxhQY2W31iXe8GGRE62KWKyscFkztAzEhybS1pCvVc_shw3JlGVNY=
+HeJldTeSlbdj9pvq-QcoTdsxl_nzLggADUprmmAktCRWW4w9Kl_xQxybTnihd9Ptge1FkyrrEFY=
+BmVnNPztTRhf6x5n7PVtxN8l6D6c_QUk6vRviYK3ez5bBUGChIVeCsKGXyNoVI_5wUnAAf6WLSi=
+2l46yy5WQuPMRSBJT7nP2glN0zmJ2gab-mK4zg56VYahdcCFYwk2pR7q7LA6xvPz9y4XzS9_Hew=
+w~~ )=0A=0A=0A$795Levi's =0A( https://click.insidehook.com/f/a/T3czpJ8eru95=
+_Pn_loZMLw~~/AAQRxRA~/DEF5hraTterXoX9y76Uj8PA1D7pkWUqInmZPii0qO0gsNy9nNiK9L=
+R6WYdG_UiQynIvgKxvzRU2AQ5vsP5K33j7CHZu93zPxD2Mzs5AlTu_DkWNedcI1Z8qcRjO1Tlhu=
+VHkK_X2NzO6AMsSS4kFFWY4z2GJNF6ZS1wM32-L4eF2WZ714alSPfRutVmc6QafVskqg3tXJs4U=
+FyAE4JQAX3SFiFtxB4CViw27qzbldhA_P-xdRwZMspAWiS5r1-lNqQtF1ivnf9RsRYWDRyn7TVg=
+s-0_sR65NiOKGoBiVpQ4BkNskV3dGz8FWAUKyJ5Y78_z8fBVOLVuLqFZYNyPXkf_WWZwWJrWGkx=
+PJ36SG2GGR2TCe8laf4GAQFcDSBzGfRxhQY2W31iXe8GGRE62KWKyscFkztAzEhybS1pCvVc_sh=
+w3JlGVNYHeJldTeSlbdj9pvq-QcoTdsxl_nzLggADUprmmAktCRWW4w9Kl_xQxybTnihd9Ptge1=
+FkyrrEFYBmVnNPztTRhf6x5n7PVtxN8l6D6c_QUk6vRviYK3ez5bvKjPsb5JccRO6s8SbZKUDVP=
+EDTp31UdShPlLCoSWpnfMAd-uY2vYm4CwOQ4FEad7J4_NgExoxcWcjvF3XrxSmdjIEYXxAzgOUf=
+NDekM7Qyg~~ )=0A=0A=0ALevi=E2=80=99s x Sacai Belted Wide Pants =0A( https:/=
+/click.insidehook.com/f/a/H4Qj7fzL-nML0rmQsjsTbQ~~/AAQRxRA~/6s5AD0gYDIILoHC=
+WA5usay1eIcbA6Hdm3GERp-W2EPs2u3aeG5akcLjBeC7YwkdcA1xb56iGR7lym3C_zism5DKBbx=
+y0lWnEr2CD2ms3cFdUaCqymDwKnIHyyXw-WPUL6TUueubhFKAF4liKY-ifKNfoAr1ZX9CYyTP3O=
+zkSkMbSzW3kl1BB4JoTHTjvZWGPHegRDhsK0fL-jU6rtizzf-UHuRhqtuv2Swz1TPSrk18iRIio=
+gw06bdoQ3KMkn4WYmeYOriIHHIqN6m2qrB_bMbo1KSthSvFmB8_tKRDk975b9B_ZSyRp2ICNkOR=
+DX1jWpDCQC2ClCxodmM5vzF_mpUKDTbWNpZw6-CgYJCOtzr-7vAik9aQgVD0N2gPynEAMnZelI6=
+7E588KQCoKYxdEmjHvNLhYZt6Cb750voaM6lKxCry1_EPtlYaaJBTJLyh-dMfLSmffsTMKeeC8f=
+CgcyUNi-lKD1GVnsLflfDyN906GDN0wMhppSRhhbOIPY113TnzwMEqXg_nuqShNlCfkWaezcnvK=
+g0Trvf-X5uqrJW0KcKRmX68aOb9XvGiq2Pmobdu53R4I1elrUYCQHlagxQBjUE5hPToL0pL6d3z=
+ATuY8KV_R5NPPXQs3ZggIDfNa4OXS_8GaRVWMEEZmcTytEw~~ )=0A=0A=0A$395Levi's =0A(=
+ https://click.insidehook.com/f/a/_X-1MKT7E60uNBte2Z621A~~/AAQRxRA~/6s5AD0g=
+YDIILoHCWA5usay1eIcbA6Hdm3GERp-W2EPs2u3aeG5akcLjBeC7YwkdcA1xb56iGR7lym3C_zi=
+sm5DKBbxy0lWnEr2CD2ms3cFdUaCqymDwKnIHyyXw-WPUL6TUueubhFKAF4liKY-ifKNfoAr1ZX=
+9CYyTP3OzkSkMbSzW3kl1BB4JoTHTjvZWGPHegRDhsK0fL-jU6rtizzf-UHuRhqtuv2Swz1TPSr=
+k18iRIiogw06bdoQ3KMkn4WYmeYOriIHHIqN6m2qrB_bMbo1KSthSvFmB8_tKRDk975b9B_ZSyR=
+p2ICNkORDX1jWpDCQC2ClCxodmM5vzF_mpUKDTbWNpZw6-CgYJCOtzr-7vAik9aQgVD0N2gPynE=
+AMnZelI67E588KQCoKYxdEmjHvNLhYZt6Cb750voaM6lKxCry1_EPtlYaaJBTJLyh-dMfLSmffs=
+TMKeeC8fCgcyUNi-lKD1GVnsLflfDyN906GDN0wMhppSRhhbOIPY113TnzwMEqXg_nuqShNlCfk=
+WaezcnvKg0Trvf-X5uqrJW2e5lGrfqadec3YW6iAyG22NXp77v5jjHqeX8pfljOUxU368ajRbv7=
+l1yhnlaNV5h2MAu7QVb9tKGYjBAAEY8EUrtNL5XoxCLZG1TNsUSq-VA~~ )=0A=0A=0ALevi=E2=
+=80=99s x Sacai Belted Flare Pants =0A( https://click.insidehook.com/f/a/xo=
+CxLUFZXSRd-Enq90cqSA~~/AAQRxRA~/SiqCLEcjhwQeeM7-lMNwq8CLoX_HApWHtOjyReunYpn=
+OWFCYpNDfAL2Kj0n0wmO35eXFfE_Gj_o-NycnybpaLQ1IrkTRAc5tZ0XFQTBhaky41p9BLmHgzz=
+bdW4Q5YUmSJhaZJp_gU_6NpCWhlLoJP_A48tskDfHCKlN_QgvvOQGNID5el1tBCvqs4LnpGlNHj=
+xq2_rukqeqY_XbVHg_KWmFRBrWsT1naMFzJzKXLCbQAv1cOmFyYBB6pG80A1B-MrICn_hDWif6B=
+mScWxfm0Hzg3PBUcQR5KNvYMOIO0bItB1bpAGBRiUeuwE0yAch2vyQaqzOIGPF4z1DnfQJUX5S-=
+AnReg3glE2LcZrckpMIzmRQJPaKC1Cr4Nj7HOMGjVYWmxXlwNJv7Rz8vJxnqdTuMs-xWeGcXrUL=
+f5WAPhfmP5-u5QdQjvhzzGzD9RIGhXMSLibzDTN9zh4Tgq9KscNF-vqGXsbGDshhhD_FkkdfHaW=
+4k49PKc0LitctK0SrLExpphV8vco-yZNiSXNfIh8Q2OcNQ7HCfPKJSrBXfvNAdKEluQUWqT6Atr=
+N_FIZltDuyXE0vuMBes6tkmVEWW9BsmW2OScZxYTv5lwWLVinEjJHyP6qrMn5sXuLE1JDcyhEWh=
+jvOzvNgwUM44-IY8Tgg~~ )=0A=0A=0A$395Levi's =0A( https://click.insidehook.co=
+m/f/a/xYjoDfuOsh-YqG_uAOsFfw~~/AAQRxRA~/SiqCLEcjhwQeeM7-lMNwq8CLoX_HApWHtOj=
+yReunYpnOWFCYpNDfAL2Kj0n0wmO35eXFfE_Gj_o-NycnybpaLQ1IrkTRAc5tZ0XFQTBhaky41p=
+9BLmHgzzbdW4Q5YUmSJhaZJp_gU_6NpCWhlLoJP_A48tskDfHCKlN_QgvvOQGNID5el1tBCvqs4=
+LnpGlNHjxq2_rukqeqY_XbVHg_KWmFRBrWsT1naMFzJzKXLCbQAv1cOmFyYBB6pG80A1B-MrICn=
+_hDWif6BmScWxfm0Hzg3PBUcQR5KNvYMOIO0bItB1bpAGBRiUeuwE0yAch2vyQaqzOIGPF4z1Dn=
+fQJUX5S-AnReg3glE2LcZrckpMIzmRQJPaKC1Cr4Nj7HOMGjVYWmxXlwNJv7Rz8vJxnqdTuMs-x=
+WeGcXrULf5WAPhfmP5-u5QdQjvhzzGzD9RIGhXMSLibzDTN9zh4Tgq9KscNF-vqGXsbGDshhhD_=
+FkkdfHaW4k49PKc0LitctK0SrLExpphV8vco-yZNiSXNfIh8Q2OcNQ7HCfPKJSrBXfvNAeLX2E6=
+TpqJaVpIUEUrMrLzvQc13RmlWzdjCPP4S1CqixVx7JnhxGIVtIAmA3LC6GibGSuB7H_5Zt1vsPq=
+XsJIYOzpu28OrnJOJ20t94hp0cw~~ )=0A=0A=0ALevi=E2=80=99s x Sacai Blouson Jack=
+et =0A( https://click.insidehook.com/f/a/9MS8rlevksSDhRGdM0dEQg~~/AAQRxRA~/=
+DcGVs4-Srxy98o1_c46Rl7FfOXeY7ZwxvzC74jaMi96tJPTfTFQIcYN55G96A0qqcMs96MvGWZc=
+UEvtBjAaq6S3OVPAQpQvqBPJ_cvbeEEfGCVadcDqvQWi7TKrNFFXtxgStE2da3ViVITPfyc3FN8=
+7bjHJnEu5cyueh_hS0EPGXbX-A0A0ad-q3Nr24lR6mLQ3L2jfZL5Vmb4NTFeOQfm5_G3Bv6rjLr=
+0PZxlkfp0mEHUMuHioJ-N2ES7AseAI5Ana3lpbq8Fcss685YlXMzNw7X26nf0I-yzkHsCUrK19_=
+UebgV_TCMXxxxzUUcIW_Uxa6O0b0WrKD3vex3Vxm6Z8poaBXtslGGWEkH16HA82rIpPTIXWt7zt=
+vY7KFIX9LdITUkQykNpo2vvXkbBVsNOGm7Cd2nKwk-H6QBivhIQrWlQSxdHtuYuqWJ-N8a7LmZT=
+w0DS0DKzpGHFYrBMD2EyuchIA2wq2wzZEZXCIcQpVGJ2dDt14d8tCVdIGMm5Yksevopi45G_2om=
+fYE3QqfMLCK5ZqH9Ur2dTmJ46aKdnxU-8Mt7G42B_sovDtC4imR59F1bYQM_WiT_8RME2DARxpp=
+AS1h2e5mHIBGT2-j--_LwE5_5v8kKQpBfKW9K4hmzUeopzTEbUAHVVVNXBXjfA~~ )=0A=0A=0A=
+$595Levi's =0A( https://click.insidehook.com/f/a/Q5TBXpN0f65lIeGei_nugQ~~/A=
+AQRxRA~/DcGVs4-Srxy98o1_c46Rl7FfOXeY7ZwxvzC74jaMi96tJPTfTFQIcYN55G96A0qqcMs=
+96MvGWZcUEvtBjAaq6S3OVPAQpQvqBPJ_cvbeEEfGCVadcDqvQWi7TKrNFFXtxgStE2da3ViVIT=
+Pfyc3FN87bjHJnEu5cyueh_hS0EPGXbX-A0A0ad-q3Nr24lR6mLQ3L2jfZL5Vmb4NTFeOQfm5_G=
+3Bv6rjLr0PZxlkfp0mEHUMuHioJ-N2ES7AseAI5Ana3lpbq8Fcss685YlXMzNw7X26nf0I-yzkH=
+sCUrK19_UebgV_TCMXxxxzUUcIW_Uxa6O0b0WrKD3vex3Vxm6Z8poaBXtslGGWEkH16HA82rIpP=
+TIXWt7ztvY7KFIX9LdITUkQykNpo2vvXkbBVsNOGm7Cd2nKwk-H6QBivhIQrWlQSxdHtuYuqWJ-=
+N8a7LmZTw0DS0DKzpGHFYrBMD2EyuchIA2wq2wzZEZXCIcQpVGJ2dDt14d8tCVdIGMm5Yksevop=
+i45G_2omfYE3QqfMLCK5ZqH9Ur2dTmJ46aKdnyf_y8SpIGMcOXJ14hCr2SYM4PTL2XjwwtKxgHa=
+BKPOYYWMOkGlMADVfZh76z8InLIkUaT8Uma_XXD7aExRoJvR2XYe1g7QUDbfU9s6w-cHFQ~~ )=
+=0A=0A=0A=E2=80=8B=0A=0AWallace & Barnes' Latest Collection Is Vintage J.Cr=
+ew Workwear=0Aby Paolo Sandoval=0A=0AJ.Crew=0A=0AAs the saying goes, "Once =
+is a fluke, twice is a coincidence,=0Athree times is a pattern." It shouldn=
+'t really come as a surprise=0Athat the latest fall capsule from J.Crew sub=
+-label Wallace &=0ABarnes is rock solid =E2=80=94 after all, the brand has =
+been a=0Afan-favorite of serious menswear guys for well over a decade,=0Ala=
+rgely due to its calculated mixture of simple-yet-aesthetic=0Agarments, acc=
+essible price point and genuine workwear bona fides.=0A=0AThat being said, =
+this new collection =E2=80=94 chock full of seasonal=0Astaples I'm personal=
+ly considering buying, like the=0Aaubergine-colored work jacket below =E2=
+=80=94 is one of the strongest=0Athat I can remember, and well worth checki=
+ng out. I've=0Ahighlighted a few of my favorites from Wallace & Barnes F/W2=
+6=0Abelow, but there's so much more. Hit the button to find it.=0A=0ABrowse=
+ the Capsule =0A( https://click.insidehook.com/f/a/_IVG9rrjfB2A_UwAwSC5gw~~=
+/AAQRxRA~/vXXQuH6MGPwNrbVei3B7_EOC_ICg9EMMRp03aHCMtESfgIGgqmDlZVl10_ETRUj-u=
+_b77-pT9BuvgMmmQEU8k_2rMFy_Nfy9F9YhTcx4oehYPaJW0ZUhXJc3Sk5P3UIbMkrpRQmGyUZj=
+8MWMOPumi1CAha3zEcX1T-vI51JVFcxX5VMzoqENgRlQpK28lWzh2DOu1xhncf9mb1dVzffix39=
+21U2SAhEQebkYNebLazqNHHhV5-kjpkh49qsgMM13JylHVO7KcnG-gxyToTJfcP3ZLhrVK03lrB=
+45osQQkyuds9EQ4TqQRVuCU-PpPvlVRcLrkohMPP9SM6uzB08cTe-FgQ9jF72ovEIgInYPwuA~ =
+)=0A=0A=0AShop the Collection=0A=0AWallace & Barnes Flannel Workshirt =0A( =
+https://click.insidehook.com/f/a/-1_Ry24kOCl0sXOzlO0Izw~~/AAQRxRA~/hnXWlBy9=
+IpnQ7laxY2sG6avi3NItOcKP3VfR3A5IxYZJLvxeuIdAlNmnnH0dW3XkY56mE_Hka852dOO0e-r=
+bcZO0aLa4JzdntQJGFEJExKrvjAnLZbw-sKRXIdN5DAMQiz4dbOpYmXL2nxt3eNFQfLISQWFqVO=
+5NO_CSmPnaZz6K8yqo2NoI0IZ3xbw-Hp9VjwmMRAdVzdAXwhNGUzDpxqHnMuGZwxDYvFt1PLRsk=
+KlE9y73fHk6LgZTFPdmpHTATAgzGaQVhsZ3C90Tj7LrNlA1lL2anMGa-4cQP-Z_GIjRvddaKk7T=
+u7hwpYCxgyQRCGDqXpcAiol0SG2BwxliJeBSEa0gsGGc1ra3fxZHwwTmg6PzMYHlK8S_vAPjsst=
+5S8WI2TcLJdy7DwedKDCxd8OpVBAE3HLHL-DnsXYzQJrnsN9kTJhNrgwqL-RMSjjOMQAmhQhdSL=
+Loh6y_B6pL1WRQkpjPODnWEU7zJv7UqIZI9kNWupGPbQTGJ07zCOFHwgUdvSoxGLedUxy4Fbj6C=
+hrtImJFRyhy2ZA6ZNzfrpksOdU8yWiTzMad_lNGDG-z-F40UTlHEjC4rMYSAHJ-JEOSs2EUteGh=
+NYnNGH_hY7Or7JMg7jHaQgPz0n_Rhe5em5AWGf4dI2VtHcbUtKgLgE8MeMnZ99t0RZ7quodPWqF=
+m_4uOqGUlwHeo0ul5FqXl )=0A=0A=0A$168Wallace & Barnes =0A( https://click.ins=
+idehook.com/f/a/IlV1KKmAB0F09-Udlw88Aw~~/AAQRxRA~/hnXWlBy9IpnQ7laxY2sG6avi3=
+NItOcKP3VfR3A5IxYZJLvxeuIdAlNmnnH0dW3XkY56mE_Hka852dOO0e-rbcZO0aLa4JzdntQJG=
+FEJExKrvjAnLZbw-sKRXIdN5DAMQiz4dbOpYmXL2nxt3eNFQfLISQWFqVO5NO_CSmPnaZz6K8yq=
+o2NoI0IZ3xbw-Hp9VjwmMRAdVzdAXwhNGUzDpxqHnMuGZwxDYvFt1PLRskKlE9y73fHk6LgZTFP=
+dmpHTATAgzGaQVhsZ3C90Tj7LrNlA1lL2anMGa-4cQP-Z_GIjRvddaKk7Tu7hwpYCxgyQRCGDqX=
+pcAiol0SG2BwxliJeBSEa0gsGGc1ra3fxZHwwTmg6PzMYHlK8S_vAPjsst5S8WI2TcLJdy7Dwed=
+KDCxd8OpVBAE3HLHL-DnsXYzQJrnsN9kTJhNrgwqL-RMSjjOMQAmhQhdSLLoh6y_B6pL1WRQkpj=
+PODnWEU7zJv7UqIZI9kNWupGPbQTGJ07zCOFHwgUdvSoxGLedUxy4Fbj6ChrtImJFRyhy2ZA6ZN=
+zfrpksOdU8yWiTzMad_lNGDG-z-F40UTlHEjC4rMYSAHJ-JLtBQiP8bG35t5RprhuEDdpqXurwq=
+tzPewY32aW-gYjdl0RdgE3_hXMBE3pfTtvQJZ2StB7oJSRLhICN5Z_NY5VJsof2ttIPisX7nVfL=
+l76y )=0A=0A=0AWallace & Barnes Creased Canvas Carpenter Pant =0A( https://=
+click.insidehook.com/f/a/tzuLNSW0s3Gg9a24D3gv8w~~/AAQRxRA~/cpzG0oGVvqTLW9ie=
+YjMnUY8Vj1ptEb7YrdWLfP46UsH45FegDE5iGHkWzb_AwgrtBlZrN5yIH6oxGEuxW-LyDnUv8M2=
+SqN-rSzftdky9lAmnUpOZFylCD9rePTu12_01LBKjRglChCyXeZ3YVYrEUu7ev1xu48vwritMXJ=
+nnT7IdKG7GoZ_8q3AKuxGWKxFQxlNTCytKoygYaPXOGCJUyTS1eUb0StVttHHg6Kff5UUy-7UFG=
+rYBn0gwc3Cca4yky9Phw2hKbVljt0mPCelpyRv3i56azWY2hiVkzsbXDDhJdVg-uPnT6_XV2xIG=
+NX7Jr92r8eVEfFSGOq11-QUq7RffpKOIykV_EN3lExEq4EkOYPr8dkzyo3b__K3fXDm3g2ND6kh=
+Cn4g0myAlz0hgtsEE0dBA_slSxjohrOD3vu_H9FPSTe7DL9G5dLSo0LyEyeeiTuKQyPBeKGHvp-=
+zXi9xxscYf_TpT4KrCJuEXzi6RE4qZpkHow5Nv-4C8lceEIWHSDLvVbr-w1EtE-Ra1oEhjRP-Bv=
+r9yUwKJZaIMdthUNAf6j_Vu7dM3CPZoUf7tnrJtc64DJFIFOXwFoluzJnMAtRinNyZAja8bQe9v=
+Vidy3S8O-Ta0EwVISnZR8jIS2sVVTLUo1KnW4CMwNkgPF2dh4RVVs1GvwIcqxIgD4M2uhTjkQOS=
+FatCP_IaXBhdlQ9RuRi4yMN7A5yYRLA-2pQ~~ )=0A=0A=0A$188Wallace & Barnes =0A( h=
+ttps://click.insidehook.com/f/a/cLe8pS3HcdAWGwhtwJvyPg~~/AAQRxRA~/cpzG0oGVv=
+qTLW9ieYjMnUY8Vj1ptEb7YrdWLfP46UsH45FegDE5iGHkWzb_AwgrtBlZrN5yIH6oxGEuxW-Ly=
+DnUv8M2SqN-rSzftdky9lAmnUpOZFylCD9rePTu12_01LBKjRglChCyXeZ3YVYrEUu7ev1xu48v=
+writMXJnnT7IdKG7GoZ_8q3AKuxGWKxFQxlNTCytKoygYaPXOGCJUyTS1eUb0StVttHHg6Kff5U=
+Uy-7UFGrYBn0gwc3Cca4yky9Phw2hKbVljt0mPCelpyRv3i56azWY2hiVkzsbXDDhJdVg-uPnT6=
+_XV2xIGNX7Jr92r8eVEfFSGOq11-QUq7RffpKOIykV_EN3lExEq4EkOYPr8dkzyo3b__K3fXDm3=
+g2ND6khCn4g0myAlz0hgtsEE0dBA_slSxjohrOD3vu_H9FPSTe7DL9G5dLSo0LyEyeeiTuKQyPB=
+eKGHvp-zXi9xxscYf_TpT4KrCJuEXzi6RE4qZpkHow5Nv-4C8lceEIWHSDLvVbr-w1EtE-Ra1oE=
+hjRP-Bvr9yUwKJZaIMdthUNAf6j_Vu7dM3CPZoUf7tnrJtc64DJFIFOXwFoluzJnMAtRinNyZAj=
+a8bQe9vVieUzmX6IuEcsWiY6vfiM3b4bPEMK6TTlU7OSb27lStqk2SfoWliV6wUhGj1d1eDdzNQ=
+aXCOoSWbP4sWxZ9iEsX4TVFlWE_D81ihMrC8-GnUaA~~ )=0A=0A=0AWallace & Barnes Lin=
+ed Canvas Work Jacket =0A( https://click.insidehook.com/f/a/I_5cwbBSOKu31pc=
+0O76wsw~~/AAQRxRA~/HGd7OkYyhZnjvWOKZPxmfcXdKr7w-uOV3Ua2Qu9UAz_FOAQT5OfVbfnZ=
+tUnOckWvsfYYg1vj980Ozdvr5FVIk-7zh3DFyDTJPqHe14Pq7RtrxGAOafukhuR1lnx_8on6oRe=
+1fNRCh1OiO0sotowo-PSn0YjeZCId-pgRB2SnHY4Ck8PRAwxSaA3V6E1tjizjEJsNF53mpY2smg=
+2rxgxrKzRTbgDonbzm_-rW6cL8_pvd7mvvGbuTNoPeaPQYdqE_ISbGtd2WtIdJmXKJyZBCEdwKK=
+79MeWSk6wmfIjW_Xsdywpjp-axRnKyd97I4SnhuJ8iECrPd-GqxVnaDxYL2g3VW7oBx-XdF4eLV=
+m49obC3TlnQftw0JjJGDNSJstzmHIIlLlXOfi6PiQRqSRxDiHkaFOCAce2sdRc__tSTGPg0eFo6=
+-ku6svnvXcSJW5HpULZLCf8GmIVXOWO8Zudi1Fi62Sxuf19TSlhqj7b7jARUjb_XDPG86ckLbBM=
+hLnfK1f1IOKSS4cm1Esowoc9VfCms5h9FekLlk28kU9jMr_XkUkzG-MNcBr_GIasFf6uIKZOuUV=
+7v6YEYPcGDxURW1cIvkd8SJjSy__5CSILLHZ6U9-Z4NGMvV5Y4xrpP8Kh58WJqt1UpCgkVhTR-z=
+y16enlkoLYfTpg3nUQCDL6bEu1Md60wTe3H26WiHIhDhadOfGjS-mNsUJhNkbWbDtHRfIA~~ )=
+=0A=0A=0A$268Wallace & Barnes =0A( https://click.insidehook.com/f/a/OliNbjp=
+zM10QbCldK0cuPg~~/AAQRxRA~/HGd7OkYyhZnjvWOKZPxmfcXdKr7w-uOV3Ua2Qu9UAz_FOAQT=
+5OfVbfnZtUnOckWvsfYYg1vj980Ozdvr5FVIk-7zh3DFyDTJPqHe14Pq7RtrxGAOafukhuR1lnx=
+_8on6oRe1fNRCh1OiO0sotowo-PSn0YjeZCId-pgRB2SnHY4Ck8PRAwxSaA3V6E1tjizjEJsNF5=
+3mpY2smg2rxgxrKzRTbgDonbzm_-rW6cL8_pvd7mvvGbuTNoPeaPQYdqE_ISbGtd2WtIdJmXKJy=
+ZBCEdwKK79MeWSk6wmfIjW_Xsdywpjp-axRnKyd97I4SnhuJ8iECrPd-GqxVnaDxYL2g3VW7oBx=
+-XdF4eLVm49obC3TlnQftw0JjJGDNSJstzmHIIlLlXOfi6PiQRqSRxDiHkaFOCAce2sdRc__tST=
+GPg0eFo6-ku6svnvXcSJW5HpULZLCf8GmIVXOWO8Zudi1Fi62Sxuf19TSlhqj7b7jARUjb_XDPG=
+86ckLbBMhLnfK1f1IOKSS4cm1Esowoc9VfCms5h9FekLlk28kU9jMr_XkUkzG-MNcBr_GIasFf6=
+uIKZOuUV7v6YEYPcGDxURW1cIvkd8SJjSy__5CSILLHZ6Vigpi28sF9YtO2I2DeugI7bJc5Tq6u=
+98R8kLxlVXPORjyI3l_CKSX4PSyMiJCneQBiTQKwTjrvRvZ6j4_2YvXLlVfbPTa281LDgHUKBCs=
+u9g~~ )=0A=0A=0AWallace & Barnes Thermal-Knit Crewneck =0A( https://click.i=
+nsidehook.com/f/a/wfAS0GME6JKOzX6icVAOwQ~~/AAQRxRA~/RiXEfFCninW20pBNgKHAZXJ=
+ZvX6AjxlfPnrziUvjQn6VSRhbFbbGiNl9vmgaudiI3jrXmNLvYrqZ7Z8pGVu7_8i1si7_4Bi6_G=
+42zJusz4wXMu6cWbkQkSm9yeGdbgoLYaeLRVRrPYc9gRnv9jcfAZkRlzC4jW5q8Tp5J0tRd2-EU=
+XS2JgTLMdR1CEwzH-htfPpSuxYn18ISHlPlgQlNAW44w38nlEyNQICW3ft_BigGX-eaMGeHvIMS=
+kyD5nEtvE7Moxa8BVc-uqu0Y2aLi3wHomicpvdFY_6e3FURsIQdB2D9DtH1wXX48KKOGMRIZebb=
+GCBkqBBYJ54TrhyxSNszSMn3aFbeOKqIkQDFd8sD3aCM_ySXJBy__r3y0qTtE_5C-V0H_Nvf82L=
+LNovU5BzBhCLhaabKnFEA-U1eZqIDH8WNlgwfHZcNdGuVnqmQP25avj_erh_nli6M3esFtZEhtj=
+l72Td8KEkmFLprh0hsBundDwuhahcvfcDW6tcIupqxjLzlkJ2CrYFnSQcmpW19fyYMi3QdgHo0T=
+yPN8hns3JWnj0qZinUVH-XO6mi1Dj_2B1oSM0KRZhxPWDFebfO1Lk7CThuE7ZtPCBUqRycbYz_G=
+e9foroD8xaBd-yp7AX9Qk_-hpqBQxoYQ0r0cnjujWsogCy2Yd4d6UCTB-7t2Qk8xfKl1pCCBT7o=
+amx23B )=0A=0A=0A$90Wallace & Barnes =0A( https://click.insidehook.com/f/a/=
+XLfYwEB1ZQRT-YVGnFbMqw~~/AAQRxRA~/RiXEfFCninW20pBNgKHAZXJZvX6AjxlfPnrziUvjQ=
+n6VSRhbFbbGiNl9vmgaudiI3jrXmNLvYrqZ7Z8pGVu7_8i1si7_4Bi6_G42zJusz4wXMu6cWbkQ=
+kSm9yeGdbgoLYaeLRVRrPYc9gRnv9jcfAZkRlzC4jW5q8Tp5J0tRd2-EUXS2JgTLMdR1CEwzH-h=
+tfPpSuxYn18ISHlPlgQlNAW44w38nlEyNQICW3ft_BigGX-eaMGeHvIMSkyD5nEtvE7Moxa8BVc=
+-uqu0Y2aLi3wHomicpvdFY_6e3FURsIQdB2D9DtH1wXX48KKOGMRIZebbGCBkqBBYJ54TrhyxSN=
+szSMn3aFbeOKqIkQDFd8sD3aCM_ySXJBy__r3y0qTtE_5C-V0H_Nvf82LLNovU5BzBhCLhaabKn=
+FEA-U1eZqIDH8WNlgwfHZcNdGuVnqmQP25avj_erh_nli6M3esFtZEhtjl72Td8KEkmFLprh0hs=
+BundDwuhahcvfcDW6tcIupqxjLzlkJ2CrYFnSQcmpW19fyYMi3QdgHo0TyPN8hns3JWnj0qZinU=
+VH-XO6mi1Dj_2B1oSM0KRZhxPWDFebfO1Lk7CThuE7ZtPCBUqRycalVfwdvGcc2SfAYCo6nH9MC=
+kvg441PEm3jNh1yRNSd3uI2qUPT-xvjn_rqRyV2wsZ0rVar9v0-ryl5yJfjcaW_ )=0A=0A=0A=
+=E2=80=8B=0A=0AIN CASE YOU MISSED IT=0AA Trio of Affordable Tool Watch Coll=
+abs Just Hit Shelves (And=0AWrists)=0A=0AHuckberry=0ANew collab heat from U=
+nimatic, Timex and Marathon offers=0Aindestructible timepieces at astronomi=
+cally affordable pricing=0Afor fall.=0A=0AShop the Drops =0A( https://click=
+.insidehook.com/f/a/_usQpdPGFP_PF1zbxVZImA~~/AAQRxRA~/xeVHDFXyRrjDF1xKb3tt=
+ysAdjyx6LPYEbdsWKIadiwRdv4t9dK81wFLiLmr8Zx1r1klkDRxKcTiARfTJc5O_fsSFLZKfQgK=
+Pgy89V7_Dr1deMXQsW_llGNQH5LG1V8STJ9shKevMf-UE7U8Hgmd4DuawiulIw8yQFIhHKEIrnb=
+sWo3Wm88NROgXIu5GTRQ6DlxJSa5lmWrhmYi7PFFETH3KMgHtlgBxXStNul47YHRDffAc3SIcvz=
+Yqn-jbC_WE9Y0ouGXDCQuFBqJOLdUHKupd_LmqBsacJZMlTRXjnbByA81Oy67jmArrPG1PO1k7R=
+GJbGH_jwSzq0QHDBpf4CvDJymy26r8Vfe9KU-PaTfiayVP28pIrAaM56qitAEYG7 )=0A=0A=0A=
+=E2=80=8B=0A=0AA Newsletter We Think You'll Like=0A=0A=E2=80=8B=0A=0AInside=
+Hook =0A( https://click.insidehook.com/f/a/hO9c241GhKCo1628dgSWwA~~/AAQRxRA=
+~/s3WJLrlb6V5tgWFsdyKcU7NNCukSXLqawuAKSkuvOPCDlmfcjSZNrkqAQQkwQ046bbRGvhmcO=
+RgAADxSWs8LKAw2qth5crEmWZZqYfyxdtxdc-JfXE2BOAwjFnBrrBvgUS__uvHRehHJf22xwT35=
+2ok9gI6AltArI8qYsJOqXaHOEB9ToiYjg1w6mTAjPcOSjKaDuBmu_S5Ri5GVOxdEcM7aNn351vc=
+9Dc7ghgM2-r38mbHWcbG5fj1dFUEqEwQX-gYiFo2F013g43JbkMxwaGSEPIUIoYfF8mqXRM2uNO=
+f95AOUF_ktt7vy-Hbj79p1 )=0A=0A=0ASign up for our other newsletters, from ex=
+perts to your email.=0AThe latest stories, deals, advice, tips and motivati=
+on. It's all=0Ahere.=0AGet it in your inbox. =0A( https://click.insidehook.=
+com/f/a/Sd3axpDqWYCnOL2Wtw7uPA~~/AAQRxRA~/s3WJLrlb6V5tgWFsdyKcU7NNCukSXLqaw=
+uAKSkuvOPCDlmfcjSZNrkqAQQkwQ046LoLYvhNwzcZyO3Q5VBtcIzGv906G4QO2S0pnyDFaL-to=
+ioXUMo3QXNwCz43mSbLPT1SglzTJvDLp-5sn-JBkezwG1dQwL65FNPad4YVn8NjDUhqTJ3DS65C=
+RLpR8xHtD-1DQvYE3l6GbRYzTtZQXsv0iv7HbeHZiGxeiFhlZJqeO1tgMCRmtMYDeQlsnLQRNX4=
+UPtN5Z5EYDv-M2M8JB-jOML-KpIqD8ab7o1PD1JGAcu5acVyhfjgAnryfcy68w )=0A=0A=0AIn=
+sideHook=0A=0Afollow us on instagram =0A( https://click.insidehook.com/f/a/=
+phZQjx_-Lp_fTTuHLUF8zQ~~/AAQRxRA~/uo2anMABpMuCCloHXwtukAnWwslrg3RGoNbBX0ayb=
+reQ71BXj9kvduqwOtGciQf9LI2X7NpRpzBEYUyAY01g5EGa5aVub489TWYhdhQnyvssRzMw4CCG=
+mMmbKtc9eE053-SRleuDJmQxOzs50blorjXS6Vt9eJVfNVheL3qor3Q~ )=E2=80=A2youtube=
+=0A( https://click.insidehook.com/f/a/KKwwuN8y7KFyeijFourQGw~~/AAQRxRA~/xDs=
+Tq-_OoIkvoUwKGami_qUFQinTYnqU4cGhidCflbXvd6IingnhE4ZR_OVn_3264j-3cUu_FDeVOK=
+37XdZQ3nKhqaKGwfP6XOPey0S30p-KkbGGzqqcZARtMFukW2L1lpSK-CAsi77cdFiCAKWYgGQGA=
+tK9Boya9gQqpqofM1I~ )=0A=0Amanage preferences ( https://click.insidehook.co=
+m/f/a/B7hkiBd51r1xl40Qmy2Odw~~/AAQRxRA~/YHEDZwNIdorktHaUz4TGSlaVSiGzvFo1ZLI=
+mbbanfAIduayhWjEXZuHwk-6zKHG7k2djtqmuiZJFtwcUFZCrkQh6lQ2mz4T9-nXvOw6PWLkk-A=
+n9XKhxkEyEhPi3444hK1R-gnbUkchUFMms1yXwVnjufq86F6PR42yUPVDc8MtMs9SwbSIHtl382=
+CfVlqOLO246bodF_h52RGjNzZ7UpHLVto9Lfa2Y1O_PFSIC8QiM_KfSvVyM7OYn5jnakZfYYjTr=
+dp2ZJ6wa7RCaD9XH8uXHKXEaB2zg4b1AoXDknpyrbG1FTBg6dQbS_H0u0wmFeANCsLdwzf_wOfk=
+h2hGFwEyMnKtEP-QVRSXJ-D5gOeTsrHsSE9ujk7xCHEz7PQQQU1EAYF6-2GjkTCb7LSy-WFkaS3=
+YMsnxXSWBkTuBhPRl4nqt-OZtElqq7FvqGad6eGgBbGG8oL9_EDY9IkPsw9PaNgrTh3el1wV9IF=
+B02fqFTLG0oWQptfwdc4hrac6XdHGF7oq8ofgcO8He_YZI5fJqe5M57WNRkJ2lvV5-Z6fl5qhwl=
+PkETF8GCSEH3nUKRA3QinFZvFlrNvSZzZiqkbiU9ZFM3OQyCC66IAtWAdCaq3DjmbS0g4Q6L0xG=
+0ENFn1XcajwK8imlPg8E6kr3aU94tyE1tI5QVho6VKIV-VPLzazVgPCkQdQl_Msy65Sa6Ry0yhA=
+8FYeKD7v4uGduiID5U9V51ZBbBsFvfVU9aKrJIyZ6n0HOSoGXOlAAKDABKzAMTlwnwqaCetMAI0=
+LmTuV2NfwT2vMuTVbUV0hvHiqgoGA8pDLFO8qIWZAHoNrZog72b3Rt5giDiEWMqt4pRkzhhLYqz=
+watNA3IWmt1GIwEDkH9XiCAwMKnWajnXNLZGsvEFhaGxyIeuXqDY_aOg9QzGuY3WOCSL7G9K0FB=
+HyVw0FvFFFDVczjO8pG5Ot79g0pRlkn_umsaan4R1FFUDxyRmR7kB6Yz0Y3xF0fcvJnCM2N4fUu=
+8QCjrB-oVW2Ii2BIFGg9HNGtvgPUcvGtf-5OYl8FE5URnFZjMs14qHJAlJ2HfN0ruZBxjXaSbYc=
+Ru5fTF9rh0-eHWJtHwPDt-33A-GwPfkNtDl8m2-SgliDO8~=0A)|advertise with us =0A( =
+https://click.insidehook.com/f/a/RE3F_nxf3TZi-NDo21Kb8w~~/AAQRxRA~/CnkjqVRo=
+t0eX4Fd50hy1mWetckhFHwd5NVo7hR2_5irGPc4aWNkLkGu1UrKTUIDU1SEHkDLY2dqRsgGoRh9=
+c3rNQZ7rxzJphmJkdBIPharMutySrChLUNc2SNPKvdWgLEoOpMlLwWyELqqkfhhjKK1MZUVR3pZ=
+MIOszRsOAxrMjKUZeZXVsj8fXR2mDpxDDCw0UFcyO2bG_Yqfvo8hbfQ0tlm8T33mDEb0cWeigN5=
+Hp-mN3RSE1RhLVxebFSZLx-d5fGsY9eqin5qaENkHihBjPQ7C7uxSAyPg5zvA86kLyUKf3OpUBB=
+ANE-4HgcTKmp )=0A|share with a friend (=0A=3Fbcc=3Dsharewithafriend@insideh=
+ook.com&subject=3DA%20shopping%20newsletter%20you%27ll%20love%2C%20I%20prom=
+ise&body=3DHey%21%20I%20use%20this%20newsletter%20to%20find%20the%20best%20=
+menswear%2C%20gear%2C%20products%20and%20more%2C%20handpicked%20by%20Inside=
+Hook%E2%80%99s%20Paolo%20Sandoval%20and%20delivered%20to%20your%20inbox%20s=
+ix%20times%20a%20week.%20You%20should%20sign%20up%20and%20check%20it%20out.=
+%0A%0Ahttps%3A%2F%2Fwww.insidehook.com%2Fcampaign%2Fthe-goods%3Futm_medium%=
+3Demail%26utm_source%3Dinsidehook%26utm_campaign%3Dstf=0A)=0A=0AInsideHook=
+=0A1700 Broadway Fl. 18, New York, NY 10019=0ACopyright =C2=A9 2026, All ri=
+ghts reserved=0A=0ANota Bene: If you make any purchases or complete any oth=
+er=0Amonetary transactions through these links, we may earn a small=0Ashare=
+ of the profits.=0AIf you believe this has been sent to you in error, pleas=
+e=0Asafely opt out ( https://click.insidehook.com/f/a/4l08xvu_aPmL5XN5nwn9p=
+g~~/AAQRxRA~/YHEDZwNIdorktHaUz4TGSlaVSiGzvFo1ZLImbbanfAIduayhWjEXZuHwk-6zKH=
+G7k2djtqmuiZJFtwcUFZCrkQh6lQ2mz4T9-nXvOw6PWLkk-An9XKhxkEyEhPi3444hK1R-gnbUk=
+chUFMms1yXwVnjufq86F6PR42yUPVDc8MtMs9SwbSIHtl382CfVlqOLO246bodF_h52RGjNzZ7U=
+pNPboAd2QRoMdhzHjm_EsTCZW5dta1mhWJIlskQp6KxcdGNjGkpmQ16Vy5ckevXrW4ipkdlCjNJ=
+9L1ISUBZCToyNVSkhLUq-4aTmRyCx3kSRgXjU2a0EdoY-AnGyLSiiUKgyBX8Wk8XDKX-Qx6gIkI=
+_UO0P8-eVZwJKmsaZsH-Qj6YSWql_1WP6WOIlRawWwY9f-BZjsFWgP0AZ0QtceZSC77J7k1Ybbm=
+9iFyPwycncJ9m7KaOU_n-5jUzSlu-LEnu-kHGMT_OIuinXSlfQnUuLydvKaxccNDwuU8HbZ0ECj=
+xWBYlZuHN-EzimSkmSYHY4N-iJHMVlP1FI7lY47bOjCrpKci3eF6kJ_WIYYv05bqKEQtLLur1v6=
+-1cZBEnHYuknSVd7dlD-CcOu_eYqWoj_JtWDZ0VHBdBLxAWzXg3P63PK_UDhOuGgRgJx3KNr6mO=
+ld_VK8PAprDtLOf4AlFZ-1YX-m5OShaohz4vsvWa1qwRMkdhWiKRuPfVlSJjbI64NRA8guBk593=
+2JUoiC9n4JcvMZD78HkOcIDGcUodEucjnj18NRNrMH-MeuLjhm6SWwvmUUKkCqC47fmJ_aPpc-O=
+7S_ku6zdvUktn4O6PZBXvbj17f16vFMZYevsMGEyZ5T9QXBS6k8xI_zBKTwGIrmAlNXgToqBu_6=
+AOMleMMUajRLxLTackNjsw8WfPEFI-11r5AcWOKTO3_NrZ9LXlXQcpjDHj2NeoxI_uxBoabXwu7=
+KKN3LErUFN3qru_Dz9PZYLF_tzSx7p6vb0dUd0ARNvRRoQGLAbP4Ps2gPu38_qz8xFCvSrIqd-f=
+EhmPwbm-axMbEG_YjhiGQ7Slf4QdHw45JTXLmvdZ-kK3vN5lFr2IqvJu1NqD2D5J6ItLHO_jd5F=
+PYbxSzZ8-EYWcmAEMqg~ ).
+--_----pvDTHcLw91WpW5QsZUq/MQ===_0E/07-17137-3CA04CA6
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset="UTF-8"
+
+<!DOCTYPE html>=0A<html xmlns=3D"http://www.w3.org/1999/xhtml" xmlns:v=3D"u=
+rn:schemas-microsoft-com:vml" xmlns:o=3D"urn:schemas-microsoft-com:office:o=
+ffice" lang=3D"en" style=3D"color-scheme: light dark;">=0A<head>=0A<title>I=
+nsideHook - Email</title>=0A<!--[if !mso]><!-- --><meta http-equiv=3D"X-UA-=
+Compatible" content=3D"IE=3D9; IE=3D8; IE=3D7; IE=3DEDGE">=0A<!--<![endif]-=
+-><meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8">=
+=0A<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=
+=3D1">=0A<meta name=3D"robots" content=3D"noindex, follow">=0A<meta name=3D=
+"color-scheme" content=3D"light dark">=0A<meta name=3D"supported-color-sche=
+mes" content=3D"light dark">=0A<!--[if mso]><xml><o:OfficeDocumentSettings>=
+<o:AllowPNG/><o:PixelsPerInch>96</o:PixelsPerInch></o:OfficeDocumentSetting=
+s></xml><![endif]--><!--[if lte mso 11]><style type=3D"text/css">.outlook-g=
+roup-fix{width:100%!important}</style><![endif]--><style>body {=0Amargin: 0=
+; padding: 0; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; m=
+in-width: 100% !important;=0A}=0A.ExternalClass {=0Awidth: 100%;=0A}=0A.Ext=
+ernalClass {=0Aline-height: 100%;=0A}=0A#backgroundTable {=0Amargin: 0; pad=
+ding: 0; width: 100% !important; line-height: 100% !important;=0A}=0Aimg {=
+=0Aborder: 0; height: auto; line-height: 100%; outline: 0; text-decoration:=
+ none; -ms-interpolation-mode: bicubic;=0A}=0Ah1 a:active {=0Acolor: red !i=
+mportant;=0A}=0Ah2 a:active {=0Acolor: red !important;=0A}=0Ah3 a:active {=
+=0Acolor: red !important;=0A}=0Ah4 a:active {=0Acolor: red !important;=0A}=
+=0Ah5 a:active {=0Acolor: red !important;=0A}=0Ah6 a:active {=0Acolor: red =
+!important;=0A}=0Ah1 a:visited {=0Acolor: purple !important;=0A}=0Ah2 a:vis=
+ited {=0Acolor: purple !important;=0A}=0Ah3 a:visited {=0Acolor: purple !im=
+portant;=0A}=0Ah4 a:visited {=0Acolor: purple !important;=0A}=0Ah5 a:visite=
+d {=0Acolor: purple !important;=0A}=0Ah6 a:visited {=0Acolor: purple !impor=
+tant;=0A}=0Abody {=0Afont-family: Helvetica,Arial,sans-serif; color: #00000=
+0;=0A}=0A@media only screen and (min-width:500px) {=0A  .mj-column-per-100 =
+{=0A    width: 100% !important; max-width: 100%;=0A  }=0A  .mj-column-per-2=
+5 {=0A    width: 25% !important; max-width: 25%;=0A  }=0A  .mj-column-per-3=
+3 {=0A    width: 33.333333333333336% !important; max-width: 33.333333333333=
+336%;=0A  }=0A  .mj-column-per-50 {=0A    width: 49% !important; max-width:=
+ 49%;=0A  }=0A}=0A@media screen and (max-width:480px) {=0A  u + .body {=0A =
+   -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; min-width: 1=
+00vw !important;=0A  }=0A  u + .body>div {=0A    padding-left: 0 !important=
+; padding-right: 0 !important; max-width: 100% !important;=0A  }=0A}=0A@med=
+ia only screen and (max-width:500px) {=0A  .mj-column-per-33>table>tbody>tr=
+>td {=0A    padding-left: 10px !important; padding-right: 10px !important;=
+=0A  }=0A  .mobilemediumrectangle img {=0A    width: auto !important; margi=
+n: 0 auto; height: auto !important; display: block !important; max-width: 3=
+00px !important;=0A  }=0A  .custom-logo {=0A    width: 325px !important;=0A=
+  }=0A  .ih-mast-inner .custom-logo {=0A    width: 100% !important; max-wid=
+th: 100% !important;=0A  }=0A  .nav-cols>table>tbody>tr>td {=0A    padding:=
+ 0 !important;=0A  }=0A  .nav {=0A    font-size: 11px !important;=0A  }=0A =
+ .nav-logo>div {=0A    font-size: 12px !important;=0A  }=0A  .nav-logo img =
+{=0A    margin-top: -4px !important;=0A  }=0A  .sep {=0A    padding-top: 12=
+px !important; padding-bottom: 12px !important;=0A  }=0A  .sep-flush {=0A  =
+  padding-top: 0 !important; padding-bottom: 0 !important;=0A  }=0A  .sect =
+{=0A    padding: 1px 10px !important;=0A  }=0A  .ft-head {=0A    padding-to=
+p: 12px !important; padding-bottom: 12px !important;=0A  }=0A  .ft-head>div=
+ {=0A    font-size: 20px !important; line-height: 22px !important;=0A  }=0A=
+  .ft-sub {=0A    padding-bottom: 16px !important;=0A  }=0A  .ft-sub>div {=
+=0A    font-size: 16px !important; line-height: 22px !important;=0A  }=0A  =
+.ft-spons>div {=0A    font-size: 12px !important; line-height: 12px !impor=
+tant;=0A  }=0A  .ft-subhead {=0A    padding-bottom: 16px !important;=0A  }=
+=0A  .ft-subhead>div {=0A    font-size: 16px !important; line-height: 19px =
+!important;=0A  }=0A  .ft-body>div {=0A    font-size: 14px !important; line=
+-height: 22px !important;=0A  }=0A  .ft-body>div>a {=0A    font-size: 14px =
+!important; line-height: 22px !important;=0A  }=0A  .ft-label {=0A    paddi=
+ng-top: 12px !important;=0A  }=0A  .me {=0A    padding: 5px 25px !important=
+;=0A  }=0A  .me>div {=0A    font-size: 14px !important; line-height: 18px !=
+important;=0A  }=0A  .me>div>a {=0A    font-size: 14px !important; line-hei=
+ght: 18px !important;=0A  }=0A  .more {=0A    font-size: 12px !important;=
+=0A  }=0A  .cta_button {=0A    font-size: 12px !important; padding: 9px 30p=
+x 9px 30px !important;=0A  }=0A  .label {=0A    font-size: 14px !important;=
+ line-height: 16px !important;=0A  }=0A  .disc-note {=0A    padding: 10px 2=
+5px !important;=0A  }=0A  .resp-30 {=0A    display: block !important; width=
+: 100% !important; padding-right: 0 !important; padding-left: 0 !important;=
+=0A  }=0A  .resp-30 td {=0A    padding: 0 0 24px 0 !important;=0A  }=0A  .r=
+esp-30 img {=0A    width: 100% !important; height: auto !important;=0A  }=
+=0A  td.ih-col-stack {=0A    display: block !important; width: 100% !import=
+ant; max-width: 100% !important; box-sizing: border-box !important;=0A  }=
+=0A  .ih-col-stack {=0A    display: block !important; width: 100% !importan=
+t; max-width: 100% !important; box-sizing: border-box !important;=0A  }=0A =
+ td.ih-col-stack {=0A    padding-left: 0 !important; padding-right: 0 !impo=
+rtant; padding-bottom: 20px !important;=0A  }=0A  td.ih-col-empty {=0A    d=
+isplay: none !important; width: 0 !important; height: 0 !important; font-si=
+ze: 0 !important; line-height: 0 !important; overflow: hidden !important; p=
+adding: 0 !important;=0A  }=0A  td.ih-side-gap {=0A    display: none !impor=
+tant; width: 0 !important; height: 0 !important; font-size: 0 !important; l=
+ine-height: 0 !important; overflow: hidden !important; padding: 0 !importan=
+t;=0A  }=0A  table.ih-img-frame {=0A    width: 100% !important; max-width: =
+100% !important; height: auto !important;=0A  }=0A  table.ih-img-frame td {=
+=0A    width: 100% !important; max-width: 100% !important; height: auto !im=
+portant;=0A  }=0A  table.ih-img-frame img {=0A    width: 100% !important; m=
+ax-width: 100% !important; max-height: none !important; height: auto !impor=
+tant;=0A  }=0A  img.ih-img-frame-img {=0A    width: 100% !important; max-wi=
+dth: 100% !important; max-height: none !important; height: auto !important;=
+=0A  }=0A  img.ih-fluid-img {=0A    width: 100% !important; max-width: 100%=
+ !important; max-height: none !important; height: auto !important;=0A  }=0A=
+  td.ih-side-stack {=0A    display: block !important; width: 100% !importan=
+t; max-width: 100% !important; height: auto !important; padding-right: 0 !i=
+mportant; padding-left: 0 !important;=0A  }=0A  .ih-side-stack {=0A    disp=
+lay: block !important; width: 100% !important; max-width: 100% !important; =
+height: auto !important; padding-right: 0 !important; padding-left: 0 !impo=
+rtant;=0A  }=0A  td.ih-side-stack {=0A    padding-bottom: 0 !important;=0A =
+ }=0A  td.ih-side-stack~td.ih-side-stack {=0A    padding-top: 16px !importa=
+nt;=0A  }=0A  td.ih-byline-avatar {=0A    text-align: center !important;=0A=
+  }=0A  td.ih-byline-avatar img {=0A    margin-left: auto !important; margi=
+n-right: auto !important;=0A  }=0A  .free-body img {=0A    padding: 10px 0 =
+10px 0 !important;=0A  }=0A}=0A@media (prefers-color-scheme:dark) {=0A  bod=
+y {=0A    background-color: #202124 !important;=0A  }=0A  .body {=0A    bac=
+kground-color: #202124 !important;=0A  }=0A  .ih-bg {=0A    background-colo=
+r: #202124 !important;=0A  }=0A  .ih-bg td {=0A    background-color: #20212=
+4 !important;=0A  }=0A  table.ih-img-frame {=0A    background-color: #F5F2E=
+B !important;=0A  }=0A  table.ih-img-frame td {=0A    background-color: #F5=
+F2EB !important;=0A  }=0A  .ih-text {=0A    color: #FFFFFF !important; -web=
+kit-text-fill-color: #FFFFFF !important; text-decoration-color: currentColo=
+r !important;=0A  }=0A  .ih-text div {=0A    color: #FFFFFF !important; -we=
+bkit-text-fill-color: #FFFFFF !important; text-decoration-color: currentCol=
+or !important;=0A  }=0A  .ih-text span {=0A    color: #FFFFFF !important; -=
+webkit-text-fill-color: #FFFFFF !important; text-decoration-color: currentC=
+olor !important;=0A  }=0A  .ih-text p {=0A    color: #FFFFFF !important; -w=
+ebkit-text-fill-color: #FFFFFF !important; text-decoration-color: currentCo=
+lor !important;=0A  }=0A  .ih-text td {=0A    color: #FFFFFF !important; -w=
+ebkit-text-fill-color: #FFFFFF !important; text-decoration-color: currentCo=
+lor !important;=0A  }=0A  .ih-text li {=0A    color: #FFFFFF !important; -w=
+ebkit-text-fill-color: #FFFFFF !important; text-decoration-color: currentCo=
+lor !important;=0A  }=0A  .ih-text em {=0A    color: #FFFFFF !important; -w=
+ebkit-text-fill-color: #FFFFFF !important; text-decoration-color: currentCo=
+lor !important;=0A  }=0A  .ih-text strong {=0A    color: #FFFFFF !important=
+; -webkit-text-fill-color: #FFFFFF !important; text-decoration-color: curre=
+ntColor !important;=0A  }=0A  .ih-text i {=0A    color: #FFFFFF !important;=
+ -webkit-text-fill-color: #FFFFFF !important; text-decoration-color: curren=
+tColor !important;=0A  }=0A  .ih-text b {=0A    color: #FFFFFF !important; =
+-webkit-text-fill-color: #FFFFFF !important; text-decoration-color: current=
+Color !important;=0A  }=0A  .ih-text s {=0A    color: #FFFFFF !important; -=
+webkit-text-fill-color: #FFFFFF !important; text-decoration-color: currentC=
+olor !important;=0A  }=0A  .ih-text strike {=0A    color: #FFFFFF !importan=
+t; -webkit-text-fill-color: #FFFFFF !important; text-decoration-color: curr=
+entColor !important;=0A  }=0A  .ih-text del {=0A    color: #FFFFFF !importa=
+nt; -webkit-text-fill-color: #FFFFFF !important; text-decoration-color: cur=
+rentColor !important;=0A  }=0A  [class*=3Dih-ty-] {=0A    color: #FFFFFF !i=
+mportant; -webkit-text-fill-color: #FFFFFF !important; text-decoration-colo=
+r: currentColor !important;=0A  }=0A  .ih-note {=0A    color: #FFFFFF !impo=
+rtant; -webkit-text-fill-color: #FFFFFF !important; text-decoration-color: =
+currentColor !important;=0A  }=0A  .ih-note div {=0A    color: #FFFFFF !imp=
+ortant; -webkit-text-fill-color: #FFFFFF !important; text-decoration-color:=
+ currentColor !important;=0A  }=0A  .ih-note span {=0A    color: #FFFFFF !i=
+mportant; -webkit-text-fill-color: #FFFFFF !important; text-decoration-colo=
+r: currentColor !important;=0A  }=0A  .ih-note p {=0A    color: #FFFFFF !im=
+portant; -webkit-text-fill-color: #FFFFFF !important; text-decoration-color=
+: currentColor !important;=0A  }=0A  .ih-note em {=0A    color: #FFFFFF !im=
+portant; -webkit-text-fill-color: #FFFFFF !important; text-decoration-color=
+: currentColor !important;=0A  }=0A  .ih-note strong {=0A    color: #FFFFFF=
+ !important; -webkit-text-fill-color: #FFFFFF !important; text-decoration-c=
+olor: currentColor !important;=0A  }=0A  .ih-note i {=0A    color: #FFFFFF =
+!important; -webkit-text-fill-color: #FFFFFF !important; text-decoration-co=
+lor: currentColor !important;=0A  }=0A  .ih-note s {=0A    color: #FFFFFF !=
+important; -webkit-text-fill-color: #FFFFFF !important; text-decoration-col=
+or: currentColor !important;=0A  }=0A  .free-body {=0A    color: #FFFFFF !i=
+mportant; -webkit-text-fill-color: #FFFFFF !important; text-decoration-colo=
+r: currentColor !important;=0A  }=0A  .free-body div {=0A    color: #FFFFFF=
+ !important; -webkit-text-fill-color: #FFFFFF !important; text-decoration-c=
+olor: currentColor !important;=0A  }=0A  .free-body span {=0A    color: #FF=
+FFFF !important; -webkit-text-fill-color: #FFFFFF !important; text-decorati=
+on-color: currentColor !important;=0A  }=0A  .free-body p {=0A    color: #F=
+FFFFF !important; -webkit-text-fill-color: #FFFFFF !important; text-decorat=
+ion-color: currentColor !important;=0A  }=0A  .free-body td {=0A    color: =
+#FFFFFF !important; -webkit-text-fill-color: #FFFFFF !important; text-decor=
+ation-color: currentColor !important;=0A  }=0A  .free-body li {=0A    color=
+: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF !important; text-dec=
+oration-color: currentColor !important;=0A  }=0A  .free-body em {=0A    col=
+or: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF !important; text-d=
+ecoration-color: currentColor !important;=0A  }=0A  .free-body strong {=0A =
+   color: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF !important; =
+text-decoration-color: currentColor !important;=0A  }=0A  .free-body i {=0A=
+    color: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF !important;=
+ text-decoration-color: currentColor !important;=0A  }=0A  .free-body b {=
+=0A    color: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF !importa=
+nt; text-decoration-color: currentColor !important;=0A  }=0A  .free-body s =
+{=0A    color: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF !import=
+ant; text-decoration-color: currentColor !important;=0A  }=0A  .free-body s=
+trike {=0A    color: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF !=
+important; text-decoration-color: currentColor !important;=0A  }=0A  .free-=
+body del {=0A    color: #FFFFFF !important; -webkit-text-fill-color: #FFFFF=
+F !important; text-decoration-color: currentColor !important;=0A  }=0A  .di=
+sc-note {=0A    color: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF=
+ !important; text-decoration-color: currentColor !important;=0A  }=0A  .dis=
+c-note div {=0A    color: #FFFFFF !important; -webkit-text-fill-color: #FFF=
+FFF !important; text-decoration-color: currentColor !important;=0A  }=0A  .=
+disc-note span {=0A    color: #FFFFFF !important; -webkit-text-fill-color: =
+#FFFFFF !important; text-decoration-color: currentColor !important;=0A  }=
+=0A  .disc-note p {=0A    color: #FFFFFF !important; -webkit-text-fill-colo=
+r: #FFFFFF !important; text-decoration-color: currentColor !important;=0A  =
+}=0A  .disc-note em {=0A    color: #FFFFFF !important; -webkit-text-fill-co=
+lor: #FFFFFF !important; text-decoration-color: currentColor !important;=0A=
+  }=0A  .disc-note strong {=0A    color: #FFFFFF !important; -webkit-text-f=
+ill-color: #FFFFFF !important; text-decoration-color: currentColor !importa=
+nt;=0A  }=0A  .disc-note i {=0A    color: #FFFFFF !important; -webkit-text-=
+fill-color: #FFFFFF !important; text-decoration-color: currentColor !import=
+ant;=0A  }=0A  .ih-text a.cta_text_link {=0A    color: #FFFFFF !important; =
+-webkit-text-fill-color: #FFFFFF !important; text-decoration-color: current=
+Color !important;=0A  }=0A  a.cta_text_link {=0A    color: #FFFFFF !importa=
+nt; -webkit-text-fill-color: #FFFFFF !important; text-decoration-color: cur=
+rentColor !important;=0A  }=0A  .byline-bio a {=0A    color: #D33006 !impor=
+tant; -webkit-text-fill-color: #D33006 !important; text-decoration-color: c=
+urrentColor !important;=0A  }=0A  .ih-text .byline-bio a {=0A    color: #D3=
+3006 !important; -webkit-text-fill-color: #D33006 !important; text-decorati=
+on-color: currentColor !important;=0A  }=0A  .byline-bio a * {=0A    color:=
+ #D33006 !important; -webkit-text-fill-color: #D33006 !important; text-deco=
+ration-color: currentColor !important;=0A  }=0A  .ih-link {=0A    color: #D=
+33006 !important; -webkit-text-fill-color: #D33006 !important; text-decorat=
+ion-color: currentColor !important;=0A  }=0A  .ih-link a {=0A    color: #D3=
+3006 !important; -webkit-text-fill-color: #D33006 !important; text-decorati=
+on-color: currentColor !important;=0A  }=0A  .ih-link * {=0A    color: #D33=
+006 !important; -webkit-text-fill-color: #D33006 !important; text-decoratio=
+n-color: currentColor !important;=0A  }=0A  .ih-note a {=0A    color: #D330=
+06 !important; -webkit-text-fill-color: #D33006 !important; text-decoration=
+-color: currentColor !important;=0A  }=0A  .ih-note a * {=0A    color: #D33=
+006 !important; -webkit-text-fill-color: #D33006 !important; text-decoratio=
+n-color: currentColor !important;=0A  }=0A  .ih-text .free-body a:not(.cta_=
+button):not(.cta_text_link) {=0A    color: #D33006 !important; -webkit-text=
+-fill-color: #D33006 !important; text-decoration-color: currentColor !impor=
+tant;=0A  }=0A  .free-body a:not(.cta_button):not(.cta_text_link) {=0A    c=
+olor: #D33006 !important; -webkit-text-fill-color: #D33006 !important; text=
+-decoration-color: currentColor !important;=0A  }=0A  .free-body a:not(.cta=
+_button):not(.cta_text_link) * {=0A    color: #D33006 !important; -webkit-t=
+ext-fill-color: #D33006 !important; text-decoration-color: currentColor !im=
+portant;=0A  }=0A  .ih-text p a:not(.cta_button):not(.cta_text_link):not(.i=
+h-link) {=0A    color: #D33006 !important; -webkit-text-fill-color: #D33006=
+ !important; text-decoration-color: currentColor !important;=0A  }=0A  .ih-=
+text li a:not(.cta_button):not(.cta_text_link) {=0A    color: #D33006 !impo=
+rtant; -webkit-text-fill-color: #D33006 !important; text-decoration-color: =
+currentColor !important;=0A  }=0A  .ih-text p a:not(.cta_button):not(.cta_t=
+ext_link) * {=0A    color: #D33006 !important; -webkit-text-fill-color: #D3=
+3006 !important; text-decoration-color: currentColor !important;=0A  }=0A  =
+.ih-text li a:not(.cta_button):not(.cta_text_link) * {=0A    color: #D3300=
+6 !important; -webkit-text-fill-color: #D33006 !important; text-decoration-=
+color: currentColor !important;=0A  }=0A  .ih-muted {=0A    color: #696969 =
+!important; -webkit-text-fill-color: #696969 !important; text-decoration-co=
+lor: currentColor !important;=0A  }=0A  .ih-border {=0A    border-color: #D=
+FDFDF !important;=0A  }=0A  .ih-border td {=0A    border-color: #DFDFDF !im=
+portant;=0A  }=0A  h1 {=0A    color: #FFFFFF !important; -webkit-text-fill-=
+color: #FFFFFF !important; text-decoration-color: currentColor !important;=
+=0A  }=0A  h2 {=0A    color: #FFFFFF !important; -webkit-text-fill-color: #=
+FFFFFF !important; text-decoration-color: currentColor !important;=0A  }=0A=
+  h3 {=0A    color: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF !i=
+mportant; text-decoration-color: currentColor !important;=0A  }=0A  h4 {=0A=
+    color: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF !important;=
+ text-decoration-color: currentColor !important;=0A  }=0A  h5 {=0A    color=
+: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF !important; text-dec=
+oration-color: currentColor !important;=0A  }=0A  h6 {=0A    color: #FFFFFF=
+ !important; -webkit-text-fill-color: #FFFFFF !important; text-decoration-c=
+olor: currentColor !important;=0A  }=0A  h1 a {=0A    color: #FFFFFF !impor=
+tant; -webkit-text-fill-color: #FFFFFF !important; text-decoration-color: c=
+urrentColor !important;=0A  }=0A  h2 a {=0A    color: #FFFFFF !important; -=
+webkit-text-fill-color: #FFFFFF !important; text-decoration-color: currentC=
+olor !important;=0A  }=0A  h3 a {=0A    color: #FFFFFF !important; -webkit-=
+text-fill-color: #FFFFFF !important; text-decoration-color: currentColor !i=
+mportant;=0A  }=0A  h4 a {=0A    color: #FFFFFF !important; -webkit-text-fi=
+ll-color: #FFFFFF !important; text-decoration-color: currentColor !importan=
+t;=0A  }=0A  h5 a {=0A    color: #FFFFFF !important; -webkit-text-fill-colo=
+r: #FFFFFF !important; text-decoration-color: currentColor !important;=0A  =
+}=0A  h6 a {=0A    color: #FFFFFF !important; -webkit-text-fill-color: #FFF=
+FFF !important; text-decoration-color: currentColor !important;=0A  }=0A  .=
+ih-btn-wide {=0A    background-color: #1A1A1A !important; color: #FFFFFF !i=
+mportant; -webkit-text-fill-color: #FFFFFF !important; text-decoration-colo=
+r: currentColor !important;=0A  }=0A  .ih-btn-wide td {=0A    background-co=
+lor: #1A1A1A !important; color: #FFFFFF !important; -webkit-text-fill-color=
+: #FFFFFF !important; text-decoration-color: currentColor !important;=0A  }=
+=0A  .ih-btn-wide a {=0A    background-color: #1A1A1A !important; color: #F=
+FFFFF !important; -webkit-text-fill-color: #FFFFFF !important; text-decorat=
+ion-color: currentColor !important;=0A  }=0A  .ih-btn-beige {=0A    backgro=
+und-color: #DEDAD1 !important; color: #000000 !important; -webkit-text-fill=
+-color: #000000 !important; text-decoration-color: currentColor !important;=
+=0A  }=0A  .ih-btn-beige td {=0A    background-color: #DEDAD1 !important; c=
+olor: #000000 !important; -webkit-text-fill-color: #000000 !important; text=
+-decoration-color: currentColor !important;=0A  }=0A  .ih-btn-beige a {=0A =
+   background-color: #DEDAD1 !important; color: #000000 !important; -webkit=
+-text-fill-color: #000000 !important; text-decoration-color: currentColor !=
+important;=0A  }=0A}=0A</style>=0A</head>=0A<body class=3D"body" style=3D"-=
+webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; min-width: 100% =
+!important; font-family: Helvetica,Arial,sans-serif; color: #000000; margin=
+: 0; padding: 0;" bgcolor=3D"#FFFFFF">=0D=0A<div style=3D"color:transparent=
+;visibility:hidden;opacity:0;font-size:0px;border:0;max-height:1px;width:1p=
+x;margin:0px;padding:0px;border-width:0px!important;display:none!important;=
+line-height:0px!important;"><img border=3D"0" width=3D"1" height=3D"1" src=
+=3D"https://click.insidehook.com/q/wxsJR6bpY-kbvKlynIm0SA~~/AAQRxRA~/sPk0kX=
+0zi2OFJqexFhkCJpwmZ4IrIwbYGkUUzXhufw5kdUy3YLZty2UNaJpeUGvqEXJIwWpzzCLY5KR83=
+L2r2g~~" alt=3D""/></div>=0D=0A=0A<div style=3D"display: none; font-size: 1=
+px; color: #ffffff; line-height: 1px; max-height: 0; max-width: 0; opacity:=
+ 0; overflow: hidden;">PLUS: The best menswear drops of the week and more</=
+div>=0A<!--[if mso | IE]><table align=3D"center" border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" class=3D"" style=3D"width:600px;" width=3D"600"><t=
+r><td style=3D"line-height:0;font-size:0;mso-line-height-rule:exactly;"><![=
+endif]--><div style=3D"max-width: 600px; margin: 0 auto;"><table align=3D"c=
+enter" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=3D"" style=3D=
+"width: 100%; max-width: 600px; border-collapse: collapse; mso-table-lspace=
+: 0; mso-table-rspace: 0; margin: 0 auto;"><tr><td style=3D"border-collapse=
+: collapse; mso-table-lspace: 0; mso-table-rspace: 0; padding: 0;"><table a=
+lign=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"pr=
+esentation" style=3D"width: 100%; max-width: 600px; border-collapse: collap=
+se; mso-table-lspace: 0; mso-table-rspace: 0; margin: 0 auto;"><tbody><tr><=
+td style=3D"font-size: 0; border-collapse: collapse; mso-table-lspace: 0; m=
+so-table-rspace: 0; padding: 0;" align=3D"center" class=3D"ih-bg ih-text" b=
+gcolor=3D"#FFFFFF"><table width=3D"100%" cellpadding=3D"0" cellspacing=3D"0=
+" border=3D"0" align=3D"center" style=3D"width: 100%; border-collapse: coll=
+apse; mso-table-lspace: 0; mso-table-rspace: 0;"><tr>=0A<td width=3D"35" st=
+yle=3D"width: 35px; font-size: 0; line-height: 0; border-collapse: collapse=
+; mso-table-lspace: 0; mso-table-rspace: 0;">&nbsp;</td>=0A<td style=3D"wid=
+th: auto; font-size: 0; border-collapse: collapse; mso-table-lspace: 0; mso=
+-table-rspace: 0;"><table width=3D"100%" cellpadding=3D"0" cellspacing=3D"0=
+" border=3D"0" align=3D"center" class=3D"ih-mast-inner" style=3D"width: 100=
+%; border-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0;">=
+=0A<tr>=0A<td style=3D"font-size: 0; border-collapse: collapse; mso-table-l=
+space: 0; mso-table-rspace: 0; padding: 40px 0 16px;" class=3D"custom-logo"=
+ align=3D"center">=0A<a href=3D"https://click.insidehook.com/f/a/IHXFrcHXn5=
+kTWtTTS9W2NQ~~/AAQRxRA~/x1X72BlESCbOvj8Fp89P_lJjEiixqBFowAGLbsHn8EiYBQFqEhq=
+ZngVgS4za6Mmk1Z8Sah2crrzBcFHuLLiyCNPyT3Ep6Q-HlYOVsM1qPaQCjuAVMdWiRdEVB_G3EQ=
+QXT5wDacKoP8W_Yum473988CKZZbqZBXm9SY_copy0k5MpYUNYWu-9oO9u1tunux5R1BKEAi8JM=
+KuSozHuRUBBHvGR-UJHWhskvCOt1_dUHVSSRZWRbMavTbxcePGUVx_1ZrFsGC3n_WCkxEwiCyod=
+RAnZGUzy7coBIS0QbJxme7uK3LGdj89HuS6xEYzf4IYP" style=3D"color: #4495D1; text=
+-decoration: none; font-weight: normal;"><img alt=3D"InsideHook" height=3D"=
+auto" src=3D"https://www.insidehook.com/wp-content/themes/insidehook-theme/=
+email_media/v7/logo/ih-web-goods-logo-header-2026.png" style=3D"display: bl=
+ock; outline: 0; text-decoration: none; height: auto; width: 100%; max-widt=
+h: 442px; font-size: 13px; text-align: center; line-height: 100%; -ms-inter=
+polation-mode: bicubic; margin: 0 auto; border-width: 0;" width=3D"442"></a=
+><img src=3D"{beacon_src}" width=3D"1" height=3D"1" style=3D"display: none;=
+ height: auto; line-height: 100%; outline: 0; text-decoration: none; -ms-in=
+terpolation-mode: bicubic; border-width: 0;">=0A</td> </tr>=0A<tr><td align=
+=3D"center" style=3D"font-size: 0; word-break: break-word; border-collapse:=
+ collapse; mso-table-lspace: 0; mso-table-rspace: 0; padding: 8px 0 0;" cla=
+ss=3D"custom-logo" bgcolor=3D"#FFFFFF"><div class=3D"ih-ty-brand" style=3D"=
+color: #000000; line-height: 1; font-family: Helvetica,Arial,sans-serif; fo=
+nt-size: 10px; font-weight: normal; text-transform: uppercase; letter-spaci=
+ng: .12px; margin: 0;" align=3D"center">from InsideHook</div></td></tr>=0A<=
+tr><td align=3D"center" style=3D"border-collapse: collapse; mso-table-lspac=
+e: 0; mso-table-rspace: 0; padding: 43px 0 0;" bgcolor=3D"#FFFFFF"><table w=
+idth=3D"100%" cellspacing=3D"0" cellpadding=3D"0" style=3D"border-collapse:=
+ collapse; mso-table-lspace: 0; mso-table-rspace: 0;"><tr>=0A<td width=3D"5=
+0%" valign=3D"top" style=3D"width: 50%; font-size: 0; line-height: 0; borde=
+r-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0; padding: 0;=
+"><table width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" style=3D"border=
+-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0;">=0A<tr><td =
+height=3D"10" style=3D"height: 10px; font-size: 0; line-height: 0; border-c=
+ollapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0;">&nbsp;</td></=
+tr>=0A<tr><td class=3D"ih-border" style=3D"border-top-width: 1px; border-to=
+p-color: #D8D8D8; border-top-style: solid; font-size: 0; line-height: 0; he=
+ight: 0; mso-line-height-rule: exactly; border-collapse: collapse; mso-tabl=
+e-lspace: 0; mso-table-rspace: 0;">=E2=80=8B</td></tr>=0A</table></td>=0A<t=
+d align=3D"center" valign=3D"middle" style=3D"white-space: nowrap; border-c=
+ollapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0; padding: 0 50p=
+x;"><div class=3D"ih-ty-date" style=3D"color: #000000; white-space: nowrap;=
+ font-family: Times New Roman,Times,serif; font-size: 14px; line-height: 22=
+px; font-weight: normal; letter-spacing: .19px; margin: 0;" align=3D"center=
+">October 5, 2026</div></td>=0A<td width=3D"50%" valign=3D"top" style=3D"wi=
+dth: 50%; font-size: 0; line-height: 0; border-collapse: collapse; mso-tabl=
+e-lspace: 0; mso-table-rspace: 0; padding: 0;"><table width=3D"100%" cellsp=
+acing=3D"0" cellpadding=3D"0" style=3D"border-collapse: collapse; mso-table=
+-lspace: 0; mso-table-rspace: 0;">=0A<tr><td height=3D"10" style=3D"height:=
+ 10px; font-size: 0; line-height: 0; border-collapse: collapse; mso-table-l=
+space: 0; mso-table-rspace: 0;">&nbsp;</td></tr>=0A<tr><td class=3D"ih-bord=
+er" style=3D"border-top-width: 1px; border-top-color: #D8D8D8; border-top-s=
+tyle: solid; font-size: 0; line-height: 0; height: 0; mso-line-height-rule:=
+ exactly; border-collapse: collapse; mso-table-lspace: 0; mso-table-rspace:=
+ 0;">=E2=80=8B</td></tr>=0A</table></td>=0A</tr></table></td></tr>=0A</tabl=
+e></td>=0A<td width=3D"35" style=3D"width: 35px; font-size: 0; line-height:=
+ 0; border-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0;">&=
+nbsp;</td>=0A</tr></table></td></tr></tbody></table></td></tr></table></div=
+>=0A<!--[if mso | IE]></td></tr></table><![endif]--><!--[if mso | IE]><tabl=
+e align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" style=
+=3D"width:600px;" width=3D"600"><tr><td><![endif]--><!--[if mso | IE]></td>=
+</tr></table><![endif]--><!--[if mso | IE]><table align=3D"center" border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" style=3D"width:600px;" width=3D"=
+600"><tr><td><![endif]--><div style=3D"max-width: 600px; margin: 0 auto; pa=
+dding: 0;"><table align=3D"center" border=3D"0" cellpadding=3D"0" cellspaci=
+ng=3D"0" style=3D"width: 100%; border-collapse: collapse; mso-table-lspace:=
+ 0; mso-table-rspace: 0;">=0A<tr><td class=3D"ih-bg ih-text" style=3D"font-=
+size: 0; border-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: =
+0; padding: 24px 35px;" bgcolor=3D"#FFFFFF" align=3D"left"><table border=3D=
+"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"border-coll=
+apse: collapse; mso-table-lspace: 0; mso-table-rspace: 0;"><tr>=0A<td align=
+=3D"left" valign=3D"middle" width=3D"117" class=3D"ih-side-stack ih-byline-=
+avatar" style=3D"width: 117px; border-collapse: collapse; mso-table-lspace:=
+ 0; mso-table-rspace: 0; padding: 0 21px 0 0;"><a href=3D"https://click.ins=
+idehook.com/f/a/wDwfiwIs6w2wpoeAlu3HRg~~/AAQRxRA~/NEB8ZlwnSgE-qIXqdRxnXL2TI=
+8A3QMh3-tBT2xTBX_vT5Xap7fiptfyoW6I9V37oZhYN6uSal5QAKI19H_7UYK_hwK3D2LSDY2hs=
+yDa4sCN5Ylri4dsjwOQEDleqTwfPfqZF4LTXmMF01ndAyYdtSdq7F_I6Da3mKK90rR-Ui0hgoG-=
+bv4u9CjXh_y40VmosOmee7Tf5JEc4zQ-zha5u6Wtwf1rhAK0gteLrVL6xkQGMFpeLlGWlJVJ5tb=
+pv2zjQClz6ljbMjiuv2rVtFvr9svWD7NguFteGR2jGY9ZB6WDOF1b91Z_fAVJDjt5VazjmNsCo_=
+eNy2Gbf_MsprndpAw~~" target=3D"_blank" style=3D"text-decoration: none; colo=
+r: #D33006; font-weight: normal;"><img alt=3D"" height=3D"118" src=3D"https=
+://www.insidehook.com/wp-content/uploads/2026/08/Paolo_headshot_circle.jpg=
+=3Fresize=3D750%2C750" style=3D"display: block; outline: 0; width: 117px; h=
+eight: 118px; object-fit: cover; border-radius: 60px; line-height: 100%; te=
+xt-decoration: none; -ms-interpolation-mode: bicubic; border-width: 0;" wid=
+th=3D"117"></a></td>=0A<td align=3D"left" valign=3D"middle" class=3D"ih-sid=
+e-stack" style=3D"border-collapse: collapse; mso-table-lspace: 0; mso-table=
+-rspace: 0;">=0A<div class=3D"byline-bio ih-ty-body" style=3D"color: #00000=
+0; font-style: italic; letter-spacing: -.19px; font-family: Times New Roman=
+,Times,serif; font-size: 16px; line-height: 23px; font-weight: normal; marg=
+in: 0;" align=3D"left">=0A<i>Paolo Sandoval is the editor of The Goods</i><=
+i>. He</i><i> reports on style, grooming, retail, trends, celebrity and med=
+ia</i><i>.</i>=0A</div>=0A<div class=3D"ih-ty-body" style=3D"padding-top: 8=
+px; color: #000000; font-style: italic; letter-spacing: -.19px; font-family=
+: Times New Roman,Times,serif; font-size: 16px; line-height: 23px; font-wei=
+ght: normal; margin: 0;" align=3D"left">=0A<a href=3D"https://click.insideh=
+ook.com/f/a/bLlgx8xaGMAuOXGwtqSA_w~~/AAQRxRA~/QQsLj5T0drWx7OvUvPH4k7Py2f5h_=
+cLkjbS3M8748AU3GzxhPc7Sn82LafmTI13PRWY8O_YXoFF-9dQIWpC28HRnR3AWriR9UB4j3WgU=
+Tf0dUH7bmy5z2zgaF_D7QDnBaPj_it7007SwZ08vnmHlB1G8LMJrrRUj4e6LoXChq3GjimTqY3T=
+-Tgu2DqbF9ZB0wQDjKN8X_9auaTyIkw70Za_tfevsRjy_SmNeFCUFPXz1fdh5ntUzIrRfSpMij7=
+2mH4a448Uc3pK_Me5nmpRhbPMsbIVXhh1XCFa6MesnQVoZ_oTL6-DoiAYvuNspCGEMRxWqiG_Bo=
+pG2PzTZJ6hhOJCXzso9r8S5L-gCo23qze8~" target=3D"_blank" class=3D"ih-link" st=
+yle=3D"color: #D33006; text-decoration: none; font-style: italic; font-weig=
+ht: normal;">Make sure this email lands in your inbox</a>, not spam.</div>=
+=0A</td>=0A</tr></table></td></tr>=0A<tr><td class=3D"ih-bg" style=3D"font-=
+size: 0; line-height: 0; border-collapse: collapse; mso-table-lspace: 0; ms=
+o-table-rspace: 0; padding: 0 35px;" bgcolor=3D"#FFFFFF"><table width=3D"10=
+0%" cellspacing=3D"0" cellpadding=3D"0" style=3D"border-collapse: collapse;=
+ mso-table-lspace: 0; mso-table-rspace: 0;"><tr><td class=3D"ih-border" sty=
+le=3D"border-top-width: 1px; border-top-color: #D8D8D8; border-top-style: s=
+olid; font-size: 0; line-height: 0; height: 0; mso-line-height-rule: exactl=
+y; border-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0;">=
+=E2=80=8B</td></tr></table></td></tr>=0A</table></div>=0A<!--[if mso | IE]>=
+</td></tr></table><![endif]--><!--[if mso | IE]><table align=3D"center" bor=
+der=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=3D"" style=3D"width:600=
+px;" width=3D"600"><tr><td style=3D"line-height:0;font-size:0;mso-line-heig=
+ht-rule:exactly;"><![endif]--><div style=3D"max-width: 600px; margin: 0 aut=
+o;"><table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0=
+" style=3D"width: 100%; border-collapse: collapse; mso-table-lspace: 0; mso=
+-table-rspace: 0;"><tbody><tr><td align=3D"left" class=3D"ih-bg ih-note" st=
+yle=3D"font-size: 0; word-break: break-word; border-collapse: collapse; mso=
+-table-lspace: 0; mso-table-rspace: 0; padding: 20px 35px;" bgcolor=3D"#FFF=
+FFF"><div style=3D"font-family: Times New Roman,Times,serif; font-size: 16p=
+x; line-height: 23px; color: #000000; font-style: italic; letter-spacing: .=
+19px;" align=3D"left"><p style=3D"margin: 1em 0;"><i><span style=3D"font-we=
+ight: 400;">Was this email forwarded to you=3F </span></i><a href=3D"https:=
+//click.insidehook.com/f/a/qu5L_Dwk9JMrEoOaVgiKGw~~/AAQRxRA~/VPpvaiYOsis-8C=
+pwfeg92-6LoKTQLLjuYutKh2xZY9UZEDZxTk5eUTKfP6dUQhGzPbwv5rOvYfP8TTZQ8w5cTa9yC=
+9Fx4EeP6v_VfSGSIiNGE_m2Wz4cqb6xlXHhyBcbHVD755nh1FAKnquFls7bpyY8TIi5oY7ExuOU=
+aM-kT2Wh8uQ_u6cvN2TTcmHKdp8ikC9rzLTb305xRY8juC1keEE2yvi4MRKCdPymf5j1JhBRBpb=
+TC4OdAEKeEkXzAK8u6e9xQoL_CQWviTLxPt03kXejake3Rpz5uKJWoiHjaDxxPXU1UjgGTH1H5C=
+KhHXDFy0J1RJOq2f6vk0beAiVyTw~~" style=3D"color: #D33006; text-decoration: n=
+one; font-weight: normal; border-bottom-width: 1px; border-bottom-color: #D=
+33006; border-bottom-style: solid;"><i><span style=3D"font-weight: 400;">Cl=
+ick here to subscribe</span></i></a><i><span style=3D"font-weight: 400;">.<=
+/span></i></p></div></td></tr></tbody></table></div>=0A<!--[if mso | IE]></=
+td></tr></table><![endif]--><!--[if mso | IE]><table align=3D"center" borde=
+r=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=3D"" style=3D"width:600px=
+;" width=3D"600"><tr><td style=3D"line-height:0;font-size:0;mso-line-height=
+-rule:exactly;"><![endif]--><div style=3D"max-width: 600px; margin: 0 auto;=
+"><table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" =
+style=3D"width: 100%; border-collapse: collapse; mso-table-lspace: 0; mso-t=
+able-rspace: 0;"><tbody><tr><td style=3D"font-size: 0; border-collapse: col=
+lapse; mso-table-lspace: 0; mso-table-rspace: 0; padding: 0;" align=3D"cent=
+er"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=3D"ih-bg =
+ih-text" style=3D"width: 100%; border-collapse: collapse; mso-table-lspace:=
+ 0; mso-table-rspace: 0;" bgcolor=3D"#FFFFFF">=0A<tr><td align=3D"left" cla=
+ss=3D"free-body" style=3D"border-collapse: collapse; mso-table-lspace: 0; m=
+so-table-rspace: 0; padding: 0 35px;" bgcolor=3D"#FFFFFF"><div class=3D"ih-=
+ty-body free-body" style=3D"color: #000000; font-family: Times New Roman,Ti=
+mes,serif; font-size: 16px; line-height: 23px; font-weight: normal; letter-=
+spacing: .19px; margin: 0;" align=3D"left">=0A<h1 style=3D"font-family: Hel=
+vetica,Arial,sans-serif; font-size: 14px; line-height: 26px; color: #000000=
+; font-weight: bold; text-transform: uppercase; margin: 0;">Editor's Note</=
+h1>=0A<p class=3D"p1" style=3D"font-family: Times New Roman,Times,serif; fo=
+nt-size: 16px; line-height: 23px; color: #000000; margin: 0 0 16px;">I=E2=
+=80=99m dating myself, but my entry point into fashion was, as I imagine is=
+ the case for many men around my age, via the online sneaker culture of the=
+ early-to-mid 2010s.</p>=0A<p class=3D"p1" style=3D"font-family: Times New =
+Roman,Times,serif; font-size: 16px; line-height: 23px; color: #000000; marg=
+in: 0 0 16px;">I am not proud to admit this, but such was the case: In gene=
+ral, my intrigue with any sort of style-forward apparel was largely predica=
+ted on what looked good with Nike or Adidas footwear. I was much more enamo=
+red with Jordans and Y**zys than anything Kris Van Assche was doing at Dior=
+ (not that I could afford or access either) and therefore more interested i=
+n whether or not my jeans could be easily pinrolled than where they came fr=
+om.</p>=0A<p class=3D"p1" style=3D"font-family: Times New Roman,Times,serif=
+; font-size: 16px; line-height: 23px; color: #000000; margin: 0 0 16px;">Th=
+at being said, it was impossible for me to ignore Wallace &amp; Barnes duri=
+ng this time. I=E2=80=99m not exactly sure <i style=3D"font-style: italic; =
+font-weight: normal;">how</i> I clocked the J.Crew sub-label =E2=80=94 prob=
+ably through the knolling-style fit layouts that used to dominate Instagram=
+ =E2=80=94 but I quickly became familiar with its intensely lumberjackian w=
+orkwear aesthetic and, in time, desperate to pair one of the brand=E2=80=99=
+s signature box-checked flannels with a pair of "Bred" Jordans.</p>=0A<p cl=
+ass=3D"p1" style=3D"font-family: Times New Roman,Times,serif; font-size: 16=
+px; line-height: 23px; color: #000000; margin: 0 0 16px;">I=E2=80=99ve long=
+ grown out of my sneaker days, but the imprint has stuck with me, which is =
+why I was so excited to see =E2=80=98em relaunch last year, after a few yea=
+rs on hiatus. Now, W&amp;B is back again, with a simple, very wearable fall=
+ capsule that might be its best ever. I=E2=80=99ve got more for you below.<=
+/p>=0A<p style=3D"font-family: Times New Roman,Times,serif; font-size: 16px=
+; line-height: 23px; color: #000000; margin: 0 0 16px;"><span style=3D"font=
+-weight: 400;">=E2=80=94 </span><i style=3D"font-style: italic; font-weight=
+: normal;">Paolo Sandoval, Editor, The Goods</i></p>=0A</div></td></tr>=0A<=
+tr><td height=3D"40" style=3D"height: 40px; font-size: 0; line-height: 0; b=
+order-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0;">&nbsp;=
+</td></tr>=0A<tr><td style=3D"font-size: 0; line-height: 0; border-collapse=
+: collapse; mso-table-lspace: 0; mso-table-rspace: 0; padding: 0 35px;"><ta=
+ble width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" style=3D"border-coll=
+apse: collapse; mso-table-lspace: 0; mso-table-rspace: 0;"><tr><td class=3D=
+"ih-border" style=3D"border-top-width: 1px; border-top-color: #D8D8D8; bord=
+er-top-style: solid; font-size: 0; line-height: 0; height: 0; mso-line-heig=
+ht-rule: exactly; border-collapse: collapse; mso-table-lspace: 0; mso-table=
+-rspace: 0;">=E2=80=8B</td></tr></table></td></tr>=0A</table></td></tr></tb=
+ody></table></div>=0A<!--[if mso | IE]></td></tr></table><![endif]--><!--[i=
+f mso | IE]><table align=3D"center" border=3D"0" cellpadding=3D"0" cellspac=
+ing=3D"0" class=3D"" style=3D"width:600px;" width=3D"600"><tr><td style=3D"=
+line-height:0;font-size:0;mso-line-height-rule:exactly;"><![endif]--><div s=
+tyle=3D"max-width: 600px; margin: 0 auto;"><table align=3D"center" border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" style=3D"width: 100%; border-col=
+lapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0;"><tbody><tr><td =
+style=3D"font-size: 0; border-collapse: collapse; mso-table-lspace: 0; mso-=
+table-rspace: 0; padding: 0;" align=3D"center"><table border=3D"0" cellpadd=
+ing=3D"0" cellspacing=3D"0" class=3D"ih-bg ih-text" style=3D"width: 100%; b=
+order-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0;" bgcolo=
+r=3D"#FFFFFF">=0A<tr><td height=3D"40" style=3D"height: 40px; font-size: 0;=
+ line-height: 0; border-collapse: collapse; mso-table-lspace: 0; mso-table-=
+rspace: 0;">&nbsp;</td></tr>=0A<tr><td align=3D"left" style=3D"border-colla=
+pse: collapse; mso-table-lspace: 0; mso-table-rspace: 0; padding: 0 35px 12=
+px;" bgcolor=3D"#FFFFFF" class=3D"free-title"><div class=3D"ih-ty-headline"=
+ style=3D"color: #000000; font-family: Times New Roman,Times,serif; font-si=
+ze: 26px; line-height: 26px; font-weight: bold; margin: 0;" align=3D"left">=
+You've Never Seen a Levi's Jacket Like This</div></td></tr>=0A<tr><td align=
+=3D"left" style=3D"border-collapse: collapse; mso-table-lspace: 0; mso-tabl=
+e-rspace: 0; padding: 0 35px 16px;" bgcolor=3D"#FFFFFF"><div class=3D"ih-ty=
+-byline" style=3D"color: #000000; font-family: Helvetica,Arial,sans-serif; =
+font-size: 13px; line-height: 20px; font-weight: normal; text-transform: up=
+percase; letter-spacing: .12px; margin: 0;" align=3D"left">By Paolo Sandova=
+l</div></td></tr>=0A<tr><td style=3D"border-collapse: collapse; mso-table-l=
+space: 0; mso-table-rspace: 0; padding: 0 35px;" bgcolor=3D"#FFFFFF" align=
+=3D"center"><img class=3D"ih-fluid-img" alt=3D"" src=3D"https://www.insideh=
+ook.com/wp-content/uploads/2026/10/MotW-105-Email.jpeg" width=3D"530" style=
+=3D"outline: 0; text-decoration: none; display: block; width: 530px; height=
+: auto; max-width: 100%; line-height: 100%; -ms-interpolation-mode: bicubic=
+; border-width: 0;"></td></tr>=0A<tr><td align=3D"left" style=3D"border-col=
+lapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0; padding: 8px 35p=
+x 0;" bgcolor=3D"#FFFFFF"><div class=3D"ih-muted ih-ty-credit" style=3D"fon=
+t-style: italic; color: #696969; font-family: Helvetica,Arial,sans-serif; f=
+ont-size: 10px; line-height: 20px; font-weight: normal; text-transform: upp=
+ercase; letter-spacing: .12px; margin: 0;" align=3D"left">Levi's</div></td>=
+</tr>=0A<tr><td align=3D"left" class=3D"free-body" style=3D"border-collapse=
+: collapse; mso-table-lspace: 0; mso-table-rspace: 0; padding: 10px 35px 0;=
+" bgcolor=3D"#FFFFFF"><div class=3D"ih-ty-body free-body" style=3D"color: #=
+000000; font-family: Times New Roman,Times,serif; font-size: 16px; line-hei=
+ght: 23px; font-weight: normal; letter-spacing: .19px; margin: 0;" align=3D=
+"left">=0A<p style=3D"font-family: Times New Roman,Times,serif; font-size: =
+16px; line-height: 23px; color: #000000; margin: 0 0 16px;">As I covered la=
+st week, there's no more ubiquitous denim =E2=80=94 certainly not here in t=
+he US-of-A =E2=80=94 than Levi's. Walk a block in any major metro area, and=
+ you're bound to see a pair of the brand's infamous blue jeans walking down=
+ the street, or maybe one of its denim trucker jackets, a decades-old stapl=
+e for men and women alike.</p>=0A<p style=3D"font-family: Times New Roman,T=
+imes,serif; font-size: 16px; line-height: 23px; color: #000000; margin: 0 0=
+ 16px;">That being said, if you saw the latest collab with utilitarian-lean=
+ing Japanese label Sacai =E2=80=94 the brainchild of Chitose Abe =E2=80=94 =
+you might not immediately clock it as Levi's. This is in no way a diss, sim=
+ply a matter of fact. Comprised of four styles (two jacket styles and two j=
+eans), the new Levi's x Sacai is light-years ahead of the average 501 in te=
+rms of both swag and design. The jackets feature futuristic cuts and premiu=
+m add-ons, like sherpa and leather, while the duo of unisex denim trousers,=
+ a flare-leg style and a relaxed-fitting cut, offer an integrated belt.</p>=
+=0A<p style=3D"font-family: Times New Roman,Times,serif; font-size: 16px; l=
+ine-height: 23px; color: #000000; margin: 0 0 16px;">You can shop Levi's la=
+test collaboration below, or find more menswear drops at the button.</p>=0A=
+</div></td></tr>=0A<tr><td align=3D"center" style=3D"border-collapse: colla=
+pse; mso-table-lspace: 0; mso-table-rspace: 0; padding: 16px 35px 8px;" bgc=
+olor=3D"#FFFFFF"><table width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" =
+role=3D"presentation" style=3D"border-collapse: collapse; mso-table-lspace:=
+ 0; mso-table-rspace: 0;"><tr><td align=3D"center" style=3D"border-collapse=
+: collapse; mso-table-lspace: 0; mso-table-rspace: 0; padding: 0;"><table c=
+ellspacing=3D"0" cellpadding=3D"0" style=3D"border-collapse: collapse; mso-=
+table-lspace: 0; mso-table-rspace: 0; margin: 0 auto;"><tr><td align=3D"cen=
+ter" class=3D"ih-btn-wide" bgcolor=3D"#1A1A1A" width=3D"423" style=3D"width=
+: 423px; max-width: 100%; border-collapse: collapse; mso-table-lspace: 0; m=
+so-table-rspace: 0;"><a href=3D"https://click.insidehook.com/f/a/-ghMyZ4TMg=
+ddQFFeOgFAvg~~/AAQRxRA~/YgQ7T9h6-wDwHzOS93WnsAlFDozVOkci4I8z1j9C9czx3TxdT7x=
+EJSlz-obaK_7SRN9HtFd2GBxJ7o8Sjh83Lfy9zcb-fBwwAsyQ9TOyYj1TwuvatsybDDQy8Gs1aS=
+C4Wd2XyeyHseyS6JUqoZrBdmxaMaBQQEa3icH2UCD1szlPEKHOtLeGdgk8JeOaTWuy5FZl9YNGS=
+JVFYOlAlfUAoRBFiyXbTTvvpOj3Q93YpcCqkhJMGDOBAtHmPDA9nKKCc86yLiADrBz9fV4t7xR1=
+r8XCs7eBsl-b2qrpfOYArAKNu7Y18Irh6ainIF-R0aVKeIc-QHozDjPQWmHTysqdVYYLWVjzUwZ=
+b4PHgw1Yv9Q8~" target=3D"_blank" style=3D"display: inline-block; width: 100=
+%; box-sizing: border-box; text-decoration: none; font-family: Helvetica,Ar=
+ial,sans-serif; font-size: 14px; line-height: 21px; font-weight: normal; te=
+xt-align: center; color: #FFFFFF; text-transform: uppercase; background-col=
+or: #1A1A1A; padding: 9px 16px;" class=3D"cta_button ih-btn-wide">The Best =
+New Menswear</a></td></tr></table></td></tr></table></td></tr>=0A<tr><td he=
+ight=3D"12" style=3D"height: 12px; font-size: 0; line-height: 0; border-col=
+lapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0;">&nbsp;</td></tr=
+>=0A</table></td></tr></tbody></table></div>=0A<!--[if mso | IE]></td></tr>=
+</table><![endif]--><!--[if mso | IE]><table align=3D"center" border=3D"0" =
+cellpadding=3D"0" cellspacing=3D"0" style=3D"width:600px;" width=3D"600"><t=
+r><td><![endif]--><div style=3D"max-width: 600px; margin: 0 auto;"><table a=
+lign=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" style=3D"w=
+idth: 100%; border-collapse: collapse; mso-table-lspace: 0; mso-table-rspac=
+e: 0;"><tbody><tr><td class=3D"ih-bg ih-text" style=3D"border-collapse: col=
+lapse; mso-table-lspace: 0; mso-table-rspace: 0; padding: 0;" bgcolor=3D"#F=
+FFFFF"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" style=3D"wid=
+th: 100%; border-collapse: collapse; mso-table-lspace: 0; mso-table-rspace:=
+ 0;">=0A<tr><td height=3D"12" style=3D"height: 12px; font-size: 0; line-hei=
+ght: 0; border-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0=
+;">&nbsp;</td></tr>=0A<tr><td align=3D"left" style=3D"border-collapse: coll=
+apse; mso-table-lspace: 0; mso-table-rspace: 0; padding: 0 35px 16px;"><div=
+ class=3D"ih-ty-section" style=3D"color: #000000; font-family: Helvetica,Ar=
+ial,sans-serif; font-size: 14px; line-height: 26px; font-weight: bold; text=
+-transform: uppercase; letter-spacing: .12px; margin: 0;" align=3D"left">Sh=
+op the Drops</div></td></tr>=0A<tr><td style=3D"border-collapse: collapse; =
+mso-table-lspace: 0; mso-table-rspace: 0; padding: 0 35px 24px;"><table wid=
+th=3D"100%" cellspacing=3D"0" cellpadding=3D"0" style=3D"border-collapse: c=
+ollapse; mso-table-lspace: 0; mso-table-rspace: 0;"><tr>=0A<td width=3D"50%=
+" valign=3D"top" align=3D"left" class=3D"ih-col-stack" style=3D"width: 50%;=
+ border-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0; paddi=
+ng: 0 15px 0 0;">=0A<table width=3D"248" class=3D"ih-img-frame" cellspacing=
+=3D"0" cellpadding=3D"0" role=3D"presentation" style=3D"width: 248px; max-w=
+idth: 100%; border-collapse: collapse; mso-table-lspace: 0; mso-table-rspac=
+e: 0;"><tr><td align=3D"center" valign=3D"middle" bgcolor=3D"#F5F2EB" width=
+=3D"248" height=3D"248" style=3D"width: 248px; height: 248px; max-width: 10=
+0%; overflow: hidden; border-collapse: collapse; mso-table-lspace: 0; mso-t=
+able-rspace: 0; padding: 0;"><a href=3D"https://click.insidehook.com/f/a/RC=
+QePtYQ6hGvL9CUeAyJzQ~~/AAQRxRA~/DEF5hraTterXoX9y76Uj8PA1D7pkWUqInmZPii0qO0g=
+sNy9nNiK9LR6WYdG_UiQynIvgKxvzRU2AQ5vsP5K33j7CHZu93zPxD2Mzs5AlTu_DkWNedcI1Z8=
+qcRjO1TlhuVHkK_X2NzO6AMsSS4kFFWY4z2GJNF6ZS1wM32-L4eF2WZ714alSPfRutVmc6QafVs=
+kqg3tXJs4UFyAE4JQAX3SFiFtxB4CViw27qzbldhA_P-xdRwZMspAWiS5r1-lNqQtF1ivnf9RsR=
+YWDRyn7TVgs-0_sR65NiOKGoBiVpQ4BkNskV3dGz8FWAUKyJ5Y78_z8fBVOLVuLqFZYNyPXkf_W=
+WZwWJrWGkxPJ36SG2GGR2TCe8laf4GAQFcDSBzGfRxhQY2W31iXe8GGRE62KWKyscFkztAzEhyb=
+S1pCvVc_shw3JlGVNYHeJldTeSlbdj9pvq-QcoTdsxl_nzLggADUprmmAktCRWW4w9Kl_xQxybT=
+nihd9Ptge1FkyrrEFYBmVnNPztTRhf6x5n7PVtxN8l6D6c_QUk6vRviYK3ez5YiqnTJ7bpB6zsO=
+ZV25UZFpd8Tctqd5olMBwLAd7Sx5i_YX0j6Q0-88Lqx-7PKTNTkojUb7o59sbVtvQ2Dh31Ax86N=
+clI4opA2-MpCKQsOZ_A~~" target=3D"_blank" style=3D"text-decoration: none; co=
+lor: #D33006; font-weight: normal;"><img class=3D"ih-img-frame-img" src=3D"=
+https://www.insidehook.com/wp-content/uploads/2026/10/Sherpa-Jacket.png=3Ff=
+it=3D1500%2C1000" width=3D"248" alt=3D"" style=3D"display: block; width: au=
+to; max-width: 248px; height: auto; max-height: 248px; object-fit: contain;=
+ line-height: 100%; outline: 0; text-decoration: none; -ms-interpolation-mo=
+de: bicubic; margin: 0 auto; border-width: 0;"></a></td></tr></table>=0A<di=
+v style=3D"padding-top: 12px;"><div style=3D"" align=3D"left"><a href=3D"ht=
+tps://click.insidehook.com/f/a/4TKD7kWMombF6swuoFqmGw~~/AAQRxRA~/DEF5hraTte=
+rXoX9y76Uj8PA1D7pkWUqInmZPii0qO0gsNy9nNiK9LR6WYdG_UiQynIvgKxvzRU2AQ5vsP5K33=
+j7CHZu93zPxD2Mzs5AlTu_DkWNedcI1Z8qcRjO1TlhuVHkK_X2NzO6AMsSS4kFFWY4z2GJNF6ZS=
+1wM32-L4eF2WZ714alSPfRutVmc6QafVskqg3tXJs4UFyAE4JQAX3SFiFtxB4CViw27qzbldhA_=
+P-xdRwZMspAWiS5r1-lNqQtF1ivnf9RsRYWDRyn7TVgs-0_sR65NiOKGoBiVpQ4BkNskV3dGz8F=
+WAUKyJ5Y78_z8fBVOLVuLqFZYNyPXkf_WWZwWJrWGkxPJ36SG2GGR2TCe8laf4GAQFcDSBzGfRx=
+hQY2W31iXe8GGRE62KWKyscFkztAzEhybS1pCvVc_shw3JlGVNYHeJldTeSlbdj9pvq-QcoTdsx=
+l_nzLggADUprmmAktCRWW4w9Kl_xQxybTnihd9Ptge1FkyrrEFYBmVnNPztTRhf6x5n7PVtxN8l=
+6D6c_QUk6vRviYK3ez5bBUGChIVeCsKGXyNoVI_5wUnAAf6WLSi2l46yy5WQuPMRSBJT7nP2glN=
+0zmJ2gab-mK4zg56VYahdcCFYwk2pR7q7LA6xvPz9y4XzS9_Heww~~" target=3D"_blank" s=
+tyle=3D"text-decoration: none; color: #000000; font-weight: normal;"><span =
+class=3D"ih-ty-product-card-brand" style=3D"text-align: left; color: #00000=
+0; font-family: Times New Roman,Times,serif; font-size: 15px; line-height: =
+23px; font-weight: bold; letter-spacing: .19px; margin: 0;">Levi=E2=80=99s =
+x Sacai Sherpa Jacket</span></a></div></div>=0A<div style=3D"padding-top: 1=
+0px;"><div style=3D"white-space: nowrap;" align=3D"left">=0A<span class=3D"=
+ih-ty-product-card-price" style=3D"text-align: left; color: #000000; displa=
+y: inline; font-family: Helvetica,Arial,sans-serif; font-size: 15px; line-h=
+eight: 23px; font-weight: bold; letter-spacing: .19px; margin: 0;">$795</sp=
+an><a href=3D"https://click.insidehook.com/f/a/T3czpJ8eru95_Pn_loZMLw~~/AAQ=
+RxRA~/DEF5hraTterXoX9y76Uj8PA1D7pkWUqInmZPii0qO0gsNy9nNiK9LR6WYdG_UiQynIvgK=
+xvzRU2AQ5vsP5K33j7CHZu93zPxD2Mzs5AlTu_DkWNedcI1Z8qcRjO1TlhuVHkK_X2NzO6AMsSS=
+4kFFWY4z2GJNF6ZS1wM32-L4eF2WZ714alSPfRutVmc6QafVskqg3tXJs4UFyAE4JQAX3SFiFtx=
+B4CViw27qzbldhA_P-xdRwZMspAWiS5r1-lNqQtF1ivnf9RsRYWDRyn7TVgs-0_sR65NiOKGoBi=
+VpQ4BkNskV3dGz8FWAUKyJ5Y78_z8fBVOLVuLqFZYNyPXkf_WWZwWJrWGkxPJ36SG2GGR2TCe8l=
+af4GAQFcDSBzGfRxhQY2W31iXe8GGRE62KWKyscFkztAzEhybS1pCvVc_shw3JlGVNYHeJldTeS=
+lbdj9pvq-QcoTdsxl_nzLggADUprmmAktCRWW4w9Kl_xQxybTnihd9Ptge1FkyrrEFYBmVnNPzt=
+TRhf6x5n7PVtxN8l6D6c_QUk6vRviYK3ez5bvKjPsb5JccRO6s8SbZKUDVPEDTp31UdShPlLCoS=
+WpnfMAd-uY2vYm4CwOQ4FEad7J4_NgExoxcWcjvF3XrxSmdjIEYXxAzgOUfNDekM7Qyg~~" tar=
+get=3D"_blank" style=3D"text-align: left; color: #000000; display: inline; =
+text-decoration: underline; text-transform: none; padding-left: 16px; font-=
+weight: normal; font-family: Helvetica,Arial,sans-serif; font-size: 14px; l=
+ine-height: 21px; letter-spacing: .12px; margin: 0;" class=3D"cta_text_link=
+ ih-ty-product-card-cta">Levi's</a>=0A</div></div>=0A</td>=0A<td width=3D"5=
+0%" valign=3D"top" align=3D"left" class=3D"ih-col-stack" style=3D"width: 50=
+%; border-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0; pad=
+ding: 0 0 0 15px;">=0A<table width=3D"248" class=3D"ih-img-frame" cellspaci=
+ng=3D"0" cellpadding=3D"0" role=3D"presentation" style=3D"width: 248px; max=
+-width: 100%; border-collapse: collapse; mso-table-lspace: 0; mso-table-rsp=
+ace: 0;"><tr><td align=3D"center" valign=3D"middle" bgcolor=3D"#F5F2EB" wid=
+th=3D"248" height=3D"248" style=3D"width: 248px; height: 248px; max-width: =
+100%; overflow: hidden; border-collapse: collapse; mso-table-lspace: 0; mso=
+-table-rspace: 0; padding: 0;"><a href=3D"https://click.insidehook.com/f/a/=
+pht-dzOuFnaSyqE2_JeMBw~~/AAQRxRA~/6s5AD0gYDIILoHCWA5usay1eIcbA6Hdm3GERp-W2E=
+Ps2u3aeG5akcLjBeC7YwkdcA1xb56iGR7lym3C_zism5DKBbxy0lWnEr2CD2ms3cFdUaCqymDwK=
+nIHyyXw-WPUL6TUueubhFKAF4liKY-ifKNfoAr1ZX9CYyTP3OzkSkMbSzW3kl1BB4JoTHTjvZWG=
+PHegRDhsK0fL-jU6rtizzf-UHuRhqtuv2Swz1TPSrk18iRIiogw06bdoQ3KMkn4WYmeYOriIHHI=
+qN6m2qrB_bMbo1KSthSvFmB8_tKRDk975b9B_ZSyRp2ICNkORDX1jWpDCQC2ClCxodmM5vzF_mp=
+UKDTbWNpZw6-CgYJCOtzr-7vAik9aQgVD0N2gPynEAMnZelI67E588KQCoKYxdEmjHvNLhYZt6C=
+b750voaM6lKxCry1_EPtlYaaJBTJLyh-dMfLSmffsTMKeeC8fCgcyUNi-lKD1GVnsLflfDyN906=
+GDN0wMhppSRhhbOIPY113TnzwMEqXg_nuqShNlCfkWaezcnvKg0Trvf-X5uqrJW3Iqyk1HuMb0k=
+EI1KXqZ3tbJjz2HZ5DfuM0nKSMU5WU2StXJCe2BF1W8W371ZwBFYsMJLrVXkuq3AwnJxnRhwURn=
+e25QjeQz1Tq_NRYCqJtYQ~~" target=3D"_blank" style=3D"text-decoration: none; =
+color: #D33006; font-weight: normal;"><img class=3D"ih-img-frame-img" src=
+=3D"https://www.insidehook.com/wp-content/uploads/2026/10/Wide-Jeans.png=3F=
+fit=3D1500%2C1000" width=3D"248" alt=3D"" style=3D"display: block; width: a=
+uto; max-width: 248px; height: auto; max-height: 248px; object-fit: contain=
+; line-height: 100%; outline: 0; text-decoration: none; -ms-interpolation-m=
+ode: bicubic; margin: 0 auto; border-width: 0;"></a></td></tr></table>=0A<d=
+iv style=3D"padding-top: 12px;"><div style=3D"" align=3D"left"><a href=3D"h=
+ttps://click.insidehook.com/f/a/H4Qj7fzL-nML0rmQsjsTbQ~~/AAQRxRA~/6s5AD0gYD=
+IILoHCWA5usay1eIcbA6Hdm3GERp-W2EPs2u3aeG5akcLjBeC7YwkdcA1xb56iGR7lym3C_zism=
+5DKBbxy0lWnEr2CD2ms3cFdUaCqymDwKnIHyyXw-WPUL6TUueubhFKAF4liKY-ifKNfoAr1ZX9C=
+YyTP3OzkSkMbSzW3kl1BB4JoTHTjvZWGPHegRDhsK0fL-jU6rtizzf-UHuRhqtuv2Swz1TPSrk1=
+8iRIiogw06bdoQ3KMkn4WYmeYOriIHHIqN6m2qrB_bMbo1KSthSvFmB8_tKRDk975b9B_ZSyRp2=
+ICNkORDX1jWpDCQC2ClCxodmM5vzF_mpUKDTbWNpZw6-CgYJCOtzr-7vAik9aQgVD0N2gPynEAM=
+nZelI67E588KQCoKYxdEmjHvNLhYZt6Cb750voaM6lKxCry1_EPtlYaaJBTJLyh-dMfLSmffsTM=
+KeeC8fCgcyUNi-lKD1GVnsLflfDyN906GDN0wMhppSRhhbOIPY113TnzwMEqXg_nuqShNlCfkWa=
+ezcnvKg0Trvf-X5uqrJW0KcKRmX68aOb9XvGiq2Pmobdu53R4I1elrUYCQHlagxQBjUE5hPToL0=
+pL6d3zATuY8KV_R5NPPXQs3ZggIDfNa4OXS_8GaRVWMEEZmcTytEw~~" target=3D"_blank" =
+style=3D"text-decoration: none; color: #000000; font-weight: normal;"><span=
+ class=3D"ih-ty-product-card-brand" style=3D"text-align: left; color: #0000=
+00; font-family: Times New Roman,Times,serif; font-size: 15px; line-height:=
+ 23px; font-weight: bold; letter-spacing: .19px; margin: 0;">Levi=E2=80=99s=
+ x Sacai Belted Wide Pants</span></a></div></div>=0A<div style=3D"padding-t=
+op: 10px;"><div style=3D"white-space: nowrap;" align=3D"left">=0A<span clas=
+s=3D"ih-ty-product-card-price" style=3D"text-align: left; color: #000000; d=
+isplay: inline; font-family: Helvetica,Arial,sans-serif; font-size: 15px; l=
+ine-height: 23px; font-weight: bold; letter-spacing: .19px; margin: 0;">$39=
+5</span><a href=3D"https://click.insidehook.com/f/a/_X-1MKT7E60uNBte2Z621A~=
+~/AAQRxRA~/6s5AD0gYDIILoHCWA5usay1eIcbA6Hdm3GERp-W2EPs2u3aeG5akcLjBeC7Ywkdc=
+A1xb56iGR7lym3C_zism5DKBbxy0lWnEr2CD2ms3cFdUaCqymDwKnIHyyXw-WPUL6TUueubhFKA=
+F4liKY-ifKNfoAr1ZX9CYyTP3OzkSkMbSzW3kl1BB4JoTHTjvZWGPHegRDhsK0fL-jU6rtizzf-=
+UHuRhqtuv2Swz1TPSrk18iRIiogw06bdoQ3KMkn4WYmeYOriIHHIqN6m2qrB_bMbo1KSthSvFmB=
+8_tKRDk975b9B_ZSyRp2ICNkORDX1jWpDCQC2ClCxodmM5vzF_mpUKDTbWNpZw6-CgYJCOtzr-7=
+vAik9aQgVD0N2gPynEAMnZelI67E588KQCoKYxdEmjHvNLhYZt6Cb750voaM6lKxCry1_EPtlYa=
+aJBTJLyh-dMfLSmffsTMKeeC8fCgcyUNi-lKD1GVnsLflfDyN906GDN0wMhppSRhhbOIPY113Tn=
+zwMEqXg_nuqShNlCfkWaezcnvKg0Trvf-X5uqrJW2e5lGrfqadec3YW6iAyG22NXp77v5jjHqeX=
+8pfljOUxU368ajRbv7l1yhnlaNV5h2MAu7QVb9tKGYjBAAEY8EUrtNL5XoxCLZG1TNsUSq-VA~~=
+" target=3D"_blank" style=3D"text-align: left; color: #000000; display: inl=
+ine; text-decoration: underline; text-transform: none; padding-left: 16px; =
+font-weight: normal; font-family: Helvetica,Arial,sans-serif; font-size: 14=
+px; line-height: 21px; letter-spacing: .12px; margin: 0;" class=3D"cta_text=
+_link ih-ty-product-card-cta">Levi's</a>=0A</div></div>=0A</td>=0A</tr></ta=
+ble></td></tr>=0A<tr><td style=3D"border-collapse: collapse; mso-table-lspa=
+ce: 0; mso-table-rspace: 0; padding: 0 35px 24px;"><table width=3D"100%" ce=
+llspacing=3D"0" cellpadding=3D"0" style=3D"border-collapse: collapse; mso-t=
+able-lspace: 0; mso-table-rspace: 0;"><tr>=0A<td width=3D"50%" valign=3D"to=
+p" align=3D"left" class=3D"ih-col-stack" style=3D"width: 50%; border-collap=
+se: collapse; mso-table-lspace: 0; mso-table-rspace: 0; padding: 0 15px 0 0=
+;">=0A<table width=3D"248" class=3D"ih-img-frame" cellspacing=3D"0" cellpad=
+ding=3D"0" role=3D"presentation" style=3D"width: 248px; max-width: 100%; bo=
+rder-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0;"><tr><td=
+ align=3D"center" valign=3D"middle" bgcolor=3D"#F5F2EB" width=3D"248" heigh=
+t=3D"248" style=3D"width: 248px; height: 248px; max-width: 100%; overflow: =
+hidden; border-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0=
+; padding: 0;"><a href=3D"https://click.insidehook.com/f/a/wmwhXwtMoeBxldAI=
+boTWmw~~/AAQRxRA~/SiqCLEcjhwQeeM7-lMNwq8CLoX_HApWHtOjyReunYpnOWFCYpNDfAL2Kj=
+0n0wmO35eXFfE_Gj_o-NycnybpaLQ1IrkTRAc5tZ0XFQTBhaky41p9BLmHgzzbdW4Q5YUmSJhaZ=
+Jp_gU_6NpCWhlLoJP_A48tskDfHCKlN_QgvvOQGNID5el1tBCvqs4LnpGlNHjxq2_rukqeqY_Xb=
+VHg_KWmFRBrWsT1naMFzJzKXLCbQAv1cOmFyYBB6pG80A1B-MrICn_hDWif6BmScWxfm0Hzg3PB=
+UcQR5KNvYMOIO0bItB1bpAGBRiUeuwE0yAch2vyQaqzOIGPF4z1DnfQJUX5S-AnReg3glE2LcZr=
+ckpMIzmRQJPaKC1Cr4Nj7HOMGjVYWmxXlwNJv7Rz8vJxnqdTuMs-xWeGcXrULf5WAPhfmP5-u5Q=
+dQjvhzzGzD9RIGhXMSLibzDTN9zh4Tgq9KscNF-vqGXsbGDshhhD_FkkdfHaW4k49PKc0LitctK=
+0SrLExpphV8vco-yZNiSXNfIh8Q2OcNQ7HCfPKJSrBXfvNAeZxyN_j2aWD_bCDWxRlhNHEsVpiQ=
+tMejQX2PjHHOj53d1h3YNMF01YWTNaXt571ZEHmZqIidVJUGoq406m8MeH5d9Oq21IePQBsgKwo=
+0BHfQ~~" target=3D"_blank" style=3D"text-decoration: none; color: #D33006; =
+font-weight: normal;"><img class=3D"ih-img-frame-img" src=3D"https://www.in=
+sidehook.com/wp-content/uploads/2026/10/Flare-Jeans.png=3Ffit=3D1500%2C1000=
+" width=3D"248" alt=3D"" style=3D"display: block; width: auto; max-width: 2=
+48px; height: auto; max-height: 248px; object-fit: contain; line-height: 10=
+0%; outline: 0; text-decoration: none; -ms-interpolation-mode: bicubic; mar=
+gin: 0 auto; border-width: 0;"></a></td></tr></table>=0A<div style=3D"paddi=
+ng-top: 12px;"><div style=3D"" align=3D"left"><a href=3D"https://click.insi=
+dehook.com/f/a/xoCxLUFZXSRd-Enq90cqSA~~/AAQRxRA~/SiqCLEcjhwQeeM7-lMNwq8CLoX=
+_HApWHtOjyReunYpnOWFCYpNDfAL2Kj0n0wmO35eXFfE_Gj_o-NycnybpaLQ1IrkTRAc5tZ0XFQ=
+TBhaky41p9BLmHgzzbdW4Q5YUmSJhaZJp_gU_6NpCWhlLoJP_A48tskDfHCKlN_QgvvOQGNID5e=
+l1tBCvqs4LnpGlNHjxq2_rukqeqY_XbVHg_KWmFRBrWsT1naMFzJzKXLCbQAv1cOmFyYBB6pG80=
+A1B-MrICn_hDWif6BmScWxfm0Hzg3PBUcQR5KNvYMOIO0bItB1bpAGBRiUeuwE0yAch2vyQaqzO=
+IGPF4z1DnfQJUX5S-AnReg3glE2LcZrckpMIzmRQJPaKC1Cr4Nj7HOMGjVYWmxXlwNJv7Rz8vJx=
+nqdTuMs-xWeGcXrULf5WAPhfmP5-u5QdQjvhzzGzD9RIGhXMSLibzDTN9zh4Tgq9KscNF-vqGXs=
+bGDshhhD_FkkdfHaW4k49PKc0LitctK0SrLExpphV8vco-yZNiSXNfIh8Q2OcNQ7HCfPKJSrBXf=
+vNAdKEluQUWqT6AtrN_FIZltDuyXE0vuMBes6tkmVEWW9BsmW2OScZxYTv5lwWLVinEjJHyP6qr=
+Mn5sXuLE1JDcyhEWhjvOzvNgwUM44-IY8Tgg~~" target=3D"_blank" style=3D"text-dec=
+oration: none; color: #000000; font-weight: normal;"><span class=3D"ih-ty-p=
+roduct-card-brand" style=3D"text-align: left; color: #000000; font-family: =
+Times New Roman,Times,serif; font-size: 15px; line-height: 23px; font-weigh=
+t: bold; letter-spacing: .19px; margin: 0;">Levi=E2=80=99s x Sacai Belted F=
+lare Pants</span></a></div></div>=0A<div style=3D"padding-top: 10px;"><div =
+style=3D"white-space: nowrap;" align=3D"left">=0A<span class=3D"ih-ty-produ=
+ct-card-price" style=3D"text-align: left; color: #000000; display: inline; =
+font-family: Helvetica,Arial,sans-serif; font-size: 15px; line-height: 23px=
+; font-weight: bold; letter-spacing: .19px; margin: 0;">$395</span><a href=
+=3D"https://click.insidehook.com/f/a/xYjoDfuOsh-YqG_uAOsFfw~~/AAQRxRA~/SiqC=
+LEcjhwQeeM7-lMNwq8CLoX_HApWHtOjyReunYpnOWFCYpNDfAL2Kj0n0wmO35eXFfE_Gj_o-Nyc=
+nybpaLQ1IrkTRAc5tZ0XFQTBhaky41p9BLmHgzzbdW4Q5YUmSJhaZJp_gU_6NpCWhlLoJP_A48t=
+skDfHCKlN_QgvvOQGNID5el1tBCvqs4LnpGlNHjxq2_rukqeqY_XbVHg_KWmFRBrWsT1naMFzJz=
+KXLCbQAv1cOmFyYBB6pG80A1B-MrICn_hDWif6BmScWxfm0Hzg3PBUcQR5KNvYMOIO0bItB1bpA=
+GBRiUeuwE0yAch2vyQaqzOIGPF4z1DnfQJUX5S-AnReg3glE2LcZrckpMIzmRQJPaKC1Cr4Nj7H=
+OMGjVYWmxXlwNJv7Rz8vJxnqdTuMs-xWeGcXrULf5WAPhfmP5-u5QdQjvhzzGzD9RIGhXMSLibz=
+DTN9zh4Tgq9KscNF-vqGXsbGDshhhD_FkkdfHaW4k49PKc0LitctK0SrLExpphV8vco-yZNiSXN=
+fIh8Q2OcNQ7HCfPKJSrBXfvNAeLX2E6TpqJaVpIUEUrMrLzvQc13RmlWzdjCPP4S1CqixVx7Jnh=
+xGIVtIAmA3LC6GibGSuB7H_5Zt1vsPqXsJIYOzpu28OrnJOJ20t94hp0cw~~" target=3D"_bl=
+ank" style=3D"text-align: left; color: #000000; display: inline; text-decor=
+ation: underline; text-transform: none; padding-left: 16px; font-weight: no=
+rmal; font-family: Helvetica,Arial,sans-serif; font-size: 14px; line-height=
+: 21px; letter-spacing: .12px; margin: 0;" class=3D"cta_text_link ih-ty-pro=
+duct-card-cta">Levi's</a>=0A</div></div>=0A</td>=0A<td width=3D"50%" valign=
+=3D"top" align=3D"left" class=3D"ih-col-stack" style=3D"width: 50%; border-=
+collapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0; padding: 0 0 =
+0 15px;">=0A<table width=3D"248" class=3D"ih-img-frame" cellspacing=3D"0" c=
+ellpadding=3D"0" role=3D"presentation" style=3D"width: 248px; max-width: 10=
+0%; border-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0;"><=
+tr><td align=3D"center" valign=3D"middle" bgcolor=3D"#F5F2EB" width=3D"248"=
+ height=3D"248" style=3D"width: 248px; height: 248px; max-width: 100%; over=
+flow: hidden; border-collapse: collapse; mso-table-lspace: 0; mso-table-rsp=
+ace: 0; padding: 0;"><a href=3D"https://click.insidehook.com/f/a/18dDzNTPLv=
+9V1vZIs12qeQ~~/AAQRxRA~/DcGVs4-Srxy98o1_c46Rl7FfOXeY7ZwxvzC74jaMi96tJPTfTFQ=
+IcYN55G96A0qqcMs96MvGWZcUEvtBjAaq6S3OVPAQpQvqBPJ_cvbeEEfGCVadcDqvQWi7TKrNFF=
+XtxgStE2da3ViVITPfyc3FN87bjHJnEu5cyueh_hS0EPGXbX-A0A0ad-q3Nr24lR6mLQ3L2jfZL=
+5Vmb4NTFeOQfm5_G3Bv6rjLr0PZxlkfp0mEHUMuHioJ-N2ES7AseAI5Ana3lpbq8Fcss685YlXM=
+zNw7X26nf0I-yzkHsCUrK19_UebgV_TCMXxxxzUUcIW_Uxa6O0b0WrKD3vex3Vxm6Z8poaBXtsl=
+GGWEkH16HA82rIpPTIXWt7ztvY7KFIX9LdITUkQykNpo2vvXkbBVsNOGm7Cd2nKwk-H6QBivhIQ=
+rWlQSxdHtuYuqWJ-N8a7LmZTw0DS0DKzpGHFYrBMD2EyuchIA2wq2wzZEZXCIcQpVGJ2dDt14d8=
+tCVdIGMm5Yksevopi45G_2omfYE3QqfMLCK5ZqH9Ur2dTmJ46aKdnz0qELFMDNeMtXE_2WJctZH=
+E1f6gYWIhoKTH76syrL2xneqzGgo5PrxdZzSCYRzzx0FZ3ZAizefwtCmXi057ZMfN0Btpl874qO=
+FtjdQyKWGxA~~" target=3D"_blank" style=3D"text-decoration: none; color: #D3=
+3006; font-weight: normal;"><img class=3D"ih-img-frame-img" src=3D"https://=
+www.insidehook.com/wp-content/uploads/2026/10/Levis-x-Sacai.png=3Ffit=3D150=
+0%2C1000" width=3D"248" alt=3D"" style=3D"display: block; width: auto; max-=
+width: 248px; height: auto; max-height: 248px; object-fit: contain; line-he=
+ight: 100%; outline: 0; text-decoration: none; -ms-interpolation-mode: bicu=
+bic; margin: 0 auto; border-width: 0;"></a></td></tr></table>=0A<div style=
+=3D"padding-top: 12px;"><div style=3D"" align=3D"left"><a href=3D"https://c=
+lick.insidehook.com/f/a/9MS8rlevksSDhRGdM0dEQg~~/AAQRxRA~/DcGVs4-Srxy98o1_c=
+46Rl7FfOXeY7ZwxvzC74jaMi96tJPTfTFQIcYN55G96A0qqcMs96MvGWZcUEvtBjAaq6S3OVPAQ=
+pQvqBPJ_cvbeEEfGCVadcDqvQWi7TKrNFFXtxgStE2da3ViVITPfyc3FN87bjHJnEu5cyueh_hS=
+0EPGXbX-A0A0ad-q3Nr24lR6mLQ3L2jfZL5Vmb4NTFeOQfm5_G3Bv6rjLr0PZxlkfp0mEHUMuHi=
+oJ-N2ES7AseAI5Ana3lpbq8Fcss685YlXMzNw7X26nf0I-yzkHsCUrK19_UebgV_TCMXxxxzUUc=
+IW_Uxa6O0b0WrKD3vex3Vxm6Z8poaBXtslGGWEkH16HA82rIpPTIXWt7ztvY7KFIX9LdITUkQyk=
+Npo2vvXkbBVsNOGm7Cd2nKwk-H6QBivhIQrWlQSxdHtuYuqWJ-N8a7LmZTw0DS0DKzpGHFYrBMD=
+2EyuchIA2wq2wzZEZXCIcQpVGJ2dDt14d8tCVdIGMm5Yksevopi45G_2omfYE3QqfMLCK5ZqH9U=
+r2dTmJ46aKdnxU-8Mt7G42B_sovDtC4imR59F1bYQM_WiT_8RME2DARxppAS1h2e5mHIBGT2-j-=
+-_LwE5_5v8kKQpBfKW9K4hmzUeopzTEbUAHVVVNXBXjfA~~" target=3D"_blank" style=3D=
+"text-decoration: none; color: #000000; font-weight: normal;"><span class=
+=3D"ih-ty-product-card-brand" style=3D"text-align: left; color: #000000; fo=
+nt-family: Times New Roman,Times,serif; font-size: 15px; line-height: 23px;=
+ font-weight: bold; letter-spacing: .19px; margin: 0;">Levi=E2=80=99s x Sac=
+ai Blouson Jacket</span></a></div></div>=0A<div style=3D"padding-top: 10px;=
+"><div style=3D"white-space: nowrap;" align=3D"left">=0A<span class=3D"ih-t=
+y-product-card-price" style=3D"text-align: left; color: #000000; display: i=
+nline; font-family: Helvetica,Arial,sans-serif; font-size: 15px; line-heigh=
+t: 23px; font-weight: bold; letter-spacing: .19px; margin: 0;">$595</span><=
+a href=3D"https://click.insidehook.com/f/a/Q5TBXpN0f65lIeGei_nugQ~~/AAQRxRA=
+~/DcGVs4-Srxy98o1_c46Rl7FfOXeY7ZwxvzC74jaMi96tJPTfTFQIcYN55G96A0qqcMs96MvGW=
+ZcUEvtBjAaq6S3OVPAQpQvqBPJ_cvbeEEfGCVadcDqvQWi7TKrNFFXtxgStE2da3ViVITPfyc3F=
+N87bjHJnEu5cyueh_hS0EPGXbX-A0A0ad-q3Nr24lR6mLQ3L2jfZL5Vmb4NTFeOQfm5_G3Bv6rj=
+Lr0PZxlkfp0mEHUMuHioJ-N2ES7AseAI5Ana3lpbq8Fcss685YlXMzNw7X26nf0I-yzkHsCUrK1=
+9_UebgV_TCMXxxxzUUcIW_Uxa6O0b0WrKD3vex3Vxm6Z8poaBXtslGGWEkH16HA82rIpPTIXWt7=
+ztvY7KFIX9LdITUkQykNpo2vvXkbBVsNOGm7Cd2nKwk-H6QBivhIQrWlQSxdHtuYuqWJ-N8a7Lm=
+ZTw0DS0DKzpGHFYrBMD2EyuchIA2wq2wzZEZXCIcQpVGJ2dDt14d8tCVdIGMm5Yksevopi45G_2=
+omfYE3QqfMLCK5ZqH9Ur2dTmJ46aKdnyf_y8SpIGMcOXJ14hCr2SYM4PTL2XjwwtKxgHaBKPOYY=
+WMOkGlMADVfZh76z8InLIkUaT8Uma_XXD7aExRoJvR2XYe1g7QUDbfU9s6w-cHFQ~~" target=
+=3D"_blank" style=3D"text-align: left; color: #000000; display: inline; tex=
+t-decoration: underline; text-transform: none; padding-left: 16px; font-wei=
+ght: normal; font-family: Helvetica,Arial,sans-serif; font-size: 14px; line=
+-height: 21px; letter-spacing: .12px; margin: 0;" class=3D"cta_text_link ih=
+-ty-product-card-cta">Levi's</a>=0A</div></div>=0A</td>=0A</tr></table></td=
+></tr>=0A<tr><td height=3D"40" style=3D"height: 40px; font-size: 0; line-he=
+ight: 0; border-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: =
+0;">&nbsp;</td></tr>=0A<tr><td style=3D"font-size: 0; line-height: 0; borde=
+r-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0; padding: 0 =
+35px;"><table width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" style=3D"b=
+order-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0;"><tr><t=
+d class=3D"ih-border" style=3D"border-top-width: 1px; border-top-color: #D8=
+D8D8; border-top-style: solid; font-size: 0; line-height: 0; height: 0; mso=
+-line-height-rule: exactly; border-collapse: collapse; mso-table-lspace: 0;=
+ mso-table-rspace: 0;">=E2=80=8B</td></tr></table></td></tr>=0A</table></td=
+></tr></tbody></table></div>=0A<!--[if mso | IE]></td></tr></table><![endif=
+]--><!--[if mso | IE]><table align=3D"center" border=3D"0" cellpadding=3D"0=
+" cellspacing=3D"0" class=3D"" style=3D"width:600px;" width=3D"600"><tr><td=
+ style=3D"line-height:0;font-size:0;mso-line-height-rule:exactly;"><![endif=
+]--><div style=3D"max-width: 600px; margin: 0 auto;"><table align=3D"center=
+" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" style=3D"width: 100%; bo=
+rder-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0;"><tbody>=
+<tr><td style=3D"font-size: 0; border-collapse: collapse; mso-table-lspace:=
+ 0; mso-table-rspace: 0; padding: 0;" align=3D"center"><table border=3D"0" =
+cellpadding=3D"0" cellspacing=3D"0" class=3D"ih-bg ih-text" style=3D"width:=
+ 100%; border-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0;=
+" bgcolor=3D"#FFFFFF">=0A<tr><td height=3D"40" style=3D"height: 40px; font-=
+size: 0; line-height: 0; border-collapse: collapse; mso-table-lspace: 0; ms=
+o-table-rspace: 0;">&nbsp;</td></tr>=0A<tr><td align=3D"left" style=3D"bord=
+er-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0; padding: 0=
+ 35px 12px;" bgcolor=3D"#FFFFFF" class=3D"free-title"><div class=3D"ih-ty-h=
+eadline" style=3D"color: #000000; font-family: Times New Roman,Times,serif;=
+ font-size: 26px; line-height: 26px; font-weight: bold; margin: 0;" align=
+=3D"left">Wallace &amp; Barnes' Latest Collection Is Vintage J.Crew Workwea=
+r</div></td></tr>=0A<tr><td align=3D"left" style=3D"border-collapse: collap=
+se; mso-table-lspace: 0; mso-table-rspace: 0; padding: 0 35px 16px;" bgcolo=
+r=3D"#FFFFFF"><div class=3D"ih-ty-byline" style=3D"color: #000000; font-fam=
+ily: Helvetica,Arial,sans-serif; font-size: 13px; line-height: 20px; font-w=
+eight: normal; text-transform: uppercase; letter-spacing: .12px; margin: 0;=
+" align=3D"left">by Paolo Sandoval</div></td></tr>=0A<tr><td style=3D"borde=
+r-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0; padding: 0 =
+35px;" bgcolor=3D"#FFFFFF" align=3D"center"><img class=3D"ih-fluid-img" alt=
+=3D"" src=3D"https://www.insidehook.com/wp-content/uploads/2026/10/WB-2.jpe=
+g" width=3D"530" style=3D"outline: 0; text-decoration: none; display: block=
+; width: 530px; height: auto; max-width: 100%; line-height: 100%; -ms-inter=
+polation-mode: bicubic; border-width: 0;"></td></tr>=0A<tr><td align=3D"lef=
+t" style=3D"border-collapse: collapse; mso-table-lspace: 0; mso-table-rspac=
+e: 0; padding: 8px 35px 0;" bgcolor=3D"#FFFFFF"><div class=3D"ih-muted ih-t=
+y-credit" style=3D"font-style: italic; color: #696969; font-family: Helveti=
+ca,Arial,sans-serif; font-size: 10px; line-height: 20px; font-weight: norma=
+l; text-transform: uppercase; letter-spacing: .12px; margin: 0;" align=3D"l=
+eft">J.Crew</div></td></tr>=0A<tr><td align=3D"left" class=3D"free-body" st=
+yle=3D"border-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0;=
+ padding: 10px 35px 0;" bgcolor=3D"#FFFFFF"><div class=3D"ih-ty-body free-b=
+ody" style=3D"color: #000000; font-family: Times New Roman,Times,serif; fon=
+t-size: 16px; line-height: 23px; font-weight: normal; letter-spacing: .19px=
+; margin: 0;" align=3D"left">=0A<p style=3D"font-family: Times New Roman,Ti=
+mes,serif; font-size: 16px; line-height: 23px; color: #000000; margin: 0 0 =
+16px;">As the saying goes, "Once is a fluke, twice is a coincidence, three =
+times is a pattern." It shouldn't really come as a surprise that the latest=
+ fall capsule from J.Crew sub-label Wallace &amp; Barnes is rock solid =E2=
+=80=94 after all, the brand has been a fan-favorite of serious menswear guy=
+s for well over a decade, largely due to its calculated mixture of simple-y=
+et-aesthetic garments, accessible price point and genuine workwear bona fid=
+es.</p>=0A<p style=3D"font-family: Times New Roman,Times,serif; font-size: =
+16px; line-height: 23px; color: #000000; margin: 0 0 16px;">That being said=
+, this new collection =E2=80=94 chock full of seasonal staples I'm personal=
+ly considering buying, like the aubergine-colored work jacket below =E2=80=
+=94 is one of the strongest that I can remember, and well worth checking ou=
+t. I've highlighted a few of my favorites from Wallace &amp; Barnes F/W26 b=
+elow, but there's so much more. Hit the button to find it.</p>=0A</div></td=
+></tr>=0A<tr><td align=3D"center" style=3D"border-collapse: collapse; mso-t=
+able-lspace: 0; mso-table-rspace: 0; padding: 16px 35px 8px;" bgcolor=3D"#F=
+FFFFF"><table width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" role=3D"pr=
+esentation" style=3D"border-collapse: collapse; mso-table-lspace: 0; mso-ta=
+ble-rspace: 0;"><tr><td align=3D"center" style=3D"border-collapse: collapse=
+; mso-table-lspace: 0; mso-table-rspace: 0; padding: 0;"><table cellspacing=
+=3D"0" cellpadding=3D"0" style=3D"border-collapse: collapse; mso-table-lspa=
+ce: 0; mso-table-rspace: 0; margin: 0 auto;"><tr><td align=3D"center" class=
+=3D"ih-btn-wide" bgcolor=3D"#1A1A1A" width=3D"423" style=3D"width: 423px; m=
+ax-width: 100%; border-collapse: collapse; mso-table-lspace: 0; mso-table-r=
+space: 0;"><a href=3D"https://click.insidehook.com/f/a/_IVG9rrjfB2A_UwAwSC5=
+gw~~/AAQRxRA~/vXXQuH6MGPwNrbVei3B7_EOC_ICg9EMMRp03aHCMtESfgIGgqmDlZVl10_ETR=
+Uj-u_b77-pT9BuvgMmmQEU8k_2rMFy_Nfy9F9YhTcx4oehYPaJW0ZUhXJc3Sk5P3UIbMkrpRQmG=
+yUZj8MWMOPumi1CAha3zEcX1T-vI51JVFcxX5VMzoqENgRlQpK28lWzh2DOu1xhncf9mb1dVzff=
+ix3921U2SAhEQebkYNebLazqNHHhV5-kjpkh49qsgMM13JylHVO7KcnG-gxyToTJfcP3ZLhrVK0=
+3lrB45osQQkyuds9EQ4TqQRVuCU-PpPvlVRcLrkohMPP9SM6uzB08cTe-FgQ9jF72ovEIgInYPw=
+uA~" target=3D"_blank" style=3D"display: inline-block; width: 100%; box-siz=
+ing: border-box; text-decoration: none; font-family: Helvetica,Arial,sans-s=
+erif; font-size: 14px; line-height: 21px; font-weight: normal; text-align: =
+center; color: #FFFFFF; text-transform: uppercase; background-color: #1A1A1=
+A; padding: 9px 16px;" class=3D"cta_button ih-btn-wide">Browse the Capsule<=
+/a></td></tr></table></td></tr></table></td></tr>=0A<tr><td height=3D"12" s=
+tyle=3D"height: 12px; font-size: 0; line-height: 0; border-collapse: collap=
+se; mso-table-lspace: 0; mso-table-rspace: 0;">&nbsp;</td></tr>=0A</table><=
+/td></tr></tbody></table></div>=0A<!--[if mso | IE]></td></tr></table><![en=
+dif]--><!--[if mso | IE]><table align=3D"center" border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" style=3D"width:600px;" width=3D"600"><tr><td><![en=
+dif]--><div style=3D"max-width: 600px; margin: 0 auto;"><table align=3D"cen=
+ter" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" style=3D"width: 100%;=
+ border-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0;"><tbo=
+dy><tr><td class=3D"ih-bg ih-text" style=3D"border-collapse: collapse; mso-=
+table-lspace: 0; mso-table-rspace: 0; padding: 0;" bgcolor=3D"#FFFFFF"><tab=
+le border=3D"0" cellpadding=3D"0" cellspacing=3D"0" style=3D"width: 100%; b=
+order-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0;">=0A<tr=
+><td height=3D"12" style=3D"height: 12px; font-size: 0; line-height: 0; bor=
+der-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0;">&nbsp;</=
+td></tr>=0A<tr><td align=3D"left" style=3D"border-collapse: collapse; mso-t=
+able-lspace: 0; mso-table-rspace: 0; padding: 0 35px 16px;"><div class=3D"i=
+h-ty-section" style=3D"color: #000000; font-family: Helvetica,Arial,sans-se=
+rif; font-size: 14px; line-height: 26px; font-weight: bold; text-transform:=
+ uppercase; letter-spacing: .12px; margin: 0;" align=3D"left">Shop the Coll=
+ection</div></td></tr>=0A<tr><td style=3D"border-collapse: collapse; mso-ta=
+ble-lspace: 0; mso-table-rspace: 0; padding: 0 35px 24px;"><table width=3D"=
+100%" cellspacing=3D"0" cellpadding=3D"0" style=3D"border-collapse: collaps=
+e; mso-table-lspace: 0; mso-table-rspace: 0;"><tr>=0A<td width=3D"50%" vali=
+gn=3D"top" align=3D"left" class=3D"ih-col-stack" style=3D"width: 50%; borde=
+r-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0; padding: 0 =
+15px 0 0;">=0A<table width=3D"248" class=3D"ih-img-frame" cellspacing=3D"0"=
+ cellpadding=3D"0" role=3D"presentation" style=3D"width: 248px; max-width: =
+100%; border-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0;"=
+><tr><td align=3D"center" valign=3D"middle" bgcolor=3D"#F5F2EB" width=3D"24=
+8" height=3D"248" style=3D"width: 248px; height: 248px; max-width: 100%; ov=
+erflow: hidden; border-collapse: collapse; mso-table-lspace: 0; mso-table-r=
+space: 0; padding: 0;"><a href=3D"https://click.insidehook.com/f/a/1BaxqLel=
+1n5vor2I4HySfQ~~/AAQRxRA~/hnXWlBy9IpnQ7laxY2sG6avi3NItOcKP3VfR3A5IxYZJLvxeu=
+IdAlNmnnH0dW3XkY56mE_Hka852dOO0e-rbcZO0aLa4JzdntQJGFEJExKrvjAnLZbw-sKRXIdN5=
+DAMQiz4dbOpYmXL2nxt3eNFQfLISQWFqVO5NO_CSmPnaZz6K8yqo2NoI0IZ3xbw-Hp9VjwmMRAd=
+VzdAXwhNGUzDpxqHnMuGZwxDYvFt1PLRskKlE9y73fHk6LgZTFPdmpHTATAgzGaQVhsZ3C90Tj7=
+LrNlA1lL2anMGa-4cQP-Z_GIjRvddaKk7Tu7hwpYCxgyQRCGDqXpcAiol0SG2BwxliJeBSEa0gs=
+GGc1ra3fxZHwwTmg6PzMYHlK8S_vAPjsst5S8WI2TcLJdy7DwedKDCxd8OpVBAE3HLHL-DnsXYz=
+QJrnsN9kTJhNrgwqL-RMSjjOMQAmhQhdSLLoh6y_B6pL1WRQkpjPODnWEU7zJv7UqIZI9kNWupG=
+PbQTGJ07zCOFHwgUdvSoxGLedUxy4Fbj6ChrtImJFRyhy2ZA6ZNzfrpksOdU8yWiTzMad_lNGDG=
+-z-F40UTlHEjC4rMYSAHJ-JCFph76YaJeJL0P1p74BWlr3drMqSjQuFEIeTYu1EON851A8OCLXy=
+l33xJxleN7IoZKDDrMEfRsSCiZtoM8hUfdfWknE8mfErBrOUCUwR80U" target=3D"_blank" =
+style=3D"text-decoration: none; color: #D33006; font-weight: normal;"><img =
+class=3D"ih-img-frame-img" src=3D"https://www.insidehook.com/wp-content/upl=
+oads/2026/10/WB-Flannel.png=3Ffit=3D1500%2C1000" width=3D"248" alt=3D"" sty=
+le=3D"display: block; width: auto; max-width: 248px; height: auto; max-heig=
+ht: 248px; object-fit: contain; line-height: 100%; outline: 0; text-decorat=
+ion: none; -ms-interpolation-mode: bicubic; margin: 0 auto; border-width: 0=
+;"></a></td></tr></table>=0A<div style=3D"padding-top: 12px;"><div style=3D=
+"" align=3D"left"><a href=3D"https://click.insidehook.com/f/a/-1_Ry24kOCl0s=
+XOzlO0Izw~~/AAQRxRA~/hnXWlBy9IpnQ7laxY2sG6avi3NItOcKP3VfR3A5IxYZJLvxeuIdAlN=
+mnnH0dW3XkY56mE_Hka852dOO0e-rbcZO0aLa4JzdntQJGFEJExKrvjAnLZbw-sKRXIdN5DAMQi=
+z4dbOpYmXL2nxt3eNFQfLISQWFqVO5NO_CSmPnaZz6K8yqo2NoI0IZ3xbw-Hp9VjwmMRAdVzdAX=
+whNGUzDpxqHnMuGZwxDYvFt1PLRskKlE9y73fHk6LgZTFPdmpHTATAgzGaQVhsZ3C90Tj7LrNlA=
+1lL2anMGa-4cQP-Z_GIjRvddaKk7Tu7hwpYCxgyQRCGDqXpcAiol0SG2BwxliJeBSEa0gsGGc1r=
+a3fxZHwwTmg6PzMYHlK8S_vAPjsst5S8WI2TcLJdy7DwedKDCxd8OpVBAE3HLHL-DnsXYzQJrns=
+N9kTJhNrgwqL-RMSjjOMQAmhQhdSLLoh6y_B6pL1WRQkpjPODnWEU7zJv7UqIZI9kNWupGPbQTG=
+J07zCOFHwgUdvSoxGLedUxy4Fbj6ChrtImJFRyhy2ZA6ZNzfrpksOdU8yWiTzMad_lNGDG-z-F4=
+0UTlHEjC4rMYSAHJ-JEOSs2EUteGhNYnNGH_hY7Or7JMg7jHaQgPz0n_Rhe5em5AWGf4dI2VtHc=
+bUtKgLgE8MeMnZ99t0RZ7quodPWqFm_4uOqGUlwHeo0ul5FqXl" target=3D"_blank" style=
+=3D"text-decoration: none; color: #000000; font-weight: normal;"><span clas=
+s=3D"ih-ty-product-card-brand" style=3D"text-align: left; color: #000000; f=
+ont-family: Times New Roman,Times,serif; font-size: 15px; line-height: 23px=
+; font-weight: bold; letter-spacing: .19px; margin: 0;">Wallace &amp; Barne=
+s Flannel Workshirt</span></a></div></div>=0A<div style=3D"padding-top: 10p=
+x;"><div style=3D"white-space: nowrap;" align=3D"left">=0A<span class=3D"ih=
+-ty-product-card-price" style=3D"text-align: left; color: #000000; display:=
+ inline; font-family: Helvetica,Arial,sans-serif; font-size: 15px; line-hei=
+ght: 23px; font-weight: bold; letter-spacing: .19px; margin: 0;">$168</span=
+><a href=3D"https://click.insidehook.com/f/a/IlV1KKmAB0F09-Udlw88Aw~~/AAQRx=
+RA~/hnXWlBy9IpnQ7laxY2sG6avi3NItOcKP3VfR3A5IxYZJLvxeuIdAlNmnnH0dW3XkY56mE_H=
+ka852dOO0e-rbcZO0aLa4JzdntQJGFEJExKrvjAnLZbw-sKRXIdN5DAMQiz4dbOpYmXL2nxt3eN=
+FQfLISQWFqVO5NO_CSmPnaZz6K8yqo2NoI0IZ3xbw-Hp9VjwmMRAdVzdAXwhNGUzDpxqHnMuGZw=
+xDYvFt1PLRskKlE9y73fHk6LgZTFPdmpHTATAgzGaQVhsZ3C90Tj7LrNlA1lL2anMGa-4cQP-Z_=
+GIjRvddaKk7Tu7hwpYCxgyQRCGDqXpcAiol0SG2BwxliJeBSEa0gsGGc1ra3fxZHwwTmg6PzMYH=
+lK8S_vAPjsst5S8WI2TcLJdy7DwedKDCxd8OpVBAE3HLHL-DnsXYzQJrnsN9kTJhNrgwqL-RMSj=
+jOMQAmhQhdSLLoh6y_B6pL1WRQkpjPODnWEU7zJv7UqIZI9kNWupGPbQTGJ07zCOFHwgUdvSoxG=
+LedUxy4Fbj6ChrtImJFRyhy2ZA6ZNzfrpksOdU8yWiTzMad_lNGDG-z-F40UTlHEjC4rMYSAHJ-=
+JLtBQiP8bG35t5RprhuEDdpqXurwqtzPewY32aW-gYjdl0RdgE3_hXMBE3pfTtvQJZ2StB7oJSR=
+LhICN5Z_NY5VJsof2ttIPisX7nVfLl76y" target=3D"_blank" style=3D"text-align: l=
+eft; color: #000000; display: inline; text-decoration: underline; text-tran=
+sform: none; padding-left: 16px; font-weight: normal; font-family: Helvetic=
+a,Arial,sans-serif; font-size: 14px; line-height: 21px; letter-spacing: .12=
+px; margin: 0;" class=3D"cta_text_link ih-ty-product-card-cta">Wallace &amp=
+; Barnes</a>=0A</div></div>=0A</td>=0A<td width=3D"50%" valign=3D"top" alig=
+n=3D"left" class=3D"ih-col-stack" style=3D"width: 50%; border-collapse: col=
+lapse; mso-table-lspace: 0; mso-table-rspace: 0; padding: 0 0 0 15px;">=0A<=
+table width=3D"248" class=3D"ih-img-frame" cellspacing=3D"0" cellpadding=3D=
+"0" role=3D"presentation" style=3D"width: 248px; max-width: 100%; border-co=
+llapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0;"><tr><td align=
+=3D"center" valign=3D"middle" bgcolor=3D"#F5F2EB" width=3D"248" height=3D"2=
+48" style=3D"width: 248px; height: 248px; max-width: 100%; overflow: hidden=
+; border-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0; padd=
+ing: 0;"><a href=3D"https://click.insidehook.com/f/a/21MUUYA3XPaPE9iRARU2DA=
+~~/AAQRxRA~/cpzG0oGVvqTLW9ieYjMnUY8Vj1ptEb7YrdWLfP46UsH45FegDE5iGHkWzb_Awgr=
+tBlZrN5yIH6oxGEuxW-LyDnUv8M2SqN-rSzftdky9lAmnUpOZFylCD9rePTu12_01LBKjRglChC=
+yXeZ3YVYrEUu7ev1xu48vwritMXJnnT7IdKG7GoZ_8q3AKuxGWKxFQxlNTCytKoygYaPXOGCJUy=
+TS1eUb0StVttHHg6Kff5UUy-7UFGrYBn0gwc3Cca4yky9Phw2hKbVljt0mPCelpyRv3i56azWY2=
+hiVkzsbXDDhJdVg-uPnT6_XV2xIGNX7Jr92r8eVEfFSGOq11-QUq7RffpKOIykV_EN3lExEq4Ek=
+OYPr8dkzyo3b__K3fXDm3g2ND6khCn4g0myAlz0hgtsEE0dBA_slSxjohrOD3vu_H9FPSTe7DL9=
+G5dLSo0LyEyeeiTuKQyPBeKGHvp-zXi9xxscYf_TpT4KrCJuEXzi6RE4qZpkHow5Nv-4C8lceEI=
+WHSDLvVbr-w1EtE-Ra1oEhjRP-Bvr9yUwKJZaIMdthUNAf6j_Vu7dM3CPZoUf7tnrJtc64DJFIF=
+OXwFoluzJnMAtRinNyZAja8bQe9vVicf9a9nVDs9AWK95M-8yN_BwB-D2_2Mu4uGTmFiyUV5vx7=
+vCPHRO9LVyPov0nXeaYO2ROZAgFSSX7cDXx0RKhZdAH55rqSN_1ItcstTd52lGw~~" target=
+=3D"_blank" style=3D"text-decoration: none; color: #D33006; font-weight: no=
+rmal;"><img class=3D"ih-img-frame-img" src=3D"https://www.insidehook.com/wp=
+-content/uploads/2026/10/WB-Carpenter-Pants.png=3Ffit=3D1500%2C1000" width=
+=3D"248" alt=3D"" style=3D"display: block; width: auto; max-width: 248px; h=
+eight: auto; max-height: 248px; object-fit: contain; line-height: 100%; out=
+line: 0; text-decoration: none; -ms-interpolation-mode: bicubic; margin: 0 =
+auto; border-width: 0;"></a></td></tr></table>=0A<div style=3D"padding-top:=
+ 12px;"><div style=3D"" align=3D"left"><a href=3D"https://click.insidehook.=
+com/f/a/tzuLNSW0s3Gg9a24D3gv8w~~/AAQRxRA~/cpzG0oGVvqTLW9ieYjMnUY8Vj1ptEb7Yr=
+dWLfP46UsH45FegDE5iGHkWzb_AwgrtBlZrN5yIH6oxGEuxW-LyDnUv8M2SqN-rSzftdky9lAmn=
+UpOZFylCD9rePTu12_01LBKjRglChCyXeZ3YVYrEUu7ev1xu48vwritMXJnnT7IdKG7GoZ_8q3A=
+KuxGWKxFQxlNTCytKoygYaPXOGCJUyTS1eUb0StVttHHg6Kff5UUy-7UFGrYBn0gwc3Cca4yky9=
+Phw2hKbVljt0mPCelpyRv3i56azWY2hiVkzsbXDDhJdVg-uPnT6_XV2xIGNX7Jr92r8eVEfFSGO=
+q11-QUq7RffpKOIykV_EN3lExEq4EkOYPr8dkzyo3b__K3fXDm3g2ND6khCn4g0myAlz0hgtsEE=
+0dBA_slSxjohrOD3vu_H9FPSTe7DL9G5dLSo0LyEyeeiTuKQyPBeKGHvp-zXi9xxscYf_TpT4Kr=
+CJuEXzi6RE4qZpkHow5Nv-4C8lceEIWHSDLvVbr-w1EtE-Ra1oEhjRP-Bvr9yUwKJZaIMdthUNA=
+f6j_Vu7dM3CPZoUf7tnrJtc64DJFIFOXwFoluzJnMAtRinNyZAja8bQe9vVidy3S8O-Ta0EwVIS=
+nZR8jIS2sVVTLUo1KnW4CMwNkgPF2dh4RVVs1GvwIcqxIgD4M2uhTjkQOSFatCP_IaXBhdlQ9Ru=
+Ri4yMN7A5yYRLA-2pQ~~" target=3D"_blank" style=3D"text-decoration: none; col=
+or: #000000; font-weight: normal;"><span class=3D"ih-ty-product-card-brand"=
+ style=3D"text-align: left; color: #000000; font-family: Times New Roman,Ti=
+mes,serif; font-size: 15px; line-height: 23px; font-weight: bold; letter-sp=
+acing: .19px; margin: 0;">Wallace &amp; Barnes Creased Canvas Carpenter Pan=
+t</span></a></div></div>=0A<div style=3D"padding-top: 10px;"><div style=3D"=
+white-space: nowrap;" align=3D"left">=0A<span class=3D"ih-ty-product-card-p=
+rice" style=3D"text-align: left; color: #000000; display: inline; font-fami=
+ly: Helvetica,Arial,sans-serif; font-size: 15px; line-height: 23px; font-we=
+ight: bold; letter-spacing: .19px; margin: 0;">$188</span><a href=3D"https:=
+//click.insidehook.com/f/a/cLe8pS3HcdAWGwhtwJvyPg~~/AAQRxRA~/cpzG0oGVvqTLW9=
+ieYjMnUY8Vj1ptEb7YrdWLfP46UsH45FegDE5iGHkWzb_AwgrtBlZrN5yIH6oxGEuxW-LyDnUv8=
+M2SqN-rSzftdky9lAmnUpOZFylCD9rePTu12_01LBKjRglChCyXeZ3YVYrEUu7ev1xu48vwritM=
+XJnnT7IdKG7GoZ_8q3AKuxGWKxFQxlNTCytKoygYaPXOGCJUyTS1eUb0StVttHHg6Kff5UUy-7U=
+FGrYBn0gwc3Cca4yky9Phw2hKbVljt0mPCelpyRv3i56azWY2hiVkzsbXDDhJdVg-uPnT6_XV2x=
+IGNX7Jr92r8eVEfFSGOq11-QUq7RffpKOIykV_EN3lExEq4EkOYPr8dkzyo3b__K3fXDm3g2ND6=
+khCn4g0myAlz0hgtsEE0dBA_slSxjohrOD3vu_H9FPSTe7DL9G5dLSo0LyEyeeiTuKQyPBeKGHv=
+p-zXi9xxscYf_TpT4KrCJuEXzi6RE4qZpkHow5Nv-4C8lceEIWHSDLvVbr-w1EtE-Ra1oEhjRP-=
+Bvr9yUwKJZaIMdthUNAf6j_Vu7dM3CPZoUf7tnrJtc64DJFIFOXwFoluzJnMAtRinNyZAja8bQe=
+9vVieUzmX6IuEcsWiY6vfiM3b4bPEMK6TTlU7OSb27lStqk2SfoWliV6wUhGj1d1eDdzNQaXCOo=
+SWbP4sWxZ9iEsX4TVFlWE_D81ihMrC8-GnUaA~~" target=3D"_blank" style=3D"text-al=
+ign: left; color: #000000; display: inline; text-decoration: underline; tex=
+t-transform: none; padding-left: 16px; font-weight: normal; font-family: He=
+lvetica,Arial,sans-serif; font-size: 14px; line-height: 21px; letter-spacin=
+g: .12px; margin: 0;" class=3D"cta_text_link ih-ty-product-card-cta">Wallac=
+e &amp; Barnes</a>=0A</div></div>=0A</td>=0A</tr></table></td></tr>=0A<tr><=
+td style=3D"border-collapse: collapse; mso-table-lspace: 0; mso-table-rspac=
+e: 0; padding: 0 35px 24px;"><table width=3D"100%" cellspacing=3D"0" cellpa=
+dding=3D"0" style=3D"border-collapse: collapse; mso-table-lspace: 0; mso-ta=
+ble-rspace: 0;"><tr>=0A<td width=3D"50%" valign=3D"top" align=3D"left" clas=
+s=3D"ih-col-stack" style=3D"width: 50%; border-collapse: collapse; mso-tabl=
+e-lspace: 0; mso-table-rspace: 0; padding: 0 15px 0 0;">=0A<table width=3D"=
+248" class=3D"ih-img-frame" cellspacing=3D"0" cellpadding=3D"0" role=3D"pre=
+sentation" style=3D"width: 248px; max-width: 100%; border-collapse: collaps=
+e; mso-table-lspace: 0; mso-table-rspace: 0;"><tr><td align=3D"center" vali=
+gn=3D"middle" bgcolor=3D"#F5F2EB" width=3D"248" height=3D"248" style=3D"wid=
+th: 248px; height: 248px; max-width: 100%; overflow: hidden; border-collaps=
+e: collapse; mso-table-lspace: 0; mso-table-rspace: 0; padding: 0;"><a href=
+=3D"https://click.insidehook.com/f/a/Oik6JOCYDeE-hUOflxCpmA~~/AAQRxRA~/HGd7=
+OkYyhZnjvWOKZPxmfcXdKr7w-uOV3Ua2Qu9UAz_FOAQT5OfVbfnZtUnOckWvsfYYg1vj980Ozdv=
+r5FVIk-7zh3DFyDTJPqHe14Pq7RtrxGAOafukhuR1lnx_8on6oRe1fNRCh1OiO0sotowo-PSn0Y=
+jeZCId-pgRB2SnHY4Ck8PRAwxSaA3V6E1tjizjEJsNF53mpY2smg2rxgxrKzRTbgDonbzm_-rW6=
+cL8_pvd7mvvGbuTNoPeaPQYdqE_ISbGtd2WtIdJmXKJyZBCEdwKK79MeWSk6wmfIjW_Xsdywpjp=
+-axRnKyd97I4SnhuJ8iECrPd-GqxVnaDxYL2g3VW7oBx-XdF4eLVm49obC3TlnQftw0JjJGDNSJ=
+stzmHIIlLlXOfi6PiQRqSRxDiHkaFOCAce2sdRc__tSTGPg0eFo6-ku6svnvXcSJW5HpULZLCf8=
+GmIVXOWO8Zudi1Fi62Sxuf19TSlhqj7b7jARUjb_XDPG86ckLbBMhLnfK1f1IOKSS4cm1Esowoc=
+9VfCms5h9FekLlk28kU9jMr_XkUkzG-MNcBr_GIasFf6uIKZOuUV7v6YEYPcGDxURW1cIvkd8SJ=
+jSy__5CSILLHZ6XxQg4W2y_f2ubTzHlpFsFNp4AvqYCRLpgadp1mQMTMEonScKQlDXjCgAXGCPK=
+gxsjvxbdFO6q_wxv5vtRkzQIfEJGtUFGHO7XdTjqB8oPm_Q~~" target=3D"_blank" style=
+=3D"text-decoration: none; color: #D33006; font-weight: normal;"><img class=
+=3D"ih-img-frame-img" src=3D"https://www.insidehook.com/wp-content/uploads/=
+2026/10/WB-Work-Jacket.png=3Ffit=3D1500%2C1000" width=3D"248" alt=3D"" styl=
+e=3D"display: block; width: auto; max-width: 248px; height: auto; max-heigh=
+t: 248px; object-fit: contain; line-height: 100%; outline: 0; text-decorati=
+on: none; -ms-interpolation-mode: bicubic; margin: 0 auto; border-width: 0;=
+"></a></td></tr></table>=0A<div style=3D"padding-top: 12px;"><div style=3D"=
+" align=3D"left"><a href=3D"https://click.insidehook.com/f/a/I_5cwbBSOKu31p=
+c0O76wsw~~/AAQRxRA~/HGd7OkYyhZnjvWOKZPxmfcXdKr7w-uOV3Ua2Qu9UAz_FOAQT5OfVbfn=
+ZtUnOckWvsfYYg1vj980Ozdvr5FVIk-7zh3DFyDTJPqHe14Pq7RtrxGAOafukhuR1lnx_8on6oR=
+e1fNRCh1OiO0sotowo-PSn0YjeZCId-pgRB2SnHY4Ck8PRAwxSaA3V6E1tjizjEJsNF53mpY2sm=
+g2rxgxrKzRTbgDonbzm_-rW6cL8_pvd7mvvGbuTNoPeaPQYdqE_ISbGtd2WtIdJmXKJyZBCEdwK=
+K79MeWSk6wmfIjW_Xsdywpjp-axRnKyd97I4SnhuJ8iECrPd-GqxVnaDxYL2g3VW7oBx-XdF4eL=
+Vm49obC3TlnQftw0JjJGDNSJstzmHIIlLlXOfi6PiQRqSRxDiHkaFOCAce2sdRc__tSTGPg0eFo=
+6-ku6svnvXcSJW5HpULZLCf8GmIVXOWO8Zudi1Fi62Sxuf19TSlhqj7b7jARUjb_XDPG86ckLbB=
+MhLnfK1f1IOKSS4cm1Esowoc9VfCms5h9FekLlk28kU9jMr_XkUkzG-MNcBr_GIasFf6uIKZOuU=
+V7v6YEYPcGDxURW1cIvkd8SJjSy__5CSILLHZ6U9-Z4NGMvV5Y4xrpP8Kh58WJqt1UpCgkVhTR-=
+zy16enlkoLYfTpg3nUQCDL6bEu1Md60wTe3H26WiHIhDhadOfGjS-mNsUJhNkbWbDtHRfIA~~" =
+target=3D"_blank" style=3D"text-decoration: none; color: #000000; font-weig=
+ht: normal;"><span class=3D"ih-ty-product-card-brand" style=3D"text-align: =
+left; color: #000000; font-family: Times New Roman,Times,serif; font-size: =
+15px; line-height: 23px; font-weight: bold; letter-spacing: .19px; margin: =
+0;">Wallace &amp; Barnes Lined Canvas Work Jacket</span></a></div></div>=0A=
+<div style=3D"padding-top: 10px;"><div style=3D"white-space: nowrap;" align=
+=3D"left">=0A<span class=3D"ih-ty-product-card-price" style=3D"text-align: =
+left; color: #000000; display: inline; font-family: Helvetica,Arial,sans-se=
+rif; font-size: 15px; line-height: 23px; font-weight: bold; letter-spacing:=
+ .19px; margin: 0;">$268</span><a href=3D"https://click.insidehook.com/f/a/=
+OliNbjpzM10QbCldK0cuPg~~/AAQRxRA~/HGd7OkYyhZnjvWOKZPxmfcXdKr7w-uOV3Ua2Qu9UA=
+z_FOAQT5OfVbfnZtUnOckWvsfYYg1vj980Ozdvr5FVIk-7zh3DFyDTJPqHe14Pq7RtrxGAOafuk=
+huR1lnx_8on6oRe1fNRCh1OiO0sotowo-PSn0YjeZCId-pgRB2SnHY4Ck8PRAwxSaA3V6E1tjiz=
+jEJsNF53mpY2smg2rxgxrKzRTbgDonbzm_-rW6cL8_pvd7mvvGbuTNoPeaPQYdqE_ISbGtd2WtI=
+dJmXKJyZBCEdwKK79MeWSk6wmfIjW_Xsdywpjp-axRnKyd97I4SnhuJ8iECrPd-GqxVnaDxYL2g=
+3VW7oBx-XdF4eLVm49obC3TlnQftw0JjJGDNSJstzmHIIlLlXOfi6PiQRqSRxDiHkaFOCAce2sd=
+Rc__tSTGPg0eFo6-ku6svnvXcSJW5HpULZLCf8GmIVXOWO8Zudi1Fi62Sxuf19TSlhqj7b7jARU=
+jb_XDPG86ckLbBMhLnfK1f1IOKSS4cm1Esowoc9VfCms5h9FekLlk28kU9jMr_XkUkzG-MNcBr_=
+GIasFf6uIKZOuUV7v6YEYPcGDxURW1cIvkd8SJjSy__5CSILLHZ6Vigpi28sF9YtO2I2DeugI7b=
+Jc5Tq6u98R8kLxlVXPORjyI3l_CKSX4PSyMiJCneQBiTQKwTjrvRvZ6j4_2YvXLlVfbPTa281LD=
+gHUKBCsu9g~~" target=3D"_blank" style=3D"text-align: left; color: #000000; =
+display: inline; text-decoration: underline; text-transform: none; padding-=
+left: 16px; font-weight: normal; font-family: Helvetica,Arial,sans-serif; f=
+ont-size: 14px; line-height: 21px; letter-spacing: .12px; margin: 0;" class=
+=3D"cta_text_link ih-ty-product-card-cta">Wallace &amp; Barnes</a>=0A</div>=
+</div>=0A</td>=0A<td width=3D"50%" valign=3D"top" align=3D"left" class=3D"i=
+h-col-stack" style=3D"width: 50%; border-collapse: collapse; mso-table-lspa=
+ce: 0; mso-table-rspace: 0; padding: 0 0 0 15px;">=0A<table width=3D"248" c=
+lass=3D"ih-img-frame" cellspacing=3D"0" cellpadding=3D"0" role=3D"presentat=
+ion" style=3D"width: 248px; max-width: 100%; border-collapse: collapse; mso=
+-table-lspace: 0; mso-table-rspace: 0;"><tr><td align=3D"center" valign=3D"=
+middle" bgcolor=3D"#F5F2EB" width=3D"248" height=3D"248" style=3D"width: 24=
+8px; height: 248px; max-width: 100%; overflow: hidden; border-collapse: col=
+lapse; mso-table-lspace: 0; mso-table-rspace: 0; padding: 0;"><a href=3D"ht=
+tps://click.insidehook.com/f/a/FC_xSnDcsn-QYe4sgJ6Lmg~~/AAQRxRA~/RiXEfFCnin=
+W20pBNgKHAZXJZvX6AjxlfPnrziUvjQn6VSRhbFbbGiNl9vmgaudiI3jrXmNLvYrqZ7Z8pGVu7_=
+8i1si7_4Bi6_G42zJusz4wXMu6cWbkQkSm9yeGdbgoLYaeLRVRrPYc9gRnv9jcfAZkRlzC4jW5q=
+8Tp5J0tRd2-EUXS2JgTLMdR1CEwzH-htfPpSuxYn18ISHlPlgQlNAW44w38nlEyNQICW3ft_Big=
+GX-eaMGeHvIMSkyD5nEtvE7Moxa8BVc-uqu0Y2aLi3wHomicpvdFY_6e3FURsIQdB2D9DtH1wXX=
+48KKOGMRIZebbGCBkqBBYJ54TrhyxSNszSMn3aFbeOKqIkQDFd8sD3aCM_ySXJBy__r3y0qTtE_=
+5C-V0H_Nvf82LLNovU5BzBhCLhaabKnFEA-U1eZqIDH8WNlgwfHZcNdGuVnqmQP25avj_erh_nl=
+i6M3esFtZEhtjl72Td8KEkmFLprh0hsBundDwuhahcvfcDW6tcIupqxjLzlkJ2CrYFnSQcmpW19=
+fyYMi3QdgHo0TyPN8hns3JWnj0qZinUVH-XO6mi1Dj_2B1oSM0KRZhxPWDFebfO1Lk7CThuE7Zt=
+PCBUqRycZBE_PE-F8maG0BdDMlM-NG-c3mzeJ1H2pPYVingJA2MLPKmw2S1ssujFXnmwmug43UG=
+2XrKx3-ol6V7lJwk0Ah" target=3D"_blank" style=3D"text-decoration: none; colo=
+r: #D33006; font-weight: normal;"><img class=3D"ih-img-frame-img" src=3D"ht=
+tps://www.insidehook.com/wp-content/uploads/2026/10/WB-Thermal.png=3Ffit=3D=
+1500%2C1000" width=3D"248" alt=3D"" style=3D"display: block; width: auto; m=
+ax-width: 248px; height: auto; max-height: 248px; object-fit: contain; line=
+-height: 100%; outline: 0; text-decoration: none; -ms-interpolation-mode: b=
+icubic; margin: 0 auto; border-width: 0;"></a></td></tr></table>=0A<div sty=
+le=3D"padding-top: 12px;"><div style=3D"" align=3D"left"><a href=3D"https:/=
+/click.insidehook.com/f/a/wfAS0GME6JKOzX6icVAOwQ~~/AAQRxRA~/RiXEfFCninW20pB=
+NgKHAZXJZvX6AjxlfPnrziUvjQn6VSRhbFbbGiNl9vmgaudiI3jrXmNLvYrqZ7Z8pGVu7_8i1si=
+7_4Bi6_G42zJusz4wXMu6cWbkQkSm9yeGdbgoLYaeLRVRrPYc9gRnv9jcfAZkRlzC4jW5q8Tp5J=
+0tRd2-EUXS2JgTLMdR1CEwzH-htfPpSuxYn18ISHlPlgQlNAW44w38nlEyNQICW3ft_BigGX-ea=
+MGeHvIMSkyD5nEtvE7Moxa8BVc-uqu0Y2aLi3wHomicpvdFY_6e3FURsIQdB2D9DtH1wXX48KKO=
+GMRIZebbGCBkqBBYJ54TrhyxSNszSMn3aFbeOKqIkQDFd8sD3aCM_ySXJBy__r3y0qTtE_5C-V0=
+H_Nvf82LLNovU5BzBhCLhaabKnFEA-U1eZqIDH8WNlgwfHZcNdGuVnqmQP25avj_erh_nli6M3e=
+sFtZEhtjl72Td8KEkmFLprh0hsBundDwuhahcvfcDW6tcIupqxjLzlkJ2CrYFnSQcmpW19fyYMi=
+3QdgHo0TyPN8hns3JWnj0qZinUVH-XO6mi1Dj_2B1oSM0KRZhxPWDFebfO1Lk7CThuE7ZtPCBUq=
+RycbYz_Ge9foroD8xaBd-yp7AX9Qk_-hpqBQxoYQ0r0cnjujWsogCy2Yd4d6UCTB-7t2Qk8xfKl=
+1pCCBT7oamx23B" target=3D"_blank" style=3D"text-decoration: none; color: #0=
+00000; font-weight: normal;"><span class=3D"ih-ty-product-card-brand" style=
+=3D"text-align: left; color: #000000; font-family: Times New Roman,Times,se=
+rif; font-size: 15px; line-height: 23px; font-weight: bold; letter-spacing:=
+ .19px; margin: 0;">Wallace &amp; Barnes Thermal-Knit Crewneck</span></a></=
+div></div>=0A<div style=3D"padding-top: 10px;"><div style=3D"white-space: n=
+owrap;" align=3D"left">=0A<span class=3D"ih-ty-product-card-price" style=3D=
+"text-align: left; color: #000000; display: inline; font-family: Helvetica,=
+Arial,sans-serif; font-size: 15px; line-height: 23px; font-weight: bold; le=
+tter-spacing: .19px; margin: 0;">$90</span><a href=3D"https://click.insideh=
+ook.com/f/a/XLfYwEB1ZQRT-YVGnFbMqw~~/AAQRxRA~/RiXEfFCninW20pBNgKHAZXJZvX6Aj=
+xlfPnrziUvjQn6VSRhbFbbGiNl9vmgaudiI3jrXmNLvYrqZ7Z8pGVu7_8i1si7_4Bi6_G42zJus=
+z4wXMu6cWbkQkSm9yeGdbgoLYaeLRVRrPYc9gRnv9jcfAZkRlzC4jW5q8Tp5J0tRd2-EUXS2JgT=
+LMdR1CEwzH-htfPpSuxYn18ISHlPlgQlNAW44w38nlEyNQICW3ft_BigGX-eaMGeHvIMSkyD5nE=
+tvE7Moxa8BVc-uqu0Y2aLi3wHomicpvdFY_6e3FURsIQdB2D9DtH1wXX48KKOGMRIZebbGCBkqB=
+BYJ54TrhyxSNszSMn3aFbeOKqIkQDFd8sD3aCM_ySXJBy__r3y0qTtE_5C-V0H_Nvf82LLNovU5=
+BzBhCLhaabKnFEA-U1eZqIDH8WNlgwfHZcNdGuVnqmQP25avj_erh_nli6M3esFtZEhtjl72Td8=
+KEkmFLprh0hsBundDwuhahcvfcDW6tcIupqxjLzlkJ2CrYFnSQcmpW19fyYMi3QdgHo0TyPN8hn=
+s3JWnj0qZinUVH-XO6mi1Dj_2B1oSM0KRZhxPWDFebfO1Lk7CThuE7ZtPCBUqRycalVfwdvGcc2=
+SfAYCo6nH9MCkvg441PEm3jNh1yRNSd3uI2qUPT-xvjn_rqRyV2wsZ0rVar9v0-ryl5yJfjcaW_=
+" target=3D"_blank" style=3D"text-align: left; color: #000000; display: inl=
+ine; text-decoration: underline; text-transform: none; padding-left: 16px; =
+font-weight: normal; font-family: Helvetica,Arial,sans-serif; font-size: 14=
+px; line-height: 21px; letter-spacing: .12px; margin: 0;" class=3D"cta_text=
+_link ih-ty-product-card-cta">Wallace &amp; Barnes</a>=0A</div></div>=0A</t=
+d>=0A</tr></table></td></tr>=0A<tr><td height=3D"40" style=3D"height: 40px;=
+ font-size: 0; line-height: 0; border-collapse: collapse; mso-table-lspace:=
+ 0; mso-table-rspace: 0;">&nbsp;</td></tr>=0A<tr><td style=3D"font-size: 0;=
+ line-height: 0; border-collapse: collapse; mso-table-lspace: 0; mso-table-=
+rspace: 0; padding: 0 35px;"><table width=3D"100%" cellspacing=3D"0" cellpa=
+dding=3D"0" style=3D"border-collapse: collapse; mso-table-lspace: 0; mso-ta=
+ble-rspace: 0;"><tr><td class=3D"ih-border" style=3D"border-top-width: 1px;=
+ border-top-color: #D8D8D8; border-top-style: solid; font-size: 0; line-hei=
+ght: 0; height: 0; mso-line-height-rule: exactly; border-collapse: collapse=
+; mso-table-lspace: 0; mso-table-rspace: 0;">=E2=80=8B</td></tr></table></t=
+d></tr>=0A</table></td></tr></tbody></table></div>=0A<!--[if mso | IE]></td=
+></tr></table><![endif]--><!--[if mso | IE]><table align=3D"center" border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=3D"" style=3D"width:600px;=
+" width=3D"600"><tr><td style=3D"line-height:0;font-size:0;mso-line-height-=
+rule:exactly;"><![endif]--><div style=3D"max-width: 600px; margin: 0 auto;"=
+><table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" s=
+tyle=3D"width: 100%; border-collapse: collapse; mso-table-lspace: 0; mso-ta=
+ble-rspace: 0;"><tbody><tr><td style=3D"font-size: 0; border-collapse: coll=
+apse; mso-table-lspace: 0; mso-table-rspace: 0; padding: 0;" align=3D"cente=
+r"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=3D"ih-bg i=
+h-text" style=3D"width: 100%; border-collapse: collapse; mso-table-lspace: =
+0; mso-table-rspace: 0;" bgcolor=3D"#FFFFFF">=0A<tr><td height=3D"40" style=
+=3D"height: 40px; font-size: 0; line-height: 0; border-collapse: collapse; =
+mso-table-lspace: 0; mso-table-rspace: 0;">&nbsp;</td></tr>=0A<tr><td align=
+=3D"left" style=3D"border-collapse: collapse; mso-table-lspace: 0; mso-tabl=
+e-rspace: 0; padding: 0 35px 8px;" bgcolor=3D"#FFFFFF"><div class=3D"ih-ty-=
+eyebrow" style=3D"color: #000000; font-family: Helvetica,Arial,sans-serif; =
+font-size: 14px; line-height: 20px; font-weight: normal; text-transform: up=
+percase; letter-spacing: .12px; margin: 0;" align=3D"left">IN CASE YOU MISS=
+ED IT</div></td></tr>=0A<tr><td align=3D"left" style=3D"border-collapse: co=
+llapse; mso-table-lspace: 0; mso-table-rspace: 0; padding: 0 35px 20px;" bg=
+color=3D"#FFFFFF" class=3D"free-title"><div class=3D"ih-ty-headline" style=
+=3D"color: #000000; font-family: Times New Roman,Times,serif; font-size: 26=
+px; line-height: 26px; font-weight: bold; margin: 0;" align=3D"left">A Trio=
+ of Affordable Tool Watch Collabs Just Hit Shelves (And Wrists)</div></td><=
+/tr>=0A<tr><td style=3D"border-collapse: collapse; mso-table-lspace: 0; mso=
+-table-rspace: 0; padding: 0 35px;" bgcolor=3D"#FFFFFF" align=3D"center"><a=
+ href=3D"https://click.insidehook.com/f/a/NZWoxwEHOI1tJzVQ2CQT_A~~/AAQRxRA~=
+/xeVHDFXyRrjDF1xKb3ttysAdjyx6LPYEbdsWKIadiwRdv4t9dK81wFLiLmr8Zx1r1klkDRxKcT=
+iARfTJc5O_fsSFLZKfQgKPgy89V7_Dr1dRl4wVkKErpPkVAZWnS5h8PAhz_bfD_sVXx2u8vOkbH=
+tpChiTUNdawk213VV5AMO3i3fTciItLgoa3nyNCRzakVem1M5zIRocWyNQF4ohR3dNZyBaBjda7=
+6X9NPhpztCkcVfnDYTQfdlt-tND3uTDLf83mSPVCivnXObCAkVT-lJeTreLmtARhm6P02SyIqQp=
+ukZ3VrvYmHTwJyu_1bPr51A5-AHjLJkthP87NOFowxqgVzM48gD5hiVjS195nJ5mRiXVciE2xxy=
+222sFTbsNu" target=3D"_blank" style=3D"text-decoration: none; color: #D3300=
+6; font-weight: normal;"><img class=3D"ih-fluid-img" alt=3D"" src=3D"https:=
+//www.insidehook.com/wp-content/uploads/2026/10/Marathon-2.jpeg" width=3D"5=
+30" style=3D"outline: 0; text-decoration: none; display: block; width: 530p=
+x; height: auto; max-width: 100%; line-height: 100%; -ms-interpolation-mode=
+: bicubic; border-width: 0;"></a></td></tr>=0A<tr><td align=3D"left" style=
+=3D"border-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0; pa=
+dding: 8px 35px 0;" bgcolor=3D"#FFFFFF"><div class=3D"ih-muted ih-ty-credit=
+" style=3D"font-style: italic; color: #696969; font-family: Helvetica,Arial=
+,sans-serif; font-size: 10px; line-height: 20px; font-weight: normal; text-=
+transform: uppercase; letter-spacing: .12px; margin: 0;" align=3D"left">Huc=
+kberry</div></td></tr>=0A<tr><td align=3D"left" class=3D"free-body" style=
+=3D"border-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0; pa=
+dding: 10px 35px 0;" bgcolor=3D"#FFFFFF"><div class=3D"ih-ty-body free-body=
+" style=3D"color: #000000; font-family: Times New Roman,Times,serif; font-s=
+ize: 16px; line-height: 23px; font-weight: normal; letter-spacing: .19px; m=
+argin: 0;" align=3D"left"><p style=3D"font-family: Times New Roman,Times,se=
+rif; font-size: 16px; line-height: 23px; color: #000000; margin: 0 0 16px;"=
+>New collab heat from Unimatic, Timex and Marathon offers indestructible ti=
+mepieces at astronomically affordable pricing for fall.</p></div></td></tr>=
+=0A<tr><td align=3D"center" style=3D"border-collapse: collapse; mso-table-l=
+space: 0; mso-table-rspace: 0; padding: 16px 35px 8px;" bgcolor=3D"#FFFFFF"=
+><table width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" role=3D"presenta=
+tion" style=3D"border-collapse: collapse; mso-table-lspace: 0; mso-table-rs=
+pace: 0;"><tr><td align=3D"center" style=3D"border-collapse: collapse; mso-=
+table-lspace: 0; mso-table-rspace: 0; padding: 0;"><table cellspacing=3D"0"=
+ cellpadding=3D"0" style=3D"border-collapse: collapse; mso-table-lspace: 0;=
+ mso-table-rspace: 0; margin: 0 auto;"><tr><td align=3D"center" class=3D"ih=
+-btn-wide" bgcolor=3D"#1A1A1A" width=3D"423" style=3D"width: 423px; max-wid=
+th: 100%; border-collapse: collapse; mso-table-lspace: 0; mso-table-rspace:=
+ 0;"><a href=3D"https://click.insidehook.com/f/a/_usQpdPGFP_PF1zbxVZImA~~/A=
+AQRxRA~/xeVHDFXyRrjDF1xKb3ttysAdjyx6LPYEbdsWKIadiwRdv4t9dK81wFLiLmr8Zx1r1kl=
+kDRxKcTiARfTJc5O_fsSFLZKfQgKPgy89V7_Dr1deMXQsW_llGNQH5LG1V8STJ9shKevMf-UE7U=
+8Hgmd4DuawiulIw8yQFIhHKEIrnbsWo3Wm88NROgXIu5GTRQ6DlxJSa5lmWrhmYi7PFFETH3KMg=
+HtlgBxXStNul47YHRDffAc3SIcvzYqn-jbC_WE9Y0ouGXDCQuFBqJOLdUHKupd_LmqBsacJZMlT=
+RXjnbByA81Oy67jmArrPG1PO1k7RGJbGH_jwSzq0QHDBpf4CvDJymy26r8Vfe9KU-PaTfiayVP2=
+8pIrAaM56qitAEYG7" target=3D"_blank" style=3D"display: inline-block; width:=
+ 100%; box-sizing: border-box; text-decoration: none; font-family: Helvetic=
+a,Arial,sans-serif; font-size: 14px; line-height: 21px; font-weight: normal=
+; text-align: center; color: #FFFFFF; text-transform: uppercase; background=
+-color: #1A1A1A; padding: 9px 16px;" class=3D"cta_button ih-btn-wide">Shop =
+the Drops</a></td></tr></table></td></tr></table></td></tr>=0A<tr><td heigh=
+t=3D"40" style=3D"height: 40px; font-size: 0; line-height: 0; border-collap=
+se: collapse; mso-table-lspace: 0; mso-table-rspace: 0;">&nbsp;</td></tr>=
+=0A<tr><td style=3D"font-size: 0; line-height: 0; border-collapse: collapse=
+; mso-table-lspace: 0; mso-table-rspace: 0; padding: 0 35px;"><table width=
+=3D"100%" cellspacing=3D"0" cellpadding=3D"0" style=3D"border-collapse: col=
+lapse; mso-table-lspace: 0; mso-table-rspace: 0;"><tr><td class=3D"ih-borde=
+r" style=3D"border-top-width: 1px; border-top-color: #D8D8D8; border-top-st=
+yle: solid; font-size: 0; line-height: 0; height: 0; mso-line-height-rule: =
+exactly; border-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: =
+0;">=E2=80=8B</td></tr></table></td></tr>=0A</table></td></tr></tbody></tab=
+le></div>=0A<!--[if mso | IE]></td></tr></table><![endif]--><!--[if mso | I=
+E]><table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0"=
+ class=3D"" style=3D"width:600px;" width=3D"600"><tr><td style=3D"line-heig=
+ht:0;font-size:0;mso-line-height-rule:exactly;"><![endif]--><div style=3D"m=
+ax-width: 600px; margin: 0 auto;"><table align=3D"center" border=3D"0" cell=
+padding=3D"0" cellspacing=3D"0" style=3D"width: 100%; border-collapse: coll=
+apse; mso-table-lspace: 0; mso-table-rspace: 0;"><tbody><tr><td style=3D"fo=
+nt-size: 0; border-collapse: collapse; mso-table-lspace: 0; mso-table-rspac=
+e: 0; padding: 0;" align=3D"center"><table border=3D"0" cellpadding=3D"0" c=
+ellspacing=3D"0" class=3D"ih-bg ih-text" style=3D"width: 100%; border-colla=
+pse: collapse; mso-table-lspace: 0; mso-table-rspace: 0;" bgcolor=3D"#FFFFF=
+F">=0A<tr><td height=3D"40" style=3D"height: 40px; font-size: 0; line-heigh=
+t: 0; border-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0;"=
+>&nbsp;</td></tr>=0A<tr><td align=3D"left" style=3D"border-collapse: collap=
+se; mso-table-lspace: 0; mso-table-rspace: 0; padding: 0 35px 8px;" bgcolor=
+=3D"#FFFFFF"><div class=3D"ih-ty-eyebrow" style=3D"color: #000000; font-fam=
+ily: Helvetica,Arial,sans-serif; font-size: 14px; line-height: 20px; font-w=
+eight: normal; text-transform: uppercase; letter-spacing: .12px; margin: 0;=
+" align=3D"left">A Newsletter We Think You'll Like</div></td></tr>=0A<tr><t=
+d style=3D"border-collapse: collapse; mso-table-lspace: 0; mso-table-rspace=
+: 0; padding: 0 35px;" bgcolor=3D"#FFFFFF" align=3D"center"><a href=3D"http=
+s://click.insidehook.com/f/a/kjfeoYFiaMDQ6uW-qzb47w~~/AAQRxRA~/Eb34YL2_eVLF=
+vdjIFAdQyWKAZ38eAgvDKbQqfieCRbGOgJO_odbl3TZ87terLmh4HHy3VHz_aosfjKfbFmDG_kh=
+hJlk1Uw9lsXx9aSGUj5RFhQihx5dQTGXqty2NWC86MBDVBRzlKUzXaUwJ6qs1zUCBxRmwl6Dghj=
+FONTYntx2B9CrHzCCe2fPqbuhcJ1TsP0U4-chTor0aJQpqQ7qZOQmoPfyI-fdn7tafChbaxZP19=
+FphPHxW8VNYx1XZQ6sT8j-ex8U3C40nIol0b8VU8Ec79yVB08JDvNCI0FYbH4YyndQZCepqKb9h=
+cRjpOcyIsRoCszer1pRxyJy06H3lBA~~" target=3D"_blank" style=3D"text-decoratio=
+n: none; color: #D33006; font-weight: normal;"><img class=3D"ih-fluid-img" =
+alt=3D"" src=3D"https://www.insidehook.com/wp-content/uploads/2026/10/IRL-E=
+mail-Cross-Promo-white.png" width=3D"530" style=3D"outline: 0; text-decorat=
+ion: none; display: block; width: 530px; height: auto; max-width: 100%; lin=
+e-height: 100%; -ms-interpolation-mode: bicubic; border-width: 0;"></a></td=
+></tr>=0A<tr><td height=3D"40" style=3D"height: 40px; font-size: 0; line-he=
+ight: 0; border-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: =
+0;">&nbsp;</td></tr>=0A<tr><td style=3D"font-size: 0; line-height: 0; borde=
+r-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0; padding: 0 =
+35px;"><table width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" style=3D"b=
+order-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0;"><tr><t=
+d class=3D"ih-border" style=3D"border-top-width: 1px; border-top-color: #D8=
+D8D8; border-top-style: solid; font-size: 0; line-height: 0; height: 0; mso=
+-line-height-rule: exactly; border-collapse: collapse; mso-table-lspace: 0;=
+ mso-table-rspace: 0;">=E2=80=8B</td></tr></table></td></tr>=0A</table></td=
+></tr></tbody></table></div>=0A<!--[if mso | IE]></td></tr></table><![endif=
+]--><!--[if mso | IE]><table align=3D"center" border=3D"0" cellpadding=3D"0=
+" cellspacing=3D"0" style=3D"width:600px;" width=3D"600"><tr><td><![endif]-=
+-><!--[if mso | IE]></td></tr></table><![endif]--><!--[if mso | IE]><table =
+align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" style=3D"=
+width:600px;" width=3D"600"><tr><td><![endif]--><div style=3D"max-width: 60=
+0px; margin: 0 auto;"><table align=3D"center" border=3D"0" cellpadding=3D"0=
+" cellspacing=3D"0" class=3D"ih-bg ih-text" style=3D"width: 100%; border-co=
+llapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0;" bgcolor=3D"#FF=
+FFFF">=0A<tr><td style=3D"border-collapse: collapse; mso-table-lspace: 0; m=
+so-table-rspace: 0; padding: 0 35px;"><table width=3D"100%" cellspacing=3D"=
+0" cellpadding=3D"0" style=3D"border-collapse: collapse; mso-table-lspace: =
+0; mso-table-rspace: 0;"><tr><td height=3D"1" style=3D"height: 1px; font-si=
+ze: 1px; line-height: 1px; border-collapse: collapse; mso-table-lspace: 0; =
+mso-table-rspace: 0;">&nbsp;</td></tr></table></td></tr>=0A<tr><td style=3D=
+"border-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0; paddi=
+ng: 28px 35px;"><table width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" s=
+tyle=3D"border-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0=
+;"><tr>=0A<td width=3D"80" valign=3D"top" style=3D"width: 80px; padding-rig=
+ht: 16px; border-collapse: collapse; mso-table-lspace: 0; mso-table-rspace:=
+ 0;"><a href=3D"https://click.insidehook.com/f/a/hO9c241GhKCo1628dgSWwA~~/A=
+AQRxRA~/s3WJLrlb6V5tgWFsdyKcU7NNCukSXLqawuAKSkuvOPCDlmfcjSZNrkqAQQkwQ046bbR=
+GvhmcORgAADxSWs8LKAw2qth5crEmWZZqYfyxdtxdc-JfXE2BOAwjFnBrrBvgUS__uvHRehHJf2=
+2xwT352ok9gI6AltArI8qYsJOqXaHOEB9ToiYjg1w6mTAjPcOSjKaDuBmu_S5Ri5GVOxdEcM7aN=
+n351vc9Dc7ghgM2-r38mbHWcbG5fj1dFUEqEwQX-gYiFo2F013g43JbkMxwaGSEPIUIoYfF8mqX=
+RM2uNOf95AOUF_ktt7vy-Hbj79p1" style=3D"text-decoration: none; color: #D3300=
+6; font-weight: normal;"><img src=3D"https://www.insidehook.com/wp-content/=
+themes/insidehook-theme/email_media/v7/logo/ih-web-mark-footer.png" width=
+=3D"68" height=3D"59" alt=3D"InsideHook" style=3D"display: block; width: 68=
+px; height: auto; line-height: 100%; outline: 0; text-decoration: none; -ms=
+-interpolation-mode: bicubic; border-width: 0;"></a></td>=0A<td valign=3D"m=
+iddle" style=3D"border-collapse: collapse; mso-table-lspace: 0; mso-table-r=
+space: 0;">=0A<div class=3D"ih-ty-body" style=3D"color: #000000; font-weigh=
+t: bold; font-style: italic; font-family: Times New Roman,Times,serif; font=
+-size: 16px; line-height: 23px; letter-spacing: .19px; margin: 0;" align=3D=
+"left">Sign up for our other newsletters, from experts to your email.</div>=
+=0A<div class=3D"ih-ty-body" style=3D"padding-top: 4px; color: #000000; fon=
+t-style: italic; font-family: Times New Roman,Times,serif; font-size: 16px;=
+ line-height: 23px; font-weight: normal; letter-spacing: .19px; margin: 0;"=
+ align=3D"left">The latest stories, deals, advice, tips and motivation. It'=
+s all here.</div>=0A<div class=3D"ih-ty-body" style=3D"padding-top: 4px; co=
+lor: #000000; font-style: italic; font-family: Times New Roman,Times,serif;=
+ font-size: 16px; line-height: 23px; font-weight: normal; letter-spacing: .=
+19px; margin: 0;" align=3D"left"><a href=3D"https://click.insidehook.com/f/=
+a/Sd3axpDqWYCnOL2Wtw7uPA~~/AAQRxRA~/s3WJLrlb6V5tgWFsdyKcU7NNCukSXLqawuAKSku=
+vOPCDlmfcjSZNrkqAQQkwQ046LoLYvhNwzcZyO3Q5VBtcIzGv906G4QO2S0pnyDFaL-toioXUMo=
+3QXNwCz43mSbLPT1SglzTJvDLp-5sn-JBkezwG1dQwL65FNPad4YVn8NjDUhqTJ3DS65CRLpR8x=
+HtD-1DQvYE3l6GbRYzTtZQXsv0iv7HbeHZiGxeiFhlZJqeO1tgMCRmtMYDeQlsnLQRNX4UPtN5Z=
+5EYDv-M2M8JB-jOML-KpIqD8ab7o1PD1JGAcu5acVyhfjgAnryfcy68w" style=3D"color: #=
+000000; text-decoration: underline; font-weight: normal;">Get it in your in=
+box.</a></div>=0A</td>=0A</tr></table></td></tr>=0A<tr><td style=3D"border-=
+collapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0; padding: 0 35=
+px;"><table width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" style=3D"bor=
+der-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0;"><tr><td =
+class=3D"ih-border" height=3D"1" style=3D"height: 1px; border-top-width: 1p=
+x; border-top-color: #D8D8D8; border-top-style: solid; font-size: 1px; line=
+-height: 1px; border-collapse: collapse; mso-table-lspace: 0; mso-table-rsp=
+ace: 0;">&nbsp;</td></tr></table></td></tr>=0A<tr><td align=3D"center" styl=
+e=3D"border-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0; p=
+adding: 55px 35px 12px;"><img src=3D"https://www.insidehook.com/wp-content/=
+themes/insidehook-theme/email_media/v7/logo/ih-web-goods-logo-footer-2026.p=
+ng" width=3D"196" height=3D"40" alt=3D"InsideHook" style=3D"display: block;=
+ width: 196px; max-width: 70%; height: auto; line-height: 100%; outline: 0;=
+ text-decoration: none; -ms-interpolation-mode: bicubic; margin: 0 auto; bo=
+rder-width: 0;"></td></tr>=0A<tr><td align=3D"center" style=3D"border-colla=
+pse: collapse; mso-table-lspace: 0; mso-table-rspace: 0; padding: 8px 35px =
+0;"><div class=3D"ih-ty-product" style=3D"color: #000000; font-weight: norm=
+al; font-family: Helvetica,Arial,sans-serif; font-size: 14px; line-height: =
+18px; letter-spacing: .19px; margin: 0;" align=3D"center">=0A<span style=3D=
+"font-style: italic;">follow us on</span>&nbsp;&nbsp;<a href=3D"https://cli=
+ck.insidehook.com/f/a/phZQjx_-Lp_fTTuHLUF8zQ~~/AAQRxRA~/uo2anMABpMuCCloHXwt=
+ukAnWwslrg3RGoNbBX0aybreQ71BXj9kvduqwOtGciQf9LI2X7NpRpzBEYUyAY01g5EGa5aVub4=
+89TWYhdhQnyvssRzMw4CCGmMmbKtc9eE053-SRleuDJmQxOzs50blorjXS6Vt9eJVfNVheL3qor=
+3Q~" style=3D"color: #000000; text-decoration: underline; font-weight: norm=
+al;">instagram</a><span style=3D"padding: 0 5px;">=E2=80=A2</span><a href=
+=3D"https://click.insidehook.com/f/a/KKwwuN8y7KFyeijFourQGw~~/AAQRxRA~/xDsT=
+q-_OoIkvoUwKGami_qUFQinTYnqU4cGhidCflbXvd6IingnhE4ZR_OVn_3264j-3cUu_FDeVOK3=
+7XdZQ3nKhqaKGwfP6XOPey0S30p-KkbGGzqqcZARtMFukW2L1lpSK-CAsi77cdFiCAKWYgGQGAt=
+K9Boya9gQqpqofM1I~" style=3D"color: #000000; text-decoration: underline; fo=
+nt-weight: normal;">youtube</a>=0A</div></td></tr>=0A<tr><td align=3D"cente=
+r" style=3D"border-collapse: collapse; mso-table-lspace: 0; mso-table-rspac=
+e: 0; padding: 4px 35px 16px;"><div class=3D"ih-ty-product" style=3D"color:=
+ #000000; font-weight: normal; font-family: Helvetica,Arial,sans-serif; fon=
+t-size: 14px; line-height: 18px; letter-spacing: .19px; margin: 0;" align=
+=3D"center">=0A<a href=3D"https://click.insidehook.com/f/a/B7hkiBd51r1xl40Q=
+my2Odw~~/AAQRxRA~/YHEDZwNIdorktHaUz4TGSlaVSiGzvFo1ZLImbbanfAIduayhWjEXZuHwk=
+-6zKHG7k2djtqmuiZJFtwcUFZCrkQh6lQ2mz4T9-nXvOw6PWLkk-An9XKhxkEyEhPi3444hK1R-=
+gnbUkchUFMms1yXwVnjufq86F6PR42yUPVDc8MtMs9SwbSIHtl382CfVlqOLO246bodF_h52RGj=
+NzZ7UpHLVto9Lfa2Y1O_PFSIC8QiM_KfSvVyM7OYn5jnakZfYYjTrdp2ZJ6wa7RCaD9XH8uXHKX=
+EaB2zg4b1AoXDknpyrbG1FTBg6dQbS_H0u0wmFeANCsLdwzf_wOfkh2hGFwEyMnKtEP-QVRSXJ-=
+D5gOeTsrHsSE9ujk7xCHEz7PQQQU1EAYF6-2GjkTCb7LSy-WFkaS3YMsnxXSWBkTuBhPRl4nqt-=
+OZtElqq7FvqGad6eGgBbGG8oL9_EDY9IkPsw9PaNgrTh3el1wV9IFB02fqFTLG0oWQptfwdc4hr=
+ac6XdHGF7oq8ofgcO8He_YZI5fJqe5M57WNRkJ2lvV5-Z6fl5qhwlPkETF8GCSEH3nUKRA3QinF=
+ZvFlrNvSZzZiqkbiU9ZFM3OQyCC66IAtWAdCaq3DjmbS0g4Q6L0xG0ENFn1XcajwK8imlPg8E6k=
+r3aU94tyE1tI5QVho6VKIV-VPLzazVgPCkQdQl_Msy65Sa6Ry0yhA8FYeKD7v4uGduiID5U9V51=
+ZBbBsFvfVU9aKrJIyZ6n0HOSoGXOlAAKDABKzAMTlwnwqaCetMAI0LmTuV2NfwT2vMuTVbUV0hv=
+HiqgoGA8pDLFO8qIWZAHoNrZog72b3Rt5giDiEWMqt4pRkzhhLYqzwatNA3IWmt1GIwEDkH9XiC=
+AwMKnWajnXNLZGsvEFhaGxyIeuXqDY_aOg9QzGuY3WOCSL7G9K0FBHyVw0FvFFFDVczjO8pG5Ot=
+79g0pRlkn_umsaan4R1FFUDxyRmR7kB6Yz0Y3xF0fcvJnCM2N4fUu8QCjrB-oVW2Ii2BIFGg9HN=
+GtvgPUcvGtf-5OYl8FE5URnFZjMs14qHJAlJ2HfN0ruZBxjXaSbYcRu5fTF9rh0-eHWJtHwPDt-=
+33A-GwPfkNtDl8m2-SgliDO8~" style=3D"color: #000000; text-decoration: underl=
+ine; font-weight: normal;">manage preferences</a><span style=3D"padding: 0 =
+8px;">|</span><a href=3D"https://click.insidehook.com/f/a/RE3F_nxf3TZi-NDo2=
+1Kb8w~~/AAQRxRA~/CnkjqVRot0eX4Fd50hy1mWetckhFHwd5NVo7hR2_5irGPc4aWNkLkGu1Ur=
+KTUIDU1SEHkDLY2dqRsgGoRh9c3rNQZ7rxzJphmJkdBIPharMutySrChLUNc2SNPKvdWgLEoOpM=
+lLwWyELqqkfhhjKK1MZUVR3pZMIOszRsOAxrMjKUZeZXVsj8fXR2mDpxDDCw0UFcyO2bG_Yqfvo=
+8hbfQ0tlm8T33mDEb0cWeigN5Hp-mN3RSE1RhLVxebFSZLx-d5fGsY9eqin5qaENkHihBjPQ7C7=
+uxSAyPg5zvA86kLyUKf3OpUBBANE-4HgcTKmp" style=3D"color: #000000; text-decora=
+tion: underline; font-weight: normal;">advertise with us</a><span style=3D"=
+padding: 0 8px;">|</span><a href=3D"mailto:=3Fbcc=3Dsharewithafriend@inside=
+hook.com&amp;subject=3DA%20shopping%20newsletter%20you%27ll%20love%2C%20I%2=
+0promise&amp;body=3DHey%21%20I%20use%20this%20newsletter%20to%20find%20the%=
+20best%20menswear%2C%20gear%2C%20products%20and%20more%2C%20handpicked%20by=
+%20InsideHook%E2%80%99s%20Paolo%20Sandoval%20and%20delivered%20to%20your%20=
+inbox%20six%20times%20a%20week.%20You%20should%20sign%20up%20and%20check%20=
+it%20out.%0A%0Ahttps%3A%2F%2Fwww.insidehook.com%2Fcampaign%2Fthe-goods%3Fut=
+m_medium%3Demail%26utm_source%3Dinsidehook%26utm_campaign%3Dstf" style=3D"c=
+olor: #000000; text-decoration: underline; font-weight: normal;">share with=
+ a friend</a>=0A</div></td></tr>=0A<tr><td align=3D"center" style=3D"border=
+-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0; padding: 8px=
+ 35px 32px;"><div class=3D"ih-ty-product" style=3D"color: #000000; font-wei=
+ght: normal; line-height: 20px; font-family: Helvetica,Arial,sans-serif; fo=
+nt-size: 14px; letter-spacing: .19px; margin: 0;" align=3D"center">InsideHo=
+ok<br>1700 Broadway Fl. 18, New York, NY 10019<br>Copyright =C2=A9 2026, Al=
+l rights reserved</div></td></tr>=0A</table></div>=0A<!--[if mso | IE]></td=
+></tr></table><![endif]--><!--[if mso | IE]><table align=3D"center" border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=3D"" style=3D"width:600px;=
+" width=3D"600"><tr><td style=3D"line-height:0;font-size:0;mso-line-height-=
+rule:exactly;"><![endif]--><div style=3D"max-width: 600px; margin: 0 auto;"=
+><table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" c=
+lass=3D"" style=3D"width: 100%; border-collapse: collapse; mso-table-lspace=
+: 0; mso-table-rspace: 0;"><tr><td style=3D"border-collapse: collapse; mso-=
+table-lspace: 0; mso-table-rspace: 0;"><table cellpadding=3D"0" cellspacing=
+=3D"0" border=3D"0" align=3D"center" style=3D"border-collapse: collapse; ms=
+o-table-lspace: 0; mso-table-rspace: 0;"><tr>=0A<td style=3D"font-size: 0; =
+border-collapse: collapse; mso-table-lspace: 0; mso-table-rspace: 0; paddin=
+g: 10px 35px;" class=3D"disc-note" align=3D"center"><div class=3D"disc-note=
+" style=3D"font-family: Roboto,Helvetica,Arial,Calibri; font-size: 11px; li=
+ne-height: 13px; color: #000000;" align=3D"center">=0A<em>Nota Bene:</em> I=
+f you make any purchases or complete any other monetary transactions throug=
+h these links, we may earn a small share of the profits.</div></td> </tr></=
+table></td></tr></table></div>=0A<!--[if mso | IE]></td></tr></table><![end=
+if]-->=0A    <!-- Footer -->=0A    <p style=3D"color: #000; font-family: He=
+lvetica,Arial,sans-serif; font-size: 11px; letter-spacing: .19px; font-weig=
+ht: normal; line-height: 15px; margin: 0 0 0px; padding: 0;" align=3D"cente=
+r">If you believe this has been sent to you in error, please safely <a href=
+=3D"https://click.insidehook.com/f/a/4l08xvu_aPmL5XN5nwn9pg~~/AAQRxRA~/YHED=
+ZwNIdorktHaUz4TGSlaVSiGzvFo1ZLImbbanfAIduayhWjEXZuHwk-6zKHG7k2djtqmuiZJFtwc=
+UFZCrkQh6lQ2mz4T9-nXvOw6PWLkk-An9XKhxkEyEhPi3444hK1R-gnbUkchUFMms1yXwVnjufq=
+86F6PR42yUPVDc8MtMs9SwbSIHtl382CfVlqOLO246bodF_h52RGjNzZ7UpNPboAd2QRoMdhzHj=
+m_EsTCZW5dta1mhWJIlskQp6KxcdGNjGkpmQ16Vy5ckevXrW4ipkdlCjNJ9L1ISUBZCToyNVSkh=
+LUq-4aTmRyCx3kSRgXjU2a0EdoY-AnGyLSiiUKgyBX8Wk8XDKX-Qx6gIkI_UO0P8-eVZwJKmsaZ=
+sH-Qj6YSWql_1WP6WOIlRawWwY9f-BZjsFWgP0AZ0QtceZSC77J7k1Ybbm9iFyPwycncJ9m7KaO=
+U_n-5jUzSlu-LEnu-kHGMT_OIuinXSlfQnUuLydvKaxccNDwuU8HbZ0ECjxWBYlZuHN-EzimSkm=
+SYHY4N-iJHMVlP1FI7lY47bOjCrpKci3eF6kJ_WIYYv05bqKEQtLLur1v6-1cZBEnHYuknSVd7d=
+lD-CcOu_eYqWoj_JtWDZ0VHBdBLxAWzXg3P63PK_UDhOuGgRgJx3KNr6mOld_VK8PAprDtLOf4A=
+lFZ-1YX-m5OShaohz4vsvWa1qwRMkdhWiKRuPfVlSJjbI64NRA8guBk5932JUoiC9n4JcvMZD78=
+HkOcIDGcUodEucjnj18NRNrMH-MeuLjhm6SWwvmUUKkCqC47fmJ_aPpc-O7S_ku6zdvUktn4O6P=
+ZBXvbj17f16vFMZYevsMGEyZ5T9QXBS6k8xI_zBKTwGIrmAlNXgToqBu_6AOMleMMUajRLxLTac=
+kNjsw8WfPEFI-11r5AcWOKTO3_NrZ9LXlXQcpjDHj2NeoxI_uxBoabXwu7KKN3LErUFN3qru_Dz=
+9PZYLF_tzSx7p6vb0dUd0ARNvRRoQGLAbP4Ps2gPu38_qz8xFCvSrIqd-fEhmPwbm-axMbEG_Yj=
+hiGQ7Slf4QdHw45JTXLmvdZ-kK3vN5lFr2IqvJu1NqD2D5J6ItLHO_jd5FPYbxSzZ8-EYWcmAEM=
+qg~" style=3D"color: #4495D1; font-family: 'NationalWeb','Arial', sans-seri=
+f; text-decoration: none; font-weight: normal;">opt out</a>.</p>=0A    <br>=
+=0A  </body>=0A</html>
+--_----pvDTHcLw91WpW5QsZUq/MQ===_0E/07-17137-3CA04CA6--
+

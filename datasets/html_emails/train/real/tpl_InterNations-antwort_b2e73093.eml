@@ -1,0 +1,337 @@
+From: newsletter@raw.githubusercontent.com
+Subject: Three columns with images
+X-Source-URL: =?utf-8?q?https=3A//raw=2Egithubusercontent=2Ecom/InterNations?=
+ =?utf-8?q?/antwort/ff8b8d697d687c8e3d0a4e49fcc718dc7568861b/three-cols-imag?=
+ =?utf-8?q?es/build=2Ehtml?=
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3=
+.org/TR/html4/loose.dtd">
+<html xmlns=3D"http://www.w3.org/1999/xhtml"=20
+ xmlns:v=3D"urn:schemas-microsoft-com:vml"
+ xmlns:o=3D"urn:schemas-microsoft-com:office:office">
+<head>
+  <!--[if gte mso 9]><xml>
+   <o:OfficeDocumentSettings>
+    <o:AllowPNG/>
+    <o:PixelsPerInch>96</o:PixelsPerInch>
+   </o:OfficeDocumentSettings>
+  </xml><![endif]-->
+  <!-- fix outlook zooming on 120 DPI windows devices -->
+  <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8">
+  <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1"=
+> <!-- So that mobile will display zoomed in -->
+  <meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge"> <!-- enable med=
+ia queries for windows phone 8 -->
+  <meta name=3D"format-detection" content=3D"date=3Dno"> <!-- disable auto da=
+te linking in iOS 7-9 -->
+  <meta name=3D"format-detection" content=3D"telephone=3Dno"> <!-- disable au=
+to telephone linking in iOS 7-9 -->
+  <title>Three columns with images</title>
+ =20
+  <style type=3D"text/css">
+body {
+  margin: 0;
+  padding: 0;
+  -ms-text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+
+table {
+  border-spacing: 0;
+}
+
+table td {
+  border-collapse: collapse;
+}
+
+.ExternalClass {
+  width: 100%;
+}
+
+.ExternalClass,
+.ExternalClass p,
+.ExternalClass span,
+.ExternalClass font,
+.ExternalClass td,
+.ExternalClass div {
+  line-height: 100%;
+}
+
+.ReadMsgBody {
+  width: 100%;
+  background-color: #ebebeb;
+}
+
+table {
+  mso-table-lspace: 0pt;
+  mso-table-rspace: 0pt;
+}
+
+img {
+  -ms-interpolation-mode: bicubic;
+}
+
+.yshortcuts a {
+  border-bottom: none !important;
+}
+
+@media screen and (max-width: 599px) {
+  .force-row,
+  .container {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+}
+@media screen and (max-width: 400px) {
+  .container-padding {
+    padding-left: 12px !important;
+    padding-right: 12px !important;
+  }
+}
+.ios-footer a {
+  color: #aaaaaa !important;
+  text-decoration: underline;
+}
+
+@media screen and (max-width: 599px) {
+  .col {
+    width: 100% !important;
+    border-top: 1px solid #eee;
+    padding-bottom: 0 !important;
+  }
+
+  .cols-wrapper {
+    padding-top: 18px;
+  }
+
+  .img-wrapper {
+    float: right;
+    max-width: 40% !important;
+    height: auto !important;
+    margin-left: 12px;
+  }
+
+  .subtitle {
+    margin-top: 0 !important;
+  }
+}
+@media screen and (max-width: 400px) {
+  .cols-wrapper {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  .content-wrapper {
+    padding-left: 12px !important;
+    padding-right: 12px !important;
+  }
+}
+a[href^=3D"x-apple-data-detectors:"],
+a[x-apple-data-detectors] {
+  color: inherit !important;
+  text-decoration: none !important;
+  font-size: inherit !important;
+  font-family: inherit !important;
+  font-weight: inherit !important;
+  line-height: inherit !important;
+}
+</style>
+</head>
+
+<body style=3D"margin:0; padding:0;" bgcolor=3D"#F0F0F0" leftmargin=3D"0" top=
+margin=3D"0" marginwidth=3D"0" marginheight=3D"0">
+
+<!-- 100% background wrapper (grey background) -->
+<table border=3D"0" width=3D"100%" height=3D"100%" cellpadding=3D"0" cellspac=
+ing=3D"0" bgcolor=3D"#F0F0F0">
+  <tr>
+    <td align=3D"center" valign=3D"top" bgcolor=3D"#F0F0F0" style=3D"backgrou=
+nd-color: #F0F0F0;">
+
+      <br>
+
+      <!-- 600px container (white background) -->
+      <table border=3D"0" width=3D"600" cellpadding=3D"0" cellspacing=3D"0" c=
+lass=3D"container" style=3D"width:600px;max-width:600px">
+        <tr>
+          <td class=3D"container-padding header" align=3D"left" style=3D"font=
+-family:Helvetica, Arial, sans-serif;font-size:24px;font-weight:bold;padding-=
+bottom:12px;color:#DF4726;padding-left:24px;padding-right:24px">
+            Antwort v1.0
+          </td>
+        </tr>
+        <tr>
+          <td class=3D"content" align=3D"left" style=3D"padding-top:12px;padd=
+ing-bottom:12px;background-color:#ffffff">
+           =20
+<table width=3D"600" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=
+=3D"force-row" style=3D"width: 600px;">
+  <tr>
+    <td class=3D"content-wrapper" style=3D"padding-left:24px;padding-right:24=
+px">
+      <br>
+      <div class=3D"title" style=3D"font-family:Helvetica, Arial, sans-serif;=
+font-size:18px;font-weight:600;color:#374550">Three Columns</div>
+    </td>
+  </tr>
+  <tr>
+    <td class=3D"cols-wrapper" style=3D"padding-left:12px;padding-right:12px">
+
+    <!--[if mso]>
+      <table border=3D"0" width=3D"576" cellpadding=3D"0" cellspacing=3D"0" s=
+tyle=3D"width: 576px;">
+      <tr><td width=3D"192" style=3D"width: 192px;" valign=3D"top"><![endif]-=
+->
+
+     =20
+        <table width=3D"192" border=3D"0" cellpadding=3D"0" cellspacing=3D"0"=
+ align=3D"left" class=3D"force-row" style=3D"width: 192px;">
+          <tr>
+            <td class=3D"col" valign=3D"top" style=3D"padding-left:12px;paddi=
+ng-right:12px;padding-top:18px;padding-bottom:12px">
+              <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=
+=3D"img-wrapper">
+                <tr>
+                  <td style=3D"padding-bottom:18px"><img src=3D"https://antwo=
+rt-assets.s3.amazonaws.com/three-cols-images/ph-192x125@2x.png" border=3D"0" =
+alt=3D"The White Whale" width=3D"168" height=3D"110" hspace=3D"0" vspace=3D"0=
+" style=3D"max-width:100%; " class=3D"image"></td>
+                </tr>
+              </table>
+              <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0">
+                <tr>
+                  <td class=3D"subtitle" style=3D"font-family:Helvetica, Aria=
+l, sans-serif;font-size:16px;line-height:22px;font-weight:600;color:#2469A0;p=
+adding-bottom:6px">The White Whale</td>
+                </tr>
+              </table>
+              <div class=3D"col-copy" style=3D"font-family:Helvetica, Arial, =
+sans-serif;font-size:13px;line-height:20px;text-align:left;color:#333333">I t=
+ake the good old fashioned ground that the whale is a fish, and call upon hol=
+y Jonah to back me. This fundamental thing settled, the next point is, in wha=
+t internal respect does the whale differ from other fish.</div>
+              <br>
+            </td>
+          </tr>
+        </table>
+
+       =20
+          <!--[if mso]></td><td width=3D"192" style=3D"width: 192px;" valign=
+=3D"top"><![endif]-->
+       =20
+     =20
+        <table width=3D"192" border=3D"0" cellpadding=3D"0" cellspacing=3D"0"=
+ align=3D"left" class=3D"force-row" style=3D"width: 192px;">
+          <tr>
+            <td class=3D"col" valign=3D"top" style=3D"padding-left:12px;paddi=
+ng-right:12px;padding-top:18px;padding-bottom:12px">
+              <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=
+=3D"img-wrapper">
+                <tr>
+                  <td style=3D"padding-bottom:18px"><img src=3D"https://antwo=
+rt-assets.s3.amazonaws.com/three-cols-images/ph-192x125@2x.png" border=3D"0" =
+alt=3D"I am Ishmael" width=3D"168" height=3D"110" hspace=3D"0" vspace=3D"0" s=
+tyle=3D"max-width:100%; " class=3D"image"></td>
+                </tr>
+              </table>
+              <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0">
+                <tr>
+                  <td class=3D"subtitle" style=3D"font-family:Helvetica, Aria=
+l, sans-serif;font-size:16px;line-height:22px;font-weight:600;color:#2469A0;p=
+adding-bottom:6px">I am Ishmael</td>
+                </tr>
+              </table>
+              <div class=3D"col-copy" style=3D"font-family:Helvetica, Arial, =
+sans-serif;font-size:13px;line-height:20px;text-align:left;color:#333333">Her=
+e upon the very point of starting for the voyage, Captain Peleg and Captain B=
+ildad were going it with a high hand on the quarter-deck, just as if they wer=
+e to be joint-commanders at sea, as well as to all appearances in port.</div>
+              <br>
+            </td>
+          </tr>
+        </table>
+
+       =20
+          <!--[if mso]></td><td width=3D"192" style=3D"width: 192px;" valign=
+=3D"top"><![endif]-->
+       =20
+     =20
+        <table width=3D"192" border=3D"0" cellpadding=3D"0" cellspacing=3D"0"=
+ align=3D"left" class=3D"force-row" style=3D"width: 192px;">
+          <tr>
+            <td class=3D"col" valign=3D"top" style=3D"padding-left:12px;paddi=
+ng-right:12px;padding-top:18px;padding-bottom:12px">
+              <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=
+=3D"img-wrapper">
+                <tr>
+                  <td style=3D"padding-bottom:18px"><img src=3D"https://antwo=
+rt-assets.s3.amazonaws.com/three-cols-images/ph-192x125@2x.png" border=3D"0" =
+alt=3D"The Albatross flew across the ocean" width=3D"168" height=3D"110" hspa=
+ce=3D"0" vspace=3D"0" style=3D"max-width:100%; " class=3D"image"></td>
+                </tr>
+              </table>
+              <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0">
+                <tr>
+                  <td class=3D"subtitle" style=3D"font-family:Helvetica, Aria=
+l, sans-serif;font-size:16px;line-height:22px;font-weight:600;color:#2469A0;p=
+adding-bottom:6px">The Albatross flew across the ocean</td>
+                </tr>
+              </table>
+              <div class=3D"col-copy" style=3D"font-family:Helvetica, Arial, =
+sans-serif;font-size:13px;line-height:20px;text-align:left;color:#333333">And=
+ somehow, at the time, I felt a sympathy and a sorrow for him, but for I don'=
+t know what, unless it was the cruel loss of his leg. And yet I also felt a s=
+trange awe of him; but that sort of awe, which I cannot at all describe.</div>
+              <br>
+            </td>
+          </tr>
+        </table>
+
+
+      <!--[if mso]></td></tr></table><![endif]-->
+
+    </td>
+  </tr>
+</table>
+
+          </td>
+        </tr>
+        <tr>
+          <td class=3D"container-padding footer-text" align=3D"left" style=3D=
+"font-family:Helvetica, Arial, sans-serif;font-size:12px;line-height:16px;col=
+or:#aaaaaa;padding-left:24px;padding-right:24px">
+            <br><br>
+            Sample Footer text: =C2=A9 2015 Acme, Inc.
+            <br><br>
+
+            You are receiving this email because you opted in on our website.=
+ Update your <a href=3D"#" style=3D"color:#aaaaaa">email preferences</a> or <=
+a href=3D"#" style=3D"color:#aaaaaa">unsubscribe</a>.
+            <br><br>
+
+            <strong>Acme, Inc.</strong><br>
+            <span class=3D"ios-footer">
+              123 Main St.<br>
+              Springfield, MA 12345<br>
+            </span>
+            <a href=3D"http://www.acme-inc.com" style=3D"color:#aaaaaa">www.a=
+cme-inc.com</a><br>
+
+            <br><br>
+
+          </td>
+        </tr>
+      </table>
+<!--/600px container -->
+
+
+    </td>
+  </tr>
+</table>
+<!--/100% background wrapper-->
+
+</body>
+</html>

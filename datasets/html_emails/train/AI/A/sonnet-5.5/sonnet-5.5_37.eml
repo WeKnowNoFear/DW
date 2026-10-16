@@ -1,0 +1,106 @@
+From: Daily Grind <hello@dailygrind.cafe>
+To: sam.okonkwo@example.com
+Subject: 8 of 10 stamps! Your next coffee is almost free
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Daily Grind stamp card</title>
+<style>
+  body { margin:0; padding:0; background-color:#F1E7DA; font-family: 'Trebuchet MS', Helvetica, Arial, sans-serif; color:#3B2416; }
+  .container { width:580px; max-width:100%; background-color:#FFFBF5; border-radius:10px; }
+  .btn { display:inline-block; background-color:#6F4428; color:#FFFFFF !important; text-decoration:none; padding:14px 30px; font-size:15px; font-weight:bold; border-radius:30px; }
+  @media only screen and (max-width:600px) {
+    .container { width:100% !important; border-radius:0 !important; }
+    .pad { padding-left:20px !important; padding-right:20px !important; }
+    .stamp { width:42px !important; height:42px !important; line-height:42px !important; font-size:20px !important; }
+  }
+</style>
+</head>
+<body>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#F1E7DA;padding:24px 0;">
+<tr><td align="center">
+<table role="presentation" class="container" width="580" cellpadding="0" cellspacing="0" border="0">
+
+  <tr>
+    <td align="center" style="background-color:#6F4428;padding:26px 30px;border-radius:10px 10px 0 0;">
+      <a href="https://dailygrind.cafe" style="text-decoration:none;color:#FFF3E3;font-size:26px;font-weight:bold;letter-spacing:2px;">DAILY GRIND</a>
+      <div style="font-size:12px;letter-spacing:3px;color:#E8CDB0;margin-top:4px;">COFFEE &middot; ROASTED &middot; DAILY</div>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="pad" align="center" style="padding:34px 40px 8px 40px;">
+      <h1 style="margin:0 0 10px 0;font-size:28px;line-height:34px;color:#3B2416;">You're 2 stamps away, Sam!</h1>
+      <p style="margin:0;font-size:16px;line-height:25px;color:#5A4030;">You have <strong>8 of 10 stamps</strong> on your loyalty card. Two more coffees and your next one is on us.</p>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="pad" align="center" style="padding:20px 30px;">
+      <table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center" style="background-color:#F6E8D4;border:2px dashed #C99A6B;border-radius:12px;">
+        <tr>
+          <td style="padding:20px 20px 8px 20px;">
+            <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td style="padding:4px;"><div class="stamp" style="width:48px;height:48px;line-height:48px;border-radius:24px;background-color:#6F4428;color:#FFF3E3;text-align:center;font-size:22px;">&#9749;</div></td>
+                <td style="padding:4px;"><div class="stamp" style="width:48px;height:48px;line-height:48px;border-radius:24px;background-color:#6F4428;color:#FFF3E3;text-align:center;font-size:22px;">&#9749;</div></td>
+                <td style="padding:4px;"><div class="stamp" style="width:48px;height:48px;line-height:48px;border-radius:24px;background-color:#6F4428;color:#FFF3E3;text-align:center;font-size:22px;">&#9749;</div></td>
+                <td style="padding:4px;"><div class="stamp" style="width:48px;height:48px;line-height:48px;border-radius:24px;background-color:#6F4428;color:#FFF3E3;text-align:center;font-size:22px;">&#9749;</div></td>
+                <td style="padding:4px;"><div class="stamp" style="width:48px;height:48px;line-height:48px;border-radius:24px;background-color:#6F4428;color:#FFF3E3;text-align:center;font-size:22px;">&#9749;</div></td>
+              </tr>
+              <tr>
+                <td style="padding:4px;"><div class="stamp" style="width:48px;height:48px;line-height:48px;border-radius:24px;background-color:#6F4428;color:#FFF3E3;text-align:center;font-size:22px;">&#9749;</div></td>
+                <td style="padding:4px;"><div class="stamp" style="width:48px;height:48px;line-height:48px;border-radius:24px;background-color:#6F4428;color:#FFF3E3;text-align:center;font-size:22px;">&#9749;</div></td>
+                <td style="padding:4px;"><div class="stamp" style="width:48px;height:48px;line-height:48px;border-radius:24px;background-color:#6F4428;color:#FFF3E3;text-align:center;font-size:22px;">&#9749;</div></td>
+                <td style="padding:4px;"><div class="stamp" style="width:44px;height:44px;line-height:44px;border-radius:24px;border:2px dashed #C99A6B;color:#C99A6B;text-align:center;font-size:16px;font-weight:bold;">9</div></td>
+                <td style="padding:4px;"><div class="stamp" style="width:44px;height:44px;line-height:44px;border-radius:24px;border:2px dashed #C99A6B;color:#C99A6B;text-align:center;font-size:20px;">&#127873;</div></td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr><td align="center" style="padding:6px 20px 16px 20px;font-size:13px;color:#7A5A42;">Card #4827 &middot; Stamp 10 = free coffee of your choice</td></tr>
+      </table>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="pad" align="center" style="padding:6px 30px 24px 30px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#3B2416;border-radius:10px;">
+        <tr>
+          <td align="center" style="padding:28px 24px;">
+            <div style="font-size:12px;letter-spacing:3px;color:#E8CDB0;">THIS WEEKEND ONLY</div>
+            <div style="font-size:32px;font-weight:bold;color:#FFD38A;margin:8px 0;">Double Stamps</div>
+            <p style="margin:0 0 4px 0;font-size:15px;line-height:23px;color:#FFF3E3;">Saturday, October 3 and Sunday, October 4. Every drink earns 2 stamps, which means your free coffee could be waiting this weekend.</p>
+            <p style="margin:12px 0 0 0;font-size:12px;color:#E8CDB0;">Valid at all Daily Grind locations. Show your card or app at the counter.</p>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center" style="padding:0 30px 38px 30px;">
+      <a href="https://dailygrind.cafe/rewards" class="btn">View my rewards</a>
+      <p style="margin:16px 0 0 0;font-size:13px;"><a href="https://dailygrind.cafe/locations" style="color:#6F4428;">Find your nearest cafe</a></p>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="pad" align="center" style="background-color:#F6E8D4;padding:22px 30px;border-radius:0 0 10px 10px;">
+      <p style="margin:0 0 8px 0;font-size:12px;line-height:19px;color:#7A5A42;">Daily Grind Coffee Co., 31 Mill Lane, Asheville, NC 28801</p>
+      <p style="margin:0;font-size:12px;color:#7A5A42;"><a href="https://dailygrind.cafe/email/preferences" style="color:#6F4428;">Email preferences</a> &nbsp;|&nbsp; <a href="https://dailygrind.cafe/unsubscribe" style="color:#6F4428;">Unsubscribe</a></p>
+    </td>
+  </tr>
+
+</table>
+</td></tr>
+</table>
+</body>
+</html>

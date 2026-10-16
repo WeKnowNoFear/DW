@@ -1,0 +1,97 @@
+From: Pinnacle Sends <noreply@pinnaclesends.io>
+To: customer@example.com
+Subject: A new phone number was added to your account
+Date: Thu, 08 Oct 2026 11:05:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="x-apple-disable-message-reformatting">
+    <title>A new phone number was added to your Pinnacle account</title>
+    <style type="text/css">
+    body { margin: 0; padding: 0; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
+    table { border-spacing: 0; border-collapse: collapse; }
+    table td { border-collapse: collapse; }
+    img { border: 0; outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; }
+    a img { border: 0; }
+    @media only screen and (max-width: 640px) {
+      .mlMainContent { width: 100% !important; min-width: 10% !important; margin: 0 !important; float: none !important; }
+      .mlTemplateContainer { padding: 10px 10px 0 10px !important; }
+      .mlContentButton a { display: block !important; width: auto !important; }
+    }
+    </style>
+  </head>
+  <body style="background-color: #ffffff; padding: 0; margin: 0; -webkit-font-smoothing: antialiased; -webkit-text-size-adjust: none;">
+    <div style="display:none;font-size:0;line-height:0;max-height:0;max-width:0;opacity:0;overflow:hidden;mso-hide:all;">
+      A phone number ending in 4821 was added to your account on 8 October.
+    </div>
+
+    <table role="article" aria-roledescription="email" align="center" border="0" cellpadding="0" cellspacing="0" width="600" style="width: 600px; min-width: 600px;" class="mlMainContent" dir="ltr">
+      <tr>
+        <td class="mlTemplateContainer" style="padding: 20px 20px 0px 20px;">
+          <table border="0" cellpadding="0" cellspacing="0" width="100%" class="mlMainContent">
+            <tr>
+              <td style="padding: 0 0 16px 0; text-align: left;">
+                <img src="https://pinnaclesends.io/static/logo-navy.png" width="160" height="36" alt="Pinnacle Sends" style="display: block;">
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <div>
+                  <p style="font-family: Helvetica, Arial, sans-serif; color: #1D2A3A; font-size: 22px; line-height: 150%; margin: 0 0 16px 0; font-weight: bold;">
+                    A new phone number was added to your account
+                  </p>
+                </div>
+
+                <div>
+                  <p style="font-family: Helvetica, Arial, sans-serif; color: #1D2A3A; font-size: 15px; line-height: 150%; margin: 0 0 16px 0;">
+                    Hello,
+                  </p>
+                  <p style="font-family: Helvetica, Arial, sans-serif; color: #1D2A3A; font-size: 15px; line-height: 150%; margin: 0 0 16px 0;">
+                    On 8 October 2026 at 11:02 UTC, a new phone number ending in <b>4821</b> was added to the Pinnacle Sends account for <b>sales@ridgecoffee.example</b>. The number will receive one-time sign-in codes and account alerts.
+                  </p>
+                  <p style="font-family: Helvetica, Arial, sans-serif; color: #1D2A3A; font-size: 15px; line-height: 150%; margin: 0 0 16px 0;">
+                    <b>If you made this change</b>, no action is needed.
+                  </p>
+                  <p style="font-family: Helvetica, Arial, sans-serif; color: #1D2A3A; font-size: 15px; line-height: 150%; margin: 0 0 16px 0;">
+                    <b>If you did not make this change</b>, please review your account security now. You can remove the number and change your password from the security settings page.
+                  </p>
+                </div>
+
+                <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" class="mlContentTable">
+                  <tr>
+                    <td align="left" class="mlContentButton" style="padding: 8px 0 24px 0; font-family: Helvetica, Arial, sans-serif;">
+                      <a class="mlContentButton" href="https://pinnaclesends.io/account/security" style="font-family: Helvetica, Arial, sans-serif; background-color: #1D4E89; border-radius: 4px; color: #ffffff; display: inline-block; font-size: 15px; line-height: 21px; padding: 12px 22px; text-align: center; text-decoration: none; font-weight: bold;" target="_blank">Review security settings</a>
+                    </td>
+                  </tr>
+                </table>
+
+                <div>
+                  <p style="font-family: Helvetica, Arial, sans-serif; color: #5B6987; font-size: 13px; line-height: 150%; margin: 0 0 16px 0; border-top: 1px solid #d1d3d3; padding-top: 16px;">
+                    Device: Chrome on Windows 11<br>
+                    Location: Austin, TX, United States (estimated)<br>
+                    IP address: 104.28.61.19
+                  </p>
+                </div>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td style="padding: 20px; font-family: Helvetica, Arial, sans-serif; font-size: 12px; line-height: 18px; color: #5B6987; text-align: center;">
+          Pinnacle Sends Inc., 900 Commerce Lane, Suite 300, Wilmington, DE 19801, USA<br><br>
+          You received this security notice because it concerns your account. <a href="https://pinnaclesends.io/help/security-notices" style="color: #1D4E89; text-decoration: underline;">Why am I getting this?</a><br><br>
+          <a href="https://pinnaclesends.io/account/preferences" style="color: #5B6987; text-decoration: underline;">Manage notifications</a>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>

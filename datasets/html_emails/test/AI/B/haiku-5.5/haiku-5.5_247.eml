@@ -1,0 +1,109 @@
+From: Кофемания Плюс <noreply@kofemaniaplus.ru>
+To: customer@example.com
+Subject: Не удалось списать оплату: обновите способ оплаты
+Date: Wed, 14 Oct 2026 10:20:00 +0300
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Не удалось списать оплату</title>
+    <style type="text/css">
+      img { -ms-interpolation-mode:bicubic; }
+      table, td, p, a { mso-table-lspace:0pt; mso-table-rspace:0pt; -ms-text-size-adjust:100%; -webkit-text-size-adjust:100%; }
+      table { border-collapse:collapse; }
+      td, p, a { word-break:break-word; }
+      h1, h2, h3, h4 { display:block; margin:0; padding:0; }
+      img, a img { border:0; height:auto; outline:none; text-decoration:none; }
+      body { height:100%; margin:0; padding:0; width:100%; background:#ffffff; }
+      body, #bodyTable { background-color:#f4ecdf; }
+      .mceText p { color:#000000; font-family:Roboto, "Helvetica Neue", Helvetica, Arial, sans-serif; font-size:16px; line-height:1.5; margin:18px 0; text-align:left; }
+      .mceText h2 { color:#000000; font-family:Roboto, "Helvetica Neue", Helvetica, Arial, sans-serif; font-size:28px; font-weight:bold; line-height:1.5; text-align:left; }
+      .mceText a { color:#7a3e00; text-decoration:underline; }
+      @media only screen and (max-width: 480px) {
+        body { width:100% !important; min-width:100% !important; }
+        .mceColumn { display:block !important; width:100% !important; }
+        .mceWidthContainer { max-width:660px !important; }
+        .mceText p { font-size:14px !important; line-height:1.5 !important; }
+        .mceText h2 { font-size:22px !important; line-height:1.25 !important; }
+        .mceBlockContainer { padding-right:16px !important; padding-left:16px !important; }
+        .mceButtonLink { padding:16px 28px !important; font-size:16px !important; }
+      }
+    </style>
+</head>
+<body>
+<span style="display:none; font-size:0px; line-height:0px; max-height:0px; max-width:0px; opacity:0; overflow:hidden; visibility:hidden;">Мы не смогли списать оплату за подписку. Обновите карту, чтобы не потерять доступ.</span>
+<center>
+<table border="0" cellpadding="0" cellspacing="0" height="100%" width="100%" id="bodyTable" role="presentation" style="background-color:#f4ecdf;">
+<tbody><tr>
+<td align="center" valign="top">
+<table id="root" border="0" cellpadding="0" cellspacing="0" width="100%" role="presentation"><tbody><tr><td valign="top" align="center">
+<table border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width:660px" role="presentation"><tbody><tr><td valign="top">
+
+<table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" role="presentation"><tbody><tr><td style="background-color:#ffffff;" valign="top" id="b1">
+<table width="100%" style="border:0;background-color:#ffffff;border-collapse:separate"><tbody><tr>
+<td style="padding-left:24px;padding-right:24px;padding-top:12px;padding-bottom:12px" class="mceTextBlockContainer">
+<div class="mceText" id="d1" style="width:100%"><p style="text-align:center;"><a href="https://kofemaniaplus.ru/mail/view?id=10914" style="color:#7a3e00;">Открыть письмо в браузере</a></p></div>
+</td></tr></tbody></table>
+</td></tr>
+
+<tr><td style="background-color:#ffffff;" valign="top" align="center" id="b2">
+<a href="https://kofemaniaplus.ru" style="display:block" target="_blank">
+<img alt="Кофемания Плюс" src="https://letter-design.kofemaniaplus.ru/logo-kofemania.png" width="200" style="display:block;max-width:100%;height:auto;margin:0 auto;padding:16px 0;">
+</a>
+</td></tr>
+
+<tr><td style="background-color:#ffffff;" valign="top" id="b3">
+<table width="100%" style="border:0;background-color:#ffffff;border-collapse:separate"><tbody><tr>
+<td style="padding-left:24px;padding-right:24px;padding-top:0;padding-bottom:0" class="mceTextBlockContainer">
+<div class="mceText" id="d3" style="width:100%">
+<h2 style="line-height:1.25;">Не удалось списать оплату</h2>
+<p style="line-height:1.5;">Здравствуйте, Олег!</p>
+<p style="line-height:1.5;">Мы не смогли списать очередной платёж за подписку «Кофе-клуб» на сумму <strong>990 ₽</strong>. Банк отклонил операцию: карта, которой вы платили, истекла 30.09.2026.</p>
+<p style="line-height:1.5;">Ваша подписка активна до 17 октября. Чтобы не потерять доступ к доставке и бонусам, обновите способ оплаты до этой даты. Мы повторим списание автоматически после обновления карты.</p>
+</div>
+</td></tr></tbody></table>
+</td></tr>
+
+<tr><td style="background-color:#ffffff;padding:24px;" valign="top" align="center" id="b4">
+<table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation"><tbody><tr>
+<td style="background-color:#7a3e00;border-radius:8px;text-align:center" valign="top" class="mceButton">
+<a href="https://kofemaniaplus.ru/account/payment?from=email" target="_blank" class="mceButtonLink" style="background-color:#7a3e00;border-radius:8px;color:#ffffff;display:block;font-family:Roboto, 'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:18px;font-weight:bold;padding:16px 28px;text-decoration:none;text-align:center;">Обновить способ оплаты</a>
+</td></tr></tbody></table>
+</td></tr>
+
+<tr><td style="background-color:#FFF6E5;" valign="top" id="b5">
+<table width="100%" style="border:0;background-color:#FFF6E5;border-collapse:separate"><tbody><tr>
+<td style="padding-left:24px;padding-right:24px;padding-top:12px;padding-bottom:12px" class="mceTextBlockContainer">
+<div class="mceText" id="d5" style="width:100%">
+<p style="line-height:1.5;"><strong>Что делать дальше</strong></p>
+<p style="line-height:1.5;">Если карта перевыпущена, добавьте новую в личном кабинете. Если списание прошло, но вы видите это письмо, ничего делать не нужно: обновим статус автоматически в течение суток.</p>
+<p style="line-height:1.5;">Вопросы по оплате: <a href="mailto:billing@kofemaniaplus.ru" style="color:#7a3e00;">billing@kofemaniaplus.ru</a>.</p>
+</div>
+</td></tr></tbody></table>
+</td></tr>
+
+<tr><td style="background-color:#ffffff;" valign="top" id="b6">
+<table width="100%" style="border:0;background-color:#ffffff;border-collapse:separate"><tbody><tr>
+<td style="padding-left:24px;padding-right:24px;padding-top:12px;padding-bottom:24px" class="mceTextBlockContainer">
+<div class="mceText" id="d6" style="width:100%">
+<p style="text-align:center;font-size:12px;line-height:1.4;color:#6b6b6b;">ООО «Кофемания Плюс», 117105, г. Москва, Варшавское ш., д. 17, стр. 1<br>ИНН 7704871234. Вы получили это письмо, так как оформили подписку на kofemaniaplus.ru.<br><a href="https://kofemaniaplus.ru/unsubscribe" style="color:#6b6b6b;">Отписаться от уведомлений о рассылке</a></p>
+</div>
+</td></tr></tbody></table>
+</td></tr>
+
+</tbody></table>
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+</td>
+</tr>
+</tbody>
+</table>
+</center>
+</body>
+</html>

@@ -1,0 +1,129 @@
+From: Kestrel Hub <noreply@kestrelhub.io>
+To: customer@example.com
+Subject: A new phone number was added to your account
+Date: Mon, 05 Oct 2026 10:12:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="x-apple-disable-message-reformatting">
+    <title>A new phone number was added to your account</title>
+    <link href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700" rel="stylesheet">
+    <style>
+    html, body { margin: 0 auto !important; padding: 0 !important; height: 100% !important; width: 100% !important; background: #f1f1f1; }
+    * { -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; }
+    table, td { mso-table-lspace: 0pt !important; mso-table-rspace: 0pt !important; }
+    table { border-spacing: 0 !important; border-collapse: collapse !important; table-layout: fixed !important; margin: 0 auto !important; }
+    img { -ms-interpolation-mode: bicubic; }
+    a { text-decoration: none; }
+    .primary { background: #0d0cb5; }
+    .bg_white { background: #ffffff; }
+    .bg_light { background: #fafafa; }
+    .bg_black { background: #000000; }
+    .email-section { padding: 2.5em; }
+    .btn { padding: 5px 15px; display: inline-block; }
+    .btn.btn-primary { border-radius: 5px; background: #0d0cb5; color: #ffffff; }
+    h1, h2, h3, h4, h5, h6 { font-family: 'Poppins', sans-serif; color: #000000; margin-top: 0; }
+    body { font-family: 'Poppins', sans-serif; font-weight: 400; font-size: 15px; line-height: 1.8; color: rgba(0,0,0,.6); }
+    a { color: #0d0cb5; }
+    .logo h1 { margin: 0; }
+    .logo h1 a { color: #000000; font-size: 20px; font-weight: 700; text-transform: uppercase; font-family: 'Poppins', sans-serif; }
+    .footer { color: rgba(255,255,255,.5); }
+    .footer .heading { color: #ffffff; font-size: 18px; }
+    .footer ul { margin: 0; padding: 0; }
+    .footer ul li { list-style: none; margin-bottom: 10px; }
+    .footer ul li a { color: #ffffff; }
+    @media screen and (max-width: 500px) {
+        .email-section { padding: 1.5em !important; }
+    }
+    </style>
+</head>
+<body width="100%" style="margin: 0; padding: 0 !important; mso-line-height-rule: exactly; background-color: #222222;">
+<center style="width: 100%; background-color: #f1f1f1;">
+    <div style="display: none; font-size: 1px; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden; mso-hide: all; font-family: sans-serif;">
+      A phone number was linked to your Kestrel Hub account on 5 Oct 2026. If this was not you, secure your account.
+    </div>
+    <div style="max-width: 600px; margin: 0 auto;">
+      <table align="center" role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="margin: auto;">
+        <tr>
+          <td valign="top" class="bg_white" style="padding: 1em 2.5em;">
+            <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%">
+              <tr>
+                <td width="40%" class="logo" style="text-align: left;">
+                  <h1><a href="#">Kestrel Hub</a></h1>
+                </td>
+                <td width="60%" class="logo" style="text-align: right; font-size: 13px;">
+                  <a href="#" style="color: rgba(0,0,0,.5); margin-left: 12px;">Dashboard</a>
+                  <a href="#" style="color: rgba(0,0,0,.5); margin-left: 12px;">Security</a>
+                  <a href="#" style="color: rgba(0,0,0,.5); margin-left: 12px;">Help</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td valign="middle" class="bg_black" style="background-color: #0d0cb5; height: 260px; text-align: center; padding: 0 3em;">
+            <h2 style="color: #ffffff; font-size: 28px; margin: 0 0 10px 0; font-weight: 600;">Phone number added</h2>
+            <p style="color: rgba(255,255,255,.85); margin: 0;">A new phone number was linked to your account on Monday, 5 October 2026 at 10:12 UTC.</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="bg_white email-section">
+            <p style="margin: 0 0 16px 0;">Hello,</p>
+            <p style="margin: 0 0 16px 0;">Your Kestrel Hub account now has a new recovery phone number ending in <strong style="color: #000000;">**42</strong>. We use it to confirm sign-ins and reset access if you lose your password.</p>
+            <p style="margin: 0 0 24px 0;">If you made this change, no action is needed. If you did not, please review your account and remove the number right away.</p>
+            <p style="text-align: center; margin: 0;"><a href="#" class="btn btn-primary" style="color: #ffffff; font-weight: 500;">Review account security</a></p>
+          </td>
+        </tr>
+        <tr>
+          <td class="bg_light email-section">
+            <h3 style="font-size: 16px; font-weight: 600; margin-bottom: 10px;">Recent sign-in activity</h3>
+            <p style="margin: 0 0 6px 0; font-size: 14px;">Device: Chrome on Windows 11</p>
+            <p style="margin: 0 0 6px 0; font-size: 14px;">Location: Tallinn, Estonia</p>
+            <p style="margin: 0; font-size: 14px;">Time: 5 Oct 2026, 10:09 UTC</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="primary email-section" style="text-align: center;">
+            <h2 style="color: #ffffff; font-size: 20px; font-weight: 600; margin: 0 0 10px 0;">Keep your account protected</h2>
+            <p style="color: rgba(255,255,255,.85); margin: 0;">Turn on two-step verification for every sign-in to block unknown devices.</p>
+          </td>
+        </tr>
+      </table>
+      <table align="center" role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="margin: auto;">
+        <tr>
+          <td valign="middle" class="bg_black footer email-section">
+            <table>
+              <tr>
+                <td valign="top" width="50%" style="padding-top: 10px;">
+                  <h3 class="heading">Kestrel Hub Inc.</h3>
+                  <p style="margin: 0;">14 Harbour Quay, Suite 3, Dublin 2, Ireland</p>
+                </td>
+                <td valign="top" width="50%" style="padding-top: 10px;">
+                  <h3 class="heading">Useful links</h3>
+                  <ul>
+                    <li><a href="#">Help center</a></li>
+                    <li><a href="#">Privacy policy</a></li>
+                    <li><a href="#">Notification settings</a></li>
+                  </ul>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td class="bg_black footer email-section" style="padding-top: 0;">
+            <p style="margin: 0; font-size: 13px;">&copy; 2026 Kestrel Hub Inc. All rights reserved. <a href="#" style="color: rgba(255,255,255,.5);">Unsubscribe</a></p>
+          </td>
+        </tr>
+      </table>
+    </div>
+</center>
+</body>
+</html>

@@ -1,0 +1,291 @@
+From: StillPoint <hello@stillpoint.app>
+To: customer@example.com
+Subject: Welcome to StillPoint: your calm starts here
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en">
+<head>
+  <meta charset=3D"utf-8">
+  <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1.=
+0">
+  <title>Welcome to StillPoint</title>
+  <style>
+    body { margin: 0; padding: 0; background-color: #f3f1f8; }
+    table { border-collapse: collapse; }
+    a { color: #6b5bb5; }
+    @media only screen and (max-width: 600px) {
+      .container { width: 100% !important; }
+      .px { padding-left: 24px !important; padding-right: 24px !important; }
+      .store-btn { display: block !important; margin: 0 auto 12px auto !impor=
+tant; }
+      .hero-title { font-size: 28px !important; line-height: 36px !important;=
+ }
+    }
+  </style>
+</head>
+<body style=3D"margin:0; padding:0; background-color:#f3f1f8;">
+
+  <div style=3D"display:none; max-height:0; overflow:hidden; opacity:0; font-=
+size:1px; line-height:1px; color:#f3f1f8;">
+    Take a deep breath &ndash; you're in. Here's how to get started in three =
+easy steps.
+  </div>
+
+  <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=
+=3D"0" border=3D"0" style=3D"background-color:#f3f1f8;">
+    <tr>
+      <td align=3D"center" style=3D"padding:32px 12px;">
+
+        <table role=3D"presentation" class=3D"container" width=3D"580" cellpa=
+dding=3D"0" cellspacing=3D"0" border=3D"0" style=3D"width:580px; max-width:58=
+0px; background-color:#ffffff; border-radius:20px; overflow:hidden;">
+
+          <!-- Hero -->
+          <tr>
+            <td align=3D"center" class=3D"px" style=3D"background-color:#a99d=
+e0; background-image:linear-gradient(180deg, #a99de0 0%, #cfe6e3 100%); paddi=
+ng:44px 40px 48px 40px;">
+              <a href=3D"https://d81630dcf6.r.eu-west-1.d.sendibm9.com/mk/cl/=
+f/xZYgW3S1ycLYYttVTgxo_6kCE30DM6Zy6d6KAQgr4NlBJgBhw1R5axxii4_GiPiBUltHq1M03Os=
+Jk3dXeupWFECeAg8eFseR7Pipwq4CIyCR8D4TRiUxJzQGRjcRIxoxURtk3yGcj5IU" style=3D"t=
+ext-decoration:none; font-family:Georgia, 'Times New Roman', serif; font-size=
+:22px; color:#ffffff; letter-spacing:1px;">
+                &#9675; StillPoint
+              </a>
+              <div style=3D"width:96px; height:96px; margin:32px auto 24px au=
+to; border-radius:50%; background-color:rgba(255,255,255,0.35); border:2px so=
+lid rgba(255,255,255,0.7); line-height:96px; font-size:44px; text-align:cente=
+r;">
+                &#127807;
+              </div>
+              <h1 class=3D"hero-title" style=3D"margin:0 0 12px 0; font-famil=
+y:Georgia, 'Times New Roman', serif; font-size:32px; line-height:40px; font-w=
+eight:normal; color:#2e2a4a;">
+                Welcome, Alex.<br>We&rsquo;re so glad you&rsquo;re here.
+              </h1>
+              <p style=3D"margin:0; font-family:'Helvetica Neue', Helvetica, =
+Arial, sans-serif; font-size:16px; line-height:26px; color:#3f3b5c;">
+                Take a slow, deep breath. You just made a little space for yo=
+urself &mdash; and that&rsquo;s a wonderful place to start.
+              </p>
+            </td>
+          </tr>
+
+          <!-- Intro -->
+          <tr>
+            <td class=3D"px" style=3D"padding:40px 48px 8px 48px; font-family=
+:'Helvetica Neue', Helvetica, Arial, sans-serif; font-size:16px; line-height:=
+26px; color:#4a4766;">
+              <p style=3D"margin:0;">
+                StillPoint is here to help you feel calmer, sleep better and =
+stay present &mdash; a few minutes at a time. No pressure, no perfect streaks=
+. Just you, showing up when you can.
+              </p>
+            </td>
+          </tr>
+
+          <!-- Steps -->
+          <tr>
+            <td class=3D"px" style=3D"padding:32px 48px 8px 48px;">
+              <h2 style=3D"margin:0 0 24px 0; font-family:Georgia, 'Times New=
+ Roman', serif; font-size:22px; font-weight:normal; color:#2e2a4a;">
+                Getting started is easy
+              </h2>
+
+              <!-- Step 1 -->
+              <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" c=
+ellspacing=3D"0" border=3D"0" style=3D"margin-bottom:20px;">
+                <tr>
+                  <td width=3D"56" valign=3D"top">
+                    <div style=3D"width:40px; height:40px; border-radius:50%;=
+ background-color:#ece8fa; text-align:center; line-height:40px; font-family:G=
+eorgia, serif; font-size:18px; color:#6b5bb5;">1</div>
+                  </td>
+                  <td valign=3D"top" style=3D"font-family:'Helvetica Neue', H=
+elvetica, Arial, sans-serif;">
+                    <div style=3D"font-size:16px; font-weight:bold; color:#2e=
+2a4a; padding:8px 0 4px 0;">Set your intention</div>
+                    <div style=3D"font-size:15px; line-height:23px; color:#5e=
+5a7a;">Tell us what brought you here &mdash; less stress, better sleep, more =
+focus &mdash; and we&rsquo;ll shape your recommendations around it.</div>
+                  </td>
+                </tr>
+              </table>
+
+              <!-- Step 2 -->
+              <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" c=
+ellspacing=3D"0" border=3D"0" style=3D"margin-bottom:20px;">
+                <tr>
+                  <td width=3D"56" valign=3D"top">
+                    <div style=3D"width:40px; height:40px; border-radius:50%;=
+ background-color:#e2f1ef; text-align:center; line-height:40px; font-family:G=
+eorgia, serif; font-size:18px; color:#3d8a80;">2</div>
+                  </td>
+                  <td valign=3D"top" style=3D"font-family:'Helvetica Neue', H=
+elvetica, Arial, sans-serif;">
+                    <div style=3D"font-size:16px; font-weight:bold; color:#2e=
+2a4a; padding:8px 0 4px 0;">Try your first 3-minute session</div>
+                    <div style=3D"font-size:15px; line-height:23px; color:#5e=
+5a7a;">Start with <em>&ldquo;Arriving&rdquo;</em>, a short guided breath that=
+ fits into any part of your day. That&rsquo;s it &mdash; you&rsquo;re meditat=
+ing.</div>
+                  </td>
+                </tr>
+              </table>
+
+              <!-- Step 3 -->
+              <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" c=
+ellspacing=3D"0" border=3D"0" style=3D"margin-bottom:12px;">
+                <tr>
+                  <td width=3D"56" valign=3D"top">
+                    <div style=3D"width:40px; height:40px; border-radius:50%;=
+ background-color:#fbefe6; text-align:center; line-height:40px; font-family:G=
+eorgia, serif; font-size:18px; color:#c27a4a;">3</div>
+                  </td>
+                  <td valign=3D"top" style=3D"font-family:'Helvetica Neue', H=
+elvetica, Arial, sans-serif;">
+                    <div style=3D"font-size:16px; font-weight:bold; color:#2e=
+2a4a; padding:8px 0 4px 0;">Pick a gentle reminder</div>
+                    <div style=3D"font-size:15px; line-height:23px; color:#5e=
+5a7a;">Choose a time that feels natural &mdash; with your morning coffee or b=
+efore bed &mdash; and we&rsquo;ll give you a soft nudge.</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Primary CTA -->
+          <tr>
+            <td align=3D"center" class=3D"px" style=3D"padding:24px 48px 36px=
+ 48px;">
+              <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0=
+" border=3D"0">
+                <tr>
+                  <td align=3D"center" bgcolor=3D"#6b5bb5" style=3D"border-ra=
+dius:30px;">
+                    <a href=3D"https://d81630dcf6.r.eu-west-1.d.sendibm9.com/=
+mk/cl/f/PBMHTvw_d-ekWBUHxOy0TdPLtztFwVRcFCQFiKZugOL8yup1sA9pOyoYpP-2d_ugsvba1=
+nTTObWn6Teuf4kyx3kx7Fx-XpjmOABxuRzTTW8GYQ09li_BN39M1AbYFZ37mTJSskJxAZy2" targ=
+et=3D"_blank" style=3D"display:inline-block; padding:15px 38px; font-family:'=
+Helvetica Neue', Helvetica, Arial, sans-serif; font-size:16px; font-weight:bo=
+ld; color:#ffffff; text-decoration:none; border-radius:30px;">
+                      Begin My First Session
+                    </a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- App downloads -->
+          <tr>
+            <td align=3D"center" class=3D"px" style=3D"padding:32px 48px 36px=
+ 48px; background-color:#f8f7fc; font-family:'Helvetica Neue', Helvetica, Ari=
+al, sans-serif;">
+              <h3 style=3D"margin:0 0 8px 0; font-family:Georgia, 'Times New =
+Roman', serif; font-size:20px; font-weight:normal; color:#2e2a4a;">Take Still=
+Point with you</h3>
+              <p style=3D"margin:0 0 22px 0; font-size:15px; line-height:23px=
+; color:#5e5a7a;">Download the app to meditate anywhere, even offline.</p>
+              <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0=
+" border=3D"0">
+                <tr>
+                  <td class=3D"store-btn" align=3D"center" style=3D"padding:0=
+ 6px;">
+                    <a href=3D"https://d81630dcf6.r.eu-west-1.d.sendibm9.com/=
+mk/cl/f/JeBZ6mExo2iGoMtp5JkcDl0rDaOauhFWcCALMZaTFBeZCHg0kGzGbzTNS7SKjPDx-t5tM=
+Wzh83BNEFT5UhcSPVthIHVil-p6LJBRV6AsUQoWTsG_J8Ue_q1DZ2nnBzwjAQmUfSc610SI" targ=
+et=3D"_blank" style=3D"display:inline-block; background-color:#1c1b26; border=
+-radius:10px; padding:10px 20px; text-decoration:none; color:#ffffff; text-al=
+ign:left;">
+                      <span style=3D"font-size:11px; line-height:14px; displa=
+y:block; color:#cfcde0;">Download on the</span>
+                      <span style=3D"font-size:17px; font-weight:bold; line-h=
+eight:20px; display:block;">&#63743; App Store</span>
+                    </a>
+                  </td>
+                  <td class=3D"store-btn" align=3D"center" style=3D"padding:0=
+ 6px;">
+                    <a href=3D"https://d81630dcf6.r.eu-west-1.d.sendibm9.com/=
+mk/cl/f/mFQDxL6pWv219_2wYwGlP0xp0e_jGOT0mq4vRVNfhIuighLUBstqDu_7sheeYvu94-zOG=
+XoM6b5GEKRedOZuS_16uRn3-qCS9rR2psscdDu3Aoj4f16PYi2hjPfuoqOrj1CvFoYZIIl-" targ=
+et=3D"_blank" style=3D"display:inline-block; background-color:#1c1b26; border=
+-radius:10px; padding:10px 20px; text-decoration:none; color:#ffffff; text-al=
+ign:left;">
+                      <span style=3D"font-size:11px; line-height:14px; displa=
+y:block; color:#cfcde0;">Get it on</span>
+                      <span style=3D"font-size:17px; font-weight:bold; line-h=
+eight:20px; display:block;">&#9654; Google Play</span>
+                    </a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Sign-off -->
+          <tr>
+            <td class=3D"px" style=3D"padding:36px 48px 40px 48px; font-famil=
+y:'Helvetica Neue', Helvetica, Arial, sans-serif; font-size:16px; line-height=
+:26px; color:#4a4766;">
+              <p style=3D"margin:0 0 16px 0;">
+                If you ever have a question, or just want to tell us how it&r=
+squo;s going, simply reply to this email. A real human reads every message.
+              </p>
+              <p style=3D"margin:0;">
+                Breathe easy,<br>
+                <span style=3D"font-family:Georgia, 'Times New Roman', serif;=
+ font-size:18px; color:#2e2a4a;">Maya &amp; the StillPoint team</span>
+              </p>
+            </td>
+          </tr>
+
+          <!-- Footer -->
+          <tr>
+            <td align=3D"center" class=3D"px" style=3D"padding:24px 48px 32px=
+ 48px; border-top:1px solid #ece9f4; font-family:'Helvetica Neue', Helvetica,=
+ Arial, sans-serif; font-size:12px; line-height:19px; color:#9a97b0;">
+              <p style=3D"margin:0 0 8px 0;">
+                <a href=3D"https://d81630dcf6.r.eu-west-1.d.sendibm9.com/mk/c=
+l/f/5BwjrVO41-POecQHQxDjroNPNxfD2UVfINRlaEqnXsTRszfXwbTMArPJfA_cXoxxbxdiIYsRM=
+opMnr8LieMOMjm4Kb8JA7c-Sl6sqKxOXl-qR7CtT51TVbvg2DJ85liUkiGcwuL0bcUd" style=3D=
+"color:#9a97b0; text-decoration:underline;">Help Center</a> &nbsp;&middot;&nb=
+sp;
+                <a href=3D"https://d81630dcf6.r.eu-west-1.d.sendibm9.com/mk/c=
+l/f/xrYnd5bZ0NGnH8DbXBxk7EsT2BP_sUOq00KKrQwR_utbaZ530kFvHoB4HiGMo4WcDBNv_cHOp=
+JcHWgrzK-h9v117EVWt3FyGheHE_tpzLTl3LwL9lIJyHZpGQSuOOna6CtqbEczTEah4" style=3D=
+"color:#9a97b0; text-decoration:underline;">Account settings</a> &nbsp;&middo=
+t;&nbsp;
+                <a href=3D"https://d81630dcf6.r.eu-west-1.d.sendibm9.com/mk/c=
+l/f/H-xML-Yq-y8X4ICKtcjdI3Qt-eYXvv5WFxLYnzkjXn4LSEwRwPYvonEfM7MZaDMsqyzg8xoi4=
+34Gk49bK49xiOpDLukHKRNnV2T4ihPYGD5DPeYbiS8LvEqnjM_g4HWr2zczQq9gZjVN" style=3D=
+"color:#9a97b0; text-decoration:underline;">Privacy</a>
+              </p>
+              <p style=3D"margin:0;">
+                You&rsquo;re receiving this email because you created a Still=
+Point account.<br>
+                <a href=3D"https://d81630dcf6.r.eu-west-1.d.sendibm9.com/mk/c=
+l/f/ZI0N0pPJ6HUIoTwwQO76pky8Z74oJL64amBg8LhcS4tPf-W8M9nnzmV95r6V2F6Nggz1secoT=
+Cpu-ocPYN_9rXvLz6DTNDnRZi7a0vV6YAvUjT1p2dbaJ-U3OZ21lv6OCCrHPvtCG4Sh" style=3D=
+"color:#9a97b0; text-decoration:underline;">Unsubscribe</a> &middot; &copy; 2=
+026 StillPoint
+              </p>
+            </td>
+          </tr>
+
+        </table>
+
+      </td>
+    </tr>
+  </table>
+<img src=3D"https://d81630dcf6.r.eu-west-1.d.sendibm9.com/mk/op/dafSbzYkBek88=
+LeMHRemGmQZ1VqER1qzeM95QIEsWIVnTK_BF4-u1OWyCnTDh7VNuXkh0iEb__WV--6UA5MWItCQfe=
+wRm7swmt-2BDDPLRoF0R" width=3D"1" height=3D"1" border=3D"0" alt=3D"" style=3D=
+"height:1px !important;width:1px !important;border-width:0 !important;margin:=
+0 !important;padding:0 !important"></body>
+</html>

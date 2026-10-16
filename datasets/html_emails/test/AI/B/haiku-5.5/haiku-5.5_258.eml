@@ -1,0 +1,80 @@
+From: Зеленый Квартал <noreply@zelenykvartal.ru>
+To: customer@example.com
+Subject: Подтвердите адрес электронной почты
+Date: Fri, 16 Oct 2026 11:20:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="x-apple-disable-message-reformatting">
+  <title>Подтвердите адрес электронной почты</title>
+  <style>
+    html, body { margin: 0 auto !important; padding: 0 !important; height: 100% !important; width: 100% !important; }
+    * { -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; }
+    table, td { mso-table-lspace: 0pt !important; mso-table-rspace: 0pt !important; }
+    table { border-spacing: 0 !important; border-collapse: collapse !important; margin: 0 auto !important; }
+    img { -ms-interpolation-mode: bicubic; max-width: 100% !important; height: auto !important; }
+    a { text-decoration: none; color: #2E7D4F !important; }
+    @media only screen and (max-width: 480px) {
+      .email-container p { font-size: 16px !important; }
+    }
+  </style>
+</head>
+<body width="100%" style="margin: 0; padding: 0 !important; mso-line-height-rule: exactly; background-color: #F8F9FA;">
+  <center style="width: 100%; background-color: #F8F9FA;">
+    <div style="display: none; font-size: 1px; line-height: 1px; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden; mso-hide: all; font-family: Helvetica, sans-serif;">
+      Осталось одно действие: подтвердите почту
+    </div>
+    <div style="max-width: 680px; margin: 0 auto;" class="email-container">
+      <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="margin: 0 auto; background-color: #ffffff;">
+        <tr>
+          <td style="padding: 28px 20px 12px 20px; text-align: center; font-family: Helvetica, Arial, sans-serif;">
+            <div style="font-size: 26px; font-weight: bold; color: #2E7D4F;">Зеленый Квартал</div>
+            <div style="font-size: 13px; color: #888888; margin-top: 4px;">сеть городских ферм и доставки овощей</div>
+          </td>
+        </tr>
+        <tr>
+          <td style="background-color: #ffffff; padding: 20px 30px 0 30px; font-family: Helvetica, Arial, sans-serif; font-size: 15px; line-height: 22px; color: #555555;">
+            <p style="margin: 0 0 12px 0;">Здравствуйте, Дмитрий!</p>
+            <p style="margin: 0 0 12px 0;">Спасибо за регистрацию в личном кабинете. Чтобы оформлять заказы и получать уведомления о доставке, подтвердите адрес электронной почты.</p>
+          </td>
+        </tr>
+        <tr>
+          <td align="center" style="background-color: #ffffff; padding: 18px 30px 6px 30px;">
+            <table role="presentation" border="0" cellpadding="0" cellspacing="0">
+              <tr>
+                <td align="center" style="border-radius: 6px; background-color: #2E7D4F;">
+                  <a href="https://zelenykvartal.ru/confirm?token=7f3c91b2e0a84d6c" target="_blank" style="display: inline-block; padding: 14px 32px; font-family: Helvetica, Arial, sans-serif; font-size: 16px; font-weight: bold; color: #ffffff; text-decoration: none;">Подтвердить почту</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td style="background-color: #ffffff; padding: 14px 30px 0 30px; font-family: Helvetica, Arial, sans-serif; font-size: 14px; line-height: 20px; color: #888888;">
+            <p style="margin: 0 0 12px 0;">Ссылка действительна 24 часа. Если вы не регистрировались на сайте, просто проигнорируйте это письмо.</p>
+          </td>
+        </tr>
+        <tr>
+          <td style="background-color: #ffffff; padding: 0 30px 24px 30px; font-family: Helvetica, Arial, sans-serif; font-size: 14px; line-height: 20px; color: #555555;">
+            <p style="margin: 0 0 12px 0;">С уважением,<br><strong>команда «Зеленого Квартала»</strong></p>
+          </td>
+        </tr>
+        <tr>
+          <td style="background-color: #F1F5F2; padding: 20px 30px; font-family: Helvetica, Arial, sans-serif; font-size: 12px; line-height: 17px; color: #777777; text-align: center;">
+            Вы получили это письмо, потому что указали адрес при регистрации на zelenykvartal.ru<br><br>
+            ООО «Зеленый Квартал», 630090, г. Новосибирск, ул. Ленина, 41<br><br>
+            <a href="https://zelenykvartal.ru/unsubscribe" style="color: #777777; text-decoration: underline;">Отписаться от рассылки</a>
+          </td>
+        </tr>
+      </table>
+    </div>
+  </center>
+</body>
+</html>

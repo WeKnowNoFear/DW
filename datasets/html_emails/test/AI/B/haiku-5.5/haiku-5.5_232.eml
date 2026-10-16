@@ -1,0 +1,138 @@
+From: Пульс Недели <noreply@pulsnedeli.ru>
+To: customer@example.com
+Subject: Дайджест новостей и материалов за неделю
+Date: Sat, 10 Oct 2026 07:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="description" content="Дайджест новостей и материалов за неделю — Пульс Недели">
+    <title>Дайджест за неделю — Пульс Недели</title>
+    <style>
+      html, body { margin: 0 auto !important; padding: 0 !important; font-family: Arial, Helvetica, sans-serif; line-height: 1.4; -webkit-font-smoothing: antialiased; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; }
+      * { -ms-text-size-adjust: 100%; }
+      table, td { mso-table-lspace: 0pt !important; mso-table-rspace: 0pt !important; }
+      img { display: block; border: none; max-width: 100%; -ms-interpolation-mode: bicubic; }
+      a { text-decoration: none; color: #0B5FA5; }
+      @media screen and (max-width: 480px) {
+        .stack-column { display: block !important; width: 100% !important; max-width: 100% !important; }
+        .news-title { font-size: 18px !important; }
+      }
+    </style>
+  </head>
+  <body width="100%" style="margin: 0; padding: 0 !important; background-color: #F2F4F7;">
+    <table role="presentation" align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #F2F4F7; text-align: center;">
+      <tr>
+        <td align="center" valign="top">
+          <table role="presentation" align="center" border="0" cellpadding="0" cellspacing="0" width="680" style="max-width: 680px; width: 100%; background: #ffffff;">
+            <tr>
+              <td style="padding: 22px 24px; background-color: #0B3C5D; text-align: left;">
+                <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                  <tr>
+                    <td style="font-family: Arial, sans-serif; font-size: 22px; line-height: 26px; color: #ffffff; font-weight: bold;">Пульс Недели</td>
+                    <td align="right" style="font-family: Arial, sans-serif; font-size: 13px; line-height: 18px; color: #BFD7EA;">Выпуск № 41 &middot; 10 октября 2026</td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding: 24px 24px 8px 24px; font-family: Arial, sans-serif; font-size: 15px; line-height: 22px; color: #2B2F36;">
+                <p style="margin: 0 0 12px 0;">Здравствуйте!</p>
+                <p style="margin: 0 0 12px 0;">Собрали главное за неделю: новости экономики, технологий и культуры, а также материалы наших авторов. Приятного чтения.</p>
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding: 8px 24px 0 24px;">
+                <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="border-top: 2px solid #0B3C5D;">
+                  <tr>
+                    <td style="padding-top: 14px; font-family: Arial, sans-serif; font-size: 12px; line-height: 16px; color: #0B3C5D; font-weight: bold; text-transform: uppercase; letter-spacing: 0.5px;">Главные новости</td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding: 12px 24px 0 24px;">
+                <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                  <tr>
+                    <td class="stack-column" width="200" valign="top" style="padding-right: 16px;">
+                      <img src="https://pulsnedeli.ru/images/digest/41-rates.jpg" width="200" height="130" alt="Курс рубля и ставки" style="width: 100%; max-width: 200px; height: auto; background: #DDE3EA;">
+                    </td>
+                    <td class="stack-column" valign="top" style="font-family: Arial, sans-serif; color: #2B2F36;">
+                      <a href="https://pulsnedeli.ru/news/2026/10/09/ставки-и-инфляция" target="_blank" class="news-title" style="font-size: 17px; line-height: 22px; color: #0B3C5D; font-weight: bold;">Банки пересмотрели ставки по вкладам: что изменится для вкладчиков</a>
+                      <p style="margin: 6px 0 0 0; font-size: 14px; line-height: 20px; color: #5A6270;">Ведущие банки объявили о новых условиях по накопительным счетам. Разбираем, на что обратить внимание перед пополнением.</p>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding: 20px 24px 0 24px;">
+                <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                  <tr>
+                    <td class="stack-column" width="200" valign="top" style="padding-right: 16px;">
+                      <img src="https://pulsnedeli.ru/images/digest/41-tech.jpg" width="200" height="130" alt="Технологии" style="width: 100%; max-width: 200px; height: auto; background: #DDE3EA;">
+                    </td>
+                    <td class="stack-column" valign="top" style="font-family: Arial, sans-serif; color: #2B2F36;">
+                      <a href="https://pulsnedeli.ru/tech/2026/10/08/mobile-cameras" target="_blank" class="news-title" style="font-size: 17px; line-height: 22px; color: #0B3C5D; font-weight: bold;">Камеры смартфонов в 2026 году: кому они нужны на самом деле</a>
+                      <p style="margin: 6px 0 0 0; font-size: 14px; line-height: 20px; color: #5A6270;">Сравнили флагманы трех производителей в съемке при слабом освещении и обсудили, стоит ли переплачивать за оптику.</p>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding: 28px 24px 0 24px;">
+                <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="border-top: 2px solid #0B3C5D;">
+                  <tr>
+                    <td style="padding-top: 14px; font-family: Arial, sans-serif; font-size: 12px; line-height: 16px; color: #0B3C5D; font-weight: bold; text-transform: uppercase; letter-spacing: 0.5px;">Материалы недели</td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding: 12px 24px 0 24px; font-family: Arial, sans-serif; font-size: 15px; line-height: 22px; color: #2B2F36;">
+                <p style="margin: 0 0 10px 0;">&bull; <a href="https://pulsnedeli.ru/authors/voronova/rabota-iz-doma" target="_blank" style="color: #0B5FA5;">Работа из дома: как пересмотреть договоренности с руководителем</a></p>
+                <p style="margin: 0 0 10px 0;">&bull; <a href="https://pulsnedeli.ru/longreads/gorodskoy-transport" target="_blank" style="color: #0B5FA5;">Городской транспорт в цифрах: лонгрид о маршрутах и нагрузке</a></p>
+                <p style="margin: 0 0 10px 0;">&bull; <a href="https://pulsnedeli.ru/culture/kino-osen" target="_blank" style="color: #0B5FA5;">Осенняя афиша: фильмы, которые стоит посмотреть в кино</a></p>
+              </td>
+            </tr>
+
+            <tr>
+              <td align="center" style="padding: 24px 24px 8px 24px;">
+                <table role="presentation" cellspacing="0" cellpadding="0" border="0">
+                  <tr>
+                    <td align="center" style="border-radius: 4px; background: #0B3C5D;">
+                      <a href="https://pulsnedeli.ru/digest/41" target="_blank" style="background: #0B3C5D; font-family: Arial, sans-serif; font-size: 15px; line-height: 15px; padding: 13px 22px; color: #ffffff; display: block; border-radius: 4px; font-weight: bold;">Читать все материалы</a>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding: 24px; background-color: #F2F4F7; font-family: Arial, sans-serif; font-size: 12px; line-height: 18px; text-align: center; color: #6B7280;">
+                Вы получаете это письмо, потому что подписаны на рассылку «Пульс Недели».<br>
+                ООО «Пульс Медиа», 191025, Санкт-Петербург, ул. Садовая, д. 14, офис 6<br><br>
+                <a href="https://pulsnedeli.ru/podpiska" style="color: #6B7280; text-decoration: underline;">Настройки подписки</a> &nbsp;|&nbsp;
+                <a href="https://pulsnedeli.ru/unsubscribe" style="color: #6B7280; text-decoration: underline;">Отписаться</a>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>

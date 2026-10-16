@@ -1,0 +1,330 @@
+From: BeanBox <hello@beanbox.co>
+To: customer@example.com
+Subject: Got 2 minutes? Tell us how your BeanBox is brewing
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en" xmlns=3D"http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset=3D"utf-8">
+  <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1.=
+0">
+  <meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge">
+  <title>How's your BeanBox brewing?</title>
+  <style>
+    body { margin: 0; padding: 0; background-color: #f4efe9; -webkit-text-siz=
+e-adjust: 100%; -ms-text-size-adjust: 100%; }
+    table { border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspac=
+e: 0pt; }
+    img { border: 0; display: block; line-height: 100%; outline: none; text-d=
+ecoration: none; }
+    a { color: #8b4a2b; }
+    .star-link { text-decoration: none; }
+    .star-link:hover { color: #e0a43a !important; }
+    @media only screen and (max-width: 620px) {
+      .container { width: 100% !important; }
+      .px { padding-left: 24px !important; padding-right: 24px !important; }
+      .h1 { font-size: 26px !important; line-height: 32px !important; }
+      .star-link { font-size: 34px !important; }
+      .star-cell { width: 20% !important; }
+    }
+  </style>
+</head>
+<body style=3D"margin:0; padding:0; background-color:#f4efe9;">
+
+  <!-- Preheader -->
+  <div style=3D"display:none; max-height:0; overflow:hidden; mso-hide:all; fo=
+nt-size:1px; line-height:1px; color:#f4efe9;">
+    Rate your BeanBox in one tap and help us choose next month's beans.
+  </div>
+
+  <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=
+=3D"0" border=3D"0" style=3D"background-color:#f4efe9;">
+    <tr>
+      <td align=3D"center" style=3D"padding:32px 12px;">
+
+        <table role=3D"presentation" class=3D"container" width=3D"600" cellpa=
+dding=3D"0" cellspacing=3D"0" border=3D"0" style=3D"width:600px; max-width:60=
+0px; background-color:#ffffff; border-radius:12px; overflow:hidden;">
+
+          <!-- Header -->
+          <tr>
+            <td align=3D"center" style=3D"background-color:#3b2418; padding:2=
+8px 40px;" class=3D"px">
+              <a href=3D"https://click.mailerlite.com/link/c/mPq_QMu8AAVuLMyb=
+teV3fw4UhwqUge5Lmv6GI1yV0NL-wyskY9QazzB-4PS1erODNqkHEsotzZteSbvogGrJJfYGBscQ0=
+FjafapW4jr4lGJPhP" style=3D"text-decoration:none;">
+                <span style=3D"font-family:Georgia, 'Times New Roman', serif;=
+ font-size:28px; font-weight:bold; color:#f4d9b0; letter-spacing:1px;">Bean<s=
+pan style=3D"color:#e0a43a;">Box</span></span>
+              </a>
+              <div style=3D"font-family:Helvetica, Arial, sans-serif; font-si=
+ze:12px; color:#c9a98a; letter-spacing:2px; text-transform:uppercase; padding=
+-top:6px;">Fresh-roasted coffee, delivered</div>
+            </td>
+          </tr>
+
+          <!-- Hero -->
+          <tr>
+            <td class=3D"px" style=3D"padding:40px 48px 8px 48px; font-family=
+:Helvetica, Arial, sans-serif; color:#3b2418;">
+              <h1 class=3D"h1" style=3D"margin:0 0 16px 0; font-family:Georgi=
+a, 'Times New Roman', serif; font-size:30px; line-height:38px; font-weight:no=
+rmal; color:#3b2418;">
+                How's your coffee been lately?
+              </h1>
+              <p style=3D"margin:0 0 16px 0; font-size:16px; line-height:25px=
+; color:#5a4a40;">
+                Hi there,
+              </p>
+              <p style=3D"margin:0 0 16px 0; font-size:16px; line-height:25px=
+; color:#5a4a40;">
+                You've been brewing with BeanBox for a while now, and we'd lo=
+ve to know how it's going. Your feedback directly shapes which roasters we pa=
+rtner with, how we grind, and what ends up in your next box.
+              </p>
+              <p style=3D"margin:0; font-size:16px; line-height:25px; color:#=
+5a4a40;">
+                It takes about <strong style=3D"color:#3b2418;">2 minutes</st=
+rong>. Promise.
+              </p>
+            </td>
+          </tr>
+
+          <!-- Rating block -->
+          <tr>
+            <td class=3D"px" style=3D"padding:28px 48px 8px 48px;">
+              <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" c=
+ellspacing=3D"0" border=3D"0" style=3D"background-color:#faf5ef; border:1px s=
+olid #ecdfd1; border-radius:10px;">
+                <tr>
+                  <td align=3D"center" style=3D"padding:28px 20px 6px 20px; f=
+ont-family:Helvetica, Arial, sans-serif;">
+                    <p style=3D"margin:0 0 4px 0; font-size:13px; letter-spac=
+ing:1.5px; text-transform:uppercase; color:#8b4a2b; font-weight:bold;">Quick =
+question</p>
+                    <p style=3D"margin:0; font-family:Georgia, 'Times New Rom=
+an', serif; font-size:20px; line-height:28px; color:#3b2418;">
+                      Overall, how would you rate your BeanBox subscription?
+                    </p>
+                  </td>
+                </tr>
+                <tr>
+                  <td align=3D"center" style=3D"padding:14px 20px 0 20px;">
+                    <table role=3D"presentation" cellpadding=3D"0" cellspacin=
+g=3D"0" border=3D"0">
+                      <tr>
+                        <td class=3D"star-cell" align=3D"center" style=3D"pad=
+ding:0 6px;">
+                          <a class=3D"star-link" href=3D"https://click.mailer=
+lite.com/link/c/fDmb99gzlJOmpJruteR_u3U2C_BPF3VWUQ69f5eLtK7rMgbXB-iD_b5evOMfs=
+qZMKfwiK5DZJ9daSIc8lErBtWZ0HD8IqwiLlNIFV4-KhH6pqX" style=3D"font-size:40px; l=
+ine-height:44px; color:#d8c3a5; text-decoration:none;" title=3D"1 star - Not =
+great">&#9733;</a>
+                        </td>
+                        <td class=3D"star-cell" align=3D"center" style=3D"pad=
+ding:0 6px;">
+                          <a class=3D"star-link" href=3D"https://click.mailer=
+lite.com/link/c/xdVoQGodlpih-PrUBNd31GYAGJxgt7OJqnoRMEm1_AbsHEJMw6CQb3at5IoT0=
+Pgg9KwRZ-zzqyUQt3kXxUQkMNb2bBsjSHm9ESxbggQ8QQQN8m" style=3D"font-size:40px; l=
+ine-height:44px; color:#d8c3a5; text-decoration:none;" title=3D"2 stars">&#97=
+33;</a>
+                        </td>
+                        <td class=3D"star-cell" align=3D"center" style=3D"pad=
+ding:0 6px;">
+                          <a class=3D"star-link" href=3D"https://click.mailer=
+lite.com/link/c/9exhBp9NsdsTG5Ty1-gmgOrAcFfniNJD2bPQ1px8jN9tWOOs1iWX7fp2WNDaE=
+zeXm6U00tdDmREj4aQ9tSid03yKhR_opvsPRNkA_DgZD5HzpR" style=3D"font-size:40px; l=
+ine-height:44px; color:#d8c3a5; text-decoration:none;" title=3D"3 stars">&#97=
+33;</a>
+                        </td>
+                        <td class=3D"star-cell" align=3D"center" style=3D"pad=
+ding:0 6px;">
+                          <a class=3D"star-link" href=3D"https://click.mailer=
+lite.com/link/c/29XhpfFJS0vNySOllkCrpYnpYbnSmnSqhwwJXm19bPwxug5ysKoW_eft9_RTp=
+tiZp91cfLlBovVNRwoC6qsZbF_qDjZLmR3WmO1v3G58SGwfFV" style=3D"font-size:40px; l=
+ine-height:44px; color:#d8c3a5; text-decoration:none;" title=3D"4 stars">&#97=
+33;</a>
+                        </td>
+                        <td class=3D"star-cell" align=3D"center" style=3D"pad=
+ding:0 6px;">
+                          <a class=3D"star-link" href=3D"https://click.mailer=
+lite.com/link/c/c8Cjwde7yYSMPbYR0ynhwF0Em4k5_mTyyv3eN81CPheIL2vuishCvNVpY8D0A=
+DpFDU89L2_wHe1bq3WzmHfwk1bANbBLXw9Y3I_6doE0WuMs9D" style=3D"font-size:40px; l=
+ine-height:44px; color:#d8c3a5; text-decoration:none;" title=3D"5 stars - Lov=
+e it">&#9733;</a>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td align=3D"center" style=3D"font-family:Helvetica, =
+Arial, sans-serif; font-size:12px; color:#9a8676; padding-top:2px;">1</td>
+                        <td align=3D"center" style=3D"font-family:Helvetica, =
+Arial, sans-serif; font-size:12px; color:#9a8676; padding-top:2px;">2</td>
+                        <td align=3D"center" style=3D"font-family:Helvetica, =
+Arial, sans-serif; font-size:12px; color:#9a8676; padding-top:2px;">3</td>
+                        <td align=3D"center" style=3D"font-family:Helvetica, =
+Arial, sans-serif; font-size:12px; color:#9a8676; padding-top:2px;">4</td>
+                        <td align=3D"center" style=3D"font-family:Helvetica, =
+Arial, sans-serif; font-size:12px; color:#9a8676; padding-top:2px;">5</td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+                <tr>
+                  <td style=3D"padding:6px 36px 0 36px;">
+                    <table role=3D"presentation" width=3D"100%" cellpadding=
+=3D"0" cellspacing=3D"0" border=3D"0">
+                      <tr>
+                        <td align=3D"left" style=3D"font-family:Helvetica, Ar=
+ial, sans-serif; font-size:12px; color:#9a8676;">Not great</td>
+                        <td align=3D"right" style=3D"font-family:Helvetica, A=
+rial, sans-serif; font-size:12px; color:#9a8676;">Love it</td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+                <tr>
+                  <td align=3D"center" style=3D"padding:14px 20px 26px 20px; =
+font-family:Helvetica, Arial, sans-serif; font-size:13px; line-height:20px; c=
+olor:#7a685b;">
+                    Tap a star &mdash; the survey opens with your rating alre=
+ady filled in.
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- CTA -->
+          <tr>
+            <td align=3D"center" class=3D"px" style=3D"padding:28px 48px 8px =
+48px;">
+              <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0=
+" border=3D"0">
+                <tr>
+                  <td align=3D"center" bgcolor=3D"#8b4a2b" style=3D"border-ra=
+dius:999px;">
+                    <a href=3D"https://click.mailerlite.com/link/c/EYxGbxm2T6=
+-6NFPL1XTaYcGNCIFCKymbKVejw7WmcKt2oE0zLqOK4Z7iUXaxJNyXf1iaoDXcfFLmeSy1MGycCcq=
+7moaC3LgSFUPxJOlBTztGsz" style=3D"display:inline-block; padding:15px 36px; fo=
+nt-family:Helvetica, Arial, sans-serif; font-size:16px; font-weight:bold; col=
+or:#ffffff; text-decoration:none; border-radius:999px;">
+                      Take the 2-minute survey &rarr;
+                    </a>
+                  </td>
+                </tr>
+              </table>
+              <p style=3D"margin:14px 0 0 0; font-family:Helvetica, Arial, sa=
+ns-serif; font-size:13px; color:#9a8676;">
+                8 short questions &middot; about 2 minutes &middot; no login =
+needed
+              </p>
+            </td>
+          </tr>
+
+          <!-- What we'll ask -->
+          <tr>
+            <td class=3D"px" style=3D"padding:28px 48px 8px 48px; font-family=
+:Helvetica, Arial, sans-serif;">
+              <p style=3D"margin:0 0 12px 0; font-size:15px; font-weight:bold=
+; color:#3b2418;">What we'll ask about:</p>
+              <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" c=
+ellspacing=3D"0" border=3D"0">
+                <tr>
+                  <td width=3D"24" valign=3D"top" style=3D"font-size:15px; li=
+ne-height:24px; color:#e0a43a;">&#9679;</td>
+                  <td style=3D"font-size:15px; line-height:24px; color:#5a4a4=
+0; padding-bottom:6px;">The beans &mdash; flavor, freshness and roast levels<=
+/td>
+                </tr>
+                <tr>
+                  <td width=3D"24" valign=3D"top" style=3D"font-size:15px; li=
+ne-height:24px; color:#e0a43a;">&#9679;</td>
+                  <td style=3D"font-size:15px; line-height:24px; color:#5a4a4=
+0; padding-bottom:6px;">Delivery timing and how often your box arrives</td>
+                </tr>
+                <tr>
+                  <td width=3D"24" valign=3D"top" style=3D"font-size:15px; li=
+ne-height:24px; color:#e0a43a;">&#9679;</td>
+                  <td style=3D"font-size:15px; line-height:24px; color:#5a4a4=
+0; padding-bottom:6px;">Which origins and roasters you'd like to see next</td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Thank you perk -->
+          <tr>
+            <td class=3D"px" style=3D"padding:20px 48px 8px 48px;">
+              <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" c=
+ellspacing=3D"0" border=3D"0" style=3D"border-top:1px dashed #e2d3c2; border-=
+bottom:1px dashed #e2d3c2;">
+                <tr>
+                  <td style=3D"padding:18px 0; font-family:Helvetica, Arial, =
+sans-serif; font-size:15px; line-height:23px; color:#5a4a40;">
+                    <strong style=3D"color:#8b4a2b;">A small thank-you:</stro=
+ng> finish the survey and we'll add a free sample pack of our Single-Origin o=
+f the Month to your next box.
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Sign-off -->
+          <tr>
+            <td class=3D"px" style=3D"padding:24px 48px 40px 48px; font-famil=
+y:Helvetica, Arial, sans-serif; font-size:16px; line-height:25px; color:#5a4a=
+40;">
+              Thanks for brewing with us,<br>
+              <span style=3D"font-family:Georgia, 'Times New Roman', serif; f=
+ont-size:18px; color:#3b2418;">Maya &amp; the BeanBox team</span>
+            </td>
+          </tr>
+
+          <!-- Footer -->
+          <tr>
+            <td align=3D"center" class=3D"px" style=3D"background-color:#f8f2=
+eb; padding:24px 40px; font-family:Helvetica, Arial, sans-serif; font-size:12=
+px; line-height:19px; color:#9a8676;">
+              <p style=3D"margin:0 0 8px 0;">
+                <a href=3D"https://click.mailerlite.com/link/c/bhau5cYgLnVf6b=
+eKaGA3CnVGKGd9wDUkDqQZud82c-NlqpqDGkACxDvL8Vt8TDmFJ3W6HAZ7c5EI-9_wY3cQSYBEuDY=
+IfGlJJbLH3HILsCF1Cx" style=3D"color:#8b4a2b; text-decoration:underline;">My a=
+ccount</a> &nbsp;&middot;&nbsp;
+                <a href=3D"https://click.mailerlite.com/link/c/HHmbhJtNALfBuB=
+n2RgVYB1cbwcu79o_GclG1Vp-qVZ9bDa02I86__JvUPk1ddbXF4Tck5EUcrsZ4Wm2bp2JPFJCLgBC=
+WK5I_UPwgWwjYB_-KyO" style=3D"color:#8b4a2b; text-decoration:underline;">Help=
+ center</a> &nbsp;&middot;&nbsp;
+                <a href=3D"https://click.mailerlite.com/link/c/kkTVTqFN0n8WJu=
+EEuBbED3R9WNTTnOSI7aCYuH9xBYpt5C6kB0H5RIrLLGEjXOgSj8D0EwyXwT4c6Pa_Bb5doyg8YHT=
+iOj9K2QToCPq2VvI9JR" style=3D"color:#8b4a2b; text-decoration:underline;">Emai=
+l preferences</a>
+              </p>
+              <p style=3D"margin:0 0 8px 0;">
+                You're receiving this email because you have an active BeanBo=
+x subscription.<br>
+                Don't want survey emails? <a href=3D"https://click.mailerlite=
+.com/link/c/aH1i3LOM2q7Mhn_7thlMR3jHcX4BqR-J2TkXSSwKttPcuOxmxb_gwPaIfCtIxrvVX=
+__seovhP9QI2Ab2rK1FRc2t8AwBhXjfI8HFTFANeRF3hB" style=3D"color:#8b4a2b; text-d=
+ecoration:underline;">Unsubscribe</a>.
+              </p>
+              <p style=3D"margin:0;">BeanBox Coffee Co. &middot; 214 Roaster =
+Lane &middot; Portland, OR 97209</p>
+            </td>
+          </tr>
+
+        </table>
+
+      </td>
+    </tr>
+  </table>
+<img src=3D"https://click.mailerlite.com/link/o/iV-4Ukn_eLmleRhfp9TIZUYqvDIgA=
+-p2wLil3Z3uF5N07iYCmnDcEhFw4nRj62HCnzQIjgg8_wCqWm8a38P3UKlBIqxE_xln9WbxvXwrp_=
+Jtku" width=3D"1" height=3D"1" border=3D"0" alt=3D"" style=3D"height:1px !imp=
+ortant;width:1px !important;border-width:0 !important;margin:0 !important;pad=
+ding:0 !important"></body>
+</html>

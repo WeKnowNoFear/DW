@@ -1,0 +1,362 @@
+From: =?unknown-8bit?b?0JLQtdGC0LrQsA==?= CRM <noreply@vetka-crm.ru>
+To: customer@example.com
+Subject: =?unknown-8bit?b?0J/RgNC+0LHQvdGL0Lkg0L/QtdGA0LjQvtC0INC30LDQutCw?=
+ =?unknown-8bit?b?0L3Rh9C40LLQsNC10YLRgdGPINC30LDQstGC0YDQsA==?=
+Date: Sat, 10 Oct 2026 10:02:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"ru" xmlns=3D"http://www.w3.org/1999/xhtml" style=3D"color-schem=
+e: light dark; supported-color-schemes: light dark;">
+  <head>
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D=
+1.0" />
+    <meta name=3D"x-apple-disable-message-reformatting" />
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8" =
+/>
+    <meta name=3D"color-scheme" content=3D"light dark" />
+    <meta name=3D"supported-color-schemes" content=3D"light dark" />
+    <title>=D0=9F=D1=80=D0=BE=D0=B1=D0=BD=D1=8B=D0=B9 =D0=BF=D0=B5=D1=80=D0=
+=B8=D0=BE=D0=B4 =D0=B7=D0=B0=D0=BA=D0=B0=D0=BD=D1=87=D0=B8=D0=B2=D0=B0=D0=B5=
+=D1=82=D1=81=D1=8F =D0=B7=D0=B0=D0=B2=D1=82=D1=80=D0=B0</title>
+    <style type=3D"text/css" rel=3D"stylesheet" media=3D"all">
+    /* Base ------------------------------ */
+    body {
+      width: 100% !important;
+      height: 100%;
+      margin: 0;
+      -webkit-text-size-adjust: none;
+    }
+    a {
+      color: #3869D4;
+    }
+    a img {
+      border: none;
+    }
+    td {
+      word-break: break-word;
+    }
+    .preheader {
+      display: none !important;
+      visibility: hidden;
+      mso-hide: all;
+      font-size: 1px;
+      line-height: 1px;
+      max-height: 0;
+      max-width: 0;
+      opacity: 0;
+      overflow: hidden;
+    }
+    /* Type ------------------------------ */
+    body,
+    td,
+    th {
+      font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+    }
+    h1 {
+      margin-top: 0;
+      color: #333333;
+      font-size: 22px;
+      font-weight: bold;
+      text-align: left;
+    }
+    td,
+    th {
+      font-size: 16px;
+    }
+    p,
+    ul,
+    ol,
+    blockquote {
+      margin: .4em 0 1.1875em;
+      font-size: 16px;
+      line-height: 1.625;
+    }
+    /* Buttons ------------------------------ */
+    .button {
+      background-color: #3869D4;
+      border-top: 10px solid #3869D4;
+      border-right: 18px solid #3869D4;
+      border-bottom: 10px solid #3869D4;
+      border-left: 18px solid #3869D4;
+      display: inline-block;
+      color: #FFF;
+      text-decoration: none;
+      border-radius: 3px;
+      box-shadow: 0 2px 3px rgba(0, 0, 0, 0.16);
+      -webkit-text-size-adjust: none;
+      box-sizing: border-box;
+    }
+    @media only screen and (max-width: 500px) {
+      .button {
+        width: 100% !important;
+        text-align: center !important;
+      }
+    }
+    /* Attribute list ------------------------------ */
+    .attributes {
+      margin: 0 0 21px;
+    }
+    .attributes_content {
+      background-color: #F4F4F7;
+      padding: 16px;
+    }
+    /* Body ------------------------------ */
+    body {
+      background-color: #F2F4F6;
+      color: #51545E;
+    }
+    p {
+      color: #51545E;
+    }
+    .email-wrapper {
+      width: 100%;
+      margin: 0;
+      padding: 0;
+      background-color: #F2F4F6;
+    }
+    .email-content {
+      width: 100%;
+      margin: 0;
+      padding: 0;
+    }
+    .email-masthead {
+      padding: 25px 0;
+      text-align: center;
+    }
+    .email-masthead_name {
+      font-size: 16px;
+      font-weight: bold;
+      color: #A8AAAF;
+      text-decoration: none;
+      text-shadow: 0 1px 0 white;
+    }
+    .email-body_inner {
+      width: 570px;
+      margin: 0 auto;
+      padding: 0;
+      background-color: #FFFFFF;
+    }
+    .email-footer {
+      width: 570px;
+      margin: 0 auto;
+      padding: 0;
+      text-align: center;
+    }
+    .email-footer p {
+      color: #A8AAAF;
+    }
+    .body-action {
+      width: 100%;
+      margin: 30px auto;
+      padding: 0;
+      text-align: center;
+    }
+    .content-cell {
+      padding: 45px;
+    }
+    @media only screen and (max-width: 600px) {
+      .email-body_inner,
+      .email-footer {
+        width: 100% !important;
+      }
+    }
+    @media (prefers-color-scheme: dark) {
+      body,
+      .email-body,
+      .email-body_inner,
+      .email-content,
+      .email-wrapper,
+      .email-masthead,
+      .email-footer {
+        background-color: #333333 !important;
+        color: #FFF !important;
+      }
+      p,
+      ul,
+      ol,
+      blockquote,
+      h1,
+      h2,
+      h3,
+      span {
+        color: #FFF !important;
+      }
+      .attributes_content {
+        background-color: #222 !important;
+      }
+    }
+    </style>
+  </head>
+  <body style=3D"width: 100% !important; height: 100%; -webkit-text-size-adju=
+st: none; font-family: 'Segoe UI', Helvetica, Arial, sans-serif; background-c=
+olor: #F2F4F6; color: #51545E; margin: 0;" bgcolor=3D"#F2F4F6">
+    <span class=3D"preheader" style=3D"display: none !important; visibility: =
+hidden; mso-hide: all; font-size: 1px; line-height: 1px; max-height: 0; max-w=
+idth: 0; opacity: 0; overflow: hidden;">=D0=A7=D0=B5=D1=80=D0=B5=D0=B7 =D1=81=
+=D1=83=D1=82=D0=BA=D0=B8 =D0=BF=D1=80=D0=BE=D0=B1=D0=BD=D1=8B=D0=B9 =D0=BF=D0=
+=B5=D1=80=D0=B8=D0=BE=D0=B4 =D0=92=D0=B5=D1=82=D0=BA=D0=B0 CRM =D0=B7=D0=B0=
+=D0=BA=D0=BE=D0=BD=D1=87=D0=B8=D1=82=D1=81=D1=8F. =D0=92=D1=8B=D0=B1=D0=B5=D1=
+=80=D0=B8=D1=82=D0=B5 =D1=82=D0=B0=D1=80=D0=B8=D1=84, =D1=87=D1=82=D0=BE=D0=
+=B1=D1=8B =D1=81=D0=BE=D1=85=D1=80=D0=B0=D0=BD=D0=B8=D1=82=D1=8C =D0=B4=D0=B0=
+=D0=BD=D0=BD=D1=8B=D0=B5.</span>
+    <table class=3D"email-wrapper" width=3D"100%" cellpadding=3D"0" cellspaci=
+ng=3D"0" role=3D"presentation" style=3D"width: 100%; background-color: #F2F4F=
+6; margin: 0; padding: 0;" bgcolor=3D"#F2F4F6">
+      <tr>
+        <td align=3D"center" style=3D"word-break: break-word; font-family: 'S=
+egoe UI', Helvetica, Arial, sans-serif; font-size: 16px;">
+          <table class=3D"email-content" width=3D"100%" cellpadding=3D"0" cel=
+lspacing=3D"0" role=3D"presentation" style=3D"width: 100%; margin: 0; padding=
+: 0;">
+            <tr>
+              <td class=3D"email-masthead" style=3D"word-break: break-word; f=
+ont-family: 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 16px; text-a=
+lign: center; padding: 25px 0;" align=3D"center">
+                <a href=3D"https://vetkacrm.us8.list-manage.com/track/click?u=
+=3D78c2ce06f59ad3968ce16a14a&amp;id=3D73f5579c1f&amp;e=3D35a59049d1" class=3D=
+"email-masthead_name" style=3D"color: #A8AAAF; font-size: 16px; font-weight: =
+bold; text-decoration: none; text-shadow: 0 1px 0 white;">=D0=92=D0=B5=D1=82=
+=D0=BA=D0=B0 CRM</a>
+              </td>
+            </tr>
+            <tr>
+              <td class=3D"email-body" width=3D"570" cellpadding=3D"0" cellsp=
+acing=3D"0" style=3D"word-break: break-word; font-family: 'Segoe UI', Helveti=
+ca, Arial, sans-serif; font-size: 16px; width: 100%; margin: 0; padding: 0;">
+                <table class=3D"email-body_inner" align=3D"center" width=3D"5=
+70" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"width:=
+ 570px; background-color: #FFFFFF; margin: 0 auto; padding: 0;" bgcolor=3D"#F=
+FFFFF">
+                  <tr>
+                    <td class=3D"content-cell" style=3D"word-break: break-wor=
+d; font-family: 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 16px; pa=
+dding: 45px;">
+                      <h1 style=3D"margin-top: 0; color: #333333; font-size: =
+22px; font-weight: bold; text-align: left;" align=3D"left">=D0=9F=D1=80=D0=BE=
+=D0=B1=D0=BD=D1=8B=D0=B9 =D0=BF=D0=B5=D1=80=D0=B8=D0=BE=D0=B4 =D0=B7=D0=B0=D0=
+=BA=D0=B0=D0=BD=D1=87=D0=B8=D0=B2=D0=B0=D0=B5=D1=82=D1=81=D1=8F =D0=B7=D0=B0=
+=D0=B2=D1=82=D1=80=D0=B0</h1>
+                      <p style=3D"font-size: 16px; line-height: 1.625; color:=
+ #51545E; margin: .4em 0 1.1875em;">=D0=97=D0=B4=D1=80=D0=B0=D0=B2=D1=81=D1=
+=82=D0=B2=D1=83=D0=B9=D1=82=D0=B5, =D0=90=D0=BD=D0=BD=D0=B0! =D0=92=D0=B0=D1=
+=88 =D0=BF=D1=80=D0=BE=D0=B1=D0=BD=D1=8B=D0=B9 =D0=BF=D0=B5=D1=80=D0=B8=D0=BE=
+=D0=B4 =D0=B2 =D0=92=D0=B5=D1=82=D0=BA=D0=B5 CRM =D0=B7=D0=B0=D0=B2=D0=B5=D1=
+=80=D1=88=D0=B8=D1=82=D1=81=D1=8F =D0=B7=D0=B0=D0=B2=D1=82=D1=80=D0=B0, 11 =
+=D0=BE=D0=BA=D1=82=D1=8F=D0=B1=D1=80=D1=8F. =D0=92 =D0=B0=D0=BA=D0=BA=D0=B0=
+=D1=83=D0=BD=D1=82=D0=B5 =D1=83=D0=B6=D0=B5 84 =D0=BA=D0=BE=D0=BD=D1=82=D0=B0=
+=D0=BA=D1=82=D0=B0 =D0=B8 12 =D0=BE=D1=82=D0=BA=D1=80=D1=8B=D1=82=D1=8B=D1=85=
+ =D1=81=D0=B4=D0=B5=D0=BB=D0=BE=D0=BA, =D0=BF=D0=BE=D1=8D=D1=82=D0=BE=D0=BC=
+=D1=83 =D0=BD=D0=B5 =D1=85=D0=BE=D1=82=D0=B8=D0=BC, =D1=87=D1=82=D0=BE=D0=B1=
+=D1=8B =D0=B2=D1=8B =D0=BF=D0=BE=D1=82=D0=B5=D1=80=D1=8F=D0=BB=D0=B8 =D1=80=
+=D0=B0=D0=B1=D0=BE=D1=82=D1=83.</p>
+                      <table class=3D"body-action" align=3D"center" width=3D"=
+100%" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"widt=
+h: 100%; text-align: center; margin: 30px auto; padding: 0;">
+                        <tr>
+                          <td align=3D"center" style=3D"word-break: break-wor=
+d; font-family: 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 16px;">
+                            <a href=3D"https://vetkacrm.us8.list-manage.com/t=
+rack/click?u=3D78c2ce06f59ad3968ce16a14a&amp;id=3Dd05f695d0d&amp;e=3D35a59049=
+d1" class=3D"button" target=3D"_blank" style=3D"color: #FFF; background-color=
+: #3869D4; display: inline-block; text-decoration: none; border-radius: 3px; =
+box-shadow: 0 2px 3px rgba(0, 0, 0, 0.16); box-sizing: border-box; border-col=
+or: #3869D4; border-style: solid; border-width: 10px 18px;">=D0=92=D1=8B=D0=
+=B1=D1=80=D0=B0=D1=82=D1=8C =D1=82=D0=B0=D1=80=D0=B8=D1=84</a>
+                          </td>
+                        </tr>
+                      </table>
+                      <p style=3D"font-size: 16px; line-height: 1.625; color:=
+ #51545E; margin: .4em 0 1.1875em;">=D0=95=D1=81=D0=BB=D0=B8 =D0=BF=D0=BE=D0=
+=BA=D0=B0 =D0=BD=D0=B5 =D0=B3=D0=BE=D1=82=D0=BE=D0=B2=D1=8B =D0=BF=D0=BB=D0=
+=B0=D1=82=D0=B8=D1=82=D1=8C, =D0=BC=D0=BE=D0=B6=D0=BD=D0=BE =D0=BF=D1=80=D0=
+=BE=D0=B4=D0=BB=D0=B8=D1=82=D1=8C =D0=BF=D1=80=D0=BE=D0=B1=D0=BD=D1=8B=D0=B9 =
+=D0=BF=D0=B5=D1=80=D0=B8=D0=BE=D0=B4 =D0=B5=D1=89=D1=91 =D0=BD=D0=B0 7 =D0=B4=
+=D0=BD=D0=B5=D0=B9. =D0=94=D0=BB=D1=8F =D1=8D=D1=82=D0=BE=D0=B3=D0=BE =D0=BF=
+=D1=80=D0=BE=D1=81=D1=82=D0=BE =D0=BE=D1=82=D0=B2=D0=B5=D1=82=D1=8C=D1=82=D0=
+=B5 =D0=BD=D0=B0 =D1=8D=D1=82=D0=BE =D0=BF=D0=B8=D1=81=D1=8C=D0=BC=D0=BE.</p>
+                      <table class=3D"attributes" width=3D"100%" cellpadding=
+=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"margin: 0 0 21px;">
+                        <tr>
+                          <td class=3D"attributes_content" style=3D"word-brea=
+k: break-word; font-family: 'Segoe UI', Helvetica, Arial, sans-serif; font-si=
+ze: 16px; background-color: #F4F4F7; padding: 16px;" bgcolor=3D"#F4F4F7">
+                            <p style=3D"margin: 0 0 8px 0;"><strong>=D0=A7=D1=
+=82=D0=BE =D0=B1=D1=83=D0=B4=D0=B5=D1=82 =D0=BF=D0=BE=D1=81=D0=BB=D0=B5 =D0=
+=BE=D0=BA=D0=BE=D0=BD=D1=87=D0=B0=D0=BD=D0=B8=D1=8F =D0=BF=D1=80=D0=BE=D0=B1=
+=D0=BD=D0=BE=D0=B3=D0=BE =D0=BF=D0=B5=D1=80=D0=B8=D0=BE=D0=B4=D0=B0:</strong>=
+</p>
+                            <p style=3D"margin: 0 0 8px 0;">=D0=94=D0=BE=D1=
+=81=D1=82=D1=83=D0=BF =D0=BF=D0=B5=D1=80=D0=B5=D1=85=D0=BE=D0=B4=D0=B8=D1=82 =
+=D0=B2 =D1=80=D0=B5=D0=B6=D0=B8=D0=BC =D1=82=D0=BE=D0=BB=D1=8C=D0=BA=D0=BE =
+=D0=B4=D0=BB=D1=8F =D1=87=D1=82=D0=B5=D0=BD=D0=B8=D1=8F. =D0=94=D0=B0=D0=BD=
+=D0=BD=D1=8B=D0=B5 =D1=81=D0=BE=D1=85=D1=80=D0=B0=D0=BD=D1=8F=D1=8E=D1=82=D1=
+=81=D1=8F 30 =D0=B4=D0=BD=D0=B5=D0=B9.</p>
+                            <p style=3D"margin: 0;">=D0=90=D0=B2=D1=82=D0=BE=
+=D0=BC=D0=B0=D1=82=D0=B8=D1=87=D0=B5=D1=81=D0=BA=D0=B8=D0=B5 =D1=80=D0=B0=D1=
+=81=D1=81=D1=8B=D0=BB=D0=BA=D0=B8 =D0=B8 =D0=B8=D0=BD=D1=82=D0=B5=D0=B3=D1=80=
+=D0=B0=D1=86=D0=B8=D0=B8 =D1=81 =D1=82=D0=B5=D0=BB=D0=B5=D1=84=D0=BE=D0=BD=D0=
+=B8=D0=B5=D0=B9 =D0=B1=D1=83=D0=B4=D1=83=D1=82 =D0=BF=D1=80=D0=B8=D0=BE=D1=81=
+=D1=82=D0=B0=D0=BD=D0=BE=D0=B2=D0=BB=D0=B5=D0=BD=D1=8B.</p>
+                          </td>
+                        </tr>
+                      </table>
+                      <p style=3D"font-size: 16px; line-height: 1.625; color:=
+ #51545E; margin: .4em 0 1.1875em;">=D0=A1=D0=BF=D0=B0=D1=81=D0=B8=D0=B1=D0=
+=BE, =D1=87=D1=82=D0=BE =D0=B2=D1=8B=D0=B1=D1=80=D0=B0=D0=BB=D0=B8 =D0=92=D0=
+=B5=D1=82=D0=BA=D1=83 CRM.<br />=D0=9A=D0=BE=D0=BC=D0=B0=D0=BD=D0=B4=D0=B0 =
+=D0=92=D0=B5=D1=82=D0=BA=D0=B8</p>
+                      <p style=3D"font-size: 16px; line-height: 1.625; color:=
+ #51545E; margin: .4em 0 1.1875em;"><strong>P.S.</strong> =D0=92=D0=BE=D0=BF=
+=D1=80=D0=BE=D1=81=D1=8B =D0=BF=D0=BE =D1=82=D0=B0=D1=80=D0=B8=D1=84=D0=B0=D0=
+=BC? =D0=9E=D1=82=D0=B2=D0=B5=D1=82=D1=8C=D1=82=D0=B5 =D0=BD=D0=B0 =D0=BF=D0=
+=B8=D1=81=D1=8C=D0=BC=D0=BE =D0=B8=D0=BB=D0=B8 =D0=BD=D0=B0=D0=BF=D0=B8=D1=88=
+=D0=B8=D1=82=D0=B5 =D0=B2 =D1=87=D0=B0=D1=82 =D0=BF=D0=BE=D0=B4=D0=B4=D0=B5=
+=D1=80=D0=B6=D0=BA=D0=B8 =D0=B2 =D1=80=D0=B0=D0=B1=D0=BE=D1=87=D0=B8=D0=B5 =
+=D1=87=D0=B0=D1=81=D1=8B (=D0=BF=D0=BD-=D0=BF=D1=82, 9:00-18:00 =D0=9C=D0=A1=
+=D0=9A).</p>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+            <tr>
+              <td style=3D"word-break: break-word; font-family: 'Segoe UI', H=
+elvetica, Arial, sans-serif; font-size: 16px;">
+                <table class=3D"email-footer" align=3D"center" width=3D"570" =
+cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"width: 570=
+px; text-align: center; margin: 0 auto; padding: 0;">
+                  <tr>
+                    <td class=3D"content-cell" align=3D"center" style=3D"word=
+-break: break-word; font-family: 'Segoe UI', Helvetica, Arial, sans-serif; fo=
+nt-size: 16px; padding: 45px;">
+                      <p align=3D"center" style=3D"font-size: 13px; line-heig=
+ht: 1.625; text-align: center; color: #A8AAAF; margin: .4em 0 1.1875em;">
+                        =D0=9E=D0=9E=D0=9E =C2=AB=D0=92=D0=B5=D1=82=D0=BA=D0=
+=B0 =D0=A1=D0=BE=D1=84=D1=82=C2=BB
+                        <br />=D1=83=D0=BB. =D0=A1=D0=B0=D0=B4=D0=BE=D0=B2=D0=
+=B0=D1=8F, =D0=B4. 12, =D0=BE=D1=84. 4
+                        <br />=D0=9C=D0=BE=D1=81=D0=BA=D0=B2=D0=B0, 107045
+                        <br /><a href=3D"https://vetkacrm.us8.list-manage.com=
+/track/click?u=3D78c2ce06f59ad3968ce16a14a&amp;id=3Dd828ebb490&amp;e=3D35a590=
+49d1" style=3D"color: #A8AAAF;">=D0=9E=D1=82=D0=BF=D0=B8=D1=81=D0=B0=D1=82=D1=
+=8C=D1=81=D1=8F =D0=BE=D1=82 =D1=80=D0=B0=D1=81=D1=81=D1=8B=D0=BB=D0=BA=D0=B8=
+</a>
+                      </p>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  <img src=3D"https://vetkacrm.us8.list-manage.com/track/open.php?u=3D78c2ce0=
+6f59ad3968ce16a14a&amp;id=3D1bb4715cad&amp;e=3D35a59049d1" width=3D"1" height=
+=3D"1" border=3D"0" alt=3D"" style=3D"height:1px !important;width:1px !import=
+ant;border-width:0 !important;margin:0 !important;padding:0 !important"></bod=
+y>
+</html>

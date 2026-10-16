@@ -1,0 +1,74 @@
+From: Maria Lopez <maria.lopez@brightlane.com>
+To: team@brightlane.com
+Subject: Reminder: Office closed Monday + VPN maintenance Sunday night
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Office closed Monday</title>
+</head>
+<body style="margin:0;padding:0;background-color:#f3f5f8;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f3f5f8;">
+  <tr>
+    <td align="center" style="padding:32px 12px;">
+      <table role="presentation" width="560" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:560px;background-color:#ffffff;border-radius:10px;overflow:hidden;border:1px solid #e3e7ee;">
+        <tr>
+          <td style="height:6px;background-color:#2f6fed;line-height:6px;font-size:6px;">&nbsp;</td>
+        </tr>
+        <tr>
+          <td style="padding:32px 36px 8px 36px;">
+            <p style="margin:0 0 20px 0;font-size:16px;line-height:24px;color:#1f2733;">Hi team,</p>
+            <p style="margin:0 0 24px 0;font-size:16px;line-height:24px;color:#1f2733;">A quick reminder about two things coming up:</p>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding:0 36px;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f0f5ff;border-radius:8px;">
+              <tr>
+                <td width="44" valign="top" style="padding:18px 0 18px 18px;font-size:22px;line-height:24px;">&#128197;</td>
+                <td style="padding:18px 18px 18px 12px;">
+                  <p style="margin:0 0 4px 0;font-size:15px;font-weight:bold;color:#1f2733;">Office closed on Monday</p>
+                  <p style="margin:0;font-size:14px;line-height:21px;color:#4a5566;">The office will be closed for the holiday. Enjoy the long weekend!</p>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr><td style="height:12px;line-height:12px;font-size:12px;">&nbsp;</td></tr>
+        <tr>
+          <td style="padding:0 36px;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#fff6e8;border-radius:8px;">
+              <tr>
+                <td width="44" valign="top" style="padding:18px 0 18px 18px;font-size:22px;line-height:24px;">&#128295;</td>
+                <td style="padding:18px 18px 18px 12px;">
+                  <p style="margin:0 0 4px 0;font-size:15px;font-weight:bold;color:#1f2733;">VPN maintenance from 9:00 PM Sunday</p>
+                  <p style="margin:0;font-size:14px;line-height:21px;color:#4a5566;">The VPN will be unavailable during maintenance. Please plan any remote work accordingly.</p>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding:24px 36px 8px 36px;">
+            <p style="margin:0 0 24px 0;font-size:16px;line-height:24px;color:#1f2733;">Questions? Reach out to IT at <a href="mailto:it@brightlane.com" style="color:#2f6fed;text-decoration:none;font-weight:600;">it@brightlane.com</a>.</p>
+            <p style="margin:0 0 4px 0;font-size:16px;line-height:24px;color:#1f2733;">Thanks,</p>
+            <p style="margin:0 0 32px 0;font-size:16px;line-height:24px;color:#1f2733;font-weight:600;">Maria</p>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding:16px 36px;background-color:#fafbfc;border-top:1px solid #e3e7ee;">
+            <p style="margin:0;font-size:12px;line-height:18px;color:#8792a2;">Brightlane · Internal announcement</p>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+</body>
+</html>

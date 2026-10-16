@@ -1,0 +1,155 @@
+From: Читай-ка <news@chitayka.ru>
+To: customer@example.com
+Subject: Новинки октября и скидка 15% по промокоду ОСЕНЬ
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Читай-ка — новинки месяца</title>
+<style>
+  body { margin: 0; padding: 0; background: #f6efe6; }
+  a { text-decoration: none; }
+  img { border: 0; display: block; }
+  @media only screen and (max-width: 620px) {
+    .container { width: 100% !important; }
+    .px { padding-left: 20px !important; padding-right: 20px !important; }
+    .book { display: block !important; width: 100% !important; box-sizing: border-box; }
+    .nav a { display: inline-block; margin: 4px 6px !important; }
+  }
+</style>
+</head>
+<body style="margin:0;padding:0;background:#f6efe6;">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;mso-hide:all;">Свежие книги октября и −15% на весь каталог по промокоду ОСЕНЬ до 31 октября.</div>
+
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#f6efe6;">
+  <tr>
+    <td align="center" style="padding:24px 12px;">
+
+      <table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:600px;background:#ffffff;border-radius:12px;overflow:hidden;font-family:Georgia,'Times New Roman',serif;color:#2e2a26;">
+
+        <!-- Шапка -->
+        <tr>
+          <td align="center" style="padding:26px 30px 14px;">
+            <a href="https://chitayka.ru/?utm_source=email&amp;utm_campaign=oct2026" style="font-size:30px;font-weight:bold;color:#b5462b;letter-spacing:0.5px;">&#128214; Читай-ка</a>
+            <div style="font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#9a8f84;margin-top:4px;">книжный магазин для тех, кто любит читать</div>
+          </td>
+        </tr>
+        <tr>
+          <td class="nav" align="center" style="padding:0 30px 18px;border-bottom:1px solid #efe6db;font-family:Arial,Helvetica,sans-serif;font-size:14px;">
+            <a href="https://chitayka.ru/new" style="color:#2e2a26;margin:0 10px;">Новинки</a>
+            <a href="https://chitayka.ru/bestsellers" style="color:#2e2a26;margin:0 10px;">Бестселлеры</a>
+            <a href="https://chitayka.ru/kids" style="color:#2e2a26;margin:0 10px;">Детям</a>
+            <a href="https://chitayka.ru/sale" style="color:#b5462b;margin:0 10px;font-weight:bold;">Акции</a>
+          </td>
+        </tr>
+
+        <!-- Hero / промокод -->
+        <tr>
+          <td class="px" align="center" style="padding:36px 40px;background-color:#d9622b;background-image:linear-gradient(135deg,#c94f26 0%,#e8892f 100%);color:#ffffff;">
+            <div style="font-size:15px;font-family:Arial,Helvetica,sans-serif;letter-spacing:2px;text-transform:uppercase;color:#ffe3c7;">&#127810; Осень — время читать</div>
+            <h1 style="margin:12px 0 10px;font-size:34px;line-height:40px;font-weight:normal;color:#ffffff;">Скидка <strong>15%</strong> на&nbsp;все книги</h1>
+            <p style="margin:0 0 22px;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:22px;color:#fff3e6;">Укажите промокод при оформлении заказа на сайте или назовите его на кассе в магазине</p>
+            <table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center">
+              <tr>
+                <td style="border:2px dashed #ffffff;border-radius:8px;padding:12px 30px;font-family:'Courier New',Courier,monospace;font-size:28px;font-weight:bold;letter-spacing:4px;color:#ffffff;">ОСЕНЬ</td>
+              </tr>
+            </table>
+            <p style="margin:14px 0 0;font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#ffe3c7;">Действует до 31 октября 2026 года включительно</p>
+          </td>
+        </tr>
+
+        <!-- Новинки месяца -->
+        <tr>
+          <td class="px" style="padding:34px 40px 8px;">
+            <h2 style="margin:0 0 6px;font-size:26px;font-weight:normal;color:#2e2a26;">Новинки месяца</h2>
+            <p style="margin:0 0 20px;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:21px;color:#7a7067;">Мы прочитали, полюбили и отобрали для вас самые интересные книги октября.</p>
+
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td class="book" width="50%" valign="top" style="padding:0 10px 24px 0;">
+                  <a href="https://chitayka.ru/book/dom-u-severnogo-mayaka"><img src="https://chitayka.ru/img/covers/dom-u-severnogo-mayaka.jpg" width="250" alt="Дом у северного маяка" style="width:100%;max-width:250px;height:auto;border-radius:6px;background:#efe6db;"></a>
+                  <div style="font-family:Arial,Helvetica,sans-serif;font-size:11px;text-transform:uppercase;letter-spacing:1px;color:#b5462b;margin:12px 0 4px;">Роман</div>
+                  <div style="font-size:18px;line-height:23px;font-weight:bold;"><a href="https://chitayka.ru/book/dom-u-severnogo-mayaka" style="color:#2e2a26;">Дом у северного маяка</a></div>
+                  <div style="font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#7a7067;margin:3px 0 8px;">Анна Лебедева</div>
+                  <div style="font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:19px;color:#5a524b;margin-bottom:8px;">Тёплая семейная история о возвращении в родной посёлок на берегу Белого моря.</div>
+                  <div style="font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:#2e2a26;">690 ₽</div>
+                </td>
+                <td class="book" width="50%" valign="top" style="padding:0 0 24px 10px;">
+                  <a href="https://chitayka.ru/book/kod-tishiny"><img src="https://chitayka.ru/img/covers/kod-tishiny.jpg" width="250" alt="Код тишины" style="width:100%;max-width:250px;height:auto;border-radius:6px;background:#efe6db;"></a>
+                  <div style="font-family:Arial,Helvetica,sans-serif;font-size:11px;text-transform:uppercase;letter-spacing:1px;color:#b5462b;margin:12px 0 4px;">Детектив</div>
+                  <div style="font-size:18px;line-height:23px;font-weight:bold;"><a href="https://chitayka.ru/book/kod-tishiny" style="color:#2e2a26;">Код тишины</a></div>
+                  <div style="font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#7a7067;margin:3px 0 8px;">Илья Громов</div>
+                  <div style="font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:19px;color:#5a524b;margin-bottom:8px;">Программист-аналитик расследует исчезновение коллеги, оставившей зашифрованное письмо.</div>
+                  <div style="font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:#2e2a26;">590 ₽</div>
+                </td>
+              </tr>
+              <tr>
+                <td class="book" width="50%" valign="top" style="padding:0 10px 24px 0;">
+                  <a href="https://chitayka.ru/book/mozg-kotoryi-uchitsya"><img src="https://chitayka.ru/img/covers/mozg-kotoryi-uchitsya.jpg" width="250" alt="Как устроен мозг, который учится" style="width:100%;max-width:250px;height:auto;border-radius:6px;background:#efe6db;"></a>
+                  <div style="font-family:Arial,Helvetica,sans-serif;font-size:11px;text-transform:uppercase;letter-spacing:1px;color:#b5462b;margin:12px 0 4px;">Научпоп</div>
+                  <div style="font-size:18px;line-height:23px;font-weight:bold;"><a href="https://chitayka.ru/book/mozg-kotoryi-uchitsya" style="color:#2e2a26;">Как устроен мозг, который учится</a></div>
+                  <div style="font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#7a7067;margin:3px 0 8px;">Марина Соколова</div>
+                  <div style="font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:19px;color:#5a524b;margin-bottom:8px;">Нейробиолог простым языком объясняет, как запоминать больше и уставать меньше.</div>
+                  <div style="font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:#2e2a26;">890 ₽</div>
+                </td>
+                <td class="book" width="50%" valign="top" style="padding:0 0 24px 10px;">
+                  <a href="https://chitayka.ru/book/lisyonok-i-osenniy-veter"><img src="https://chitayka.ru/img/covers/lisyonok-i-osenniy-veter.jpg" width="250" alt="Лисёнок и осенний ветер" style="width:100%;max-width:250px;height:auto;border-radius:6px;background:#efe6db;"></a>
+                  <div style="font-family:Arial,Helvetica,sans-serif;font-size:11px;text-transform:uppercase;letter-spacing:1px;color:#b5462b;margin:12px 0 4px;">Детям 4+</div>
+                  <div style="font-size:18px;line-height:23px;font-weight:bold;"><a href="https://chitayka.ru/book/lisyonok-i-osenniy-veter" style="color:#2e2a26;">Лисёнок и осенний ветер</a></div>
+                  <div style="font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#7a7067;margin:3px 0 8px;">Ольга Ветрова</div>
+                  <div style="font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:19px;color:#5a524b;margin-bottom:8px;">Добрая сказка с акварельными иллюстрациями — идеальна для чтения перед сном.</div>
+                  <div style="font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:#2e2a26;">450 ₽</div>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <!-- Кнопка -->
+        <tr>
+          <td align="center" style="padding:6px 40px 36px;">
+            <a href="https://chitayka.ru/catalog?utm_source=email&amp;utm_medium=newsletter&amp;utm_campaign=oct2026" style="display:inline-block;background:#b5462b;color:#ffffff;font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;padding:15px 40px;border-radius:30px;">Перейти в каталог</a>
+          </td>
+        </tr>
+
+        <!-- Цитата -->
+        <tr>
+          <td class="px" align="center" style="padding:28px 50px;background:#fbf6f0;border-top:1px solid #efe6db;border-bottom:1px solid #efe6db;">
+            <p style="margin:0;font-size:17px;line-height:26px;font-style:italic;color:#5a524b;">«Осенью книги читаются особенно уютно — с пледом, чаем и шумом дождя за окном».</p>
+            <p style="margin:8px 0 0;font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#9a8f84;">— команда «Читай-ки»</p>
+          </td>
+        </tr>
+
+        <!-- Условия -->
+        <tr>
+          <td class="px" style="padding:22px 40px;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:18px;color:#9a8f84;">
+            Условия акции: скидка 15% по промокоду ОСЕНЬ действует с 1 по 31 октября 2026 года на сайте chitayka.ru и во всех магазинах сети. Не распространяется на подарочные сертификаты и товары с пометкой «Цена недели», не суммируется с другими скидками. <a href="https://chitayka.ru/promo/osen-rules" style="color:#b5462b;text-decoration:underline;">Подробные правила</a>.
+          </td>
+        </tr>
+
+        <!-- Подвал -->
+        <tr>
+          <td class="px" align="center" style="padding:24px 40px 30px;background:#2e2a26;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:19px;color:#bdb3a8;">
+            <p style="margin:0 0 10px;">
+              <a href="https://chitayka.ru/stores" style="color:#ffffff;">Магазины</a> &nbsp;&middot;&nbsp;
+              <a href="https://chitayka.ru/delivery" style="color:#ffffff;">Доставка</a> &nbsp;&middot;&nbsp;
+              <a href="https://chitayka.ru/account" style="color:#ffffff;">Личный кабинет</a>
+            </p>
+            <p style="margin:0 0 10px;">Книжный магазин «Читай-ка» &middot; 8 800 700-12-34 (бесплатно по России) &middot; help@chitayka.ru</p>
+            <p style="margin:0;">Вы получили это письмо, потому что подписались на рассылку «Читай-ки».<br><a href="https://chitayka.ru/unsubscribe" style="color:#bdb3a8;text-decoration:underline;">Отписаться от рассылки</a></p>
+          </td>
+        </tr>
+
+      </table>
+
+    </td>
+  </tr>
+</table>
+</body>
+</html>

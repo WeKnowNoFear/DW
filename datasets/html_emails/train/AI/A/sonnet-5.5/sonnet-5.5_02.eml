@@ -1,0 +1,72 @@
+From: Leafline <orders@leafline.shop>
+To: maria.chen@example.com
+Subject: Your Leafline order #48213 is confirmed
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Order confirmation #48213</title>
+<style>
+  body { margin:0; padding:0; background:#eef3ec; font-family: Arial, Helvetica, sans-serif; color:#24332a; }
+  .wrap { max-width:600px; margin:0 auto; background:#ffffff; }
+  .header { background:#2f6b4a; padding:24px 30px; color:#fff; }
+  .header .logo { font-size:24px; font-weight:bold; letter-spacing:.5px; }
+  .content { padding:30px; }
+  h1 { font-size:24px; margin:0 0 10px; color:#2f6b4a; }
+  p { font-size:15px; line-height:1.6; margin:0 0 16px; }
+  table.items { width:100%; border-collapse:collapse; margin:10px 0 20px; }
+  table.items th { text-align:left; font-size:12px; text-transform:uppercase; color:#6b7d72; border-bottom:2px solid #dce6df; padding:8px 0; }
+  table.items td { padding:12px 0; border-bottom:1px solid #e8efe9; font-size:15px; }
+  td.r, th.r { text-align:right; }
+  .totals td { padding:6px 0; font-size:15px; }
+  .totals .grand td { font-weight:bold; font-size:18px; border-top:2px solid #2f6b4a; padding-top:12px; }
+  .btn { display:inline-block; background:#2f6b4a; color:#fff !important; text-decoration:none; padding:14px 30px; border-radius:6px; font-weight:bold; }
+  .info { background:#f4f8f5; border-radius:6px; padding:16px 20px; margin:24px 0; font-size:14px; line-height:1.6; }
+  .footer { padding:20px 30px; text-align:center; font-size:12px; color:#6b7d72; background:#f4f8f5; line-height:1.7; }
+  .footer a { color:#2f6b4a; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="header"><div class="logo">&#127807; Leafline</div></div>
+  <div class="content">
+    <h1>Thanks for your order, Maria!</h1>
+    <p>We're getting your plants ready. Your order <strong>#48213</strong> has been confirmed, and we'll email you again as soon as it ships.</p>
+
+    <table class="items" role="presentation">
+      <tr><th>Item</th><th class="r">Qty</th><th class="r">Price</th></tr>
+      <tr><td>Monstera Deliciosa</td><td class="r">1</td><td class="r">$34.00</td></tr>
+      <tr><td>Ceramic pot</td><td class="r">1</td><td class="r">$18.00</td></tr>
+      <tr><td>Plant food</td><td class="r">1</td><td class="r">$9.00</td></tr>
+    </table>
+
+    <table class="totals" role="presentation" width="100%">
+      <tr><td>Subtotal</td><td class="r">$61.00</td></tr>
+      <tr><td>Shipping</td><td class="r">$5.99</td></tr>
+      <tr class="grand"><td>Total</td><td class="r">$66.99</td></tr>
+    </table>
+
+    <div class="info">
+      <strong>Shipping to</strong><br>
+      Maria Chen<br>
+      88 Willow Lane, Apt 4B<br>
+      Austin, TX 78701
+    </div>
+
+    <p style="text-align:center;"><a class="btn" href="https://leafline.shop/orders/48213/track">Track your order</a></p>
+    <p style="font-size:13px;color:#6b7d72;">Tip: unbox your Monstera right away and place it in bright, indirect light.</p>
+  </div>
+  <div class="footer">
+    Questions? Reply to this email or visit our <a href="https://leafline.shop/help">help center</a>.<br>
+    Leafline &middot; 400 Greenhouse Road, Austin, TX 78702<br>
+    <a href="https://leafline.shop/unsubscribe">Unsubscribe</a>
+  </div>
+</div>
+</body>
+</html>

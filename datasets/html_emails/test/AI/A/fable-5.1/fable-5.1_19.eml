@@ -1,0 +1,118 @@
+From: Northwind Apparel <orders@northwindapparel.com>
+To: emily.parker@gmail.com
+Subject: Still thinking it over? Your Merino sweater is waiting
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your cart is waiting</title>
+<style>
+  @media screen and (max-width:600px){
+    .container{width:100% !important;}
+    .px{padding-left:20px !important;padding-right:20px !important;}
+    .stack{display:block !important;width:100% !important;}
+    .stack img{width:100% !important;height:auto !important;}
+    .item-text{padding:16px 0 0 0 !important;}
+  }
+</style>
+</head>
+<body style="margin:0;padding:0;background-color:#f4f1ec;">
+<div style="display:none;max-height:0;overflow:hidden;">You left something behind — and your order qualifies for free shipping.</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f4f1ec;">
+  <tr>
+    <td align="center" style="padding:30px 10px;">
+      <table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:600px;background-color:#ffffff;">
+        <tr>
+          <td align="center" style="padding:28px 30px;border-bottom:1px solid #ece7df;">
+            <a href="https://www.northwindapparel.com/?utm_source=email&amp;utm_medium=cart_recovery" style="font-family:Georgia,'Times New Roman',serif;font-size:24px;letter-spacing:4px;color:#1d2a35;text-decoration:none;text-transform:uppercase;">Northwind</a>
+          </td>
+        </tr>
+        <tr>
+          <td class="px" align="center" style="padding:40px 50px 16px 50px;font-family:Helvetica,Arial,sans-serif;">
+            <h1 style="margin:0 0 14px 0;font-family:Georgia,'Times New Roman',serif;font-size:30px;line-height:38px;font-weight:normal;color:#1d2a35;">You left something cozy behind</h1>
+            <p style="margin:0;font-size:16px;line-height:25px;color:#5b6670;">Hi Emily, we saved your cart so you can pick up right where you left off. Sizes go quickly this time of year.</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="px" style="padding:24px 50px;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:1px solid #ece7df;">
+              <tr>
+                <td class="stack" width="180" valign="top" style="padding:20px;">
+                  <a href="https://www.northwindapparel.com/products/merino-wool-crewneck-sweater?color=oatmeal&amp;size=M">
+                    <img src="https://www.northwindapparel.com/cdn/images/products/merino-crewneck-oatmeal-400.jpg" width="160" height="200" alt="Merino wool sweater in oatmeal" style="display:block;border:0;background-color:#e9e2d6;">
+                  </a>
+                </td>
+                <td class="stack item-text" valign="middle" style="padding:20px 20px 20px 0;font-family:Helvetica,Arial,sans-serif;">
+                  <p style="margin:0 0 6px 0;font-size:18px;line-height:24px;color:#1d2a35;font-weight:bold;">Merino Wool Sweater</p>
+                  <p style="margin:0 0 4px 0;font-size:14px;line-height:20px;color:#7a848d;">Color: Oatmeal</p>
+                  <p style="margin:0 0 4px 0;font-size:14px;line-height:20px;color:#7a848d;">Size: M</p>
+                  <p style="margin:0 0 14px 0;font-size:14px;line-height:20px;color:#7a848d;">Qty: 1</p>
+                  <p style="margin:0;font-size:20px;line-height:24px;color:#1d2a35;font-weight:bold;">$89.00</p>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td class="px" style="padding:0 50px 8px 50px;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#eef4ef;">
+              <tr>
+                <td align="center" style="padding:14px 16px;font-family:Helvetica,Arial,sans-serif;font-size:14px;line-height:20px;color:#2f5d3a;">
+                  &#10003; <strong>Good news:</strong> your order qualifies for <strong>free shipping</strong> (orders over $75).
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td align="center" style="padding:28px 50px 12px 50px;">
+            <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td align="center" bgcolor="#1d2a35" style="border-radius:3px;">
+                  <a href="https://www.northwindapparel.com/cart/recover?token=c7f3a91e2b&amp;utm_source=email&amp;utm_medium=cart_recovery" style="display:inline-block;padding:16px 44px;font-family:Helvetica,Arial,sans-serif;font-size:15px;font-weight:bold;letter-spacing:1px;color:#ffffff;text-decoration:none;text-transform:uppercase;">Complete your order</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td class="px" align="center" style="padding:8px 50px 36px 50px;font-family:Helvetica,Arial,sans-serif;">
+            <p style="margin:0;font-size:13px;line-height:20px;color:#7a848d;">Need a different size? <a href="https://www.northwindapparel.com/pages/size-guide" style="color:#1d2a35;text-decoration:underline;">View our size guide</a></p>
+          </td>
+        </tr>
+        <tr>
+          <td class="px" style="padding:0 50px 32px 50px;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-top:1px solid #ece7df;">
+              <tr>
+                <td class="stack" width="33%" align="center" style="padding:20px 6px 0 6px;font-family:Helvetica,Arial,sans-serif;font-size:13px;line-height:19px;color:#5b6670;">
+                  <strong style="color:#1d2a35;">Free shipping</strong><br>on orders over $75
+                </td>
+                <td class="stack" width="34%" align="center" style="padding:20px 6px 0 6px;font-family:Helvetica,Arial,sans-serif;font-size:13px;line-height:19px;color:#5b6670;">
+                  <strong style="color:#1d2a35;">Free returns</strong><br>within 30 days
+                </td>
+                <td class="stack" width="33%" align="center" style="padding:20px 6px 0 6px;font-family:Helvetica,Arial,sans-serif;font-size:13px;line-height:19px;color:#5b6670;">
+                  <strong style="color:#1d2a35;">100% merino</strong><br>ethically sourced
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td class="px" align="center" style="padding:24px 50px;background-color:#1d2a35;font-family:Helvetica,Arial,sans-serif;">
+            <p style="margin:0 0 8px 0;font-size:12px;line-height:18px;color:#b9c2ca;">Questions? Reply to this email or visit our <a href="https://www.northwindapparel.com/pages/help" style="color:#ffffff;text-decoration:underline;">Help Center</a>.</p>
+            <p style="margin:0 0 8px 0;font-size:12px;line-height:18px;color:#8b96a0;">Northwind Apparel · 55 Harbor Street · Portland, ME 04101</p>
+            <p style="margin:0;font-size:12px;line-height:18px;color:#8b96a0;"><a href="https://www.northwindapparel.com/account/email-preferences" style="color:#8b96a0;text-decoration:underline;">Email preferences</a> · <a href="https://www.northwindapparel.com/unsubscribe" style="color:#8b96a0;text-decoration:underline;">Unsubscribe</a></p>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+</body>
+</html>

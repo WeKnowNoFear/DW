@@ -1,0 +1,129 @@
+From: Lumenix People <people@lumenix.com>
+To: team@lumenix.com
+Subject: You're Invited: Q4 All-Hands Meeting - Oct 30
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en">
+<head>
+    <meta charset=3D"UTF-8">
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D=
+1.0">
+    <title>Q4 All-Hands Meeting</title>
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; margin: 0; padding=
+: 0; background: #f0f2f5; }
+        .container { max-width: 700px; margin: 0 auto; background: #ffffff; }
+        .header { background: linear-gradient(135deg, #0052cc 0%, #003da5 100=
+%); color: white; padding: 40px 30px; text-align: center; }
+        .header h1 { margin: 0; font-size: 36px; font-weight: 300; }
+        .header p { margin: 5px 0; font-size: 14px; opacity: 0.9; }
+        .content { padding: 40px 30px; }
+        .date-time { background: #f0f2f5; padding: 25px; border-radius: 8px; =
+margin-bottom: 30px; }
+        .date-time h2 { margin: 0 0 15px 0; color: #0052cc; font-size: 18px; }
+        .info-row { margin-bottom: 12px; font-size: 15px; color: #333; }
+        .label { font-weight: bold; color: #0052cc; display: inline-block; wi=
+dth: 100px; }
+        .agenda { margin: 30px 0; }
+        .agenda h2 { color: #0052cc; font-size: 18px; margin: 0 0 15px 0; }
+        .agenda ul { margin: 0; padding-left: 20px; }
+        .agenda li { margin-bottom: 10px; color: #333; font-size: 14px; }
+        .button-group { margin: 30px 0; text-align: center; }
+        .calendar-btn { background: #0052cc; color: white; padding: 12px 40px=
+; text-decoration: none; display: inline-block; border-radius: 4px; font-weig=
+ht: 600; margin: 0 10px; }
+        .calendar-btn:hover { background: #003da5; }
+        .zoom-info { background: #e8f0fe; border-left: 4px solid #0052cc; pad=
+ding: 15px; margin: 20px 0; font-size: 14px; }
+        .zoom-info p { margin: 0 0 8px 0; }
+        .zoom-link { color: #0052cc; text-decoration: none; font-weight: 600;=
+ }
+        .footer { background: #f0f2f5; padding: 20px 30px; text-align: center=
+; font-size: 12px; color: #666; border-top: 1px solid #ddd; }
+    </style>
+</head>
+<body>
+    <div class=3D"container">
+        <div class=3D"header">
+            <h1>Lumenix</h1>
+            <p>Q4 All-Hands Meeting</p>
+        </div>
+
+        <div class=3D"content">
+            <p style=3D"margin: 0 0 20px 0; font-size: 16px; color: #333;">
+                You're invited to join us for our Q4 all-hands meeting to cel=
+ebrate our accomplishments and plan for the road ahead.
+            </p>
+
+            <div class=3D"date-time">
+                <h2>Meeting Details</h2>
+                <div class=3D"info-row">
+                    <span class=3D"label">Date:</span> Wednesday, October 30,=
+ 2026
+                </div>
+                <div class=3D"info-row">
+                    <span class=3D"label">Time:</span> 3:00 PM - 4:30 PM (EST)
+                </div>
+                <div class=3D"info-row">
+                    <span class=3D"label">Location:</span> Main Hall (In-Pers=
+on)
+                </div>
+            </div>
+
+            <div class=3D"zoom-info">
+                <p><strong>Joining Remotely?</strong></p>
+                <p><a href=3D"https://click.mailerlite.com/link/c/t73JPc6nLlI=
+FtR6xZ1UT0HaGtGtVrgfEi9cSbmRs7RJr0MOsxRXeLrSncWmdKpqTfOZdCAL6QMzieeycwVOhsu3H=
+K6aOfzO_h8weh5VyUaVmkU" class=3D"zoom-link">Join our Zoom meeting</a></p>
+                <p style=3D"font-size: 12px; margin: 5px 0 0 0;">Meeting ID w=
+ill be shared via email 24 hours before</p>
+            </div>
+
+            <div class=3D"agenda">
+                <h2>Agenda</h2>
+                <ul>
+                    <li>Welcome & Q3 Highlights (10 min)</li>
+                    <li>Financial Performance Review (15 min)</li>
+                    <li>Product Roadmap Preview (20 min)</li>
+                    <li>Team Announcements & Recognition (15 min)</li>
+                    <li>Q&A and Open Discussion (10 min)</li>
+                    <li>Refreshments & Networking</li>
+                </ul>
+            </div>
+
+            <div class=3D"button-group">
+                <a href=3D"https://click.mailerlite.com/link/c/bHOpyh0ttAM-Nl=
+DU_qIYtWdgiaQ86Bw4XLtU1YwLrkZu3xg-5XBkM0bWOjvKG6QQTsbbRntfzTmQs7JVcJiY8Dizwli=
+EPf6bk0gCpF2ixIzt2r" class=3D"calendar-btn">Add to Calendar</a>
+            </div>
+
+            <p style=3D"font-size: 14px; color: #666; margin-top: 20px;">
+                Please RSVP by October 25 to help us with catering. If you ha=
+ve accessibility needs or questions, reach out to people@lumenix.com.
+            </p>
+        </div>
+
+        <div class=3D"footer">
+            <p style=3D"margin: 0;">Lumenix, Inc. | San Francisco, CA | lumen=
+ix.com</p>
+        </div>
+    </div>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" border=3D"0"><tr><td align=3D"center" style=3D"padding:20px;font-family:Ar=
+ial,sans-serif;font-size:11px;line-height:150%;color:#8a8a8a">You received th=
+is email because you subscribed to zoom.<br><a href=3D"https://click.mailerli=
+te.com/link/c/t7r2pVS24esIqCJWkLbi0FfqiRAK3R8XFcI78-OpUaJTTswB3pVoLg-xCD_CCKP=
+O05sUxvAB5-kf3x6PRcW_yuc78z284P_IwThbIKeIihHn06" style=3D"color:#8a8a8a">Unsu=
+bscribe</a> | <a href=3D"https://click.mailerlite.com/link/c/dSFGWwgND0cIPQpe=
+LV-saqSnw1gpEvM28YhZuN9UNaYGgulz5KDRQgd-nR907psiZnhG1gl5oFLmPkZWNNZvv6p1qxya1=
+qqcpLMqNnBVm_VnL8" style=3D"color:#8a8a8a">Manage preferences</a></td></tr></=
+table><img src=3D"https://click.mailerlite.com/link/o/3g-8npFaY5vuW9cHf6-YW8v=
+wFRwuOoafZ7LCNcCxY3tcJdRxw3n26UaFtWAFzM9Zg1OZBvAW49o4amkYGJgEDf-WKbGy3WSxjDG9=
+Y_R0dLzhGn" width=3D"1" height=3D"1" border=3D"0" alt=3D"" style=3D"height:1p=
+x !important;width:1px !important;border-width:0 !important;margin:0 !importa=
+nt;padding:0 !important"></body>
+</html>

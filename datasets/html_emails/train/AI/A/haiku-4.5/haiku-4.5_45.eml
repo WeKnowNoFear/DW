@@ -1,0 +1,87 @@
+From: Granite Bank <statements@granitebank.com>
+To: customer@example.com
+Subject: Your Monthly E-Statement is Ready
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your E-Statement is Ready</title>
+</head>
+<body style="font-family: 'Segoe UI', Arial, sans-serif; margin: 0; padding: 20px; background-color: #f5f5f5;">
+    <table style="max-width: 600px; margin: 0 auto; background-color: white; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 12px rgba(0,0,0,0.08);">
+        <tr>
+            <td style="padding: 40px 30px; background: linear-gradient(135deg, #1a3a52 0%, #2d5a7b 100%); text-align: center;">
+                <h1 style="color: white; margin: 0; font-size: 32px;">Granite Bank</h1>
+                <p style="color: #c0d4e8; margin: 8px 0 0 0; font-size: 14px;">Your Trusted Financial Partner</p>
+            </td>
+        </tr>
+        <tr>
+            <td style="padding: 30px;">
+                <h2 style="color: #1a3a52; font-size: 24px; margin-top: 0; margin-bottom: 10px;">Your September Statement is Ready</h2>
+                <p style="color: #666; margin-bottom: 20px; line-height: 1.6;">Hello, we're pleased to inform you that your monthly e-statement for September 2026 is now available in your online banking account.</p>
+
+                <div style="background-color: #f0f5f9; border-left: 4px solid #2d5a7b; padding: 20px; border-radius: 4px; margin-bottom: 25px;">
+                    <h3 style="color: #1a3a52; margin-top: 0; margin-bottom: 10px;">Statement Summary</h3>
+                    <table style="width: 100%;">
+                        <tr>
+                            <td style="padding: 8px 0; color: #666;">Account Number:</td>
+                            <td style="padding: 8px 0; color: #333; font-weight: bold; text-align: right;">****5432</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 8px 0; color: #666;">Period:</td>
+                            <td style="padding: 8px 0; color: #333; font-weight: bold; text-align: right;">September 1-30, 2026</td>
+                        </tr>
+                        <tr style="border-top: 1px solid #ddd; border-bottom: 1px solid #ddd;">
+                            <td style="padding: 8px 0; color: #666;">Opening Balance:</td>
+                            <td style="padding: 8px 0; color: #333; font-weight: bold; text-align: right;">$12,450.32</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid #ddd;">
+                            <td style="padding: 8px 0; color: #666;">Closing Balance:</td>
+                            <td style="padding: 8px 0; color: #333; font-weight: bold; text-align: right;">$13,025.47</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div style="background-color: #e8f4f8; padding: 20px; border-radius: 6px; margin-bottom: 25px; border: 1px solid #b3d9e8;">
+                    <h3 style="color: #1a3a52; margin-top: 0; margin-bottom: 10px;">📋 Quick Actions</h3>
+                    <ul style="color: #333; margin: 0; padding-left: 20px; line-height: 1.8;">
+                        <li>Review all transactions for the month</li>
+                        <li>Download your statement as PDF</li>
+                        <li>Export data for tax preparation</li>
+                        <li>Set up automatic payments</li>
+                    </ul>
+                </div>
+
+                <center style="margin-top: 30px; margin-bottom: 25px;">
+                    <a href="https://granitebank.com/online-banking" style="display: inline-block; padding: 14px 40px; background-color: #2d5a7b; color: white; text-decoration: none; border-radius: 4px; font-weight: bold; font-size: 16px;">View E-Statement in Online Banking</a>
+                </center>
+
+                <div style="background-color: #fef9e7; border-left: 4px solid #ffc107; padding: 20px; border-radius: 4px; margin-bottom: 25px;">
+                    <h4 style="color: #856404; margin-top: 0; margin-bottom: 8px;">🔒 Security Reminder</h4>
+                    <p style="color: #333; margin: 0; line-height: 1.6; font-size: 14px;">
+                        <strong>Granite Bank will never ask for your password via email.</strong> We take your security seriously. Always log into your account directly via our website or mobile app to access sensitive information. Never click links in emails to verify personal or financial information.
+                    </p>
+                </div>
+
+                <div style="background-color: #f9f9f9; padding: 20px; border-radius: 6px;">
+                    <h4 style="color: #1a3a52; margin-top: 0;">Need Help?</h4>
+                    <p style="color: #666; margin: 0; font-size: 14px; line-height: 1.6;">
+                        Contact our customer service team at <strong>1-800-GRANITE-1</strong> or email <strong>support@granitebank.com</strong>. We're here to help 24/7.
+                    </p>
+                </div>
+
+                <p style="color: #999; font-size: 12px; text-align: center; margin-top: 25px; border-top: 1px solid #ddd; padding-top: 15px;">
+                    © 2026 Granite Bank. All rights reserved. | granitebank.com<br>
+                    This email was sent to your registered email address. Do not reply to this message.
+                </p>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>

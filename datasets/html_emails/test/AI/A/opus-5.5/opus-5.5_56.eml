@@ -1,0 +1,151 @@
+From: Фитнес-клуб «Атлет» <club@atlet-club.ru>
+To: customer@example.com
+Subject: 3 месяца по цене 2 — только до 31 октября
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Атлет: 3 месяца по цене 2</title>
+<style>
+  body { margin: 0; padding: 0; background: #111214; }
+  a { text-decoration: none; }
+  img { border: 0; display: block; }
+  @media only screen and (max-width: 620px) {
+    .container { width: 100% !important; }
+    .px { padding-left: 20px !important; padding-right: 20px !important; }
+    .big { font-size: 64px !important; line-height: 68px !important; }
+    .stack { display: block !important; width: 100% !important; box-sizing: border-box; }
+  }
+</style>
+</head>
+<body style="margin:0;padding:0;background:#111214;">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;mso-hide:all;">Абонемент на 3 месяца по цене двух: 7 000 ₽ вместо 10 500 ₽. Предложение действует до 31 октября.</div>
+
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#111214;">
+  <tr>
+    <td align="center" style="padding:24px 12px;">
+
+      <table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:600px;background:#1b1c20;border-radius:14px;overflow:hidden;font-family:'Helvetica Neue',Arial,sans-serif;color:#ffffff;">
+
+        <!-- Логотип -->
+        <tr>
+          <td align="center" style="padding:26px 30px 0;">
+            <a href="https://atlet-club.ru/?utm_source=email&amp;utm_campaign=3za2" style="font-size:24px;font-weight:900;letter-spacing:6px;color:#ffffff;">АТЛЕТ<span style="color:#ff5a1f;">.</span></a>
+            <div style="font-size:11px;letter-spacing:3px;color:#8b8d96;text-transform:uppercase;margin-top:4px;">фитнес-клуб</div>
+          </td>
+        </tr>
+
+        <!-- Hero -->
+        <tr>
+          <td class="px" align="center" style="padding:34px 40px 10px;">
+            <div style="display:inline-block;background:#ff5a1f;color:#ffffff;font-size:12px;font-weight:bold;letter-spacing:2px;text-transform:uppercase;padding:6px 14px;border-radius:4px;">Осенняя акция</div>
+            <div class="big" style="font-size:88px;line-height:92px;font-weight:900;margin:18px 0 0;color:#ffffff;">3<span style="color:#ff5a1f;">=</span>2</div>
+            <h1 style="margin:6px 0 12px;font-size:28px;line-height:34px;font-weight:800;color:#ffffff;">Три месяца тренировок<br>по цене двух</h1>
+            <p style="margin:0;font-size:16px;line-height:24px;color:#c4c6cf;">Осень — лучшее время начать. Без отговорок, без переплат: третий месяц мы дарим вам.</p>
+          </td>
+        </tr>
+
+        <!-- Цена -->
+        <tr>
+          <td class="px" align="center" style="padding:26px 40px 8px;">
+            <table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center" style="background:#25262c;border-radius:12px;border:1px solid #34353d;">
+              <tr>
+                <td align="center" style="padding:20px 40px;">
+                  <div style="font-size:16px;color:#8b8d96;text-decoration:line-through;">10 500 ₽</div>
+                  <div style="font-size:44px;line-height:50px;font-weight:900;color:#ff5a1f;">7 000 ₽</div>
+                  <div style="font-size:13px;color:#c4c6cf;">за 3 месяца безлимитного посещения</div>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <!-- Кнопка -->
+        <tr>
+          <td align="center" style="padding:24px 40px 10px;">
+            <a href="https://atlet-club.ru/promo/3za2?utm_source=email&amp;utm_medium=newsletter&amp;utm_campaign=3za2" style="display:inline-block;background:#ff5a1f;color:#ffffff;font-size:18px;font-weight:800;padding:16px 50px;border-radius:40px;letter-spacing:0.5px;">Записаться</a>
+            <p style="margin:12px 0 0;font-size:13px;color:#ff8f66;font-weight:bold;">&#9200; Акция действует до 31 октября</p>
+          </td>
+        </tr>
+
+        <!-- Что входит -->
+        <tr>
+          <td class="px" style="padding:34px 40px 10px;">
+            <h2 style="margin:0 0 18px;font-size:20px;font-weight:800;color:#ffffff;text-align:center;">Что входит в абонемент</h2>
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td class="stack" width="50%" valign="top" style="padding:0 8px 14px 0;">
+                  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#25262c;border-radius:10px;">
+                    <tr><td style="padding:16px 18px;font-size:14px;line-height:20px;color:#c4c6cf;"><span style="font-size:22px;">&#127947;</span><br><strong style="color:#ffffff;font-size:15px;">Тренажёрный зал</strong><br>Более 120 тренажёров и зона свободных весов</td></tr>
+                  </table>
+                </td>
+                <td class="stack" width="50%" valign="top" style="padding:0 0 14px 8px;">
+                  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#25262c;border-radius:10px;">
+                    <tr><td style="padding:16px 18px;font-size:14px;line-height:20px;color:#c4c6cf;"><span style="font-size:22px;">&#129496;</span><br><strong style="color:#ffffff;font-size:15px;">Групповые программы</strong><br>Йога, пилатес, сайкл, функциональный тренинг</td></tr>
+                  </table>
+                </td>
+              </tr>
+              <tr>
+                <td class="stack" width="50%" valign="top" style="padding:0 8px 14px 0;">
+                  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#25262c;border-radius:10px;">
+                    <tr><td style="padding:16px 18px;font-size:14px;line-height:20px;color:#c4c6cf;"><span style="font-size:22px;">&#128170;</span><br><strong style="color:#ffffff;font-size:15px;">Вводная тренировка</strong><br>Персональное занятие с тренером и фитнес-тест</td></tr>
+                  </table>
+                </td>
+                <td class="stack" width="50%" valign="top" style="padding:0 0 14px 8px;">
+                  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#25262c;border-radius:10px;">
+                    <tr><td style="padding:16px 18px;font-size:14px;line-height:20px;color:#c4c6cf;"><span style="font-size:22px;">&#9832;</span><br><strong style="color:#ffffff;font-size:15px;">Сауна и хаммам</strong><br>Восстановление после тренировки — без доплат</td></tr>
+                  </table>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <!-- Отзыв -->
+        <tr>
+          <td class="px" style="padding:20px 40px 30px;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-left:3px solid #ff5a1f;">
+              <tr>
+                <td style="padding:4px 0 4px 18px;font-size:15px;line-height:23px;color:#c4c6cf;font-style:italic;">
+                  «Пришла в прошлом году по такой же акции — и до сих пор хожу три раза в неделю. Тренеры реально мотивируют!»
+                  <div style="font-style:normal;font-size:13px;color:#8b8d96;margin-top:6px;">— Екатерина, в клубе с 2025 года</div>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <!-- Второй CTA -->
+        <tr>
+          <td class="px" align="center" style="padding:28px 40px;background-color:#ff5a1f;background-image:linear-gradient(135deg,#ff5a1f 0%,#ff8a1f 100%);">
+            <div style="font-size:22px;font-weight:800;line-height:28px;color:#ffffff;">Начните в октябре — тренируйтесь до января</div>
+            <p style="margin:8px 0 18px;font-size:14px;color:#fff1ea;">Оформить абонемент можно онлайн или на ресепшен клуба</p>
+            <a href="https://atlet-club.ru/promo/3za2?utm_source=email&amp;utm_medium=newsletter&amp;utm_campaign=3za2_bottom" style="display:inline-block;background:#ffffff;color:#ff5a1f;font-size:16px;font-weight:800;padding:14px 40px;border-radius:40px;">Записаться</a>
+          </td>
+        </tr>
+
+        <!-- Контакты и условия -->
+        <tr>
+          <td class="px" align="center" style="padding:26px 40px 30px;font-size:12px;line-height:19px;color:#8b8d96;">
+            <p style="margin:0 0 10px;color:#c4c6cf;font-size:13px;">
+              &#128205; ул. Спортивная, 12, ТЦ «Восход», 2 этаж<br>
+              &#128222; +7 (495) 640-22-18 &nbsp;&middot;&nbsp; Пн–Пт 7:00–23:00, Сб–Вс 9:00–22:00
+            </p>
+            <p style="margin:0 0 10px;">Условия акции: предложение действует при покупке абонемента «Безлимит» на 3 месяца с 1 по 31 октября 2026 года. Абонемент активируется в день первого посещения, но не позднее 15 ноября 2026 года. Не суммируется с другими скидками. <a href="https://atlet-club.ru/promo/3za2/rules" style="color:#8b8d96;text-decoration:underline;">Подробнее</a></p>
+            <p style="margin:0;">Вы получили это письмо как подписчик рассылки клуба «Атлет».<br><a href="https://atlet-club.ru/unsubscribe" style="color:#8b8d96;text-decoration:underline;">Отписаться</a></p>
+          </td>
+        </tr>
+
+      </table>
+
+    </td>
+  </tr>
+</table>
+</body>
+</html>

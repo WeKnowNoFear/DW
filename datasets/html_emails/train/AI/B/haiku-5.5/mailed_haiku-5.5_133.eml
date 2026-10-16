@@ -1,0 +1,147 @@
+From: Brightwell Cloud <noreply@brightwellcloud.io>
+To: customer@example.com
+Subject: Your password was changed
+Date: Tue, 13 Oct 2026 14:02:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset=3D"utf-8">
+  <meta http-equiv=3D"x-ua-compatible" content=3D"ie=3Dedge">
+  <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1">
+  <title>Your password was changed</title>
+  <style type=3D"text/css">
+    body, table, td, a { -ms-text-size-adjust: 100%; -webkit-text-size-adjust=
+: 100%; }
+    table, td { mso-table-rspace: 0pt; mso-table-lspace: 0pt; }
+    img { -ms-interpolation-mode: bicubic; border: 0; outline: none; }
+    table { border-collapse: collapse !important; }
+    body { margin: 0 !important; padding: 0 !important; width: 100% !importan=
+t; height: 100% !important; }
+    a { color: #127DB3; }
+    @media only screen and (max-width: 600px) {
+      .container { width: 100% !important; }
+      .pad { padding-left: 20px !important; padding-right: 20px !important; }
+    }
+  </style>
+</head>
+<body style=3D"background-color: #EEF2F5; font-family: Helvetica, Arial, sans=
+-serif;">
+  <div style=3D"display:none; max-height:0; overflow:hidden; font-size:1px; l=
+ine-height:1px; color:#EEF2F5; opacity:0;">
+    Your Brightwell password was changed on 13 October 2026.
+  </div>
+  <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" bgco=
+lor=3D"#EEF2F5">
+    <tr>
+      <td align=3D"center" style=3D"padding: 24px 12px;">
+        <table class=3D"container" border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" width=3D"600" style=3D"max-width:600px; background-color:#ffffff; bord=
+er-radius:6px;">
+          <tr>
+            <td class=3D"pad" align=3D"left" style=3D"padding: 28px 40px 16px=
+; border-top: 5px solid #127DB3; border-radius:6px 6px 0 0;">
+              <a href=3D"https://brightwellcloud.us18.list-manage.com/track/c=
+lick?u=3Df585ea16de8d2a4e81d55600f&amp;id=3Dc35fe5056d&amp;e=3D7a29379fa8" st=
+yle=3D"text-decoration:none;">
+                <img src=3D"https://brightwellcloud.io/assets/logo.png" alt=
+=3D"Brightwell Cloud" width=3D"150" height=3D"36" style=3D"display:block; wid=
+th:150px; height:auto;" />
+              </a>
+            </td>
+          </tr>
+          <tr>
+            <td class=3D"pad" align=3D"left" style=3D"padding: 12px 40px 0; f=
+ont-size: 24px; font-weight: bold; color: #1F2D3A; line-height: 32px;">
+              Your password was changed
+            </td>
+          </tr>
+          <tr>
+            <td class=3D"pad" align=3D"left" style=3D"padding: 16px 40px 0; f=
+ont-size: 15px; color: #4A5A68; line-height: 23px;">
+              Hi there,<br /><br />
+              The password for your Brightwell Cloud account was changed on <=
+strong>13 October 2026, 14:02 UTC</strong>. No further action is needed if yo=
+u made this change.
+            </td>
+          </tr>
+          <tr>
+            <td class=3D"pad" align=3D"left" style=3D"padding: 20px 40px 0;">
+              <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%" style=3D"background-color:#F4F7FA; border:1px solid #DCE3EA; border=
+-radius:4px;">
+                <tr>
+                  <td style=3D"padding: 14px 18px; font-size:14px; color:#4A5=
+A68; line-height:22px;">
+                    <strong>Device:</strong> Chrome on Windows<br />
+                    <strong>Location:</strong> Tallinn, Estonia<br />
+                    <strong>IP address:</strong> 185.44.12.90
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td class=3D"pad" align=3D"left" style=3D"padding: 20px 40px 0; f=
+ont-size: 15px; color: #4A5A68; line-height: 23px;">
+              If you did not change your password, please secure your account=
+ right away by <a href=3D"https://brightwellcloud.us18.list-manage.com/track/=
+click?u=3Df585ea16de8d2a4e81d55600f&amp;id=3D281cd62bfd&amp;e=3D7a29379fa8" s=
+tyle=3D"color:#127DB3;">reporting this activity</a>. Our support team will he=
+lp you regain access.
+            </td>
+          </tr>
+          <tr>
+            <td class=3D"pad" align=3D"left" style=3D"padding: 28px 40px 36px=
+;">
+              <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" align=
+=3D"left">
+                <tr>
+                  <td align=3D"center" bgcolor=3D"#127DB3" style=3D"padding: =
+12px 26px; border-radius: 4px;">
+                    <a href=3D"https://brightwellcloud.us18.list-manage.com/t=
+rack/click?u=3Df585ea16de8d2a4e81d55600f&amp;id=3D02986b25fe&amp;e=3D7a29379f=
+a8" target=3D"_blank" style=3D"color:#ffffff; font-size:15px; font-weight:bol=
+d; text-decoration:none;">Contact support</a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+        <table class=3D"container" border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" width=3D"600" style=3D"max-width:600px;">
+          <tr>
+            <td align=3D"center" style=3D"padding: 20px 40px; font-size: 12px=
+; color: #8A98A6; line-height: 18px;">
+              Brightwell Cloud Ltd., P=C3=A4rnu mnt 102, 11312 Tallinn, Eston=
+ia<br />
+              <a href=3D"https://brightwellcloud.us18.list-manage.com/track/c=
+lick?u=3Df585ea16de8d2a4e81d55600f&amp;id=3D7b9ddfb14c&amp;e=3D7a29379fa8" st=
+yle=3D"color:#8A98A6; text-decoration:underline;">Privacy policy</a> &middot;
+              <a href=3D"https://brightwellcloud.us18.list-manage.com/track/c=
+lick?u=3Df585ea16de8d2a4e81d55600f&amp;id=3D8dc5c8c7d0&amp;e=3D7a29379fa8" st=
+yle=3D"color:#8A98A6; text-decoration:underline;">Notification settings</a>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" border=3D"0"><tr><td align=3D"center" style=3D"padding:20px;font-family:Ar=
+ial,sans-serif;font-size:11px;line-height:150%;color:#8a8a8a">You received th=
+is email because you subscribed to brightwellcloud.<br><a href=3D"https://bri=
+ghtwellcloud.us18.list-manage.com/track/click?u=3Df585ea16de8d2a4e81d55600f&a=
+mp;id=3Db5b43f6bbd&amp;e=3D7a29379fa8" style=3D"color:#8a8a8a">Unsubscribe</a=
+> | <a href=3D"https://brightwellcloud.us18.list-manage.com/track/click?u=3Df=
+585ea16de8d2a4e81d55600f&amp;id=3D4d4d336fca&amp;e=3D7a29379fa8" style=3D"col=
+or:#8a8a8a">Manage preferences</a></td></tr></table><img src=3D"https://brigh=
+twellcloud.us18.list-manage.com/track/open.php?u=3Df585ea16de8d2a4e81d55600f&=
+amp;id=3D5209836154&amp;e=3D7a29379fa8" width=3D"1" height=3D"1" border=3D"0"=
+ alt=3D"" style=3D"height:1px !important;width:1px !important;border-width:0 =
+!important;margin:0 !important;padding:0 !important"></body>
+</html>

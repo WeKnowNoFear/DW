@@ -1,0 +1,575 @@
+Delivered-To: sasacuvahin@gmail.com
+Received: by 2002:a05:6a11:8c44:b0:75b:2e58:91ed with SMTP id gw4csp760083pxc;
+        Wed, 7 Oct 2026 10:55:30 -0700 (PDT)
+X-Received: by 2002:a05:6512:ac1:b0:5bc:44d5:89e1 with SMTP id 2adb3069b0e04-5bcd3d8bcc1mr15183e87.0.1791395730690;
+        Wed, 07 Oct 2026 10:55:30 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1791395730; cv=none;
+        d=google.com; s=arc-20260327;
+        b=anSTG5SShOyQ7ab1V5hH/zRIU1zVYz64YYuk9oRdrcYmn1YRTM9k2+fmDwt6xIpx34
+         5x1lJlMEty0oHOSTRRyP00GZp0BtiNocnRHeikqX4cq79AfiYDgdxxcA1EupUEZ3+/l/
+         Q5Rm9EdXGY1uVtTdWsqhVdqlioDx88auMKWE3MjvmRwZL36QODUTfNyrXNpTrC8jPpn/
+         AsaDfhVcBk9OnRvnnIsTVdQ292FuiGYECZLYiAKfy6t9fy51p/AVnPKuckvDHzAu63Xl
+         dwrsHBNgAPeq7yADZU3FcR6H4PZSkzV0KAO8jhfr39nrK5vLkf2QSncI38FQZRE8gPap
+         /UFw==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=content-transfer-encoding:mime-version:subject:message-id:to
+         :reply-to:from:date:dkim-signature;
+        bh=qVuMNL+vC3NRFmN7zEW6CZwX/e3jecg82Pexo2GKI4g=;
+        fh=F4FR988knycW6TVcWcVfQhGtjyXoN4OPttuW6CgDOnY=;
+        b=bBZ60etwEt+ZchRtxZJhqezEag/9mJ9t564qII3WOQq8QWdPJMB18FokuFz7g1iJn8
+         Nab6IQqcVHH7lalbtj648PgZqt04SsKO4xKrSgvtpqiNeF5k6B4vgE7T72NuqeqeEWX8
+         /FOcXaY80EzN7Z9RpV1EqJSCpaSlc5e3biyV0jk2+pDFdooyscrLEnewgske23T79t+/
+         yFA+8UJoz4WKzG+dQg/q6USPZHysqN6ZLV7nKo23+vMfAfJ4e5NJQSa39CAoIe+PphBJ
+         x4Lv28VYCqCKXgx51K2w6gpU+Y92A39Nw7Rtr/CjhokitJYlDNeyFUbjkx7FRlekrcpK
+         7SGQ==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@gosuslugi.ru header.s=mail header.b=vIqaY0I3;
+       spf=pass (google.com: domain of no-reply@gosuslugi.ru designates 213.59.254.48 as permitted sender) smtp.mailfrom=no-reply@gosuslugi.ru;
+       dmarc=pass (p=REJECT sp=NONE dis=NONE) header.from=gosuslugi.ru
+Return-Path: <no-reply@gosuslugi.ru>
+Received: from smtp68.gosuslugi.ru (smtp68.gosuslugi.ru. [213.59.254.48])
+        by mx.google.com with ESMTP id 2adb3069b0e04-5bcd30a0e8esi519471e87.171.2026.10.07.10.55.30
+        for <sasacuvahin@gmail.com>;
+        Wed, 07 Oct 2026 10:55:30 -0700 (PDT)
+Received-SPF: pass (google.com: domain of no-reply@gosuslugi.ru designates 213.59.254.48 as permitted sender) client-ip=213.59.254.48;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@gosuslugi.ru header.s=mail header.b=vIqaY0I3;
+       spf=pass (google.com: domain of no-reply@gosuslugi.ru designates 213.59.254.48 as permitted sender) smtp.mailfrom=no-reply@gosuslugi.ru;
+       dmarc=pass (p=REJECT sp=NONE dis=NONE) header.from=gosuslugi.ru
+DKIM-Signature: v=1; a=rsa-sha256; q=dns/txt; c=simple/simple; d=gosuslugi.ru; s=mail;
+	bh=OOHx1SqVpaKp92m7Ml3/Fd0y1jFfaxmM1xnU0vQ2qEI=;
+	h=Content-Transfer-Encoding:Content-Type:MIME-Version:Subject:Message-ID:To:
+	Reply-To:From:Date; b=vIqaY0I34t63I7a4cnKELv2NfqNeajLh1IhMYFMecqWjjROYSNQkWSo
+	jQyEJEC+YIvFRd2v6BYD4Sbr8lyKTZBogIuwUa7PNpMumjktQ8OMEJs8x+jsKP445AUqMrzLzl4rr
+	uLNJZKpWEyDPWY+5+jaozY9KYThxqacWTZyDwJi38wUrOuNGig1nHnrjZMBIFByUxUDN0+WcVkQuc
+	mLHj8/7JCyKFn7lErbnG+OWvddHXdax7thk4IPag/mzUk25MKYw8+zz9StmPMplb1ZGa/mXuLkam1
+	SMwybnY6C2kkLw3/1PD8hPD2s3z2Kl7EA7kxdOZmxdRkoTQWf5xsL+hQ==
+Received: from internal.domain; Wed, 07 Oct 2026 11:49:38 +0300
+Date: Wed, 7 Oct 2026 11:49:38 +0300 (MSK)
+From: =?UTF-8?B?0JPQvtGB0YPRgdC70YPQs9C4?= <no-reply@gosuslugi.ru>
+Reply-To: =?UTF-8?B?0JPQvtGB0YPRgdC70YPQs9C4?= <no-reply@gosuslugi.ru>
+To: sasacuvahin@gmail.com
+Message-ID: <296283478.18245210.1791362978722@gosuslugi.ru>
+Subject: =?UTF-8?B?0JPQvtC70L7RgdGD0LnRgtC1INC30LAg0L3QsA==?=
+ =?UTF-8?B?0YHQtdC70ZHQvdC90YvQuSDQv9GD0L3QutGCLCA=?=
+ =?UTF-8?B?0LPQtNC1INC/0L7Rj9Cy0LjRgtGB0Y8g0LzQvg==?=
+ =?UTF-8?B?0LHQuNC70YzQvdGL0Lkg0LjQvdGC0LXRgNC90LXRgg==?=
+MIME-Version: 1.0
+Content-Type: text/html;charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+x-msg-ext-id: 70475586593
+
+<html><head>
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8=
+">
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=
+=3D1">
+    <meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge">
+    <link href=3D"https://gosuslugi.ru/htdocs/img/favicon.ico" rel=3D"icon"=
+ type=3D"image/png">
+    </head>
+    <body bgcolor=3D"#ffffff" style=3D"margin:0; padding:0;">
+    <div style=3D"-webkit-font-smoothing: subpixel-antialiased; margin: 0; =
+color: #fff; display:none !important; font-size: 1px; color: #F5F7FA; line-=
+height: 1px;max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden;"=
+>
+        =D0=92 2027 =D0=B3=D0=BE=D0=B4=D1=83
+    </div>
+    <div style=3D"font-size: 0px; color:transparent;">
+        =E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=
+=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=
+=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=
+=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=
+=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=
+=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=
+=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=
+=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=
+=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=
+=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=
+=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=
+=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=
+=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=
+=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=
+=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=
+=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=
+=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=
+=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=
+=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80
+    </div>
+    <table bgcolor=3D"#ffffff" border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" width=3D"100%">
+        <tbody><tr>
+            <td align=3D"center" bgcolor=3D"#ffffff" style=3D"-webkit-font-=
+smoothing:antialiased; -webkit-text-size-adjust:none; -ms-text-size-adjust:=
+none !important;">
+                <!--[if mso]>
+                <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" wid=
+th=3D"600"><tr><td>
+                <![endif]-->
+                <table bgcolor=3D"#ffffff" border=3D"0" cellpadding=3D"0" c=
+ellspacing=3D"0" style=3D"max-width:600px;">
+                    <tbody>
+                    <tr>
+                        <td align=3D"center">
+                       <table bgcolor=3D"#F5F7FA" border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" style=3D"width:100%;">
+                                <tbody><tr style=3D"width:100%; height:30px=
+;">
+                                   =20
+                                </tr>
+                                <tr>
+                                    <td style=3D"width:100%;">
+                                        <table bgcolor=3D"#ffffff" border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" style=3D"width:100%;">
+                                            <tbody><tr>
+                                                <td bgcolor=3D"#F5F7FA" sty=
+le=3D"width:5%;"></td>
+                                                <td>
+                                                    <table bgcolor=3D"#ffff=
+ff" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" style=3D"width:100%; f=
+ont-family:Arial,sans-serif; font-size:16px; line-height:24px; color:#0B1F3=
+3;">
+                                                        <tbody>
+                                                        <tr>
+                                                          <td><img src=3D"h=
+ttps://gu-st.ru/content/mail/email_notification/internet_sela_i_derevni.png=
+" style=3D"display: block; border: none;" width=3D"100%"></td>
+                                                         =20
+                                                        </tr>
+                                                        <tr>
+                                                            <td align=3D"le=
+ft" style=3D"padding: 32px 30px 0 30px; font-size: 20px; line-height: 28px;=
+">
+                                                                <b>
+                                                                   =D0=93=
+=D0=BE=D0=BB=D0=BE=D1=81=D1=83=D0=B9=D1=82=D0=B5 =D0=B7=D0=B0 =D0=BD=D0=B0=
+=D1=81=D0=B5=D0=BB=D1=91=D0=BD=D0=BD=D1=8B=D0=B9 =D0=BF=D1=83=D0=BD=D0=BA=
+=D1=82, =D0=B3=D0=B4=D0=B5 =D0=BF=D0=BE=D1=8F=D0=B2=D0=B8=D1=82=D1=81=D1=8F=
+ =D0=BC=D0=BE=D0=B1=D0=B8=D0=BB=D1=8C=D0=BD=D1=8B=D0=B9 =D0=B8=D0=BD=D1=82=
+=D0=B5=D1=80=D0=BD=D0=B5=D1=82
+                                                                </b>
+                                                            </td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td align=3D"le=
+ft" style=3D"padding: 32px 30px 0 30px;" data-editor=3D"content">
+                                                              <table cellpa=
+dding=3D"0" cellspacing=3D"0" border=3D"0" data-padding-wrapper=3D"true" st=
+yle=3D"width: 100%; font-family: Arial, sans-serif; color: rgb(11, 31, 51);=
+ border-collapse: collapse;"><tbody><tr><td style=3D"padding: 0px 0px 8px; =
+vertical-align: top;"><p style=3D"margin: 0; line-height: 24px;">=D0=97=D0=
+=B4=D1=80=D0=B0=D0=B2=D1=81=D1=82=D0=B2=D1=83=D0=B9=D1=82=D0=B5<br><br>=D0=
+=94=D0=BE 8 =D0=BD=D0=BE=D1=8F=D0=B1=D1=80=D1=8F 2026 =D0=B3. =D0=B2=D0=BA=
+=D0=BB=D1=8E=D1=87=D0=B8=D1=82=D0=B5=D0=BB=D1=8C=D0=BD=D0=BE =D0=9C=D0=B8=
+=D0=BD=D1=86=D0=B8=D1=84=D1=80=D1=8B =D0=BF=D1=80=D0=BE=D0=B2=D0=BE=D0=B4=
+=D0=B8=D1=82 <a href=3D"https://www.gosuslugi.ru/ref?t=3Dm&m=3D70475586593&=
+c=3DVOTE_MOB_INET_26&to=3Dhttps%3A%2F%2Fwww.gosuslugi.ru%2Finet&hTo=3Db9655=
+b0327a8226b4a576d2a2e33721b46d74a1c6ecb5aa569ab15650f574914&_=3D0.681274169=
+4155428" target=3D"_blank" style=3D"color: rgb(13, 76, 211); text-decoratio=
+n: none;">=D0=B2=D1=81=D0=B5=D1=80=D0=BE=D1=81=D1=81=D0=B8=D0=B9=D1=81=D0=
+=BA=D0=BE=D0=B5 =D0=B3=D0=BE=D0=BB=D0=BE=D1=81=D0=BE=D0=B2=D0=B0=D0=BD=D0=
+=B8=D0=B5</a> =E2=80=94 =D0=BA=D0=B0=D0=BA=D0=B8=D0=B5 =D0=BD=D0=B0=D1=81=
+=D0=B5=D0=BB=D1=91=D0=BD=D0=BD=D1=8B=D0=B5 =D0=BF=D1=83=D0=BD=D0=BA=D1=82=
+=D1=8B =D1=81&nbsp;=D1=87=D0=B8=D1=81=D0=BB=D0=B5=D0=BD=D0=BD=D0=BE=D1=81=
+=D1=82=D1=8C=D1=8E =D0=B6=D0=B8=D1=82=D0=B5=D0=BB=D0=B5=D0=B9 =D0=BE=D1=82&=
+nbsp;100 =D0=B4=D0=BE&nbsp;1&nbsp;000 =D1=87=D0=B5=D0=BB=D0=BE=D0=B2=D0=B5=
+=D0=BA =D0=BE=D0=B1=D0=B5=D1=81=D0=BF=D0=B5=D1=87=D0=B8=D1=82=D1=8C =D0=BC=
+=D0=BE=D0=B1=D0=B8=D0=BB=D1=8C=D0=BD=D1=8B=D0=BC =D0=B8=D0=BD=D1=82=D0=B5=
+=D1=80=D0=BD=D0=B5=D1=82=D0=BE=D0=BC. =D0=AD=D1=82=D0=BE =D0=BC=D0=BE=D0=B6=
+=D0=B5=D1=82 =D0=B1=D1=8B=D1=82=D1=8C =D1=81=D0=B5=D0=BB=D0=BE, =D0=BF=D0=
+=BE=D1=81=D1=91=D0=BB=D0=BE=D0=BA =D0=B8=D0=BB=D0=B8 =D0=B4=D0=B5=D1=80=D0=
+=B5=D0=B2=D0=BD=D1=8F =D0=B2&nbsp;=D1=82=D0=BE=D0=BC =D1=80=D0=B5=D0=B3=D0=
+=B8=D0=BE=D0=BD=D0=B5, =D0=B3=D0=B4=D0=B5 =D0=B2=D1=8B&nbsp;=D0=B7=D0=B0=D1=
+=80=D0=B5=D0=B3=D0=B8=D1=81=D1=82=D1=80=D0=B8=D1=80=D0=BE=D0=B2=D0=B0=D0=BD=
+=D1=8B<br><br><strong>=D0=9A=D0=B0=D0=BA =D0=BC=D0=BE=D0=B6=D0=BD=D0=BE =D0=
+=BF=D1=80=D0=BE=D0=B3=D0=BE=D0=BB=D0=BE=D1=81=D0=BE=D0=B2=D0=B0=D1=82=D1=8C=
+</strong></p></td></tr><tr><td style=3D"padding: 0px 0px 24px; vertical-ali=
+gn: top;"><table cellpadding=3D"0" cellspacing=3D"0" border=3D"0" data-emai=
+l-list=3D"true" data-list-type=3D"ul" style=3D"width: 100%; font-family: Ar=
+ial, sans-serif; color: rgb(11, 31, 51); border-collapse: collapse;"><tbody=
+><tr><td valign=3D"top" nowrap=3D"nowrap" style=3D"width: 12px; min-width: =
+12px; font-family: Arial, sans-serif; font-weight: bold; line-height: 1.4; =
+padding: 0px 4px 0px 0px; vertical-align: top; color: rgb(77, 131, 250); wh=
+ite-space: nowrap;">=E2=80=A2</td><td style=3D"vertical-align: top; padding=
+: 0px 0px 12px; line-height: 1.4; border-width: medium; border-style: none;=
+ border-color: currentcolor; border-image: none; color: rgb(11, 31, 51);"><=
+a href=3D"https://www.gosuslugi.ru/ref?t=3Dm&m=3D70475586593&c=3DVOTE_MOB_I=
+NET_26&to=3Dhttps%3A%2F%2Fpos.gosuslugi.ru%2Flkp%2Fpodklyuchenie-interneta-=
+malym-naselyonnym-punktam-2026%2F&hTo=3D941449576e95b383882ec4cbcee2a34f278=
+20d9f0e0392c0b27d8eaa4fa7f139&_=3D0.40718480695889403" target=3D"_blank" st=
+yle=3D"color: rgb(13, 76, 211); text-decoration: none;">=D0=9D=D0=B0 =D0=93=
+=D0=BE=D1=81=D1=83=D1=81=D0=BB=D1=83=D0=B3=D0=B0=D1=85</a>, =D0=B5=D1=81=D0=
+=BB=D0=B8 =D0=B5=D1=81=D1=82=D1=8C =D0=BF=D0=BE=D0=B4=D1=82=D0=B2=D0=B5=D1=
+=80=D0=B6=D0=B4=D1=91=D0=BD=D0=BD=D0=B0=D1=8F =D1=83=D1=87=D1=91=D1=82=D0=
+=BD=D0=B0=D1=8F =D0=B7=D0=B0=D0=BF=D0=B8=D1=81=D1=8C</td></tr><tr><td valig=
+n=3D"top" nowrap=3D"nowrap" style=3D"width: 12px; min-width: 12px; font-fam=
+ily: Arial, sans-serif; font-weight: bold; line-height: 1.4; padding: 0px 4=
+px 0px 0px; vertical-align: top; color: rgb(77, 131, 250); white-space: now=
+rap;">=E2=80=A2</td><td style=3D"vertical-align: top; padding: 0px; line-he=
+ight: 1.4; border-width: medium; border-style: none; border-color: currentc=
+olor; border-image: none; color: rgb(11, 31, 51);">=D0=9F=D0=B8=D1=81=D1=8C=
+=D0=BC=D0=BE=D0=BC =D0=B2 =D0=9C=D0=B8=D0=BD=D0=B8=D1=81=D1=82=D0=B5=D1=80=
+=D1=81=D1=82=D0=B2=D0=BE =D1=86=D0=B8=D1=84=D1=80=D0=BE=D0=B2=D0=BE=D0=B3=
+=D0=BE =D1=80=D0=B0=D0=B7=D0=B2=D0=B8=D1=82=D0=B8=D1=8F, =D1=81=D0=B2=D1=8F=
+=D0=B7=D0=B8 =D0=B8&nbsp;=D0=BC=D0=B0=D1=81=D1=81=D0=BE=D0=B2=D1=8B=D1=85 =
+=D0=BA=D0=BE=D0=BC=D0=BC=D1=83=D0=BD=D0=B8=D0=BA=D0=B0=D1=86=D0=B8=D0=B9 =
+=D0=BD=D0=B0&nbsp;=D0=B0=D0=B4=D1=80=D0=B5=D1=81: 123112, =D0=B3. =D0=9C=D0=
+=BE=D1=81=D0=BA=D0=B2=D0=B0, =D0=9F=D1=80=D0=B5=D1=81=D0=BD=D0=B5=D0=BD=D1=
+=81=D0=BA=D0=B0=D1=8F =D0=BD=D0=B0=D0=B1., =D0=B4.&nbsp;10, =D1=81=D1=82=D1=
+=80.&nbsp;2. =D0=92 =D0=BF=D0=B8=D1=81=D1=8C=D0=BC=D0=B5 =D1=83=D0=BA=D0=B0=
+=D0=B6=D0=B8=D1=82=D0=B5 =D0=BD=D0=B0=D1=81=D0=B5=D0=BB=D1=91=D0=BD=D0=BD=
+=D1=8B=D0=B9 =D0=BF=D1=83=D0=BD=D0=BA=D1=82, =D0=B3=D0=B4=D0=B5 =D0=BD=D1=
+=83=D0=B6=D0=B5=D0=BD =D0=BC=D0=BE=D0=B1=D0=B8=D0=BB=D1=8C=D0=BD=D1=8B=D0=
+=B9 =D0=B8=D0=BD=D1=82=D0=B5=D1=80=D0=BD=D0=B5=D1=82, =D0=B2=D0=B0=D1=88=D0=
+=B8 =D0=A4=D0=98=D0=9E =D0=B8&nbsp;=D0=B0=D0=B4=D1=80=D0=B5=D1=81 =D0=BF=D0=
+=BE=D1=81=D1=82=D0=BE=D1=8F=D0=BD=D0=BD=D0=BE=D0=B9 =D1=80=D0=B5=D0=B3=D0=
+=B8=D1=81=D1=82=D1=80=D0=B0=D1=86=D0=B8=D0=B8. =D0=9F=D1=80=D0=B8 =D0=BF=D0=
+=BE=D0=B4=D1=81=D1=87=D1=91=D1=82=D0=B5 =D0=B3=D0=BE=D0=BB=D0=BE=D1=81=D0=
+=BE=D0=B2 =D1=83=D1=87=D1=82=D1=83=D1=82 =D0=BF=D0=B8=D1=81=D1=8C=D0=BC=D0=
+=B0, =D0=BF=D0=BE=D1=81=D1=82=D1=83=D0=BF=D0=B8=D0=B2=D1=88=D0=B8=D0=B5 =D0=
+=B2&nbsp;=D0=9C=D0=B8=D0=BD=D1=86=D0=B8=D1=84=D1=80=D1=8B =D0=BD=D0=B5&nbsp=
+;=D0=BF=D0=BE=D0=B7=D0=B4=D0=BD=D0=B5=D0=B5 8&nbsp;=D0=BD=D0=BE=D1=8F=D0=B1=
+=D1=80=D1=8F 2026 =D0=B3. =D0=B2=D0=BA=D0=BB=D1=8E=D1=87=D0=B8=D1=82=D0=B5=
+=D0=BB=D1=8C=D0=BD=D0=BE</td></tr></tbody></table></td></tr><tr><td style=
+=3D"padding: 0px 0px 12px; vertical-align: top;"><p style=3D"margin: 0; lin=
+e-height: 24px;"><strong>=D0=9A=D1=82=D0=BE =D0=BC=D0=BE=D0=B6=D0=B5=D1=82 =
+=D0=BF=D1=80=D0=BE=D0=B3=D0=BE=D0=BB=D0=BE=D1=81=D0=BE=D0=B2=D0=B0=D1=82=D1=
+=8C</strong></p></td></tr><tr><td style=3D"padding: 0px; vertical-align: to=
+p;"><p style=3D"margin: 0; line-height: 24px;">=D0=9B=D1=8E=D0=B1=D0=BE=D0=
+=B9 =D0=B3=D1=80=D0=B0=D0=B6=D0=B4=D0=B0=D0=BD=D0=B8=D0=BD =D0=A0=D0=A4, =
+=D0=B4=D0=BE=D1=81=D1=82=D0=B8=D0=B3=D1=88=D0=B8=D0=B9 18&nbsp;=D0=BB=D0=B5=
+=D1=82, =D0=BF=D0=BE=D1=81=D1=82=D0=BE=D1=8F=D0=BD=D0=BD=D0=BE =D0=B7=D0=B0=
+=D1=80=D0=B5=D0=B3=D0=B8=D1=81=D1=82=D1=80=D0=B8=D1=80=D0=BE=D0=B2=D0=B0=D0=
+=BD=D0=BD=D1=8B=D0=B9 =D0=BF=D0=BE =D0=BC=D0=B5=D1=81=D1=82=D1=83 =D0=B6=D0=
+=B8=D1=82=D0=B5=D0=BB=D1=8C=D1=81=D1=82=D0=B2=D0=B0 =D0=B2&nbsp;=D1=82=D0=
+=BE=D0=BC =D1=80=D0=B5=D0=B3=D0=B8=D0=BE=D0=BD=D0=B5, =D0=B7=D0=B0&nbsp;=D0=
+=BD=D0=B0=D1=81=D0=B5=D0=BB=D1=91=D0=BD=D0=BD=D1=8B=D0=B9 =D0=BF=D1=83=D0=
+=BD=D0=BA=D1=82 =D0=BA=D0=BE=D1=82=D0=BE=D1=80=D0=BE=D0=B3=D0=BE =D0=B3=D0=
+=BE=D0=BB=D0=BE=D1=81=D1=83=D0=B5=D1=82. =D0=96=D0=B8=D1=82=D0=B5=D0=BB=D0=
+=B8 =D0=9C=D0=BE=D1=81=D0=BA=D0=B2=D1=8B =D0=B8&nbsp;=D0=A1=D0=B0=D0=BD=D0=
+=BA=D1=82-=D0=9F=D0=B5=D1=82=D0=B5=D1=80=D0=B1=D1=83=D1=80=D0=B3=D0=B0 =D0=
+=B2&nbsp;=D0=B3=D0=BE=D0=BB=D0=BE=D1=81=D0=BE=D0=B2=D0=B0=D0=BD=D0=B8=D0=B8=
+ =D0=BD=D0=B5&nbsp;=D1=83=D1=87=D0=B0=D1=81=D1=82=D0=B2=D1=83=D1=8E=D1=82<b=
+r><br>=D0=92 2027 =D0=B3=D0=BE=D0=B4=D1=83 =D0=BD=D0=B0 =D0=93=D0=BE=D1=81=
+=D1=83=D1=81=D0=BB=D1=83=D0=B3=D0=B0=D1=85 =D0=BE=D0=BF=D1=83=D0=B1=D0=BB=
+=D0=B8=D0=BA=D1=83=D1=8E=D1=82 =D1=81=D0=BF=D0=B8=D1=81=D0=BE=D0=BA =D0=BD=
+=D0=B0=D1=81=D0=B5=D0=BB=D1=91=D0=BD=D0=BD=D1=8B=D1=85 =D0=BF=D1=83=D0=BD=
+=D0=BA=D1=82=D0=BE=D0=B2, =D0=BA=D0=BE=D1=82=D0=BE=D1=80=D1=8B=D0=B5 =D0=BF=
+=D0=BE=D0=B4=D0=BA=D0=BB=D1=8E=D1=87=D0=B0=D1=82 =D0=BA&nbsp;=D0=BC=D0=BE=
+=D0=B1=D0=B8=D0=BB=D1=8C=D0=BD=D0=BE=D0=BC=D1=83 =D0=B8=D0=BD=D1=82=D0=B5=
+=D1=80=D0=BD=D0=B5=D1=82=D1=83 =D0=BF=D0=BE&nbsp;=D1=80=D0=B5=D0=B7=D1=83=
+=D0=BB=D1=8C=D1=82=D0=B0=D1=82=D0=B0=D0=BC =D0=B3=D0=BE=D0=BB=D0=BE=D1=81=
+=D0=BE=D0=B2=D0=B0=D0=BD=D0=B8=D1=8F 2026 =D0=B3=D0=BE=D0=B4=D0=B0</p></td>=
+</tr></tbody></table>
+                                                            </td>
+                                                        </tr>
+                                         <tr>
+                                                            <td align=3D"ce=
+nter" style=3D"padding: 32px 30px 32px 30px;">
+                                                                <div>
+                                                                    <!--[if=
+ mso]>
+                                                                        <ta=
+ble border=3D"0" cellpadding=3D"0" cellspacing=3D"0">
+                                                                           =
+ <tr>
+                                                                           =
+     <td style=3D"width:40px; height:52px;">
+                                                                           =
+         <a href=3D"https://www.gosuslugi.ru/ref?t=3Dm&m=3D70475586593&c=3D=
+VOTE_MOB_INET_26&to=3Dhttps%3A%2F%2Fpos.gosuslugi.ru%2Flkp%2Fpodklyuchenie-=
+interneta-malym-naselyonnym-punktam-2026%2F&hTo=3D941449576e95b383882ec4cbc=
+ee2a34f27820d9f0e0392c0b27d8eaa4fa7f139&_=3D0.25495444129501643" target=3D"=
+_blank" style=3D"display:inline-block; text-decoration:none;" width=3D"100%=
+" height=3D"100%">
+                                                                           =
+             <img src=3D"https://gu-st.ru/content/mail/button_left_2x.png" =
+alt=3D"=D0=9A=D0=BD=D0=BE=D0=BF=D0=BA=D0=B0" width=3D"40" height=3D"52" bor=
+der=3D"0"/>
+                                                                           =
+         </a>
+                                                                           =
+     </td>
+                                                                           =
+     <td nowrap style=3D"width:auto; height:52px; background-color:#0D4CD3;=
+ color:#FFFFFF; font-family:Arial,sans-serif; font-size:16px; line-height:2=
+4px;">
+                                                                           =
+         <a href=3D"https://www.gosuslugi.ru/ref?t=3Dm&m=3D70475586593&c=3D=
+VOTE_MOB_INET_26&to=3Dhttps%3A%2F%2Fpos.gosuslugi.ru%2Flkp%2Fpodklyuchenie-=
+interneta-malym-naselyonnym-punktam-2026%2F&hTo=3D941449576e95b383882ec4cbc=
+ee2a34f27820d9f0e0392c0b27d8eaa4fa7f139&_=3D0.8863324357926119" target=3D"_=
+blank" style=3D"display:inline-block; text-decoration:none; color:#FFFFFF; =
+line-height:52px;" width=3D"100%" height=3D"100%">=D0=9F=D1=80=D0=BE=D0=B3=
+=D0=BE=D0=BB=D0=BE=D1=81=D0=BE=D0=B2=D0=B0=D1=82=D1=8C</a>
+                                                                           =
+     </td>
+                                                                           =
+     <td style=3D"width:40px; height:52px;">
+                                                                           =
+         <a href=3D"https://www.gosuslugi.ru/ref?t=3Dm&m=3D70475586593&c=3D=
+VOTE_MOB_INET_26&to=3Dhttps%3A%2F%2Fpos.gosuslugi.ru%2Flkp%2Fpodklyuchenie-=
+interneta-malym-naselyonnym-punktam-2026%2F&hTo=3D941449576e95b383882ec4cbc=
+ee2a34f27820d9f0e0392c0b27d8eaa4fa7f139&_=3D0.817453146008395" target=3D"_b=
+lank" style=3D"display:inline-block; text-decoration:none;" width=3D"100%" =
+height=3D"100%">
+                                                                           =
+             <img src=3D"https://gu-st.ru/content/mail/button_right_2x.png"=
+ alt=3D"=D0=9A=D0=BD=D0=BE=D0=BF=D0=BA=D0=B0" width=3D"40" height=3D"52" bo=
+rder=3D"0"/>
+                                                                           =
+         </a>
+                                                                           =
+     </td>
+                                                                           =
+ </tr>
+                                                                        </t=
+able>
+                                                                    <![endi=
+f]-->
+                                                                    <!--[if=
+ !mso]> <!-->
+                                                                    <a href=
+=3D"https://www.gosuslugi.ru/ref?t=3Dm&m=3D70475586593&c=3DVOTE_MOB_INET_26=
+&to=3Dhttps%3A%2F%2Fpos.gosuslugi.ru%2Flkp%2Fpodklyuchenie-interneta-malym-=
+naselyonnym-punktam-2026%2F&hTo=3D941449576e95b383882ec4cbcee2a34f27820d9f0=
+e0392c0b27d8eaa4fa7f139&_=3D0.057700085553773484" target=3D"_blank" style=
+=3D"display:inline-block; padding: 14px 40px; border-radius:8px; background=
+-color:#0D4CD3; color:#FFFFFF; font-family:Arial,sans-serif; font-size:16px=
+; line-height:24px; text-decoration:none; -webkit-text-size-adjust:none;">
+                                                                        =D0=
+=9F=D1=80=D0=BE=D0=B3=D0=BE=D0=BB=D0=BE=D1=81=D0=BE=D0=B2=D0=B0=D1=82=D1=8C
+                                                                    </a>
+                                                                    <!-- <!=
+[endif]-->
+                                                                </div>
+                                                            </td>
+                                                        </tr>
+                                                    </tbody></table>
+                                                </td>
+                                                <td bgcolor=3D"#F5F7FA" sty=
+le=3D"width:5%;"></td>
+                                            </tr>
+                                        </tbody></table>
+                                    </td>
+                                </tr>
+                            </tbody></table>
+                     =20
+                        </td>
+                    </tr>
+                   <td bgcolor=3D"#F5F7FA" style=3D"width:100%;"><tr>
+<td align=3D"center">
+<table bgcolor=3D"#F5F7FA" border=3D"0" cellpadding=3D"0" cellspacing=3D"0"=
+ style=3D"width:100%;">
+<tr>
+<td align=3D"center" style=3D"width:100%; padding-bottom: 30px; padding-top=
+: 32px;">
+<img src=3D"https://gu-st.ru/content/mail/logo_center.png" alt=3D"=D0=93=D0=
+=BE=D1=81=D1=83=D1=81=D0=BB=D1=83=D0=B3=D0=B8 =D0=BF=D1=80=D0=BE=D1=89=D0=
+=B5 =D1=87=D0=B5=D0=BC =D0=BA=D0=B0=D0=B6=D0=B5=D1=82=D1=81=D1=8F" width=3D=
+"169" height=3D"44" border=3D"0">
+</td>
+</tr>
+<tr>
+<td align=3D"center" style=3D"padding-bottom: 32px;">
+
+<table bgcolor=3D"transparent" border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"width:100%; font-family:Arial,sans-serif; font-size:14px; l=
+ine-height:20px; color: #86909C">
+<tr>
+<td align=3D"center" style=3D"padding: 0 0 12px 0; font-family:Arial,sans-s=
+erif; font-size:14px; line-height:20px; color:#86909C;">
+=D0=A1=D0=BA=D0=B0=D1=87=D0=B0=D1=82=D1=8C =D0=BF=D1=80=D0=B8=D0=BB=D0=BE=
+=D0=B6=D0=B5=D0=BD=D0=B8=D0=B5 =C2=AB=D0=93=D0=BE=D1=81=D1=83=D1=81=D0=BB=
+=D1=83=D0=B3=D0=B8=C2=BB
+<img src=3D"https://www.gosuslugi.ru/api/notification/v1/wr/4VqFCv7SXt6zZQZ=
+9Z3GmaLrNZF3Z_CvKxjvT14s8VHtKvlxetC-4onD3mm6x5oRJ974CB4tie3C4wosNSIwmWyvfFl=
+hXxHQCgKP8aHeWTDXEO8E64MZnB--kVNAeXPwo9fkRpR5Oz_g" style=3D"margin: 0; disp=
+lay:none !important; max-height: 0px; max-width: 0px; opacity: 0; overflow:=
+ hidden;" width=3D"1" height=3D"1" opacity=3D"0" />
+</td>
+</tr>
+<tr>
+<td align=3D"center" style=3D"padding: 0 20px 20px 20px;">
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" style=3D"width:100%=
+;">
+<tr>
+<td align=3D"center" style=3D"padding-bottom: 12px; line-height: 0px;">
+<a href=3D"https://www.gosuslugi.ru/ref?t=3Dm&m=3D70475586593&c=3DVOTE_MOB_=
+INET_26&to=3Dhttps%3A%2F%2Fapps.rustore.ru%2Fapp%2Fru.rostel%3Fmt_click_id%=
+3Dmt-msrds8-1661506776-4045232346%26utm_source%3Demail%26utm_medium%3Drusto=
+re%26utm_campaign%3Dfooter&hTo=3D7cc24e0d1efe3ae3245641b266ff6255985ce85d4f=
+33ee65ffea9708fc054cb7&_=3D0.20376582436500212" target=3D"_blank" style=3D"=
+display: inline-block; text-decoration: none;">
+<img src=3D"https://gu-st.ru/content/IconsMP/RuStore.png"
+alt=3D"RuStore"
+width=3D"135"
+height=3D"40"
+border=3D"0">
+</a>
+</td>
+</tr>
+<tr>
+<td align=3D"center" style=3D"padding: 0 26px; line-height: 0px;"><!--[if m=
+so]><table width=3D"437" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" s=
+tyle=3D"border-collapse:collapse;">
+<tr><td align=3D"center" style=3D"padding-bottom: 12px;><![endif]--><a href=
+=3D"https://www.gosuslugi.ru/ref?t=3Dm&m=3D70475586593&c=3DVOTE_MOB_INET_26=
+&to=3Dhttps%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dru.rost=
+el%26hl%3Dru%26gl%3DUS%26utm_source%3Demail%26utm_medium%3Dgoogleplay%26utm=
+_campaign%3Dfooter&hTo=3D15d2714ec56978c825dc08f37b4a3fd2f7b6898c8e89bea3f0=
+1b76108ddf5505&_=3D0.2690750290736902" target=3D"_blank" style=3D"display: =
+inline-block; text-decoration: none; padding: 0 6px 12px;"><img src=3D"http=
+s://gu-st.ru/content/IconsMP/GooglePlay.png"
+alt=3D"Google Play"
+width=3D"135"
+height=3D"40"
+border=3D"0">
+</a><!--[if mso]></td><td align=3D"center" style=3D"padding-bottom: 12px;><=
+![endif]--><a href=3D"https://www.gosuslugi.ru/ref?t=3Dm&m=3D70475586593&c=
+=3DVOTE_MOB_INET_26&to=3Dhttps%3A%2F%2Fapps.apple.com%2Fru%2Fapp%2F%25D0%25=
+B3%25D0%25BE%25D1%2581%25D1%2583%25D1%2581%25D0%25BB%25D1%2583%25D0%25B3%25=
+D0%25B8%2Fid1367959794%3Futm_source%3Demail%26utm_medium%3Dappstore%26utm_c=
+ampaign%3Dfooter&hTo=3Df657a59639f6f8acdef6e172bebfe8b5b3aadc6e62737202f5cb=
+8d69d0674bbc&_=3D0.948147105773662" target=3D"_blank" style=3D"display: inl=
+ine-block; text-decoration: none; padding: 0 6px 12px;"><img src=3D"https:/=
+/gu-st.ru/content/IconsMP/AppStore.png"
+alt=3D"App Store"
+width=3D"135"
+height=3D"40"
+border=3D"0">
+</a><!--[if mso]></td><td align=3D"center" style=3D"padding-bottom: 12px;><=
+![endif]--><a href=3D"https://www.gosuslugi.ru/ref?t=3Dm&m=3D70475586593&c=
+=3DVOTE_MOB_INET_26&to=3Dhttps%3A%2F%2Fappgallery.huawei.com%2F%23%2Fapp%2F=
+C101280309%3Futm_source%3Demail%26utm_medium%3Dstore%26utm_campaign%3Dhuawe=
+i&hTo=3D640c17f95ccc1cf0d7f5c7595c22db4566b4cbccd1785fa328198bb1c15b2ecc&_=
+=3D0.25371965939259666" target=3D"_blank" style=3D"display: inline-block; t=
+ext-decoration: none; padding: 0 6px 12px;"><img src=3D"https://gu-st.ru/co=
+ntent/IconsMP/AppGallery.png"
+alt=3D"Huawei"
+width=3D"135"
+height=3D"40"
+border=3D"0">
+</a><!--[if mso]></td></tr></table><![endif]-->
+</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td nowrap align=3D"center" style=3D"font-family:Arial,sans-serif; font-siz=
+e:14px; line-height:20px; color:#86909C; white-space:nowrap;">
+=D0=A1=D0=BB=D0=B5=D0=B4=D0=B8=D1=82=D0=B5 =D0=B7=D0=B0&nbsp;=D0=BD=D0=BE=
+=D0=B2=D0=BE=D1=81=D1=82=D1=8F=D0=BC=D0=B8 =D0=B2&nbsp;=D1=81=D0=BE=D1=86=
+=D1=81=D0=B5=D1=82=D1=8F=D1=85
+</td>
+</tr>
+<tr>
+<td align=3D"center" style=3D"padding: 12px 0 32px 0;">
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0">
+<tr>
+<td style=3D"padding:0 10px 0 0;">
+<a href=3D"https://www.gosuslugi.ru/ref?t=3Dm&m=3D70475586593&c=3DVOTE_MOB_=
+INET_26&to=3Dhttps%3A%2F%2Fmax.ru%2Fgosuslugi%3Futm_source%3Demail%26utm_me=
+dium%3Dsocial_media%26utm_campaign%3Dfooter&hTo=3D38853101234189cd47b3f2d6f=
+c1d5c04f34f673447411cddb8d5bb450bd22fdc&_=3D0.24581080199660266" style=3D"d=
+isplay:inline-block; width:32px; height:32px; vertical-align:top; text-deco=
+ration: none;">
+<img src=3D"https://gu-st.ru/content/mail/icons/max.png"
+width=3D"32"
+height=3D"32"
+alt=3D"=D0=9C=D0=90=D0=A5"/>
+</a>
+</td>
+<td style=3D"padding:0 10px;">
+<a href=3D"https://www.gosuslugi.ru/ref?t=3Dm&m=3D70475586593&c=3DVOTE_MOB_=
+INET_26&to=3Dhttps%3A%2F%2Fvk.com%2Fgosuslugi%3Futm_source%3Demail%26utm_me=
+dium%3Dsocial_media%26utm_campaign%3Dfooter&hTo=3D16d8c0525784d58bfaee650be=
+e07508c2c9616fe4513bcb581c7cf2b44fb2bad&_=3D0.03555101742556066" style=3D"d=
+isplay:inline-block; width:32px; height:32px; vertical-align:top; text-deco=
+ration: none;">
+<img src=3D"https://gu-st.ru/content/mail/icons/vk_v2.png"
+width=3D"32"
+height=3D"32"
+alt=3D"=D0=92=D0=BA=D0=BE=D0=BD=D1=82=D0=B0=D0=BA=D1=82=D0=B5"/>
+</a>
+</td>
+<td style=3D"padding:0 10px;">
+<a href=3D"https://www.gosuslugi.ru/ref?t=3Dm&m=3D70475586593&c=3DVOTE_MOB_=
+INET_26&to=3Dhttps%3A%2F%2Fok.ru%2Fgosuslugi%3Futm_source%3Demail%26utm_med=
+ium%3Dsocial_media%26utm_campaign%3Dfooter&hTo=3D4ed69d454ef971312aeaf3af82=
+2554b551f35e884e0232654094fe7af95b6973&_=3D0.06665867018147598" style=3D"di=
+splay:inline-block; width:32px; height:32px; vertical-align:top; text-decor=
+ation: none;">
+<img src=3D"https://gu-st.ru/content/mail/icons/ok_v2.png"
+width=3D"32"
+height=3D"32"
+alt=3D"=D0=9E=D0=B4=D0=BD=D0=BE=D0=BA=D0=BB=D0=B0=D1=81=D1=81=D0=BD=D0=B8=
+=D0=BA=D0=B8"/>
+</a>
+</td>
+<td style=3D"padding:0 0 0 10px;">
+<a href=3D"https://www.gosuslugi.ru/ref?t=3Dm&m=3D70475586593&c=3DVOTE_MOB_=
+INET_26&to=3Dhttps%3A%2F%2Frutube.ru%2Fu%2Fgosuslugi%2F%3Futm_source%3Demai=
+l%26utm_medium%3Dsocial%26utm_campaign%3Dfooter&hTo=3D96f1cfb4b23a3f406c5f8=
+ae5192fda4911378bbfa6788b018a71bd95bed67c5b&_=3D0.5571069070639628" style=
+=3D"display:inline-block; width:32px; height:32px; vertical-align:top; text=
+-decoration: none;">
+<img src=3D"https://gu-st.ru/content/mail/icons/rt_v3.png"
+width=3D"32"
+height=3D"32"
+alt=3D"Rutube"/>
+</a>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td align=3D"center" style=3D"padding: 0 8% 32px 8%; font-family:Arial,sans=
+-serif; font-size:14px; line-height:20px; color:#86909C;">
+=D0=90&nbsp;=D1=82=D0=B0=D0=BA=D0=B6=D0=B5 =D0=BF=D0=BE=D0=B4=D0=BF=D0=B8=
+=D1=81=D1=8B=D0=B2=D0=B0=D0=B9=D1=82=D0=B5=D1=81=D1=8C <a href=3D"https://w=
+ww.gosuslugi.ru/ref?t=3Dm&m=3D70475586593&c=3DVOTE_MOB_INET_26&to=3Dhttps%3=
+A%2F%2Fmax.ru%2Fmintsifry&hTo=3D87ac6451dc23af317ca10f7c30c449a3019e93a484e=
+9bef7ccbc82a001d93f6f&_=3D0.010521150312526428" style=3D"text-decoration:no=
+ne; color: #0D4CD3;">=D0=BD=D0=B0&nbsp;=D0=BA=D0=B0=D0=BD=D0=B0=D0=BB =D0=
+=9C=D0=B8=D0=BD=D1=86=D0=B8=D1=84=D1=80=D1=8B <span style=3D"white-space: n=
+owrap;">=D0=B2&nbsp;MAX</span></a>
+</td>
+</tr>
+<tr>
+<td align=3D"center" style=3D"padding: 0 8% 0 8%; font-family:Arial,sans-se=
+rif; font-size:14px; line-height:20px; color: #86909C">
+=D0=92=D1=8B =D0=BF=D0=BE=D0=BB=D1=83=D1=87=D0=B8=D0=BB=D0=B8 =D1=8D=D1=82=
+=D0=BE =D0=BF=D0=B8=D1=81=D1=8C=D0=BC=D0=BE, =D0=BF=D0=BE=D1=82=D0=BE=D0=BC=
+=D1=83 =D1=87=D1=82=D0=BE <span style=3D" white-space: nowrap;">=D0=B2=D1=
+=8B=D1=80=D0=B0=D0=B7=D0=B8=D0=BB=D0=B8</span> =D1=81=D0=B2=D0=BE=D1=91 =D1=
+=81=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=B8=D0=B5 =D0=BF=D0=BE=D0=BB=D1=83=D1=
+=87=D0=B0=D1=82=D1=8C =D1=81=D0=BE=D0=BE=D0=B1=D1=89=D0=B5=D0=BD=D0=B8=D1=
+=8F <span style=3D"white-space: nowrap;">=D0=BE=D1=82&nbsp;=D0=93=D0=BE=D1=
+=81=D1=83=D1=81=D0=BB=D1=83=D0=B3</span>. <a href=3D"https://www.gosuslugi.=
+ru/ref?t=3Dm&m=3D70475586593&c=3DVOTE_MOB_INET_26&to=3Dhttps%3A%2F%2Flk.gos=
+uslugi.ru%2Fsettings%2Fnotifications&hTo=3D51d51588fed6d7bf0eed74063678c774=
+4bdd8a41f50d08adbac05a74334c8652&_=3D0.6126662909880224" target=3D"_blank" =
+style=3D"color: #86909C; text-decoration: underline; white-space: nowrap;">=
+=D0=9E=D1=82=D0=BF=D0=B8=D1=81=D0=B0=D1=82=D1=8C=D1=81=D1=8F&nbsp;=D0=BE=D1=
+=82&nbsp;=D1=80=D0=B0=D1=81=D1=81=D1=8B=D0=BB=D0=BE=D0=BA</a>
+</td>
+</tr>
+</table>
+
+</td>
+</tr>
+</table>
+</td>
+</tr></td>
+                </tbody></table>
+                <!--[if mso]>
+                </td></tr></table>
+                <![endif]-->
+            </td>
+        </tr>
+    </tbody></table>
+    </body></html>

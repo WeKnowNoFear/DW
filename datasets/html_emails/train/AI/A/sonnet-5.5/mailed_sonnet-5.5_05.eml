@@ -1,0 +1,127 @@
+From: DataHarbor <events@dataharbor.dev>
+To: sam.lee@example.com
+Subject: Free webinar: Scaling Postgres in 2026 (Nov 12, 5pm CET)
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en">
+<head>
+<meta charset=3D"utf-8">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1">
+<title>Scaling Postgres in 2026</title>
+<style>
+  body { margin:0; padding:0; background:#eef2f7; font-family: 'Segoe UI', Ar=
+ial, sans-serif; color:#1b2433; }
+  .wrap { max-width:600px; margin:0 auto; background:#ffffff; }
+  .header { background:#0f2b46; color:#fff; padding:22px 30px; font-size:20px=
+; font-weight:bold; }
+  .header span { color:#4fd1c5; }
+  .hero { background:#0f2b46; color:#fff; padding:10px 30px 40px; }
+  .hero .pill { display:inline-block; background:#4fd1c5; color:#0f2b46; font=
+-size:12px; font-weight:bold; padding:4px 12px; border-radius:20px; text-tran=
+sform:uppercase; letter-spacing:1px; }
+  .hero h1 { font-size:34px; line-height:1.2; margin:16px 0 12px; }
+  .hero p { margin:0; font-size:16px; line-height:1.6; color:#c8d6e5; }
+  .when { background:#f5f9fc; padding:20px 30px; border-bottom:1px solid #e1e=
+8f0; }
+  .when td { font-size:15px; padding:4px 0; }
+  .when .k { color:#6a7a8c; width:90px; }
+  .section { padding:28px 30px 8px; }
+  h2 { font-size:20px; margin:0 0 14px; color:#0f2b46; }
+  ul.agenda { list-style:none; padding:0; margin:0; }
+  ul.agenda li { padding:10px 0; border-bottom:1px solid #e8edf3; font-size:1=
+5px; line-height:1.5; }
+  ul.agenda b { color:#0f8b8d; display:inline-block; width:56px; }
+  .speaker td { vertical-align:top; }
+  .avatar { width:64px; height:64px; border-radius:50%; background:#4fd1c5; c=
+olor:#0f2b46; text-align:center; line-height:64px; font-weight:bold; font-siz=
+e:22px; }
+  .speaker p { margin:0; font-size:14px; line-height:1.6; color:#3d4b5e; }
+  .cta { text-align:center; padding:30px; }
+  .btn { display:inline-block; background:#0f8b8d; color:#fff !important; tex=
+t-decoration:none; padding:15px 38px; border-radius:6px; font-weight:bold; fo=
+nt-size:16px; }
+  .footer { background:#f5f9fc; padding:22px 30px; text-align:center; font-si=
+ze:12px; color:#6a7a8c; line-height:1.7; }
+  .footer a { color:#0f8b8d; }
+</style>
+</head>
+<body>
+<div class=3D"wrap">
+  <div class=3D"header">Data<span>Harbor</span></div>
+  <div class=3D"hero">
+    <span class=3D"pill">Free webinar</span>
+    <h1>Scaling Postgres in 2026</h1>
+    <p>Practical patterns for growing from one instance to a fleet, without r=
+ewriting your app or losing sleep.</p>
+  </div>
+
+  <div class=3D"when">
+    <table role=3D"presentation">
+      <tr><td class=3D"k">Date</td><td><strong>Thursday, November 12</strong>=
+</td></tr>
+      <tr><td class=3D"k">Time</td><td><strong>5:00 pm CET</strong> (4:00 pm =
+UTC)</td></tr>
+      <tr><td class=3D"k">Where</td><td>Online, link sent after you register<=
+/td></tr>
+    </table>
+  </div>
+
+  <div class=3D"section">
+    <h2>What we'll cover</h2>
+    <ul class=3D"agenda">
+      <li><b>5:00</b> Welcome and what "scale" really means for Postgres</li>
+      <li><b>5:10</b> Connection pooling, partitioning and index strategy</li>
+      <li><b>5:30</b> Read replicas, logical replication and failover</li>
+      <li><b>5:45</b> Live demo: taking a 2 TB database from slow to steady</=
+li>
+      <li><b>6:00</b> Q&amp;A</li>
+    </ul>
+  </div>
+
+  <div class=3D"section">
+    <h2>Your speaker</h2>
+    <table class=3D"speaker" role=3D"presentation" width=3D"100%">
+      <tr>
+        <td width=3D"80"><div class=3D"avatar">EV</div></td>
+        <td>
+          <p><strong>Elena Vasquez</strong>, Principal Database Engineer at D=
+ataHarbor</p>
+          <p>Elena has spent 12 years running Postgres in production for fint=
+ech and logistics companies, and is a regular speaker at PGConf Europe.</p>
+        </td>
+      </tr>
+    </table>
+  </div>
+
+  <div class=3D"cta">
+    <a class=3D"btn" href=3D"https://u57240691.ct.sendgrid.net/ls/click?upn=
+=3DWL-zd9TyRAuIAQUoEyCi0VIzrFxJ1CSTp1_y_89ugND_pIs7oW2O1KTUBuHcAI-3ZMVINa1YMt=
+RBuyYDadjm-woyycvedT2R5vz2p0gj2inF3Ih0QeUjNfL_-ETeEpM6LiXCxvOT0CD20axCQsl_rnp=
+wiFdPjct6kcTlH61gQWrFBeG65ZRI">Save my seat</a>
+    <p style=3D"font-size:13px;color:#6a7a8c;margin:14px 0 0;">Can't make it =
+live? Register and we'll send the recording.</p>
+  </div>
+
+  <div class=3D"footer">
+    DataHarbor &middot; Keizersgracht 120, 1015 CW Amsterdam<br>
+    <a href=3D"https://u57240691.ct.sendgrid.net/ls/click?upn=3DzHXJPtPHZA9AF=
+CbfCaI6mWZtEKwUFfpqlKbanlrSrg-n_LmMXS11E5f_eHE8y6VkGEVEPSH2vqtM6ZXeh-NaltWnCV=
+mVmMmVMhhNZQ3aGXVIIOW77UV2iuFLcfkPrwdLdlTd93vIvcmsn6rxfMCGwxdrMkU768BKoE5tAf6=
+CO_mBXi47G_UA">dataharbor.dev</a> &middot;
+    <a href=3D"https://u57240691.ct.sendgrid.net/ls/click?upn=3DUuPOFOPRpOInL=
+F1gKE_qKEaLZe2HpMMtUgWyF_Q-gmPTca2zRKQISaPxXSE9fG80hTYEOgTmEJNdx6UUH-gpJwRcEz=
+2FWCMetnpdISMfKXdYUyNBc203zNp1WgVP_5yfHTRLy1xCykBjtjfppfB-8yde5_mZ5b1X3Mzzl3P=
+eBCix-rLfnIgU">Unsubscribe</a>
+  </div>
+</div>
+<img src=3D"https://u57240691.ct.sendgrid.net/wf/open?upn=3DNzDJWH9FKFOB-wVbl=
+RDVK0tceAxCeuborWZho-DTPUUTgSml7WlMuX1rLND0_9aGllcfgwYJnzP9HTZIrVt-RBl4-iaUD4=
+wT0SXCA_zGyNjhdddvGwcjq57WdXYrVV88LMomqNKwl9w-GtjGhK8lz39o3i1LjtXEq5NlNSSa7EB=
+zf9fCuJvUt_hL5DJNNXALXH9G3RpFmkbjVqvjlSTjuz20XewD" width=3D"1" height=3D"1" b=
+order=3D"0" alt=3D"" style=3D"height:1px !important;width:1px !important;bord=
+er-width:0 !important;margin:0 !important;padding:0 !important"></body>
+</html>

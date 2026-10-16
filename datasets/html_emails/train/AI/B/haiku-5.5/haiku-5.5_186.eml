@@ -1,0 +1,76 @@
+From: Академия Заречье <noreply@zarechye-academy.org>
+To: customer@example.com
+Subject: аккаунт создан, подтвердите email
+Date: Sat, 10 Oct 2026 09:12:00 +0300
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Аккаунт создан</title>
+<style type="text/css">
+body, #bodyTable { margin: 0; padding: 0; width: 100% !important; background-color: #eef2f7; }
+table { border-collapse: collapse; }
+img { border: 0; outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; }
+a { color: #1f4e8c; }
+@media only screen and (max-width: 480px) {
+  .container { width: 100% !important; }
+  .content-pad { padding: 20px !important; }
+  .btn a { display: block !important; }
+}
+</style>
+</head>
+<body style="margin:0; padding:0; background-color:#eef2f7;">
+<div style="display:none; font-size:1px; line-height:1px; max-height:0; max-width:0; opacity:0; overflow:hidden;">Остался один шаг: подтвердите email, чтобы войти в личный кабинет выпускника.</div>
+<table id="bodyTable" width="100%" border="0" cellpadding="0" cellspacing="0" style="background-color:#eef2f7;">
+  <tr>
+    <td align="center" valign="top" style="padding: 24px 10px;">
+      <table class="container" width="600" border="0" cellpadding="0" cellspacing="0" style="width:600px; max-width:600px; background-color:#ffffff; border-radius:6px;">
+        <tr>
+          <td style="background-color:#1f4e8c; padding:22px 30px; border-radius:6px 6px 0 0;" align="left">
+            <span style="font-family: Georgia, 'Times New Roman', serif; font-size:20px; color:#ffffff; font-weight:bold;">Академия Заречье</span><br>
+            <span style="font-family: Arial, Helvetica, sans-serif; font-size:12px; color:#c9d8ec;">Сообщество выпускников</span>
+          </td>
+        </tr>
+        <tr>
+          <td class="content-pad" style="padding:32px 30px 10px 30px; font-family: Arial, Helvetica, sans-serif; font-size:15px; line-height:22px; color:#2b2b2b;" align="left">
+            <h1 style="margin:0 0 16px 0; font-family: Georgia, 'Times New Roman', serif; font-size:24px; line-height:30px; color:#1f4e8c;">Здравствуйте!</h1>
+            <p style="margin:0 0 14px 0;">Мы рады приветствовать вас в сообществе выпускников Академии Заречье. Ваш аккаунт успешно создан.</p>
+            <p style="margin:0 0 14px 0;">Чтобы активировать его и получить доступ к архиву событий, встречам выпускников и каталогу наставников, подтвердите адрес электронной почты.</p>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding:10px 30px 24px 30px;" align="left">
+            <table class="btn" border="0" cellpadding="0" cellspacing="0">
+              <tr>
+                <td align="center" style="background-color:#1f4e8c; border-radius:4px;">
+                  <a href="https://zarechye-academy.org/confirm?token=7f3c2a9e" target="_blank" style="display:inline-block; padding:13px 30px; font-family: Arial, Helvetica, sans-serif; font-size:16px; font-weight:bold; color:#ffffff; text-decoration:none;">Подтвердить email</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td class="content-pad" style="padding:0 30px 20px 30px; font-family: Arial, Helvetica, sans-serif; font-size:13px; line-height:20px; color:#5a5a5a;" align="left">
+            <p style="margin:0 0 10px 0;">Если кнопка не открывается, скопируйте ссылку в адресную строку браузера:<br>
+            <a href="https://zarechye-academy.org/confirm?token=7f3c2a9e" target="_blank" style="color:#1f4e8c; word-break:break-all;">https://zarechye-academy.org/confirm?token=7f3c2a9e</a></p>
+            <p style="margin:0;">Ссылка действительна 48 часов. Если вы не регистрировались на сайте, просто проигнорируйте это письмо.</p>
+          </td>
+        </tr>
+        <tr>
+          <td style="background-color:#f4f6fa; padding:18px 30px; border-radius:0 0 6px 6px; font-family: Arial, Helvetica, sans-serif; font-size:12px; line-height:18px; color:#7a7a7a;" align="left">
+            Академия Заречье, ул. Лесная, 14, г. Озёрск<br>
+            Вопросы: <a href="mailto:alumni@zarechye-academy.org" style="color:#1f4e8c;">alumni@zarechye-academy.org</a><br>
+            <a href="https://zarechye-academy.org/unsubscribe" style="color:#7a7a7a;">Отписаться от рассылки</a>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+</body>
+</html>

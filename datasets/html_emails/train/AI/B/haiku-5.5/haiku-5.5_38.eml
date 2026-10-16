@@ -1,0 +1,139 @@
+From: Cirrus Cloud <noreply@cirruscloud.com>
+To: customer@example.com
+Subject: Изменены данные профиля вашего аккаунта
+Date: Mon, 05 Oct 2026 12:08:57 +0300
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" >
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+        <meta name="x-apple-disable-message-reformatting" >
+        <title>Cirrus Cloud</title>
+    </head>
+    <body>
+        <table border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #F1F1F1">
+            <tr>
+                <td>
+                    <table border="0" cellpadding="0" cellspacing="0" align="center" width="100%" bgcolor="#F1F1F1">
+                        <tr>
+                            <td align="center" valign="top">
+                                <table border="0" cellpadding="0" cellspacing="0" align="center" width="94%" style="max-width: 600px">
+                                    <tr>
+                                        <td align="center">
+                                            <div class="main-column" style="overflow: hidden; max-width: 600px">
+                                                <table border="0" cellpadding="0" cellspacing="0" width="100%" style="min-width:280px;">
+                                                    <tr>
+                                                        <td height="24">
+                                                            <div style="height:24px;line-height:24px;font-size:24px;">&nbsp;</div>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td align="center">
+                                                            <table style="border-radius: 16px;background-color:#4A6FA5; color:#FFFFFF;" border="0" cellpadding="0" cellspacing="0" width="100%" height="52" align="center">
+                                                                <tr>
+                                                                    <td align="left" valign="middle">
+                                                                        <table border="0" cellpadding="0" cellspacing="0" style="padding: 0 16px">
+                                                                            <tr>
+                                                                                <td align="left" valign="middle">
+                                                                                    <a href="https://cirruscloud.com/?utm_source=emailing&utm_campaign=links&utm_content=console&utm_medium=mail" target="_blank" rel="noopener noreferrer" style="color:#FFFFFF; font-family: Arial, Helvetica, sans-serif; font-size: 20px; font-weight: bold; text-decoration: none;">Cirrus Cloud</a>
+                                                                                </td>
+                                                                            </tr>
+                                                                        </table>
+                                                                    </td>
+                                                                </tr>
+                                                            </table>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td height="24">
+                                                            <div style="height:24px;line-height:24px;font-size:24px;">&nbsp;</div>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>
+                                                            <table style="border-radius: 16px;background-color: #FFFFFF;" border="0" cellpadding="0" cellspacing="0" width="100%">
+                                                                <tr>
+                                                                    <td align="center">
+                                                                        <table border="0" cellpadding="0" cellspacing="0" width="90%">
+                                                                            <tr>
+                                                                                <td height="24"><div style="height:24px;line-height:24px;font-size:24px;">&nbsp;</div></td>
+                                                                            </tr>
+                                                                            <tr>
+                                                                                <td valign="top" align="left"><div style="font-weight: bold; font-family: Arial, Helvetica, Tahoma, sans-serif;margin-bottom:8px;font-size:22px;line-height:26px;color:#262626;">Здравствуйте!</div></td>
+                                                                            </tr>
+                                                                            <tr>
+                                                                                <td valign="top" align="left"><div style="max-width: 536px; font-family: Arial, Helvetica, Tahoma, sans-serif;font-size: 16px;line-height: 20px;color: #262626;">В аккаунте Cirrus Cloud <strong>customer@example.com</strong> изменены данные профиля.</div></td>
+                                                                            </tr>
+                                                                            <tr>
+                                                                                <td height="8"><div style="height:8px;line-height:8px;font-size:8px;">&nbsp;</div></td>
+                                                                            </tr>
+                                                                            <tr>
+                                                                                <td valign="top" align="left">
+                                                                                    <table border="0" cellpadding="0" cellspacing="0" width="100%" style="font-family: Arial, Helvetica, Tahoma, sans-serif;font-size: 16px;line-height: 20px;color: #262626;">
+                                                                                        <tr><td style="padding: 6px 0; color:#7A7A7A; width: 180px;">Имя пользователя</td><td style="padding: 6px 0;">cloud_user_42</td></tr>
+                                                                                        <tr><td style="padding: 6px 0; color:#7A7A7A;">Имя и фамилия</td><td style="padding: 6px 0;">изменены</td></tr>
+                                                                                        <tr><td style="padding: 6px 0; color:#7A7A7A;">Дата изменения</td><td style="padding: 6px 0;">5 октября 2026, 12:05 (МСК)</td></tr>
+                                                                                    </table>
+                                                                                </td>
+                                                                            </tr>
+                                                                            <tr>
+                                                                                <td height="8"><div style="height:8px;line-height:8px;font-size:8px;">&nbsp;</div></td>
+                                                                            </tr>
+                                                                            <tr>
+                                                                                <td valign="top" align="left"><div style="max-width: 536px; font-family: Arial, Helvetica, Tahoma, sans-serif;font-size: 16px;line-height: 20px;color: #262626;">Если изменения вносили вы, ничего делать не нужно. Если нет, <a href="https://cirruscloud.com/support/account-recovery?utm_source=yc_notify&utm_medium=mail&utm_campaign=profile_changed&utm_term=2" style="color:#4A6FA5;text-decoration:none;font-family:Arial,Helvetica,sans-serif;font-size:16px;cursor:pointer;" target="_blank" rel="noopener noreferrer">напишите в службу поддержки</a> как можно скорее.</div></td>
+                                                                            </tr>
+                                                                            <tr>
+                                                                                <td height="8"><div style="height:8px;line-height:8px;font-size:8px;">&nbsp;</div></td>
+                                                                            </tr>
+                                                                        </table>
+                                                                    </td>
+                                                                </tr>
+                                                            </table>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td height="32">
+                                                            <div style="height:32px;line-height:32px;font-size:32px;">&nbsp;</div>
+                                                        </td>
+                                                    </tr>
+                                                </table>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <table border="0" cellpadding="0" cellspacing="0" align="center" width="100%" style="background-color: #FFFFFF;">
+            <tr>
+                <td align="center">
+                    <table border="0" cellpadding="0" cellspacing="0" align="center" width="94%" style="max-width: 600px">
+                        <tr>
+                            <td align="center">
+                                <div style="overflow: hidden; max-width: 600px;">
+                                    <table border="0" cellpadding="0" cellspacing="0" width="90%" style="min-width:280px;">
+                                        <tr>
+                                            <td valign="top" align="left">
+                                                <div style="font-family: Arial, Helvetica, Tahoma, sans-serif; font-size: 12px; line-height: 16px; color: #262626;">
+                                                    Это обязательное уведомление о важных изменениях, связанных с вашим аккаунтом Cirrus Cloud. Настроить подписку на рассылки можно
+                                                    <a style="font-family: Arial, Helvetica, sans-serif;font-size: 12px;text-decoration: none;color: #4A6FA5;" href="https://console.cirruscloud.com/?openSettings=communications&utm_source=emailing&utm_medium=mail&utm_campaign=profile_changed&utm_term=3" target="_blank" rel="noopener noreferrer">здесь</a>.
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </div>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+    </body>
+</html>

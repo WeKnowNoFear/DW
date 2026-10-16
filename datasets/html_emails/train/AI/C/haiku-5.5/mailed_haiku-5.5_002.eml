@@ -1,0 +1,128 @@
+From: Matafi <noreply@matafi.app>
+To: customer@example.com
+Subject: Confirm your email to start with Matafi
+Date: Sat, 10 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en" xmlns=3D"http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset=3D"utf-8">
+  <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1">
+  <meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge">
+  <title>Confirm your email</title>
+  <style type=3D"text/css">
+    table, td { mso-table-lspace:0pt; mso-table-rspace:0pt; border-collapse:c=
+ollapse; }
+    img { border:0; display:block; outline:none; text-decoration:none; }
+    @media only screen and (max-width:480px) {
+      .container { width:100% !important; }
+      .px { padding-left:20px !important; padding-right:20px !important; }
+      .h1 { font-size:24px !important; }
+    }
+  </style>
+</head>
+<body style=3D"margin:0; padding:0; background-color:#f5f1ea; font-family:Geo=
+rgia, 'Times New Roman', serif; color:#2e2a25;">
+  <div style=3D"display:none; max-height:0; overflow:hidden; opacity:0; font-=
+size:1px; line-height:1px; color:#f5f1ea;">
+    Welcome to Matafi! Confirm your email address to book your first class.
+  </div>
+  <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=
+=3D"0" border=3D"0" style=3D"background-color:#f5f1ea;">
+    <tr>
+      <td align=3D"center" style=3D"padding:40px 12px;">
+        <table role=3D"presentation" class=3D"container" width=3D"560" cellpa=
+dding=3D"0" cellspacing=3D"0" border=3D"0" style=3D"width:560px; max-width:56=
+0px; background-color:#ffffff; border-radius:12px;">
+          <tr>
+            <td class=3D"px" align=3D"center" style=3D"padding:36px 32px 12px=
+ 32px;">
+              <span style=3D"font-family:Arial, Helvetica, sans-serif; font-s=
+ize:13px; letter-spacing:4px; text-transform:uppercase; color:#7a8f6d;">Mataf=
+i Yoga</span>
+            </td>
+          </tr>
+          <tr>
+            <td class=3D"px" style=3D"padding:16px 40px 8px 40px;">
+              <h1 class=3D"h1" style=3D"margin:0 0 16px 0; font-size:28px; li=
+ne-height:34px; font-weight:normal; color:#2e2a25; text-align:center;">Welcom=
+e, let's confirm your email</h1>
+              <p style=3D"margin:0 0 20px 0; font-family:Arial, Helvetica, sa=
+ns-serif; font-size:15px; line-height:24px; color:#5b544b; text-align:center;=
+">
+                Thanks for joining the Matafi studio. Please confirm your ema=
+il address so we can keep you updated about classes, schedules and your booki=
+ngs.
+              </p>
+            </td>
+          </tr>
+          <tr>
+            <td class=3D"px" align=3D"center" style=3D"padding:8px 40px 28px =
+40px;">
+              <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0=
+" border=3D"0">
+                <tr>
+                  <td align=3D"center" bgcolor=3D"#7a8f6d" style=3D"border-ra=
+dius:30px;">
+                    <a href=3D"https://click.mailerlite.com/link/c/ZXM4p8G65r=
+CF4AUbGKAQNlslDauRS7NUqo_0Sce3pJ2YatH5h3AdBsNuYsvsqhQ4CPQMlCoNmTyaxJciMCZc7tH=
+NRlD_QqTTvBS0ttL3_JjFZ9" target=3D"_blank" style=3D"display:inline-block; pad=
+ding:14px 36px; font-family:Arial, Helvetica, sans-serif; font-size:15px; fon=
+t-weight:bold; color:#ffffff; text-decoration:none; border-radius:30px;">Conf=
+irm email address</a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td class=3D"px" style=3D"padding:0 40px 28px 40px; border-top:1p=
+x solid #efe9df;">
+              <p style=3D"margin:24px 0 12px 0; font-family:Arial, Helvetica,=
+ sans-serif; font-size:13px; line-height:20px; color:#8a8176;">
+                The link expires in 24 hours. If the button does not work, co=
+py this address into your browser:<br>
+                <a href=3D"https://click.mailerlite.com/link/c/lye9jXCEpjGSUf=
+0tsiQ5j5PtSovYYOCCstm-L2Ncmk3QJJKjR4L5j0O0k1fYJI67K0KxVZSSk0AHxWdo0ofUO88xUeN=
+6wyue5La1RWD_l4Qqit" style=3D"color:#7a8f6d; word-break:break-all;">https://m=
+atafi.app/confirm?token=3DTOKEN</a>
+              </p>
+              <p style=3D"margin:0; font-family:Arial, Helvetica, sans-serif;=
+ font-size:13px; line-height:20px; color:#8a8176;">
+                Didn't sign up? You can ignore this email and no account will=
+ be activated.
+              </p>
+            </td>
+          </tr>
+          <tr>
+            <td class=3D"px" align=3D"center" style=3D"padding:20px 32px 28px=
+ 32px; background-color:#faf7f2; border-radius:0 0 12px 12px; font-family:Ari=
+al, Helvetica, sans-serif; font-size:12px; line-height:18px; color:#a39a8e;">
+              Matafi Yoga Studio<br>
+              <a href=3D"https://click.mailerlite.com/link/c/2cX6asvlvS17MCmy=
+HIi8z5yhamdx2dq6RjPqjBwJdWHUMzmFLzxlD1DCYgZ3KQAbVnk_4XOpygdznSW3nEgMN6PaSzdXd=
+Bc7tfqLu1pJhdXnQz" style=3D"color:#a39a8e;">matafi.app</a>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" border=3D"0"><tr><td align=3D"center" style=3D"padding:20px;font-family:Ar=
+ial,sans-serif;font-size:11px;line-height:150%;color:#8a8a8a">You received th=
+is email because you subscribed to matafi.<br><a href=3D"https://click.mailer=
+lite.com/link/c/8LbPuoVCR4tQoQ803TZ-DxsmBuTub0JG_4ZTa3RRv1G1tPKHuDOtQlBohS90t=
+naoDolRnWo0RujzOdH6gJF8F5882Q7vqrIgZL0utBQdupVfZx" style=3D"color:#8a8a8a">Un=
+subscribe</a> | <a href=3D"https://click.mailerlite.com/link/c/RT2rK0hKqn8D1R=
+80OMZDbprtzq1NrZWck8zsCiIhPsr2vIxCatRqbQAPt4va_LyvmcNH_qSDsCigT547o_yhWuoIw91=
+OV-A3KwVjhnMghdKj3x" style=3D"color:#8a8a8a">Manage preferences</a></td></tr>=
+</table><img src=3D"https://click.mailerlite.com/link/o/dvANrU2kSzPqzizhZRqQi=
+xfPR2GuGRViX7aKInw1_ZkVEMirYQGw9xx9-qSdhylCVsUxyF_N6ue1kyQgS7tMyGxoIt8M4rXdr8=
+P73IVWXv84UT" width=3D"1" height=3D"1" border=3D"0" alt=3D"" style=3D"height:=
+1px !important;width:1px !important;border-width:0 !important;margin:0 !impor=
+tant;padding:0 !important"></body>
+</html>

@@ -1,0 +1,152 @@
+From: Stervelqui <noreply@stervelqui.app>
+To: customer@example.com
+Subject: Your subscription has expired - renew with 20% off
+Date: Sat, 10 Oct 2026 12:26:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en">
+<head>
+<meta charset=3D"utf-8">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1">
+<meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge">
+<title>Your subscription has expired</title>
+<style type=3D"text/css">
+  body { margin:0; padding:0; background-color:#f3f4f6; }
+  table, td { border-collapse:collapse; mso-table-lspace:0pt; mso-table-rspac=
+e:0pt; }
+  img { border:0; display:block; outline:none; text-decoration:none; }
+  @media only screen and (max-width:620px) {
+    .container { width:100% !important; max-width:100% !important; }
+    .px { padding-left:20px !important; padding-right:20px !important; }
+    .stack { display:block !important; width:100% !important; }
+  }
+</style>
+</head>
+<body style=3D"margin:0;padding:0;background-color:#f3f4f6;font-family:Arial,=
+Helvetica,sans-serif;">
+<div style=3D"display:none;max-height:0;overflow:hidden;opacity:0;">Your Ster=
+velqui subscription has expired. Renew this week and save 20%.</div>
+
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" border=3D"0" style=3D"background-color:#f3f4f6;">
+  <tr>
+    <td align=3D"center" style=3D"padding:24px 12px;">
+
+      <table role=3D"presentation" class=3D"container" width=3D"600" cellpadd=
+ing=3D"0" cellspacing=3D"0" border=3D"0" style=3D"width:600px;max-width:600px=
+;background-color:#ffffff;border-radius:8px;">
+
+        <tr>
+          <td class=3D"px" style=3D"padding:28px 40px 12px 40px;">
+            <span style=3D"font-size:22px;font-weight:bold;color:#111827;">St=
+ervelqui</span>
+          </td>
+        </tr>
+
+        <tr>
+          <td class=3D"px" style=3D"padding:12px 40px 0 40px;">
+            <h1 style=3D"margin:0 0 16px 0;font-size:24px;line-height:30px;fo=
+nt-weight:bold;color:#111827;">Your subscription has expired</h1>
+            <p style=3D"margin:0 0 14px 0;font-size:16px;line-height:24px;col=
+or:#374151;">Hi there,</p>
+            <p style=3D"margin:0 0 14px 0;font-size:16px;line-height:24px;col=
+or:#374151;">Your Stervelqui subscription ended on <strong>October 9, 2026</s=
+trong>. Your saved settings and order history are safe, but you no longer hav=
+e access to exclusive offers and priority support.</p>
+          </td>
+        </tr>
+
+        <tr>
+          <td class=3D"px" style=3D"padding:12px 40px 4px 40px;">
+            <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cel=
+lspacing=3D"0" border=3D"0" style=3D"background-color:#fef3c7;border-radius:8=
+px;">
+              <tr>
+                <td align=3D"center" style=3D"padding:22px 20px;">
+                  <div style=3D"font-size:14px;line-height:20px;color:#92400e=
+;text-transform:uppercase;letter-spacing:1px;font-weight:bold;">Renewal offer=
+</div>
+                  <div style=3D"font-size:36px;line-height:44px;font-weight:b=
+old;color:#111827;">20% off</div>
+                  <div style=3D"font-size:15px;line-height:22px;color:#374151=
+;">Renew by <strong>October 17, 2026</strong> with code <strong style=3D"colo=
+r:#111827;">COMEBACK20</strong></div>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <tr>
+          <td class=3D"px" align=3D"center" style=3D"padding:24px 40px 12px 4=
+0px;">
+            <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" =
+border=3D"0">
+              <tr>
+                <td align=3D"center" bgcolor=3D"#111827" style=3D"border-radi=
+us:6px;">
+                  <a href=3D"https://click.mailerlite.com/link/c/NeH0xl1Vbiy5=
+K6FtYgQw4cIk2awxkxdpxBqxFPPyFBz-u9ftY-ZjZN2mC-L3HtrYE3piHYvieKoU1bU9LakRbH0IO=
+c1yBMihY2nj99wVpQYlsO" target=3D"_blank" style=3D"display:inline-block;paddin=
+g:14px 32px;font-size:16px;font-weight:bold;line-height:20px;color:#ffffff;te=
+xt-decoration:none;border-radius:6px;">Renew my subscription</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <tr>
+          <td class=3D"px" style=3D"padding:8px 40px 16px 40px;">
+            <p style=3D"margin:0 0 14px 0;font-size:15px;line-height:22px;col=
+or:#4b5563;">The offer applies to the first renewal period only and cannot be=
+ combined with other discounts. If you have already renewed, you can ignore t=
+his message.</p>
+          </td>
+        </tr>
+
+        <tr>
+          <td class=3D"px" style=3D"padding:0 40px;">
+            <div style=3D"height:1px;background-color:#e5e7eb;line-height:1px=
+;font-size:1px;">&nbsp;</div>
+          </td>
+        </tr>
+
+        <tr>
+          <td class=3D"px" style=3D"padding:18px 40px 28px 40px;font-size:13p=
+x;line-height:20px;color:#6b7280;">
+            Questions? Contact us at <a href=3D"mailto:support@stervelqui.app=
+" style=3D"color:#111827;text-decoration:underline;">support@stervelqui.app</=
+a>.<br><br>
+            You are receiving this email because you had an active Stervelqui=
+ subscription.<br><br>
+            &copy; 2026 Stervelqui &middot; <a href=3D"https://click.mailerli=
+te.com/link/c/ubuKqnfrAqwk0EdC0cCq3jZBcOMAWQRnKxV_iPdZoM1l2isXOI9przbr6zG5Snk=
+yMvhs7_hUSl770HOFzwk37S4JVU4hElTiEAv-r-mT8jSfZo" style=3D"color:#6b7280;text-=
+decoration:underline;">stervelqui.app</a>
+          </td>
+        </tr>
+
+      </table>
+
+    </td>
+  </tr>
+</table>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" border=3D"0"><tr><td align=3D"center" style=3D"padding:20px;font-family:Ar=
+ial,sans-serif;font-size:11px;line-height:150%;color:#8a8a8a">You received th=
+is email because you subscribed to stervelqui.<br><a href=3D"https://click.ma=
+ilerlite.com/link/c/93ZaRQZpvzo9AJA1sBCelO2oXUzf85ZcG6lGAAdDJ7LBIbs15UMKUvHbe=
+Kd49xlY5UqYUuIhz9zD7Wn2luGU3LsJPqXw-J5H66f8AEgvFx_k3b" style=3D"color:#8a8a8a=
+">Unsubscribe</a> | <a href=3D"https://click.mailerlite.com/link/c/VMJIwr8BmM=
+ydZ1loM89w1lU657kJFM57Tc5Ok6kT5ipu-pocUcWiw-v8z6tu4srQ4Zg0geENn5TxZDjt7xGAYA4=
+wmMk-v4hHlV8rCDUv35Cu-L" style=3D"color:#8a8a8a">Manage preferences</a></td><=
+/tr></table><img src=3D"https://click.mailerlite.com/link/o/2--70pSR4r6g8-Ul3=
+Dgvrx2sG2gW7tkcbL7Sdns2ZDtsRbIclqTjVLb4x4h3BPEJf2ojQXh2sqymIMRBpk06ueOX7zcE5h=
+dVy_koyXRB7M0bR8" width=3D"1" height=3D"1" border=3D"0" alt=3D"" style=3D"hei=
+ght:1px !important;width:1px !important;border-width:0 !important;margin:0 !i=
+mportant;padding:0 !important"></body>
+</html>

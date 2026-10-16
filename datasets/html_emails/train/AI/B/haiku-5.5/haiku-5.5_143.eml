@@ -1,0 +1,117 @@
+From: Лучик Плюс <noreply@luchik-plus.ru>
+To: customer@example.com
+Subject: Ваша подписка закончилась: продлите со скидкой 30%
+Date: Mon, 05 Oct 2026 10:12:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Подписка Лучик Плюс</title>
+  <style type="text/css">
+    body { margin: 0; padding: 0; width: 100% !important; -webkit-text-size-adjust: none; background-color: #FAFAFA; }
+    table td { border-collapse: collapse; }
+    img { border: 0; height: auto; line-height: 100%; outline: none; text-decoration: none; }
+    h1, h2, h3, h4 { display: block; font-family: Arial, sans-serif; color: #202020; margin: 0 0 10px 0; line-height: 110%; }
+    h1 { font-size: 30px; font-weight: bold; }
+    h2 { font-size: 22px; font-weight: bold; }
+    .content, .content div { color: #505050; font-family: Arial, sans-serif; font-size: 14px; line-height: 150%; text-align: left; }
+    .content a { color: #336699; font-weight: normal; text-decoration: underline; }
+    .footer, .footer div { color: #707070; font-family: Arial, sans-serif; font-size: 12px; line-height: 125%; text-align: left; }
+    .footer a { color: #336699; text-decoration: underline; }
+    @media only screen and (max-width: 480px) {
+      table[id="templateContainer"] { width: 100% !important; }
+      td[class="col"] { display: block !important; width: 100% !important; }
+    }
+  </style>
+</head>
+<body leftmargin="0" marginwidth="0" topmargin="0" marginheight="0" offset="0">
+<center>
+<table border="0" cellpadding="0" cellspacing="0" height="100%" width="100%" id="backgroundTable" style="background-color:#FAFAFA;">
+  <tr>
+    <td align="center" valign="top">
+      <table border="0" cellpadding="10" cellspacing="0" width="600" id="templatePreheader">
+        <tr>
+          <td valign="top" class="content">
+            <div>Ваша подписка закончилась. Вернуть все функции можно за один клик.</div>
+          </td>
+          <td valign="top" width="190" class="content">
+            <div>Не открывается письмо? <a href="https://luchik-plus.ru/archive">Смотрите в браузере</a>.</div>
+          </td>
+        </tr>
+      </table>
+
+      <table border="0" cellpadding="0" cellspacing="0" width="600" id="templateContainer" style="border:1px solid #DDDDDD;background-color:#FFFFFF;">
+        <tr>
+          <td align="center" valign="top">
+            <table border="0" cellpadding="0" cellspacing="0" width="600" id="templateHeader" style="background-color:#FFFFFF;">
+              <tr>
+                <td style="padding:24px;text-align:center;">
+                  <span style="font-family:Arial,sans-serif;font-size:32px;font-weight:bold;color:#E8612C;">Лучик</span><span style="font-family:Arial,sans-serif;font-size:32px;font-weight:bold;color:#202020;"> Плюс</span>
+                </td>
+              </tr>
+            </table>
+
+            <table border="0" cellpadding="0" cellspacing="0" width="600" id="templateBody">
+              <tr>
+                <td valign="top" class="content" style="padding:20px;">
+                  <h1>Подписка закончилась</h1>
+                  Здравствуйте! Срок действия вашей подписки «Плюс» истёк <strong>5 октября</strong>. Пока подписки нет, недоступны расширенная статистика, офлайн-режим и синхронизация между устройствами.
+                  <br /><br />
+                  Вернитесь с&nbsp;наградой: при продлении в&nbsp;течение 7 дней действует скидка <strong>30%</strong> на первый месяц.
+                </td>
+              </tr>
+              <tr>
+                <td align="center" valign="top" style="padding:0 20px 20px 20px;">
+                  <table border="0" cellpadding="0" cellspacing="0">
+                    <tr>
+                      <td align="center" bgcolor="#E8612C" style="border-radius:4px;">
+                        <a href="https://luchik-plus.ru/renew" target="_blank" style="display:inline-block;padding:14px 30px;font-family:Arial,sans-serif;font-size:16px;font-weight:bold;color:#FFFFFF;text-decoration:none;">Продлить со скидкой 30%</a>
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+              <tr>
+                <td valign="top" style="padding:0 20px 20px 20px;">
+                  <table border="0" cellpadding="10" cellspacing="0" width="100%" style="border-top:1px solid #EEEEEE;">
+                    <tr>
+                      <td valign="top" width="50%" class="col content">
+                        <h3>Что вернётся</h3>
+                        Ваши заметки, напоминания и история за 2 года останутся на месте. Всё появится снова сразу после оплаты.
+                      </td>
+                      <td valign="top" width="50%" class="col content">
+                        <h3>Условия</h3>
+                        Скидка действует при оплате до 12 октября. Подписку можно отменить в любой момент в разделе «Профиль».
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+            </table>
+
+            <table border="0" cellpadding="10" cellspacing="0" width="600" id="templateFooter" style="background-color:#FFFFFF;">
+              <tr>
+                <td valign="top" class="footer">
+                  <div>
+                    <em>Копирайт &copy; 2026 ООО «Лучик Плюс». Все права защищены.</em><br />
+                    <strong>Адрес:</strong> 420111, г. Казань, ул. Баумана, д. 14, оф. 3<br /><br />
+                    <a href="https://luchik-plus.ru/unsub">Отписаться от рассылки</a> | <a href="https://luchik-plus.ru/preferences">Настроить уведомления</a>
+                  </div>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+      <br />
+    </td>
+  </tr>
+</table>
+</center>
+</body>
+</html>

@@ -1,0 +1,234 @@
+From: Mindcanvas <noreply@mindcanvas.com>
+To: customer@example.com
+Subject: Your account email address was changed
+Date: Mon, 05 Oct 2026 10:17:53 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en">
+<head>
+  <meta charset=3D"utf-8" />
+  <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1.=
+0" />
+  <meta name=3D"x-apple-disable-message-reformatting" content=3D"" />
+  <title>Your account email address was changed</title>
+
+  <style type=3D"text/css">
+    body, table, td, a {
+      -webkit-text-size-adjust: 100%;
+      -ms-text-size-adjust: 100%;
+    }
+
+    table, td {
+      mso-table-lspace: 0pt;
+      mso-table-rspace: 0pt;
+    }
+
+    img {
+      border: 0;
+      outline: none;
+      text-decoration: none;
+    }
+
+    @media only screen and (max-width: 480px) {
+      .outer {
+        padding: 20px 16px !important;
+      }
+
+      .brand {
+        font-size: 22px !important;
+      }
+
+      .hero {
+        width: 100% !important;
+        height: auto !important;
+      }
+    }
+  </style>
+</head>
+
+<body style=3D"margin: 0; padding: 0; background-color: #ffffff; font-family:=
+ Arial, Helvetica, sans-serif; font-size: 16px; line-height: 24px; color: #15=
+1620;">
+
+  <!-- Preheader -->
+  <div style=3D"display: none; font-size: 1px; line-height: 1px; max-height: =
+0; max-width: 0; opacity: 0; overflow: hidden; mso-hide: all;">
+    The email address on your Mindcanvas account was changed. If this wasn't =
+you, let us know.
+  </div>
+
+  <!-- Email open tracking -->
+  <img alt=3D"" src=3D"https://r.mail.mindcanvas.com/OP0/010101a1c4f20b53-3e8=
+d1a97-6b2f-4e10-9a5c-2d7e0f94b1c3-000000/JpQ8vR2mKd0tXb4LwYs7Nn1hEcUa9ZoF=3D4=
+52" style=3D"display: none; width: 1px; height: 1px;">
+
+  <table role=3D"presentation" width=3D"100%" border=3D"0" cellpadding=3D"0" =
+cellspacing=3D"0" style=3D"width: 100%; background-color: #ffffff;">
+    <tr>
+      <td class=3D"outer" align=3D"center" style=3D"padding: 24px 32px;">
+
+        <table role=3D"presentation" width=3D"100%" border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" style=3D"width: 100%; max-width: 650px; margin: 0 au=
+to;">
+
+          <!-- Brand header -->
+          <tr>
+            <td align=3D"center" style=3D"padding: 0 0 20px; border-bottom: 1=
+px solid #eeeeef;">
+              <table role=3D"presentation" border=3D"0" cellpadding=3D"0" cel=
+lspacing=3D"0" style=3D"margin: 0 auto;">
+                <tr>
+                  <td valign=3D"middle" style=3D"padding-right: 6px;">
+                    <img src=3D"https://mindcanvas.com/assets/email/logo-32.p=
+ng" width=3D"32" height=3D"32" alt=3D"" style=3D"display: block;" />
+                  </td>
+                  <td class=3D"brand" valign=3D"middle" style=3D"font-size: 2=
+8px; line-height: 32px; font-weight: 700; color: #0a0a0a;">
+                    Mindcanvas
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Intro copy -->
+          <tr>
+            <td style=3D"padding-top: 20px; font-size: 16px; line-height: 24p=
+x; color: #242637;">
+
+              <p style=3D"margin: 0 0 14px;">
+                Hi there,
+              </p>
+
+              <p style=3D"margin: 0 0 14px;">
+                The email address for your Mindcanvas account was changed on =
+<strong>October 5, 2026 at 10:14 UTC</strong>.
+              </p>
+
+              <p style=3D"margin: 0 0 14px;">
+                <strong>Previous address:</strong> c=E2=80=A2=E2=80=A2=E2=80=
+=A2=E2=80=A2=E2=80=A2@example.com<br />
+                <strong>New address:</strong> n=E2=80=A2=E2=80=A2=E2=80=A2=E2=
+=80=A2=E2=80=A2@example.net
+              </p>
+
+            </td>
+          </tr>
+
+          <!-- Details block -->
+          <tr>
+            <td style=3D"padding: 8px 0 20px;">
+              <table role=3D"presentation" width=3D"100%" border=3D"0" cellpa=
+dding=3D"0" cellspacing=3D"0" style=3D"border: 1px solid #e8e9ec; border-radi=
+us: 12px;">
+                <tr>
+                  <td style=3D"padding: 16px 20px; font-size: 14px; line-heig=
+ht: 20px; color: #242637;">
+                    <div style=3D"color: #82838f;">Changed from</div>
+                    <div style=3D"font-weight: 700; color: #0a0a0a;">Web app,=
+ Firefox on macOS</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- CTA -->
+          <tr>
+            <td align=3D"center" style=3D"padding: 4px 0 22px;">
+              <table role=3D"presentation" border=3D"0" cellpadding=3D"0" cel=
+lspacing=3D"0" style=3D"margin: 0 auto;">
+                <tr>
+                  <td align=3D"center" bgcolor=3D"#1f7a5c" style=3D"backgroun=
+d-color: #1f7a5c; border-radius: 999px; mso-padding-alt: 14px 28px;">
+                    <a href=3D"https://r.us19.list-manage.com/track/click?u=
+=3D34d565ce55c58647887d62c09&amp;id=3D6769791c76&amp;e=3D017ee2c5d6" target=
+=3D"_blank" style=3D"display: inline-block; padding: 14px 28px; border: 1px s=
+olid #1f7a5c; border-radius: 999px; background-color: #1f7a5c; font-family: A=
+rial, Helvetica, sans-serif; font-size: 17px; line-height: 22px; font-weight:=
+ 700; color: #ffffff; text-decoration: none; text-align: center; mso-padding-=
+alt: 0;">
+                      Review account security
+                    </a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Body copy -->
+          <tr>
+            <td style=3D"font-size: 16px; line-height: 24px; color: #242637;">
+
+              <p style=3D"margin: 0 0 14px;">
+                <strong>Didn't make this change?</strong> Reset your password=
+ and contact our support team right away.
+              </p>
+
+              <p style=3D"margin: 22px 0 0;">
+                Thanks,<br />
+                The Mindcanvas Team
+              </p>
+
+            </td>
+          </tr>
+
+          <!-- Divider -->
+          <tr>
+            <td style=3D"padding: 28px 0 22px;">
+              <table role=3D"presentation" width=3D"100%" border=3D"0" cellpa=
+dding=3D"0" cellspacing=3D"0">
+                <tr>
+                  <td style=3D"border-top: 1px solid #e8e9ec; font-size: 1px;=
+ line-height: 1px;">&#160;</td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Footer links -->
+          <tr>
+            <td align=3D"center">
+              <table role=3D"presentation" border=3D"0" cellpadding=3D"0" cel=
+lspacing=3D"0" style=3D"margin: 0 auto;">
+                <tr>
+                  <td style=3D"padding: 0 20px;">
+                    <a href=3D"https://r.us19.list-manage.com/track/click?u=
+=3D34d565ce55c58647887d62c09&amp;id=3D6d1251d639&amp;e=3D017ee2c5d6" target=
+=3D"_blank" style=3D"color: #242637; text-decoration: underline;">Help center=
+</a>
+                  </td>
+                  <td style=3D"padding: 0 20px;">
+                    <a href=3D"https://r.us19.list-manage.com/track/click?u=
+=3D34d565ce55c58647887d62c09&amp;id=3Ddf514542e8&amp;e=3D017ee2c5d6" target=
+=3D"_blank" style=3D"color: #242637; text-decoration: underline;">X</a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Unsubscribe -->
+          <tr>
+            <td align=3D"center" style=3D"padding-top: 20px; font-size: 14px;=
+ line-height: 21px; color: #82838f;">
+              This is a security notice about your Mindcanvas account, so you=
+ can't unsubscribe from it.<br />
+              Mindcanvas Inc., 548 Market St, San Francisco, CA 94104
+            </td>
+          </tr>
+
+        </table>
+
+      </td>
+    </tr>
+  </table>
+
+<img src=3D"https://r.us19.list-manage.com/track/open.php?u=3D34d565ce55c5864=
+7887d62c09&amp;id=3Db30910b51a&amp;e=3D017ee2c5d6" width=3D"1" height=3D"1" b=
+order=3D"0" alt=3D"" style=3D"height:1px !important;width:1px !important;bord=
+er-width:0 !important;margin:0 !important;padding:0 !important"></body>
+</html>

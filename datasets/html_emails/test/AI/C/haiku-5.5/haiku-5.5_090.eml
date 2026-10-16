@@ -1,0 +1,69 @@
+From: Ravel <noreply@ravel.app>
+To: customer@example.com
+Subject: Добро пожаловать в Ravel, подтвердите email
+Date: Sat, 10 Oct 2026 14:20:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="x-apple-disable-message-reformatting">
+  <title>Добро пожаловать в Ravel</title>
+  <style>
+    @media only screen and (max-width: 480px) {
+      .container { width: 100% !important; }
+      .px { padding-left: 20px !important; padding-right: 20px !important; }
+      .btn a { display: block !important; }
+    }
+  </style>
+</head>
+<body style="margin:0; padding:0; background-color:#0d0d12; font-family:Arial, Helvetica, sans-serif;">
+  <div style="display:none; max-height:0; overflow:hidden; opacity:0;">Последний шаг: подтвердите email и начните смотреть.</div>
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#0d0d12;">
+    <tr>
+      <td align="center" style="padding:24px 12px;">
+        <table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px; max-width:600px; background-color:#17171f; border-radius:8px;">
+          <tr>
+            <td class="px" style="padding:28px 40px; text-align:center;">
+              <span style="font-size:26px; font-weight:bold; letter-spacing:2px; color:#e50914;">RAVEL</span>
+            </td>
+          </tr>
+          <tr>
+            <td class="px" style="padding:8px 40px 8px 40px; text-align:center; color:#ffffff;">
+              <h1 style="margin:0 0 16px 0; font-size:26px; line-height:1.3; color:#ffffff;">Добро пожаловать в Ravel!</h1>
+              <p style="margin:0 0 16px 0; font-size:16px; line-height:1.6; color:#c4c4cc;">Спасибо за регистрацию. Осталось подтвердить email, и откроется доступ к фильмам и сериалам нашего онлайн-кинотеатра.</p>
+            </td>
+          </tr>
+          <tr>
+            <td class="px" style="padding:16px 40px 28px 40px; text-align:center;">
+              <table role="presentation" class="btn" align="center" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td align="center" style="background-color:#e50914; border-radius:6px;">
+                    <a href="https://ravel.app/confirm?token={{confirmation_token}}" style="display:inline-block; padding:14px 32px; font-size:16px; font-weight:bold; color:#ffffff; text-decoration:none;">Подтвердить email</a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td class="px" style="padding:0 40px 28px 40px; font-size:14px; line-height:1.6; color:#9a9aa6; text-align:center;">
+              <p style="margin:0 0 12px 0;">Ссылка действует 24 часа. Если вы не регистрировались на Ravel, просто проигнорируйте письмо.</p>
+            </td>
+          </tr>
+          <tr>
+            <td class="px" style="padding:20px 40px; border-top:1px solid #2a2a35; font-size:12px; line-height:1.6; color:#7a7a86; text-align:center;">
+              <p style="margin:0 0 8px 0;">Если кнопка не работает, откройте ссылку: <a href="https://ravel.app/confirm?token={{confirmation_token}}" style="color:#e50914; word-break:break-all;">ravel.app/confirm</a></p>
+              <p style="margin:12px 0 0 0;">&copy; 2026 Ravel &middot; <a href="https://ravel.app/help" style="color:#9a9aa6;">Помощь</a></p>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

@@ -1,0 +1,101 @@
+From: Maplestone Cloud <noreply@maplestone-cloud.com>
+To: customer@example.com
+Subject: Your account email address was changed
+Date: Tue, 06 Oct 2026 16:40:03 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  <title>Email address changed</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style type="text/css">
+  body, table, td, a { -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; }
+  table, td { mso-table-rspace: 0pt; mso-table-lspace: 0pt; }
+  img { -ms-interpolation-mode: bicubic; height: auto; line-height: 100%; text-decoration: none; border: 0; outline: none; }
+  body { width: 100% !important; height: 100% !important; padding: 0 !important; margin: 0 !important; }
+  table { border-collapse: collapse !important; }
+  a { color: #2d7ff9; }
+  a[x-apple-data-detectors] { color: inherit !important; text-decoration: none !important; font-size: inherit !important; font-family: inherit !important; font-weight: inherit !important; line-height: inherit !important; }
+  @media screen and (max-width: 600px) {
+    .wrap { width: 100% !important; }
+    .pad { padding: 20px !important; }
+  }
+  </style>
+</head>
+<body style="background-color: #e9ecef;">
+
+  <div style="display: none; max-height: 0; overflow: hidden;">The email address on your Maplestone Cloud account was updated.</div>
+
+  <table border="0" cellpadding="0" cellspacing="0" width="100%">
+    <tr>
+      <td align="center" bgcolor="#e9ecef">
+        <table border="0" cellpadding="0" cellspacing="0" width="100%" class="wrap" style="max-width: 600px;">
+          <tr>
+            <td align="center" valign="top" style="padding: 32px 24px;">
+              <span style="font-family: Helvetica, Arial, sans-serif; font-size: 20px; font-weight: bold; color: #0b3d2e;">Maplestone Cloud</span>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+
+    <tr>
+      <td align="center" bgcolor="#e9ecef">
+        <table border="0" cellpadding="0" cellspacing="0" width="100%" class="wrap" style="max-width: 600px;">
+          <tr>
+            <td align="left" bgcolor="#ffffff" class="pad" style="padding: 32px 24px 0; font-family: Helvetica, Arial, sans-serif; border-top: 3px solid #0b3d2e;">
+              <h1 style="margin: 0; font-size: 24px; font-weight: 700; line-height: 32px; color: #111;">Your email address was changed</h1>
+            </td>
+          </tr>
+          <tr>
+            <td align="left" bgcolor="#ffffff" class="pad" style="padding: 20px 24px; font-family: Helvetica, Arial, sans-serif; font-size: 15px; line-height: 22px; color: #333;">
+              <p style="margin: 0 0 14px;">Hello,</p>
+              <p style="margin: 0 0 14px;">The sign-in email for your Maplestone Cloud account was changed on <strong>6 October 2026, 16:38 UTC</strong>.</p>
+              <table border="0" cellpadding="0" cellspacing="0" width="100%" style="margin: 0 0 14px; background-color: #f4f6f5; border-radius: 4px;">
+                <tr>
+                  <td style="padding: 12px 16px; font-family: Helvetica, Arial, sans-serif; font-size: 14px; line-height: 22px; color: #333;">
+                    <strong>Previous:</strong> j.ortega.old@mail.example<br>
+                    <strong>New:</strong> customer@example.com
+                  </td>
+                </tr>
+              </table>
+              <p style="margin: 0 0 14px;">Your files and shared folders are not affected. Future sign-in codes and billing notices will go to the new address.</p>
+              <p style="margin: 0 0 14px;">If you did not request this change, use the button below to restore your previous address and review active sessions.</p>
+            </td>
+          </tr>
+          <tr>
+            <td align="left" bgcolor="#ffffff" style="padding: 0 24px 28px;">
+              <table border="0" cellpadding="0" cellspacing="0">
+                <tr>
+                  <td align="center" bgcolor="#0b3d2e" style="border-radius: 6px;">
+                    <a href="https://maplestone-cloud.com/account/security" target="_blank" style="display: inline-block; padding: 14px 32px; font-family: Helvetica, Arial, sans-serif; font-size: 15px; color: #ffffff; text-decoration: none; border-radius: 6px;">Review account security</a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+
+    <tr>
+      <td align="center" bgcolor="#e9ecef" style="padding: 24px;">
+        <table border="0" cellpadding="0" cellspacing="0" width="100%" class="wrap" style="max-width: 600px;">
+          <tr>
+            <td align="center" style="padding: 8px 24px; font-family: Helvetica, Arial, sans-serif; font-size: 12px; line-height: 18px; color: #666;">
+              <p style="margin: 0;">You are receiving this message because your Maplestone Cloud account email was changed. This is a security notice and cannot be unsubscribed from.</p>
+              <p style="margin: 10px 0 0;">Maplestone Cloud Inc., 88 Harbor Lane, Suite 400, Portland, OR 97209<br><a href="https://maplestone-cloud.com/privacy" target="_blank" style="color: #666;">Privacy</a> &middot; <a href="https://maplestone-cloud.com/help" target="_blank" style="color: #666;">Help center</a></p>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+
+</body>
+</html>

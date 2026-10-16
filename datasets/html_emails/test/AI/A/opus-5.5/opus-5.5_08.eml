@@ -1,0 +1,194 @@
+From: Pixel & Pine <billing@pixelandpine.studio>
+To: customer@example.com
+Subject: Invoice INV-2026-031 from Pixel & Pine ($2,400.00 due Oct 15)
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Invoice INV-2026-031 &ndash; Pixel &amp; Pine</title>
+  <style>
+    body { margin: 0; padding: 0; background-color: #f2f0eb; }
+    table { border-collapse: collapse; }
+    a { color: #2f5946; }
+    @media only screen and (max-width: 600px) {
+      .container { width: 100% !important; }
+      .px { padding-left: 22px !important; padding-right: 22px !important; }
+      .stack { display: block !important; width: 100% !important; text-align: left !important; }
+      .stack-gap { padding-top: 16px !important; }
+    }
+  </style>
+</head>
+<body style="margin:0; padding:0; background-color:#f2f0eb;">
+
+  <div style="display:none; max-height:0; overflow:hidden; opacity:0; font-size:1px; line-height:1px; color:#f2f0eb;">
+    Invoice INV-2026-031 for $2,400.00 is ready. Payment is due October 15, 2026.
+  </div>
+
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f2f0eb;">
+    <tr>
+      <td align="center" style="padding:32px 12px;">
+
+        <table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px; max-width:600px; background-color:#ffffff; border-top:6px solid #2f5946;">
+
+          <!-- Header -->
+          <tr>
+            <td class="px" style="padding:32px 44px 24px 44px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td class="stack" valign="middle" style="font-family:Georgia, 'Times New Roman', serif; font-size:24px; color:#1e2a24;">
+                    <a href="https://pixelandpine.studio" style="color:#1e2a24; text-decoration:none;">
+                      <span style="color:#2f5946;">&#9632;</span> Pixel <span style="color:#b08a4f;">&amp;</span> Pine
+                    </a>
+                    <div style="font-family:Helvetica, Arial, sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:#8b928d; padding-top:4px;">Web Design Studio</div>
+                  </td>
+                  <td class="stack stack-gap" align="right" valign="middle" style="font-family:Helvetica, Arial, sans-serif;">
+                    <div style="font-size:12px; letter-spacing:2px; text-transform:uppercase; color:#8b928d;">Invoice</div>
+                    <div style="font-size:18px; font-weight:bold; color:#1e2a24;">INV-2026-031</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Greeting -->
+          <tr>
+            <td class="px" style="padding:8px 44px 24px 44px; font-family:Helvetica, Arial, sans-serif; font-size:15px; line-height:24px; color:#4a524d;">
+              <p style="margin:0 0 14px 0;">Hello,</p>
+              <p style="margin:0;">
+                Thank you for trusting Pixel &amp; Pine with your website redesign &mdash; it&rsquo;s been a pleasure working with you. Please find your invoice details below. You can pay securely online using the button in this email.
+              </p>
+            </td>
+          </tr>
+
+          <!-- Amount due box -->
+          <tr>
+            <td class="px" style="padding:0 44px 28px 44px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f4f7f5; border-radius:8px;">
+                <tr>
+                  <td class="stack" valign="middle" style="padding:24px; font-family:Helvetica, Arial, sans-serif;">
+                    <div style="font-size:12px; letter-spacing:1px; text-transform:uppercase; color:#6c766f; padding-bottom:4px;">Amount due</div>
+                    <div style="font-family:Georgia, 'Times New Roman', serif; font-size:36px; font-weight:bold; color:#1e2a24;">$2,400.00</div>
+                  </td>
+                  <td class="stack" align="right" valign="middle" style="padding:24px; font-family:Helvetica, Arial, sans-serif;">
+                    <div style="font-size:12px; letter-spacing:1px; text-transform:uppercase; color:#6c766f; padding-bottom:4px;">Due date</div>
+                    <div style="font-size:18px; font-weight:bold; color:#b0573a;">October 15, 2026</div>
+                    <div style="font-size:13px; color:#6c766f;">Net 14 days</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Pay button -->
+          <tr>
+            <td align="center" class="px" style="padding:0 44px 32px 44px;">
+              <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td align="center" bgcolor="#2f5946" style="border-radius:6px;">
+                    <a href="https://pixelandpine.studio/invoices/INV-2026-031/pay" target="_blank" style="display:inline-block; padding:16px 48px; font-family:Helvetica, Arial, sans-serif; font-size:16px; font-weight:bold; color:#ffffff; text-decoration:none; border-radius:6px;">
+                      Pay $2,400.00 Online
+                    </a>
+                  </td>
+                </tr>
+              </table>
+              <p style="margin:12px 0 0 0; font-family:Helvetica, Arial, sans-serif; font-size:12px; color:#8b928d;">
+                We accept all major credit cards and bank transfer.
+              </p>
+            </td>
+          </tr>
+
+          <!-- Invoice details -->
+          <tr>
+            <td class="px" style="padding:0 44px 8px 44px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="font-family:Helvetica, Arial, sans-serif; font-size:14px; color:#4a524d;">
+                <tr>
+                  <td style="padding:6px 0; color:#8b928d;">Invoice number</td>
+                  <td align="right" style="padding:6px 0; color:#1e2a24;">INV-2026-031</td>
+                </tr>
+                <tr>
+                  <td style="padding:6px 0; color:#8b928d;">Issue date</td>
+                  <td align="right" style="padding:6px 0; color:#1e2a24;">October 1, 2026</td>
+                </tr>
+                <tr>
+                  <td style="padding:6px 0; color:#8b928d;">Due date</td>
+                  <td align="right" style="padding:6px 0; color:#1e2a24;">October 15, 2026</td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Line items -->
+          <tr>
+            <td class="px" style="padding:20px 44px 8px 44px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="font-family:Helvetica, Arial, sans-serif; font-size:14px;">
+                <tr>
+                  <td style="padding:10px 0; border-bottom:2px solid #1e2a24; font-size:12px; font-weight:bold; letter-spacing:1px; text-transform:uppercase; color:#1e2a24;">Description</td>
+                  <td align="center" style="padding:10px 0; border-bottom:2px solid #1e2a24; font-size:12px; font-weight:bold; letter-spacing:1px; text-transform:uppercase; color:#1e2a24;">Qty</td>
+                  <td align="right" style="padding:10px 0; border-bottom:2px solid #1e2a24; font-size:12px; font-weight:bold; letter-spacing:1px; text-transform:uppercase; color:#1e2a24;">Amount</td>
+                </tr>
+                <tr>
+                  <td style="padding:16px 0; border-bottom:1px solid #e6e3dc; color:#1e2a24;">
+                    <strong>Website Redesign</strong><br>
+                    <span style="font-size:13px; line-height:20px; color:#6c766f;">Discovery, UX/UI design, responsive development and launch support</span>
+                  </td>
+                  <td align="center" valign="top" style="padding:16px 0; border-bottom:1px solid #e6e3dc; color:#4a524d;">1</td>
+                  <td align="right" valign="top" style="padding:16px 0; border-bottom:1px solid #e6e3dc; color:#1e2a24;">$2,400.00</td>
+                </tr>
+                <tr>
+                  <td colspan="2" style="padding:12px 0 4px 0; color:#6c766f;">Subtotal</td>
+                  <td align="right" style="padding:12px 0 4px 0; color:#1e2a24;">$2,400.00</td>
+                </tr>
+                <tr>
+                  <td colspan="2" style="padding:4px 0 12px 0; color:#6c766f;">Tax</td>
+                  <td align="right" style="padding:4px 0 12px 0; color:#1e2a24;">$0.00</td>
+                </tr>
+                <tr>
+                  <td colspan="2" style="padding:14px 0; border-top:2px solid #1e2a24; font-size:16px; font-weight:bold; color:#1e2a24;">Total due</td>
+                  <td align="right" style="padding:14px 0; border-top:2px solid #1e2a24; font-size:16px; font-weight:bold; color:#1e2a24;">$2,400.00</td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Note -->
+          <tr>
+            <td class="px" style="padding:20px 44px 36px 44px; font-family:Helvetica, Arial, sans-serif; font-size:14px; line-height:22px; color:#4a524d;">
+              <p style="margin:0 0 14px 0;">
+                You can also <a href="https://pixelandpine.studio/invoices/INV-2026-031" style="color:#2f5946;">view or download the PDF invoice</a> for your records.
+              </p>
+              <p style="margin:0 0 14px 0;">
+                If you have any questions about this invoice, just reply to this email and we&rsquo;ll get back to you within one business day.
+              </p>
+              <p style="margin:0;">
+                Warm regards,<br>
+                <strong style="color:#1e2a24;">Pixel &amp; Pine Studio</strong>
+              </p>
+            </td>
+          </tr>
+
+          <!-- Footer -->
+          <tr>
+            <td align="center" class="px" style="background-color:#1e2a24; padding:24px 44px; font-family:Helvetica, Arial, sans-serif; font-size:12px; line-height:19px; color:#a7b2aa;">
+              <p style="margin:0 0 6px 0;">
+                Pixel &amp; Pine &middot; Thoughtful websites for growing brands
+              </p>
+              <p style="margin:0;">
+                <a href="https://pixelandpine.studio" style="color:#d6c39d; text-decoration:none;">pixelandpine.studio</a> &nbsp;&middot;&nbsp;
+                <a href="mailto:billing@pixelandpine.studio" style="color:#d6c39d; text-decoration:none;">billing@pixelandpine.studio</a>
+              </p>
+            </td>
+          </tr>
+
+        </table>
+
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

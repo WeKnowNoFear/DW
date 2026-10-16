@@ -1,0 +1,281 @@
+From: Northfield University Computer Science <newsletter@cs.northfield.edu>
+To: customer@example.com
+Subject: CS@Northfield October 2026: Seminars, PhD defenses & hackathon registration
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>CS@Northfield - October 2026</title>
+  <style>
+    body { margin: 0; padding: 0; background-color: #eceff3; }
+    table { border-collapse: collapse; }
+    img { border: 0; display: block; }
+    a { color: #7a1f2b; }
+    .section-title { font-family: Georgia, 'Times New Roman', serif; }
+    @media only screen and (max-width: 620px) {
+      .container { width: 100% !important; }
+      .px { padding-left: 20px !important; padding-right: 20px !important; }
+      .stack { display: block !important; width: 100% !important; }
+      .date-col { width: 70px !important; }
+    }
+  </style>
+</head>
+<body style="margin:0; padding:0; background-color:#eceff3;">
+
+  <div style="display:none; max-height:0; overflow:hidden; mso-hide:all; font-size:1px; line-height:1px; color:#eceff3;">
+    Four seminars, three PhD defenses, and HackNorthfield 2026 registration is open.
+  </div>
+
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#eceff3;">
+    <tr>
+      <td align="center" style="padding:28px 12px;">
+
+        <table role="presentation" class="container" width="640" cellpadding="0" cellspacing="0" border="0" style="width:640px; max-width:640px; background-color:#ffffff;">
+
+          <!-- Masthead -->
+          <tr>
+            <td style="background-color:#7a1f2b; padding:28px 40px 24px 40px;" class="px">
+              <p style="margin:0; font-family:Arial, Helvetica, sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:#f0c9ce;">Northfield University &middot; Department of Computer Science</p>
+              <h1 style="margin:8px 0 0 0; font-family:Georgia, 'Times New Roman', serif; font-size:32px; line-height:38px; font-weight:normal; color:#ffffff;">CS@Northfield</h1>
+              <p style="margin:6px 0 0 0; font-family:Arial, Helvetica, sans-serif; font-size:14px; color:#f7e3e5;">Monthly Newsletter &middot; October 2026</p>
+            </td>
+          </tr>
+          <tr>
+            <td style="background-color:#5c1620; padding:10px 40px;" class="px">
+              <p style="margin:0; font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#f0c9ce;">
+                In this issue:
+                <a href="#chair" style="color:#ffffff; text-decoration:none;">Note from the Chair</a> &nbsp;|&nbsp;
+                <a href="#seminars" style="color:#ffffff; text-decoration:none;">Seminars</a> &nbsp;|&nbsp;
+                <a href="#defenses" style="color:#ffffff; text-decoration:none;">PhD Defenses</a> &nbsp;|&nbsp;
+                <a href="#hackathon" style="color:#ffffff; text-decoration:none;">Hackathon</a>
+              </p>
+            </td>
+          </tr>
+
+          <!-- Note from the Chair -->
+          <tr>
+            <td class="px" style="padding:36px 40px 8px 40px;">
+              <a name="chair" id="chair"></a>
+              <h2 class="section-title" style="margin:0 0 16px 0; font-family:Georgia, 'Times New Roman', serif; font-size:22px; font-weight:normal; color:#7a1f2b; border-bottom:2px solid #7a1f2b; padding-bottom:8px;">A Note from the Chair</h2>
+              <p style="margin:0 0 14px 0; font-family:Arial, Helvetica, sans-serif; font-size:15px; line-height:24px; color:#333333;">
+                Dear students, faculty, staff and friends of the department,
+              </p>
+              <p style="margin:0 0 14px 0; font-family:Arial, Helvetica, sans-serif; font-size:15px; line-height:24px; color:#333333;">
+                October is always one of the liveliest months in Hartley Hall, and this year is no exception. We welcomed our largest incoming PhD cohort to date &mdash; 27 students across systems, theory, AI and human-computer interaction &mdash; and our undergraduate enrollment continues to grow, with computer science now the second most popular major at Northfield.
+              </p>
+              <p style="margin:0 0 14px 0; font-family:Arial, Helvetica, sans-serif; font-size:15px; line-height:24px; color:#333333;">
+                I'm also delighted to share that the new Collaborative Computing Lab on the third floor is now open. It offers 40 workstations, a GPU cluster available to all research groups, and bookable project rooms. I encourage everyone to stop by.
+              </p>
+              <p style="margin:0 0 14px 0; font-family:Arial, Helvetica, sans-serif; font-size:15px; line-height:24px; color:#333333;">
+                Please join me in congratulating our doctoral candidates defending this month, and in supporting our student organizers as they prepare for HackNorthfield in November. Your attendance at seminars and defenses means a great deal to our speakers and students.
+              </p>
+              <p style="margin:0; font-family:Arial, Helvetica, sans-serif; font-size:15px; line-height:24px; color:#333333;">
+                With warm regards,<br>
+                <strong>Prof. Elena Marsh</strong><br>
+                <span style="color:#666666;">Chair, Department of Computer Science</span>
+              </p>
+            </td>
+          </tr>
+
+          <!-- Seminars -->
+          <tr>
+            <td class="px" style="padding:32px 40px 8px 40px;">
+              <a name="seminars" id="seminars"></a>
+              <h2 class="section-title" style="margin:0 0 6px 0; font-family:Georgia, 'Times New Roman', serif; font-size:22px; font-weight:normal; color:#7a1f2b; border-bottom:2px solid #7a1f2b; padding-bottom:8px;">October Seminar Series</h2>
+              <p style="margin:10px 0 16px 0; font-family:Arial, Helvetica, sans-serif; font-size:14px; line-height:22px; color:#555555;">
+                All seminars take place on Thursdays at 4:00 PM in <strong>Hartley Hall, Room 210</strong>. Refreshments are served at 3:45 PM. Talks are also streamed for remote attendees.
+              </p>
+
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:1px solid #e3e3e3;">
+                <tr>
+                  <td class="date-col" width="90" valign="top" style="background-color:#f7f2f3; padding:14px 12px; border-bottom:1px solid #e3e3e3; font-family:Arial, Helvetica, sans-serif; text-align:center;">
+                    <div style="font-size:12px; text-transform:uppercase; color:#7a1f2b; font-weight:bold;">Oct</div>
+                    <div style="font-size:26px; line-height:30px; color:#333333; font-family:Georgia, serif;">8</div>
+                  </td>
+                  <td valign="top" style="padding:14px 16px; border-bottom:1px solid #e3e3e3; font-family:Arial, Helvetica, sans-serif;">
+                    <p style="margin:0 0 4px 0; font-size:15px; line-height:21px; font-weight:bold; color:#222222;">Verifying Neural Networks at Scale</p>
+                    <p style="margin:0; font-size:13px; line-height:20px; color:#666666;">Dr. Rafael Ortiz, Lakeshore Institute of Technology</p>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="date-col" width="90" valign="top" style="background-color:#f7f2f3; padding:14px 12px; border-bottom:1px solid #e3e3e3; font-family:Arial, Helvetica, sans-serif; text-align:center;">
+                    <div style="font-size:12px; text-transform:uppercase; color:#7a1f2b; font-weight:bold;">Oct</div>
+                    <div style="font-size:26px; line-height:30px; color:#333333; font-family:Georgia, serif;">15</div>
+                  </td>
+                  <td valign="top" style="padding:14px 16px; border-bottom:1px solid #e3e3e3; font-family:Arial, Helvetica, sans-serif;">
+                    <p style="margin:0 0 4px 0; font-size:15px; line-height:21px; font-weight:bold; color:#222222;">Energy-Efficient Inference on Edge Devices</p>
+                    <p style="margin:0; font-size:13px; line-height:20px; color:#666666;">Dr. Priya Raman, Northfield University, Electrical &amp; Computer Engineering</p>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="date-col" width="90" valign="top" style="background-color:#f7f2f3; padding:14px 12px; border-bottom:1px solid #e3e3e3; font-family:Arial, Helvetica, sans-serif; text-align:center;">
+                    <div style="font-size:12px; text-transform:uppercase; color:#7a1f2b; font-weight:bold;">Oct</div>
+                    <div style="font-size:26px; line-height:30px; color:#333333; font-family:Georgia, serif;">22</div>
+                  </td>
+                  <td valign="top" style="padding:14px 16px; border-bottom:1px solid #e3e3e3; font-family:Arial, Helvetica, sans-serif;">
+                    <p style="margin:0 0 4px 0; font-size:15px; line-height:21px; font-weight:bold; color:#222222;">Differential Privacy in Practice: Lessons from Public Data Releases</p>
+                    <p style="margin:0; font-size:13px; line-height:20px; color:#666666;">Prof. Jonas Becker, University of Eastbridge</p>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="date-col" width="90" valign="top" style="background-color:#f7f2f3; padding:14px 12px; font-family:Arial, Helvetica, sans-serif; text-align:center;">
+                    <div style="font-size:12px; text-transform:uppercase; color:#7a1f2b; font-weight:bold;">Oct</div>
+                    <div style="font-size:26px; line-height:30px; color:#333333; font-family:Georgia, serif;">29</div>
+                  </td>
+                  <td valign="top" style="padding:14px 16px; font-family:Arial, Helvetica, sans-serif;">
+                    <p style="margin:0 0 4px 0; font-size:15px; line-height:21px; font-weight:bold; color:#222222;">Building Reliable Distributed Systems: Notes from Industry</p>
+                    <p style="margin:0; font-size:13px; line-height:20px; color:#666666;">Dr. Amara Okafor, Principal Engineer, Meridian Labs</p>
+                  </td>
+                </tr>
+              </table>
+
+              <p style="margin:14px 0 0 0; font-family:Arial, Helvetica, sans-serif; font-size:14px;">
+                <a href="https://cs.northfield.edu/seminars" style="color:#7a1f2b; font-weight:bold; text-decoration:none;">Abstracts, speaker bios &amp; streaming links &rarr;</a>
+              </p>
+            </td>
+          </tr>
+
+          <!-- PhD Defenses -->
+          <tr>
+            <td class="px" style="padding:32px 40px 8px 40px;">
+              <a name="defenses" id="defenses"></a>
+              <h2 class="section-title" style="margin:0 0 6px 0; font-family:Georgia, 'Times New Roman', serif; font-size:22px; font-weight:normal; color:#7a1f2b; border-bottom:2px solid #7a1f2b; padding-bottom:8px;">PhD Defense Announcements</h2>
+              <p style="margin:10px 0 18px 0; font-family:Arial, Helvetica, sans-serif; font-size:14px; line-height:22px; color:#555555;">
+                Defenses are open to the public. Please arrive a few minutes early and join us in celebrating these milestones.
+              </p>
+
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td style="padding:0 0 18px 0; border-left:4px solid #c9a227;">
+                    <div style="padding-left:16px; font-family:Arial, Helvetica, sans-serif;">
+                      <p style="margin:0 0 4px 0; font-size:15px; line-height:22px; font-weight:bold; color:#222222;">Wei Zhang</p>
+                      <p style="margin:0 0 6px 0; font-family:Georgia, 'Times New Roman', serif; font-size:15px; line-height:22px; font-style:italic; color:#333333;">&ldquo;Learned Index Structures for Dynamic Workloads&rdquo;</p>
+                      <p style="margin:0; font-size:13px; line-height:20px; color:#666666;">
+                        Advisor: Prof. Daniel Kim<br>
+                        Tuesday, October 13 &middot; 10:00 AM &middot; Hartley Hall 310
+                      </p>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td style="padding:0 0 18px 0; border-left:4px solid #c9a227;">
+                    <div style="padding-left:16px; font-family:Arial, Helvetica, sans-serif;">
+                      <p style="margin:0 0 4px 0; font-size:15px; line-height:22px; font-weight:bold; color:#222222;">Sofia Alvarez</p>
+                      <p style="margin:0 0 6px 0; font-family:Georgia, 'Times New Roman', serif; font-size:15px; line-height:22px; font-style:italic; color:#333333;">&ldquo;Fairness-Aware Recommendation under Distribution Shift&rdquo;</p>
+                      <p style="margin:0; font-size:13px; line-height:20px; color:#666666;">
+                        Advisor: Prof. Hannah Liu<br>
+                        Wednesday, October 21 &middot; 2:00 PM &middot; Hartley Hall 310 and online
+                      </p>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td style="padding:0 0 8px 0; border-left:4px solid #c9a227;">
+                    <div style="padding-left:16px; font-family:Arial, Helvetica, sans-serif;">
+                      <p style="margin:0 0 4px 0; font-size:15px; line-height:22px; font-weight:bold; color:#222222;">Marcus Johnson</p>
+                      <p style="margin:0 0 6px 0; font-family:Georgia, 'Times New Roman', serif; font-size:15px; line-height:22px; font-style:italic; color:#333333;">&ldquo;Formal Methods for Secure Smart Contract Development&rdquo;</p>
+                      <p style="margin:0; font-size:13px; line-height:20px; color:#666666;">
+                        Advisor: Prof. Samuel Adeyemi<br>
+                        Friday, October 30 &middot; 1:00 PM &middot; Hartley Hall 112
+                      </p>
+                    </div>
+                  </td>
+                </tr>
+              </table>
+
+              <p style="margin:10px 0 0 0; font-family:Arial, Helvetica, sans-serif; font-size:14px;">
+                <a href="https://cs.northfield.edu/events/phd-defenses" style="color:#7a1f2b; font-weight:bold; text-decoration:none;">Read the dissertation abstracts &rarr;</a>
+              </p>
+            </td>
+          </tr>
+
+          <!-- Hackathon -->
+          <tr>
+            <td class="px" style="padding:32px 40px 8px 40px;">
+              <a name="hackathon" id="hackathon"></a>
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#1d2a3a; border-radius:6px;">
+                <tr>
+                  <td style="padding:30px 32px; font-family:Arial, Helvetica, sans-serif;">
+                    <p style="margin:0 0 6px 0; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:#c9a227; font-weight:bold;">Registration now open</p>
+                    <h2 style="margin:0 0 12px 0; font-family:Georgia, 'Times New Roman', serif; font-size:26px; line-height:32px; font-weight:normal; color:#ffffff;">HackNorthfield 2026</h2>
+                    <p style="margin:0 0 14px 0; font-size:15px; line-height:24px; color:#d6dde6;">
+                      24 hours of building, learning and too much coffee. Form a team of up to four, pick a track &mdash; Sustainability, Health, Civic Tech or Open Innovation &mdash; and ship something great. All majors and experience levels are welcome; workshops for first-time hackers run Saturday morning.
+                    </p>
+                    <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin-bottom:20px;">
+                      <tr>
+                        <td style="font-size:14px; line-height:22px; color:#ffffff; padding-right:24px;"><strong style="color:#c9a227;">When:</strong> Nov 7&ndash;8</td>
+                        <td style="font-size:14px; line-height:22px; color:#ffffff; padding-right:24px;"><strong style="color:#c9a227;">Where:</strong> Innovation Commons</td>
+                      </tr>
+                      <tr>
+                        <td style="font-size:14px; line-height:22px; color:#ffffff; padding-right:24px;"><strong style="color:#c9a227;">Prizes:</strong> $5,000 total</td>
+                        <td style="font-size:14px; line-height:22px; color:#ffffff; padding-right:24px;"><strong style="color:#c9a227;">Deadline:</strong> Oct 30</td>
+                      </tr>
+                    </table>
+                    <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                      <tr>
+                        <td bgcolor="#c9a227" style="border-radius:4px;">
+                          <a href="https://cs.northfield.edu/hackathon/register" style="display:inline-block; padding:13px 28px; font-family:Arial, Helvetica, sans-serif; font-size:15px; font-weight:bold; color:#1d2a3a; text-decoration:none; border-radius:4px;">Register your team</a>
+                        </td>
+                      </tr>
+                    </table>
+                    <p style="margin:14px 0 0 0; font-size:13px; line-height:20px; color:#9fb0c3;">
+                      Meals, snacks and swag provided. Space is limited to 200 participants. Questions? Email <a href="mailto:hackathon@cs.northfield.edu" style="color:#ffffff;">hackathon@cs.northfield.edu</a>.
+                    </p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Quick notes -->
+          <tr>
+            <td class="px" style="padding:32px 40px 36px 40px;">
+              <h2 class="section-title" style="margin:0 0 14px 0; font-family:Georgia, 'Times New Roman', serif; font-size:22px; font-weight:normal; color:#7a1f2b; border-bottom:2px solid #7a1f2b; padding-bottom:8px;">Quick Notes</h2>
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td width="18" valign="top" style="font-family:Arial, Helvetica, sans-serif; font-size:15px; line-height:23px; color:#7a1f2b;">&bull;</td>
+                  <td style="font-family:Arial, Helvetica, sans-serif; font-size:14px; line-height:23px; color:#333333; padding-bottom:8px;">Spring 2027 TA applications are due <strong>October 23</strong>. <a href="https://cs.northfield.edu/students/ta-applications" style="color:#7a1f2b;">Apply here</a>.</td>
+                </tr>
+                <tr>
+                  <td width="18" valign="top" style="font-family:Arial, Helvetica, sans-serif; font-size:15px; line-height:23px; color:#7a1f2b;">&bull;</td>
+                  <td style="font-family:Arial, Helvetica, sans-serif; font-size:14px; line-height:23px; color:#333333; padding-bottom:8px;">Undergraduate research fair: Wednesday, October 14, 11 AM&ndash;2 PM, Hartley Hall atrium.</td>
+                </tr>
+                <tr>
+                  <td width="18" valign="top" style="font-family:Arial, Helvetica, sans-serif; font-size:15px; line-height:23px; color:#7a1f2b;">&bull;</td>
+                  <td style="font-family:Arial, Helvetica, sans-serif; font-size:14px; line-height:23px; color:#333333; padding-bottom:8px;">Have news to share &mdash; a paper, award or grant? <a href="https://cs.northfield.edu/news/submit" style="color:#7a1f2b;">Submit it for next month's issue</a>.</td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Footer -->
+          <tr>
+            <td class="px" align="center" style="background-color:#f4f4f4; padding:24px 40px; font-family:Arial, Helvetica, sans-serif; font-size:12px; line-height:19px; color:#777777; border-top:1px solid #e3e3e3;">
+              <p style="margin:0 0 6px 0;"><strong style="color:#555555;">Department of Computer Science</strong> &middot; Northfield University</p>
+              <p style="margin:0 0 6px 0;">Hartley Hall &middot; 1200 College Avenue &middot; Northfield</p>
+              <p style="margin:0 0 10px 0;">
+                <a href="https://cs.northfield.edu" style="color:#7a1f2b;">cs.northfield.edu</a> &nbsp;&middot;&nbsp;
+                <a href="https://cs.northfield.edu/events" style="color:#7a1f2b;">Events calendar</a> &nbsp;&middot;&nbsp;
+                <a href="https://cs.northfield.edu/newsletter/archive" style="color:#7a1f2b;">Past issues</a>
+              </p>
+              <p style="margin:0;">
+                You are receiving this newsletter as a member of the CS@Northfield mailing list.<br>
+                <a href="https://cs.northfield.edu/newsletter/unsubscribe" style="color:#777777;">Unsubscribe</a> &middot; <a href="https://cs.northfield.edu/newsletter/preferences" style="color:#777777;">Update preferences</a>
+              </p>
+            </td>
+          </tr>
+
+        </table>
+
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

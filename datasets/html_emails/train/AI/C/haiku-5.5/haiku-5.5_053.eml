@@ -1,0 +1,68 @@
+From: Nono <noreply@nono.ru>
+To: customer@example.com
+Subject: Сброс пароля в Nono
+Date: Mon, 12 Oct 2026 11:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>Сброс пароля в Nono</title>
+</head>
+<body style="margin:0;padding:0;background-color:#F4F6F8;">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;">Мы получили запрос на сброс пароля. Ссылка действует 60 минут.</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#F4F6F8;">
+<tr>
+<td align="center" style="padding:24px 12px;">
+<table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:600px;background-color:#FFFFFF;border-radius:8px;">
+<tr>
+<td style="padding:28px 32px 0 32px;font-family:Arial,Helvetica,sans-serif;font-size:20px;font-weight:bold;color:#0F766E;">Nono</td>
+</tr>
+<tr>
+<td style="padding:20px 32px 0 32px;font-family:Arial,Helvetica,sans-serif;font-size:24px;font-weight:bold;color:#111827;">Сброс пароля</td>
+</tr>
+<tr>
+<td style="padding:12px 32px 0 32px;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:24px;color:#4B5563;">
+Здравствуйте, {{first_name}}! Мы получили запрос на сброс пароля для вашего аккаунта Nono. Чтобы задать новый пароль, нажмите на кнопку ниже.
+</td>
+</tr>
+<tr>
+<td align="left" style="padding:24px 32px;">
+<table role="presentation" cellpadding="0" cellspacing="0" border="0">
+<tr>
+<td align="center" bgcolor="#0F766E" style="border-radius:6px;">
+<a href="{{reset_url}}" target="_blank" style="display:inline-block;padding:13px 26px;font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:#FFFFFF;text-decoration:none;">Сбросить пароль</a>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td style="padding:0 32px;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:21px;color:#4B5563;">
+Если кнопка не работает, скопируйте эту ссылку в браузер:<br>
+<a href="{{reset_url}}" style="color:#0F766E;word-break:break-all;">{{reset_url}}</a>
+</td>
+</tr>
+<tr>
+<td style="padding:20px 32px 28px 32px;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:21px;color:#4B5563;">
+Ссылка действует 60 минут. Если вы не запрашивали сброс пароля, просто проигнорируйте это письмо: ваш аккаунт останется в безопасности. Если вы подозреваете, что к аккаунту пытаются получить доступ, <a href="https://nono.ru/help/security" style="color:#0F766E;">свяжитесь с нами</a>.
+</td>
+</tr>
+<tr>
+<td style="padding:20px 32px;background-color:#F9FAFB;border-radius:0 0 8px 8px;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:18px;color:#6B7280;">
+Вы получили это письмо, потому что для аккаунта Nono был запрошен сброс пароля.<br>
+{{company_address}}<br>
+<a href="https://nono.ru/account/email-preferences" style="color:#6B7280;">Настройки писем</a>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</body>
+</html>

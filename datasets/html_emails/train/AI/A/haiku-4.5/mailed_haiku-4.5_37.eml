@@ -1,0 +1,148 @@
+From: Daily Grind <rewards@dailygrind.cafe>
+To: customer@example.com
+Subject: You're 2 Stamps Away From a Free Coffee!
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en">
+<head>
+    <meta charset=3D"UTF-8">
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D=
+1.0">
+    <title>Loyalty Rewards Update</title>
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; margin: 0; padding=
+: 0; background: #f1e6d3; }
+        .container { max-width: 650px; margin: 0 auto; background: #ffffff; }
+        .header { background: linear-gradient(135deg, #6f4e37 0%, #5a3c2a 100=
+%); color: #f1e6d3; padding: 35px 30px; text-align: center; }
+        .header h1 { margin: 0; font-size: 32px; font-weight: 300; }
+        .header p { margin: 8px 0 0 0; font-size: 14px; }
+        .content { padding: 35px 30px; }
+        .stamp-card { background: linear-gradient(135deg, #f1e6d3 0%, #ffe8cc=
+ 100%); border: 3px solid #8b6f47; padding: 30px; border-radius: 8px; text-al=
+ign: center; margin-bottom: 30px; }
+        .stamp-card h2 { color: #6f4e37; margin: 0 0 20px 0; font-size: 24px;=
+ }
+        .stamp-display { display: flex; justify-content: center; gap: 8px; ma=
+rgin-bottom: 20px; flex-wrap: wrap; }
+        .stamp { width: 40px; height: 40px; background: #8b6f47; border-radiu=
+s: 50%; display: flex; align-items: center; justify-content: center; color: #=
+f1e6d3; font-weight: bold; }
+        .stamp.empty { background: #ddd; color: #999; }
+        .progress-text { font-size: 18px; color: #6f4e37; font-weight: 600; m=
+argin: 15px 0; }
+        .progress-bar { background: #e8d4c4; border: 2px solid #8b6f47; heigh=
+t: 30px; border-radius: 15px; overflow: hidden; }
+        .progress-fill { background: linear-gradient(90deg, #8b6f47 0%, #a085=
+4d 100%); height: 100%; width: 80%; display: flex; align-items: center; justi=
+fy-content: center; color: white; font-weight: bold; font-size: 12px; }
+        .promotion { background: #fff5e6; border-left: 4px solid #ff6b35; pad=
+ding: 20px; margin: 25px 0; border-radius: 4px; }
+        .promo-title { font-size: 16px; font-weight: 600; color: #ff6b35; mar=
+gin: 0 0 8px 0; }
+        .promo-text { margin: 0; font-size: 14px; color: #333; }
+        .cta-button { background: #8b6f47; color: #f1e6d3; padding: 14px 40px=
+; text-decoration: none; display: inline-block; border-radius: 4px; font-weig=
+ht: 600; font-size: 15px; text-align: center; }
+        .cta-button:hover { background: #6f4e37; }
+        .features { margin: 30px 0; background: #f9f7f4; padding: 20px; borde=
+r-radius: 4px; }
+        .features h3 { color: #6f4e37; margin: 0 0 15px 0; font-size: 16px; }
+        .features ul { margin: 0; padding-left: 20px; }
+        .features li { margin-bottom: 10px; font-size: 14px; color: #555; }
+        .button-group { text-align: center; margin: 30px 0; }
+        .footer { background: #6f4e37; color: #f1e6d3; padding: 20px 30px; te=
+xt-align: center; font-size: 12px; }
+        .footer a { color: #f1e6d3; text-decoration: none; }
+    </style>
+</head>
+<body>
+    <div class=3D"container">
+        <div class=3D"header">
+            <h1>Daily Grind</h1>
+            <p>Rewards Program</p>
+        </div>
+
+        <div class=3D"content">
+            <div class=3D"stamp-card">
+                <h2>Your Progress</h2>
+                <div class=3D"stamp-display">
+                    <div class=3D"stamp">=E2=9C=93</div>
+                    <div class=3D"stamp">=E2=9C=93</div>
+                    <div class=3D"stamp">=E2=9C=93</div>
+                    <div class=3D"stamp">=E2=9C=93</div>
+                    <div class=3D"stamp">=E2=9C=93</div>
+                    <div class=3D"stamp">=E2=9C=93</div>
+                    <div class=3D"stamp">=E2=9C=93</div>
+                    <div class=3D"stamp">=E2=9C=93</div>
+                    <div class=3D"stamp empty">9</div>
+                    <div class=3D"stamp empty">10</div>
+                </div>
+                <div class=3D"progress-text">8 of 10 Stamps Earned</div>
+                <div class=3D"progress-bar">
+                    <div class=3D"progress-fill">80%</div>
+                </div>
+            </div>
+
+            <p style=3D"text-align: center; font-size: 16px; color: #6f4e37; =
+margin: 25px 0;">
+                <strong>Just 2 more visits until your next free coffee!</stro=
+ng>
+            </p>
+
+            <div class=3D"promotion">
+                <p class=3D"promo-title">=E2=AD=90 Double Stamps Weekend - Oc=
+t 5-6</p>
+                <p class=3D"promo-text">Earn 2 stamps with every purchase thi=
+s weekend! That means you could reach your free coffee in just 1 more visit.<=
+/p>
+            </div>
+
+            <div class=3D"button-group">
+                <a href=3D"https://75fb567955.r.eu-west-1.d.sendibm11.com/mk/=
+cl/f/2QXtC5vQb2JOmrGBzEyq5S1BMtruxWYZH66TIc-olRTK6C5RZ-c5Cc1vM8TQe7B_lAEPhT5H=
+Z-uwnlPwVbs47i6ZUIsllI9O9imiAZueEvrgly_25GRPqskAA1E6wv03tfRFMm-LxymB" class=
+=3D"cta-button">Find Your Nearest Daily Grind</a>
+            </div>
+
+            <div class=3D"features">
+                <h3>Rewards Member Benefits</h3>
+                <ul>
+                    <li>Free coffee on every 10th visit</li>
+                    <li>Birthday bonus: Double stamps on your birthday month<=
+/li>
+                    <li>Early access to seasonal drinks</li>
+                    <li>Exclusive member promotions</li>
+                </ul>
+            </div>
+
+            <p style=3D"font-size: 13px; color: #666; margin-top: 25px; text-=
+align: center;">
+                Bring this email or show your membership barcode at checkout.=
+ Stamps expire 12 months after earned.
+            </p>
+        </div>
+
+        <div class=3D"footer">
+            <p>Daily Grind Cafe | dailygrind.cafe</p>
+            <p style=3D"margin-top: 10px;">
+                <a href=3D"https://75fb567955.r.eu-west-1.d.sendibm11.com/mk/=
+cl/f/ZUhDEd_do7p5o1MWwyYZv86XQ9YNOoVc-ghelJNc9JG8E8kQ4kFK3nEjeKZnMMEV_Sq6E-ax=
+ybmKgWey78ZJVR3npJRCaQpMqKOB9LGR3Tb8W3ULCn2O_uo2JEFY1u8hWfGFHvrDabK7">My Rewa=
+rds</a> | <a href=3D"https://75fb567955.r.eu-west-1.d.sendibm11.com/mk/cl/f/u=
+8Kt0NVRBVCKt_DgB4Je-aHEt-1t6YO8E29bAg490avuFQoNBRiUrQpROYU1-5weWE8941gba8QQPr=
+K1rTnYkAn5KtPpIK1iJ_R0D5WwNT7VU8S9enVwpfKZVCkuRd22fUiqNqzK9qcd">Unsubscribe</=
+a>
+            </p>
+        </div>
+    </div>
+<img src=3D"https://75fb567955.r.eu-west-1.d.sendibm11.com/mk/op/HVEvj_QjsVGj=
+Sf3xbkG5GpjYyKz9-TtDqzYxj6VuF0c6C7F18ohQ3wldmmZQSF81LTZZymh2c1vUQqUutMHskamna=
+DZ7dKpFxkJfouEjN4hnzE" width=3D"1" height=3D"1" border=3D"0" alt=3D"" style=
+=3D"height:1px !important;width:1px !important;border-width:0 !important;marg=
+in:0 !important;padding:0 !important"></body>
+</html>

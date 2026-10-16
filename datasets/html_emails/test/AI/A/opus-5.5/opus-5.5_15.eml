@@ -1,0 +1,199 @@
+From: Streamly <notices@streamly.tv>
+To: customer@example.com
+Subject: We're updating our Terms of Service
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>Updates to Streamly's Terms of Service</title>
+  <style>
+    body { margin: 0; padding: 0; background-color: #f3f3f5; }
+    table { border-collapse: collapse; }
+    img { border: 0; display: block; }
+    a { color: #e11d48; }
+    @media only screen and (max-width: 620px) {
+      .container { width: 100% !important; }
+      .px { padding-left: 24px !important; padding-right: 24px !important; }
+      .btn-cell { display: block !important; width: 100% !important; padding: 0 0 12px 0 !important; }
+      .btn-link { display: block !important; text-align: center !important; }
+    }
+  </style>
+</head>
+<body style="margin:0; padding:0; background-color:#f3f3f5;">
+
+  <div style="display:none; max-height:0; overflow:hidden; mso-hide:all; font-size:1px; line-height:1px; color:#f3f3f5;">
+    A quick summary of what's changing on December 1, 2026. No action is needed.
+  </div>
+
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f3f3f5;">
+    <tr>
+      <td align="center" style="padding:32px 12px;">
+
+        <table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px; max-width:600px; background-color:#ffffff; border-radius:10px; overflow:hidden;">
+
+          <!-- Header -->
+          <tr>
+            <td style="background-color:#0f0f14; padding:24px 40px;" class="px">
+              <a href="https://streamly.tv" style="text-decoration:none; font-family:Helvetica, Arial, sans-serif; font-size:24px; font-weight:800; letter-spacing:-0.5px; color:#ffffff;">stream<span style="color:#e11d48;">ly</span></a>
+            </td>
+          </tr>
+
+          <!-- Intro -->
+          <tr>
+            <td class="px" style="padding:40px 44px 8px 44px; font-family:Helvetica, Arial, sans-serif;">
+              <h1 style="margin:0 0 18px 0; font-size:26px; line-height:34px; font-weight:700; color:#0f0f14;">We're updating our Terms of Service</h1>
+              <p style="margin:0 0 14px 0; font-size:16px; line-height:25px; color:#3f3f46;">Hi there,</p>
+              <p style="margin:0 0 14px 0; font-size:16px; line-height:25px; color:#3f3f46;">
+                We're making some changes to the Streamly Terms of Service. The updated terms take effect on <strong style="color:#0f0f14;">December 1, 2026</strong>. We want to be upfront about what's changing, so here's a plain-language summary of the most important updates.
+              </p>
+            </td>
+          </tr>
+
+          <!-- Effective date badge -->
+          <tr>
+            <td class="px" style="padding:12px 44px 4px 44px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#fff1f3; border-left:4px solid #e11d48; border-radius:4px;">
+                <tr>
+                  <td style="padding:14px 18px; font-family:Helvetica, Arial, sans-serif; font-size:14px; line-height:21px; color:#3f3f46;">
+                    <strong style="color:#0f0f14;">Effective date:</strong> December 1, 2026<br>
+                    <strong style="color:#0f0f14;">Applies to:</strong> all Streamly memberships and free accounts
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Key changes -->
+          <tr>
+            <td class="px" style="padding:30px 44px 8px 44px; font-family:Helvetica, Arial, sans-serif;">
+              <h2 style="margin:0 0 20px 0; font-size:18px; line-height:24px; font-weight:700; color:#0f0f14;">What's changing</h2>
+
+              <!-- Change 1 -->
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-bottom:22px;">
+                <tr>
+                  <td width="44" valign="top">
+                    <div style="width:30px; height:30px; border-radius:50%; background-color:#0f0f14; color:#ffffff; text-align:center; line-height:30px; font-size:14px; font-weight:700;">1</div>
+                  </td>
+                  <td valign="top">
+                    <p style="margin:0 0 6px 0; font-size:16px; line-height:22px; font-weight:700; color:#0f0f14;">Account sharing and households</p>
+                    <p style="margin:0; font-size:15px; line-height:23px; color:#52525b;">
+                      We've clarified that a Streamly membership is meant for one household, and explained how many devices can stream at the same time on each plan. Members who want to share with someone outside their home can add an extra member slot from Account settings.
+                    </p>
+                  </td>
+                </tr>
+              </table>
+
+              <!-- Change 2 -->
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-bottom:22px;">
+                <tr>
+                  <td width="44" valign="top">
+                    <div style="width:30px; height:30px; border-radius:50%; background-color:#0f0f14; color:#ffffff; text-align:center; line-height:30px; font-size:14px; font-weight:700;">2</div>
+                  </td>
+                  <td valign="top">
+                    <p style="margin:0 0 6px 0; font-size:16px; line-height:22px; font-weight:700; color:#0f0f14;">Billing, price changes and plan switches</p>
+                    <p style="margin:0; font-size:15px; line-height:23px; color:#52525b;">
+                      We now spell out that we'll notify you at least 30 days before any price change takes effect, and explain how billing works when you upgrade or downgrade mid-cycle. Upgrades apply immediately; downgrades apply at the start of your next billing period.
+                    </p>
+                  </td>
+                </tr>
+              </table>
+
+              <!-- Change 3 -->
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-bottom:8px;">
+                <tr>
+                  <td width="44" valign="top">
+                    <div style="width:30px; height:30px; border-radius:50%; background-color:#0f0f14; color:#ffffff; text-align:center; line-height:30px; font-size:14px; font-weight:700;">3</div>
+                  </td>
+                  <td valign="top">
+                    <p style="margin:0 0 6px 0; font-size:16px; line-height:22px; font-weight:700; color:#0f0f14;">Resolving disputes</p>
+                    <p style="margin:0; font-size:15px; line-height:23px; color:#52525b;">
+                      We've added an informal resolution step: before starting a formal dispute, either side can request a 60-day period to work things out directly with our support team. We've also made it easier to understand how arbitration works and how to opt out.
+                    </p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Buttons -->
+          <tr>
+            <td class="px" style="padding:22px 44px 8px 44px;">
+              <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td class="btn-cell" style="padding-right:12px;">
+                    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                      <tr>
+                        <td bgcolor="#e11d48" style="border-radius:6px;">
+                          <a class="btn-link" href="https://streamly.tv/legal/terms" style="display:inline-block; padding:14px 26px; font-family:Helvetica, Arial, sans-serif; font-size:15px; font-weight:700; color:#ffffff; text-decoration:none; border-radius:6px;">Read the full Terms</a>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                  <td class="btn-cell">
+                    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                      <tr>
+                        <td style="border:2px solid #0f0f14; border-radius:6px;">
+                          <a class="btn-link" href="https://streamly.tv/legal/privacy" style="display:inline-block; padding:12px 24px; font-family:Helvetica, Arial, sans-serif; font-size:15px; font-weight:700; color:#0f0f14; text-decoration:none; border-radius:6px;">View Privacy Policy</a>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- What you need to do -->
+          <tr>
+            <td class="px" style="padding:26px 44px 8px 44px; font-family:Helvetica, Arial, sans-serif;">
+              <h2 style="margin:0 0 10px 0; font-size:18px; line-height:24px; font-weight:700; color:#0f0f14;">Do I need to do anything?</h2>
+              <p style="margin:0 0 14px 0; font-size:15px; line-height:23px; color:#52525b;">
+                No. If you keep using Streamly on or after December 1, 2026, the updated Terms will apply to your account. If you don't agree with the changes, you can cancel your membership at any time from your <a href="https://streamly.tv/account" style="color:#e11d48;">Account settings</a> &mdash; you'll keep access until the end of your current billing period.
+              </p>
+              <p style="margin:0 0 14px 0; font-size:15px; line-height:23px; color:#52525b;">
+                Our <a href="https://streamly.tv/legal/privacy" style="color:#e11d48;">Privacy Policy</a> is not changing how we collect or use your data, but we've updated it to reference the new Terms and make it easier to read. You can see a side-by-side comparison of every change on our <a href="https://streamly.tv/legal/terms/changes" style="color:#e11d48;">summary of changes</a> page.
+              </p>
+              <p style="margin:0; font-size:15px; line-height:23px; color:#52525b;">
+                Questions? Our <a href="https://streamly.tv/help" style="color:#e11d48;">Help Center</a> is open 24/7.
+              </p>
+            </td>
+          </tr>
+
+          <!-- Sign-off -->
+          <tr>
+            <td class="px" style="padding:22px 44px 40px 44px; font-family:Helvetica, Arial, sans-serif; font-size:15px; line-height:23px; color:#3f3f46;">
+              Thanks for watching with us,<br>
+              <strong style="color:#0f0f14;">The Streamly Team</strong>
+            </td>
+          </tr>
+
+          <!-- Footer -->
+          <tr>
+            <td class="px" style="background-color:#fafafa; border-top:1px solid #ececf0; padding:24px 44px; font-family:Helvetica, Arial, sans-serif; font-size:12px; line-height:19px; color:#8a8a94;">
+              <p style="margin:0 0 8px 0;">
+                This is a mandatory service announcement about your Streamly account. You're receiving it even if you've opted out of marketing emails.
+              </p>
+              <p style="margin:0 0 8px 0;">
+                <a href="https://streamly.tv/legal/terms" style="color:#8a8a94; text-decoration:underline;">Terms of Service</a> &nbsp;&middot;&nbsp;
+                <a href="https://streamly.tv/legal/privacy" style="color:#8a8a94; text-decoration:underline;">Privacy Policy</a> &nbsp;&middot;&nbsp;
+                <a href="https://streamly.tv/help" style="color:#8a8a94; text-decoration:underline;">Help Center</a> &nbsp;&middot;&nbsp;
+                <a href="https://streamly.tv/account/notifications" style="color:#8a8a94; text-decoration:underline;">Email settings</a>
+              </p>
+              <p style="margin:0;">Streamly, Inc. &middot; 1450 Sunset Media Park &middot; Los Angeles, CA 90028</p>
+            </td>
+          </tr>
+
+        </table>
+
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

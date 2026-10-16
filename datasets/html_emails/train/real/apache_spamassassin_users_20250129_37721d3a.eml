@@ -1,0 +1,194 @@
+Return-Path: <users-return-128258-archive-asf-public=cust-asf.ponee.io@spamassassin.apache.org>
+X-Original-To: archive-asf-public@cust-asf.ponee.io
+Delivered-To: archive-asf-public@cust-asf.ponee.io
+Received: from mxout1-he-de.apache.org (mxout1-he-de.apache.org [95.216.194.37])
+	by mx-eu-03.ponee.io (Postfix) with ESMTPS id B2A4E3E6E5
+	for <archive-asf-public@cust-asf.ponee.io>; Thu, 30 Jan 2025 01:22:30 +0000 (UTC)
+Received: from mail.apache.org (mailgw-he-de.apache.org [IPv6:2a01:4f8:c2c:d4aa::1])
+	(using TLSv1.3 with cipher TLS_AES_256_GCM_SHA384 (256/256 bits)
+	 key-exchange X25519 server-signature RSA-PSS (4096 bits) server-digest SHA256)
+	(No client certificate requested)
+	by mxout1-he-de.apache.org (ASF Mail Server at mxout1-he-de.apache.org) with ESMTPS id 875576860B
+	for <archive-asf-public@cust-asf.ponee.io>; Thu, 30 Jan 2025 01:22:30 +0000 (UTC)
+Received: (qmail 227922 invoked by uid 998); 30 Jan 2025 01:22:28 -0000
+Mailing-List: contact users-help@spamassassin.apache.org; run by ezmlm
+Precedence: bulk
+list-help: <mailto:users-help@spamassassin.apache.org>
+list-unsubscribe: <mailto:users-unsubscribe@spamassassin.apache.org>
+List-Post: <mailto:users@spamassassin.apache.org>
+List-Id: <users.spamassassin.apache.org>
+Delivered-To: mailing list users@spamassassin.apache.org
+Received: (qmail 227887 invoked by uid 116); 30 Jan 2025 01:22:27 -0000
+Received: from spamproc1-he-de.apache.org (HELO spamproc1-he-de.apache.org) (116.203.196.100)
+ by apache.org (qpsmtpd/0.94) with ESMTP; Thu, 30 Jan 2025 01:22:27 +0000
+Authentication-Results: apache.org; auth=none
+Received: from localhost (localhost [127.0.0.1])
+	by spamproc1-he-de.apache.org (ASF Mail Server at spamproc1-he-de.apache.org) with ESMTP id A38FE2004EC
+	for <users@spamassassin.apache.org>; Thu, 30 Jan 2025 01:22:27 +0000 (UTC)
+X-Virus-Scanned: Debian amavisd-new at spamproc1-he-de.apache.org
+X-Spam-Flag: NO
+X-Spam-Score: 0.002
+X-Spam-Level:
+X-Spam-Status: No, score=0.002 tagged_above=-999 required=6.31
+	tests=[DKIM_SIGNED=0.1, DKIM_VALID=-0.1, DKIM_VALID_AU=-0.1,
+	DKIM_VALID_EF=-0.1, HTML_MESSAGE=0.2, RCVD_IN_DNSWL_BLOCKED=0.001,
+	RCVD_IN_VALIDITY_CERTIFIED_BLOCKED=0.001,
+	RCVD_IN_VALIDITY_RPBL_BLOCKED=0.001, SPF_PASS=-0.001]
+	autolearn=disabled
+Authentication-Results: spamproc1-he-de.apache.org (amavisd-new);
+	dkim=pass (2048-bit key) header.d=j4computers.com
+Received: from mx1-he-de.apache.org ([116.203.227.195])
+	by localhost (spamproc1-he-de.apache.org [116.203.196.100]) (amavisd-new, port 10024)
+	with ESMTP id 3sMBES3vCHtv for <users@spamassassin.apache.org>;
+	Thu, 30 Jan 2025 01:22:25 +0000 (UTC)
+Received-SPF: Pass (mailfrom) identity=mailfrom; client-ip=38.88.82.10; helo=forward2c.bravehost.com; envelope-from=joea-lists@j4computers.com; receiver=<UNKNOWN> 
+Received: from forward2c.bravehost.com (forward2c.bravehost.com [38.88.82.10])
+	by mx1-he-de.apache.org (ASF Mail Server at mx1-he-de.apache.org) with ESMTPS id 6EE868237F
+	for <users@spamassassin.apache.org>; Thu, 30 Jan 2025 01:22:24 +0000 (UTC)
+X-Virus-Scanned: amavis at mboxlogin.com
+DKIM-Filter: OpenDKIM Filter v2.11.0 forward2c.bravehost.com 5725F28979D
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=j4computers.com;
+	s=bn2402; t=1738200134;
+	bh=CrJBiwgQ5PBIeECZ6biAX8HLXiV/dY+Ll1A/Uj79utg=;
+	h=Date:Subject:To:References:From:In-Reply-To:From;
+	b=YbVCbhhIbRPy/Dz5OCrlXdLF62imkR21ToVKQYnKpsbZWsEv7o3G2yeivi/dVz1LV
+	 Az4cJ4YjzIOupgO0Q3H6BLJAsraALqxxT4pYCSyPL5ujIeGuZubMhAu0bWDn/ZLjdD
+	 WyJNCOHpaJG35ibSmDgDpOECuG5Y8fbBEg+sQOZ0oQvxzOQliD1zr8xMJPuMY6jlu6
+	 gg16O8J6BrTPpWSZVY1mvKyOD9UOAl5k29oEjtfsDdp7fhuYVVf8MSk97tcqVXCGGq
+	 5h0RFnAhsHac8CKMehUeSkOBrb37+uMmmyIbSUSkFABYWxhey9mEItAdnvScpfuNiv
+	 v4DWCGZl5kcUQ==
+Received: from [192.168.0.137] (syn-024-103-049-018.biz.spectrum.com [24.103.49.18])
+	(Authenticated sender: joea-lists@j4computers.com)
+	by forward2c.bravehost.com (Postfix) with ESMTPSA id CB4E5288CD8
+	for <users@spamassassin.apache.org>; Wed, 29 Jan 2025 17:22:04 -0800 (PST)
+Content-Type: multipart/alternative;
+ boundary="------------KfRWwW7Nijy7p7rE4HBKOLPf"
+Message-ID: <51c2b0bd-3e2d-43b7-85b0-85e4d7d323cc@j4computers.com>
+Date: Wed, 29 Jan 2025 20:22:03 -0500
+MIME-Version: 1.0
+User-Agent: Mozilla Thunderbird
+Subject: Re: Fake paypal email triggers -7.5 USER_IN_DEF_DKIM_WL From: address
+ is in the default DKIM
+To: users@spamassassin.apache.org
+References: <1112759284.20250129082352@fullbore.co.uk>
+ <rmiikpx9542.fsf@s1.lexort.com>
+Content-Language: en-US
+From: joe a <joea-lists@j4computers.com>
+In-Reply-To: <rmiikpx9542.fsf@s1.lexort.com>
+
+This is a multi-part message in MIME format.
+--------------KfRWwW7Nijy7p7rE4HBKOLPf
+Content-Type: text/plain; charset=UTF-8; format=flowed
+Content-Transfer-Encoding: 7bit
+
+On 1/29/2025 07:28:13, Greg Troxel wrote:
+> Niamh Holding<niamh@fullbore.co.uk> writes:
+>
+>> Given the From: address can be so easily faked is a rule testing its validity a great idea?
+> This seems tricky to figure out.
+>
+> The message's routing is obviously very sketchy.
+>
+> But, it also appears that spamassassin has validated the DKIM signature
+> from paypal.com.  So the key question is whether
+>
+>    - 1) this email was emitted from paypal's mail system
+>    - 2) paypal's DKIM signing key is compromised
+>    - 3) spamassassin is misparsing DKIM
+>    - 4) something else
+>
+> I would take the message and run it through SA with -D -t.
+> I am guessing we are in case 1.
+>
+> To be clear: if this is case 1, then it is not true that "the From:
+> address [is] faked".
+>
+>
+> If paypal is emitting user-generated content with DKIM signatures, then
+> they should be summarily removed from DKIM WL.  The point of those WL
+> entries are to cover mail that is really from those companies, believed
+> to be essentially never spam.
+>
+> Also there is DKIMWL at high, and if you have a message with a valid
+> DKIM signature reporting it there as well would be good.
+
+FWIW, I have seen these in several messages of this type:
+
+. . .
+	* -7.5 USER_IN_DEF_DKIM_WL From: address is in the default DKIM
+. . .
+
+	*  0.0 POSSIBLE_PAYPAL_PHISH_02 Claims to be from paypal but not
+	*      processed by any paypal MTA
+	*  1.0 POSSIBLE_PAYPAL_PHISH_03 Claims to be from paypal, sent to
+	*      Microsoft365 domain - likely fraud if you don't use MSFT365!
+
+
+--------------KfRWwW7Nijy7p7rE4HBKOLPf
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: 7bit
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  </head>
+  <body>
+    <div class="moz-cite-prefix">On 1/29/2025 07:28:13, Greg Troxel
+      wrote:<br>
+    </div>
+    <blockquote type="cite" cite="mid:rmiikpx9542.fsf@s1.lexort.com">
+      <pre wrap="" class="moz-quote-pre">Niamh Holding <a class="moz-txt-link-rfc2396E" href="mailto:niamh@fullbore.co.uk">&lt;niamh@fullbore.co.uk&gt;</a> writes:
+
+</pre>
+      <blockquote type="cite">
+        <pre wrap="" class="moz-quote-pre">Given the From: address can be so easily faked is a rule testing its validity a great idea?
+</pre>
+      </blockquote>
+      <pre wrap="" class="moz-quote-pre">
+This seems tricky to figure out.
+
+The message's routing is obviously very sketchy.
+
+But, it also appears that spamassassin has validated the DKIM signature
+from paypal.com.  So the key question is whether
+
+  - 1) this email was emitted from paypal's mail system
+  - 2) paypal's DKIM signing key is compromised
+  - 3) spamassassin is misparsing DKIM
+  - 4) something else
+
+I would take the message and run it through SA with -D -t.
+I am guessing we are in case 1.
+
+To be clear: if this is case 1, then it is not true that "the From:
+address [is] faked".
+
+
+If paypal is emitting user-generated content with DKIM signatures, then
+they should be summarily removed from DKIM WL.  The point of those WL
+entries are to cover mail that is really from those companies, believed
+to be essentially never spam.
+
+Also there is DKIMWL at high, and if you have a message with a valid
+DKIM signature reporting it there as well would be good.</pre>
+    </blockquote>
+    <br>
+    FWIW, I have seen these in several messages of this type:<br>
+    <br>
+    <pre>. . .
+	* -7.5 USER_IN_DEF_DKIM_WL From: address is in the default DKIM
+. . .
+</pre>
+    <pre>	*  0.0 POSSIBLE_PAYPAL_PHISH_02 Claims to be from paypal but not
+	*      processed by any paypal MTA
+	*  1.0 POSSIBLE_PAYPAL_PHISH_03 Claims to be from paypal, sent to
+	*      Microsoft365 domain - likely fraud if you don't use MSFT365!
+
+
+</pre>
+  </body>
+</html>
+
+--------------KfRWwW7Nijy7p7rE4HBKOLPf--
+

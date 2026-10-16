@@ -1,0 +1,161 @@
+From: Кодариум <events@codarium.ru>
+To: customer@example.com
+Subject: Приглашаем на бесплатный вебинар «Python для анализа данных» — 15 октября, 19:00 МСК
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Вебинар «Python для анализа данных»</title>
+<style>
+  body { margin: 0; padding: 0; background: #f1f0fb; }
+  a { text-decoration: none; }
+  img { border: 0; display: block; }
+  @media only screen and (max-width: 620px) {
+    .container { width: 100% !important; }
+    .px { padding-left: 20px !important; padding-right: 20px !important; }
+    .h1 { font-size: 28px !important; line-height: 34px !important; }
+    .stack { display: block !important; width: 100% !important; box-sizing: border-box; }
+    .time { width: 64px !important; }
+  }
+</style>
+</head>
+<body style="margin:0;padding:0;background:#f1f0fb;">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;mso-hide:all;">За 1,5 часа разберёмся с pandas, визуализацией и реальным кейсом. Участие бесплатное, запись — всем зарегистрированным.</div>
+
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#f1f0fb;">
+  <tr>
+    <td align="center" style="padding:24px 12px;">
+
+      <table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:600px;background:#ffffff;border-radius:16px;overflow:hidden;font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:#1f1d36;">
+
+        <!-- Hero -->
+        <tr>
+          <td class="px" style="padding:30px 40px 40px;background-color:#4b2bd6;background-image:linear-gradient(140deg,#3a1fb8 0%,#6a3df0 55%,#9b5cff 100%);color:#ffffff;">
+            <a href="https://codarium.ru/?utm_source=email&amp;utm_campaign=webinar_python_da" style="font-size:20px;font-weight:bold;color:#ffffff;">&lt;/&gt; Кодариум</a>
+            <div style="margin:34px 0 0;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#d8ccff;font-weight:bold;">Бесплатный вебинар</div>
+            <h1 class="h1" style="margin:10px 0 14px;font-size:34px;line-height:40px;font-weight:800;color:#ffffff;">Python для анализа данных</h1>
+            <p style="margin:0 0 24px;font-size:16px;line-height:24px;color:#ebe5ff;">Покажем, как за один вечер пройти путь от сырой таблицы до наглядных графиков и первых выводов — даже если вы никогда не программировали.</p>
+            <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td style="background:rgba(255,255,255,0.15);background-color:#5c3ae0;border-radius:10px;padding:12px 18px;font-size:15px;line-height:22px;color:#ffffff;">
+                  &#128197; <strong>15 октября, четверг</strong><br>
+                  &#128339; <strong>19:00 МСК</strong> &middot; ~1,5 часа &middot; онлайн
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <!-- CTA -->
+        <tr>
+          <td class="px" align="center" style="padding:30px 40px 6px;">
+            <a href="https://codarium.ru/webinars/python-data-analysis/register?utm_source=email&amp;utm_medium=invite&amp;utm_campaign=webinar_python_da" style="display:inline-block;background:#ff6b4a;color:#ffffff;font-size:17px;font-weight:bold;padding:16px 44px;border-radius:10px;">Зарегистрироваться бесплатно</a>
+            <p style="margin:10px 0 0;font-size:13px;color:#77738f;">Ссылку на трансляцию пришлём на почту за час до начала</p>
+          </td>
+        </tr>
+
+        <!-- Программа -->
+        <tr>
+          <td class="px" style="padding:34px 40px 6px;">
+            <h2 style="margin:0 0 18px;font-size:22px;color:#1f1d36;">Программа вебинара</h2>
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="font-size:15px;line-height:22px;">
+              <tr>
+                <td class="time" width="76" valign="top" style="padding:10px 0;border-bottom:1px solid #ecebf5;font-weight:bold;color:#6a3df0;">19:00</td>
+                <td valign="top" style="padding:10px 0;border-bottom:1px solid #ecebf5;"><strong>Зачем аналитику Python</strong><br><span style="color:#5d5a75;font-size:14px;">Чем Python удобнее Excel и с чего начать обучение</span></td>
+              </tr>
+              <tr>
+                <td class="time" valign="top" style="padding:10px 0;border-bottom:1px solid #ecebf5;font-weight:bold;color:#6a3df0;">19:15</td>
+                <td valign="top" style="padding:10px 0;border-bottom:1px solid #ecebf5;"><strong>Jupyter Notebook и pandas</strong><br><span style="color:#5d5a75;font-size:14px;">Загружаем данные, чистим пропуски, группируем и считаем метрики</span></td>
+              </tr>
+              <tr>
+                <td class="time" valign="top" style="padding:10px 0;border-bottom:1px solid #ecebf5;font-weight:bold;color:#6a3df0;">19:40</td>
+                <td valign="top" style="padding:10px 0;border-bottom:1px solid #ecebf5;"><strong>Визуализация данных</strong><br><span style="color:#5d5a75;font-size:14px;">Строим понятные графики в matplotlib и seaborn</span></td>
+              </tr>
+              <tr>
+                <td class="time" valign="top" style="padding:10px 0;border-bottom:1px solid #ecebf5;font-weight:bold;color:#6a3df0;">20:00</td>
+                <td valign="top" style="padding:10px 0;border-bottom:1px solid #ecebf5;"><strong>Практика: анализ продаж магазина</strong><br><span style="color:#5d5a75;font-size:14px;">Вместе разбираем реальный датасет и находим инсайты</span></td>
+              </tr>
+              <tr>
+                <td class="time" valign="top" style="padding:10px 0;font-weight:bold;color:#6a3df0;">20:20</td>
+                <td valign="top" style="padding:10px 0;"><strong>Ответы на вопросы</strong><br><span style="color:#5d5a75;font-size:14px;">Расскажем о профессии аналитика данных и разыграем подарки</span></td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <!-- Спикер -->
+        <tr>
+          <td class="px" style="padding:28px 40px 6px;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#f6f4ff;border-radius:12px;">
+              <tr>
+                <td width="96" valign="top" style="padding:20px 0 20px 20px;">
+                  <img src="https://codarium.ru/img/speakers/mironov.jpg" width="76" height="76" alt="Алексей Миронов" style="width:76px;height:76px;border-radius:38px;background:#d8ccff;">
+                </td>
+                <td valign="top" style="padding:20px 20px 20px 16px;font-size:14px;line-height:21px;color:#5d5a75;">
+                  <div style="font-size:12px;text-transform:uppercase;letter-spacing:1px;color:#6a3df0;font-weight:bold;">Спикер</div>
+                  <div style="font-size:17px;font-weight:bold;color:#1f1d36;margin:2px 0 4px;">Алексей Миронов</div>
+                  Ведущий аналитик данных, 8 лет в профессии. Автор курса «Аналитик данных с нуля» в Кодариуме, помог более 1 500 студентам сменить профессию.
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <!-- Для кого / бонусы -->
+        <tr>
+          <td class="px" style="padding:28px 40px 6px;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td class="stack" width="50%" valign="top" style="padding:0 10px 16px 0;font-size:14px;line-height:22px;color:#5d5a75;">
+                  <h3 style="margin:0 0 8px;font-size:17px;color:#1f1d36;">&#127919; Для кого</h3>
+                  &bull; Новичкам без опыта в коде<br>
+                  &bull; Тем, кто работает с Excel и отчётами<br>
+                  &bull; Маркетологам и менеджерам<br>
+                  &bull; Студентам технических и экономических специальностей
+                </td>
+                <td class="stack" width="50%" valign="top" style="padding:0 0 16px 10px;font-size:14px;line-height:22px;color:#5d5a75;">
+                  <h3 style="margin:0 0 8px;font-size:17px;color:#1f1d36;">&#127873; Участники получат</h3>
+                  &bull; Шпаргалку по pandas в PDF<br>
+                  &bull; Ноутбук с кодом из вебинара<br>
+                  &bull; Запись трансляции<br>
+                  &bull; Скидку на курс «Аналитик данных с нуля»
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <!-- Финальный CTA -->
+        <tr>
+          <td class="px" align="center" style="padding:16px 40px 36px;">
+            <p style="margin:0 0 16px;font-size:16px;line-height:24px;color:#1f1d36;">Количество мест в эфире ограничено — зарегистрируйтесь заранее.</p>
+            <a href="https://codarium.ru/webinars/python-data-analysis/register?utm_source=email&amp;utm_medium=invite&amp;utm_campaign=webinar_python_da_bottom" style="display:inline-block;background:#6a3df0;color:#ffffff;font-size:16px;font-weight:bold;padding:14px 40px;border-radius:10px;">Занять место на вебинаре</a>
+          </td>
+        </tr>
+
+        <!-- Подвал -->
+        <tr>
+          <td class="px" align="center" style="padding:22px 40px 28px;background:#1f1d36;font-size:12px;line-height:19px;color:#a7a3c2;">
+            <p style="margin:0 0 8px;">
+              <a href="https://codarium.ru/courses" style="color:#ffffff;">Курсы</a> &nbsp;&middot;&nbsp;
+              <a href="https://codarium.ru/webinars" style="color:#ffffff;">Все вебинары</a> &nbsp;&middot;&nbsp;
+              <a href="https://codarium.ru/blog" style="color:#ffffff;">Блог</a>
+            </p>
+            <p style="margin:0 0 8px;">Онлайн-школа программирования «Кодариум» &middot; <a href="mailto:hello@codarium.ru" style="color:#a7a3c2;">hello@codarium.ru</a></p>
+            <p style="margin:0;">Вы получили это письмо, потому что подписаны на новости Кодариума.<br><a href="https://codarium.ru/unsubscribe" style="color:#a7a3c2;text-decoration:underline;">Отписаться от рассылки</a></p>
+          </td>
+        </tr>
+
+      </table>
+
+    </td>
+  </tr>
+</table>
+</body>
+</html>

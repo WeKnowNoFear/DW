@@ -1,0 +1,73 @@
+From: AutoCare Plus <service@autocareplus.com>
+To: customer@example.com
+Subject: Your Car is Due for Service - Special Discount Inside
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Car's 30,000 Mile Service</title>
+</head>
+<body style="font-family: 'Segoe UI', Arial, sans-serif; margin: 0; padding: 20px; background-color: #f3f3f3;">
+    <table style="max-width: 600px; margin: 0 auto; background-color: white; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 12px rgba(0,0,0,0.1);">
+        <tr>
+            <td style="padding: 40px 30px; background: linear-gradient(135deg, #c41e3a 0%, #ff4d4d 100%); text-align: center;">
+                <h1 style="color: white; margin: 0; font-size: 32px;">AutoCare Plus</h1>
+                <p style="color: #ffe6e6; margin: 8px 0 0 0; font-size: 14px;">Professional Auto Service</p>
+            </td>
+        </tr>
+        <tr>
+            <td style="padding: 30px;">
+                <h2 style="color: #c41e3a; font-size: 26px; margin-top: 0; margin-bottom: 10px;">Time for Your 30,000 Mile Service</h2>
+                <p style="color: #666; margin-bottom: 20px; line-height: 1.6;">Our records show your vehicle has reached the 30,000 mile maintenance milestone. Don't wait—keeping your car on schedule ensures optimal performance, safety, and reliability.</p>
+
+                <div style="background-color: #fff3cd; border-left: 4px solid #ffc107; padding: 20px; border-radius: 4px; margin-bottom: 25px;">
+                    <h3 style="color: #856404; margin-top: 0; margin-bottom: 10px;">What's Included in the 30,000 Mile Service?</h3>
+                    <ul style="color: #333; margin: 0; padding-left: 20px; line-height: 1.8;">
+                        <li>Oil & filter change</li>
+                        <li>Brake fluid inspection and top-up</li>
+                        <li>Tire rotation and balance</li>
+                        <li>Air filter replacement</li>
+                        <li>Battery health check</li>
+                        <li>Lights and wipers inspection</li>
+                        <li>Complete vehicle safety inspection</li>
+                    </ul>
+                </div>
+
+                <div style="background-color: #ffe6e6; border: 2px solid #c41e3a; padding: 25px; border-radius: 6px; margin-bottom: 25px; text-align: center;">
+                    <p style="color: #c41e3a; margin: 0 0 10px 0; font-size: 14px; font-weight: bold; text-transform: uppercase;">LIMITED TIME OFFER</p>
+                    <h3 style="color: #c41e3a; margin: 0 0 15px 0; font-size: 36px; font-weight: bold;">15% OFF</h3>
+                    <p style="color: #333; margin: 0; font-size: 18px; font-weight: bold;">Your Complete 30,000 Mile Service</p>
+                    <p style="color: #666; margin: 10px 0 0 0; font-size: 14px;">Use coupon code at checkout:</p>
+                    <p style="background-color: #333; color: white; padding: 10px; margin: 15px 0 0 0; font-size: 24px; font-weight: bold; font-family: 'Courier New', monospace; letter-spacing: 2px; border-radius: 4px;">SERVICE15</p>
+                    <p style="color: #999; margin: 10px 0 0 0; font-size: 12px;">Valid through October 31, 2026</p>
+                </div>
+
+                <p style="color: #666; line-height: 1.6; margin-bottom: 25px;">
+                    At AutoCare Plus, we believe preventive maintenance is the key to keeping your vehicle running smoothly. Our certified technicians are ready to service your car with quality parts and expert care.
+                </p>
+
+                <center style="margin-top: 30px; margin-bottom: 25px;">
+                    <a href="https://autocareplus.com/book-appointment" style="display: inline-block; padding: 16px 40px; background-color: #c41e3a; color: white; text-decoration: none; border-radius: 4px; font-weight: bold; font-size: 16px;">Book Your Appointment</a>
+                </center>
+
+                <div style="background-color: #f9f9f9; padding: 20px; border-radius: 6px; margin-bottom: 20px;">
+                    <p style="color: #666; margin: 0; font-size: 14px; line-height: 1.6;">
+                        <strong>Can't decide?</strong> Call us at <strong>1-888-555-0147</strong> or visit your nearest AutoCare Plus location. Our team is ready to answer any questions about your vehicle's maintenance.
+                    </p>
+                </div>
+
+                <p style="color: #999; font-size: 12px; text-align: center; margin-top: 25px; border-top: 1px solid #ddd; padding-top: 15px;">
+                    © 2026 AutoCare Plus | autocareplus.com<br>
+                    Contact: service@autocareplus.com
+                </p>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>

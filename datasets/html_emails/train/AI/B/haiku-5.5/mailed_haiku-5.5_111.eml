@@ -1,0 +1,283 @@
+From: Lumen Metrics <billing@lumenmetrics.io>
+To: customer@example.com
+Subject: Payment successful: your receipt for October 2026
+Date: Thu, 01 Oct 2026 08:02:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3=
+.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns=3D"http://www.w3.org/1999/xhtml" style=3D"color-scheme: light dar=
+k; supported-color-schemes: light dark;">
+  <head>
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D=
+1.0" />
+    <meta name=3D"x-apple-disable-message-reformatting" />
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8" =
+/>
+    <meta name=3D"color-scheme" content=3D"light dark" />
+    <meta name=3D"supported-color-schemes" content=3D"light dark" />
+    <title>Lumen Metrics receipt</title>
+    <style type=3D"text/css" rel=3D"stylesheet" media=3D"all">
+    @import url("https://fonts.googleapis.com/css?family=3DNunito+Sans:400,70=
+0&amp;display=3Dswap");
+    body { width: 100% !important; height: 100%; margin: 0; -webkit-text-size=
+-adjust: none; }
+    a { color: #3869D4; }
+    a img { border: none; }
+    td { word-break: break-word; }
+    .preheader { display: none !important; visibility: hidden; mso-hide: all;=
+ font-size: 1px; line-height: 1px; max-height: 0; max-width: 0; opacity: 0; o=
+verflow: hidden; }
+    body, td, th { font-family: "Nunito Sans", Helvetica, Arial, sans-serif; }
+    h1 { margin-top: 0; color: #333333; font-size: 22px; font-weight: bold; t=
+ext-align: left; }
+    td, th { font-size: 16px; }
+    p, ul, ol, blockquote { margin: .4em 0 1.1875em; font-size: 16px; line-he=
+ight: 1.625; }
+    p.sub { font-size: 13px; }
+    .align-right { text-align: right; }
+    .align-center { text-align: center; }
+    .button { background-color: #3869D4; border-top: 10px solid #3869D4; bord=
+er-right: 18px solid #3869D4; border-bottom: 10px solid #3869D4; border-left:=
+ 18px solid #3869D4; display: inline-block; color: #FFF; text-decoration: non=
+e; border-radius: 3px; box-shadow: 0 2px 3px rgba(0, 0, 0, 0.16); -webkit-tex=
+t-size-adjust: none; box-sizing: border-box; }
+    @media only screen and (max-width: 500px) { .button { width: 100% !import=
+ant; text-align: center !important; } }
+    .purchase { width: 100%; margin: 0; padding: 35px 0; }
+    .purchase_content { width: 100%; margin: 0; padding: 25px 0 0 0; }
+    .purchase_item { padding: 10px 0; color: #51545E; font-size: 15px; line-h=
+eight: 18px; }
+    .purchase_heading { padding-bottom: 8px; border-bottom: 1px solid #EAEAEC=
+; }
+    .purchase_heading p { margin: 0; color: #85878E; font-size: 12px; }
+    .purchase_footer { padding-top: 15px; border-top: 1px solid #EAEAEC; }
+    .purchase_total { margin: 0; text-align: right; font-weight: bold; color:=
+ #333333; }
+    .purchase_total--label { padding: 0 15px 0 0; }
+    body { background-color: #F4F4F7; color: #51545E; }
+    p { color: #51545E; }
+    p.sub { color: #6B6E76; }
+    .email-wrapper { width: 100%; margin: 0; padding: 0; background-color: #F=
+4F4F7; }
+    .email-content { width: 100%; margin: 0; padding: 0; }
+    .email-masthead { padding: 25px 0; text-align: center; }
+    .email-masthead_name { font-size: 16px; font-weight: bold; color: #A8AAAF=
+; text-decoration: none; text-shadow: 0 1px 0 white; }
+    .email-body { width: 100%; margin: 0; padding: 0; background-color: #FFFF=
+FF; }
+    .email-body_inner { width: 570px; margin: 0 auto; padding: 0; background-=
+color: #FFFFFF; }
+    .email-footer { width: 570px; margin: 0 auto; padding: 0; text-align: cen=
+ter; }
+    .email-footer p { color: #6B6E76; }
+    .body-action { width: 100%; margin: 30px auto; padding: 0; text-align: ce=
+nter; }
+    .body-sub { margin-top: 25px; padding-top: 25px; border-top: 1px solid #E=
+AEAEC; }
+    .content-cell { padding: 35px; }
+    @media only screen and (max-width: 600px) { .email-body_inner, .email-foo=
+ter { width: 100% !important; } }
+    @media (prefers-color-scheme: dark) {
+      body, .email-body, .email-body_inner, .email-content, .email-wrapper, .=
+email-masthead, .email-footer { background-color: #333333 !important; color: =
+#FFF !important; }
+      p, ul, ol, blockquote, h1, h2, h3, span, .purchase_item { color: #FFF !=
+important; }
+      .email-masthead_name { text-shadow: none !important; }
+    }
+    :root { color-scheme: light dark; supported-color-schemes: light dark; }
+    </style>
+  </head>
+  <body style=3D"width: 100% !important; height: 100%; -webkit-text-size-adju=
+st: none; font-family: &quot;Nunito Sans&quot;, Helvetica, Arial, sans-serif;=
+ background-color: #F4F4F7; color: #51545E; margin: 0;" bgcolor=3D"#F4F4F7">
+    <span class=3D"preheader" style=3D"display: none !important; visibility: =
+hidden; mso-hide: all; font-size: 1px; line-height: 1px; max-height: 0; max-w=
+idth: 0; opacity: 0; overflow: hidden;">Thanks for your payment. Your October=
+ receipt is below.</span>
+    <table class=3D"email-wrapper" width=3D"100%" cellpadding=3D"0" cellspaci=
+ng=3D"0" role=3D"presentation" style=3D"width: 100%; background-color: #F4F4F=
+7; margin: 0; padding: 0;" bgcolor=3D"#F4F4F7">
+      <tr>
+        <td align=3D"center" style=3D"word-break: break-word; font-family: &q=
+uot;Nunito Sans&quot;, Helvetica, Arial, sans-serif; font-size: 16px;">
+          <table class=3D"email-content" width=3D"100%" cellpadding=3D"0" cel=
+lspacing=3D"0" role=3D"presentation" style=3D"width: 100%; margin: 0; padding=
+: 0;">
+            <tr>
+              <td class=3D"email-masthead" style=3D"word-break: break-word; f=
+ont-family: &quot;Nunito Sans&quot;, Helvetica, Arial, sans-serif; font-size:=
+ 16px; text-align: center; padding: 25px 0;" align=3D"center">
+                <a href=3D"https://click.mailerlite.com/link/c/76oh5Grsy21UrU=
+nHnax5JO5JV0StVc-2yD8D1KzVD_oxmLYFg_hhQAcGvYBtEigwZTO_K9HLzYY-DPsmZcFMfv6JaBA=
+IYJ8zUCRXunPLt1r06k" class=3D"f-fallback email-masthead_name" style=3D"color:=
+ #A8AAAF; font-size: 16px; font-weight: bold; text-decoration: none; text-sha=
+dow: 0 1px 0 white;">
+                Lumen Metrics
+              </a>
+              </td>
+            </tr>
+            <tr>
+              <td class=3D"email-body" width=3D"100%" cellpadding=3D"0" cells=
+pacing=3D"0" style=3D"word-break: break-word; font-family: &quot;Nunito Sans&=
+quot;, Helvetica, Arial, sans-serif; font-size: 16px; width: 100%; background=
+-color: #FFFFFF; margin: 0; padding: 0;" bgcolor=3D"#FFFFFF">
+                <table class=3D"email-body_inner" align=3D"center" width=3D"5=
+70" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"width:=
+ 570px; background-color: #FFFFFF; margin: 0 auto; padding: 0;" bgcolor=3D"#F=
+FFFFF">
+                  <tr>
+                    <td class=3D"content-cell" style=3D"word-break: break-wor=
+d; font-family: &quot;Nunito Sans&quot;, Helvetica, Arial, sans-serif; font-s=
+ize: 16px; padding: 35px;">
+                      <div class=3D"f-fallback">
+                        <h1 style=3D"margin-top: 0; color: #333333; font-size=
+: 22px; font-weight: bold; text-align: left;" align=3D"left">Payment successf=
+ul</h1>
+                        <p style=3D"font-size: 16px; line-height: 1.625; colo=
+r: #51545E; margin: .4em 0 1.1875em;">Hi Alex, thanks for your payment. Your =
+Pro plan for October 2026 is active, and your receipt is below.</p>
+                        <table class=3D"purchase" width=3D"100%" cellpadding=
+=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"width: 100%; margin: =
+0; padding: 35px 0;">
+                          <tr>
+                            <td>
+                              <table class=3D"purchase_content" width=3D"100%=
+" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"width: 1=
+00%; margin: 0; padding: 25px 0 0 0;">
+                                <tr>
+                                  <th class=3D"purchase_heading" style=3D"pad=
+ding-bottom: 8px; border-bottom: 1px solid #EAEAEC;" align=3D"left">
+                                    <p style=3D"margin: 0; color: #85878E; fo=
+nt-size: 12px;">Description</p>
+                                  </th>
+                                  <th class=3D"purchase_heading" style=3D"pad=
+ding-bottom: 8px; border-bottom: 1px solid #EAEAEC;" align=3D"right">
+                                    <p style=3D"margin: 0; color: #85878E; fo=
+nt-size: 12px;">Amount</p>
+                                  </th>
+                                </tr>
+                                <tr>
+                                  <td class=3D"purchase_item" style=3D"paddin=
+g: 10px 0; color: #51545E; font-size: 15px; line-height: 18px;" align=3D"left=
+">Pro plan (up to 20 projects)</td>
+                                  <td class=3D"purchase_item" style=3D"paddin=
+g: 10px 0; color: #51545E; font-size: 15px; line-height: 18px;" align=3D"righ=
+t">$49.00</td>
+                                </tr>
+                                <tr>
+                                  <td class=3D"purchase_item" style=3D"paddin=
+g: 10px 0; color: #51545E; font-size: 15px; line-height: 18px;" align=3D"left=
+">Extra seats (2 x $6.00)</td>
+                                  <td class=3D"purchase_item" style=3D"paddin=
+g: 10px 0; color: #51545E; font-size: 15px; line-height: 18px;" align=3D"righ=
+t">$12.00</td>
+                                </tr>
+                                <tr>
+                                  <td class=3D"purchase_footer" style=3D"padd=
+ing-top: 15px; border-top: 1px solid #EAEAEC;" colspan=3D"2">
+                                    <table class=3D"purchase_total" width=3D"=
+100%" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"marg=
+in: 0; text-align: right; font-weight: bold; color: #333333;">
+                                      <tr>
+                                        <td width=3D"80%" class=3D"purchase_t=
+otal--label" style=3D"padding: 0 15px 0 0; text-align: right;">Total charged<=
+/td>
+                                        <td class=3D"purchase_total" style=3D=
+"text-align: right;">$61.00</td>
+                                      </tr>
+                                    </table>
+                                  </td>
+                                </tr>
+                              </table>
+                            </td>
+                          </tr>
+                        </table>
+                        <p style=3D"font-size: 16px; line-height: 1.625; colo=
+r: #51545E; margin: .4em 0 1.1875em;">Payment method: Visa ending in 4242. Bi=
+lling period: October 1 to October 31, 2026. Invoice number: LM-2026-10-0412.=
+</p>
+                        <table class=3D"body-action" align=3D"center" width=
+=3D"100%" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"=
+width: 100%; text-align: center; margin: 30px auto; padding: 0;">
+                          <tr>
+                            <td align=3D"center" style=3D"word-break: break-w=
+ord; font-family: &quot;Nunito Sans&quot;, Helvetica, Arial, sans-serif; font=
+-size: 16px;">
+                              <table width=3D"100%" border=3D"0" cellspacing=
+=3D"0" cellpadding=3D"0" role=3D"presentation">
+                                <tr>
+                                  <td align=3D"center" style=3D"word-break: b=
+reak-word; font-family: &quot;Nunito Sans&quot;, Helvetica, Arial, sans-serif=
+; font-size: 16px;">
+                                    <a href=3D"https://click.mailerlite.com/l=
+ink/c/u09hlA3il0X4Cxsp65SJiMH-9wdJRCC4X6m3r6ZtIF0gZCee7wABj8-AU1Cxjn6nXsX94CQ=
+ogT7BMM0RaeL5H6uDZmX0tf4qYXD2-52DWXDVq8" class=3D"f-fallback button" target=
+=3D"_blank" style=3D"color: #FFF; background-color: #3869D4; display: inline-=
+block; text-decoration: none; border-radius: 3px; box-shadow: 0 2px 3px rgba(=
+0, 0, 0, 0.16); -webkit-text-size-adjust: none; box-sizing: border-box; borde=
+r-color: #3869D4; border-style: solid; border-width: 10px 18px;">View invoice=
+</a>
+                                  </td>
+                                </tr>
+                              </table>
+                            </td>
+                          </tr>
+                        </table>
+                        <p style=3D"font-size: 16px; line-height: 1.625; colo=
+r: #51545E; margin: .4em 0 1.1875em;">Questions about this charge? Reply to t=
+his email or <a href=3D"https://click.mailerlite.com/link/c/EZbc5UVbGbJozDgmi=
+6Otqa8b_9ZpwV1i12HfvaqdsvwMLX3k0Pl8U3Y0xZT_gMBzzwzHdpxYj6ZGU54Lv4AOHh6dPM7tgr=
+3IXPs06G8oj20f-D" style=3D"color: #3869D4;">contact support</a>.</p>
+                        <p style=3D"font-size: 16px; line-height: 1.625; colo=
+r: #51545E; margin: .4em 0 1.1875em;">Thanks,<br />The Lumen Metrics team</p>
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+            <tr>
+              <td style=3D"word-break: break-word; font-family: &quot;Nunito =
+Sans&quot;, Helvetica, Arial, sans-serif; font-size: 16px;">
+                <table class=3D"email-footer" align=3D"center" width=3D"570" =
+cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"width: 570=
+px; text-align: center; margin: 0 auto; padding: 0;">
+                  <tr>
+                    <td class=3D"content-cell" align=3D"center" style=3D"word=
+-break: break-word; font-family: &quot;Nunito Sans&quot;, Helvetica, Arial, s=
+ans-serif; font-size: 16px; padding: 35px;">
+                      <p class=3D"f-fallback sub align-center" style=3D"font-=
+size: 13px; line-height: 1.625; text-align: center; color: #6B6E76; margin: .=
+4em 0 1.1875em;" align=3D"center">
+                        Lumen Metrics Inc.
+                        <br />418 Harbor Ave., Suite 300
+                        <br />Portland, OR 97204
+                      </p>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=
+=3D"0" border=3D"0"><tr><td align=3D"center" style=3D"padding:20px;font-famil=
+y:Arial,sans-serif;font-size:11px;line-height:150%;color:#8a8a8a">You receive=
+d this email because you subscribed to lumenmetrics.<br><a href=3D"https://cl=
+ick.mailerlite.com/link/c/ofdk588ZXfgwubdF3NqBvrFROxsdNmvHRZxnscvUHdGnkyZQHSu=
+QOm4XO1C1MPdw0s9V-thymKzbZmMEwUL5fc1oqC8jhHMh_mnC2G2gX7Odym" style=3D"color:#=
+8a8a8a">Unsubscribe</a> | <a href=3D"https://click.mailerlite.com/link/c/s69e=
+Ry_QjRBGx5gD7_zDadGlGyv1NMpbHrAsbeXUWwyCH-iDMvliK4KY7O-CvOkGnQ1i6ylwJCto6tG8Z=
+o7JgDPAefQXIp5t-AIhY-QHoDxXya" style=3D"color:#8a8a8a">Manage preferences</a>=
+</td></tr></table><img src=3D"https://click.mailerlite.com/link/o/nOhqqzftsjC=
+A7dGPfB0c_vMye0r6yJQprVo4sQQX_EpWft82zL41UYmrh0SOupneQBkYoQWY8R4nBIjoqsibIvBP=
+xG5ZOTLTfPPHQfXgNE8KMJ" width=3D"1" height=3D"1" border=3D"0" alt=3D"" style=
+=3D"height:1px !important;width:1px !important;border-width:0 !important;marg=
+in:0 !important;padding:0 !important"></body>
+</html>

@@ -1,0 +1,131 @@
+Return-Path: <users-return-8250-archive-asf-public=cust-asf.ponee.io@trafficserver.apache.org>
+X-Original-To: archive-asf-public@cust-asf.ponee.io
+Delivered-To: archive-asf-public@cust-asf.ponee.io
+Received: from mxout1-ec2-va.apache.org (mxout1-ec2-va.apache.org [3.227.148.255])
+	by mx-eu-01.ponee.io (Postfix) with ESMTPS id B1E2518066B
+	for <archive-asf-public@cust-asf.ponee.io>; Tue,  8 Sep 2020 19:04:52 +0200 (CEST)
+Received: from mail.apache.org (mailroute1-lw-us.apache.org [207.244.88.153])
+	by mxout1-ec2-va.apache.org (ASF Mail Server at mxout1-ec2-va.apache.org) with SMTP id F102D4251A
+	for <archive-asf-public@cust-asf.ponee.io>; Tue,  8 Sep 2020 17:04:51 +0000 (UTC)
+Received: (qmail 32703 invoked by uid 500); 8 Sep 2020 17:04:51 -0000
+Mailing-List: contact users-help@trafficserver.apache.org; run by ezmlm
+Precedence: bulk
+List-Help: <mailto:users-help@trafficserver.apache.org>
+List-Unsubscribe: <mailto:users-unsubscribe@trafficserver.apache.org>
+List-Post: <mailto:users@trafficserver.apache.org>
+List-Id: <users.trafficserver.apache.org>
+Reply-To: users@trafficserver.apache.org
+Delivered-To: mailing list users@trafficserver.apache.org
+Received: (qmail 32688 invoked by uid 99); 8 Sep 2020 17:04:50 -0000
+Received: from spamproc1-he-de.apache.org (HELO spamproc1-he-de.apache.org) (116.203.196.100)
+    by apache.org (qpsmtpd/0.29) with ESMTP; Tue, 08 Sep 2020 17:04:50 +0000
+Received: from localhost (localhost [127.0.0.1])
+	by spamproc1-he-de.apache.org (ASF Mail Server at spamproc1-he-de.apache.org) with ESMTP id 1D9A21FF45C
+	for <users@trafficserver.apache.org>; Tue,  8 Sep 2020 17:04:50 +0000 (UTC)
+X-Virus-Scanned: Debian amavisd-new at spamproc1-he-de.apache.org
+X-Spam-Flag: NO
+X-Spam-Score: 0.002
+X-Spam-Level:
+X-Spam-Status: No, score=0.002 tagged_above=-999 required=6.31
+	tests=[DKIM_SIGNED=0.1, DKIM_VALID=-0.1, DKIM_VALID_AU=-0.1,
+	DKIM_VALID_EF=-0.1, HTML_MESSAGE=0.2, RCVD_IN_MSPIKE_H3=0.001,
+	RCVD_IN_MSPIKE_WL=0.001, SPF_PASS=-0.001, URIBL_BLOCKED=0.001]
+	autolearn=disabled
+Authentication-Results: spamproc1-he-de.apache.org (amavisd-new);
+	dkim=pass (2048-bit key) header.d=verizonmedia.com
+Received: from mx1-ec2-va.apache.org ([209.188.14.141])
+	by localhost (spamproc1-he-de.apache.org [116.203.196.100]) (amavisd-new, port 10024)
+	with ESMTP id vVudLk7L79_c for <users@trafficserver.apache.org>;
+	Tue,  8 Sep 2020 17:04:48 +0000 (UTC)
+Received-SPF: Pass (mailfrom) identity=mailfrom; client-ip=209.85.210.52; helo=mail-ot1-f52.google.com; envelope-from=acanary@verizonmedia.com; receiver=<UNKNOWN> 
+Received: from mail-ot1-f52.google.com (mail-ot1-f52.google.com [209.85.210.52])
+	by mx1-ec2-va.apache.org (ASF Mail Server at mx1-ec2-va.apache.org) with ESMTPS id AD948BB9A5
+	for <users@trafficserver.apache.org>; Tue,  8 Sep 2020 17:04:47 +0000 (UTC)
+Received: by mail-ot1-f52.google.com with SMTP id y5so15476964otg.5
+        for <users@trafficserver.apache.org>; Tue, 08 Sep 2020 10:04:47 -0700 (PDT)
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=verizonmedia.com; s=google;
+        h=mime-version:from:date:message-id:subject:to;
+        bh=J+dOCaBZxJP4DBA16D78VkbiQeqw09zf8F1RIyNtYSU=;
+        b=BLV4GRP/lO1FJc94HVqZfkPEBq2qXWtS07WKBQ6uD/VkB2NaAWS50wJfwPqr7zu4uL
+         +UgxwiZjHP6+ddOtr8Y/K02Cs+p/2pMqFrCtpAFVwgfje84AUmkWUxyHku9YyfoONgJE
+         UqwJWzHgD/+24jRJVFNCOSY0jVku2AOUXQ7Y2vOUDW8ASnUqoqxtRRQtffOKYCnyF576
+         0jOZ3ggSkKLIXeyfF695uolvLIapBbHxrA3pVPDkK8DnzepRVVlsvjKGp+drQaWtSMK6
+         mpfHZByhPvlOJWX+eLY8AycojiYsZbNPK2HzZDrUU2lKHiqTrGp0I63B3dpL+rUjWW5h
+         WU3w==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20161025;
+        h=x-gm-message-state:mime-version:from:date:message-id:subject:to;
+        bh=J+dOCaBZxJP4DBA16D78VkbiQeqw09zf8F1RIyNtYSU=;
+        b=OHDdVlk8PF+XUpMEhKkJ9dHlKL+SnnrYs4t3l8KDL70t7OZSeHJ2ETivJqJb/Um3Xo
+         IE4bt4nGeBPhkptuw273aZl6yWwblnWHhjcX39RVBaJKsqK8kqtZw2iuLuh8i/hbi/bL
+         0xIouVuyFpWtd0MHrXm2Aam2LO+H+n7ZZMhUf5f+UHMHd72hUn1ReicasVMW9YQdOPy8
+         Rx1rOl8bKRf7GxgsPxj2y0lQm5Qg5MxmMrtMtZYgypBwma98UFucqOzRP720+ViMQa3N
+         VyFFAvQxbhmrTXsfE1EJrVFJxB//AFaG+dpjIp3egOnVFy4VrVYsjeK9AiDFWo1bBqoE
+         dyHA==
+X-Gm-Message-State: AOAM530cFLjRcnHNvCDuns9ThjX+8h0AUVo69hqEae80lUBy3Wx4LDME
+	V2DPhEpY3D2zysmmQelcZHtr13bbm5wB4dLIFd4w0CP1OHN1TQ==
+X-Google-Smtp-Source: ABdhPJzE91/6DgfJ1gX1aCRebHjZRr7QfBca4xi1QLyFcVCyjrGV/Z6sE8c1rNHzXX/HYN1FGhwXncgjVxCmym2IH34=
+X-Received: by 2002:a9d:6b8b:: with SMTP id b11mr16797547otq.357.1599584686525;
+ Tue, 08 Sep 2020 10:04:46 -0700 (PDT)
+MIME-Version: 1.0
+From: Aaron Canary <acanary@verizonmedia.com>
+Date: Tue, 8 Sep 2020 12:04:35 -0500
+Message-ID: <CACvSK-GT8GfKF5-J92XHqAA4v1u1v9JTYhWewm_SZDRDeeVEaQ@mail.gmail.com>
+Subject: [PROPOSAL] TS API for Status,Note,Warning,Alert
+To: users <users@trafficserver.apache.org>, dev <dev@trafficserver.apache.org>
+Content-Type: multipart/alternative; boundary="000000000000077b6205aed05534"
+
+--000000000000077b6205aed05534
+Content-Type: text/plain; charset="UTF-8"
+
+I'd like to propose adding API calls for the remaining methods in diag.h:
+TSStatus(const char *fmt, ...) // prints to diags log (informational)
+TSNote(const char *fmt, ...) // prints to diags log (implies significance)
+TSWarning(const char *fmt, ...) // prints to diags log (implies concern)
+TSAlert(const char *fmt, ...) // exit and restart, prints to diags
+log (implies needs attention)
+
+The following are already exposed through the API:
+TSDebug(const char* tag, const char *fmt, ...) // print to stderr
+TSError(const char *fmt, ...) // prints to diags log (implies operation
+failure, causes test fail in CI)
+TSFatal(const char *fmt, ...) // exit and restart, prints to diags log
+TSEmergeny(const char *fmt, ...). // exit and don't restart, prints to
+diags log
+
+I'd like to add these to the TS API, and update the documentation to
+directly describe the uses of each. I'm not interested in changing any
+functionality of diags.h/.cc at the moment, just exposing for plugins to
+use.
+
+Corrections? Major objections or concerns?
+I'll reply here with the PR when it's ready. That might be a better forum
+to discuss the details.
+
+--000000000000077b6205aed05534
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<div dir=3D"ltr">I&#39;d like to propose adding API calls for the remaining=
+ methods in diag.h:<div>TSStatus(const char *fmt, ...) // prints to diags l=
+og=C2=A0(informational)<br>TSNote(const char *fmt, ...) //=C2=A0prints to d=
+iags log=C2=A0(implies significance)</div><div>TSWarning(const char *fmt, .=
+..) // prints to diags log (implies concern)<br></div><div>TSAlert(const ch=
+ar *fmt, ...) // exit and restart,=C2=A0prints to diags log=C2=A0(implies n=
+eeds attention)<br></div><div><br></div><div>The following are already expo=
+sed through the API:</div><div>TSDebug(const char* tag, const char *fmt, ..=
+.) // print to stderr</div><div>TSError(const char *fmt, ...) // prints to =
+diags log (implies operation failure, causes test fail in CI)<br></div><div=
+>TSFatal(const char *fmt, ...) // exit and restart,=C2=A0prints to diags lo=
+g<br></div><div>TSEmergeny(const char *fmt, ...). // exit and don&#39;t res=
+tart,=C2=A0prints to diags log<br></div><div><br></div><div>I&#39;d like to=
+ add these to the TS API, and update the documentation=C2=A0to directly des=
+cribe the uses of each. I&#39;m not interested in changing any functionalit=
+y of diags.h/.cc at the=C2=A0moment, just exposing=C2=A0for plugins to use.=
+</div><div><br></div><div>Corrections? Major objections or concerns?=C2=A0<=
+/div><div>I&#39;ll reply here with the PR when it&#39;s ready. That might b=
+e a better forum to discuss the details.=C2=A0</div></div>
+
+--000000000000077b6205aed05534--
+

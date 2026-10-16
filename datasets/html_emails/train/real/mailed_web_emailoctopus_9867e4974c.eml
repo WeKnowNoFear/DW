@@ -1,0 +1,2754 @@
+From: newsletter@eocampaign1.com
+Subject: 
+X-Source-URL: =?utf-8?q?https=3A//eocampaign1=2Ecom/web-version=3Fp=3D32c56c?=
+ =?utf-8?q?1e-b853-11ed-863a-21bbe7499d52=26pt=3Dcampaign=26t=3D1677694546?=
+ =?utf-8?q?=26s=3D7fd489ca4e4e128449d178535decec85544a7a5f093f8ad0ec610843a5?=
+ =?utf-8?q?c316e0?=
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3=
+.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html prefix=3D"og: https://ogp.me/ns#"><head>
+    <meta charset=3D"UTF-8">
+
+    <!-- Sets size and scale of the viewport. -->
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width" initial-scale=3D=
+"1">
+
+    <!-- IE=3DEdge makes good things happen on Windows Phones. -->
+    <!--[if !mso]>
+        <meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge">
+    <![endif]-->
+
+    <!-- Disables auto-scaling in iOS Mail 10. -->
+    <meta name=3D"x-apple-disable-message-reformatting">
+
+    <!-- Will display in auto-preview area in some clients. -->
+    <title></title>
+
+    <!-- Desktop Outlook defaults to Times New Roman. Forces a less obscene f=
+allback font. -->
+    <!--[if mso]>
+        <style>
+            * { font-family: sans-serif !important; }
+        </style>
+    <![endif]-->
+
+    <!-- Webfont reference. -->
+    <!--[if !mso]><!-->
+    <link href=3D"https://fonts.googleapis.com/css?family=3DSource+Sans+Pro:4=
+00,700" rel=3D"stylesheet">
+    <!--<![endif]-->
+
+    <style>
+        /* Box sizing. Gets decent support. */
+
+        *,
+        *:after,
+        *:before {
+            -webkit-box-sizing: border-box;
+            -moz-box-sizing: border-box;
+            box-sizing: border-box;
+        }
+        /* Prevents small text resizing. */
+
+        * {
+            -ms-text-size-adjust: 100%;
+            -webkit-text-size-adjust: 100%;
+        }
+        /* Basic reset. Removes default spacing around emails in various clie=
+nts. */
+
+        html,
+        body,
+        .document {
+            width: 100% !important;
+            height: 100% !important;
+            margin: 0;
+            padding: 0;
+        }
+        /* Improves text rendering when supported. */
+
+        body {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            text-rendering: optimizeLegibility;
+        }
+        /* Centers email to device width in Android 4.4. */
+
+        div[style*=3D"margin: 16px 0"] {
+            margin: 0 !important;
+        }
+        /* Removes added spacing within tables in Outlook. */
+
+        table,
+        td {
+            mso-table-lspace: 0pt;
+            mso-table-rspace: 0pt;
+        }
+        /* Removes added spacing within tables in WebKit. */
+
+        table {
+            border-spacing: 0;
+            border-collapse: collapse;
+            table-layout: fixed;
+            margin: 0 auto;
+        }
+        /* Responsive images. Improves rendering of scaled images in IE. */
+
+        img {
+            -ms-interpolation-mode: bicubic;
+            max-width: 100%;
+            border: 0;
+        }
+        /* Overrules triggered links in iOS. */
+
+        *[x-apple-data-detectors] {
+            color: inherit !important;
+            text-decoration: none !important;
+        }
+        /* Overrules triggered links in Gmail. */
+
+        .x-gmail-data-detectors,
+        .x-gmail-data-detectors *,
+        .aBn {
+            border-bottom: 0 !important;
+            cursor: default !important;
+        }
+        /* Define font */
+        body,
+        html,
+        td {
+            font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;/* Fo=
+nt family */
+            color: rgb(0, 0, 0);/* Font color */
+        }
+        a, .container a{
+        color: #1a1a1a; /* Link color */
+        text-decoration: underline; /* Link decoration */
+        }
+        /* Media queries o' doom. */
+
+        @media screen and (max-width: 450px) {
+            /* Transitions container to a fluid layout. */
+            .container {
+                width: 100%;
+                margin: auto;
+            }
+            /* Collapses table cells into full-width rows. */
+            .stack {
+                display: block!important;
+                width: 100%!important;
+                max-width: 100%!important;
+            }
+            /* Centers and expands CTA. */
+            .eo-button{
+                width: 100%!important;
+                text-align: center;
+                margin: auto!important;
+            }
+            .eo-button td, .eo-button tr {
+                display: block!important;
+            }
+	}
+    </style>
+    <style type=3D"text/css">
+        /* Froala specific styling to make the link take wrapper styling */
+        span > a {
+            color: inherit !important;
+        }
+        [eo-block-default=3D"button"] {
+            background-color: #FFCCCC;
+            color: #1a1a1a;
+            padding: 15px;
+            font-size: 13px;
+         }
+         [eo-block-default=3D"title"] {
+            font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+            font-size: 20px;
+            color: #1a1a1a;
+         }
+         [eo-block-default=3D"text"] {
+            font-family: "Times New Roman", Times, Baskerville, Georgia, seri=
+f;
+            font-size: 15px;
+            color: #848484;
+         }
+    </style>
+<meta name=3D"robots" content=3D"noindex,nofollow"></head>
+
+<body style=3D'color: rgb(0, 0, 0); font-family: Arial, "Helvetica Neue", Hel=
+vetica, sans-serif; font-size: 16px; background-size: cover; background-posit=
+ion: center top; background-repeat: no-repeat; background-color: #346dbb;'><d=
+iv style=3D"display: none; max-height: 0px; overflow: hidden;">
+       =20
+    </div>
+   =20
+    <div style=3D"display: none; max-height: 0px; overflow: hidden;"></div>
+
+    <table class=3D"document" align=3D"center">
+        <tbody>
+            <tr>
+                <td valign=3D"top">
+                   =20
+                    <table role=3D"presentation" cellspacing=3D"0" cellpaddin=
+g=3D"0" align=3D"center" width=3D"700" class=3D"container">
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <table role=3D"presentation" cellspacing=
+=3D"0" cellpadding=3D"0" align=3D"center" width=3D"100%">
+                                       =20
+                                        <tbody>
+                                            <tr>
+                                                <td class=3D"container" style=
+=3D"background-position: initial; background-size: initial; background-repeat=
+: initial; background-attachment: initial; background-origin: initial; backgr=
+ound-clip: initial; background-color: #ffffff;" bgcolor=3D"#ffffff">
+                                                    <table width=3D"100%">
+                                                        <tbody>
+                                                            <tr>
+                                                                <td class=3D"=
+container">
+                                                                   =20
+                                                                    <table cl=
+ass=3D"container" align=3D"center" cellpadding=3D"0" cellspacing=3D"0" style=
+=3D"margin-bottom: 0px; padding-top: 5px; padding-bottom: 5px;" bgcolor width=
+=3D"100%" role=3D"presentation">
+    <tbody>
+        <tr>
+            <td width=3D"100%" class=3D"container" style=3D"padding: 0 15px 1=
+5px;"><table class=3D"container" align=3D"center" cellpadding=3D"0" cellspaci=
+ng=3D"0" width=3D"100%" style=3D"margin-bottom: 5px; margin-top: 5px;" role=
+=3D"presentation" bgcolor>
+    <tbody>
+        <tr>
+            <td align=3D"center" class=3D"hero" style=3D"border-collapse: col=
+lapse; border-spacing: 0; margin: 0;padding: 0;" valign=3D"top">
+                <img src=3D"https://gallery.eocampaign1.com/db523c54-902b-11e=
+b-a3d0-06b4694bee2a%2F1677683181811-DAVENPORT_Logo_RGB.png" width=3D"400" sty=
+le=3D"width: 60%; max-width: 100%; object-fit: cover; padding: 0px; outline: =
+none; border: none; display: block;">
+            </td>
+        </tr>
+    </tbody>
+</table></td>
+        </tr>
+    </tbody>
+</table>
+                                                                <table class=
+=3D"container" align=3D"center" cellpadding=3D"0" cellspacing=3D"0" style=3D"=
+margin-bottom: 0px; padding-top: 5px; padding-bottom: 5px;" bgcolor width=3D"=
+100%" role=3D"presentation">
+    <tbody>
+        <tr>
+            <td width=3D"100%" class=3D"container" style=3D"padding: 0 15px 1=
+5px;"><table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" align=
+=3D"center" width=3D"100%" bgcolor>
+    <tbody>
+        <tr>
+            <td class=3D"container" style=3D"padding-top: 15px; padding-botto=
+m: 15px;">
+                <div class=3D"text-block" style=3D'font-size: 15px; color: rg=
+b(132, 132, 132); font-family: "Times New Roman", Times, Baskerville, Georgia=
+, serif;'><span style=3D'box-sizing: border-box; font-family: Arial, "Helveti=
+ca Neue", Helvetica, sans-serif; color: rgb(40, 50, 78); font-size: 18px;'><s=
+trong>January/February 2023 News</strong></span><strong><br style=3D"box-sizi=
+ng: border-box;"></strong>
+<br><span style=3D'font-family: Arial, "Helvetica Neue", Helvetica, sans-seri=
+f; font-size: 12px;'>The first two months of 2023 probably featured more arti=
+cles about AI than any time in history. Most of them were about ChatGPT. That=
+ program is full of both promise and peril, and I agree that it--and other ge=
+nerative AI models--are deserving of a lot of attention. During the same peri=
+od my new book <span class=3D"eo-link-wrapper" style=3D"color: rgb(44, 130, 2=
+01);"><a href=3D"https://click.mailerlite.com/link/c/1nCqSLmzKm0h1uhmu6UfOK6d=
+B_NBAQ6aZfHMbHZjzlllRhxQsojL-LxpG6Bk0IP6eOH7A2UzfRWuDMwWZ0WlTqasK0mvRQWWnNZNL=
+KvzTVFW5Z" style=3D"box-sizing: border-box; color: inherit; text-decoration: =
+underline;" target=3D"_blank">All in on AI</a></span> with Nitin Mittal was r=
+eleased, and it became a <span class=3D"eo-link-wrapper" style=3D"color: rgb(=
+44, 130, 201);"><a href=3D"https://click.mailerlite.com/link/c/OHhQlROT0VuaeI=
+Y2-mDfavCFKe9YkwMLFFgAky5Xi7HyTnU5_JSPyoMO9YomkS8XtCQgkEhDg00wNVwM4EoDJMWiJb-=
+09uW9d9VRhocVMnkbKh" style=3D"box-sizing: border-box; text-decoration: underl=
+ine; color: inherit;" target=3D"_blank">Wall Street Journal&nbsp;bestseller</=
+a></span>. An article summarizing the book's thesis also appeared in the&nbsp=
+;<span class=3D"eo-link-wrapper" style=3D"color: rgb(44, 130, 201);"><a href=
+=3D"https://click.mailerlite.com/link/c/AGXfO9xJbanrQICXUUa-Se85Gzw2K6ID6PAbd=
+VPZ7r9GXrLmxVAdJ33gsmx7P7GAncgbvCQLdv4Qy7ZkBAtG9Y3i9fd_Jf84H1EG7jYW2rRb-Z" st=
+yle=3D"box-sizing: border-box; text-decoration: underline; color: inherit;" t=
+arget=3D"_blank">print issue of&nbsp;Harvard Business Review</a></span>. I al=
+so wrote in&nbsp;HBR&nbsp;with several co-authors about how<span class=3D"eo-=
+link-wrapper" style=3D"color: rgb(44, 130, 201);"><a href=3D"https://click.ma=
+ilerlite.com/link/c/usAa91z7Ujxk9ZjYTUGqeioY0fhHBOU9nxdpdfp4HCFke3XpQLzpkif0U=
+YXtjUCVOrOUxa3y2kDF1kHDkA6tULjWbLtaKpe6MvTZPKo-PYiJRT" style=3D"box-sizing: b=
+order-box; text-decoration: underline; color: inherit;" target=3D"_blank">&nb=
+sp;Chief Data Officers can provide value</a></span>, and in&nbsp;MIT Sloan Ma=
+nagement Review&nbsp;about&nbsp;<span class=3D"eo-link-wrapper" style=3D"colo=
+r: rgb(44, 130, 201);"><a href=3D"https://click.mailerlite.com/link/c/2XsjzPw=
+bJCREeZh9zvTn82SzwyQFdCvmb3eeaam-oRgzT747pfXcNw3X7Zj6iAMacwxFMqOCruGID62i1MU9=
+dkOwOBc_q4NZoMxsI9-N3kzoeg" style=3D"box-sizing: border-box; text-decoration:=
+ underline; color: inherit;" target=3D"_blank">what AI can do for data manage=
+ment</a></span>&nbsp;and&nbsp;<span class=3D"eo-link-wrapper" style=3D"color:=
+ rgb(44, 130, 201);"><a href=3D"https://click.mailerlite.com/link/c/861Uh58OU=
+hwuingSnyx7KLQn_5sJa52_01iaVYEP-1tdYsMTe_ODiJxZSq5YOtkVkgYDX8px9WNJyl0SCt1pBd=
+TY20SZabYmdPruhw7HD_o7B5" style=3D"box-sizing: border-box; text-decoration: u=
+nderline; color: inherit;" target=3D"_blank">how data-driven cultures stubbor=
+nly refuse to appear in most companies</a></span>. In&nbsp;Forbes&nbsp;I publ=
+ished a profile of<span style=3D"color: rgb(44, 130, 201);">&nbsp;<a href=3D"=
+https://click.mailerlite.com/link/c/oPkqUkhVb5k6Jj7d6CsgHwvFTM_rIaKdBRXj_qg-_=
+lxgv8UAG_t02eI32bm2kbBChSA8lX18tawkcNN3GorZFTIGFXkNc3Fg-Rri_d3RZAr0I3" style=
+=3D"box-sizing: border-box; text-decoration: underline; color: inherit;" targ=
+et=3D"_blank">AT&amp;T's outstanding citizen development efforts</a></span>, =
+and an account of&nbsp;<span class=3D"eo-link-wrapper" style=3D"color: rgb(44=
+, 130, 201);"><a href=3D"https://click.mailerlite.com/link/c/03wsbHXgVvZFwqis=
+SBEno42OJT0gPTZbD5FmJde_AG29WwUlRWT6zmZ63EzTrrTfI016x9_yEKJ-R5szaYT-2uj-tSY5S=
+czHCZqP-b5SxJDzbV" style=3D"box-sizing: border-box; text-decoration: underlin=
+e; color: inherit;" target=3D"_blank">how Signals AI is helping companies sen=
+se future risks</a></span>. I hope you had a great start to the new year and =
+the new opportunities that came with it.</span>
+<br></div>
+            </td>
+        </tr>
+    </tbody>
+</table></td>
+        </tr>
+    </tbody>
+</table><table class=3D"container" align=3D"center" cellpadding=3D"0" cellspa=
+cing=3D"0" style=3D"margin-bottom: 0px; padding-top: 5px; padding-bottom: 5px=
+;" bgcolor width=3D"100%" role=3D"presentation">
+    <tbody>
+        <tr>
+            <td width=3D"100%" class=3D"container" style=3D"padding: 0 15px 1=
+5px;"><table class=3D"container" align=3D"center" cellpadding=3D"0" cellspaci=
+ng=3D"0" width=3D"100%" style=3D"margin-bottom: 5px; margin-top: 5px;" role=
+=3D"presentation" bgcolor>
+    <tbody>
+        <tr>
+            <td align=3D"center" class=3D"hero" style=3D"border-collapse: col=
+lapse; border-spacing: 0; margin: 0;padding: 0;" valign=3D"top">
+                <img src=3D"https://gallery.eocampaign1.com/db523c54-902b-11e=
+b-a3d0-06b4694bee2a%2F1677683296792-4+of+the+Most+Anticipated+Business+Books+=
+You+Need+to+Read+in+2023+%282%29.png" width=3D"668" style=3D"
+                        width: 100%;
+                        max-width: 100%;
+                        object-fit: cover;
+                        padding: 0;
+                        outline: none;
+                        border: none;
+                        display: block;
+                     ">
+            </td>
+        </tr>
+    </tbody>
+</table></td>
+        </tr>
+    </tbody>
+</table><table width=3D"100%" class=3D"container" align=3D"center" cellpaddin=
+g=3D"0" cellspacing=3D"0" style=3D"margin-bottom: 0px; padding-top: 5px; padd=
+ing-bottom: 5px; border-collapse: collapse;" bgcolor role=3D"presentation">
+    <tbody>
+    <tr>
+        <td width=3D"50%" class=3D"stack" valign=3D"top">
+            <table class=3D"container" width=3D"100%" align=3D"left" cellpadd=
+ing=3D"0" cellspacing=3D"0" style=3D"border-collapse:collapse; mso-table-lspa=
+ce:0pt; mso-table-rspace:0pt;" role=3D"presentation">
+                <tbody>
+                <tr>
+                    <td align=3D"center" style=3D"border-collapse: collapse; =
+border-spacing: 0; margin: 0;padding: 0 15px 15px;" valign=3D"top" class=3D"c=
+ontainer" width=3D"100%"><table role=3D"presentation" cellspacing=3D"0" cellp=
+adding=3D"0" align=3D"center" width=3D"100%" bgcolor>
+    <tbody>
+        <tr>
+            <td class=3D"container" style=3D"padding-top: 15px; padding-botto=
+m: 15px;">
+                <div class=3D"text-block" style=3D'font-size: 15px; color: rg=
+b(132, 132, 132); font-family: "Times New Roman", Times, Baskerville, Georgia=
+, serif;'><a href=3D"https://click.mailerlite.com/link/c/BU1oiyeqPjURNuhkvk3U=
+14zTf-5FhD_4u7rvFsi9203vKl_HqvyctIS3Au6yy0wYmTVMHb69Imk1xeI2yN9Pgg7lnwQTmshHV=
+2NghUf8hqevsO" target=3D"_blank"><strong><span style=3D'font-family: Arial, "=
+Helvetica Neue", Helvetica, sans-serif; font-size: 12px; color: rgb(40, 50, 7=
+8);'>Read the reviews and articles:</span></strong></a><strong><span style=3D=
+'font-family: Arial, "Helvetica Neue", Helvetica, sans-serif; font-size: 12px=
+; color: rgb(40, 50, 78);'></span></strong><br><strong></strong><span style=
+=3D"color: rgb(40, 50, 78);"><span style=3D"font-size: 12px;"><span style=3D"=
+font-family: Arial, 'Helvetica Neue', Helvetica, sans-serif;"><strong></stron=
+g></span><span style=3D'font-family: Arial, "Helvetica Neue", Helvetica, sans=
+-serif;'><a href=3D"https://click.mailerlite.com/link/c/sMBAv9vd8uImYFFiuAJpV=
+dqnnUdQYdiSDQ9WKFT3pd3o4yFf7th0-b6TLitwzbyL3g4WzHTTP5taimzeQqMKh6ZK3qWtfiOQZG=
+ZlG_POHQD9tg" target=3D"_blank">Wall Street Journal Best Selling Book</a></sp=
+an></span></span><br><span style=3D"color: rgb(40, 50, 78);"><span style=3D"f=
+ont-size: 12px;"><span style=3D'font-family: Arial, "Helvetica Neue", Helveti=
+ca, sans-serif;'></span><span style=3D"font-family: Arial, 'Helvetica Neue', =
+Helvetica, sans-serif;"></span></span></span><br><span style=3D"color: rgb(40=
+, 50, 78);"><span style=3D"font-size: 12px;"></span><span class=3D"eo-link-wr=
+apper" style=3D'font-family: Arial, "Helvetica Neue", Helvetica, sans-serif; =
+font-size: 12px;'><a href=3D"https://click.mailerlite.com/link/c/XLRgcFW7pBgY=
+oWnOrF20GC3rKMgsyGbFFDtGw_QJXlsU8TBERn_bZVHLRzeGvsjOYZ4_TentnmzkV4AmTfheNHqUV=
+5tOoUu8lxT_r3cNlcgl6U" target=3D"_blank">4 of the Most Anticipated Business B=
+ooks You Need to Read in 2023</a></span></span><br></div>
+            </td>
+        </tr>
+    </tbody>
+</table></td>
+                </tr>
+                </tbody>
+            </table>
+          </td>
+          <td width=3D"50%" class=3D"stack" valign=3D"top">
+            <table class=3D"container" width=3D"100%" align=3D"left" cellpadd=
+ing=3D"0" cellspacing=3D"0" style=3D"border-collapse:collapse; mso-table-lspa=
+ce:0pt; mso-table-rspace:0pt;" role=3D"presentation">
+                <tbody>
+                <tr>
+                    <td align=3D"center" style=3D"border-collapse: collapse; =
+border-spacing: 0; margin: 0;padding: 0 15px 15px;" class=3D"container" width=
+=3D"100%" valign=3D"top"><table role=3D"presentation" cellspacing=3D"0" cellp=
+adding=3D"0" align=3D"center" width=3D"100%" bgcolor>
+    <tbody>
+        <tr>
+            <td class=3D"container" style=3D"padding-top: 15px; padding-botto=
+m: 15px;">
+                <div class=3D"text-block" style=3D'font-size: 15px; color: rg=
+b(132, 132, 132); font-family: "Times New Roman", Times, Baskerville, Georgia=
+, serif;'><span class=3D"eo-link-wrapper" style=3D'font-size: 12px; font-fami=
+ly: Arial, "Helvetica Neue", Helvetica, sans-serif; color: rgb(40, 50, 78);'>=
+<a href=3D"https://click.mailerlite.com/link/c/uoYfVbVSo2daETwqqU3wag08qiV2Wx=
+5k_gxE7izMGQ8oV45I-vzqX3im37emuv007ADuZHVaxFY7GPnGACVUqyycelEWpf0Q-ED6dE_RQev=
+EC7" style=3D"color: inherit;" target=3D"_blank">'All-in on AI': Book Examine=
+s How Smart Companies Win With Artificial Intelligence</a></span><br><span cl=
+ass=3D"eo-link-wrapper" style=3D'font-size: 12px; font-family: Arial, "Helvet=
+ica Neue", Helvetica, sans-serif; color: rgb(40, 50, 78);'></span><span style=
+=3D"color: rgb(40, 50, 78);"><span style=3D"font-size: 12px;"><span style=3D"=
+font-family: Arial, 'Helvetica Neue', Helvetica, sans-serif;"></span></span><=
+/span><br><span style=3D"color: rgb(40, 50, 78);"><span style=3D"font-size: 1=
+2px;"></span><span class=3D"eo-link-wrapper" style=3D'font-size: 12px; font-f=
+amily: Arial, "Helvetica Neue", Helvetica, sans-serif;'><a href=3D"https://cl=
+ick.mailerlite.com/link/c/uOlHoMbYHFx3m3d1X0vRCuPqHoGEihDlvTElGYJVOD_BNWbU8iX=
+9RCI9L-LPCNxEKRFnIkC1rpW1jjB_rApYbilA4NfpiHbzfBhXaZYdEu9-bN" target=3D"_blank=
+">All In On AI: How Smart Companies Win Big With Artificial Intelligence</a><=
+/span></span><br></div>
+            </td>
+        </tr>
+    </tbody>
+</table></td>
+                </tr>
+                </tbody>
+              </table>
+            </td>
+    </tr>
+    </tbody>
+</table><table width=3D"100%" class=3D"container" align=3D"center" cellpaddin=
+g=3D"0" cellspacing=3D"0" style=3D"margin-bottom: 0px; padding-top: 5px; padd=
+ing-bottom: 5px; border-collapse: collapse;" bgcolor role=3D"presentation">
+    <tbody>
+    <tr>
+        <td width=3D"50%" class=3D"stack" valign=3D"top">
+            <table class=3D"container" width=3D"100%" align=3D"left" cellpadd=
+ing=3D"0" cellspacing=3D"0" style=3D"border-collapse:collapse; mso-table-lspa=
+ce:0pt; mso-table-rspace:0pt;" role=3D"presentation">
+                <tbody>
+                <tr>
+                    <td align=3D"center" style=3D"border-collapse: collapse; =
+border-spacing: 0; margin: 0;padding: 0 15px 15px;" valign=3D"top" class=3D"c=
+ontainer" width=3D"100%"><table class=3D"container" align=3D"center" cellpadd=
+ing=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"margin-bottom: 5px; margi=
+n-top: 5px;" role=3D"presentation" bgcolor>
+    <tbody>
+        <tr>
+            <td align=3D"center" class=3D"hero" style=3D"border-collapse: col=
+lapse; border-spacing: 0; margin: 0;padding: 0;" valign=3D"top">
+                <a href=3D"https://click.mailerlite.com/link/c/OoAcD93994uan4=
+RaASxFmZUb3SB4T7eHOp3lCjy6xSfwWQzSiTWke4QCiUVJsK2y6THOU8Pi7Q7GkShijrjYwb1oJak=
+xPzbALp5C6cpvEYBUF5"><img src=3D"https://gallery.eocampaign1.com/db523c54-902=
+b-11eb-a3d0-06b4694bee2a%2F1677367733288-960x0+%2812%29.jpg" width=3D"319" st=
+yle=3D"
+                        width: 100%;
+                        max-width: 100%;
+                        object-fit: cover;
+                        padding: 0;
+                        outline: none;
+                        border: none;
+                        display: block;
+                     "></a>
+            </td>
+        </tr>
+    </tbody>
+</table><table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" alig=
+n=3D"center" width=3D"100%" bgcolor>
+                                                                             =
+           <tbody>
+                                                                             =
+               <tr>
+                                                                             =
+                   <td class=3D"container" style=3D"padding-top: 10px; paddin=
+g-bottom: 0px;">
+                                                                             =
+                       <div class=3D"text-block"><a href=3D"https://click.mai=
+lerlite.com/link/c/ANTTXNX8_LuwznCiTocA8AGrpz7EFuyk_U2sU9hpTNVJkr7F3RL7KYR8oX=
+uhQJB2tbUenaoy0Cbb0OjvK_SF-vIrSipn_jenxDYp0CIa3Ym52o" target=3D"_blank"><stro=
+ng><span style=3D"font-size: 20px;">Sensing The External World At Signal AI</=
+span></strong></a><br></div>
+                                                                             =
+                   </td>
+                                                                             =
+               </tr>
+                                                                             =
+           </tbody>
+                                                                             =
+       </table><table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"=
+0" align=3D"center" width=3D"100%" bgcolor>
+    <tbody>
+        <tr>
+            <td class=3D"container" style=3D"padding-top: 15px; padding-botto=
+m: 15px;">
+                <div class=3D"text-block" style=3D'font-size: 15px; color: rg=
+b(132, 132, 132); font-family: "Times New Roman", Times, Baskerville, Georgia=
+, serif;'>Forbes, February 24, 2023<br>By: Tom Davenport</div>
+            </td>
+        </tr>
+    </tbody>
+</table><table cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" class=3D"co=
+ntainer" bgcolor>
+                                                                             =
+           <tbody>
+                                                                             =
+           <tr>
+                                                                             =
+               <td valign=3D"top" align=3D"center" style=3D"padding-bottom: 1=
+0px">
+                                                                             =
+                   <table cellpadding=3D"0" cellspacing=3D"0" align=3D"left" =
+style=3D"border-radius: 3px; background-color: rgb(243, 243, 244); width: 100=
+%; text-size-adjust: 100%; border-collapse: separate !important; border: 0px =
+none rgb(0, 0, 0);" width=3D"320" bgcolor=3D"rgb(243, 243, 244)" class=3D"eo-=
+button">
+                                                                             =
+                       <tbody>
+                                                                             =
+                           <tr>
+                                                                             =
+                               <td align=3D"center" valign=3D"middle" style=
+=3D"mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-siz=
+e-adjust: 100%;">
+                                                                             =
+                                   <a href=3D"https://click.mailerlite.com/li=
+nk/c/woHRgIBUJVKkYEqBxH-WKHQQl62A_XEt5SrBdj2Q1miTV4cqiKkZZqSRB4KQW4a47UDBsjmR=
+6lNJgzAfAroyPq_lTX1EimXd_eP6nxO8G8edbQ" target=3D"_blank" style=3D"font-weigh=
+t: bold; font-size: 13px; padding: 15px; letter-spacing: -0.5px; line-height:=
+ 100%; text-align: center; text-decoration: none; color: rgb(26, 26, 26); tex=
+t-size-adjust: 100%; display: block; font-family: Arial, 'Helvetica Neue', He=
+lvetica, sans-serif;" title=3D"READ">READ</a>
+                                                                             =
+                               </td>
+                                                                             =
+                           </tr>
+                                                                             =
+                       </tbody>
+                                                                             =
+                   </table>
+                                                                             =
+               </td>
+                                                                             =
+           </tr>
+                                                                             =
+       </tbody>
+                                                                             =
+       </table></td>
+                </tr>
+                </tbody>
+            </table>
+          </td>
+          <td width=3D"50%" class=3D"stack" valign=3D"top">
+            <table class=3D"container" width=3D"100%" align=3D"left" cellpadd=
+ing=3D"0" cellspacing=3D"0" style=3D"border-collapse:collapse; mso-table-lspa=
+ce:0pt; mso-table-rspace:0pt;" role=3D"presentation">
+                <tbody>
+                <tr>
+                    <td align=3D"center" style=3D"border-collapse: collapse; =
+border-spacing: 0; margin: 0;padding: 0 15px 15px;" class=3D"container" width=
+=3D"100%" valign=3D"top"><table class=3D"container" align=3D"center" cellpadd=
+ing=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"margin-bottom: 5px; margi=
+n-top: 5px;" role=3D"presentation" bgcolor>
+    <tbody>
+        <tr>
+            <td align=3D"center" class=3D"hero" style=3D"border-collapse: col=
+lapse; border-spacing: 0; margin: 0;padding: 0;" valign=3D"top">
+                <a href=3D"https://click.mailerlite.com/link/c/kNZHqGbZbgSejb=
+gciQFmMDHlfBstum3DU-S8ZdxIxwDeBrL9XMquWAFDnwg9BB57hPk6qRZaOmU4WkksysUR-uj9eCU=
+BoOkX92YrNOaFA8nNI7"><img src=3D"https://gallery.eocampaign1.com/db523c54-902=
+b-11eb-a3d0-06b4694bee2a%2F1677376441861-Screenshot+2022-12-14+121244.png" wi=
+dth=3D"319" style=3D"
+                        width: 100%;
+                        max-width: 100%;
+                        object-fit: cover;
+                        padding: 0;
+                        outline: none;
+                        border: none;
+                        display: block;
+                     "></a>
+            </td>
+        </tr>
+    </tbody>
+</table><table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" alig=
+n=3D"center" width=3D"100%" bgcolor>
+                                                                             =
+           <tbody>
+                                                                             =
+               <tr>
+                                                                             =
+                   <td class=3D"container" style=3D"padding-top: 10px; paddin=
+g-bottom: 0px;">
+                                                                             =
+                       <div class=3D"text-block"><a href=3D"https://click.mai=
+lerlite.com/link/c/mBmZ7TuY2OqJDIvDqkU4xrwZFMj58HZhPMJN7VVRAd4Ov74QbjinVqpGJV=
+plHcMFS-Cx8P4pXsJXmRRVqxvUecQUr827hn4ZzlQeMRxCGWT_R2" target=3D"_blank"><stro=
+ng><span style=3D"font-size: 20px;">Stock Tinkering with AI - It&rsquo;s time=
+ to go all in</span></strong></a><br></div>
+                                                                             =
+                   </td>
+                                                                             =
+               </tr>
+                                                                             =
+           </tbody>
+                                                                             =
+       </table><table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"=
+0" align=3D"center" width=3D"100%" bgcolor>
+    <tbody>
+        <tr>
+            <td class=3D"container" style=3D"padding-top: 15px; padding-botto=
+m: 15px;">
+                <div class=3D"text-block" style=3D'font-size: 15px; color: rg=
+b(132, 132, 132); font-family: "Times New Roman", Times, Baskerville, Georgia=
+, serif;'>Harvard Business Review, Jan/Feb magazine issue<br>By: Tom Davenpor=
+t</div>
+            </td>
+        </tr>
+    </tbody>
+</table><table cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" class=3D"co=
+ntainer" bgcolor>
+                                                                             =
+           <tbody>
+                                                                             =
+           <tr>
+                                                                             =
+               <td valign=3D"top" align=3D"center" style=3D"padding-bottom: 1=
+0px">
+                                                                             =
+                   <table cellpadding=3D"0" cellspacing=3D"0" align=3D"left" =
+style=3D"border-radius: 3px; background-color: rgb(243, 243, 244); width: 100=
+%; text-size-adjust: 100%; border-collapse: separate !important; border: 0px =
+none rgb(0, 0, 0);" width=3D"319" bgcolor=3D"rgb(243, 243, 244)" class=3D"eo-=
+button">
+                                                                             =
+                       <tbody>
+                                                                             =
+                           <tr>
+                                                                             =
+                               <td align=3D"center" valign=3D"middle" style=
+=3D"mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-siz=
+e-adjust: 100%;">
+                                                                             =
+                                   <a href=3D"https://click.mailerlite.com/li=
+nk/c/R7d2HrvxeiwwBF_F31WeMJgXgIgTjb12CFgejEyEmfPqSXlEpVdD1zzJ9Q07uNhk0XOZHzB-=
+1g4I8DHGfK76wTUtVK6csm2KJeh6gNL7VetyBh" target=3D"_blank" style=3D"font-weigh=
+t: bold; font-size: 13px; padding: 15px; letter-spacing: -0.5px; line-height:=
+ 100%; text-align: center; text-decoration: none; color: rgb(26, 26, 26); tex=
+t-size-adjust: 100%; display: block; font-family: Arial, 'Helvetica Neue', He=
+lvetica, sans-serif;" title=3D"READ">READ</a>
+                                                                             =
+                               </td>
+                                                                             =
+                           </tr>
+                                                                             =
+                       </tbody>
+                                                                             =
+                   </table>
+                                                                             =
+               </td>
+                                                                             =
+           </tr>
+                                                                             =
+       </tbody>
+                                                                             =
+       </table></td>
+                </tr>
+                </tbody>
+              </table>
+            </td>
+    </tr>
+    </tbody>
+</table></td>
+                                                            </tr>
+                                                        </tbody>
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                           =20
+                                            <tr style=3D"background-color: #f=
+fffff;">
+                                                <td class=3D"container">
+                                                   =20
+                                                   =20
+                                                   =20
+                                                    <table width=3D"100%" cla=
+ss=3D"container" align=3D"center" cellpadding=3D"0" cellspacing=3D"0" style=
+=3D"margin-bottom: 0px; padding-top: 5px; padding-bottom: 5px; border-collaps=
+e: collapse;" bgcolor>
+                                                        <tbody>
+                                                            <tr>
+                                                                <td width=3D"=
+50%" class=3D"stack" valign=3D"top" style=3D"padding: 30px 15px 15px;">
+                                                                    <table cl=
+ass=3D"container" width=3D"100%" align=3D"left" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"border-collapse:collapse; mso-table-lspace:0pt; mso-table-rsp=
+ace:0pt;">
+                                                                        <tbod=
+y>
+                                                                            <=
+tr>
+                                                                             =
+   <td align=3D"center" style=3D"border-collapse: collapse; border-spacing: 0=
+; margin: 0;padding: 0 5px 5px 5px;" valign=3D"top" class=3D"container" width=
+=3D"100%">
+                                                                             =
+       <table class=3D"container" align=3D"center" cellpadding=3D"0" cellspac=
+ing=3D"0" width=3D"100%" style=3D"margin-bottom: 5px; margin-top: 0px;" bgcol=
+or>
+                                                                             =
+           <tbody>
+                                                                             =
+               <tr>
+                                                                             =
+                   <td align=3D"center" class=3D"hero" style=3D"border-collap=
+se: collapse; border-spacing: 0px; margin: 0px; padding: 0px;" valign=3D"top">
+                                                                             =
+                       <a href=3D"https://click.mailerlite.com/link/c/dQ9XgFY=
+Jn4FXH81-qs_5EwgTpO6fTfz-j3CxHGrGNysNA-aIxWEC4mzHReos_qaF9fm2GFdkct8Lm6tUkCeZ=
+Q5ThI1YadvnBks-imDUtmU6wIV"><img src=3D"https://gallery.eocampaign1.com/db523=
+c54-902b-11eb-a3d0-06b4694bee2a%2F1677367528039-Screenshot+2023-02-23+221214.=
+png" width=3D"254" style=3D"width: 82%; max-width: 100%; object-fit: cover; p=
+adding: 0px; outline: none; border: none; display: block;"></a>
+                                                                             =
+                   </td>
+                                                                             =
+               </tr>
+                                                                             =
+           </tbody>
+                                                                             =
+       </table>
+                                                                             =
+       <table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" align=
+=3D"center" width=3D"100%" bgcolor>
+                                                                             =
+           <tbody>
+                                                                             =
+               <tr>
+                                                                             =
+                   <td class=3D"container" style=3D"padding-top: 10px; paddin=
+g-bottom: 0px;">
+                                                                             =
+                       <div class=3D"text-block"><a href=3D"https://click.mai=
+lerlite.com/link/c/8FdyQl8NNGfmYRHcvEirhefVuWYG70w-fQaMSQ1uhEaxKdJ_sP_wW1_OwD=
+qRTH7G7Gb6IeTjH8rRpjEY-H6n2UDaQgJiQU4B0_jglXa-mBRqcK" target=3D"_blank"><stro=
+ng><span style=3D"font-size: 20px;">Citizen Data Science And Automation At AT=
+&amp;T</span></strong></a><span style=3D"font-size: 20px;"><br></span><br></d=
+iv>
+                                                                             =
+                   </td>
+                                                                             =
+               </tr>
+                                                                             =
+           </tbody>
+                                                                             =
+       </table>
+                                                                             =
+      =20
+                                                                             =
+       <table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" align=
+=3D"center" width=3D"100%" bgcolor>
+                                                                             =
+           <tbody>
+                                                                             =
+               <tr>
+                                                                             =
+                   <td class=3D"container" style=3D"padding-top: 0px; padding=
+-bottom: 0px;">
+                                                                             =
+                       <div class=3D"text-block" style=3D"line-height:125%; f=
+ont-size:15px; color: #949494; font-family:'Times New Roman', Times, Baskervi=
+lle, Georgia, serif;">Forbes - January 30, 2023<br>By: Tom Davenport&nbsp;<br=
+><br></div>
+                                                                             =
+                   </td>
+                                                                             =
+               </tr>
+                                                                             =
+           </tbody>
+                                                                             =
+       </table>
+                                                                             =
+       <table cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" class=3D"con=
+tainer" bgcolor>
+                                                                             =
+           <tbody>
+                                                                             =
+           <tr>
+                                                                             =
+               <td valign=3D"top" align=3D"center" style=3D"padding-bottom: 1=
+0px">
+                                                                             =
+                   <table cellpadding=3D"0" cellspacing=3D"0" align=3D"left" =
+style=3D"border-radius: 3px; background-color: rgb(243, 243, 244); width: 100=
+%; text-size-adjust: 100%; border-collapse: separate !important; border: 0px =
+none rgb(0, 0, 0);" width=3D"310" bgcolor=3D"rgb(243, 243, 244)" class=3D"eo-=
+button">
+                                                                             =
+                       <tbody>
+                                                                             =
+                           <tr>
+                                                                             =
+                               <td align=3D"center" valign=3D"middle" style=
+=3D"mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-siz=
+e-adjust: 100%;">
+                                                                             =
+                                   <a href=3D"https://click.mailerlite.com/li=
+nk/c/57vu8S7YuxMOVEQ3KljADsWHvY3bHrDoJFKaRHQpQ0QNCKjaUPNe72-JTdu7grKSYstRt1FM=
+-lPQjzIPla-1k_-1ehcrRtqs30H-1NtM2P1KR1" target=3D"_blank" style=3D"font-weigh=
+t: bold; font-size: 13px; padding: 15px; letter-spacing: -0.5px; line-height:=
+ 100%; text-align: center; text-decoration: none; color: rgb(26, 26, 26); tex=
+t-size-adjust: 100%; display: block; font-family: Arial, 'Helvetica Neue', He=
+lvetica, sans-serif;" title=3D"READ">READ</a>
+                                                                             =
+                               </td>
+                                                                             =
+                           </tr>
+                                                                             =
+                       </tbody>
+                                                                             =
+                   </table>
+                                                                             =
+               </td>
+                                                                             =
+           </tr>
+                                                                             =
+       </tbody>
+                                                                             =
+       </table>
+                                                                             =
+   </td>
+                                                                            <=
+/tr>
+                                                                        </tbo=
+dy>
+                                                                    </table>
+                                                                </td>
+                                                                <td width=3D"=
+50%" class=3D"stack" valign=3D"top" style=3D"padding: 30px 15px 15px;">
+                                                                    <table cl=
+ass=3D"container" width=3D"100%" align=3D"left" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"border-collapse:collapse; mso-table-lspace:0pt; mso-table-rsp=
+ace:0pt;">
+                                                                        <tbod=
+y>
+                                                                            <=
+tr>
+                                                                             =
+   <td align=3D"center" style=3D"border-collapse: collapse; border-spacing: 0=
+; margin: 0;padding: 0 5px 5px 5px;" class=3D"container" width=3D"100%" valig=
+n=3D"top">
+                                                                             =
+       <table class=3D"container" align=3D"center" cellpadding=3D"0" cellspac=
+ing=3D"0" width=3D"100%" style=3D"margin-bottom: 5px; margin-top: 0px;" bgcol=
+or>
+                                                                             =
+           <tbody>
+                                                                             =
+               <tr>
+                                                                             =
+                   <td align=3D"center" class=3D"hero" style=3D"border-collap=
+se: collapse; border-spacing: 0; margin: 0;padding: 0;" valign=3D"top">
+                                                                             =
+                       <a href=3D"https://click.mailerlite.com/link/c/gaiOTnV=
+O1df9b3ZWT4uTnyCHk0PzsfwmGp3UC53B06uEOBm-tjEjib55gkEkhiFGsGG3hxztGOurD03bgQTQ=
+Vz9N3DaO2tl3bmKWPjai07vus9"><img src=3D"https://gallery.eocampaign1.com/db523=
+c54-902b-11eb-a3d0-06b4694bee2a%2F1677367325625-Jan23_31_109393065.jpg" width=
+=3D"310" style=3D"
+                        width: 100%;
+                        max-width: 100%;
+                        object-fit: cover;
+                        padding: 0;
+                        outline: none;
+                        border: none;
+                        display: block;
+                     "></a>
+                                                                             =
+                   </td>
+                                                                             =
+               </tr>
+                                                                             =
+           </tbody>
+                                                                             =
+       </table>
+                                                                             =
+       <table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" align=
+=3D"center" width=3D"100%" bgcolor>
+                                                                             =
+           <tbody>
+                                                                             =
+               <tr>
+                                                                             =
+                   <td class=3D"container" style=3D"padding-top: 10px; paddin=
+g-bottom: 0px;">
+                                                                             =
+                       <div class=3D"text-block"><strong><span style=3D"font-=
+size: 20px;"><span style=3D"font-size: 20px;"><a href=3D"https://click.mailer=
+lite.com/link/c/y7A3-LD0XPnxqVeZ1KGV5FGMKvmzY9p9dnFWYWXe2EgmG_b0EfBrfy5GzRAJr=
+GYZ5_qq6_IpzSxUIAO7amdq7oqaJSTk_xFUC-cGNOuSzvL_FJ" target=3D"_blank"></a></sp=
+an></span></strong><a href=3D"https://click.mailerlite.com/link/c/_JztKTvSh-d=
+P9wnvxnVOr6E1njQ1jRPpIbSu5eLSGq0DXdNBfL6QFeMY2r-i79YgEj-0SKqE-64A52oG2tBAPcJr=
+JuIDSipPNHJRxDN-0UOfiJ" target=3D"_blank"><strong><span style=3D"font-size: 2=
+0px;"><span style=3D"font-size: 20px;"><strong>8 Strategies for Chief Data Of=
+ficers to Create &mdash; and Demonstrate &mdash; Value</strong></span></span>=
+</strong></a><br></div>
+                                                                             =
+                   </td>
+                                                                             =
+               </tr>
+                                                                             =
+           </tbody>
+                                                                             =
+       </table>
+                                                                             =
+      =20
+                                                                             =
+       <table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" align=
+=3D"center" width=3D"100%" bgcolor>
+                                                                             =
+           <tbody>
+                                                                             =
+               <tr>
+                                                                             =
+                   <td class=3D"container" style=3D"padding-top: 0px; padding=
+-bottom: 0px;">
+                                                                             =
+                       <div class=3D"text-block" style=3D"line-height: 125%; =
+font-size:15px; color: #949494; font-family:'Times New Roman', Times, Baskerv=
+ille, Georgia, serif;">Harvard Business Review <br>Tom Davenport, Richard Wan=
+g &amp; Priyanka Tiwari<br>January 31, 2023<br></div>
+                                                                             =
+                   </td>
+                                                                             =
+               </tr>
+                                                                             =
+           </tbody>
+                                                                             =
+       </table>
+                                                                             =
+       <table cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" class=3D"con=
+tainer" bgcolor>
+                                                                             =
+             <tbody>
+                                                                             =
+                 <tr>
+                                                                             =
+                     <td valign=3D"top" align=3D"center" style=3D"padding-bot=
+tom: 10px">
+                                                                             =
+                         <table cellpadding=3D"0" cellspacing=3D"0" align=3D"=
+left" style=3D"border-radius: 3px; background-color: rgb(243, 243, 244); widt=
+h: 100%; text-size-adjust: 100%; border-collapse: separate !important; border=
+: 0px none rgb(0, 0, 0);" width=3D"310" bgcolor=3D"rgb(243, 243, 244)" class=
+=3D"eo-button">
+                                                                             =
+                             <tbody>
+                                                                             =
+                                 <tr>
+                                                                             =
+                                     <td align=3D"center" valign=3D"middle" s=
+tyle=3D"mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text=
+-size-adjust: 100%;">
+                                                                             =
+                                         <a href=3D"https://click.mailerlite.=
+com/link/c/jzGbh3ov02T0f5Vnh3vQ6K6UPgJAtSq2hqyzOrC1vzgW9VCTGWwbAEpbmXZ3WV40H-=
+lctTpaVWDrTKtFxRJUTjykaKV-Ar0qOjf3WoqjqgY71B" target=3D"_blank" style=3D"font=
+-weight: bold; font-size: 13px; padding: 15px; letter-spacing: -0.5px; line-h=
+eight: 100%; text-align: center; text-decoration: none; color: rgb(26, 26, 26=
+); text-size-adjust: 100%; display: block; font-family: Arial, 'Helvetica Neu=
+e', Helvetica, sans-serif;" title=3D"READ">READ</a>
+                                                                             =
+                                     </td>
+                                                                             =
+                                 </tr>
+                                                                             =
+                             </tbody>
+                                                                             =
+                         </table>
+                                                                             =
+                     </td>
+                                                                             =
+                 </tr>
+                                                                             =
+           </tbody>
+                                                                             =
+       </table>
+                                                                             =
+   </td>
+                                                                            <=
+/tr>
+                                                                        </tbo=
+dy>
+                                                                    </table>
+                                                                </td>
+                                                            </tr>
+                                                        </tbody>
+                                                    </table>
+                                                    <table width=3D"100%" cla=
+ss=3D"container" align=3D"center" cellpadding=3D"0" cellspacing=3D"0" style=
+=3D"margin-bottom: 0px; padding-top: 5px; padding-bottom: 5px; border-collaps=
+e: collapse;" bgcolor>
+                                                        <tbody>
+                                                            <tr>
+                                                                <td width=3D"=
+50%" class=3D"stack" valign=3D"top" style=3D"padding: 30px 15px 15px;">
+                                                                    <table cl=
+ass=3D"container" width=3D"100%" align=3D"left" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"border-collapse:collapse; mso-table-lspace:0pt; mso-table-rsp=
+ace:0pt;">
+                                                                        <tbod=
+y>
+                                                                            <=
+tr>
+                                                                             =
+   <td align=3D"center" style=3D"border-collapse: collapse; border-spacing: 0=
+; margin: 0;padding: 0 5px 5px 5px;" valign=3D"top" class=3D"container" width=
+=3D"100%">
+                                                                             =
+       <table class=3D"container" align=3D"center" cellpadding=3D"0" cellspac=
+ing=3D"0" width=3D"100%" style=3D"margin-bottom: 5px; margin-top: 0px;" bgcol=
+or>
+                                                                             =
+           <tbody>
+                                                                             =
+               <tr>
+                                                                             =
+                   <td align=3D"center" class=3D"hero" style=3D"border-collap=
+se: collapse; border-spacing: 0px; margin: 0px; padding: 0px;" valign=3D"top">
+                                                                             =
+                       <a href=3D"https://click.mailerlite.com/link/c/tBcILf6=
+_5I6-b1oCp0jFu3XTSXN5ery3SE7qsiLPWzKOLxWSZ26W5-LZQU63TQnQj3pBuMEVFTeeOKJYCLp-=
+K2f4YYyfwSeyTY1pGkgkM8Btwp"><img src=3D"https://gallery.eocampaign1.com/db523=
+c54-902b-11eb-a3d0-06b4694bee2a%2F1677208685015-Screenshot+2023-02-23+221716.=
+png" width=3D"251" style=3D"width: 81%; max-width: 100%; object-fit: cover; p=
+adding: 0px; outline: none; border: none; display: block;"></a>
+                                                                             =
+                   </td>
+                                                                             =
+               </tr>
+                                                                             =
+           </tbody>
+                                                                             =
+       </table>
+                                                                             =
+       <table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" align=
+=3D"center" width=3D"100%" bgcolor>
+                                                                             =
+           <tbody>
+                                                                             =
+               <tr>
+                                                                             =
+                   <td class=3D"container" style=3D"padding-top: 10px; paddin=
+g-bottom: 0px;">
+                                                                             =
+                       <div class=3D"text-block"><a href=3D"https://click.mai=
+lerlite.com/link/c/mq2EIz3yE0PgGD4CW4lnmedpQIM-60xYcXR6YjkRLWDszwRH8Ye-A4LV8L=
+XFFEXuSbkchPxJ8KjHojk8wALg1ulBCQ3p-jTy0AItUstnbMc5HA" target=3D"_blank"><stro=
+ng><span style=3D"font-size: 20px;">Action and Inaction on Data, Analytics, a=
+nd AI</span></strong></a><strong><span style=3D"font-size: 20px;"><span style=
+=3D"font-size: 18px;"><strong><br></strong></span></span></strong></div>
+                                                                             =
+                   </td>
+                                                                             =
+               </tr>
+                                                                             =
+           </tbody>
+                                                                             =
+       </table>
+                                                                             =
+       <table width=3D"100%" style=3D"table-layout: fixed; width: 100%;" bgco=
+lor>
+                                                                             =
+           <tbody>
+                                                                             =
+           <tr>
+                                                                             =
+               <td style=3D"min-width:100%;padding-top:15px; padding-bottom:1=
+5px;">
+                                                                             =
+                   <table cellpadding=3D"0" cellspacing=3D"0" align=3D"center=
+" style=3D"border-top: 1px solid rgb(220, 214, 209); border-collapse: collaps=
+e; width: 100%;">
+                                                                             =
+                       <tbody>
+                                                                             =
+                           <tr>
+                                                                             =
+                               <td>
+                                                                             =
+                                   <span></span>
+                                                                             =
+                               </td>
+                                                                             =
+                           </tr>
+                                                                             =
+                       </tbody>
+                                                                             =
+                   </table>
+                                                                             =
+               </td>
+                                                                             =
+           </tr>
+                                                                             =
+           </tbody>
+                                                                             =
+       </table>
+                                                                             =
+       <table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" align=
+=3D"center" width=3D"100%" bgcolor>
+                                                                             =
+           <tbody>
+                                                                             =
+               <tr>
+                                                                             =
+                   <td class=3D"container" style=3D"padding-top: 0px; padding=
+-bottom: 0px;">
+                                                                             =
+                       <div class=3D"text-block" style=3D"line-height:125%; f=
+ont-size:15px; color: #949494; font-family:'Times New Roman', Times, Baskervi=
+lle, Georgia, serif;">MIT Sloan Management Review<br>January 19, 2023&nbsp;<b=
+r>By: Tom Davenport &amp; Randy Bean<br><br></div>
+                                                                             =
+                   </td>
+                                                                             =
+               </tr>
+                                                                             =
+           </tbody>
+                                                                             =
+       </table>
+                                                                             =
+       <table cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" class=3D"con=
+tainer" bgcolor>
+                                                                             =
+           <tbody>
+                                                                             =
+           <tr>
+                                                                             =
+               <td valign=3D"top" align=3D"center" style=3D"padding-bottom: 1=
+0px">
+                                                                             =
+                   <table cellpadding=3D"0" cellspacing=3D"0" align=3D"left" =
+style=3D"border-radius: 3px; background-color: rgb(243, 243, 244); width: 100=
+%; text-size-adjust: 100%; border-collapse: separate !important; border: 0px =
+none rgb(0, 0, 0);" width=3D"310" bgcolor=3D"rgb(243, 243, 244)" class=3D"eo-=
+button">
+                                                                             =
+                       <tbody>
+                                                                             =
+                           <tr>
+                                                                             =
+                               <td align=3D"center" valign=3D"middle" style=
+=3D"mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-siz=
+e-adjust: 100%;">
+                                                                             =
+                                   <a href=3D"https://click.mailerlite.com/li=
+nk/c/vcZ6feLhcUq4e84V6OyDIX6-eN5aC1rb4FcM8XG6LVbzFOT4D6Bx5H5J3pxfgAuhGN07Shgw=
+eByGPLo3KuP27y3akyVDXBh0bHjUggsMjEVdRY" target=3D"_blank" style=3D"font-weigh=
+t: bold; font-size: 13px; padding: 15px; letter-spacing: -0.5px; line-height:=
+ 100%; text-align: center; text-decoration: none; color: rgb(26, 26, 26); tex=
+t-size-adjust: 100%; display: block; font-family: Arial, 'Helvetica Neue', He=
+lvetica, sans-serif;" title=3D"READ">READ</a>
+                                                                             =
+                               </td>
+                                                                             =
+                           </tr>
+                                                                             =
+                       </tbody>
+                                                                             =
+                   </table>
+                                                                             =
+               </td>
+                                                                             =
+           </tr>
+                                                                             =
+       </tbody>
+                                                                             =
+       </table>
+                                                                             =
+   </td>
+                                                                            <=
+/tr>
+                                                                        </tbo=
+dy>
+                                                                    </table>
+                                                                </td>
+                                                                <td width=3D"=
+50%" class=3D"stack" valign=3D"top" style=3D"padding: 30px 15px 15px;">
+                                                                    <table cl=
+ass=3D"container" width=3D"100%" align=3D"left" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"border-collapse:collapse; mso-table-lspace:0pt; mso-table-rsp=
+ace:0pt;">
+                                                                        <tbod=
+y>
+                                                                            <=
+tr>
+                                                                             =
+   <td align=3D"center" style=3D"border-collapse: collapse; border-spacing: 0=
+; margin: 0;padding: 0 5px 5px 5px;" class=3D"container" width=3D"100%" valig=
+n=3D"top">
+                                                                             =
+       <table class=3D"container" align=3D"center" cellpadding=3D"0" cellspac=
+ing=3D"0" width=3D"100%" style=3D"margin-bottom: 5px; margin-top: 0px;" bgcol=
+or>
+                                                                             =
+           <tbody>
+                                                                             =
+               <tr>
+                                                                             =
+                   <td align=3D"center" class=3D"hero" style=3D"border-collap=
+se: collapse; border-spacing: 0; margin: 0;padding: 0;" valign=3D"top">
+                                                                             =
+                       <a href=3D"https://click.mailerlite.com/link/c/pjlEXai=
+tXs8CclZ07FuqUAdVUPsMgQKgK_y8Fj73cF3MopnbEeRctBwAUWcyO0uVQpRCxDB79oZHA7QjC7qk=
+enFPFJWMvcvdHwiAGtUcLe3UGN"><img src=3D"https://gallery.eocampaign1.com/db523=
+c54-902b-11eb-a3d0-06b4694bee2a%2F1677208926744-Screenshot+2023-02-23+222143.=
+png" width=3D"310" style=3D"
+                        width: 100%;
+                        max-width: 100%;
+                        object-fit: cover;
+                        padding: 0;
+                        outline: none;
+                        border: none;
+                        display: block;
+                     "></a>
+                                                                             =
+                   </td>
+                                                                             =
+               </tr>
+                                                                             =
+           </tbody>
+                                                                             =
+       </table>
+                                                                             =
+       <table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" align=
+=3D"center" width=3D"100%" bgcolor>
+                                                                             =
+           <tbody>
+                                                                             =
+               <tr>
+                                                                             =
+                   <td class=3D"container" style=3D"padding-top: 10px; paddin=
+g-bottom: 0px;">
+                                                                             =
+                       <div class=3D"text-block"><a href=3D"https://click.mai=
+lerlite.com/link/c/EZcfsE9FzCpchwU_l-NsL2BwyzXyMRruAICZ8xTWU8vSwLwWXtIltpkaBn=
+T4axfC8vdl1FksVctneV0F10Eab7w7DLtkplubt-mQg5LAqnzbd5" target=3D"_blank"><stro=
+ng><span style=3D"font-size: 20px;">How AI Is Improving Data Management</span=
+></strong></a><br></div>
+                                                                             =
+                   </td>
+                                                                             =
+               </tr>
+                                                                             =
+           </tbody>
+                                                                             =
+       </table>
+                                                                             =
+       <table width=3D"100%" style=3D"table-layout: fixed; width: 100%;" bgco=
+lor>
+                                                                             =
+           <tbody>
+                                                                             =
+           <tr>
+                                                                             =
+               <td style=3D"min-width:100%;padding-top:15px; padding-bottom:1=
+5px;">
+                                                                             =
+                   <table cellpadding=3D"0" cellspacing=3D"0" align=3D"center=
+" style=3D"border-top: 1px solid rgb(220, 214, 209); border-collapse: collaps=
+e; width: 100%;">
+                                                                             =
+                       <tbody>
+                                                                             =
+                           <tr>
+                                                                             =
+                               <td>
+                                                                             =
+                                   <span></span>
+                                                                             =
+                               </td>
+                                                                             =
+                           </tr>
+                                                                             =
+                       </tbody>
+                                                                             =
+                   </table>
+                                                                             =
+               </td>
+                                                                             =
+           </tr>
+                                                                             =
+           </tbody>
+                                                                             =
+       </table>
+                                                                             =
+       <table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" align=
+=3D"center" width=3D"100%" bgcolor>
+                                                                             =
+           <tbody>
+                                                                             =
+               <tr>
+                                                                             =
+                   <td class=3D"container" style=3D"padding-top: 0px; padding=
+-bottom: 0px;">
+                                                                             =
+                       <div class=3D"text-block" style=3D"line-height: 125%; =
+font-size:15px; color: #949494; font-family:'Times New Roman', Times, Baskerv=
+ille, Georgia, serif;">MIT Sloan Management Review - Dec. 20, 2022<br>By: Tom=
+ Davenport &amp; Thomas Redman<br><br></div>
+                                                                             =
+                   </td>
+                                                                             =
+               </tr>
+                                                                             =
+           </tbody>
+                                                                             =
+       </table>
+                                                                             =
+       <table cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" class=3D"con=
+tainer" bgcolor>
+                                                                             =
+             <tbody>
+                                                                             =
+                 <tr>
+                                                                             =
+                     <td valign=3D"top" align=3D"center" style=3D"padding-bot=
+tom: 10px">
+                                                                             =
+                         <table cellpadding=3D"0" cellspacing=3D"0" align=3D"=
+left" style=3D"border-radius: 3px; background-color: rgb(243, 243, 244); widt=
+h: 100%; text-size-adjust: 100%; border-collapse: separate !important; border=
+: 0px none rgb(0, 0, 0);" width=3D"310" bgcolor=3D"rgb(243, 243, 244)" class=
+=3D"eo-button">
+                                                                             =
+                             <tbody>
+                                                                             =
+                                 <tr>
+                                                                             =
+                                     <td align=3D"center" valign=3D"middle" s=
+tyle=3D"mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text=
+-size-adjust: 100%;">
+                                                                             =
+                                         <a href=3D"https://click.mailerlite.=
+com/link/c/x5qG6zPuFn343nv1k5Z0yF7QwirIzrGpEJ-M7fZvA-OhM5g_Ff0wXE8Nj3ZacEHjjl=
+YtPfDIEoHjMA4cJcMqW-fKhImfsqZjz7BiLH8B2aYOx8" target=3D"_blank" style=3D"font=
+-weight: bold; font-size: 13px; padding: 15px; letter-spacing: -0.5px; line-h=
+eight: 100%; text-align: center; text-decoration: none; color: rgb(26, 26, 26=
+); text-size-adjust: 100%; display: block; font-family: Arial, 'Helvetica Neu=
+e', Helvetica, sans-serif;" title=3D"READ">READ</a>
+                                                                             =
+                                     </td>
+                                                                             =
+                                 </tr>
+                                                                             =
+                             </tbody>
+                                                                             =
+                         </table>
+                                                                             =
+                     </td>
+                                                                             =
+                 </tr>
+                                                                             =
+           </tbody>
+                                                                             =
+       </table>
+                                                                             =
+   </td>
+                                                                            <=
+/tr>
+                                                                        </tbo=
+dy>
+                                                                    </table>
+                                                                </td>
+                                                            </tr>
+                                                        </tbody>
+                                                    </table><table class=3D"c=
+ontainer" align=3D"center" cellpadding=3D"0" cellspacing=3D"0" style=3D"margi=
+n-bottom: 0px; padding-top: 5px; padding-bottom: 5px;" bgcolor width=3D"100%"=
+ role=3D"presentation">
+    <tbody>
+        <tr>
+            <td width=3D"100%" class=3D"container" style=3D"padding: 0 15px 1=
+5px;"><table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" align=
+=3D"center" width=3D"100%" bgcolor>
+    <tbody><tr>
+        <td width=3D"100%" style=3D'text-decoration: none; padding-top: 15px;=
+ padding-bottom: 15px; font-size: 20px; color: rgb(26, 26, 26); font-family: =
+Arial, "Helvetica Neue", Helvetica, sans-serif;' class=3D"container text-bloc=
+k"><h1 style=3D"margin-top: 0px; margin-bottom: 0px; font-size: 26px; line-he=
+ight: 34px; text-align: center;"><span style=3D'font-size: 24px; font-family:=
+ Arial, "Helvetica Neue", Helvetica, sans-serif; color: rgb(0, 0, 0);'><u>Pod=
+casts, Research &amp; Webinars:</u></span> <br></h1></td>
+    </tr>
+</tbody></table></td>
+        </tr>
+    </tbody>
+</table><table width=3D"100%" class=3D"container" align=3D"center" cellpaddin=
+g=3D"0" cellspacing=3D"0" style=3D"margin-bottom: 0px; padding-top: 5px; padd=
+ing-bottom: 5px; border-collapse: collapse;" bgcolor>
+                                                        <tbody>
+                                                        <tr>
+                                                            <td width=3D"33.3=
+4%" class=3D"stack" valign=3D"top" style=3D"padding-bottom: 15px; padding-top=
+: 5px;">
+                                                                <table class=
+=3D"container" width=3D"100%" align=3D"left" cellpadding=3D"0" cellspacing=3D=
+"0" style=3D"border-collapse:collapse; mso-table-lspace:0pt; mso-table-rspace=
+:0pt;">
+                                                                    <tbody>
+                                                                    <tr>
+                                                                        <td a=
+lign=3D"center" style=3D"border-collapse: collapse; border-spacing: 0; margin=
+: 0;padding: 0 15px 15px;" valign=3D"top" class=3D"container" width=3D"100%">
+                                                                            <=
+table class=3D"container" align=3D"center" cellpadding=3D"0" cellspacing=3D"0=
+" width=3D"100%" style=3D"margin-bottom: 5px; margin-top: 0px;" bgcolor>
+                                                                             =
+   <tbody>
+                                                                             =
+   <tr>
+                                                                             =
+       <td align=3D"center" class=3D"hero" style=3D"border-collapse: collapse=
+; border-spacing: 0px; margin: 0px; padding: 0px;" valign=3D"top">
+                                                                             =
+           <a href=3D"https://click.mailerlite.com/link/c/wPlge_ZVEZMGjZBBSAl=
+RSnullK58xyy4T5PGsuiSvWAnyFBQq9CC9KDz73aC2WfKRJtYJgGBi7greEJ9KXhSZ9B5w4QzUprV=
+IEaBjZJaNc7NmJ"><img src=3D"https://gallery.eocampaign1.com/db523c54-902b-11e=
+b-a3d0-06b4694bee2a%2F1677209072998-Guest+Card+-+DAVENPORT.png" width=3D"203"=
+ style=3D"
+                        width: 100%;
+                        max-width: 100%;
+                        object-fit: cover;
+                        padding: 0;
+                        outline: none;
+                        border: none;
+                        display: block;
+                     "></a>
+                                                                             =
+       </td>
+                                                                             =
+   </tr>
+                                                                             =
+   </tbody>
+                                                                            <=
+/table>
+                                                                            <=
+table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" align=3D"cent=
+er" width=3D"100%" bgcolor>
+                                                                             =
+   <tbody>
+                                                                             =
+   <tr>
+                                                                             =
+       <td class=3D"container" style=3D"padding-top: 10px; padding-bottom: 0p=
+x;">
+                                                                             =
+           <div class=3D"text-block"><a href=3D"https://click.mailerlite.com/=
+link/c/jEOALSXMpVjiKC9HT4BBwhppEJy79R8iZU94ryCV-2HBc8e1jj7bx7BjI0U4UNwkw3RUC6=
+LYlxlAj7Rzfo3nsCVoc-ObXhGTXjvznPjqGDHKbz" target=3D"_blank">AI as a Competiti=
+ve Advantage&mdash;In any Organization</a></div>
+                                                                             =
+       </td>
+                                                                             =
+   </tr>
+                                                                             =
+   </tbody>
+                                                                            <=
+/table>
+                                                                           =20
+                                                                            <=
+table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" align=3D"cent=
+er" width=3D"100%" bgcolor>
+                                                                             =
+           <tbody>
+                                                                             =
+               <tr>
+                                                                             =
+                   <td class=3D"container" style=3D"padding-top: 0px; padding=
+-bottom: 0px;">
+                                                                             =
+                       <div class=3D"text-block" style=3D"line-height:125%; f=
+ont-size:15px; color: #949494; font-family:'Times New Roman', Times, Baskervi=
+lle, Georgia, serif;">Outthinkers Podcast&nbsp;<br><br></div>
+                                                                             =
+                   </td>
+                                                                             =
+               </tr>
+                                                                             =
+           </tbody>
+                                                                             =
+       </table><table cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" clas=
+s=3D"container" bgcolor>
+                                                                             =
+   <tbody>
+                                                                             =
+       <tr>
+                                                                             =
+           <td valign=3D"top" align=3D"center" style=3D"padding-bottom: 10px">
+                                                                             =
+               <table cellpadding=3D"0" cellspacing=3D"0" align=3D"left" styl=
+e=3D"border-radius: 3px; background-color: rgb(204, 233, 255); width: 100%; t=
+ext-size-adjust: 100%; border-collapse: separate !important; border: 0px none=
+ rgb(0, 0, 0);" width=3D"203" bgcolor=3D"rgb(204, 233, 255)" class=3D"eo-butt=
+on">
+                                                                             =
+                   <tbody>
+                                                                             =
+                       <tr>
+                                                                             =
+                           <td align=3D"center" valign=3D"middle" style=3D"ms=
+o-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adju=
+st: 100%;">
+                                                                             =
+                               <a href=3D"https://click.mailerlite.com/link/c=
+/eVeEP0TaOhQGKPUNZkj6b_I9kZI1Y13CglaXzuiuTGSZyOMQ4gmKtSOIqEglCQVRV_O-0MG6td9N=
+_cYYtoQ1qwoTLV4KXeqSLbsaiYQqkLxx__" target=3D"_blank" style=3D"font-weight: b=
+old; font-size: 13px; padding: 15px; letter-spacing: -0.5px; line-height: 100=
+%; text-align: center; text-decoration: none; color: rgb(26, 26, 26); text-si=
+ze-adjust: 100%; display: block; font-family: Arial, 'Helvetica Neue', Helvet=
+ica, sans-serif;" title=3D"Listen to Podcast">Listen to Podcast</a>
+                                                                             =
+                           </td>
+                                                                             =
+                       </tr>
+                                                                             =
+                   </tbody>
+                                                                             =
+               </table>
+                                                                             =
+           </td>
+                                                                             =
+       </tr>
+                                                                             =
+   </tbody>
+                                                                            <=
+/table>
+                                                                        </td>
+                                                                    </tr>
+                                                                    </tbody>
+                                                                </table>
+                                                            </td>
+                                                            <td width=3D"33.3=
+3%" class=3D"stack" valign=3D"top" style=3D"padding-bottom: 15px; padding-top=
+: 5px;">
+                                                                <table class=
+=3D"container" width=3D"100%" align=3D"left" cellpadding=3D"0" cellspacing=3D=
+"0" style=3D"border-collapse:collapse; mso-table-lspace:0pt; mso-table-rspace=
+:0pt;">
+                                                                    <tbody>
+                                                                    <tr>
+                                                                        <td a=
+lign=3D"center" style=3D"border-collapse: collapse; border-spacing: 0; margin=
+: 0;padding: 0 15px 15px;" class=3D"container" width=3D"100%" valign=3D"top">
+                                                                            <=
+table class=3D"container" align=3D"center" cellpadding=3D"0" cellspacing=3D"0=
+" width=3D"100%" style=3D"margin-bottom: 5px; margin-top: 0px;" bgcolor>
+                                                                             =
+   <tbody>
+                                                                             =
+   <tr>
+                                                                             =
+       <td align=3D"center" class=3D"hero" style=3D"border-collapse: collapse=
+; border-spacing: 0px; margin: 0px; padding: 0px;" valign=3D"top">
+                                                                             =
+           <a href=3D"https://click.mailerlite.com/link/c/tBgm8A-REkGYojh-646=
+yKu2bBZSM2iE3F7209yUWAUo03r2WqEPpSd3LWbyzz9jRIVpZUe568m1sEy-N_PvS2qVZDGywg9t7=
+QZSxs5rqSZryLq"><img src=3D"https://gallery.eocampaign1.com/db523c54-902b-11e=
+b-a3d0-06b4694bee2a%2F1677209278356-Screenshot+2023-02-23+222744.png" width=
+=3D"203" style=3D"
+                        width: 100%;
+                        max-width: 100%;
+                        object-fit: cover;
+                        padding: 0;
+                        outline: none;
+                        border: none;
+                        display: block;
+                     "></a>
+                                                                             =
+       </td>
+                                                                             =
+   </tr>
+                                                                             =
+   </tbody>
+                                                                            <=
+/table>
+                                                                            <=
+table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" align=3D"cent=
+er" width=3D"100%" bgcolor>
+                                                                             =
+   <tbody>
+                                                                             =
+       <tr>
+                                                                             =
+           <td class=3D"container" style=3D"padding-top: 10px; padding-bottom=
+: 0px;">
+                                                                             =
+               <div class=3D"text-block"><div style=3D"text-align: left;"><a =
+href=3D"https://click.mailerlite.com/link/c/7-RhbisQqXh7wWwaY-7oeqhpmzNiZc1qQ=
+k_Sr1z-Xe5A5d0Qq2R55iC3iqiecZWIctqBOlCLele_Ack2kitUYO1TM_nj9CPw1YaSeXR5g8ks3o=
+" target=3D"_blank">Making AI-ready Organizations</a></div></div>
+                                                                             =
+           </td>
+                                                                             =
+       </tr>
+                                                                             =
+   </tbody>
+                                                                            <=
+/table>
+                                                                           =20
+                                                                            <=
+table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" align=3D"cent=
+er" width=3D"100%" bgcolor>
+                                                                             =
+           <tbody>
+                                                                             =
+               <tr>
+                                                                             =
+                   <td class=3D"container" style=3D"padding-top: 0px; padding=
+-bottom: 0px;">
+                                                                             =
+                       <div class=3D"text-block" style=3D"line-height:125%; f=
+ont-size:15px; color: #949494; font-family:'Times New Roman', Times, Baskervi=
+lle, Georgia, serif;">Boundaryless  Podcast
+<br></div>
+                                                                             =
+                   </td>
+                                                                             =
+               </tr>
+                                                                             =
+           </tbody>
+                                                                             =
+       </table><table cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" clas=
+s=3D"container" bgcolor>
+                                                                             =
+   <tbody>
+                                                                             =
+       <tr>
+                                                                             =
+           <td valign=3D"top" align=3D"center" style=3D"padding-bottom: 10px">
+                                                                             =
+               <table cellpadding=3D"0" cellspacing=3D"0" align=3D"left" styl=
+e=3D"border-radius: 3px; background-color: rgb(204, 233, 255); width: 100%; t=
+ext-size-adjust: 100%; border-collapse: separate !important; border: 0px none=
+ rgb(0, 0, 0);" width=3D"203" bgcolor=3D"rgb(204, 233, 255)" class=3D"eo-butt=
+on">
+                                                                             =
+                   <tbody>
+                                                                             =
+                   <tr>
+                                                                             =
+                       <td align=3D"center" valign=3D"middle" style=3D"mso-li=
+ne-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: =
+100%;">
+                                                                             =
+                           <a href=3D"https://click.mailerlite.com/link/c/vvj=
+UdOT99Qbp4xFf-aq5L5GJpl0GsLp0xosUOpGYaEeysnoyDgBvsK3-7pUplm4c0IPS0jrNDI3ndJDH=
+GmX9FDq3kX3RtTocHfDc2wku2rMKo7" target=3D"_blank" style=3D"font-weight: bold;=
+ font-size: 13px; padding: 15px; letter-spacing: -0.5px; line-height: 100%; t=
+ext-align: center; text-decoration: none; color: rgb(26, 26, 26); text-size-a=
+djust: 100%; display: block; font-family: Arial, 'Helvetica Neue', Helvetica,=
+ sans-serif;" title=3D"Listen to podcast">Listen to podcast</a>
+                                                                             =
+                       </td>
+                                                                             =
+                   </tr>
+                                                                             =
+                   </tbody>
+                                                                             =
+               </table>
+                                                                             =
+           </td>
+                                                                             =
+       </tr>
+                                                                             =
+   </tbody>
+                                                                            <=
+/table>
+                                                                        </td>
+                                                                    </tr>
+                                                                    </tbody>
+                                                                </table>
+                                                            </td>
+                                                            <td width=3D"33.3=
+3%" class=3D"stack" valign=3D"top" style=3D"padding-bottom: 15px; padding-top=
+: 5px;">
+                                                                <table class=
+=3D"container" width=3D"100%" align=3D"left" cellpadding=3D"0" cellspacing=3D=
+"0" style=3D"border-collapse:collapse; mso-table-lspace:0pt; mso-table-rspace=
+:0pt;">
+                                                                    <tbody>
+                                                                    <tr>
+                                                                        <td a=
+lign=3D"center" style=3D"border-collapse: collapse; border-spacing: 0; margin=
+: 0;padding: 0 15px 15px;" class=3D"container" width=3D"100%" valign=3D"top">
+                                                                            <=
+table class=3D"container" align=3D"center" cellpadding=3D"0" cellspacing=3D"0=
+" width=3D"100%" style=3D"margin-bottom: 5px; margin-top: 0px;" bgcolor>
+                                                                             =
+   <tbody>
+                                                                             =
+   <tr>
+                                                                             =
+       <td align=3D"center" class=3D"hero" style=3D"border-collapse: collapse=
+; border-spacing: 0px; margin: 0px; padding: 0px;" valign=3D"top">
+                                                                             =
+           <a href=3D"https://click.mailerlite.com/link/c/kRGYJCGFSvtb8AokWNg=
+m2SHD97b3wrDeAnzEAgmkjq-FM7ie0LUzHaggC2hZREYFFLtsBhkGTd9-0hxNZkKIHTKbw5Ld5jcm=
+uJqihF8ib7UV0y"><img src=3D"https://gallery.eocampaign1.com/db523c54-902b-11e=
+b-a3d0-06b4694bee2a%2F1677209551791-Screenshot+2023-02-23+223208.png" width=
+=3D"203" style=3D"
+                            width: 100%;
+                            max-width: 100%;
+                            object-fit: cover;
+                            padding: 0;
+                            outline: none;
+                            border: none;
+                            display: block;
+                         "></a>
+                                                                             =
+       </td>
+                                                                             =
+   </tr>
+                                                                             =
+   </tbody>
+                                                                            <=
+/table>
+                                                                            <=
+table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" align=3D"cent=
+er" width=3D"100%" bgcolor>
+                                                                             =
+   <tbody>
+                                                                             =
+   <tr>
+                                                                             =
+       <td class=3D"container" style=3D"padding-top: 10px; padding-bottom: 0p=
+x;">
+                                                                             =
+           <div class=3D"text-block"><a href=3D"https://click.mailerlite.com/=
+link/c/zE-lgmVrip-GwdscFd8-KBlj9U6RBeAl7TD7_XziJu6SWVCcux1itoDyLldtGOVXRjWf_D=
+wZlwmx-Y344IqyeLLoqyc5RyjPBSR1dWJ2RMXw9B" target=3D"_blank">Using Artificial =
+Intelligence for a Competitive Advantage</a><br></div>
+                                                                             =
+       </td>
+                                                                             =
+   </tr>
+                                                                             =
+   </tbody>
+                                                                            <=
+/table>
+                                                                           =20
+                                                                            <=
+table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" align=3D"cent=
+er" width=3D"100%" bgcolor>
+                                                                             =
+           <tbody>
+                                                                             =
+               <tr>
+                                                                             =
+                   <td class=3D"container" style=3D"padding-top: 0px; padding=
+-bottom: 0px;">
+                                                                             =
+                       <div class=3D"text-block" style=3D"line-height:125%; f=
+ont-size:15px; color: #949494; font-family:'Times New Roman', Times, Baskervi=
+lle, Georgia, serif;">Bloomberg Businessweek  <br><br></div>
+                                                                             =
+                   </td>
+                                                                             =
+               </tr>
+                                                                             =
+           </tbody>
+                                                                             =
+       </table><table cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" clas=
+s=3D"container" bgcolor>
+                                                                             =
+   <tbody>
+                                                                             =
+       <tr>
+                                                                             =
+           <td valign=3D"top" align=3D"center" style=3D"padding-bottom: 10px">
+                                                                             =
+               <table cellpadding=3D"0" cellspacing=3D"0" align=3D"left" styl=
+e=3D"border-radius: 3px; background-color: rgb(204, 233, 255); width: 100%; t=
+ext-size-adjust: 100%; border-collapse: separate !important; border: 0px none=
+ rgb(0, 0, 0);" width=3D"203" bgcolor=3D"rgb(204, 233, 255)" class=3D"eo-butt=
+on">
+                                                                             =
+                   <tbody>
+                                                                             =
+                   <tr>
+                                                                             =
+                       <td align=3D"center" valign=3D"middle" style=3D"mso-li=
+ne-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: =
+100%;">
+                                                                             =
+                           <a href=3D"https://click.mailerlite.com/link/c/l7w=
+muzy_d6NG31wWTpTJUkE5AGGS2BUYupVdR8FAd9oVVF36-KGDlVRR7Igpcy1vmey0Qd6eTDS70Nzj=
+mgHrnNP5xNNA6os37lWVwN4yVyEq7J" target=3D"_blank" style=3D"font-weight: bold;=
+ font-size: 13px; padding: 15px; letter-spacing: -0.5px; line-height: 100%; t=
+ext-align: center; text-decoration: none; color: rgb(26, 26, 26); text-size-a=
+djust: 100%; display: block; font-family: Arial, 'Helvetica Neue', Helvetica,=
+ sans-serif;" title=3D"Listen to Podcast">Listen to Podcast</a>
+                                                                             =
+                       </td>
+                                                                             =
+                   </tr>
+                                                                             =
+                   </tbody>
+                                                                             =
+               </table>
+                                                                             =
+           </td>
+                                                                             =
+       </tr>
+                                                                             =
+   </tbody>
+                                                                            <=
+/table>
+                                                                        </td>
+                                                                    </tr>
+                                                                    </tbody>
+                                                                </table>
+                                                            </td>
+                                                        </tr>
+                                                        </tbody>
+                                                    </table><table width=3D"1=
+00%" class=3D"container" align=3D"center" cellpadding=3D"0" cellspacing=3D"0"=
+ style=3D"margin-bottom: 0px; padding-top: 5px; padding-bottom: 5px; border-c=
+ollapse: collapse;" bgcolor>
+                                                        <tbody>
+                                                        <tr>
+                                                            <td width=3D"33.3=
+4%" class=3D"stack" valign=3D"top" style=3D"padding-bottom: 15px; padding-top=
+: 5px;">
+                                                                <table class=
+=3D"container" width=3D"100%" align=3D"left" cellpadding=3D"0" cellspacing=3D=
+"0" style=3D"border-collapse:collapse; mso-table-lspace:0pt; mso-table-rspace=
+:0pt;">
+                                                                    <tbody>
+                                                                    <tr>
+                                                                        <td a=
+lign=3D"center" style=3D"border-collapse: collapse; border-spacing: 0; margin=
+: 0;padding: 0 15px 15px;" valign=3D"top" class=3D"container" width=3D"100%">
+                                                                            <=
+table class=3D"container" align=3D"center" cellpadding=3D"0" cellspacing=3D"0=
+" width=3D"100%" style=3D"margin-bottom: 5px; margin-top: 0px;" bgcolor>
+                                                                             =
+   <tbody>
+                                                                             =
+   <tr>
+                                                                             =
+       <td align=3D"center" class=3D"hero" style=3D"border-collapse: collapse=
+; border-spacing: 0px; margin: 0px; padding: 0px;" valign=3D"top">
+                                                                             =
+           <a href=3D"https://click.mailerlite.com/link/c/M78ogttkAMxpDzE-On4=
+EvCb9qeumja4pGuK7yltproNu8k9Br4FO1nkXX4cwMDuDPg0DUhxXKR5KywUfOvfEVuRUOFMLdqJh=
+1HwFq94ArbBKv4"><img src=3D"https://gallery.eocampaign1.com/db523c54-902b-11e=
+b-a3d0-06b4694bee2a%2F1677209852508-Screenshot+2023-02-23+223712.png" width=
+=3D"195" style=3D"width: 96%; max-width: 100%; object-fit: cover; padding: 0p=
+x; outline: none; border: none; display: block;"></a>
+                                                                             =
+       </td>
+                                                                             =
+   </tr>
+                                                                             =
+   </tbody>
+                                                                            <=
+/table>
+                                                                            <=
+table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" align=3D"cent=
+er" width=3D"100%" bgcolor>
+                                                                             =
+   <tbody>
+                                                                             =
+   <tr>
+                                                                             =
+       <td class=3D"container" style=3D"padding-top: 10px; padding-bottom: 0p=
+x;">
+                                                                             =
+           <div class=3D"text-block"><a href=3D"https://click.mailerlite.com/=
+link/c/lP2Rtydm1WaaDXQn2rV3DpLK4CJj2jBu85i5FpdD0q308taY9a6JRxnejcY7umHw1E0LxC=
+6i5YH6sRfwx5rAaJhOpbc8uxPAOQUMGXMZYIR-gd" target=3D"_blank">Top Data &amp; AI=
+ Industry Trends in 2023 with Tom Davenport, Tony Baer, and Sonny Rivera</a><=
+br></div>
+                                                                             =
+       </td>
+                                                                             =
+   </tr>
+                                                                             =
+   </tbody>
+                                                                            <=
+/table>
+                                                                           =20
+                                                                            <=
+table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" align=3D"cent=
+er" width=3D"100%" bgcolor>
+                                                                             =
+           <tbody>
+                                                                             =
+               <tr>
+                                                                             =
+                   <td class=3D"container" style=3D"padding-top: 0px; padding=
+-bottom: 0px;">
+                                                                             =
+                       <div class=3D"text-block" style=3D"line-height:125%; f=
+ont-size:15px; color: #949494; font-family:'Times New Roman', Times, Baskervi=
+lle, Georgia, serif;">The Data Chief<br><br></div>
+                                                                             =
+                   </td>
+                                                                             =
+               </tr>
+                                                                             =
+           </tbody>
+                                                                             =
+       </table><table cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" clas=
+s=3D"container" bgcolor>
+                                                                             =
+   <tbody>
+                                                                             =
+       <tr>
+                                                                             =
+           <td valign=3D"top" align=3D"center" style=3D"padding-bottom: 10px">
+                                                                             =
+               <table cellpadding=3D"0" cellspacing=3D"0" align=3D"left" styl=
+e=3D"border-radius: 3px; background-color: rgb(204, 233, 255); width: 100%; t=
+ext-size-adjust: 100%; border-collapse: separate !important; border: 0px none=
+ rgb(0, 0, 0);" width=3D"203" bgcolor=3D"rgb(204, 233, 255)" class=3D"eo-butt=
+on">
+                                                                             =
+                   <tbody>
+                                                                             =
+                       <tr>
+                                                                             =
+                           <td align=3D"center" valign=3D"middle" style=3D"ms=
+o-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adju=
+st: 100%;">
+                                                                             =
+                               <a href=3D"https://click.mailerlite.com/link/c=
+/bVseU_9uM8_9A14vJe0cNpONkhFQ3viSTbySrMmAHHu-fdqnJ7iPbQDMl24mWTpaaCYwkQSBz7X6=
+w4kWRbbaFFgAtErMBPGsT4wvMgS8M00FAD" target=3D"_blank" style=3D"font-weight: b=
+old; font-size: 13px; padding: 15px; letter-spacing: -0.5px; line-height: 100=
+%; text-align: center; text-decoration: none; color: rgb(26, 26, 26); text-si=
+ze-adjust: 100%; display: block; font-family: Arial, 'Helvetica Neue', Helvet=
+ica, sans-serif;" title=3D"Listen to Podcast">Listen to Podcast</a>
+                                                                             =
+                           </td>
+                                                                             =
+                       </tr>
+                                                                             =
+                   </tbody>
+                                                                             =
+               </table>
+                                                                             =
+           </td>
+                                                                             =
+       </tr>
+                                                                             =
+   </tbody>
+                                                                            <=
+/table>
+                                                                        </td>
+                                                                    </tr>
+                                                                    </tbody>
+                                                                </table>
+                                                            </td>
+                                                            <td width=3D"33.3=
+3%" class=3D"stack" valign=3D"top" style=3D"padding-bottom: 15px; padding-top=
+: 5px;">
+                                                                <table class=
+=3D"container" width=3D"100%" align=3D"left" cellpadding=3D"0" cellspacing=3D=
+"0" style=3D"border-collapse:collapse; mso-table-lspace:0pt; mso-table-rspace=
+:0pt;">
+                                                                    <tbody>
+                                                                    <tr>
+                                                                        <td a=
+lign=3D"center" style=3D"border-collapse: collapse; border-spacing: 0; margin=
+: 0;padding: 0 15px 15px;" class=3D"container" width=3D"100%" valign=3D"top">
+                                                                            <=
+table class=3D"container" align=3D"center" cellpadding=3D"0" cellspacing=3D"0=
+" width=3D"100%" style=3D"margin-bottom: 5px; margin-top: 0px;" bgcolor>
+                                                                             =
+   <tbody>
+                                                                             =
+   <tr>
+                                                                             =
+       <td align=3D"center" class=3D"hero" style=3D"border-collapse: collapse=
+; border-spacing: 0px; margin: 0px; padding: 0px;" valign=3D"top">
+                                                                             =
+           <a href=3D"https://click.mailerlite.com/link/c/A2JQdzNcSDbs0MuRZhn=
+MP8CGToK4YjgKo9LdewtOnIpfGaKWqdsoa1y_n-Zs3_wjAWE2rYkT9dpyH7ZY4Hg75jlpd7v1yuxS=
+GISfzVurxV_FRw"><img src=3D"https://gallery.eocampaign1.com/db523c54-902b-11e=
+b-a3d0-06b4694bee2a%2F1677210064779-experiencing+data+podcast.png" width=3D"2=
+03" style=3D"
+                        width: 100%;
+                        max-width: 100%;
+                        object-fit: cover;
+                        padding: 0;
+                        outline: none;
+                        border: none;
+                        display: block;
+                     "></a>
+                                                                             =
+       </td>
+                                                                             =
+   </tr>
+                                                                             =
+   </tbody>
+                                                                            <=
+/table>
+                                                                            <=
+table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" align=3D"cent=
+er" width=3D"100%" bgcolor>
+                                                                             =
+   <tbody>
+                                                                             =
+       <tr>
+                                                                             =
+           <td class=3D"container" style=3D"padding-top: 10px; padding-bottom=
+: 0px;">
+                                                                             =
+               <div class=3D"text-block"><div style=3D"text-align: left;">
+Data Product Management and the Impact of a Product Orientation on Enterprise=
+ Data Science and ML Initiatives<br></div></div>
+                                                                             =
+           </td>
+                                                                             =
+       </tr>
+                                                                             =
+   </tbody>
+                                                                            <=
+/table>
+                                                                           =20
+                                                                            <=
+table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" align=3D"cent=
+er" width=3D"100%" bgcolor>
+                                                                             =
+           <tbody>
+                                                                             =
+               <tr>
+                                                                             =
+                   <td class=3D"container" style=3D"padding-top: 0px; padding=
+-bottom: 0px;">
+                                                                             =
+                       <div class=3D"text-block" style=3D"line-height:125%; f=
+ont-size:15px; color: #949494; font-family:'Times New Roman', Times, Baskervi=
+lle, Georgia, serif;">Experiencing Data Podcast</div>
+                                                                             =
+                   </td>
+                                                                             =
+               </tr>
+                                                                             =
+           </tbody>
+                                                                             =
+       </table><table cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" clas=
+s=3D"container" bgcolor>
+                                                                             =
+   <tbody>
+                                                                             =
+       <tr>
+                                                                             =
+           <td valign=3D"top" align=3D"center" style=3D"padding-bottom: 10px">
+                                                                             =
+               <table cellpadding=3D"0" cellspacing=3D"0" align=3D"left" styl=
+e=3D"border-radius: 3px; background-color: rgb(204, 233, 255); width: 100%; t=
+ext-size-adjust: 100%; border-collapse: separate !important; border: 0px none=
+ rgb(0, 0, 0);" width=3D"203" bgcolor=3D"rgb(204, 233, 255)" class=3D"eo-butt=
+on">
+                                                                             =
+                   <tbody>
+                                                                             =
+                   <tr>
+                                                                             =
+                       <td align=3D"center" valign=3D"middle" style=3D"mso-li=
+ne-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: =
+100%;">
+                                                                             =
+                           <a href=3D"https://click.mailerlite.com/link/c/eeD=
+7JmYQGCeT7XXGCo-u_Wz6LOC5At8pX-q2u_58TbJX33LQi8PVbCQXhdyAh7uez_t80OgCBjURqzuB=
+HyQrPHcIctDY_soWX7FSpbKmrPhSMA" target=3D"_blank" style=3D"font-weight: bold;=
+ font-size: 13px; padding: 15px; letter-spacing: -0.5px; line-height: 100%; t=
+ext-align: center; text-decoration: none; color: rgb(26, 26, 26); text-size-a=
+djust: 100%; display: block; font-family: Arial, 'Helvetica Neue', Helvetica,=
+ sans-serif;" title=3D"Listen to Podcast">Listen to Podcast</a>
+                                                                             =
+                       </td>
+                                                                             =
+                   </tr>
+                                                                             =
+                   </tbody>
+                                                                             =
+               </table>
+                                                                             =
+           </td>
+                                                                             =
+       </tr>
+                                                                             =
+   </tbody>
+                                                                            <=
+/table>
+                                                                        </td>
+                                                                    </tr>
+                                                                    </tbody>
+                                                                </table>
+                                                            </td>
+                                                            <td width=3D"33.3=
+3%" class=3D"stack" valign=3D"top" style=3D"padding-bottom: 15px; padding-top=
+: 5px;">
+                                                                <table class=
+=3D"container" width=3D"100%" align=3D"left" cellpadding=3D"0" cellspacing=3D=
+"0" style=3D"border-collapse:collapse; mso-table-lspace:0pt; mso-table-rspace=
+:0pt;">
+                                                                    <tbody>
+                                                                    <tr>
+                                                                        <td a=
+lign=3D"center" style=3D"border-collapse: collapse; border-spacing: 0; margin=
+: 0;padding: 0 15px 15px;" class=3D"container" width=3D"100%" valign=3D"top">
+                                                                            <=
+table class=3D"container" align=3D"center" cellpadding=3D"0" cellspacing=3D"0=
+" width=3D"100%" style=3D"margin-bottom: 5px; margin-top: 0px;" bgcolor>
+                                                                             =
+   <tbody>
+                                                                             =
+   <tr>
+                                                                             =
+       <td align=3D"center" class=3D"hero" style=3D"border-collapse: collapse=
+; border-spacing: 0px; margin: 0px; padding: 0px;" valign=3D"top">
+                                                                             =
+           <a href=3D"https://click.mailerlite.com/link/c/SY9_uOK5xBGEcxoLhEr=
+gQ511ihcYY-iiFXHiUPYsHkX4vj71q7J8wnN8TqcvkccpinZ8s5qEwloEHZAVp3VvebO0KVCWvpwr=
+1FjnUH8ChCVTt0"><img src=3D"https://gallery.eocampaign1.com/db523c54-902b-11e=
+b-a3d0-06b4694bee2a%2F1677360791600-Screenshot+2023-02-25+163235.png" width=
+=3D"203" style=3D"
+                            width: 100%;
+                            max-width: 100%;
+                            object-fit: cover;
+                            padding: 0;
+                            outline: none;
+                            border: none;
+                            display: block;
+                         "></a>
+                                                                             =
+       </td>
+                                                                             =
+   </tr>
+                                                                             =
+   </tbody>
+                                                                            <=
+/table>
+                                                                            <=
+table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" align=3D"cent=
+er" width=3D"100%" bgcolor>
+                                                                             =
+   <tbody>
+                                                                             =
+   <tr>
+                                                                             =
+       <td class=3D"container" style=3D"padding-top: 10px; padding-bottom: 0p=
+x;">
+                                                                             =
+           <div class=3D"text-block">Is Data Science Still Sexy?&nbsp;</div>
+                                                                             =
+       </td>
+                                                                             =
+   </tr>
+                                                                             =
+   </tbody>
+                                                                            <=
+/table>
+                                                                           =20
+                                                                            <=
+table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" align=3D"cent=
+er" width=3D"100%" bgcolor>
+                                                                             =
+           <tbody>
+                                                                             =
+               <tr>
+                                                                             =
+                   <td class=3D"container" style=3D"padding-top: 0px; padding=
+-bottom: 0px;">
+                                                                             =
+                       <div class=3D"text-block" style=3D"line-height:125%; f=
+ont-size:15px; color: #949494; font-family:'Times New Roman', Times, Baskervi=
+lle, Georgia, serif;">&nbsp;SuperDataScience Podcast<br><br></div>
+                                                                             =
+                   </td>
+                                                                             =
+               </tr>
+                                                                             =
+           </tbody>
+                                                                             =
+       </table><table cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" clas=
+s=3D"container" bgcolor>
+                                                                             =
+   <tbody>
+                                                                             =
+       <tr>
+                                                                             =
+           <td valign=3D"top" align=3D"center" style=3D"padding-bottom: 10px">
+                                                                             =
+               <table cellpadding=3D"0" cellspacing=3D"0" align=3D"left" styl=
+e=3D"border-radius: 3px; background-color: rgb(204, 233, 255); width: 100%; t=
+ext-size-adjust: 100%; border-collapse: separate !important; border: 0px none=
+ rgb(0, 0, 0);" width=3D"203" bgcolor=3D"rgb(204, 233, 255)" class=3D"eo-butt=
+on">
+                                                                             =
+                   <tbody>
+                                                                             =
+                   <tr>
+                                                                             =
+                       <td align=3D"center" valign=3D"middle" style=3D"mso-li=
+ne-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: =
+100%;">
+                                                                             =
+                           <a href=3D"https://click.mailerlite.com/link/c/In7=
+oANl_ZgysRDkzDmwEJzlTqlDMepuZrViGfBDgpol9kv6bumqQHgajfvQDVgOhdCx78Lr2g_-ULG8t=
+iGVzPzgjup5ut6EYvlrxvxKg-ibiX2" target=3D"_blank" style=3D"font-weight: bold;=
+ font-size: 13px; padding: 15px; letter-spacing: -0.5px; line-height: 100%; t=
+ext-align: center; text-decoration: none; color: rgb(26, 26, 26); text-size-a=
+djust: 100%; display: block; font-family: Arial, 'Helvetica Neue', Helvetica,=
+ sans-serif;" title=3D"Listen to Podcast">Listen to Podcast</a>
+                                                                             =
+                       </td>
+                                                                             =
+                   </tr>
+                                                                             =
+                   </tbody>
+                                                                             =
+               </table>
+                                                                             =
+           </td>
+                                                                             =
+       </tr>
+                                                                             =
+   </tbody>
+                                                                            <=
+/table>
+                                                                        </td>
+                                                                    </tr>
+                                                                    </tbody>
+                                                                </table>
+                                                            </td>
+                                                        </tr>
+                                                        </tbody>
+                                                    </table><table width=3D"1=
+00%" class=3D"container" align=3D"center" cellpadding=3D"0" cellspacing=3D"0"=
+ style=3D"margin-bottom: 0px; padding-top: 5px; padding-bottom: 5px; border-c=
+ollapse: collapse;" bgcolor>
+                                                        <tbody>
+                                                        <tr>
+                                                            <td width=3D"33.3=
+4%" class=3D"stack" valign=3D"top" style=3D"padding-bottom: 15px; padding-top=
+: 5px;">
+                                                                <table class=
+=3D"container" width=3D"100%" align=3D"left" cellpadding=3D"0" cellspacing=3D=
+"0" style=3D"border-collapse:collapse; mso-table-lspace:0pt; mso-table-rspace=
+:0pt;">
+                                                                    <tbody>
+                                                                    <tr>
+                                                                        <td a=
+lign=3D"center" style=3D"border-collapse: collapse; border-spacing: 0; margin=
+: 0;padding: 0 15px 15px;" valign=3D"top" class=3D"container" width=3D"100%">
+                                                                            <=
+table class=3D"container" align=3D"center" cellpadding=3D"0" cellspacing=3D"0=
+" width=3D"100%" style=3D"margin-bottom: 5px; margin-top: 0px;" bgcolor>
+                                                                             =
+   <tbody>
+                                                                             =
+   <tr>
+                                                                             =
+       <td align=3D"center" class=3D"hero" style=3D"border-collapse: collapse=
+; border-spacing: 0px; margin: 0px; padding: 0px;" valign=3D"top">
+                                                                             =
+           <a href=3D"https://click.mailerlite.com/link/c/FxTKqCwaBuKtYyRTznk=
+i70-TtTMW5RN2JwSKWN7-UOnds54Zsd8e4jxgslOdAfKabiw21Wi7w_43ej9jwjoKq8Z3M72KXJyw=
+YmlgwsEL7Ax0nV"><img src=3D"https://gallery.eocampaign1.com/db523c54-902b-11e=
+b-a3d0-06b4694bee2a%2F1677364059579-Screenshot+2023-02-25+172710.png" width=
+=3D"195" style=3D"width: 96%; max-width: 100%; object-fit: cover; padding: 0p=
+x; outline: none; border: none; display: block;"></a>
+                                                                             =
+       </td>
+                                                                             =
+   </tr>
+                                                                             =
+   </tbody>
+                                                                            <=
+/table>
+                                                                            <=
+table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" align=3D"cent=
+er" width=3D"100%" bgcolor>
+                                                                             =
+   <tbody>
+                                                                             =
+   <tr>
+                                                                             =
+       <td class=3D"container" style=3D"padding-top: 10px; padding-bottom: 0p=
+x;">
+                                                                             =
+           <div class=3D"text-block">2023 Data &amp; Leadership Executive Sur=
+vey Findings&nbsp;<br></div>
+                                                                             =
+       </td>
+                                                                             =
+   </tr>
+                                                                             =
+   </tbody>
+                                                                            <=
+/table>
+                                                                           =20
+                                                                            <=
+table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" align=3D"cent=
+er" width=3D"100%" bgcolor>
+                                                                             =
+           <tbody>
+                                                                             =
+               <tr>
+                                                                             =
+                   <td class=3D"container" style=3D"padding-top: 0px; padding=
+-bottom: 0px;">
+                                                                             =
+                       <div class=3D"text-block" style=3D"line-height:125%; f=
+ont-size:15px; color: #949494; font-family:'Times New Roman', Times, Baskervi=
+lle, Georgia, serif;">NewVantage Partners<br><br></div>
+                                                                             =
+                   </td>
+                                                                             =
+               </tr>
+                                                                             =
+           </tbody>
+                                                                             =
+       </table><table cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" clas=
+s=3D"container" bgcolor>
+                                                                             =
+   <tbody>
+                                                                             =
+       <tr>
+                                                                             =
+           <td valign=3D"top" align=3D"center" style=3D"padding-bottom: 10px">
+                                                                             =
+               <table cellpadding=3D"0" cellspacing=3D"0" align=3D"left" styl=
+e=3D"border-radius: 3px; background-color: rgb(204, 233, 255); width: 100%; t=
+ext-size-adjust: 100%; border-collapse: separate !important; border: 0px none=
+ rgb(0, 0, 0);" width=3D"203" bgcolor=3D"rgb(204, 233, 255)" class=3D"eo-butt=
+on">
+                                                                             =
+                   <tbody>
+                                                                             =
+                       <tr>
+                                                                             =
+                           <td align=3D"center" valign=3D"middle" style=3D"ms=
+o-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adju=
+st: 100%;">
+                                                                             =
+                               <a href=3D"https://click.mailerlite.com/link/c=
+/ZCjeX14OKY3kOV8pSKyBJ5XGkGSIWKOZDuRGrkq-a-ZLXR3tvKif6PW8NZEnTfoZXKvBGzqaW_Ut=
+MliIgFhpZLRMyY9Ek0mItNn7hgnE_CwGwB" target=3D"_blank" style=3D"font-weight: b=
+old; font-size: 13px; padding: 15px; letter-spacing: -0.5px; line-height: 100=
+%; text-align: center; text-decoration: none; color: rgb(26, 26, 26); text-si=
+ze-adjust: 100%; display: block; font-family: Arial, 'Helvetica Neue', Helvet=
+ica, sans-serif;" title=3D"Download Report">Download Report</a>
+                                                                             =
+                           </td>
+                                                                             =
+                       </tr>
+                                                                             =
+                   </tbody>
+                                                                             =
+               </table>
+                                                                             =
+           </td>
+                                                                             =
+       </tr>
+                                                                             =
+   </tbody>
+                                                                            <=
+/table>
+                                                                        </td>
+                                                                    </tr>
+                                                                    </tbody>
+                                                                </table>
+                                                            </td>
+                                                            <td width=3D"33.3=
+3%" class=3D"stack" valign=3D"top" style=3D"padding-bottom: 15px; padding-top=
+: 5px;">
+                                                                <table class=
+=3D"container" width=3D"100%" align=3D"left" cellpadding=3D"0" cellspacing=3D=
+"0" style=3D"border-collapse:collapse; mso-table-lspace:0pt; mso-table-rspace=
+:0pt;">
+                                                                    <tbody>
+                                                                    <tr>
+                                                                        <td a=
+lign=3D"center" style=3D"border-collapse: collapse; border-spacing: 0; margin=
+: 0;padding: 0 15px 15px;" class=3D"container" width=3D"100%" valign=3D"top">
+                                                                            <=
+table class=3D"container" align=3D"center" cellpadding=3D"0" cellspacing=3D"0=
+" width=3D"100%" style=3D"margin-bottom: 5px; margin-top: 0px;" bgcolor>
+                                                                             =
+   <tbody>
+                                                                             =
+   <tr>
+                                                                             =
+       <td align=3D"center" class=3D"hero" style=3D"border-collapse: collapse=
+; border-spacing: 0px; margin: 0px; padding: 0px;" valign=3D"top">
+                                                                             =
+           <a href=3D"https://click.mailerlite.com/link/c/EeQI1D34HJWSgPqTOYK=
+yv2MM4-_83gAS0LpZ2U6ir1F0eLRP61g9EOBT2TctQ0_EHC-48zvbkA58GXKTgN5i1rl-ul0vVmdZ=
+iPZiJmHQczaItJ"><img src=3D"https://gallery.eocampaign1.com/db523c54-902b-11e=
+b-a3d0-06b4694bee2a%2F1677364369697-Screenshot+2023-02-25+173230.png" width=
+=3D"203" style=3D"
+                        width: 100%;
+                        max-width: 100%;
+                        object-fit: cover;
+                        padding: 0;
+                        outline: none;
+                        border: none;
+                        display: block;
+                     "></a>
+                                                                             =
+       </td>
+                                                                             =
+   </tr>
+                                                                             =
+   </tbody>
+                                                                            <=
+/table>
+                                                                            <=
+table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" align=3D"cent=
+er" width=3D"100%" bgcolor>
+                                                                             =
+   <tbody>
+                                                                             =
+       <tr>
+                                                                             =
+           <td class=3D"container" style=3D"padding-top: 10px; padding-bottom=
+: 0px;">
+                                                                             =
+               <div class=3D"text-block"><div style=3D"text-align: left;">
+All-in on AI: How smart companies win big with artificial intelligence<br></d=
+iv></div>
+                                                                             =
+           </td>
+                                                                             =
+       </tr>
+                                                                             =
+   </tbody>
+                                                                            <=
+/table>
+                                                                           =20
+                                                                            <=
+table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" align=3D"cent=
+er" width=3D"100%" bgcolor>
+                                                                             =
+           <tbody>
+                                                                             =
+               <tr>
+                                                                             =
+                   <td class=3D"container" style=3D"padding-top: 0px; padding=
+-bottom: 0px;">
+                                                                             =
+                       <div class=3D"text-block" style=3D"line-height:125%; f=
+ont-size:15px; color: #949494; font-family:'Times New Roman', Times, Baskervi=
+lle, Georgia, serif;">LinkedIn Live with Deloitte<br><br></div>
+                                                                             =
+                   </td>
+                                                                             =
+               </tr>
+                                                                             =
+           </tbody>
+                                                                             =
+       </table><table cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" clas=
+s=3D"container" bgcolor>
+                                                                             =
+   <tbody>
+                                                                             =
+       <tr>
+                                                                             =
+           <td valign=3D"top" align=3D"center" style=3D"padding-bottom: 10px">
+                                                                             =
+               <table cellpadding=3D"0" cellspacing=3D"0" align=3D"left" styl=
+e=3D"border-radius: 3px; background-color: rgb(204, 233, 255); width: 100%; t=
+ext-size-adjust: 100%; border-collapse: separate !important; border: 0px none=
+ rgb(0, 0, 0);" width=3D"203" bgcolor=3D"rgb(204, 233, 255)" class=3D"eo-butt=
+on">
+                                                                             =
+                   <tbody>
+                                                                             =
+                   <tr>
+                                                                             =
+                       <td align=3D"center" valign=3D"middle" style=3D"mso-li=
+ne-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: =
+100%;">
+                                                                             =
+                           <a href=3D"https://click.mailerlite.com/link/c/BFn=
+Rdqu-8_udOfkkiGdVDy1iTa6GIwhl6w_cF-XQuewiL_b-17kpPgEfBVVCvhnE7BwV6xX7cemPy0xg=
+G1CaZrdw_UkmaRJ5EJn0UZ-faxz1cy" target=3D"_blank" style=3D"font-weight: bold;=
+ font-size: 13px; padding: 15px; letter-spacing: -0.5px; line-height: 100%; t=
+ext-align: center; text-decoration: none; color: rgb(26, 26, 26); text-size-a=
+djust: 100%; display: block; font-family: Arial, 'Helvetica Neue', Helvetica,=
+ sans-serif;" title=3D"Listen to Discussion">Listen to Discussion</a>
+                                                                             =
+                       </td>
+                                                                             =
+                   </tr>
+                                                                             =
+                   </tbody>
+                                                                             =
+               </table>
+                                                                             =
+           </td>
+                                                                             =
+       </tr>
+                                                                             =
+   </tbody>
+                                                                            <=
+/table>
+                                                                        </td>
+                                                                    </tr>
+                                                                    </tbody>
+                                                                </table>
+                                                            </td>
+                                                            <td width=3D"33.3=
+3%" class=3D"stack" valign=3D"top" style=3D"padding-bottom: 15px; padding-top=
+: 5px;">
+                                                                <table class=
+=3D"container" width=3D"100%" align=3D"left" cellpadding=3D"0" cellspacing=3D=
+"0" style=3D"border-collapse:collapse; mso-table-lspace:0pt; mso-table-rspace=
+:0pt;">
+                                                                    <tbody>
+                                                                    <tr>
+                                                                        <td a=
+lign=3D"center" style=3D"border-collapse: collapse; border-spacing: 0; margin=
+: 0;padding: 0 15px 15px;" class=3D"container" width=3D"100%" valign=3D"top">
+                                                                            <=
+table class=3D"container" align=3D"center" cellpadding=3D"0" cellspacing=3D"0=
+" width=3D"100%" style=3D"margin-bottom: 5px; margin-top: 0px;" bgcolor>
+                                                                             =
+   <tbody>
+                                                                             =
+   <tr>
+                                                                             =
+       <td align=3D"center" class=3D"hero" style=3D"border-collapse: collapse=
+; border-spacing: 0px; margin: 0px; padding: 0px;" valign=3D"top">
+                                                                             =
+           <a href=3D"https://click.mailerlite.com/link/c/-JrDyBpMFOv6Zko-Yry=
+GdtYC1KPup6snHzQ5wLAyLnochHUUzph2rDMw-CMpd68qQWTwqqJHSdViNaafwPD12P9LKEuQVGP2=
+8sMG1nmsIF4h2C"><img src=3D"https://gallery.eocampaign1.com/db523c54-902b-11e=
+b-a3d0-06b4694bee2a%2F1677364711599-Screenshot+2023-02-25+173814.png" width=
+=3D"203" style=3D"
+                            width: 100%;
+                            max-width: 100%;
+                            object-fit: cover;
+                            padding: 0;
+                            outline: none;
+                            border: none;
+                            display: block;
+                         "></a>
+                                                                             =
+       </td>
+                                                                             =
+   </tr>
+                                                                             =
+   </tbody>
+                                                                            <=
+/table>
+                                                                            <=
+table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" align=3D"cent=
+er" width=3D"100%" bgcolor>
+                                                                             =
+   <tbody>
+                                                                             =
+   <tr>
+                                                                             =
+       <td class=3D"container" style=3D"padding-top: 10px; padding-bottom: 0p=
+x;">
+                                                                             =
+           <div class=3D"text-block">Digital Leaders in Conversation: All In =
+on AI</div>
+                                                                             =
+       </td>
+                                                                             =
+   </tr>
+                                                                             =
+   </tbody>
+                                                                            <=
+/table>
+                                                                           =20
+                                                                            <=
+table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" align=3D"cent=
+er" width=3D"100%" bgcolor>
+                                                                             =
+           <tbody>
+                                                                             =
+               <tr>
+                                                                             =
+                   <td class=3D"container" style=3D"padding-top: 0px; padding=
+-bottom: 0px;">
+                                                                             =
+                       <div class=3D"text-block" style=3D"line-height:125%; f=
+ont-size:15px; color: #949494; font-family:'Times New Roman', Times, Baskervi=
+lle, Georgia, serif;">Alation: Digital Leaders Conversation <br><br></div>
+                                                                             =
+                   </td>
+                                                                             =
+               </tr>
+                                                                             =
+           </tbody>
+                                                                             =
+       </table><table cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" clas=
+s=3D"container" bgcolor>
+                                                                             =
+   <tbody>
+                                                                             =
+       <tr>
+                                                                             =
+           <td valign=3D"top" align=3D"center" style=3D"padding-bottom: 10px">
+                                                                             =
+               <table cellpadding=3D"0" cellspacing=3D"0" align=3D"left" styl=
+e=3D"border-radius: 3px; background-color: rgb(204, 233, 255); width: 100%; t=
+ext-size-adjust: 100%; border-collapse: separate !important; border: 0px none=
+ rgb(0, 0, 0);" width=3D"203" bgcolor=3D"rgb(204, 233, 255)" class=3D"eo-butt=
+on">
+                                                                             =
+                   <tbody>
+                                                                             =
+                   <tr>
+                                                                             =
+                       <td align=3D"center" valign=3D"middle" style=3D"mso-li=
+ne-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: =
+100%;">
+                                                                             =
+                           <a href=3D"https://click.mailerlite.com/link/c/P9a=
+rfA3QvxgT5Z9yw6Ozc5S9anpxjBHfkue9-YAK_qOz-svV1BS6yemjWa1treP9r0AdAtrBlio7RUDv=
+CDo9rSUYHHn5tfd4lPv4kpUy4V7ka_" target=3D"_blank" style=3D"font-weight: bold;=
+ font-size: 13px; padding: 15px; letter-spacing: -0.5px; line-height: 100%; t=
+ext-align: center; text-decoration: none; color: rgb(26, 26, 26); text-size-a=
+djust: 100%; display: block; font-family: Arial, 'Helvetica Neue', Helvetica,=
+ sans-serif;" title=3D"Listen to Discussion">Listen to Discussion</a>
+                                                                             =
+                       </td>
+                                                                             =
+                   </tr>
+                                                                             =
+                   </tbody>
+                                                                             =
+               </table>
+                                                                             =
+           </td>
+                                                                             =
+       </tr>
+                                                                             =
+   </tbody>
+                                                                            <=
+/table>
+                                                                        </td>
+                                                                    </tr>
+                                                                    </tbody>
+                                                                </table>
+                                                            </td>
+                                                        </tr>
+                                                        </tbody>
+                                                    </table>
+                                                   =20
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <table role=3D"presentation" cellspacing=3D"0" cellpaddin=
+g=3D"0" align=3D"center" width=3D"700" class=3D"container">
+                       =20
+                        <tbody>
+                        <tr>
+                            <td class=3D"container" bgcolor=3D"#3b3b3b" style=
+=3D"background-color: #3b3b3b;">
+                                <table role=3D"presentation" cellspacing=3D"0=
+" cellpadding=3D"0" align=3D"center" width=3D"100%">
+                                    <tbody>
+                                        <tr>
+                                            <td>
+                                                <table role=3D"presentation" =
+cellspacing=3D"0" cellpadding=3D"0" align=3D"center" width=3D"100%" bgcolor>
+                                                    <tbody>
+                                                        <tr>
+                                                            <td class=3D"cont=
+ainer" style=3D"padding-top: 20px;padding-bottom: 10px;">
+                                                                <div class=3D=
+"text-block" style=3D"font-size: 11px; text-align: center; color: #313638;"><=
+span style=3D"color: rgb(209, 213, 216);">You received this email because you=
+ subscribed to our list. You can <a href=3D"https://click.mailerlite.com/link=
+/c/nrTnavmARc9JxZCUlU-MRYBZ051ofQuo_M91oQqdFto9ixw3KPAyQcsm4Z3qcRKbLaY-SpRoUc=
+fS80vDqkbN_nvwwTZ6yaLd39sijcZ5hdepyK" style=3D"color:inherit!important;">unsu=
+bscribe</a> at any time.
+                                                                    <br><br>
+                                                                    Tom Daven=
+port<br>Santa Barbara, California 93105<br>USA
+                                                                    </span></=
+div>
+                                                            </td>
+                                                        </tr>
+                                                    </tbody>
+                                                </table>
+                                                <table class=3D"container" al=
+ign=3D"center" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"ma=
+rgin-bottom: 10px; margin-top: 0px;">
+                                                    <tbody>
+                                                       <tr>
+                                                          <td align=3D"center=
+" class=3D"hero" style=3D"border-collapse: collapse; border-spacing: 0; margi=
+n: 0;padding: 0;" valign=3D"top">
+                                                             <a href=3D"https=
+://click.mailerlite.com/link/c/59FTxdpUYrAbbiUdVm7pwFdeDdTZcJIJFc8IOb3xaW7FUz=
+bcNHr2mREiFhyfN-9BdoGApY_gzqP0F6JKw9SOAHq_uwRfgwtlqhP9Wm0lep6z7G" style=3D"di=
+splay: block;">
+                                                                <img src=3D"h=
+ttps://eogallery1.com/8324eba2-72c3-11ea-a3d0-06b4694bee2a%2F1586536266496-bo=
+ttom-badge.png" alt=3D"Powered by EmailOctopus" width=3D"150" style=3D"width:=
+ 150px;object-fit: cover;padding: 0;outline: none;border: none;display: block=
+;">
+                                                             </a>
+                                                          </td>
+                                                       </tr>
+                                                    </tbody>
+                                                 </table>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </td>
+                        </tr>
+                    </tbody>
+                    </table>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+
+
+<img src=3D"https://click.mailerlite.com/link/o/Rwo_igTl5LrvhTY5gKx_ZCqhrgzdh=
+eGJuqAwOAIkir4BHmQ4ebYncScrYaDwJH9bUwnJ-1EEuqnl_U-LfA2gGsXBtLny__N4EW5jiSmppT=
+RCQE" width=3D"1" height=3D"1" border=3D"0" alt=3D"" style=3D"height:1px !imp=
+ortant;width:1px !important;border-width:0 !important;margin:0 !important;pad=
+ding:0 !important"></body></html>
+

@@ -1,0 +1,42 @@
+From: Vantora Cloud <security@vantora-cloud.io>
+To: customer@example.com
+Subject: Your Vantora sign-in verification code
+Date: Sat, 10 Oct 2026 07:12:19 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<html>
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  </head>
+  <body text="#000000" bgcolor="#FFFFFF">
+    <div style="font-family: Verdana, Arial, sans-serif; font-size: 13px; color: #222222;">
+      Hello,<br>
+      <br>
+      We received a request to sign in to your Vantora Cloud console from a new browser.<br>
+      <br>
+      Your verification code is:<br>
+      <br>
+    </div>
+    <div style="text-align: center; margin: 16px 0;">
+      <span style="display: inline-block; font-family: 'Courier New', monospace; font-size: 28px; font-weight: bold; letter-spacing: 6px; color: #0A3D62; background: #EEF4FA; border: 1px solid #C9D8E8; padding: 12px 24px;">481 036</span>
+    </div>
+    <div style="font-family: Verdana, Arial, sans-serif; font-size: 13px; color: #222222;">
+      This code expires in <b>10 minutes</b>. Enter it on the sign-in page to continue.<br>
+      <br>
+      Do not share this code with anyone. Vantora Cloud staff will never ask you for it.<br>
+      <br>
+      If you did not try to sign in, you can ignore this email. Your account remains secure, but we recommend changing your password from the security settings page.<br>
+      <br>
+      Regards,<br>
+      Vantora Cloud Security Team<br>
+      <br>
+    </div>
+    <div style="font-family: Verdana, Arial, sans-serif; font-size: 11px; color: #777777; border-top: 1px solid #DDDDDD; padding-top: 10px;">
+      Request details: Chrome 129 on Windows 11, Austin, TX, US, 10 Oct 2026 07:11 UTC<br>
+      Vantora Cloud, Inc. &middot; 88 Cumulus Drive, Austin, TX 78701<br>
+      <a href="#" style="color: #0A3D62;">Manage notification preferences</a>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,129 @@
+Return-Path: <user-return-67108-archive-asf-public=cust-asf.ponee.io@cassandra.apache.org>
+X-Original-To: archive-asf-public@cust-asf.ponee.io
+Delivered-To: archive-asf-public@cust-asf.ponee.io
+Received: from mxout1-he-de.apache.org (mxout1-he-de.apache.org [95.216.194.37])
+	by mx-eu-03.ponee.io (Postfix) with ESMTPS id 5763E3E681
+	for <archive-asf-public@cust-asf.ponee.io>; Fri, 19 Nov 2021 19:13:30 +0100 (CET)
+Received: from mail.apache.org (mailroute1-lw-us.apache.org [207.244.88.153])
+	by mxout1-he-de.apache.org (ASF Mail Server at mxout1-he-de.apache.org) with SMTP id 89259645EC
+	for <archive-asf-public@cust-asf.ponee.io>; Fri, 19 Nov 2021 18:13:22 +0000 (UTC)
+Received: (qmail 43922 invoked by uid 500); 19 Nov 2021 18:13:18 -0000
+Mailing-List: contact user-help@cassandra.apache.org; run by ezmlm
+Precedence: bulk
+List-Help: <mailto:user-help@cassandra.apache.org>
+List-Unsubscribe: <mailto:user-unsubscribe@cassandra.apache.org>
+List-Post: <mailto:user@cassandra.apache.org>
+List-Id: <user.cassandra.apache.org>
+Reply-To: user@cassandra.apache.org
+Delivered-To: mailing list user@cassandra.apache.org
+Received: (qmail 43911 invoked by uid 99); 19 Nov 2021 18:13:18 -0000
+Received: from spamproc1-he-de.apache.org (HELO spamproc1-he-de.apache.org) (116.203.196.100)
+    by apache.org (qpsmtpd/0.29) with ESMTP; Fri, 19 Nov 2021 18:13:18 +0000
+Received: from localhost (localhost [127.0.0.1])
+	by spamproc1-he-de.apache.org (ASF Mail Server at spamproc1-he-de.apache.org) with ESMTP id 781721FF4F8
+	for <user@cassandra.apache.org>; Fri, 19 Nov 2021 18:13:17 +0000 (UTC)
+X-Virus-Scanned: Debian amavisd-new at spamproc1-he-de.apache.org
+X-Spam-Flag: NO
+X-Spam-Score: -0.001
+X-Spam-Level:
+X-Spam-Status: No, score=-0.001 tagged_above=-999 required=6.31
+	tests=[DKIM_SIGNED=0.1, DKIM_VALID=-0.1, DKIM_VALID_AU=-0.1,
+	DKIM_VALID_EF=-0.1, HTML_MESSAGE=0.2, RCVD_IN_MSPIKE_H2=-0.001,
+	SPF_PASS=-0.001, URIBL_BLOCKED=0.001] autolearn=disabled
+Authentication-Results: spamproc1-he-de.apache.org (amavisd-new);
+	dkim=pass (1024-bit key) header.d=verizonwireless.com
+	header.b=ZVXPcX9x; dkim=pass (2048-bit key)
+	header.d=verizonwireless-com.20210112.gappssmtp.com header.b=vJYl5ro6
+Received: from mx1-ec2-va.apache.org ([116.203.227.195])
+	by localhost (spamproc1-he-de.apache.org [116.203.196.100]) (amavisd-new, port 10024)
+	with ESMTP id X2xcplfi0beB for <user@cassandra.apache.org>;
+	Fri, 19 Nov 2021 18:13:16 +0000 (UTC)
+Received-SPF: Pass (mailfrom) identity=mailfrom; client-ip=148.163.153.92; helo=mx0b-0024a201.pphosted.com; envelope-from=sushanta.saha@verizonwireless.com; receiver=<UNKNOWN> 
+Received: from mx0b-0024a201.pphosted.com (mx0b-0024a201.pphosted.com [148.163.153.92])
+	by mx1-ec2-va.apache.org (ASF Mail Server at mx1-ec2-va.apache.org) with ESMTPS id 6D6A0BD5EF
+	for <user@cassandra.apache.org>; Fri, 19 Nov 2021 18:13:16 +0000 (UTC)
+Received: from pps.filterd (m0098281.ppops.net [127.0.0.1])
+	by mx0a-0024a201.pphosted.com (8.16.1.2/8.16.1.2) with SMTP id 1AJHsBLd026189
+	for <user@cassandra.apache.org>; Fri, 19 Nov 2021 13:13:10 -0500
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=verizonwireless.com; h=mime-version
+ : from : date : message-id : subject : to : content-type; s=prodmail;
+ bh=Daou1l6y6cTl4qEzGafSt+kxd9/HzbukDtd+AyLLmQ0=;
+ b=ZVXPcX9x0btPlys5sKpGMIWgF2HheDs8NYJEgz2PAxh3PUb7ROQyKodHOuCXGXH7bKw/
+ EA0WBFe3kQ1DaCUqaKfKQ8IQpQ75qKr3TWKSPgRypTEfgFa/YApmy7kKMP1BzS6dOvBI
+ D8WhJ/9CSdUHHd2fFaQ4QwdLY6CKADmN0Pc= 
+Received: from mail-pj1-f69.google.com (mail-pj1-f69.google.com [209.85.216.69])
+	by mx0a-0024a201.pphosted.com with ESMTP id 3ccqckxf92-1
+	(version=TLSv1.2 cipher=ECDHE-RSA-AES128-GCM-SHA256 bits=128 verify=NOT)
+	for <user@cassandra.apache.org>; Fri, 19 Nov 2021 13:13:10 -0500
+Received: by mail-pj1-f69.google.com with SMTP id jx2-20020a17090b46c200b001a62e9db321so5095764pjb.7
+        for <user@cassandra.apache.org>; Fri, 19 Nov 2021 10:13:10 -0800 (PST)
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=verizonwireless-com.20210112.gappssmtp.com; s=20210112;
+        h=mime-version:from:date:message-id:subject:to;
+        bh=Daou1l6y6cTl4qEzGafSt+kxd9/HzbukDtd+AyLLmQ0=;
+        b=vJYl5ro6TjrlfShB/thB3fuOSY5Xfdp3iRlqBKHxOLzx2Nb4ejM0+jSIr0dPfZwbAg
+         cYJbPMIIG8MZQn/qVwHhcfi01PoxbcrAjpeJsLBNTzqD7Gq83Wv4mwAtAYOnwXUEATVO
+         OCZSTX/qHTZLH6+PQv5kndRTMnAl7i8wdfoM0YffEqofq9V5/eHzhERsfoGEnZeY4Jcp
+         ZNKoO0AxinDoRZfUcFuBKq6PL1cHG9BZ+zwKpS2KxJn04j9uolXB7/7k6VjSIi1CqS1d
+         QL10aSyJvksix7R+NEXuCj+UNXhFMSzIaQ3zrD5lf0W+MJNjtm/3oQLABWdqY5ZwhwCW
+         a8zA==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20210112;
+        h=x-gm-message-state:mime-version:from:date:message-id:subject:to;
+        bh=Daou1l6y6cTl4qEzGafSt+kxd9/HzbukDtd+AyLLmQ0=;
+        b=7+QqudDd09ibwY3cSFqeMKg8Rg0TV1aNVQOXRHUy3icnD2a08k8PfWzJa+NqgVWnbd
+         Hj9SnccFL/2z3gJeyTFWV9JjVEyCQL8cL4awxV2CByL3UZgKz+bqtt8CXiV9zMkOegJU
+         d6ye+T/r25yzu4leHr0Y3iFarNHciQUEc/alq7cCeT6XW/QPHBZRextYPfxaMXEBsAmk
+         P86OcnUGQeUPB3NsXW4p+cbH/mI0SWi0tqzSbJRrnIOQlLcvLx1PggecAdAn66maKYKy
+         XYllQ5B0f4ttlymzl76GyTJ3AFy80gTA49N8nfW3LyjJP79O5+InpIox+kcmEfU4R10T
+         549w==
+X-Gm-Message-State: AOAM531dl/wLmwvLDUTy/wMBpoj/ICTC0+649oO112NE8iqWBmxQZWqY
+	uLD/2vF84byQvfJU/Avi19T+oeoXE4JPExugicgHLNsGNqQEKIvmy2nLxDGbA+wOeB8mDZ77nxO
+	O8Dx9sOUEDFghdfiNgM9xugPil8rZPIfDyLfZ
+X-Received: by 2002:aa7:864f:0:b0:4a2:ea0a:a16d with SMTP id a15-20020aa7864f000000b004a2ea0aa16dmr24849630pfo.11.1637345588399;
+        Fri, 19 Nov 2021 10:13:08 -0800 (PST)
+X-Google-Smtp-Source: ABdhPJxJQvleDtJKgzPrnT/UhYB/13T5ZLLoN3H4M4GaNK/tznu1AHxg4ikxlKeP+DsB8iCfRivTE8Rz9xAhVsA6rGQ=
+X-Received: by 2002:aa7:864f:0:b0:4a2:ea0a:a16d with SMTP id
+ a15-20020aa7864f000000b004a2ea0aa16dmr24849550pfo.11.1637345587761; Fri, 19
+ Nov 2021 10:13:07 -0800 (PST)
+MIME-Version: 1.0
+From: "Saha, Sushanta K" <sushanta.saha@verizonwireless.com>
+Date: Fri, 19 Nov 2021 13:12:31 -0500
+Message-ID: <CAHty+vO5CemT9Og_18zmbykxfirw96KE30T-L6HvpVeCBYPNQg@mail.gmail.com>
+Subject: Anyone connecting the Cassandra on a server
+To: user@cassandra.apache.org
+Content-Type: multipart/alternative; boundary="000000000000222bf105d1283afb"
+X-mailroute: internal
+X-Proofpoint-GUID: Nr-G5XGU4oRDMQlHmkQxxX0WuVn_BC1e
+X-Proofpoint-ORIG-GUID: Nr-G5XGU4oRDMQlHmkQxxX0WuVn_BC1e
+X-Proofpoint-Spam-Reason: orgsafe
+
+--000000000000222bf105d1283afb
+Content-Type: text/plain; charset="UTF-8"
+
+I need to shutdown an old Apache Cassandra server for good. Running 3.0.x.
+Any way I can determine if anyone is still connecting to the Cassandra
+instance running on this server?
+
+Thanks
+.... Sushanta
+
+--000000000000222bf105d1283afb
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<div dir=3D"ltr">I need to shutdown an old Apache Cassandra server for good=
+. Running 3.0.x. Any way I can determine if anyone is still connecting to t=
+he Cassandra instance running on this server?<br clear=3D"all"><div><br></d=
+iv><div>Thanks</div><div>.... Sushanta</div><div><br></div><input name=3D"v=
+irtru-metadata" type=3D"hidden" value=3D"{&quot;email-policy&quot;:{&quot;s=
+tate&quot;:&quot;closed&quot;,&quot;expirationUnit&quot;:&quot;days&quot;,&=
+quot;disableCopyPaste&quot;:false,&quot;disablePrint&quot;:false,&quot;disa=
+bleForwarding&quot;:false,&quot;enableNoauth&quot;:false,&quot;persistentPr=
+otection&quot;:false,&quot;expandedWatermarking&quot;:false,&quot;expires&q=
+uot;:false,&quot;isManaged&quot;:false},&quot;attachments&quot;:{},&quot;co=
+mpose-id&quot;:&quot;30&quot;,&quot;compose-window&quot;:{&quot;secure&quot=
+;:false}}"></div>
+
+--000000000000222bf105d1283afb--
+

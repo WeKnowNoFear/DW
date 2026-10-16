@@ -1,0 +1,85 @@
+From: Quillstack Cloud <noreply@quillstack.example>
+To: customer@example.com
+Subject: Payment failed - please update your payment method
+Date: Tue, 13 Oct 2026 08:05:12 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset=3D"utf-8">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width">
+<title>Payment failed</title>
+</head>
+<body style=3D"margin: 0; padding: 0; background: #ffffff; font-family: Arial=
+, Helvetica, sans-serif; font-size: 14px; color: #222222;">
+<div dir=3D"ltr">
+  <div style=3D"max-width: 600px; padding: 16px;">
+    <div style=3D"border-bottom: 2px solid #3b5bdb; padding-bottom: 8px; marg=
+in-bottom: 16px;">
+      <span style=3D"font-size: 18px; font-weight: bold; color: #3b5bdb;">Qui=
+llstack Cloud</span>
+    </div>
+    <div>Hello,</div>
+    <div><br></div>
+    <div>We were unable to process the latest payment for your Quillstack Clo=
+ud subscription (Team plan, invoice #QS-20261013-4417).</div>
+    <div><br></div>
+    <table cellpadding=3D"6" cellspacing=3D"0" border=3D"1" style=3D"border-c=
+ollapse: collapse; border-color: #d0d7e2; font-size: 13px;">
+      <tr style=3D"background: #f3f5fa;"><td><b>Plan</b></td><td>Team, monthl=
+y</td></tr>
+      <tr><td><b>Amount due</b></td><td>$48.00 USD</td></tr>
+      <tr><td><b>Attempted on</b></td><td>13 Oct 2026</td></tr>
+      <tr><td><b>Reason</b></td><td>Card declined by issuer</td></tr>
+    </table>
+    <div><br></div>
+    <div>Your service will continue as normal for the next 7 days. After that=
+, workspace features will be paused until the payment is completed.</div>
+    <div><br></div>
+    <div>To keep your workspace running, please update your payment method:</=
+div>
+    <div><br></div>
+    <div>
+      <a href=3D"https://64cdab13fe.r.eu-west-1.d.sendibm2.com/mk/cl/f/8yNAmO=
+UlgkLBUD3rCZrS_4BXbKjqcrtAsHE5i68mNFOM1gYTMacw9lYJ_0vK-n_fMVkvlLfQqwPt8YXX1Kw=
+9vpp7cJ6nRIfs-4BVsxmoB8sGWB-p9gs8-vr8Dtgd1lomfQJLoqJWtjdN" style=3D"display: =
+inline-block; background: #3b5bdb; color: #ffffff; text-decoration: none; pad=
+ding: 10px 18px; border-radius: 4px; font-weight: bold;">Update payment metho=
+d</a>
+    </div>
+    <div><br></div>
+    <div>If you have already fixed this, you can ignore this message. Questio=
+ns? Reply to this email or visit our billing help page.</div>
+    <div><br></div>
+    <div>Thanks,<br>The Quillstack Billing Team</div>
+    <div><br></div>
+    <div style=3D"font-size: 11px; color: #888888; border-top: 1px solid #e3e=
+3e3; padding-top: 8px;">
+      Quillstack Cloud Ltd., 14 Foundry Row, Leeds LS1 4BR, United Kingdom.<b=
+r>
+      <a href=3D"https://64cdab13fe.r.eu-west-1.d.sendibm2.com/mk/cl/f/_p2d6H=
+FN-y92rtsAu18HFGeIPn-KNlFUffsa-m_WDhmU7fsKDHVeceb6SHo8TDjXmKMgCjBd0Lad897_ol-=
+gJ1BSzWPjBHbad0pBsQLil3CA5_ncZWEDjaCqUPN4n8pbRre_vACcYPSL" style=3D"color: #8=
+88888;">Manage email preferences</a>
+    </div>
+  </div>
+</div>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" border=3D"0"><tr><td align=3D"center" style=3D"padding:20px;font-family:Ar=
+ial,sans-serif;font-size:11px;line-height:150%;color:#8a8a8a">You received th=
+is email because you subscribed to quillstack.<br><a href=3D"https://64cdab13=
+fe.r.eu-west-1.d.sendibm2.com/mk/cl/f/qV_bkSicD8R44acLCjUQLptIrbzDgmTuSyl4nFv=
+aoqnvUAxsrVksOJDYR-vuNR8cWhaaQMWb2_Zylr9wH0BcooSTxJCAwxP4_Cc4YsRtRpsVMap36Tm0=
+03iC3Hmu0q92SggUWETa7A5R" style=3D"color:#8a8a8a">Unsubscribe</a> | <a href=
+=3D"https://64cdab13fe.r.eu-west-1.d.sendibm2.com/mk/cl/f/igilMUr0HjCLaBiqSYA=
+v7Kup0-Sk9lMiI_1HJlqY6R7qnvF6Ax_GkbM2ydSaBK8AZUaYNS8S5_EiynBdA1Ue27ZpRG8xRhzR=
+78KftHrD8BbyXLk7zfJzWwnEovEf6Q1nZ4POxiaq9PAR" style=3D"color:#8a8a8a">Manage =
+preferences</a></td></tr></table><img src=3D"https://64cdab13fe.r.eu-west-1.d=
+.sendibm2.com/mk/op/PfaTcngTah34udxQ-SKE18__P-bUsUL0-iSJQusVYrN2M3IfWhX0zHCJO=
+6oTVMA96dGTZOwQJd9tyfyPhit7Ilyg6KwkImnHyo5bic0890n221" width=3D"1" height=3D"=
+1" border=3D"0" alt=3D"" style=3D"height:1px !important;width:1px !important;=
+border-width:0 !important;margin:0 !important;padding:0 !important"></body>
+</html>

@@ -1,0 +1,100 @@
+From: Книжный клуб «Полка» <letters@polka-books.ru>
+To: customer@example.com
+Subject: Подборка рекомендаций для вас
+Date: Thu, 08 Oct 2026 10:20:00 +0300
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0;">
+  <title>Подборка для вас от книжного клуба «Полка»</title>
+  <style>
+body { margin: 0; padding: 0; min-width: 100%; width: 100% !important; height: 100% !important; }
+body, table, td, div, p, a { -webkit-font-smoothing: antialiased; -webkit-text-size-adjust: 100%; line-height: 100%; }
+table, td { mso-table-lspace: 0pt; mso-table-rspace: 0pt; border-collapse: collapse !important; border-spacing: 0; }
+img { border: 0; line-height: 100%; outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; }
+a { color: #FFFFFF; }
+.footer a { color: #828999; }
+@media all and (min-width: 560px) { .container { border-radius: 8px; } }
+  </style>
+</head>
+<body topmargin="0" rightmargin="0" bottommargin="0" leftmargin="0" marginwidth="0" marginheight="0" width="100%" style="margin: 0; padding: 0; width: 100%; height: 100%; background-color: #2D3445; color: #FFFFFF;" bgcolor="#2D3445" text="#FFFFFF">
+<table width="100%" align="center" border="0" cellpadding="0" cellspacing="0" style="margin: 0; padding: 0; width: 100%;"><tr><td align="center" valign="top" style="padding: 0;" bgcolor="#2D3445">
+<table border="0" cellpadding="0" cellspacing="0" align="center" width="500" style="padding: 0; width: inherit; max-width: 500px;">
+  <tr>
+    <td align="center" valign="top" style="padding-left: 6.25%; padding-right: 6.25%; width: 87.5%; padding-top: 20px; padding-bottom: 20px;">
+      <div style="display: none; font-size: 1px; line-height: 1px; max-height: 0; max-width: 0; opacity: 0; overflow: hidden; color: #2D3445;">Новые книги этой недели и три истории, которые мы не смогли отпустить.</div>
+      <a target="_blank" style="text-decoration: none;" href="https://polka-books.ru"><img border="0" src="https://polka-books.ru/mail/logo-white.png" width="100" height="30" alt="Полка" title="Полка" style="color: #FFFFFF; font-size: 10px; margin: 0; padding: 0; display: block; border: none;" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" style="padding: 0;" class="hero">
+      <a target="_blank" style="text-decoration: none;" href="https://polka-books.ru/picks"><img border="0" src="https://polka-books.ru/mail/hero-shelf.png" alt="Книжная полка" title="Подборка" width="340" style="width: 87.5%; max-width: 340px; display: block; border: none;" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" style="padding-left: 6.25%; padding-right: 6.25%; width: 87.5%; font-size: 14px; font-weight: 400; line-height: 150%; letter-spacing: 2px; padding-top: 27px; color: #FFFFFF; font-family: sans-serif;">
+      ДЛЯ ВАС
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" style="padding-left: 6.25%; padding-right: 6.25%; width: 87.5%; font-size: 24px; font-weight: bold; line-height: 130%; padding-top: 5px; color: #FFFFFF; font-family: sans-serif;">
+      Подборка рекомендаций
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" style="padding-left: 6.25%; padding-right: 6.25%; width: 87.5%; font-size: 17px; font-weight: 400; line-height: 160%; padding-top: 15px; color: #FFFFFF; font-family: sans-serif;">
+      Анна, вы недавно читали «Тихие воды» и отметили две книги. Собрали для вас новые издания, которые похожи по духу.
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" style="padding-left: 6.25%; padding-right: 6.25%; width: 87.5%; padding-top: 25px; padding-bottom: 5px;">
+      <table width="100%" border="0" cellpadding="0" cellspacing="0" style="font-family: sans-serif; color: #FFFFFF; font-size: 16px; line-height: 150%;">
+        <tr>
+          <td valign="top" style="padding: 12px 0; border-bottom: 1px solid #565F73;">
+            <strong>1. «Зимний маяк»</strong><br />Элиза Норд. Атмосферный роман о семье, которая живёт на краю света.<br />
+            <a href="https://polka-books.ru/books/zimniy-mayak" style="text-decoration: underline; color: #FFFFFF;">Открыть книгу</a>
+          </td>
+        </tr>
+        <tr>
+          <td valign="top" style="padding: 12px 0; border-bottom: 1px solid #565F73;">
+            <strong>2. «Карта without дороги»</strong><br />Миша Ларин. Путевые заметки и ночные разговоры в поездах.<br />
+            <a href="https://polka-books.ru/books/karta" style="text-decoration: underline; color: #FFFFFF;">Открыть книгу</a>
+          </td>
+        </tr>
+        <tr>
+          <td valign="top" style="padding: 12px 0;">
+            <strong>3. «Серебряный переплёт»</strong><br />Ольга Веснина. Сборник коротких рассказов о библиотеках.<br />
+            <a href="https://polka-books.ru/books/serebro" style="text-decoration: underline; color: #FFFFFF;">Открыть книгу</a>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" style="padding: 0; padding-top: 25px; padding-bottom: 5px;" class="button">
+      <a href="https://polka-books.ru/picks" target="_blank" style="text-decoration: underline;">
+        <table border="0" cellpadding="0" cellspacing="0" align="center" style="max-width: 240px; min-width: 120px; padding: 0;"><tr><td align="center" valign="middle" style="padding: 12px 24px; border-radius: 4px;" bgcolor="#E9703E">
+          <a target="_blank" style="text-decoration: underline; color: #FFFFFF; font-family: sans-serif; font-size: 17px; font-weight: 400; line-height: 120%;" href="https://polka-books.ru/picks">Вся подборка</a>
+        </td></tr></table>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" style="padding-left: 6.25%; padding-right: 6.25%; width: 87.5%; padding-top: 30px;">
+      <hr color="#565F73" align="center" width="100%" size="1" noshade style="margin: 0; padding: 0;" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" style="padding-left: 6.25%; padding-right: 6.25%; width: 87.5%; font-size: 13px; font-weight: 400; line-height: 150%; padding-top: 10px; padding-bottom: 20px; color: #828999; font-family: sans-serif;" class="footer">
+      Вы получили это письмо, потому что подписаны на рассылку книжного клуба «Полка». Настроить подписку можно в <a href="https://polka-books.ru/account/subscriptions" target="_blank" style="text-decoration: underline; color: #828999; font-size: 13px;">личном кабинете</a> в любой момент.
+    </td>
+  </tr>
+</table>
+</td></tr></table>
+</body>
+</html>

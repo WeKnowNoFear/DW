@@ -1,0 +1,146 @@
+From: Vari <noreply@vari.app>
+To: customer@example.com
+Subject: Reset your Vari password
+Date: Sat, 10 Oct 2026 10:05:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en" xmlns=3D"http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset=3D"utf-8">
+  <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1">
+  <meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge">
+  <meta name=3D"x-apple-disable-message-reformatting">
+  <title>Reset your Vari password</title>
+  <style>
+    body { margin: 0; padding: 0; background-color: #f2f4f7; }
+    table { border-collapse: collapse; }
+    img { border: 0; display: block; }
+    a { color: #1d4ed8; }
+    @media only screen and (max-width: 620px) {
+      .container { width: 100% !important; }
+      .px { padding-left: 22px !important; padding-right: 22px !important; }
+    }
+  </style>
+</head>
+<body style=3D"margin:0; padding:0; background-color:#f2f4f7;">
+  <div style=3D"display:none; max-height:0; overflow:hidden; font-size:1px; l=
+ine-height:1px; color:#f2f4f7;">
+    We received a request to reset your Vari password. The link expires in 60=
+ minutes.
+  </div>
+  <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=
+=3D"0" border=3D"0" style=3D"background-color:#f2f4f7;">
+    <tr>
+      <td align=3D"center" style=3D"padding: 32px 12px;">
+        <table role=3D"presentation" class=3D"container" width=3D"560" cellpa=
+dding=3D"0" cellspacing=3D"0" border=3D"0" style=3D"width:560px; max-width:56=
+0px; background-color:#ffffff; border-radius:12px;">
+          <tr>
+            <td class=3D"px" style=3D"padding: 32px 40px 8px 40px; font-famil=
+y: Arial, Helvetica, sans-serif;">
+              <p style=3D"margin:0; font-size:22px; font-weight:bold; color:#=
+0b1f3a;">Vari</p>
+            </td>
+          </tr>
+          <tr>
+            <td class=3D"px" style=3D"padding: 20px 40px 8px 40px; font-famil=
+y: Arial, Helvetica, sans-serif;">
+              <h1 style=3D"margin:0 0 14px 0; font-size:24px; line-height:30p=
+x; color:#0b1f3a; font-weight:bold;">Reset your password</h1>
+              <p style=3D"margin:0 0 14px 0; font-size:15px; line-height:24px=
+; color:#374151;">
+                Hi there,
+              </p>
+              <p style=3D"margin:0 0 14px 0; font-size:15px; line-height:24px=
+; color:#374151;">
+                We received a request to reset the password for your Vari acc=
+ount. Click the button below to choose a new one.
+              </p>
+            </td>
+          </tr>
+          <tr>
+            <td class=3D"px" align=3D"left" style=3D"padding: 8px 40px 24px 4=
+0px; font-family: Arial, Helvetica, sans-serif;">
+              <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0=
+" border=3D"0">
+                <tr>
+                  <td align=3D"center" bgcolor=3D"#1d4ed8" style=3D"border-ra=
+dius:8px;">
+                    <a href=3D"https://u54574186.ct.sendgrid.net/ls/click?upn=
+=3DhxXVQxKnMgc2r4_fHzCa3mOBjjxK6NNCGEawWoJvpPpNIHllH_6AUBcHwxsGG_xPbrG3sH1Ynd=
+a50lQZeCBGkJRgMF3dAhCd_GO5hdC493NDl5nUhSqsVeOK4uWf5ma9KiL_4h3v1jQpotBwrD3IGRI=
+55xAbntEQBTvJqlGQiGr9Sd0JjeYI" target=3D"_blank" style=3D"display:inline-bloc=
+k; padding:14px 28px; font-family: Arial, Helvetica, sans-serif; font-size:16=
+px; font-weight:bold; color:#ffffff; text-decoration:none; border-radius:8px;=
+">Reset password</a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td class=3D"px" style=3D"padding: 0 40px 28px 40px; font-family:=
+ Arial, Helvetica, sans-serif;">
+              <p style=3D"margin:0 0 14px 0; font-size:14px; line-height:22px=
+; color:#6b7280;">
+                If the button doesn't work, copy this link into your browser:=
+<br>
+                <a href=3D"https://u54574186.ct.sendgrid.net/ls/click?upn=3Dy=
+aJ37sJvrahqrUUmN1s5HMMKWUk8QHTY008NDDIDE4Zdjt7-Qtk6Uq321TTs3T4ull6sl2dt6ZYMle=
+cUUr0yOf7nnaD_TBB6_RZvM9GQAgNtLi6HogzXA_2kAzFpab68SnO2ga479ergJXcsLJaojqqwVGu=
+PBsEQ07QWJTtncfTIq_7cGU39" style=3D"color:#1d4ed8; word-break:break-all;">htt=
+ps://vari.app/reset-password?token=3DEXAMPLE</a>
+              </p>
+              <p style=3D"margin:0; font-size:14px; line-height:22px; color:#=
+6b7280;">
+                This link expires in 60 minutes. If you didn't request a pass=
+word reset, you can safely ignore this email. Your password will stay the sam=
+e.
+              </p>
+            </td>
+          </tr>
+          <tr>
+            <td class=3D"px" style=3D"padding: 20px 40px 28px 40px; backgroun=
+d-color:#f9fafb; border-radius:0 0 12px 12px; font-family: Arial, Helvetica, =
+sans-serif; font-size:12px; line-height:18px; color:#6b7280; text-align:cente=
+r;">
+              <p style=3D"margin:0 0 6px 0;">Vari, hotel booking service</p>
+              <p style=3D"margin:0 0 6px 0;"><a href=3D"https://u54574186.ct.=
+sendgrid.net/ls/click?upn=3DUpXegGRPw7pfSags3QIxX9_3uX0v28ZYFMSQS4DRTshDTSwNc=
+yKdg-IKfcf1_xWOJ-bTYMEocNNMeRVfeieyKCDiNoOneLpzMG6HXzyu4-2QIq-VVpDDNwyQAlkJih=
+bYBukiEYzSXnvX1kY8bJL1BNf6kJkbiK9KiZ6YhTFSDacXk22ByLHF" style=3D"color:#6b728=
+0;">Help center</a> &nbsp;=C2=B7&nbsp; <a href=3D"https://u54574186.ct.sendgr=
+id.net/ls/click?upn=3DZ9TXFX61IEW8tlJFpbAeaVJN9thE9I-GruuxvcOvIwFfAFM12tD7qkd=
+VfhAs68YDpyD8LPWZ5wdf3eVj7s7bHuwCViKLDKCt7a91hIA1xEf8B4VKyv0crGUkiOazFSRI_pvR=
+2tTKftRGCGYos-c7OO6j0zcrlPczoUdQtLNPxuZ2-Z20cQVS" style=3D"color:#6b7280;">Pr=
+ivacy</a></p>
+              <p style=3D"margin:0;">&copy; 2026 Vari. All rights reserved.</=
+p>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" border=3D"0"><tr><td align=3D"center" style=3D"padding:20px;font-family:Ar=
+ial,sans-serif;font-size:11px;line-height:150%;color:#8a8a8a">You received th=
+is email because you subscribed to vari.<br><a href=3D"https://u54574186.ct.s=
+endgrid.net/ls/click?upn=3Ddt26f9WtbptTUkc6pqxYkkD1Lqksi_1fmQUAlu58U-_GVAlayo=
+wmwaqVzUxd1MySXHRJX6AflhT1mm7UsW2GA0nm2A3axeYwX8vmjsOw85G_HLXHEnpDPdmn7H6DC_E=
+iq7K7QZynDrgEZqPqz9tkhsA_vkf0RpAn54TgCBxZL19eLpFKfaW2" style=3D"color:#8a8a8a=
+">Unsubscribe</a> | <a href=3D"https://u54574186.ct.sendgrid.net/ls/click?upn=
+=3DYWZv3-udYGq1dqszIiI-kpBsZ9yhb7q7HH6BCnFbo1gmdOl7Dc2r8unFbITtviISkdFajq8YRp=
+RCuRL_egiSiXw6jG17rriJH-2DxvdjhtiPsODXh7qfY_A8k8-EVpaSE8nmuM17PpVvQ05lqWTuNSh=
+Va88U-SFRnmuXVQ1bAfDV4ZsKQ7Nv" style=3D"color:#8a8a8a">Manage preferences</a>=
+</td></tr></table><img src=3D"https://u54574186.ct.sendgrid.net/wf/open?upn=
+=3DT7vick3CNnkz7XGGgp_R8ikv_qm4YrhwOX3L0DqQx4cVPXnHMrXSqmSSGZkE5Dpnb0geM0oILs=
+AXQa_65qKzTZJv7QSe_Rl1Rz0w_GRbRTlxQfv5913naghw1wMf7DYN-jk2ynJsdGxUN7ggmfmAitR=
+f7BXZ40Zttqv4mOauBqWQ4F8M3oxd1WMIgp_NQxKbpsJF1btowdDI9REMYmUQYNwvwS2C" width=
+=3D"1" height=3D"1" border=3D"0" alt=3D"" style=3D"height:1px !important;widt=
+h:1px !important;border-width:0 !important;margin:0 !important;padding:0 !imp=
+ortant"></body>
+</html>

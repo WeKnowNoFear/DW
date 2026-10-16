@@ -1,0 +1,157 @@
+From: Maple Grove Public Library <newsletter@maplegrovelibrary.org>
+To: customer@example.com
+Subject: Your October Library Newsletter: new books, story time & our book club pick
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maple Grove Public Library Newsletter</title>
+<style>
+  body { margin: 0; padding: 0; background-color: #eef2ec; font-family: Arial, Helvetica, sans-serif; color: #2d3a2e; }
+  table { border-collapse: collapse; }
+  .container { width: 640px; max-width: 100%; background-color: #ffffff; }
+  .header { background-color: #2f5d3a; padding: 30px 36px; text-align: center; }
+  .header a { color: #ffffff; font-family: Georgia, serif; font-size: 28px; text-decoration: none; }
+  .header .issue { color: #c8dcc4; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; margin-top: 8px; }
+  .intro { padding: 28px 36px 8px; }
+  .section { padding: 20px 36px; }
+  h2 { font-family: Georgia, serif; font-size: 22px; color: #2f5d3a; margin: 0 0 14px; padding-bottom: 8px; border-bottom: 2px solid #e2a03f; }
+  p { font-size: 15px; line-height: 1.6; color: #44524a; margin: 0 0 14px; }
+  .book td { vertical-align: top; padding: 10px 0; }
+  .cover { width: 70px; height: 100px; border-radius: 4px; color: #ffffff; font-family: Georgia, serif; font-size: 11px; text-align: center; padding: 8px 4px; box-sizing: border-box; }
+  .book-title { font-weight: bold; font-size: 15px; color: #2d3a2e; }
+  .book-author { font-size: 13px; color: #6f7d73; margin-bottom: 4px; }
+  .book-desc { font-size: 14px; color: #44524a; line-height: 1.5; }
+  .schedule th { background-color: #2f5d3a; color: #ffffff; font-size: 13px; text-align: left; padding: 10px 12px; }
+  .schedule td { font-size: 14px; padding: 10px 12px; border-bottom: 1px solid #e3e8e1; color: #2d3a2e; }
+  .schedule tr:nth-child(even) td { background-color: #f6f8f4; }
+  .pick { background-color: #fdf5e8; border: 1px solid #f0d9b0; border-radius: 8px; padding: 22px; }
+  .button { display: inline-block; background-color: #e2a03f; color: #2d3a2e !important; font-weight: bold; text-decoration: none; padding: 12px 26px; border-radius: 4px; font-size: 15px; }
+  .closures { background-color: #f6f8f4; border-radius: 8px; padding: 18px 22px; }
+  .closures li { font-size: 15px; line-height: 1.8; color: #2d3a2e; }
+  .footer { background-color: #2f5d3a; color: #c8dcc4; padding: 26px 36px; font-size: 12px; text-align: center; line-height: 1.7; }
+  .footer a { color: #ffffff; }
+  @media only screen and (max-width: 660px) {
+    .intro, .section, .footer, .header { padding-left: 18px !important; padding-right: 18px !important; }
+  }
+</style>
+</head>
+<body>
+<div style="display:none;max-height:0;overflow:hidden;">Fresh titles on the shelves, story time for little readers, and our October book club pick.</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#eef2ec;padding:24px 0;">
+  <tr>
+    <td align="center">
+      <table role="presentation" class="container" width="640" cellpadding="0" cellspacing="0">
+        <tr>
+          <td class="header">
+            <a href="https://maplegrovelibrary.org">&#127809; Maple Grove Public Library</a>
+            <div class="issue">Monthly Newsletter &middot; October 2026</div>
+          </td>
+        </tr>
+        <tr>
+          <td class="intro">
+            <p>Dear reader,</p>
+            <p>The leaves are turning and it's the perfect season to curl up with a good book. Here's what's new at your library this month, from freshly arrived titles to activities for the whole family.</p>
+          </td>
+        </tr>
+
+        <tr>
+          <td class="section">
+            <h2>&#128218; New Arrivals</h2>
+            <table role="presentation" class="book" width="100%" cellpadding="0" cellspacing="0">
+              <tr>
+                <td width="86"><div class="cover" style="background-color:#7a4b8c;">The Lantern Keeper</div></td>
+                <td>
+                  <div class="book-title">The Lantern Keeper</div>
+                  <div class="book-author">by Imogen Hartley &middot; Fiction</div>
+                  <div class="book-desc">A sweeping story of a lighthouse family on the Scottish coast across three generations.</div>
+                </td>
+              </tr>
+              <tr>
+                <td width="86"><div class="cover" style="background-color:#2c6e8f;">Small Habits, Big Rivers</div></td>
+                <td>
+                  <div class="book-title">Small Habits, Big Rivers</div>
+                  <div class="book-author">by Dr. Ana Ruiz &middot; Nonfiction</div>
+                  <div class="book-desc">How tiny daily choices shape our communities and the environment around us.</div>
+                </td>
+              </tr>
+              <tr>
+                <td width="86"><div class="cover" style="background-color:#c0563b;">Midnight at the Museum Café</div></td>
+                <td>
+                  <div class="book-title">Midnight at the Museum Café</div>
+                  <div class="book-author">by Theo Banks &middot; Mystery</div>
+                  <div class="book-desc">A cozy whodunit set among dinosaur bones and late-night espresso.</div>
+                </td>
+              </tr>
+            </table>
+            <p style="margin-top:10px;"><a href="https://maplegrovelibrary.org/catalog/new-arrivals" style="color:#2f5d3a;font-weight:bold;">Browse all new arrivals &rarr;</a></p>
+          </td>
+        </tr>
+
+        <tr>
+          <td class="section">
+            <h2>&#129528; Kids Story Time</h2>
+            <p>Songs, stories and crafts in the Children's Corner. Free and no registration needed!</p>
+            <table role="presentation" class="schedule" width="100%" cellpadding="0" cellspacing="0">
+              <tr><th>Day</th><th>Time</th><th>Ages</th><th>Theme</th></tr>
+              <tr><td>Tuesdays</td><td>10:00 AM</td><td>0&ndash;2</td><td>Baby Rhymes</td></tr>
+              <tr><td>Wednesdays</td><td>10:30 AM</td><td>3&ndash;5</td><td>Autumn Adventures</td></tr>
+              <tr><td>Saturdays</td><td>11:00 AM</td><td>4&ndash;8</td><td>Family Story &amp; Craft</td></tr>
+              <tr><td>Oct 29 (Thu)</td><td>5:30 PM</td><td>All ages</td><td>Pajama Story Night &#127771;</td></tr>
+            </table>
+          </td>
+        </tr>
+
+        <tr>
+          <td class="section">
+            <h2>&#9749; Book Club Pick of the Month</h2>
+            <div class="pick">
+              <p style="font-family:Georgia,serif;font-size:20px;color:#2d3a2e;margin-bottom:6px;"><strong>The Orchard Letters</strong></p>
+              <p style="font-size:13px;color:#6f7d73;">by Margaret Ellison</p>
+              <p>When a widow discovers a box of letters buried beneath her apple trees, she unravels a wartime romance that changes how she sees her own family. A moving, beautifully written novel perfect for autumn discussions.</p>
+              <p><strong>Meeting:</strong> Thursday, October 22 &middot; 7:00 PM &middot; Community Room B<br>Copies available at the front desk and as an e-book.</p>
+              <a href="https://maplegrovelibrary.org/book-club" class="button">Reserve a copy</a>
+            </div>
+          </td>
+        </tr>
+
+        <tr>
+          <td class="section">
+            <h2>&#128197; Holiday Closures</h2>
+            <div class="closures">
+              <p style="margin-bottom:6px;">Please note the library will be <strong>closed</strong> on the following days. Book drops stay open and online services remain available 24/7.</p>
+              <ul style="margin:0;padding-left:20px;">
+                <li><strong>Monday, October 12</strong> &ndash; Indigenous Peoples' Day</li>
+                <li><strong>Wednesday, November 11</strong> &ndash; Veterans Day</li>
+                <li><strong>Thursday &amp; Friday, November 26&ndash;27</strong> &ndash; Thanksgiving</li>
+              </ul>
+            </div>
+          </td>
+        </tr>
+
+        <tr>
+          <td class="section" style="text-align:center;padding-bottom:32px;">
+            <p>Renew items, place holds and explore e-books anytime.</p>
+            <a href="https://maplegrovelibrary.org/my-account" class="button" style="background-color:#2f5d3a;color:#ffffff !important;">Go to My Account</a>
+          </td>
+        </tr>
+
+        <tr>
+          <td class="footer">
+            Maple Grove Public Library &middot; 450 Elm Avenue, Maple Grove<br>
+            Mon&ndash;Thu 9 AM&ndash;8 PM &middot; Fri&ndash;Sat 9 AM&ndash;5 PM &middot; Sun 1&ndash;5 PM<br>
+            <a href="https://maplegrovelibrary.org/events">Events calendar</a> &middot; <a href="https://maplegrovelibrary.org/newsletter/preferences">Update preferences</a> &middot; <a href="https://maplegrovelibrary.org/newsletter/unsubscribe">Unsubscribe</a>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+</body>
+</html>

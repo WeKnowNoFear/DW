@@ -1,0 +1,672 @@
+Return-Path: <users-return-5732-archive-asf-public=cust-asf.ponee.io@groovy.apache.org>
+X-Original-To: archive-asf-public@cust-asf.ponee.io
+Delivered-To: archive-asf-public@cust-asf.ponee.io
+Received: from mxout2-ec2-or.apache.org (mxout2-ec2-or.apache.org [44.241.252.67])
+	by mx-eu-03.ponee.io (Postfix) with ESMTPS id CCFCA3E72C
+	for <archive-asf-public@cust-asf.ponee.io>; Fri, 21 Aug 2026 11:56:22 +0000 (UTC)
+Received: from mail.apache.org (mailgw-he-de.apache.org [116.203.246.181])
+	(using TLSv1.3 with cipher TLS_AES_256_GCM_SHA384 (256/256 bits)
+	 key-exchange X25519 server-signature RSA-PSS (4096 bits) server-digest SHA256)
+	(No client certificate requested)
+	by mxout2-ec2-or.apache.org (ASF Mail Server at mxout2-ec2-or.apache.org) with ESMTPS id 017CD80E0C
+	for <archive-asf-public@cust-asf.ponee.io>; Fri, 21 Aug 2026 11:56:20 +0000 (UTC)
+Received: (qmail 1868329 invoked by uid 998); 21 Aug 2026 11:56:18 -0000
+Mailing-List: contact users-help@groovy.apache.org; run by ezmlm
+List-ID: <users.groovy.apache.org>
+precedence: bulk
+list-help: <mailto:users-help@groovy.apache.org>
+list-unsubscribe: <mailto:users-unsubscribe@groovy.apache.org>
+list-post: <mailto:users@groovy.apache.org>
+Delivered-To: mailing list users@groovy.apache.org
+Received: (qmail 1868319 invoked by uid 116); 21 Aug 2026 11:56:18 -0000
+Received: from spamproc1-he-de.apache.org (HELO spamproc1-he-de.apache.org) (116.203.196.100)
+ by apache.org (qpsmtpd/0.94) with ESMTP; Fri, 21 Aug 2026 11:56:18 +0000
+Authentication-Results: apache.org; auth=none
+Received: from localhost (localhost [127.0.0.1])
+	by spamproc1-he-de.apache.org (ASF Mail Server at spamproc1-he-de.apache.org) with ESMTP id AC6A1200E60
+	for <users@groovy.apache.org>; Fri, 21 Aug 2026 11:56:18 +0000 (UTC)
+X-Virus-Scanned: Debian amavisd-new at spamproc1-he-de.apache.org
+X-Spam-Flag: NO
+X-Spam-Score: 1.005
+X-Spam-Level: *
+X-Spam-Status: No, score=1.005 tagged_above=-999 required=6.31
+	tests=[DKIM_SIGNED=0.1, DKIM_VALID=-0.1, DKIM_VALID_AU=-0.1,
+	DKIM_VALID_EF=-0.1, FREEMAIL_REPLY=1, HTML_MESSAGE=0.2,
+	RCVD_IN_DNSWL_BLOCKED=0.001, RCVD_IN_MSPIKE_H2=0.001,
+	RCVD_IN_ZEN_BLOCKED_OPENDNS=0.001, SPF_PASS=-0.001,
+	URIBL_BLOCKED=0.001, URIBL_DBL_BLOCKED_OPENDNS=0.001,
+	URIBL_ZEN_BLOCKED_OPENDNS=0.001] autolearn=disabled
+Authentication-Results: spamproc1-he-de.apache.org (amavisd-new);
+	dkim=pass (2048-bit key) header.d=gmail.com
+Received: from mx2-ec2-sy.apache.org ([116.203.227.195])
+	by localhost (spamproc1-he-de.apache.org [116.203.196.100]) (amavisd-new, port 10024)
+	with ESMTP id qDlRHrC4zO8t for <users@groovy.apache.org>;
+	Fri, 21 Aug 2026 11:56:16 +0000 (UTC)
+Received-SPF: Pass (mailfrom) identity=mailfrom; client-ip=209.85.219.53; helo=mail-qv1-f53.google.com; envelope-from=spmallette@gmail.com; receiver=<UNKNOWN> 
+Received: from mail-qv1-f53.google.com (mail-qv1-f53.google.com [209.85.219.53])
+	by mx2-ec2-sy.apache.org (ASF Mail Server at mx2-ec2-sy.apache.org) with ESMTPS id 6CFA880352
+	for <users@groovy.apache.org>; Fri, 21 Aug 2026 11:56:14 +0000 (UTC)
+Received: by mail-qv1-f53.google.com with SMTP id 6a1803df08f44-902e4af2d9dso13450646d6.0
+        for <users@groovy.apache.org>; Fri, 21 Aug 2026 04:56:14 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1787313367; cv=none;
+        d=google.com; s=arc-20260327;
+        b=RlivT29WFGSNmFPvPw3ZIP7231s7pcnzscbcGfPoZIh/pXqwpjOY3qPg2xbcz3qDKK
+         1jRNjRyxah38ZFb8DmwHYo8GQSmqazFQhQwbzYqE7N6xembjVFDCXARD5yIUz9zkOqDf
+         sedOhGhol914sc2fX8Y7zUvhGVyX2BNjJ7tRyYsIGtgEXS57BBScoYDeRO/WzgqsCfBh
+         fCMq5ipNgf8wUx5AwPqjOvX65yCph1SqeSM4MSj5Ty1AswS/wS4wekPyP5SC3zJOT5AD
+         eQWhHEEDOOERbY3zII1K8/79ad0zTtwmc1Svj0JN+oB3iuY2Wu5KBYMkQpY5DygxF4If
+         NrIQ==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=to:subject:message-id:date:from:in-reply-to:references:mime-version
+         :dkim-signature;
+        bh=tqavfI313APVQsn1oaG7cZOn4iO6bNdbDIGg/G9ky40=;
+        fh=ziPowA/cz4SpQ0/Q1bxWRbz8y8xIWbRA5EP9tLR6n4A=;
+        b=neVLvZn+TWTE/fk77IbBCh6CvOXqftkouhZVCAVUJgFsa9OZiNVZLtL1LLbXBtBXxe
+         qQDG1OGKfTC0ZjQtHywargPNPHJid2WdlCWgvnTdQw68Kzn8T+w9R+Y15Xtnc/pVzsUH
+         iIe5VGcARh7Zgv5yJzLliKPmEe3vnadqI29OFKB+cVHlmwYPZulZdIik5aVUVMlk8S8g
+         x6kYeWUrkSOIa7z+L02LGNuvvxJ+/zD92llaLoP8LXBtKOXQ527TmUhCBHZkhZh/q+ew
+         mXd8WxAR3DzrfR/qFY6mdKa+pAxQcN7S65I/AnlL3QI133miemCBo31ppsX3jFOaTlAg
+         ytmQ==;
+        darn=groovy.apache.org
+ARC-Authentication-Results: i=1; mx.google.com; arc=none
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=gmail.com; s=20251104; t=1787313367; x=1787918167; darn=groovy.apache.org;
+        h=content-type:to:subject:message-id:date:from:in-reply-to:references
+         :mime-version:from:to:cc:subject:date:message-id:reply-to
+         :content-type;
+        bh=tqavfI313APVQsn1oaG7cZOn4iO6bNdbDIGg/G9ky40=;
+        b=AjBPyHBtsU5mQKMA1kMNHsz1tyqTeVmC7a7xDt2FyV7JEkBvzUZg3hKkkO4XcDAfig
+         uKzLq/egapEfr6//5iq0Sutdth50OVaYVf4Wn/DXunG2b1kh99HeCRhOPwGnz90Lu9sP
+         3qarMl76UQlvO2uboOVM6tHUoEdu8BLqIa+Pw6fgjqgjK3ew+QpDrJnOC2xO+bjMdbp3
+         rjYy2YYbrzp+e8a8P4Atdadl9QONpCoJWIBEPg2OILCiD+NzVLgM/YFkP3OeSTFf2JXA
+         kE7tLuBJGNSBb/5vtyoB3X3Sp9yY3DwFwpihJi5xuU86sRBsvcMxlrcwMz0sswqI4xlH
+         ptBg==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20251104; t=1787313367; x=1787918167;
+        h=content-type:to:subject:message-id:date:from:in-reply-to:references
+         :mime-version:x-gm-gg:x-gm-message-state:from:to:cc:subject:date
+         :message-id:reply-to:content-type;
+        bh=tqavfI313APVQsn1oaG7cZOn4iO6bNdbDIGg/G9ky40=;
+        b=nwYyHwZ9WsTBiMU5gubBWVOAcjnATkBSUV+HV6yLe349TA119zPFSi6zexOqvTo5OE
+         WTxybn8j6/c7JqePplswRvGSegLW1+7hcZDOBMGvUmiG/CBoeQaNGa6qViW7mGmTQYfh
+         QHIYG3Im7y8Gnyf+X1PEjN530MAuMCl4shkR+yhyxgZyzASje1KuUGpkk42VTNGQbacr
+         N/ehfETWGhDEOjmiXpn1/FKCAa9Cdbzcaep6tjTN527a27GjHDL3u2wV3svIHzneyGkU
+         BYXTYalBubILYI1MPBQGYBj3+sGH7TuN4qZvYE7LAMGIFN3KcS5bCHAC9+0qT290N3Lb
+         QXWw==
+X-Forwarded-Encrypted: i=1; AHgh+RoTByJz/TuheBrpeyhj1IwEzzkHLUB7kqKcKeckMCpsqQzYxf+rxPZMHeH2NpOVgN13m4PChw==@groovy.apache.org
+X-Gm-Message-State: AFuF++kNc017Z0Hr7YMBcOPCnAFV0ZGP3x3ztXnib3EkURP4l1PEx0RH
+	h2+lPQAATxCl3F8ucBBaZZKFBZSe1c11GBlPDQiMWrqRw+7l3JP0SJCqgTrKARY5RYQvGf2v6na
+	iTVtlnQi2YEPjv3U2AzAoKObcke/2vcMCHA==
+X-Gm-Gg: AR+sD11PfSOZtSlHYzJRln+2DmHsULyFVSz3/IQZ7GWSgtKkv2s2zQ/ljw/R5MI1O/N
+	k1h/wLL9E7GRqxAkRzJjl6c2YV97QEpDKnYiUae/Oab1tmSxo/41FOGuR/BYBHWI4Tvb8Msn5lr
+	dmpfNPYiD4Lwg1uGb1ZDtsb6YTn8g6VHc2PZkQJowczWnMuRdta9XQfMIjKtmIafVrWfkX+KTuL
+	uoJ6i73Nr3XuDPPN0im9B1gtoXInCU7tSvCgnwSu6ipamcWwjVxI4tLNcfPutFf4tqNDrTMu/fV
+	W9NRF9MVTjji99hOt/nCBgIv7sZePPMiVuleZuiKq1BIRxPTydp46Y5YUHY/flgvzcerCE1b2Oq
+	uU/cppE99I8/5xbaLorI6K7rKFBI=
+X-Received: by 2002:a05:6214:230a:b0:8f1:ed00:7fd8 with SMTP id
+ 6a1803df08f44-90c6aafdd52mr116102246d6.3.1787313367084; Fri, 21 Aug 2026
+ 04:56:07 -0700 (PDT)
+MIME-Version: 1.0
+References: <8f26ff85-aa0c-4eef-ad77-a0f4557df1f6@gmx.org> <CAA-H43-YRVOUDAsQVg2a_gzraad_j5=54-awGi0JV1nD2N0GiQ@mail.gmail.com>
+ <CAEV8zdXR2MTnmz7u2onOxhgdQ+6V6tDSVTsACwaSEaqx+3-X6Q@mail.gmail.com>
+ <CAG+8NVosTFqjNYDF+GBLGqN1ktBkLscxJnOF6NYQkQhC5O9RdQ@mail.gmail.com>
+ <5ab91872-9fdc-48ca-8b90-4af4f65599c3@gmx.org> <CAA-H4382aVf=AvPKLu-5JfDOZdhVRsCOYH6VpzNJ6X8OcJGHXQ@mail.gmail.com>
+ <cb9bc12a-4b63-41ca-9199-b2258a669442@gmx.org>
+In-Reply-To: <cb9bc12a-4b63-41ca-9199-b2258a669442@gmx.org>
+Date: Fri, 21 Aug 2026 07:55:56 -0400
+X-Gm-Features: AcwNN1XbdkmqRnnC7rR6q1yhDPc0ogzCjCQy3s_kEbZ3kqmLO1adeoNihgW0X5A
+Message-ID: <CAA-H43_02jRpM3uNd5D6WA_ZtR4hq1pe9buMGAHT5yfq++N--w@mail.gmail.com>
+Subject: Re: Groovy as knowledge graph
+To: dev@groovy.apache.org, users@groovy.apache.org
+Content-Type: multipart/alternative; boundary="00000000000058f61506598d52a8"
+From: Stephen Mallette <spmallette@gmail.com>
+Reply-To: <users@groovy.apache.org>
+
+--00000000000058f61506598d52a8
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+I think that could be a way to experiment a bit with what might work in
+terms of match() and the future direction it has for TinkerPop 4.x.
+
+I can't help wondering if there are other improvements Groovy users might
+want to Gremlin itself within the context of that language. We had some
+early interest from Gremlin/Groovy users on this thread. I'd be curious if
+there was anything they were looking for that would make things easier for
+them.
+
+On Tue, Aug 18, 2026 at 1:51=E2=80=AFPM Jochen Theodorou <blackdrag@gmx.org=
+> wrote:
+
+> hi,
+>
+> sorry for replying so late. I had to give some priority to some reviews.
+> Anyway... I think the basic style of the DSL is promising, but then I
+> would switch from Gremlin to GQL as primary target for TinkerPop. I
+> think there could still be a Gremlin variant, maybe even a backend only
+> is enough.
+>
+> Since this is not ready code and needs still development I would then
+> create a new repository for this under github.com/blackdrag and make it
+> public so people can contribute if they want and hopefully will. There
+> we would develop the DSL core plus specific backends for for example
+> GQL. Later, when the core shows signs of becoming more stable I would
+> plan to move the core-DSL module to Groovy (retaining the commit history
+> of course). The specific backends would maybe stay. The project would
+> initially use github issues for issue tracking and a jitpack structure
+> for releases.
+>
+> What do you think?
+>
+> bye Jochen
+>
+> On 8/14/26 00:12, Stephen Mallette wrote:
+> > added back dev
+> >
+> > I see familiar names popping up on this thread. :)
+> >
+> > I like that you used a motif style syntax for edge direction. I've ofte=
+n
+> > thought gremlin-groovy could have had something like that. Folks seem t=
+o
+> > like to work with symbols that way when specifying graph patterns. You
+> > started with Gremlin's match() step, but TinkerPop is changing how that
+> > works going forward. You could read more about that here:
+> >
+> > https://stephen.genoprime.com/snippet/2026/07/27/snippet-26.html
+> > <https://stephen.genoprime.com/snippet/2026/07/27/snippet-26.html>
+> >
+> > but basically, we're focusing match() on declarative query strings to
+> > offer cross query language support for GQL (or any declarative query
+> > language really - eg. openCypher). Of course, that match syntax may yet
+> > be interesting even in that context as it could produce the GQL query
+> > string somehow. I'll think about it some more.
+> >
+> > On Tue, Aug 11, 2026 at 5:29=E2=80=AFPM Jochen Theodorou <blackdrag@gmx=
+.org
+> > <mailto:blackdrag@gmx.org>> wrote:
+> >
+> >     I think going for Gremlin actually moves away from the RDF idea a
+> bit.
+> >     If I want a base for both I would have to do something that does
+> >     neither
+> >     look like Gremlin, nor like SPARQL... but I like the Spock idea. No=
+t
+> >     because of syntax, but because it combines imperative and declarati=
+ve
+> >     elements.
+> >
+> >     So let me try to make a wild suggestion and you guys tell me if you
+> >     think that goes in the right direction. Also this is no final form,
+> it
+> >     is more to suggest something.
+> >
+> >     Based on this Gremlin:
+> >     g.V().match(
+> >
+>  __.as('creators').out('created').has('name','lop').as('projects'),
+> >           __.as('projects').in('created').has('age',29).as('cocreators'=
+)
+> >     ).select('creators','cocreators').by('name')
+> >
+> >     I was thinking of
+> >
+> >     gremlin(g) {
+> >           match(creators, cocreators) {
+> >               creators =3D=3D> created =3D=3D> projects
+> >     projects.name <http://projects.name> =3D=3D 'lop'
+> >
+> >               cocreators =3D=3D> created =3D=3D> projects
+> >               cocreators.age =3D=3D 29
+> >           }.select(creators.name <http://creators.name>, cocreators.nam=
+e
+> >     <http://cocreators.name>)
+> >     }
+> >
+> >     Such a DSL would be far from just some syntactic sugar though. Afte=
+r
+> >     __.as('creators').out('created').has('name','lop').as('projects') w=
+e
+> >     end
+> >     up in the node that has been labeled projects. To continue from her=
+e
+> >     and
+> >     get the cocreators we actually need to go backwards again, is why w=
+e
+> >     start with the node and go through in back to a node that we then
+> call
+> >     cocreators. The DSL would infer that. This also means going a very
+> big
+> >     step away from imperative to more declarative. But that is a key
+> >     part in
+> >     Spock as well.
+> >
+> >     I can imagine such DSL to have a gremlin specialization and a SPARQ=
+L
+> >     one, with a common core and each implementation may add something f=
+or
+> >     its flavor, while the core is the biggest part and stays the same.
+> Also
+> >     I could imagine having a super simple graph as base construct for
+> using
+> >     the DSL without Jena or TinkerPop. That DSL could then define a
+> >     reference implementation and Gremlin and SPARQL build on top.
+> >
+> >     Not sure yet about the mapping part.
+> >
+> >     Please write what you think about it. Or simply if you have other
+> >     ideas.
+> >     Or if you expected something totally different.
+> >
+> >     bye Jochen
+> >
+> >     On 8/11/26 16:57, Christopher Smith wrote:
+> >      > Count me in. I have developed some in-house extension methods an=
+d
+> >      > library facilities in this area, particularly around entity
+> >     mapping, and
+> >      > have had the idea of trying to clean them up for publication.
+> >      >
+> >      > Christopher Smith
+> >      >
+> >      > On Tue, Aug 11, 2026, 08:23 Matt Burgess <mattyb149@apache.org
+> >     <mailto:mattyb149@apache.org>
+> >      > <mailto:mattyb149@apache.org <mailto:mattyb149@apache.org>>>
+> wrote:
+> >      >
+> >      >     I use Gremlin and Groovy often so would love to discuss that
+> >     angle
+> >      >     further, especially adding some more Groovy syntactic sugar
+> >     to the
+> >      >     Gremlin DSL to make the queries super-clear, like Spock does
+> for
+> >      >     BDD/TDD.
+> >      >
+> >      >     Regards,
+> >      >     Matt
+> >      >
+> >      >     On Tue, Aug 11, 2026 at 9:15=E2=80=AFAM Stephen Mallette
+> >      >     <spmallette@gmail.com <mailto:spmallette@gmail.com>
+> >     <mailto:spmallette@gmail.com <mailto:spmallette@gmail.com>>> wrote:
+> >      >
+> >      >         Hello, With knowledge graphs in mind, Apache TinkerPop
+> >     has long
+> >      >         offered gremlin-groovy which contains, among other
+> things, a
+> >      >         sugar syntax that makes the Gremlin graph query language
+> >     a bit
+> >      >         more Groovy. I've always thought it might benefit from
+> >     experts
+> >      >         from the Groovy community who could build upon that
+> >     foundation.
+> >      >         I think that some fast impact to making Groovy more
+> knowledge
+> >      >         graph ready could be some improvements there. Not RDF
+> >     obviously,
+> >      >         but property graphs are riding in that same space in man=
+y
+> >     ways.
+> >      >         Happy to talk about that angle further if there's
+> >     interest from
+> >      >         anyone.
+> >      >
+> >      >         On Sat, Aug 8, 2026 at 4:52=E2=80=AFPM Jochen Theodorou
+> >      >         <blackdrag@gmx.org <mailto:blackdrag@gmx.org>
+> >     <mailto:blackdrag@gmx.org <mailto:blackdrag@gmx.org>>> wrote:
+> >      >
+> >      >             Hi all,
+> >      >
+> >      >             I am recently learning a lot about knowledge graphs
+> and
+> >      >             started to
+> >      >             wonder if we should make a Groovy module for that.
+> >      >
+> >      >             The idea(s):
+> >      >             * use Apache Jena as base
+> >      >             * provide one or more DSLs to allow semantic mapping
+> >     from an
+> >      >             object
+> >      >             structure to an RDF style structure (RDF, RDFS, OWL)
+> >      >             * Use SPARQL/another Groovy DSL to query the
+> >     knowledge base,
+> >      >             but also
+> >      >             allow building dynamic queries. Not sure that GINQ
+> >     works for
+> >      >             this part,
+> >      >             maybe in some cases, but I certainly would want to
+> allow
+> >      >             similar features.
+> >      >             * provide semantic mapping DSL to map from query
+> >     result to
+> >      >             object structure.
+> >      >
+> >      >             but it makes only sense if there is interest in this
+> >     by more
+> >      >             than just
+> >      >             myself.
+> >      >
+> >      >             Also I am not sure about the time frame for such a
+> >     project
+> >      >
+> >      >             bye Jochen
+> >      >
+> >
+>
+>
+
+--00000000000058f61506598d52a8
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<div dir=3D"ltr">I think that could be a way to experiment a bit with what =
+might work in terms of match() and the future direction it has for TinkerPo=
+p 4.x.=C2=A0<div><br></div><div>I can&#39;t help wondering if there are oth=
+er improvements Groovy users might want to Gremlin itself within the contex=
+t of that language. We had some early interest from Gremlin/Groovy users on=
+ this thread. I&#39;d be curious if there was anything they were looking fo=
+r that would make things easier for them.=C2=A0</div></div><br><div class=
+=3D"gmail_quote gmail_quote_container"><div dir=3D"ltr" class=3D"gmail_attr=
+">On Tue, Aug 18, 2026 at 1:51=E2=80=AFPM Jochen Theodorou &lt;<a href=3D"m=
+ailto:blackdrag@gmx.org">blackdrag@gmx.org</a>&gt; wrote:<br></div><blockqu=
+ote class=3D"gmail_quote" style=3D"margin:0px 0px 0px 0.8ex;border-left:1px=
+ solid rgb(204,204,204);padding-left:1ex">hi,<br>
+<br>
+sorry for replying so late. I had to give some priority to some reviews. <b=
+r>
+Anyway... I think the basic style of the DSL is promising, but then I <br>
+would switch from Gremlin to GQL as primary target for TinkerPop. I <br>
+think there could still be a Gremlin variant, maybe even a backend only <br=
+>
+is enough.<br>
+<br>
+Since this is not ready code and needs still development I would then <br>
+create a new repository for this under <a href=3D"http://github.com/blackdr=
+ag" rel=3D"noreferrer" target=3D"_blank">github.com/blackdrag</a> and make =
+it <br>
+public so people can contribute if they want and hopefully will. There <br>
+we would develop the DSL core plus specific backends for for example <br>
+GQL. Later, when the core shows signs of becoming more stable I would <br>
+plan to move the core-DSL module to Groovy (retaining the commit history <b=
+r>
+of course). The specific backends would maybe stay. The project would <br>
+initially use github issues for issue tracking and a jitpack structure <br>
+for releases.<br>
+<br>
+What do you think?<br>
+<br>
+bye Jochen<br>
+<br>
+On 8/14/26 00:12, Stephen Mallette wrote:<br>
+&gt; added back dev<br>
+&gt; <br>
+&gt; I see familiar names popping up on this thread. :)<br>
+&gt; <br>
+&gt; I like that you used a motif style syntax for edge direction. I&#39;ve=
+ often <br>
+&gt; thought gremlin-groovy could have had something like that. Folks seem =
+to <br>
+&gt; like to work with symbols that way when specifying graph patterns. You=
+ <br>
+&gt; started with Gremlin&#39;s match() step, but TinkerPop is changing how=
+ that <br>
+&gt; works going forward. You could read more about that here:<br>
+&gt; <br>
+&gt; <a href=3D"https://stephen.genoprime.com/snippet/2026/07/27/snippet-26=
+.html" rel=3D"noreferrer" target=3D"_blank">https://stephen.genoprime.com/s=
+nippet/2026/07/27/snippet-26.html</a> <br>
+&gt; &lt;<a href=3D"https://stephen.genoprime.com/snippet/2026/07/27/snippe=
+t-26.html" rel=3D"noreferrer" target=3D"_blank">https://stephen.genoprime.c=
+om/snippet/2026/07/27/snippet-26.html</a>&gt;<br>
+&gt; <br>
+&gt; but basically, we&#39;re focusing match() on declarative query strings=
+ to <br>
+&gt; offer cross query language support for GQL (or any declarative query <=
+br>
+&gt; language really - eg. openCypher). Of course, that match syntax may ye=
+t <br>
+&gt; be interesting=C2=A0even in that context as it could produce the GQL q=
+uery <br>
+&gt; string somehow. I&#39;ll think about it some more.<br>
+&gt; <br>
+&gt; On Tue, Aug 11, 2026 at 5:29=E2=80=AFPM Jochen Theodorou &lt;<a href=
+=3D"mailto:blackdrag@gmx.org" target=3D"_blank">blackdrag@gmx.org</a> <br>
+&gt; &lt;mailto:<a href=3D"mailto:blackdrag@gmx.org" target=3D"_blank">blac=
+kdrag@gmx.org</a>&gt;&gt; wrote:<br>
+&gt; <br>
+&gt;=C2=A0 =C2=A0 =C2=A0I think going for Gremlin actually moves away from =
+the RDF idea a bit.<br>
+&gt;=C2=A0 =C2=A0 =C2=A0If I want a base for both I would have to do someth=
+ing that does<br>
+&gt;=C2=A0 =C2=A0 =C2=A0neither<br>
+&gt;=C2=A0 =C2=A0 =C2=A0look like Gremlin, nor like SPARQL... but I like th=
+e Spock idea. Not<br>
+&gt;=C2=A0 =C2=A0 =C2=A0because of syntax, but because it combines imperati=
+ve and declarative<br>
+&gt;=C2=A0 =C2=A0 =C2=A0elements.<br>
+&gt; <br>
+&gt;=C2=A0 =C2=A0 =C2=A0So let me try to make a wild suggestion and you guy=
+s tell me if you<br>
+&gt;=C2=A0 =C2=A0 =C2=A0think that goes in the right direction. Also this i=
+s no final form, it<br>
+&gt;=C2=A0 =C2=A0 =C2=A0is more to suggest something.<br>
+&gt; <br>
+&gt;=C2=A0 =C2=A0 =C2=A0Based on this Gremlin:<br>
+&gt;=C2=A0 =C2=A0 =C2=A0g.V().match(<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0__.as(&#39;creators&#39;).out(=
+&#39;created&#39;).has(&#39;name&#39;,&#39;lop&#39;).as(&#39;projects&#39;)=
+,<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0__.as(&#39;projects&#39;).in(&=
+#39;created&#39;).has(&#39;age&#39;,29).as(&#39;cocreators&#39;)<br>
+&gt;=C2=A0 =C2=A0 =C2=A0).select(&#39;creators&#39;,&#39;cocreators&#39;).b=
+y(&#39;name&#39;)<br>
+&gt; <br>
+&gt;=C2=A0 =C2=A0 =C2=A0I was thinking of<br>
+&gt; <br>
+&gt;=C2=A0 =C2=A0 =C2=A0gremlin(g) {<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0match(creators, cocreators) {<=
+br>
+&gt;=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0creators =3D=3D&=
+gt; created =3D=3D&gt; projects<br>
+&gt;=C2=A0 =C2=A0 =C2=A0<a href=3D"http://projects.name" rel=3D"noreferrer"=
+ target=3D"_blank">projects.name</a> &lt;<a href=3D"http://projects.name" r=
+el=3D"noreferrer" target=3D"_blank">http://projects.name</a>&gt; =3D=3D &#3=
+9;lop&#39;<br>
+&gt; <br>
+&gt;=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0cocreators =3D=
+=3D&gt; created =3D=3D&gt; projects<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0cocreators.age =
+=3D=3D 29<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0}.select(<a href=3D"http://cre=
+ators.name" rel=3D"noreferrer" target=3D"_blank">creators.name</a> &lt;<a h=
+ref=3D"http://creators.name" rel=3D"noreferrer" target=3D"_blank">http://cr=
+eators.name</a>&gt;, <a href=3D"http://cocreators.name" rel=3D"noreferrer" =
+target=3D"_blank">cocreators.name</a><br>
+&gt;=C2=A0 =C2=A0 =C2=A0&lt;<a href=3D"http://cocreators.name" rel=3D"noref=
+errer" target=3D"_blank">http://cocreators.name</a>&gt;)<br>
+&gt;=C2=A0 =C2=A0 =C2=A0}<br>
+&gt; <br>
+&gt;=C2=A0 =C2=A0 =C2=A0Such a DSL would be far from just some syntactic su=
+gar though. After<br>
+&gt;=C2=A0 =C2=A0 =C2=A0__.as(&#39;creators&#39;).out(&#39;created&#39;).ha=
+s(&#39;name&#39;,&#39;lop&#39;).as(&#39;projects&#39;) we<br>
+&gt;=C2=A0 =C2=A0 =C2=A0end<br>
+&gt;=C2=A0 =C2=A0 =C2=A0up in the node that has been labeled projects. To c=
+ontinue from here<br>
+&gt;=C2=A0 =C2=A0 =C2=A0and<br>
+&gt;=C2=A0 =C2=A0 =C2=A0get the cocreators we actually need to go backwards=
+ again, is why we<br>
+&gt;=C2=A0 =C2=A0 =C2=A0start with the node and go through in back to a nod=
+e that we then call<br>
+&gt;=C2=A0 =C2=A0 =C2=A0cocreators. The DSL would infer that. This also mea=
+ns going a very big<br>
+&gt;=C2=A0 =C2=A0 =C2=A0step away from imperative to more declarative. But =
+that is a key<br>
+&gt;=C2=A0 =C2=A0 =C2=A0part in<br>
+&gt;=C2=A0 =C2=A0 =C2=A0Spock as well.<br>
+&gt; <br>
+&gt;=C2=A0 =C2=A0 =C2=A0I can imagine such DSL to have a gremlin specializa=
+tion and a SPARQL<br>
+&gt;=C2=A0 =C2=A0 =C2=A0one, with a common core and each implementation may=
+ add something for<br>
+&gt;=C2=A0 =C2=A0 =C2=A0its flavor, while the core is the biggest part and =
+stays the same. Also<br>
+&gt;=C2=A0 =C2=A0 =C2=A0I could imagine having a super simple graph as base=
+ construct for using<br>
+&gt;=C2=A0 =C2=A0 =C2=A0the DSL without Jena or TinkerPop. That DSL could t=
+hen define a<br>
+&gt;=C2=A0 =C2=A0 =C2=A0reference implementation and Gremlin and SPARQL bui=
+ld on top.<br>
+&gt; <br>
+&gt;=C2=A0 =C2=A0 =C2=A0Not sure yet about the mapping part.<br>
+&gt; <br>
+&gt;=C2=A0 =C2=A0 =C2=A0Please write what you think about it. Or simply if =
+you have other<br>
+&gt;=C2=A0 =C2=A0 =C2=A0ideas.<br>
+&gt;=C2=A0 =C2=A0 =C2=A0Or if you expected something totally different.<br>
+&gt; <br>
+&gt;=C2=A0 =C2=A0 =C2=A0bye Jochen<br>
+&gt; <br>
+&gt;=C2=A0 =C2=A0 =C2=A0On 8/11/26 16:57, Christopher Smith wrote:<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt; Count me in. I have developed some in-house e=
+xtension methods and<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt; library facilities in this area, particularly=
+ around entity<br>
+&gt;=C2=A0 =C2=A0 =C2=A0mapping, and<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt; have had the idea of trying to clean them up =
+for publication.<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt; Christopher Smith<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt; On Tue, Aug 11, 2026, 08:23 Matt Burgess &lt;=
+<a href=3D"mailto:mattyb149@apache.org" target=3D"_blank">mattyb149@apache.=
+org</a><br>
+&gt;=C2=A0 =C2=A0 =C2=A0&lt;mailto:<a href=3D"mailto:mattyb149@apache.org" =
+target=3D"_blank">mattyb149@apache.org</a>&gt;<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt; &lt;mailto:<a href=3D"mailto:mattyb149@apache=
+.org" target=3D"_blank">mattyb149@apache.org</a> &lt;mailto:<a href=3D"mail=
+to:mattyb149@apache.org" target=3D"_blank">mattyb149@apache.org</a>&gt;&gt;=
+&gt; wrote:<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;=C2=A0 =C2=A0 =C2=A0I use Gremlin and Groovy o=
+ften so would love to discuss that<br>
+&gt;=C2=A0 =C2=A0 =C2=A0angle<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;=C2=A0 =C2=A0 =C2=A0further, especially adding=
+ some more Groovy syntactic sugar<br>
+&gt;=C2=A0 =C2=A0 =C2=A0to the<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;=C2=A0 =C2=A0 =C2=A0Gremlin DSL to make the qu=
+eries super-clear, like Spock does for<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;=C2=A0 =C2=A0 =C2=A0BDD/TDD.<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;=C2=A0 =C2=A0 =C2=A0Regards,<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;=C2=A0 =C2=A0 =C2=A0Matt<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;=C2=A0 =C2=A0 =C2=A0On Tue, Aug 11, 2026 at 9:=
+15=E2=80=AFAM Stephen Mallette<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;=C2=A0 =C2=A0 =C2=A0&lt;<a href=3D"mailto:spma=
+llette@gmail.com" target=3D"_blank">spmallette@gmail.com</a> &lt;mailto:<a =
+href=3D"mailto:spmallette@gmail.com" target=3D"_blank">spmallette@gmail.com=
+</a>&gt;<br>
+&gt;=C2=A0 =C2=A0 =C2=A0&lt;mailto:<a href=3D"mailto:spmallette@gmail.com" =
+target=3D"_blank">spmallette@gmail.com</a> &lt;mailto:<a href=3D"mailto:spm=
+allette@gmail.com" target=3D"_blank">spmallette@gmail.com</a>&gt;&gt;&gt; w=
+rote:<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0Hello, With =
+knowledge graphs in mind, Apache TinkerPop<br>
+&gt;=C2=A0 =C2=A0 =C2=A0has long<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0offered grem=
+lin-groovy which contains, among other things, a<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0sugar syntax=
+ that makes the Gremlin graph query language<br>
+&gt;=C2=A0 =C2=A0 =C2=A0a bit<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0more Groovy.=
+ I&#39;ve always thought it might benefit from<br>
+&gt;=C2=A0 =C2=A0 =C2=A0experts<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0from the Gro=
+ovy community who could build upon that<br>
+&gt;=C2=A0 =C2=A0 =C2=A0foundation.<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0I think that=
+ some fast impact to making Groovy more knowledge<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0graph ready =
+could be some improvements there. Not RDF<br>
+&gt;=C2=A0 =C2=A0 =C2=A0obviously,<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0but property=
+ graphs are riding in that same space in many<br>
+&gt;=C2=A0 =C2=A0 =C2=A0ways.<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0Happy to tal=
+k about that angle further if there&#39;s<br>
+&gt;=C2=A0 =C2=A0 =C2=A0interest from<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0anyone.<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0On Sat, Aug =
+8, 2026 at 4:52=E2=80=AFPM Jochen Theodorou<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0&lt;<a href=
+=3D"mailto:blackdrag@gmx.org" target=3D"_blank">blackdrag@gmx.org</a> &lt;m=
+ailto:<a href=3D"mailto:blackdrag@gmx.org" target=3D"_blank">blackdrag@gmx.=
+org</a>&gt;<br>
+&gt;=C2=A0 =C2=A0 =C2=A0&lt;mailto:<a href=3D"mailto:blackdrag@gmx.org" tar=
+get=3D"_blank">blackdrag@gmx.org</a> &lt;mailto:<a href=3D"mailto:blackdrag=
+@gmx.org" target=3D"_blank">blackdrag@gmx.org</a>&gt;&gt;&gt; wrote:<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=
+=A0Hi all,<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=
+=A0I am recently learning a lot about knowledge graphs and<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=
+=A0started to<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=
+=A0wonder if we should make a Groovy module for that.<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=
+=A0The idea(s):<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=
+=A0* use Apache Jena as base<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=
+=A0* provide one or more DSLs to allow semantic mapping<br>
+&gt;=C2=A0 =C2=A0 =C2=A0from an<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=
+=A0object<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=
+=A0structure to an RDF style structure (RDF, RDFS, OWL)<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=
+=A0* Use SPARQL/another Groovy DSL to query the<br>
+&gt;=C2=A0 =C2=A0 =C2=A0knowledge base,<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=
+=A0but also<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=
+=A0allow building dynamic queries. Not sure that GINQ<br>
+&gt;=C2=A0 =C2=A0 =C2=A0works for<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=
+=A0this part,<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=
+=A0maybe in some cases, but I certainly would want to allow<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=
+=A0similar features.<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=
+=A0* provide semantic mapping DSL to map from query<br>
+&gt;=C2=A0 =C2=A0 =C2=A0result to<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=
+=A0object structure.<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=
+=A0but it makes only sense if there is interest in this<br>
+&gt;=C2=A0 =C2=A0 =C2=A0by more<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=
+=A0than just<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=
+=A0myself.<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=
+=A0Also I am not sure about the time frame for such a<br>
+&gt;=C2=A0 =C2=A0 =C2=A0project<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=
+=A0bye Jochen<br>
+&gt;=C2=A0 =C2=A0 =C2=A0 &gt;<br>
+&gt; <br>
+<br>
+</blockquote></div>
+
+--00000000000058f61506598d52a8--
+

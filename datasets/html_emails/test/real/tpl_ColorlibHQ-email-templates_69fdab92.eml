@@ -1,0 +1,1078 @@
+From: newsletter@raw.githubusercontent.com
+Subject:
+X-Source-URL: =?utf-8?q?https=3A//raw=2Egithubusercontent=2Ecom/ColorlibHQ/e?=
+ =?utf-8?q?mail-templates/ecaf9307ee07da04dc12c5a3fcd23555cf62a950/2/index?=
+ =?utf-8?q?=2Ehtml?=
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<!DOCTYPE html>
+<html lang=3D"en" xmlns=3D"http://www.w3.org/1999/xhtml" xmlns:v=3D"urn:schem=
+as-microsoft-com:vml" xmlns:o=3D"urn:schemas-microsoft-com:office:office">
+<head>
+    <meta charset=3D"utf-8"> <!-- utf-8 works for most cases -->
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width"> <!-- Forcing in=
+itial-scale shouldn't be necessary -->
+    <meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge"> <!-- Use the =
+latest (edge) version of IE rendering engine -->
+    <meta name=3D"x-apple-disable-message-reformatting">  <!-- Disable auto-s=
+cale in iOS 10 Mail entirely -->
+    <title></title> <!-- The title tag shows in email notifications, like And=
+roid 4.4. -->
+
+    <link href=3D"https://fonts.googleapis.com/css?family=3DPoppins:300,400,5=
+00,600,700" rel=3D"stylesheet">
+
+    <!-- CSS Reset : BEGIN -->
+<style>
+html,
+body {
+    margin: 0 auto !important;
+    padding: 0 !important;
+    height: 100% !important;
+    width: 100% !important;
+    background: #f1f1f1;
+}
+
+/* What it does: Stops email clients resizing small text. */
+* {
+    -ms-text-size-adjust: 100%;
+    -webkit-text-size-adjust: 100%;
+}
+
+/* What it does: Centers email on Android 4.4 */
+div[style*=3D"margin: 16px 0"] {
+    margin: 0 !important;
+}
+
+/* What it does: Stops Outlook from adding extra spacing to tables. */
+table,
+td {
+    mso-table-lspace: 0pt !important;
+    mso-table-rspace: 0pt !important;
+}
+
+/* What it does: Fixes webkit padding issue. */
+table {
+    border-spacing: 0 !important;
+    border-collapse: collapse !important;
+    table-layout: fixed !important;
+    margin: 0 auto !important;
+}
+
+/* What it does: Uses a better rendering method when resizing images in IE. */
+img {
+    -ms-interpolation-mode:bicubic;
+}
+
+/* What it does: Prevents Windows 10 Mail from underlining links despite inli=
+ne CSS. Styles for underlined links should be inline. */
+a {
+    text-decoration: none;
+}
+
+/* What it does: A work-around for email clients meddling in triggered links.=
+ */
+*[x-apple-data-detectors],  /* iOS */
+.unstyle-auto-detected-links *,
+.aBn {
+    border-bottom: 0 !important;
+    cursor: default !important;
+    color: inherit !important;
+    text-decoration: none !important;
+    font-size: inherit !important;
+    font-family: inherit !important;
+    font-weight: inherit !important;
+    line-height: inherit !important;
+}
+
+/* What it does: Prevents Gmail from displaying a download button on large, n=
+on-linked images. */
+.a6S {
+    display: none !important;
+    opacity: 0.01 !important;
+}
+
+/* What it does: Prevents Gmail from changing the text color in conversation =
+threads. */
+.im {
+    color: inherit !important;
+}
+
+/* If the above doesn't work, add a .g-img class to any image in question. */
+img.g-img + div {
+    display: none !important;
+}
+
+/* What it does: Removes right gutter in Gmail iOS app: https://github.com/Te=
+dGoas/Cerberus/issues/89  */
+/* Create one of these media queries for each additional viewport size you'd =
+like to fix */
+
+/* iPhone 4, 4S, 5, 5S, 5C, and 5SE */
+@media only screen and (min-device-width: 320px) and (max-device-width: 374px=
+) {
+    u ~ div .email-container {
+        min-width: 320px !important;
+    }
+}
+/* iPhone 6, 6S, 7, 8, and X */
+@media only screen and (min-device-width: 375px) and (max-device-width: 413px=
+) {
+    u ~ div .email-container {
+        min-width: 375px !important;
+    }
+}
+/* iPhone 6+, 7+, and 8+ */
+@media only screen and (min-device-width: 414px) {
+    u ~ div .email-container {
+        min-width: 414px !important;
+    }
+}
+
+</style>
+
+<!-- CSS Reset : END -->
+
+<!-- Progressive Enhancements : BEGIN -->
+<style>
+
+  .primary{
+	background: #0d0cb5;
+}
+.bg_white{
+	background: #ffffff;
+}
+.bg_light{
+	background: #fafafa;
+}
+.bg_black{
+	background: #000000;
+}
+.bg_dark{
+	background: rgba(0,0,0,.8);
+}
+.email-section{
+	padding:2.5em;
+}
+
+/*BUTTON*/
+.btn{
+	padding: 5px 15px;
+	display: inline-block;
+}
+.btn.btn-primary{
+	border-radius: 5px;
+	background: #0d0cb5;
+	color: #ffffff;
+}
+.btn.btn-white{
+	border-radius: 5px;
+	background: #ffffff;
+	color: #000000;
+}
+.btn.btn-white-outline{
+	border-radius: 5px;
+	background: transparent;
+	border: 1px solid #fff;
+	color: #fff;
+}
+
+h1,h2,h3,h4,h5,h6{
+	font-family: 'Poppins', sans-serif;
+	color: #000000;
+	margin-top: 0;
+}
+
+body{
+	font-family: 'Poppins', sans-serif;
+	font-weight: 400;
+	font-size: 15px;
+	line-height: 1.8;
+	color: rgba(0,0,0,.4);
+}
+
+a{
+	color: #0d0cb5;
+}
+
+table{
+}
+/*LOGO*/
+
+.logo h1{
+	margin: 0;
+}
+.logo h1 a{
+	color: #000000;
+	font-size: 20px;
+	font-weight: 700;
+	text-transform: uppercase;
+	font-family: 'Poppins', sans-serif;
+}
+
+.navigation{
+	padding: 0;
+}
+.navigation li{
+	list-style: none;
+	display: inline-block;;
+	margin-left: 5px;
+	font-size: 13px;
+	font-weight: 500;
+}
+.navigation li a{
+	color: rgba(0,0,0,.4);
+}
+
+/*HERO*/
+.hero{
+	position: relative;
+	z-index: 0;
+}
+.hero .overlay{
+	position: absolute;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	content: '';
+	width: 100%;
+	background: #000000;
+	z-index: -1;
+	opacity: .3;
+}
+.hero .icon{
+}
+.hero .icon a{
+	display: block;
+	width: 60px;
+	margin: 0 auto;
+}
+.hero .text{
+	color: rgba(255,255,255,.8);
+}
+.hero .text h2{
+	color: #ffffff;
+	font-size: 30px;
+	margin-bottom: 0;
+}
+
+
+/*HEADING SECTION*/
+.heading-section{
+}
+.heading-section h2{
+	color: #000000;
+	font-size: 20px;
+	margin-top: 0;
+	line-height: 1.4;
+	font-weight: 700;
+	text-transform: uppercase;
+}
+.heading-section .subheading{
+	margin-bottom: 20px !important;
+	display: inline-block;
+	font-size: 13px;
+	text-transform: uppercase;
+	letter-spacing: 2px;
+	color: rgba(0,0,0,.4);
+	position: relative;
+}
+.heading-section .subheading::after{
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: -10px;
+	content: '';
+	width: 100%;
+	height: 2px;
+	background: #0d0cb5;
+	margin: 0 auto;
+}
+
+.heading-section-white{
+	color: rgba(255,255,255,.8);
+}
+.heading-section-white h2{
+	font-family:=20
+	line-height: 1;
+	padding-bottom: 0;
+}
+.heading-section-white h2{
+	color: #ffffff;
+}
+.heading-section-white .subheading{
+	margin-bottom: 0;
+	display: inline-block;
+	font-size: 13px;
+	text-transform: uppercase;
+	letter-spacing: 2px;
+	color: rgba(255,255,255,.4);
+}
+
+
+.icon{
+	text-align: center;
+}
+.icon img{
+}
+
+
+/*SERVICES*/
+.services{
+	background: rgba(0,0,0,.03);
+}
+.text-services{
+	padding: 10px 10px 0;=20
+	text-align: center;
+}
+.text-services h3{
+	font-size: 16px;
+	font-weight: 600;
+}
+
+.services-list{
+	padding: 0;
+	margin: 0 0 20px 0;
+	width: 100%;
+	float: left;
+}
+
+.services-list img{
+	float: left;
+}
+.services-list .text{
+	width: calc(100% - 60px);
+	float: right;
+}
+.services-list h3{
+	margin-top: 0;
+	margin-bottom: 0;
+}
+.services-list p{
+	margin: 0;
+}
+
+/*BLOG*/
+.text-services .meta{
+	text-transform: uppercase;
+	font-size: 14px;
+}
+
+/*TESTIMONY*/
+.text-testimony .name{
+	margin: 0;
+}
+.text-testimony .position{
+	color: rgba(0,0,0,.3);
+
+}
+
+
+/*VIDEO*/
+.img{
+	width: 100%;
+	height: auto;
+	position: relative;
+}
+.img .icon{
+	position: absolute;
+	top: 50%;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	margin-top: -25px;
+}
+.img .icon a{
+	display: block;
+	width: 60px;
+	position: absolute;
+	top: 0;
+	left: 50%;
+	margin-left: -25px;
+}
+
+
+
+/*COUNTER*/
+.counter{
+	width: 100%;
+	position: relative;
+	z-index: 0;
+}
+.counter .overlay{
+	position: absolute;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	content: '';
+	width: 100%;
+	background: #000000;
+	z-index: -1;
+	opacity: .3;
+}
+.counter-text{
+	text-align: center;
+}
+.counter-text .num{
+	display: block;
+	color: #ffffff;
+	font-size: 34px;
+	font-weight: 700;
+}
+.counter-text .name{
+	display: block;
+	color: rgba(255,255,255,.9);
+	font-size: 13px;
+}
+
+
+/*FOOTER*/
+
+.footer{
+	color: rgba(255,255,255,.5);
+
+}
+.footer .heading{
+	color: #ffffff;
+	font-size: 20px;
+}
+.footer ul{
+	margin: 0;
+	padding: 0;
+}
+.footer ul li{
+	list-style: none;
+	margin-bottom: 10px;
+}
+.footer ul li a{
+	color: rgba(255,255,255,1);
+}
+
+
+@media screen and (max-width: 500px) {
+
+	.icon{
+		text-align: left;
+	}
+
+	.text-services{
+		padding-left: 0;
+		padding-right: 20px;
+		text-align: left;
+	}
+
+}
+</style>
+
+
+</head>
+
+<body width=3D"100%" style=3D"margin: 0; padding: 0 !important; mso-line-heig=
+ht-rule: exactly; background-color: #222222;">
+	<center style=3D"width: 100%; background-color: #f1f1f1;">
+    <div style=3D"display: none; font-size: 1px;max-height: 0px; max-width: 0=
+px; opacity: 0; overflow: hidden; mso-hide: all; font-family: sans-serif;">
+      &zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp=
+;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwn=
+j;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;
+    </div>
+    <div style=3D"max-width: 600px; margin: 0 auto;" class=3D"email-container=
+">
+    	<!-- BEGIN BODY -->
+      <table align=3D"center" role=3D"presentation" cellspacing=3D"0" cellpad=
+ding=3D"0" border=3D"0" width=3D"100%" style=3D"margin: auto;">
+      	<tr>
+          <td valign=3D"top" class=3D"bg_white" style=3D"padding: 1em 2.5em;">
+          	<table role=3D"presentation" border=3D"0" cellpadding=3D"0" cellsp=
+acing=3D"0" width=3D"100%">
+          		<tr>
+          			<td width=3D"40%" class=3D"logo" style=3D"text-align: left;">
+			            <h1><a href=3D"#">Corporate</a></h1>
+			          </td>
+			          <td width=3D"60%" class=3D"logo" style=3D"text-align: right;">
+			            <ul class=3D"navigation">
+			            	<li><a href=3D"#">Home</a></li>
+			            	<li><a href=3D"#">About</a></li>
+			            	<li><a href=3D"#">Works</a></li>
+			            	<li><a href=3D"#">Blog</a></li>
+			            	<li><a href=3D"#">Contact</a></li>
+			            </ul>
+			          </td>
+          		</tr>
+          	</table>
+          </td>
+	      </tr><!-- end tr -->
+				<tr>
+          <td valign=3D"middle" class=3D"hero bg_white" style=3D"background-i=
+mage: url(images/bg_1.jpg); background-size: cover; height: 400px;">
+          	<div class=3D"overlay"></div>
+            <table>
+            	<tr>
+            		<td>
+            			<div class=3D"text" style=3D"padding: 0 3em; text-align: cente=
+r;">
+            				<h2>We Create Modern Website</h2>
+            				<p>A small river named Duden flows by their place and supplie=
+s it with the necessary regelialia. It is a paradisematic country, in which r=
+oasted parts of sentences fly into your mouth.</p>
+            				<div class=3D"icon">
+	            				<a href=3D"#">
+	                      <img src=3D"images/002-play-button.png" alt=3D"" style=
+=3D"width: 60px; max-width: 600px; height: auto; margin: auto; display: block=
+;">
+	                    </a>
+	                  </div>
+            			</div>
+            		</td>
+            	</tr>
+            </table>
+          </td>
+	      </tr><!-- end tr -->
+	      <tr>
+		      <td class=3D"bg_white">
+		        <table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" bo=
+rder=3D"0" width=3D"100%">
+		          <tr>
+		            <td class=3D"bg_white email-section">
+		            	<div class=3D"heading-section" style=3D"text-align: center; pa=
+dding: 0 30px;">
+		              	<h2>Our Services</h2>
+		              	<p>A small river named Duden flows by their place and suppli=
+es it with the necessary regelialia.</p>
+		            	</div>
+		            	<table role=3D"presentation" border=3D"0" cellpadding=3D"0" ce=
+llspacing=3D"0" width=3D"100%">
+		            		<tr>
+		            			<td valign=3D"top" width=3D"33.333%" style=3D"padding-top: 2=
+0px;" class=3D"services">
+                        <table role=3D"presentation" cellspacing=3D"0" cellpa=
+dding=3D"0" border=3D"0" width=3D"100%">
+                          <tr>
+                            <td class=3D"icon">
+                              <img src=3D"images/001-diet.png" alt=3D"" style=
+=3D"width: 60px; max-width: 600px; height: auto; margin: auto; display: block=
+;">
+                            </td>
+                          </tr>
+                          <tr>
+                            <td class=3D"text-services">
+                            	<h3>Branding</h3>
+                             	<p>Far far away, behind the word mountains, far=
+ from the countries</p>
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+                      <td valign=3D"top" width=3D"33.333%" style=3D"padding-t=
+op: 20px; background: rgba(0,0,0,.08);" class=3D"services">
+                        <table role=3D"presentation" cellspacing=3D"0" cellpa=
+dding=3D"0" border=3D"0" width=3D"100%">
+                          <tr>
+                            <td class=3D"icon">
+                              <img src=3D"images/001-diet.png" alt=3D"" style=
+=3D"width: 60px; max-width: 600px; height: auto; margin: auto; display: block=
+;">
+                            </td>
+                          </tr>
+                          <tr>
+                            <td class=3D"text-services">
+                            	<h3>Design</h3>
+                             	<p>Far far away, behind the word mountains, far=
+ from the countries</p>
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+                      <td valign=3D"top" width=3D"33.333%" style=3D"padding-t=
+op: 20px;" class=3D"services">
+                        <table role=3D"presentation" cellspacing=3D"0" cellpa=
+dding=3D"0" border=3D"0" width=3D"100%">
+                          <tr>
+                            <td class=3D"icon">
+                              <img src=3D"images/003-recipe-book.png" alt=3D"=
+" style=3D"width: 60px; max-width: 600px; height: auto; margin: auto; display=
+: block;">
+                            </td>
+                          </tr>
+                          <tr>
+                            <td class=3D"text-services">
+                            	<h3>Development</h3>
+                              <p>Far far away, behind the word mountains, far=
+ from the countries</p>
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+                    </tr>
+		            	</table>
+		            </td>
+		          </tr><!-- end: tr -->
+		          <tr>
+		            <td class=3D"bg_light email-section" style=3D"width: 100%;">
+		            	<table role=3D"presentation" border=3D"0" cellpadding=3D"0" ce=
+llspacing=3D"0" width=3D"100%">
+		            		<tr>
+		            			<td valign=3D"middle" width=3D"50%">
+                        <table role=3D"presentation" cellspacing=3D"0" cellpa=
+dding=3D"0" border=3D"0" width=3D"100%">
+                          <tr>
+                            <td>
+                              <img src=3D"images/about.jpg" alt=3D"" style=3D=
+"width: 100%; max-width: 600px; height: auto; margin: auto; display: block;">
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+                      <td valign=3D"middle" width=3D"50%">
+                        <table role=3D"presentation" cellspacing=3D"0" cellpa=
+dding=3D"0" border=3D"0" width=3D"100%">
+                          <tr>
+                            <td class=3D"text-services" style=3D"text-align: =
+left; padding-left:25px;">
+                            	<div class=3D"heading-section">
+								              	<h2>Business Strategy</h2>
+								              	<p>A small river named Duden flows by their place and =
+supplies it with the necessary regelialia.</p>
+								              	<p><a href=3D"#" class=3D"btn btn-primary">Read more</=
+a></p>
+								            	</div>
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+                    </tr>
+		            	</table>
+		            </td>
+		          </tr><!-- end: tr -->
+		          <tr>
+		            <td class=3D"bg_white email-section">
+		            	<div class=3D"heading-section" style=3D"text-align: center; pa=
+dding: 0 30px;">
+		              	<h2>Projects</h2>
+		              	<p>A small river named Duden flows by their place and suppli=
+es it with the necessary regelialia.</p>
+		            	</div>
+		            	<table role=3D"presentation" border=3D"0" cellpadding=3D"0" ce=
+llspacing=3D"0" width=3D"100%">
+		            		<tr>
+                      <td valign=3D"top" width=3D"50%">
+                        <table role=3D"presentation" cellspacing=3D"0" cellpa=
+dding=3D"0" border=3D"0" width=3D"100%">
+                          <tr>
+                            <td style=3D"padding-top: 20px; padding-right: 10=
+px;">
+                              <a href=3D"#"><img src=3D"images/work-1.jpg" al=
+t=3D"" style=3D"width: 100%; max-width: 600px; height: auto; margin: auto; di=
+splay: block;"></a>
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+                      <td valign=3D"top" width=3D"50%">
+                        <table role=3D"presentation" cellspacing=3D"0" cellpa=
+dding=3D"0" border=3D"0" width=3D"100%">
+                          <tr>
+                            <td style=3D"padding-top: 20px; padding-left: 10p=
+x;">
+                              <a href=3D"#"><img src=3D"images/work-2.jpg" al=
+t=3D"" style=3D"width: 100%; max-width: 600px; height: auto; margin: auto; di=
+splay: block;"></a>
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+                    </tr>
+		            	</table>
+		            	<table role=3D"presentation" border=3D"0" cellpadding=3D"0" ce=
+llspacing=3D"0" width=3D"100%">
+		            		<tr>
+                      <td valign=3D"top" width=3D"50%">
+                        <table role=3D"presentation" cellspacing=3D"0" cellpa=
+dding=3D"0" border=3D"0" width=3D"100%">
+                          <tr>
+                            <td style=3D"padding-top: 20px; padding-right: 10=
+px;">
+                              <a href=3D"#"><img src=3D"images/work-3.jpg" al=
+t=3D"" style=3D"width: 100%; max-width: 600px; height: auto; margin: auto; di=
+splay: block;"></a>
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+                      <td valign=3D"top" width=3D"50%">
+                        <table role=3D"presentation" cellspacing=3D"0" cellpa=
+dding=3D"0" border=3D"0" width=3D"100%">
+                          <tr>
+                            <td style=3D"padding-top: 20px; padding-left: 10p=
+x;">
+                              <a href=3D"#"><img src=3D"images/work-4.jpg" al=
+t=3D"" style=3D"width: 100%; max-width: 600px; height: auto; margin: auto; di=
+splay: block;"></a>
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+                    </tr>
+		            	</table>
+		            </td>
+		          </tr><!-- end: tr -->
+
+		          <tr>
+			          <td valign=3D"middle" class=3D"counter" style=3D"background-imag=
+e: url(images/bg_1.jpg); background-size: cover; padding: 4em 0;">
+			          	<div class=3D"overlay"></div>
+			            <table>
+			            	<tr>
+			            		<td valign=3D"middle" width=3D"33.333%">
+                        <table role=3D"presentation" cellspacing=3D"0" cellpa=
+dding=3D"0" border=3D"0" width=3D"100%">
+                          <tr>
+                            <td class=3D"counter-text">
+                            	<span class=3D"num">20</span>
+                            	<span class=3D"name">Clients</span>
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+                      <td valign=3D"middle" width=3D"33.333%">
+                        <table role=3D"presentation" cellspacing=3D"0" cellpa=
+dding=3D"0" border=3D"0" width=3D"100%">
+                          <tr>
+                            <td class=3D"counter-text">
+                            	<span class=3D"num">1200</span>
+                            	<span class=3D"name">Projects</span>
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+                      <td valign=3D"middle" width=3D"33.333%">
+                        <table role=3D"presentation" cellspacing=3D"0" cellpa=
+dding=3D"0" border=3D"0" width=3D"100%">
+                          <tr>
+                            <td class=3D"counter-text">
+                            	<span class=3D"num">100</span>
+                            	<span class=3D"name">Coffee Cups</span>
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+			            	</tr>
+			            </table>
+			          </td>
+				      </tr><!-- end tr -->
+				      <tr>
+		            <td class=3D"bg_white email-section">
+		            	<div class=3D"heading-section" style=3D"text-align: center; pa=
+dding: 0 30px;">
+		              	<h2>Our Blog</h2>
+		              	<p>A small river named Duden flows by their place and suppli=
+es it with the necessary regelialia.</p>
+		            	</div>
+		            	<table role=3D"presentation" border=3D"0" cellpadding=3D"0" ce=
+llspacing=3D"0" width=3D"100%">
+		            		<tr>
+                      <td valign=3D"top" width=3D"50%" style=3D"padding-top: =
+20px;">
+                        <table role=3D"presentation" cellspacing=3D"0" cellpa=
+dding=3D"10" border=3D"0" width=3D"100%">
+                          <tr>
+                            <td>
+                              <img src=3D"images/blog-1.jpg" alt=3D"" style=
+=3D"width: 100%; max-width: 600px; height: auto; margin: auto; display: block=
+;">
+                            </td>
+                          </tr>
+                          <tr>
+                            <td class=3D"text-services" style=3D"text-align: =
+left;">
+                            	<p class=3D"meta"><span>Posted on Feb 18, 2019</=
+span> <span>Food</span></p>
+                            	<h3>Business Key to Success</h3>
+                             	<p>Far far away, behind the word mountains, far=
+ from the countries</p>
+                             	<p><a href=3D"#" class=3D"btn btn-primary">Read=
+ more</a></p>
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+                      <td valign=3D"top" width=3D"50%" style=3D"padding-top: =
+20px;">
+                        <table role=3D"presentation" cellspacing=3D"0" cellpa=
+dding=3D"10" border=3D"0" width=3D"100%">
+                          <tr>
+                            <td>
+                              <img src=3D"images/blog-2.jpg" alt=3D"" style=
+=3D"width: 100%; max-width: 600px; height: auto; margin: auto; display: block=
+;">
+                            </td>
+                          </tr>
+                          <tr>
+                            <td class=3D"text-services" style=3D"text-align: =
+left;">
+                            	<p class=3D"meta"><span>Posted on Feb 18, 2019</=
+span> <span>Food</span></p>
+                            	<h3>Web Design Technique</h3>
+                              <p>Far far away, behind the word mountains, far=
+ from the countries</p>
+                              <p><a href=3D"#" class=3D"btn btn-primary">Read=
+ more</a></p>
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+                    </tr>
+		            	</table>
+		            </td>
+		          </tr><!-- end: tr -->
+		          <tr>
+		            <td class=3D"bg_light email-section">
+		            	<div class=3D"heading-section" style=3D"text-align: center; pa=
+dding: 0 30px;">
+		              	<h2>Our Team</h2>
+		              	<p>A small river named Duden flows by their place and suppli=
+es it with the necessary regelialia.</p>
+		            	</div>
+		            	<table role=3D"presentation" border=3D"0" cellpadding=3D"10" c=
+ellspacing=3D"0" width=3D"100%">
+		            		<tr>
+                      <td valign=3D"top" width=3D"33.333%" style=3D"padding-t=
+op: 20px;">
+                        <table role=3D"presentation" cellspacing=3D"0" cellpa=
+dding=3D"0" border=3D"0" width=3D"100%">
+                          <tr>
+                            <td>
+                              <img src=3D"images/person_1.jpg" alt=3D"" style=
+=3D"width: 100%; max-width: 600px; height: auto; margin: auto; margin-bottom:=
+ 20px; display: block;">
+                            </td>
+                          </tr>
+                          <tr>
+                            <td class=3D"text-testimony" style=3D"text-align:=
+ center;">
+                            	<h3 class=3D"name">Ronald Tuff</h3>
+                            	<span class=3D"position">Businessman</span>
+                             	<p>Far far away, behind the word mountains</p>
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+                      <td valign=3D"top" width=3D"33.333%" style=3D"padding-t=
+op: 20px;">
+                        <table role=3D"presentation" cellspacing=3D"0" cellpa=
+dding=3D"0" border=3D"0" width=3D"100%">
+                          <tr>
+                            <td>
+                              <img src=3D"images/person_2.jpg" alt=3D"" style=
+=3D"width: 100%; max-width: 600px; height: auto; margin: auto; margin-bottom:=
+ 20px; display: block;">
+                            </td>
+                          </tr>
+                          <tr>
+                            <td class=3D"text-testimony" style=3D"text-align:=
+ center;">
+                            	<h3 class=3D"name">Willam Clarson</h3>
+                            	<span class=3D"position">Businessman</span>
+                              <p>Far far away, behind the word mountains</p>
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+                      <td valign=3D"top" width=3D"33.333%" style=3D"padding-t=
+op: 20px;">
+                        <table role=3D"presentation" cellspacing=3D"0" cellpa=
+dding=3D"0" border=3D"0" width=3D"100%">
+                          <tr>
+                            <td>
+                              <img src=3D"images/person_3.jpg" alt=3D"" style=
+=3D"width: 100%; max-width: 600px; height: auto; margin: auto; margin-bottom:=
+ 20px; display: block;">
+                            </td>
+                          </tr>
+                          <tr>
+                            <td class=3D"text-testimony" style=3D"text-align:=
+ center;">
+                            	<h3 class=3D"name">Willam Clarson</h3>
+                            	<span class=3D"position">Businessman</span>
+                              <p>Far far away, behind the word mountains</p>
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+                    </tr>
+		            	</table>
+		            </td>
+		          </tr><!-- end: tr -->
+		          <tr>
+		            <td class=3D"bg_white email-section" style=3D"width: 100%;">
+		            	<table role=3D"presentation" border=3D"0" cellpadding=3D"0" ce=
+llspacing=3D"0" width=3D"100%">
+		            		<tr>
+		            			<td valign=3D"middle" width=3D"50%">
+                        <table role=3D"presentation" cellspacing=3D"0" cellpa=
+dding=3D"0" border=3D"0" width=3D"100%">
+                          <tr>
+                            <td>
+                              <img src=3D"images/bg_2.jpg" alt=3D"" style=3D"=
+width: 100%; max-width: 600px; height: auto; margin: auto; display: block;">
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+                      <td valign=3D"middle" width=3D"50%">
+                        <table role=3D"presentation" cellspacing=3D"0" cellpa=
+dding=3D"0" border=3D"0" width=3D"100%">
+                          <tr>
+                            <td class=3D"text-services" style=3D"text-align: =
+left; padding-left:25px;">
+                            	<div class=3D"heading-section">
+								              	<h2>Our Features</h2>
+								            	</div>
+								            	<div class=3D"services-list">
+								            		<img src=3D"images/checked.png" alt=3D"" style=3D"width=
+: 50px; max-width: 600px; height: auto; display: block;">
+								            		<div class=3D"text">
+								            			<h3>Responsive</h3>
+								            			<p>A small river named Duden flows by their</p>
+								            		</div>
+								            	</div>
+								            	<div class=3D"services-list">
+								            		<img src=3D"images/checked.png" alt=3D"" style=3D"width=
+: 50px; max-width: 600px; height: auto; display: block;">
+								            		<div class=3D"text">
+								            			<h3>Responsive</h3>
+								            			<p>A small river named Duden flows by their</p>
+								            		</div>
+								            	</div>
+								            	<div class=3D"services-list">
+								            		<img src=3D"images/checked.png" alt=3D"" style=3D"width=
+: 50px; max-width: 600px; height: auto; display: block;">
+								            		<div class=3D"text">
+								            			<h3>Responsive</h3>
+								            			<p>A small river named Duden flows by their</p>
+								            		</div>
+								            	</div>
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+                    </tr>
+		            	</table>
+		            </td>
+		          </tr><!-- end: tr -->
+		          <tr>
+		            <td class=3D"primary email-section" style=3D"text-align:center;=
+">
+		            	<div class=3D"heading-section heading-section-white">
+		              	<h2>Get Ready For Modern Design</h2>
+		              	<p>A small river named Duden flows by their place and suppli=
+es it with the necessary regelialia. It is a paradisematic country, in which =
+roasted parts of sentences fly into your mouth.</p>
+		              	<p><a href=3D"#" class=3D"btn btn-white-outline">Get Started=
+</a></p>
+		            	</div>
+		            </td>
+		          </tr><!-- end: tr -->
+		        </table>
+
+		      </td>
+		    </tr><!-- end:tr -->
+      <!-- 1 Column Text + Button : END -->
+      </table>
+      <table align=3D"center" role=3D"presentation" cellspacing=3D"0" cellpad=
+ding=3D"0" border=3D"0" width=3D"100%" style=3D"margin: auto;">
+      	<tr>
+          <td valign=3D"middle" class=3D"bg_black footer email-section">
+            <table>
+            	<tr>
+                <td valign=3D"top" width=3D"33.333%" style=3D"padding-top: 20=
+px;">
+                  <table role=3D"presentation" cellspacing=3D"0" cellpadding=
+=3D"0" border=3D"0" width=3D"100%">
+                    <tr>
+                      <td style=3D"text-align: left; padding-right: 10px;">
+                      	<h3 class=3D"heading">About</h3>
+                      	<p>A small river named Duden flows by their place and =
+supplies it with the necessary regelialia.</p>
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+                <td valign=3D"top" width=3D"33.333%" style=3D"padding-top: 20=
+px;">
+                  <table role=3D"presentation" cellspacing=3D"0" cellpadding=
+=3D"0" border=3D"0" width=3D"100%">
+                    <tr>
+                      <td style=3D"text-align: left; padding-left: 5px; paddi=
+ng-right: 5px;">
+                      	<h3 class=3D"heading">Contact Info</h3>
+                      	<ul>
+					                <li><span class=3D"text">203 Fake St. Mountain View, San=
+ Francisco, California, USA</span></li>
+					                <li><span class=3D"text">+2 392 3929 210</span></a></li>
+					              </ul>
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+                <td valign=3D"top" width=3D"33.333%" style=3D"padding-top: 20=
+px;">
+                  <table role=3D"presentation" cellspacing=3D"0" cellpadding=
+=3D"0" border=3D"0" width=3D"100%">
+                    <tr>
+                      <td style=3D"text-align: left; padding-left: 10px;">
+                      	<h3 class=3D"heading">Useful Links</h3>
+                      	<ul>
+					                <li><a href=3D"#">Home</a></li>
+					                <li><a href=3D"#">About</a></li>
+					                <li><a href=3D"#">Services</a></li>
+					                <li><a href=3D"#">Work</a></li>
+					              </ul>
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr><!-- end: tr -->
+        <tr>
+        	<td valign=3D"middle" class=3D"bg_black footer email-section">
+        		<table>
+            	<tr>
+                <td valign=3D"top" width=3D"33.333%">
+                  <table role=3D"presentation" cellspacing=3D"0" cellpadding=
+=3D"0" border=3D"0" width=3D"100%">
+                    <tr>
+                      <td style=3D"text-align: left; padding-right: 10px;">
+                      	<p>&copy; 2018 Corporate. All Rights Reserved</p>
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+                <td valign=3D"top" width=3D"33.333%">
+                  <table role=3D"presentation" cellspacing=3D"0" cellpadding=
+=3D"0" border=3D"0" width=3D"100%">
+                    <tr>
+                      <td style=3D"text-align: right; padding-left: 5px; padd=
+ing-right: 5px;">
+                      	<p><a href=3D"#" style=3D"color: rgba(255,255,255,.4);=
+">Unsubcribe</a></p>
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+            </table>
+        	</td>
+        </tr>
+      </table>
+
+    </div>
+  </center>
+</body>
+</html>

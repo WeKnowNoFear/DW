@@ -1,0 +1,280 @@
+From: =?unknown-8bit?b?0JrQvtC00LDRgNC40YPQvA==?= <events@codarium.ru>
+To: subscriber@example.com
+Subject: =?unknown-8bit?b?0J/RgNC40LPQu9Cw0YjQtdC90LjQtSDQvdCwINCy0LXQsdC4?=
+ =?unknown-8bit?b?0L3QsNGAICJQeXRob24g0LTQu9GPINCw0L3QsNC70LjQt9CwINC00LDQ?=
+ =?unknown-8bit?b?vdC90YvRhSIgLSAxNSDQvtC60YLRj9Cx0YDRjw==?=
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"ru">
+<head>
+    <meta charset=3D"UTF-8">
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D=
+1.0">
+    <title>=D0=92=D0=B5=D0=B1=D0=B8=D0=BD=D0=B0=D1=80 Python =D0=B4=D0=BB=D1=
+=8F =D0=B0=D0=BD=D0=B0=D0=BB=D0=B8=D0=B7=D0=B0 =D0=B4=D0=B0=D0=BD=D0=BD=D1=8B=
+=D1=85</title>
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; background-color: =
+#f5f7fa; margin: 0; padding: 0; }
+        .container { max-width: 650px; margin: 0 auto; background-color: #fff=
+fff; }
+        .header { background: linear-gradient(135deg, #4f46e5 0%, #6366f1 100=
+%); padding: 40px 30px; text-align: center; color: white; }
+        .header h1 { margin: 0; font-size: 28px; font-weight: bold; }
+        .header-subtitle { margin: 10px 0 0 0; font-size: 16px; opacity: 0.95=
+; }
+        .content { padding: 30px; }
+        .event-card { background: linear-gradient(135deg, #e0e7ff 0%, #f0f1ff=
+ 100%); border-left: 5px solid #4f46e5; padding: 25px; border-radius: 8px; ma=
+rgin: 25px 0; }
+        .event-title { font-size: 22px; font-weight: bold; color: #1e1b4b; ma=
+rgin: 0 0 15px 0; }
+        .event-details { list-style: none; padding: 0; margin: 0; }
+        .event-details li { padding: 10px 0; color: #334155; font-size: 15px;=
+ display: flex; align-items: center; }
+        .event-details li strong { color: #4f46e5; margin-right: 10px; min-wi=
+dth: 80px; }
+        .divider { border-bottom: 2px solid #e2e8f0; margin: 25px 0; }
+        .section-title { font-size: 18px; font-weight: bold; color: #1e1b4b; =
+margin: 25px 0 15px 0; }
+        .about-text { color: #475569; line-height: 1.7; font-size: 15px; }
+        .program-item { background-color: #f8fafc; padding: 15px; margin: 10p=
+x 0; border-radius: 6px; border-left: 3px solid #4f46e5; }
+        .program-time { font-weight: bold; color: #4f46e5; }
+        .program-topic { color: #334155; margin-top: 3px; }
+        .benefits { list-style: none; padding: 0; margin: 15px 0; }
+        .benefits li { padding: 8px 0; color: #475569; font-size: 14px; }
+        .benefits li::before { content: '=E2=9C=93 '; color: #10b981; font-we=
+ight: bold; margin-right: 8px; }
+        .speaker-card { background-color: #f8fafc; padding: 20px; border-radi=
+us: 8px; margin: 20px 0; border: 1px solid #e2e8f0; }
+        .speaker-name { font-weight: bold; color: #1e1b4b; font-size: 16px; }
+        .speaker-title { color: #6b7280; font-size: 14px; }
+        .speaker-bio { color: #475569; font-size: 14px; margin-top: 8px; line=
+-height: 1.5; }
+        .cta-button { display: inline-block; background-color: #4f46e5; color=
+: white; padding: 14px 40px; text-decoration: none; border-radius: 6px; font-=
+weight: bold; margin: 20px 0; font-size: 16px; }
+        .cta-button-secondary { background-color: #e0e7ff; color: #4f46e5; }
+        .note { background-color: #fef3c7; border-left: 4px solid #f59e0b; pa=
+dding: 15px; margin: 20px 0; border-radius: 4px; color: #92400e; font-size: 1=
+4px; }
+        .footer { background-color: #f9fafb; padding: 25px; text-align: cente=
+r; font-size: 12px; color: #666; border-top: 1px solid #e5e7eb; }
+        .footer a { color: #4f46e5; text-decoration: none; }
+    </style>
+</head>
+<body>
+    <div class=3D"container">
+        <div class=3D"header">
+            <h1>=F0=9F=90=8D Python =D0=B4=D0=BB=D1=8F =D0=B0=D0=BD=D0=B0=D0=
+=BB=D0=B8=D0=B7=D0=B0 =D0=B4=D0=B0=D0=BD=D0=BD=D1=8B=D1=85</h1>
+            <p class=3D"header-subtitle">=D0=91=D0=B5=D1=81=D0=BF=D0=BB=D0=B0=
+=D1=82=D0=BD=D1=8B=D0=B9 =D0=B2=D0=B5=D0=B1=D0=B8=D0=BD=D0=B0=D1=80 =D0=BE=D1=
+=82 =D1=88=D0=BA=D0=BE=D0=BB=D1=8B =D0=9A=D0=BE=D0=B4=D0=B0=D1=80=D0=B8=D1=83=
+=D0=BC</p>
+        </div>
+
+        <div class=3D"content">
+            <p>=D0=9F=D1=80=D0=B8=D0=B2=D0=B5=D1=82, =D0=90=D0=BB=D0=B5=D0=BA=
+=D1=81=D0=B5=D0=B9!</p>
+            <p style=3D"color: #475569; font-size: 15px;">=D0=9C=D1=8B =D0=BF=
+=D1=80=D0=B8=D0=B3=D0=BB=D0=B0=D1=88=D0=B0=D0=B5=D0=BC =D0=B2=D0=B0=D1=81 =D0=
+=BD=D0=B0 =D0=B8=D0=BD=D1=82=D0=B5=D1=80=D0=B0=D0=BA=D1=82=D0=B8=D0=B2=D0=BD=
+=D1=8B=D0=B9 =D0=B2=D0=B5=D0=B1=D0=B8=D0=BD=D0=B0=D1=80, =D0=B3=D0=B4=D0=B5 =
+=D0=B2=D1=8B =D0=BD=D0=B0=D1=83=D1=87=D0=B8=D1=82=D0=B5=D1=81=D1=8C =D0=B8=D1=
+=81=D0=BF=D0=BE=D0=BB=D1=8C=D0=B7=D0=BE=D0=B2=D0=B0=D1=82=D1=8C Python =D0=B4=
+=D0=BB=D1=8F =D0=B0=D0=BD=D0=B0=D0=BB=D0=B8=D0=B7=D0=B0 =D0=B4=D0=B0=D0=BD=D0=
+=BD=D1=8B=D1=85. =D0=AD=D1=82=D0=BE =D0=BE=D1=82=D0=BB=D0=B8=D1=87=D0=BD=D0=
+=B0=D1=8F =D0=B2=D0=BE=D0=B7=D0=BC=D0=BE=D0=B6=D0=BD=D0=BE=D1=81=D1=82=D1=8C =
+=D0=BF=D1=80=D0=BE=D0=BA=D0=B0=D1=87=D0=B0=D1=82=D1=8C =D1=81=D0=B2=D0=BE=D0=
+=B8 =D0=BD=D0=B0=D0=B2=D1=8B=D0=BA=D0=B8!</p>
+
+            <div class=3D"event-card">
+                <div class=3D"event-title">=F0=9F=93=85 =D0=94=D0=B5=D1=82=D0=
+=B0=D0=BB=D0=B8 =D0=B2=D0=B5=D0=B1=D0=B8=D0=BD=D0=B0=D1=80=D0=B0</div>
+                <ul class=3D"event-details">
+                    <li><strong>=F0=9F=97=93=EF=B8=8F =D0=94=D0=B0=D1=82=D0=
+=B0:</strong>15 =D0=BE=D0=BA=D1=82=D1=8F=D0=B1=D1=80=D1=8F 2026</li>
+                    <li><strong>=E2=8F=B0 =D0=92=D1=80=D0=B5=D0=BC=D1=8F:</st=
+rong>19:00=E2=80=9320:30 (=D0=9C=D0=A1=D0=9A)</li>
+                    <li><strong>=F0=9F=92=BB =D0=A4=D0=BE=D1=80=D0=BC=D0=B0=
+=D1=82:</strong>=D0=9E=D0=BD=D0=BB=D0=B0=D0=B9=D0=BD (Zoom)</li>
+                    <li><strong>=F0=9F=92=B0 =D0=A1=D1=82=D0=BE=D0=B8=D0=BC=
+=D0=BE=D1=81=D1=82=D1=8C:</strong>=D0=91=D0=B5=D1=81=D0=BF=D0=BB=D0=B0=D1=82=
+=D0=BD=D0=BE</li>
+                    <li><strong>=F0=9F=93=8A =D0=A3=D1=80=D0=BE=D0=B2=D0=B5=
+=D0=BD=D1=8C:</strong>=D0=94=D0=BB=D1=8F =D0=BD=D0=B0=D1=87=D0=B8=D0=BD=D0=B0=
+=D1=8E=D1=89=D0=B8=D1=85 =D0=B8 =D0=BE=D0=BF=D1=8B=D1=82=D0=BD=D1=8B=D1=85</l=
+i>
+                </ul>
+            </div>
+
+            <div class=3D"divider"></div>
+
+            <div class=3D"section-title">=D0=9E =D0=B2=D0=B5=D0=B1=D0=B8=D0=
+=BD=D0=B0=D1=80=D0=B5</div>
+            <p class=3D"about-text">
+                =D0=9D=D0=B0 =D1=8D=D1=82=D0=BE=D0=BC =D0=B2=D0=B5=D0=B1=D0=
+=B8=D0=BD=D0=B0=D1=80=D0=B5 =D0=B2=D1=8B =D1=83=D0=B7=D0=BD=D0=B0=D0=B5=D1=82=
+=D0=B5, =D0=BA=D0=B0=D0=BA =D0=B8=D1=81=D0=BF=D0=BE=D0=BB=D1=8C=D0=B7=D0=BE=
+=D0=B2=D0=B0=D1=82=D1=8C =D0=B1=D0=B8=D0=B1=D0=BB=D0=B8=D0=BE=D1=82=D0=B5=D0=
+=BA=D0=B8 Python (Pandas, NumPy, Matplotlib) =D0=B4=D0=BB=D1=8F =D0=BE=D0=B1=
+=D1=80=D0=B0=D0=B1=D0=BE=D1=82=D0=BA=D0=B8 =D0=B8 =D0=B2=D0=B8=D0=B7=D1=83=D0=
+=B0=D0=BB=D0=B8=D0=B7=D0=B0=D1=86=D0=B8=D0=B8 =D0=B4=D0=B0=D0=BD=D0=BD=D1=8B=
+=D1=85. =D0=9F=D1=80=D0=B0=D0=BA=D1=82=D0=B8=D1=87=D0=B5=D1=81=D0=BA=D0=B8=D0=
+=B5 =D0=BF=D1=80=D0=B8=D0=BC=D0=B5=D1=80=D1=8B =D0=BF=D0=BE=D0=BC=D0=BE=D0=B3=
+=D1=83=D1=82 =D0=B2=D0=B0=D0=BC =D1=81=D1=80=D0=B0=D0=B7=D1=83 =D0=BD=D0=B0=
+=D1=87=D0=B0=D1=82=D1=8C =D0=BF=D1=80=D0=B8=D0=BC=D0=B5=D0=BD=D1=8F=D1=82=D1=
+=8C =D0=B7=D0=BD=D0=B0=D0=BD=D0=B8=D1=8F =D0=BD=D0=B0 =D1=80=D0=B5=D0=B0=D0=
+=BB=D1=8C=D0=BD=D1=8B=D1=85 =D0=B7=D0=B0=D0=B4=D0=B0=D1=87=D0=B0=D1=85.
+            </p>
+
+            <div class=3D"section-title">=F0=9F=93=8B =D0=9F=D1=80=D0=BE=D0=
+=B3=D1=80=D0=B0=D0=BC=D0=BC=D0=B0 =D0=B2=D0=B5=D0=B1=D0=B8=D0=BD=D0=B0=D1=80=
+=D0=B0</div>
+            <div class=3D"program-item">
+                <div class=3D"program-time">19:00=E2=80=9319:10</div>
+                <div class=3D"program-topic">=D0=9F=D1=80=D0=B8=D0=B2=D0=B5=
+=D1=82=D1=81=D1=82=D0=B2=D0=B8=D0=B5 =D0=B8 =D0=B2=D0=B2=D0=B5=D0=B4=D0=B5=D0=
+=BD=D0=B8=D0=B5 =D0=B2 =D1=82=D0=B5=D0=BC=D1=83</div>
+            </div>
+            <div class=3D"program-item">
+                <div class=3D"program-time">19:10=E2=80=9319:35</div>
+                <div class=3D"program-topic">=D0=9E=D1=81=D0=BD=D0=BE=D0=B2=
+=D1=8B Pandas =D0=B8 =D1=80=D0=B0=D0=B1=D0=BE=D1=82=D0=B0 =D1=81 =D1=82=D0=B0=
+=D0=B1=D0=BB=D0=B8=D1=86=D0=B0=D0=BC=D0=B8 =D0=B4=D0=B0=D0=BD=D0=BD=D1=8B=D1=
+=85</div>
+            </div>
+            <div class=3D"program-item">
+                <div class=3D"program-time">19:35=E2=80=9320:00</div>
+                <div class=3D"program-topic">=D0=90=D0=BD=D0=B0=D0=BB=D0=B8=
+=D0=B7 =D0=B8 =D1=84=D0=B8=D0=BB=D1=8C=D1=82=D1=80=D0=B0=D1=86=D0=B8=D1=8F =
+=D0=B4=D0=B0=D0=BD=D0=BD=D1=8B=D1=85: =D0=BF=D1=80=D0=B0=D0=BA=D1=82=D0=B8=D1=
+=87=D0=B5=D1=81=D0=BA=D0=B8=D0=B5 =D0=BF=D1=80=D0=B8=D0=BC=D0=B5=D1=80=D1=8B<=
+/div>
+            </div>
+            <div class=3D"program-item">
+                <div class=3D"program-time">20:00=E2=80=9320:20</div>
+                <div class=3D"program-topic">=D0=92=D0=B8=D0=B7=D1=83=D0=B0=
+=D0=BB=D0=B8=D0=B7=D0=B0=D1=86=D0=B8=D1=8F =D0=B4=D0=B0=D0=BD=D0=BD=D1=8B=D1=
+=85 =D1=81 Matplotlib</div>
+            </div>
+            <div class=3D"program-item">
+                <div class=3D"program-time">20:20=E2=80=9320:30</div>
+                <div class=3D"program-topic">=D0=92=D0=BE=D0=BF=D1=80=D0=BE=
+=D1=81=D1=8B =D0=B8 =D0=BE=D1=82=D0=B2=D0=B5=D1=82=D1=8B</div>
+            </div>
+
+            <div class=3D"section-title">=D0=A7=D1=82=D0=BE =D0=B2=D1=8B =D0=
+=BF=D0=BE=D0=BB=D1=83=D1=87=D0=B8=D1=82=D0=B5</div>
+            <ul class=3D"benefits">
+                <li>=D0=97=D0=BD=D0=B0=D0=BD=D0=B8=D1=8F =D0=BF=D0=BE =D1=80=
+=D0=B0=D0=B1=D0=BE=D1=82=D0=B5 =D1=81 =D0=B3=D0=BB=D0=B0=D0=B2=D0=BD=D1=8B=D0=
+=BC=D0=B8 =D0=B1=D0=B8=D0=B1=D0=BB=D0=B8=D0=BE=D1=82=D0=B5=D0=BA=D0=B0=D0=BC=
+=D0=B8 =D0=B4=D0=BB=D1=8F =D0=B0=D0=BD=D0=B0=D0=BB=D0=B8=D0=B7=D0=B0 =D0=B4=
+=D0=B0=D0=BD=D0=BD=D1=8B=D1=85</li>
+                <li>=D0=9F=D1=80=D0=B0=D0=BA=D1=82=D0=B8=D1=87=D0=B5=D1=81=D0=
+=BA=D0=B8=D0=B5 =D0=BF=D1=80=D0=B8=D0=BC=D0=B5=D1=80=D1=8B =D0=BA=D0=BE=D0=B4=
+=D0=B0, =D0=BA=D0=BE=D1=82=D0=BE=D1=80=D1=8B=D0=B5 =D0=BC=D0=BE=D0=B6=D0=BD=
+=D0=BE =D0=B8=D1=81=D0=BF=D0=BE=D0=BB=D1=8C=D0=B7=D0=BE=D0=B2=D0=B0=D1=82=D1=
+=8C =D0=B2 =D1=81=D0=B2=D0=BE=D0=B8=D1=85 =D0=BF=D1=80=D0=BE=D0=B5=D0=BA=D1=
+=82=D0=B0=D1=85</li>
+                <li>=D0=97=D0=B0=D0=BF=D0=B8=D1=81=D1=8C =D0=B2=D0=B5=D0=B1=
+=D0=B8=D0=BD=D0=B0=D1=80=D0=B0 =D0=B4=D0=BB=D1=8F =D1=82=D0=B5=D1=85, =D0=BA=
+=D1=82=D0=BE =D0=BD=D0=B5 =D1=81=D0=BC=D0=BE=D0=B6=D0=B5=D1=82 =D0=BF=D1=80=
+=D0=B8=D1=81=D1=83=D1=82=D1=81=D1=82=D0=B2=D0=BE=D0=B2=D0=B0=D1=82=D1=8C live=
+</li>
+                <li>=D0=A1=D0=B5=D1=80=D1=82=D0=B8=D1=84=D0=B8=D0=BA=D0=B0=D1=
+=82 =D1=83=D1=87=D0=B0=D1=81=D1=82=D0=BD=D0=B8=D0=BA=D0=B0</li>
+                <li>=D0=94=D0=BE=D1=81=D1=82=D1=83=D0=BF =D0=B2 =D0=B7=D0=B0=
+=D0=BA=D1=80=D1=8B=D1=82=D1=8B=D0=B9 =D1=87=D0=B0=D1=82 =D1=81 =D0=BF=D1=80=
+=D0=B5=D0=BF=D0=BE=D0=B4=D0=B0=D0=B2=D0=B0=D1=82=D0=B5=D0=BB=D0=B5=D0=BC</li>
+            </ul>
+
+            <div class=3D"speaker-card">
+                <div class=3D"speaker-name">=F0=9F=91=A8=E2=80=8D=F0=9F=92=BC=
+ =D0=A1=D0=B5=D1=80=D0=B3=D0=B5=D0=B9 =D0=92=D0=BE=D0=BB=D0=BA=D0=BE=D0=B2</d=
+iv>
+                <div class=3D"speaker-title">Senior Data Scientist, =D0=9A=D0=
+=BE=D0=B4=D0=B0=D1=80=D0=B8=D1=83=D0=BC</div>
+                <div class=3D"speaker-bio">
+                    =D0=91=D0=BE=D0=BB=D0=B5=D0=B5 8 =D0=BB=D0=B5=D1=82 =D0=
+=BE=D0=BF=D1=8B=D1=82=D0=B0 =D0=B2 =D0=B0=D0=BD=D0=B0=D0=BB=D0=B8=D0=B7=D0=B5=
+ =D0=B4=D0=B0=D0=BD=D0=BD=D1=8B=D1=85 =D0=B8 =D0=BC=D0=B0=D1=88=D0=B8=D0=BD=
+=D0=BD=D0=BE=D0=BC =D0=BE=D0=B1=D1=83=D1=87=D0=B5=D0=BD=D0=B8=D0=B8. =D0=9F=
+=D1=80=D0=BE=D0=B2=D0=B5=D0=BB =D0=B1=D0=BE=D0=BB=D0=B5=D0=B5 50 =D0=B2=D0=B5=
+=D0=B1=D0=B8=D0=BD=D0=B0=D1=80=D0=BE=D0=B2 =D0=B8 =D0=BE=D0=B1=D1=83=D1=87=D0=
+=B8=D0=BB =D0=B1=D0=BE=D0=BB=D0=B5=D0=B5 5000 =D1=81=D1=82=D1=83=D0=B4=D0=B5=
+=D0=BD=D1=82=D0=BE=D0=B2. =D0=90=D0=B2=D1=82=D0=BE=D1=80 =D0=BF=D0=BE=D0=BF=
+=D1=83=D0=BB=D1=8F=D1=80=D0=BD=D0=BE=D0=B3=D0=BE =D0=B1=D0=BB=D0=BE=D0=B3=D0=
+=B0 =D0=BE Python =D0=B8 data science.
+                </div>
+            </div>
+
+            <div class=3D"note">
+                =E2=84=B9=EF=B8=8F <strong>=D0=92=D0=B0=D0=B6=D0=BD=D0=BE:</s=
+trong> =D0=94=D0=BB=D1=8F =D1=83=D1=87=D0=B0=D1=81=D1=82=D0=B8=D1=8F =D0=B2=
+=D0=B0=D0=BC =D0=BF=D0=BE=D0=BD=D0=B0=D0=B4=D0=BE=D0=B1=D0=B8=D1=82=D1=81=D1=
+=8F =D0=BA=D0=BE=D0=BC=D0=BF=D1=8C=D1=8E=D1=82=D0=B5=D1=80 =D1=81 =D1=83=D1=
+=81=D1=82=D0=B0=D0=BD=D0=BE=D0=B2=D0=BB=D0=B5=D0=BD=D0=BD=D1=8B=D0=BC Python =
+3.8+ =D0=B8 =D0=B1=D1=80=D0=B0=D1=83=D0=B7=D0=B5=D1=80. =D0=A0=D0=B5=D0=BA=D0=
+=BE=D0=BC=D0=B5=D0=BD=D0=B4=D1=83=D0=B5=D0=BC =D0=B7=D0=B0=D1=80=D0=B0=D0=BD=
+=D0=B5=D0=B5 =D1=83=D1=81=D1=82=D0=B0=D0=BD=D0=BE=D0=B2=D0=B8=D1=82=D1=8C Jup=
+yter Notebook.
+            </div>
+
+            <center>
+                <a href=3D"https://click.mailerlite.com/link/c/rzcWnSooS2cIAr=
+1ItclewwqFHYZPRVKPXBo6j1ETfFrWTC6qf1oO2hZIZdGriulq6ReKHU3s976HhJiX67RjgBQy5Iy=
+6GkW4cmPoQK4X3TxsrY" class=3D"cta-button">=F0=9F=8E=93 =D0=97=D0=B0=D1=80=D0=
+=B5=D0=B3=D0=B8=D1=81=D1=82=D1=80=D0=B8=D1=80=D0=BE=D0=B2=D0=B0=D1=82=D1=8C=
+=D1=81=D1=8F =D0=BD=D0=B0 =D0=B2=D0=B5=D0=B1=D0=B8=D0=BD=D0=B0=D1=80</a>
+                <a href=3D"https://click.mailerlite.com/link/c/CpEBS14RwjtvTI=
+2FYlyWxB85vqMfUCmDA-PBKsMxV0FHhpU2VTidtybSmba_xPvUmadAx3vA3htNt_U4uH-46UruR2Z=
+7GhMrN69CJcvExOoPvM" class=3D"cta-button cta-button-secondary">=D0=A3=D0=B7=
+=D0=BD=D0=B0=D1=82=D1=8C =D0=BE =D0=BA=D1=83=D1=80=D1=81=D0=B0=D1=85</a>
+            </center>
+
+            <p style=3D"color: #666; font-size: 13px; text-align: center; mar=
+gin-top: 20px;">
+                =D0=92=D0=BE=D0=BF=D1=80=D0=BE=D1=81=D1=8B? =D0=9D=D0=B0=D0=
+=BF=D0=B8=D1=88=D0=B8=D1=82=D0=B5 =D0=BD=D0=B0=D0=BC: <a href=3D"mailto:suppo=
+rt@codarium.ru" style=3D"color: #4f46e5;">support@codarium.ru</a>
+            </p>
+        </div>
+
+        <div class=3D"footer">
+            <p><strong>=D0=9E=D0=BD=D0=BB=D0=B0=D0=B9=D0=BD-=D1=88=D0=BA=D0=
+=BE=D0=BB=D0=B0 =D0=9A=D0=BE=D0=B4=D0=B0=D1=80=D0=B8=D1=83=D0=BC</strong></p>
+            <p>=D0=9E=D0=B1=D1=83=D1=87=D0=B5=D0=BD=D0=B8=D0=B5 =D0=BF=D1=80=
+=D0=BE=D0=B3=D1=80=D0=B0=D0=BC=D0=BC=D0=B8=D1=80=D0=BE=D0=B2=D0=B0=D0=BD=D0=
+=B8=D1=8E =D0=B8 =D0=B0=D0=BD=D0=B0=D0=BB=D0=B8=D1=82=D0=B8=D0=BA=D0=B5 =D0=
+=B4=D0=B0=D0=BD=D0=BD=D1=8B=D1=85</p>
+            <p><a href=3D"https://click.mailerlite.com/link/c/wvRxmYXI9iIlPBr=
+IrJQptqOTGlbH2UzvG6OQmuH2XOyWM1tr_nwBydWv-XeekZix9AAnKTfHnhUKyGo7DJD60RVqGDyT=
+ydAVIIRlCfwMbfQk_5">codarium.ru</a></p>
+            <p style=3D"margin-top: 15px;">=C2=A9 2026 =D0=9A=D0=BE=D0=B4=D0=
+=B0=D1=80=D0=B8=D1=83=D0=BC. =D0=92=D1=81=D0=B5 =D0=BF=D1=80=D0=B0=D0=B2=D0=
+=B0 =D0=B7=D0=B0=D1=89=D0=B8=D1=89=D0=B5=D0=BD=D1=8B.</p>
+        </div>
+    </div>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" border=3D"0"><tr><td align=3D"center" style=3D"padding:20px;font-family:Ar=
+ial,sans-serif;font-size:11px;line-height:150%;color:#8a8a8a">You received th=
+is email because you subscribed to codarium.<br><a href=3D"https://click.mail=
+erlite.com/link/c/ephaGWk06UWLDRBlfMrObrKo3pbRrajgRHjSg_AuEeg-9AbWgFOjxRe956P=
+KVVktvzGMf76KCQWHM2j4XyorJ1u2WsxLq37AitDAlwDCRpdBnz" style=3D"color:#8a8a8a">=
+Unsubscribe</a> | <a href=3D"https://click.mailerlite.com/link/c/GqZxoagKoKkW=
+ZmeQ-i8hR6qDgpS2R_IN4L5zdNrrAlyTiFtHe6ir8wjfyxSaq51HLIc1CkqG2nY2J4jgRfHzTb_JB=
+IcoqnWg0L1iJ_62X_283N" style=3D"color:#8a8a8a">Manage preferences</a></td></t=
+r></table><img src=3D"https://click.mailerlite.com/link/o/9rSRAdiQ09gZBbuuT9b=
+2_v1oI19p9Q3_NJegxMGjGFavNRJPdqvN88FkfxEJYFYajVcjbSdIETA65pUvh_f3IRdvz2LWbRph=
+3dbBMJoNKoiWD-" width=3D"1" height=3D"1" border=3D"0" alt=3D"" style=3D"heigh=
+t:1px !important;width:1px !important;border-width:0 !important;margin:0 !imp=
+ortant;padding:0 !important"></body>
+</html>

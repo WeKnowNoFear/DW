@@ -1,0 +1,186 @@
+From: newsletter@raw.githubusercontent.com
+Subject: Starter Email Boilerplate - Basic example
+X-Source-URL: =?utf-8?q?https=3A//raw=2Egithubusercontent=2Ecom/blocksedit/s?=
+ =?utf-8?q?tarter-email-template/b38a192760dedfd1755e959bd38a2318fb57f58a/Ex?=
+ =?utf-8?q?ample?= Email Types/basic.html
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en" dir=3D"ltr" xmlns:v=3D"urn:schemas-microsoft-com:vml" xmlns=
+:o=3D"urn:schemas-microsoft-com:office:office">
+<head>
+  <meta charset=3D"utf-8">
+  <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1,=
+ user-scalable=3Dyes">
+  <meta name=3D"color-scheme" content=3D"light dark">
+  <title>Starter Email Boilerplate - Basic example</title>
+  <!--[if mso]>
+  <noscript>
+    <xml>
+      <o:OfficeDocumentSettings>
+        <o:PixelsPerInch>96</o:PixelsPerInch>
+      </o:OfficeDocumentSettings>
+    </xml>
+  </noscript>
+  <![endif]-->
+  <style>
+/* Dark mode settings */
+    :root {
+      color-scheme: light dark;
+    }
+
+/* Reset */
+    html, body {
+      margin: 0 auto !important;
+      padding: 0 !important;
+      height: 100% !important;
+      width: 100% !important;
+    }
+    .main {
+      box-sizing: border-box;
+    }
+
+/* Responsive adjustments */
+    @media screen and (max-width: 480px) {
+      .column {
+        display: block !important;
+        width: 100% !important;
+        box-sizing: border-box;
+        padding: 0 14px 14px 14px !important;
+      }
+      .column:last-child {
+        padding-bottom: 0 !important;
+      }
+      .column.alt {
+        padding-top: 14px !important;
+        padding-bottom: 0 !important;
+      }
+      .column.alt:last-child {
+        padding-bottom: 14px !important;
+      }
+      .column img.fill {
+        width: 100% !important;
+        height: auto !important;
+      }
+      .icons .column {
+        width: 50% !important;
+        float: left;
+      }
+      .icons .column:nth-child(3) {
+        padding-bottom: 0 !important;
+      }
+      .icons .column.alt:nth-child(3) {
+        padding-bottom: 14px !important;
+      }
+    }
+
+/* Dark mode adjustments */
+    @media (prefers-color-scheme: dark) {
+      body, .wrapper {
+        background-color: #222 !important;
+      }
+      h1, h2, h3, p, ul li, code {
+        color: #f1f1f1 !important;
+      }
+      .column.alt {
+        background-color: #1b1b1b !important;
+      }
+      .btn a {
+        background: #a6a6a6 !important;
+        color: #404040 !important;
+      }
+    }
+  </style>
+</head>
+<body style=3D"background: #ffffff;">
+  <div style=3D"display: none;">&nbsp;</div>
+  <div role=3D"article" lang=3D"en" dir=3D"ltr" class=3D"wrapper" style=3D"ba=
+ckground: #ffffff; font-size: 16px; font-family: Helvetica Neue, Helvetica, A=
+rial, sans-serif;">
+
+    <!--[if true]>
+    <table role=3D"presentation" style=3D"width: 600px;" align=3D"center"><tr=
+><td>
+    <![endif]-->
+    <div class=3D"main" style=3D"max-width: 600px; margin: 0 auto;">
+
+<!-- Header -->
+
+      <div class=3D"content" style=3D"margin: 0; font-family: Helvetica Neue,=
+ Helvetica, Arial, sans-serif; font-size: 18px; line-height: 24px; color: #33=
+3333; text-align: left; font-weight: 300;">
+
+        <div style=3D"width: 100%; height: 14px">&nbsp;</div>
+        <div class=3D"column" style=3D"text-align: center;">
+          <img height=3D"auto" src=3D"https://dummyimage.com/400x160/60bcde/f=
+fffff&text=3DLogo" width=3D"200" alt=3D"" style=3D"display: block; margin: 0 =
+auto; width: 200px; height: auto;">
+          <h1 style=3D"margin: 0; font-family: Georgia, Times New Roman, seri=
+f; font-size: 18px; line-height: 24px; color: #333333; text-align: center; fo=
+nt-weight: normal;">Tagline/title</h1>
+        </div>
+
+<!-- Content -->
+
+        <div style=3D"width: 100%; height: 28px">&nbsp;</div><div class=3D"co=
+lumn" style=3D"text-align: center;">
+          <div>
+            <h2 style=3D"margin: 0; margin-bottom: 10px; font-family: Georgia=
+, Times New Roman, serif; font-size: 28px; line-height: 32px; color: #333333;=
+ font-weight: normal;">Headline/primary title text</h2>
+          </div>
+          <p style=3D"margin: 0; margin-bottom: 10px; font-family: Helvetica =
+Neue, Helvetica, Arial, sans-serif;">Text copy goes here. Sometimes it includ=
+es email provider tokens to pull in audience info, like Alex. And some additi=
+onal text that may also include a <a href=3D"https://blocksedit.us5.list-mana=
+ge.com/track/click?u=3D54a6bcd99d57ab98c21a8c6ff&amp;id=3D195e920638&amp;e=3D=
+417bd15247" style=3D"text-decoration: underline; color: #1467ac;">link</a>.</=
+p>
+          <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"pre=
+sentation" class=3D"btn" style=3D"display: inline-block; margin: 0px auto; bo=
+rder-collapse: separate; border-radius: 50px; line-height: 100%;">
+            <tbody style=3D"display: inline-block;">
+              <tr>
+                <td style=3D"display: inline-block; border: none; border-radi=
+us: 50px; cursor: auto; mso-padding-alt: 12px 25px; background: #333333;"><a =
+href=3D"https://blocksedit.us5.list-manage.com/track/click?u=3D54a6bcd99d57ab=
+98c21a8c6ff&amp;id=3D291a386624&amp;e=3D417bd15247" style=3D"margin: 0; displ=
+ay: inline-block; border-radius: 50px; padding: 12px 25px; background: #33333=
+3; color: #ffffff; font-family: Helvetica,Arial,sans-serif; font-size: 18px; =
+font-weight: 400; line-height: 1; text-decoration: none; mso-padding-alt: 0px=
+; text-align: center;" target=3D"_blank">Call to Action</a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+      </div>
+
+<!-- Footer -->
+
+      <div style=3D"margin: 30px 20px;">
+        <p style=3D"font-family: Helvetica Neue, Helvetica, Arial, sans-serif=
+; font-size: 14px; line-height: 18px; color: #333333; text-align:center">
+          Reason for email being sent.<br>Mailing address<br>
+          <a href=3D"https://blocksedit.us5.list-manage.com/track/click?u=3D5=
+4a6bcd99d57ab98c21a8c6ff&amp;id=3Db52431bae2&amp;e=3D417bd15247" target=3D"_b=
+lank" style=3D"color: #1467ac; text-decoration: underline;">Unsubscribe</a>
+        </p>
+      </div>
+
+    </div>
+    <!--[if true]>
+    </td></tr></table>
+    <![endif]-->
+
+  </div>
+
+<img src=3D"https://blocksedit.us5.list-manage.com/track/open.php?u=3D54a6bcd=
+99d57ab98c21a8c6ff&amp;id=3Db139026283&amp;e=3D417bd15247" width=3D"1" height=
+=3D"1" border=3D"0" alt=3D"" style=3D"height:1px !important;width:1px !import=
+ant;border-width:0 !important;margin:0 !important;padding:0 !important"></bod=
+y>
+</html>

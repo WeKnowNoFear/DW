@@ -1,0 +1,75 @@
+From: Brightpath Labs <noreply@brightpathlabs.io>
+To: customer@example.com
+Subject: Updates to our Terms of Use and Privacy Policy
+Date: Tue, 06 Oct 2026 08:40:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Brightpath Labs: Updates to our Terms</title>
+  <style type="text/css">
+    #outlook a { padding: 0; }
+    body { width: 100% !important; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; margin: 0; padding: 0; }
+    table td { border-collapse: collapse; }
+    table { border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
+    img { outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; border: none; }
+    a img { border: none; }
+    p { margin: 1em 0; }
+    h1, h2, h3, h4, h5, h6 { color: black !important; }
+    a { color: #336699; }
+    @media only screen and (max-device-width: 480px) {
+      table[class="w320"] { width: 320px !important; }
+    }
+  </style>
+</head>
+<body style="margin:0; padding:0; background-color:#F4F4F4;">
+  <table cellpadding="0" cellspacing="0" border="0" width="100%" id="backgroundTable" style="background-color:#F4F4F4;">
+    <tr>
+      <td align="center" valign="top">
+        <table cellpadding="0" cellspacing="0" border="0" width="600" class="w320" style="font-family:Helvetica, Arial, sans-serif; font-size:14px; color:#222222;">
+          <tr>
+            <td style="background-color:#0F2A3F; padding:18px 24px;">
+              <table cellpadding="0" cellspacing="0" border="0" width="100%">
+                <tr>
+                  <td align="left" style="font-family:Helvetica, Arial, sans-serif; font-size:20px; font-weight:bold; color:#FFFFFF;">Brightpath Labs</td>
+                  <td align="right" style="font-family:Helvetica, Arial, sans-serif; font-size:12px; color:#9FB7C9;">Account notice</td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td style="background-color:#FFFFFF; padding:28px 24px; border-bottom:1px solid #E5E5E5;">
+              <h1 style="margin:0 0 16px 0; font-family:Helvetica, Arial, sans-serif; font-size:26px; line-height:110%; color:#0F2A3F;">We are updating our Terms of Use and Privacy Policy</h1>
+              <p style="margin:0 0 14px 0; line-height:150%;">Hello,</p>
+              <p style="margin:0 0 14px 0; line-height:150%;">Starting <strong>November 1, 2026</strong>, our Terms of Use and Privacy Policy will change. The main updates cover how we store project data in EU regions, how long activity logs are kept (now 90 days instead of 180), and the new export tools for shared workspaces.</p>
+              <p style="margin:0 0 14px 0; line-height:150%;">Nothing changes in how you sign in or how your billing works. You don't need to take any action to keep using Brightpath Labs.</p>
+              <table cellpadding="0" cellspacing="0" border="0" style="margin:22px 0;">
+                <tr>
+                  <td align="center" bgcolor="#0F2A3F" style="border-radius:3px;">
+                    <a href="https://brightpathlabs.io/legal/changes" target="_blank" style="display:inline-block; padding:12px 24px; font-family:Helvetica, Arial, sans-serif; font-size:15px; color:#FFFFFF; text-decoration:none;">Read the full changes</a>
+                  </td>
+                </tr>
+              </table>
+              <p style="margin:0 0 14px 0; line-height:150%;">If you do not agree with the updated terms, you can close your account before November 1 from the settings page. Questions? Reply to this email or write to <a href="mailto:legal@brightpathlabs.io">legal@brightpathlabs.io</a>.</p>
+              <p style="margin:0; line-height:150%;">Thanks for building with us,<br />The Brightpath Labs team</p>
+            </td>
+          </tr>
+          <tr>
+            <td style="background-color:#F4F4F4; padding:18px 24px; font-family:Helvetica, Arial, sans-serif; font-size:12px; line-height:150%; color:#777777;">
+              <a href="https://brightpathlabs.io" style="color:#336699;">brightpathlabs.io</a> &nbsp;|&nbsp; <a href="https://brightpathlabs.io/status" style="color:#336699;">Status</a> &nbsp;|&nbsp; <a href="https://brightpathlabs.io/support" style="color:#336699;">Support</a>
+              <br /><br />
+              Brightpath Labs Inc., 880 Mercer Street, Suite 400, Portland, OR 97209, USA<br />
+              <a href="https://brightpathlabs.io/unsubscribe" style="color:#336699;">Unsubscribe</a> from non-essential emails. You will still get account notices.
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

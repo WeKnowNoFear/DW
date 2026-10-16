@@ -1,0 +1,67 @@
+From: Planly <updates@planly.com>
+To: priya.nair@example.com
+Subject: New in Planly: Gantt view, dark mode and Slack integration
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What's new in Planly</title>
+<style>
+  body { margin:0; padding:0; background:#f3f4f8; font-family: -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color:#1f2430; }
+  img { border:0; display:block; max-width:100%; height:auto; }
+  @media only screen and (max-width:480px) {
+    .pad { padding:24px 20px !important; }
+    h1 { font-size:26px !important; }
+  }
+</style>
+</head>
+<body>
+<div style="display:none;max-height:0;overflow:hidden;">Three updates to help your team plan, focus and stay in sync.</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#f3f4f8;">
+<tr><td align="center" style="padding:24px 12px;">
+<table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" style="max-width:600px;width:100%;background:#ffffff;border-radius:12px;">
+  <tr><td class="pad" style="padding:28px 40px 0 40px;">
+    <a href="https://planly.com" style="font-size:22px;font-weight:700;color:#4f46e5;text-decoration:none;">&#9632; Planly</a>
+  </td></tr>
+  <tr><td class="pad" style="padding:24px 40px 8px 40px;">
+    <p style="margin:0 0 8px 0;font-size:13px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:#4f46e5;">Product update &middot; October 2026</p>
+    <h1 style="margin:0 0 12px 0;font-size:30px;line-height:1.2;color:#111827;">Plan the big picture. Work in the dark. Stay in the loop.</h1>
+    <p style="margin:0;font-size:16px;line-height:1.6;color:#4b5563;">Hi Priya, we've shipped three of your most-requested features. Here's a quick look.</p>
+  </td></tr>
+  <tr><td class="pad" style="padding:20px 40px;">
+    <a href="https://planly.com/whats-new"><img src="https://cdn.planly.com/email/2026-10/gantt-screenshot.png" width="520" alt="Screenshot of the new Planly Gantt view showing a project timeline with dependencies" style="width:100%;border-radius:8px;border:1px solid #e5e7eb;"></a>
+  </td></tr>
+  <tr><td class="pad" style="padding:8px 40px 4px 40px;">
+    <h2 style="margin:0 0 6px 0;font-size:19px;color:#111827;">&#128197; Gantt view</h2>
+    <p style="margin:0 0 20px 0;font-size:15px;line-height:1.6;color:#4b5563;">See every task on a timeline. Drag to reschedule, link dependencies, and spot conflicts before they become delays.</p>
+    <h2 style="margin:0 0 6px 0;font-size:19px;color:#111827;">&#127769; Dark mode</h2>
+    <p style="margin:0 0 20px 0;font-size:15px;line-height:1.6;color:#4b5563;">Easier on the eyes during late sprints. Switch manually or let Planly follow your system setting.</p>
+    <h2 style="margin:0 0 6px 0;font-size:19px;color:#111827;">&#128172; Slack integration</h2>
+    <p style="margin:0 0 8px 0;font-size:15px;line-height:1.6;color:#4b5563;">Get task updates in the channels you already use, and create tasks straight from a Slack message with <code style="background:#f3f4f6;padding:2px 5px;border-radius:4px;">/planly</code>.</p>
+  </td></tr>
+  <tr><td align="center" style="padding:24px 40px 12px 40px;">
+    <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>
+      <td align="center" bgcolor="#4f46e5" style="border-radius:8px;">
+        <a href="https://planly.com/whats-new?utm_source=email&amp;utm_campaign=oct-2026" style="display:inline-block;padding:14px 32px;font-size:16px;font-weight:600;color:#ffffff;text-decoration:none;border-radius:8px;">See what's new</a>
+      </td>
+    </tr></table>
+  </td></tr>
+  <tr><td align="center" class="pad" style="padding:8px 40px 32px 40px;">
+    <p style="margin:0;font-size:14px;color:#6b7280;">Questions? Just reply to this email or visit our <a href="https://planly.com/help" style="color:#4f46e5;">Help Center</a>.</p>
+  </td></tr>
+  <tr><td align="center" style="background:#f9fafb;padding:24px 40px;border-radius:0 0 12px 12px;font-size:12px;line-height:1.6;color:#9ca3af;">
+    Planly, Inc. &middot; 500 Howard Street, San Francisco, CA 94105<br>
+    <a href="https://planly.com/settings/notifications" style="color:#9ca3af;">Email preferences</a> &middot;
+    <a href="https://planly.com/unsubscribe" style="color:#9ca3af;">Unsubscribe</a>
+  </td></tr>
+</table>
+</td></tr>
+</table>
+</body>
+</html>

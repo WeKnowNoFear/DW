@@ -1,0 +1,1102 @@
+From: newsletter@eocampaign1.com
+Subject:
+X-Source-URL: =?utf-8?q?https=3A//eocampaign1=2Ecom/web-version=3Fp=3D9e52ba?=
+ =?utf-8?q?52-0b84-11ee-b0a8-29a574660e76=26pt=3Dcampaign=26t=3D1686990855?=
+ =?utf-8?q?=26s=3D2875fc4565dff0849e700cb604a17c1e140e992c9ff5fd8a61435b9d18?=
+ =?utf-8?q?f05ba1?=
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3=
+.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html prefix=3D"og: https://ogp.me/ns#"><head>
+    <meta charset=3D"UTF-8">
+
+    <!-- Sets size and scale of the viewport. -->
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width" initial-scale=3D=
+"1">
+
+    <!-- IE=3DEdge makes good things happen on Windows Phones. -->
+    <!--[if !mso]>
+        <meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge">
+    <![endif]-->
+
+    <!-- Disables auto-scaling in iOS Mail 10. -->
+    <meta name=3D"x-apple-disable-message-reformatting">
+
+    <!-- Will display in auto-preview area in some clients. -->
+    <title></title>
+
+    <!-- Desktop Outlook defaults to Times New Roman. Forces a less obscene f=
+allback font. -->
+    <!--[if mso]>
+        <style>
+            * { font-family: sans-serif !important; }
+        </style>
+    <![endif]-->
+
+    <!-- Webfont reference. -->
+    <!--[if !mso]><!-->
+    <link href=3D"https://fonts.googleapis.com/css?family=3DSource+Sans+Pro:4=
+00,700" rel=3D"stylesheet">
+    <!--<![endif]-->
+
+    <style>
+        /* Box sizing. Gets decent support. */
+
+        *,
+        *:after,
+        *:before {
+            -webkit-box-sizing: border-box;
+            -moz-box-sizing: border-box;
+            box-sizing: border-box;
+        }
+        /* Prevents small text resizing. */
+
+        * {
+            -ms-text-size-adjust: 100%;
+            -webkit-text-size-adjust: 100%;
+        }
+        /* Basic reset. Removes default spacing around emails in various clie=
+nts. */
+
+        html,
+        body,
+        .document {
+            width: 100% !important;
+            height: 100% !important;
+            margin: 0;
+            padding: 0;
+        }
+        /* Improves text rendering when supported. */
+
+        body {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            text-rendering: optimizeLegibility;
+        }
+        /* Centers email to device width in Android 4.4. */
+
+        div[style*=3D"margin: 16px 0"] {
+            margin: 0 !important;
+        }
+        /* Removes added spacing within tables in Outlook. */
+
+        table,
+        td {
+            mso-table-lspace: 0pt;
+            mso-table-rspace: 0pt;
+        }
+        /* Removes added spacing within tables in WebKit. */
+
+        table {
+            border-spacing: 0;
+            border-collapse: collapse;
+            table-layout: fixed;
+            margin: 0 auto;
+        }
+        /* Responsive images. Improves rendering of scaled images in IE. */
+
+        img {
+            -ms-interpolation-mode: bicubic;
+            max-width: 100%;
+            border: 0;
+        }
+        /* Overrules triggered links in iOS. */
+
+        *[x-apple-data-detectors] {
+            color: inherit !important;
+            text-decoration: none !important;
+        }
+        /* Overrules triggered links in Gmail. */
+
+        .x-gmail-data-detectors,
+        .x-gmail-data-detectors *,
+        .aBn {
+            border-bottom: 0 !important;
+            cursor: default !important;
+        }
+
+        /* Define font */
+        body,
+        html,
+        td {
+            font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;/* Fo=
+nt family */
+            color: rgb(0, 0, 0);/* Font color */
+        }
+        a, .container a{
+        color: #1a1a1a; /* Link color */
+        text-decoration: underline; /* Link decoration */
+        }
+        /* Media queries o' doom. */
+
+        @media screen and (max-width: 450px) {
+            /* Transitions container to a fluid layout. */
+            .container {
+                width: 100%;
+                margin: auto;
+            }
+            /* Collapses table cells into full-width rows. */
+            .stack {
+                display: block!important;
+                width: 100%!important;
+                max-width: 100%!important;
+            }
+            /* Centers and expands CTA. */
+            .eo-button{
+                width: 100%!important;
+                text-align: center;
+                margin: auto!important;
+            }
+            .eo-button td, .eo-button tr {
+                display: block!important;
+            }
+        }
+    </style>
+    <style type=3D"text/css">
+        /* Froala specific styling to make the link take wrapper styling */
+        span > a {
+            color: inherit !important;
+        }
+        [eo-block-default=3D"button"] {
+            background-color: #FFCCCC;
+            color: #1a1a1a;
+            padding: 15px;
+            font-size: 13px;
+         }
+         [eo-block-default=3D"title"] {
+            font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+            font-size: 20px;
+            color: #1a1a1a;
+         }
+         [eo-block-default=3D"text"] {
+            font-family: "Times New Roman", Times, Baskerville, Georgia, seri=
+f;
+            font-size: 15px;
+            color: #848484;
+         }
+    </style>
+<meta name=3D"robots" content=3D"noindex,nofollow"></head>
+
+<body style=3D'color: rgb(0, 0, 0); font-family: Arial, "Helvetica Neue", Hel=
+vetica, sans-serif; font-size: 16px; background-color: #eee7e7;'><div style=
+=3D"display: none; max-height: 0px; overflow: hidden;">
+        Gig economy news &amp; analysis
+    </div>
+   =20
+    <div style=3D"display: none; max-height: 0px; overflow: hidden;">&nbsp;&z=
+wnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&=
+nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;=
+&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj=
+;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbs=
+p;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nb=
+sp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&z=
+wnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&=
+nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;=
+&zwnj;&nbsp;</div>
+
+    <table class=3D"document" align=3D"center">
+        <tbody>
+            <tr>
+                <td valign=3D"top">
+                   =20
+                    <table role=3D"presentation" cellspacing=3D"0" cellpaddin=
+g=3D"0" align=3D"center" width=3D"700" class=3D"container">
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <table role=3D"presentation" cellspacing=
+=3D"0" cellpadding=3D"0" align=3D"center" width=3D"100%">
+                                       =20
+                                        <tbody>
+                                            <tr>
+                                                <td class=3D"container" style=
+=3D"background-color: #ffffff;" bgcolor=3D"#ffffff">
+                                                    <table width=3D"100%">
+                                                        <tbody>
+                                                            <tr>
+                                                                <td class=3D"=
+container">
+                                                                    <table cl=
+ass=3D"container" align=3D"center" cellpadding=3D"0" cellspacing=3D"0" style=
+=3D"margin-bottom: 0px; padding-top: 5px; padding-bottom: 5px; background-col=
+or: #F3F3F4;" bgcolor=3D"#F3F3F4" width=3D"100%">
+    <tbody>
+        <tr>
+            <td width=3D"100%" class=3D"container" style=3D"padding: 0px;"><t=
+able role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" align=3D"cente=
+r" width=3D"100%" bgcolor>
+    <tbody>
+        <tr>
+            <td class=3D"container" style=3D"padding-top: 15px; padding-botto=
+m: 15px;">
+                <div class=3D"text-block"><div style=3D"text-align: center;">=
+<span class=3D"eo-link-wrapper" style=3D'font-family: Arial, "Helvetica Neue"=
+, Helvetica, sans-serif; font-size: 13px;'><a href=3D"https://braveneweurope.=
+com/the-gig-economy-project" target=3D"_blank">Website</a></span><span style=
+=3D'font-family: Arial, "Helvetica Neue", Helvetica, sans-serif; font-size: 1=
+3px;'> | </span><span class=3D"eo-link-wrapper" style=3D'font-family: Arial, =
+"Helvetica Neue", Helvetica, sans-serif; font-size: 13px;'><a href=3D"https:/=
+/twitter.com/project_gig" target=3D"_blank">Twitter</a></span><span style=3D'=
+font-family: Arial, "Helvetica Neue", Helvetica, sans-serif; font-size: 13px;=
+'> | GEP@Braveneweurope.com | </span><span class=3D"eo-link-wrapper" style=3D=
+'font-family: Arial, "Helvetica Neue", Helvetica, sans-serif; font-size: 13px=
+;'><a href=3D"https://braveneweurope.com/gig-economy-project" target=3D"_blan=
+k">Subscribe</a></span></div></div>
+            </td>
+        </tr>
+    </tbody>
+</table></td>
+        </tr>
+    </tbody>
+</table><table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" alig=
+n=3D"center" width=3D"100%" bgcolor>
+                                                                        <tbod=
+y>
+                                                                            <=
+tr>
+                                                                             =
+   <td style=3D"padding: 20px 15px;">
+                                                                             =
+       <table class=3D"container" align=3D"center" cellpadding=3D"0" cellspac=
+ing=3D"0" width=3D"100%" style=3D"margin-bottom: 5px; margin-top: 5px;" bgcol=
+or>
+                                                                             =
+           <tbody>
+                                                                             =
+               <tr>
+                                                                             =
+                   <td align=3D"center" class=3D"hero" style=3D"border-collap=
+se: collapse; border-spacing: 0; margin: 0;padding: 0;" valign=3D"top">
+                                                                             =
+                       <a href=3D"https://eocampaign1.com/web-version?p=3D9e5=
+2ba52-0b84-11ee-b0a8-29a574660e76&amp;pt=3Dcampaign&amp;t=3D1686990855&amp;s=
+=3D2875fc4565dff0849e700cb604a17c1e140e992c9ff5fd8a61435b9d18f05ba1"><img src=
+=3D"https://gallery.eomail5.com/8336bedf-4af9-11ed-afd1-0607cdff6e39%2F168693=
+9861772-eu+decision+making+process.jpeg" alt=3D"Logo" width=3D"313" style=3D"=
+width: 47%; max-width: 100%; object-fit: cover; padding: 0px; outline: none; =
+border: none; display: block;"></a>
+                                                                             =
+                   </td>
+                                                                             =
+               </tr>
+                                                                             =
+           </tbody>
+                                                                             =
+       </table>
+                                                                             =
+   </td>
+                                                                            <=
+/tr>
+                                                                        </tbo=
+dy>
+                                                                    </table>
+                                                                </td>
+                                                            </tr>
+                                                        </tbody>
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                           =20
+                                            <tr style=3D"background-color: #f=
+fffff;">
+                                                <td class=3D"container">
+
+                                                    <table class=3D"container=
+" align=3D"center" cellpadding=3D"0" cellspacing=3D"0" style=3D"margin-bottom=
+: 0px; padding-top: 5px; padding-bottom: 5px;" bgcolor width=3D"100%">
+    <tbody>
+        <tr>
+            <td width=3D"100%" class=3D"container" style=3D"padding: 0px 20px=
+ 15px;"><table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" alig=
+n=3D"center" width=3D"100%" bgcolor>
+    <tbody><tr>
+        <td width=3D"100%" style=3D'text-decoration: none; padding-top: 15px;=
+ padding-bottom: 15px; font-size: 20px; color: rgb(26, 26, 26); font-family: =
+Arial, "Helvetica Neue", Helvetica, sans-serif;' class=3D"container text-bloc=
+k"><h1 style=3D"margin-top: 0px; margin-bottom: 0px; font-size: 26px; line-he=
+ight: 34px; text-align: center;"><span class=3D"eo-link-wrapper" style=3D'fon=
+t-family: Arial, "Helvetica Neue", Helvetica, sans-serif; font-size: 30px;'><=
+a href=3D"https://eocampaign1.com/web-version?p=3D9e52ba52-0b84-11ee-b0a8-29a=
+574660e76&amp;pt=3Dcampaign&amp;t=3D1686990855&amp;s=3D2875fc4565dff0849e700c=
+b604a17c1e140e992c9ff5fd8a61435b9d18f05ba1" target=3D"_blank">Where are we no=
+w and what's left to go with the Platform Work Directive?</a></span></h1></td>
+    </tr>
+</tbody></table><table role=3D"presentation" cellspacing=3D"0" cellpadding=3D=
+"0" align=3D"center" width=3D"100%" bgcolor>
+    <tbody>
+        <tr>
+            <td class=3D"container" style=3D"padding-top: 15px; padding-botto=
+m: 15px;">
+                <div class=3D"text-block" style=3D"line-height: 125%; font-si=
+ze: 15px; color: rgb(148, 148, 148); font-family: 'Times New Roman', Times, B=
+askerville, Georgia, serif;"><span style=3D"background-color: rgb(255, 255, 2=
+55);"><span style=3D'color: rgb(0, 0, 0); font-family: Arial, "Helvetica Neue=
+", Helvetica, sans-serif;'>We are sure you have heard about the Council of th=
+e EU's Platform Work Directive </span></span><span class=3D"eo-link-wrapper" =
+style=3D'background-color: rgb(255, 255, 255); color: rgb(0, 0, 0); font-fami=
+ly: Arial, "Helvetica Neue", Helvetica, sans-serif;'><a href=3D"https://data.=
+consilium.europa.eu/doc/document/ST-10107-2023-INIT/en/pdf?utm_source=3Ddsms-=
+auto&amp;utm_medium=3Demail&amp;utm_campaign=3DRights+for+platform+workers%3a=
++Council+agrees+its+position" style=3D"color: inherit;" target=3D"_blank">agr=
+eement</a></span><span style=3D"background-color: rgb(255, 255, 255);"><span =
+style=3D'color: rgb(0, 0, 0); font-family: Arial, "Helvetica Neue", Helvetica=
+, sans-serif;'> by now. On Monday [12 June], the 27 member-states finally set=
+tled on a position which was a year and a half and three presidencies (France=
+, Czech Republic and Sweden) in the making. You can read our full report on t=
+he agreement and the reaction to it </span></span><span class=3D"eo-link-wrap=
+per" style=3D'background-color: rgb(255, 255, 255); color: rgb(0, 0, 0); font=
+-family: Arial, "Helvetica Neue", Helvetica, sans-serif;'><a href=3D"https://=
+braveneweurope.com/gig-economy-project-eu-member-states-agree-platform-work-d=
+irective-position" style=3D"color: inherit;" target=3D"_blank">here</a></span=
+><span style=3D"background-color: rgb(255, 255, 255);"><span style=3D'color: =
+rgb(0, 0, 0); font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;'>.=
+</span></span><br><br><span style=3D"background-color: rgb(255, 255, 255);"><=
+span style=3D'color: rgb(0, 0, 0); font-family: Arial, "Helvetica Neue", Helv=
+etica, sans-serif;'>In this post, we will limit ourselves to an analysis of w=
+here we are now and what challenges are left for the Platform Work Directive =
+to become EU law. </span></span><br><br><span style=3D"background-color: rgb(=
+255, 255, 255);"><span style=3D'color: rgb(0, 0, 0); font-family: Arial, "Hel=
+vetica Neue", Helvetica, sans-serif;'>Firstly, the text of Council's position=
+ is, as </span></span><span class=3D"eo-link-wrapper" style=3D"background-col=
+or: rgb(255, 255, 255);"><a href=3D"https://eocampaign1.com/web-version?p=3D9=
+ccce986-007c-11ee-b25a-1f7c9986785c&amp;pt=3Dcampaign&amp;t=3D1685787522&amp;=
+s=3Ddf153dec42a3f0f0d7fd35aa1a87a87187cbe38a6aea158339b62cbafc554564" target=
+=3D"_blank"><span style=3D'color: rgb(0, 0, 0); font-family: Arial, "Helvetic=
+a Neue", Helvetica, sans-serif;'>we had suspected</span></a></span><span styl=
+e=3D"background-color: rgb(255, 255, 255);"><span style=3D'color: rgb(0, 0, 0=
+); font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;'> it would be=
+, defined by its derogations. Member-states do not have to apply the presumpt=
+ion of employment to "tax, criminal and social security proceedings", but can=
+ if they want to. They do not have to apply the presumption of employment at =
+all if national authorities are "verifying compliance with or enforcing legis=
+lation on their own initiative". The text increased the threshold for trigger=
+ing the presumption of employment from needing two out of five criteria to ne=
+eding three out of seven, an increase which makes it harder for the presumpti=
+on to be triggered, but it also makes it clear that member states can "introd=
+uce more favourable provisions" such as "a lower threshold for triggering the=
+ presumption". So it's a Platform Work Directive&nbsp;<em>&agrave; la carte <=
+/em>proposal<em>.</em></span></span><br><br><span style=3D"background-color: =
+rgb(255, 255, 255);"><span style=3D'color: rgb(0, 0, 0); font-family: Arial, =
+"Helvetica Neue", Helvetica, sans-serif;'>It's likely that this pick n' mix a=
+pproach was the only way of reconciling the deep divisions between the member=
+-states over the question of employment status. Three statements were publish=
+ed after the agreement, one from the eight 'blocking minority' of states whic=
+h had been pursuing a strong presumption of employment to </span></span><span=
+ class=3D"eo-link-wrapper" style=3D'background-color: rgb(255, 255, 255); col=
+or: rgb(0, 0, 0); font-family: Arial, "Helvetica Neue", Helvetica, sans-serif=
+;'><a href=3D"https://gouvernement.lu/dam-assets/documents/actualites/2023/06=
+-juin/12-engel-directive-travail-epsco/proposal-for-a-directive-of-the-europe=
+an-parliament-and-of-the-council-on-improving-working-conditions-in-platform-=
+work-joint-statement.pdf" style=3D"color: inherit;" target=3D"_blank">make it=
+ clear</a></span><span style=3D"background-color: rgb(255, 255, 255);"><span =
+style=3D'color: rgb(0, 0, 0); font-family: Arial, "Helvetica Neue", Helvetica=
+, sans-serif;'> they weren't very happy but wanted to keep the "legislative p=
+rocess on track", and two from </span></span><span class=3D"eo-link-wrapper" =
+style=3D'background-color: rgb(255, 255, 255); color: rgb(0, 0, 0); font-fami=
+ly: Arial, "Helvetica Neue", Helvetica, sans-serif;'><a href=3D"https://data.=
+consilium.europa.eu/doc/document/ST-10107-2023-ADD-1/en/pdf" style=3D"color: =
+inherit;" target=3D"_blank">Lithuania</a></span><span style=3D"background-col=
+or: rgb(255, 255, 255);"><span style=3D'color: rgb(0, 0, 0); font-family: Ari=
+al, "Helvetica Neue", Helvetica, sans-serif;'> and </span></span><span class=
+=3D"eo-link-wrapper" style=3D'background-color: rgb(255, 255, 255); color: rg=
+b(0, 0, 0); font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;'><a =
+href=3D"https://data.consilium.europa.eu/doc/document/ST-10107-2023-ADD-3/en/=
+pdf" style=3D"color: inherit;" target=3D"_blank">France</a>&nbsp;</span><span=
+ style=3D"background-color: rgb(255, 255, 255);"><span style=3D'color: rgb(0,=
+ 0, 0); font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;'>to expr=
+ess their view that they think a 'social dialogue' approach is still the best=
+ means of protecting platform workers, with the latter stating that "France..=
+.intends to preserve its </span></span><span class=3D"eo-link-wrapper" style=
+=3D'background-color: rgb(255, 255, 255); color: rgb(0, 0, 0); font-family: A=
+rial, "Helvetica Neue", Helvetica, sans-serif;'><a href=3D"https://eocampaign=
+1.com/web-version?p=3D870f3ace-98d3-11ed-bbe4-1f69b4be0305&amp;pt=3Dcampaign&=
+amp;t=3D1674341424&amp;s=3D6794ce9a4f90d485628cd947c7d12353dea7895e014458caf8=
+9fc79ce2da3bb8" style=3D"color: inherit;" target=3D"_blank">national model</a=
+></span><span style=3D"background-color: rgb(255, 255, 255);"><span style=3D'=
+color: rgb(0, 0, 0); font-family: Arial, "Helvetica Neue", Helvetica, sans-se=
+rif;'>", where platform workers are not employed. If it wasn't clear already,=
+ no member-states have changed their mind during this year and a half of nego=
+tiation, and have only compromised begrudgingly.</span></span><br><br><span s=
+tyle=3D"background-color: rgb(255, 255, 255);"><span style=3D'color: rgb(0, 0=
+, 0); font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;'>If the Co=
+uncil's  derogations remain in the final draft, we can be pretty sure that th=
+e Platform Work Directive will not establish a unified approach to the questi=
+on of employment status in platform work, which was the initial purpose of th=
+e Directive. On the other hand, the platform workers' movement will still hav=
+e room to press for as strong as possible presumption of employment in each c=
+ountry, and at the end of the day it's at the national level where government=
+s are elected and workers have most power to press political demands.&nbsp;</=
+span></span><br><br><span style=3D"background-color: rgb(255, 255, 255);"><sp=
+an style=3D'color: rgb(0, 0, 0); font-family: Arial, "Helvetica Neue", Helvet=
+ica, sans-serif;'>Secondly, it's clear that the next step in the process, the=
+ inter-institutional 'trilogue' negotiations between the European Parliament =
+and the Council of the EU to agree on a final text, will not be straight forw=
+ard. There is a large distance between what </span></span><span class=3D"eo-l=
+ink-wrapper" style=3D'background-color: rgb(255, 255, 255); color: rgb(0, 0, =
+0); font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;'><a href=3D"=
+https://braveneweurope.com/gig-economy-project-defeat-for-the-platform-lobby-=
+european-parliament-backs-stronger-platform-work-directive" style=3D"color: i=
+nherit;" target=3D"_blank">the Parliament </a></span><span style=3D"backgroun=
+d-color: rgb(255, 255, 255);"><span style=3D'color: rgb(0, 0, 0); font-family=
+: Arial, "Helvetica Neue", Helvetica, sans-serif;'>and the Council have propo=
+sed on the presumption of employment. Something will have to give, and it's a=
+lmost certain that both sides will have to make concessions for a text to be =
+agreed.&nbsp;</span></span><br><br><span style=3D"background-color: rgb(255, =
+255, 255);"><span style=3D'color: rgb(0, 0, 0); font-family: Arial, "Helvetic=
+a Neue", Helvetica, sans-serif;'>One wildcard in the trilogues will be the Sp=
+anish Presidency of the Council, which begins in July. As President of the Co=
+uncil, Spain will have a particularly powerful role to play in shaping the Co=
+uncil's negotiating position, but  from 23 July there may be a new government=
+ as the Spanish General Election takes place that day. Spain could swing from=
+ being the most pro-employment rights' state in the EU, as it is currently (S=
+pain's 'Riders Law' is similar to the European Parliament proposal for a gene=
+ral  presumption of employment) to being one of the most anti-employment righ=
+ts' state's, with the right-wing PP and far-right Vox - likely coalition part=
+ners - both actively against employment status for platform workers. Watch th=
+is space.</span></span><br><br><span style=3D"background-color: rgb(255, 255,=
+ 255);"><span style=3D'color: rgb(0, 0, 0); font-family: Arial, "Helvetica Ne=
+ue", Helvetica, sans-serif;'>So there are still twists and turns left to go i=
+n this very long and winding road which is the Platform Work Directive. But a=
+t least we can now see the finish line.</span></span><br><br><span style=3D"b=
+ackground-color: rgb(255, 255, 255);"><span style=3D'color: rgb(0, 0, 0); fon=
+t-family: Arial, "Helvetica Neue", Helvetica, sans-serif;'><em>Ben Wray, Gig =
+Economy Project co-ordinator</em></span></span></div>
+            </td>
+        </tr>
+    </tbody>
+</table></td>
+        </tr>
+    </tbody>
+</table><table class=3D"container" align=3D"center" cellpadding=3D"0" cellspa=
+cing=3D"0" style=3D"margin-bottom: 0px; padding-top: 5px; padding-bottom: 5px=
+; background-color: #ffffff;" bgcolor=3D"#ffffff" width=3D"100%">
+    <tbody>
+        <tr>
+            <td width=3D"100%" class=3D"container" style=3D"padding: 15px 15p=
+x 0px;"><table class=3D"container" align=3D"center" cellpadding=3D"0" cellspa=
+cing=3D"0" width=3D"100%" style=3D"margin-bottom: 5px; margin-top: 5px;" role=
+=3D"presentation" bgcolor>
+    <tbody>
+        <tr>
+            <td align=3D"center" class=3D"hero" style=3D"border-collapse: col=
+lapse; border-spacing: 0; margin: 0;padding: 0;" valign=3D"top">
+                <a href=3D"https://braveneweurope.com/the-gig-economy-project=
+"><img src=3D"https://gallery.eomail5.com/8336bedf-4af9-11ed-afd1-0607cdff6e3=
+9%2F1686990541163-geprider.jpg" width=3D"482" style=3D"width: 72%; max-width:=
+ 100%; object-fit: cover; padding: 0px; outline: none; border: none; display:=
+ block;"></a>
+            </td>
+        </tr>
+    </tbody>
+</table><table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" alig=
+n=3D"center" width=3D"100%" bgcolor>
+    <tbody><tr>
+        <td width=3D"100%" style=3D'text-decoration: none; padding-top: 15px;=
+ padding-bottom: 15px; font-size: 20px; color: rgb(26, 26, 26); font-family: =
+Arial, "Helvetica Neue", Helvetica, sans-serif;' class=3D"container text-bloc=
+k"><h1 style=3D"margin-top: 0px; margin-bottom: 0px; font-size: 26px; line-he=
+ight: 34px; text-align: center;"><span style=3D'font-family: Arial, "Helvetic=
+a Neue", Helvetica, sans-serif; font-size: 30px;'>Gig Economy news round-up</=
+span></h1></td>
+    </tr>
+</tbody></table><table role=3D"presentation" cellspacing=3D"0" cellpadding=3D=
+"0" align=3D"center" width=3D"100%" bgcolor>
+    <tbody>
+        <tr>
+            <td class=3D"container" style=3D"padding-top: 15px; padding-botto=
+m: 15px;">
+                <div class=3D"text-block" style=3D'font-size: 15px; color: rg=
+b(132, 132, 132); font-family: "Times New Roman", Times, Baskerville, Georgia=
+, serif;'><ul><li><strong><span style=3D'font-family: Arial, "Helvetica Neue"=
+, Helvetica, sans-serif; font-size: 16px; color: rgb(0, 0, 0);'>CYPRUS UNION =
+CONDEMNS "RACIST AND VIOLENT ATTACK" ON FOOD DELIVERY COURIER: </span></stron=
+g><span style=3D'font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;=
+ font-size: 16px; color: rgb(0, 0, 0);'>The Cypriot hospitality union Peo has=
+ called for the group who violently attacked a Pakistani food delivery courie=
+r last weekend to be severely punished. "Once again&hellip;workers in this se=
+ctor become victims of racist and violent attacks," the union said, adding th=
+at the attack in the city of Limassol is not the first, with similar incident=
+s in the capital, Nicosia. The rider was robbed by a group of young people ar=
+med with knives and bars, who took the food and his moped. When the rider ret=
+urned later to the scene with three friends, all of Pakistani origin, they we=
+re attacked by another group with clubs. Two of the rider's friends had to go=
+ to hospital and received treatment.&nbsp; Seven people, including five minor=
+s, have been arrested for assault. Peo say they are working on a collective a=
+greement for food delivery couriers in the southern European country. Read mo=
+re </span><span class=3D"eo-link-wrapper" style=3D'font-family: Arial, "Helve=
+tica Neue", Helvetica, sans-serif; font-size: 16px; color: rgb(0, 0, 0);'><a =
+href=3D"https://cyprus-mail.com/2023/06/07/peo-trade-union-condemns-attack-on=
+-food-delivery-driver/" style=3D"color: inherit;" target=3D"_blank">here</a><=
+/span><span style=3D'font-family: Arial, "Helvetica Neue", Helvetica, sans-se=
+rif; font-size: 16px; color: rgb(0, 0, 0);'>.&nbsp;</span></li><li><span styl=
+e=3D'font-family: Arial, "Helvetica Neue", Helvetica, sans-serif; font-size: =
+16px; color: rgb(0, 0, 0);'><strong>UBER EATS TO CLOSE IN ITALY:</strong> Ube=
+r Eats has announced that it's shutting down in Italy, stating that the move =
+was "in line with our efforts to focus on markets where we have opportunities=
+ for sustainable growth."&nbsp;CEO Dara Khosrowshahi has said it will only in=
+vest in markets where it can be the largest or second largest player. The com=
+pany is currently third place in Italy's food delivery space, behind Glovo an=
+d Just Eat. Uber Eats riders in Italy are hired on an independent contractor =
+basis and thousands are now expected to lose their work, while 50 employees w=
+ill be fired.&nbsp;Francesca Re David of the CGIL union said: "It is not acce=
+ptable to leave workers and workers without any income starting next month." =
+She added: "The action we have taken as a union to support these workers will=
+ need to continue stronger than before.&nbsp;We will also call into question =
+the Ministry of Labour to ask to intervene on Uber and to act on the current =
+regulations on work via the platform." Uber also announced that it is  pullin=
+g its ridehail operations out of the Israeli market. Read more </span><span c=
+lass=3D"eo-link-wrapper" style=3D'font-family: Arial, "Helvetica Neue", Helve=
+tica, sans-serif; font-size: 16px; color: rgb(0, 0, 0);'><a href=3D"https://w=
+ww.reuters.com/business/uber-cease-food-delivery-italy-exit-israel-2023-06-15=
+/" style=3D"color: inherit;" target=3D"_blank">here</a></span><span style=3D'=
+font-family: Arial, "Helvetica Neue", Helvetica, sans-serif; font-size: 16px;=
+ color: rgb(0, 0, 0);'>.&nbsp;</span><br></li><li><strong><span style=3D'font=
+-family: Arial, "Helvetica Neue", Helvetica, sans-serif; font-size: 16px; col=
+or: rgb(0, 0, 0);'>BARCELONA TAXIS IN 'SLOW MARCH' TO DEFEND VTC REGULATION: =
+</span></strong><span style=3D'font-family: Arial, "Helvetica Neue", Helvetic=
+a, sans-serif; font-size: 16px; color: rgb(0, 0, 0);'>Barcelona's majority ta=
+xi union Elit&eacute; Taxi once again brought the city centre to a stand-stil=
+l through a 'slow march' of taxis</span><strong><span style=3D'font-family: A=
+rial, "Helvetica Neue", Helvetica, sans-serif; font-size: 16px; color: rgb(0,=
+ 0, 0);'>&nbsp;</span></strong><span style=3D'font-family: Arial, "Helvetica =
+Neue", Helvetica, sans-serif; font-size: 16px; color: rgb(0, 0, 0);'>which so=
+ught to lay down a marker after the ruling on the Barcelona Metropolitan Area=
+'s regulation of ridehail (VTCs) by the Court of Justice of the European Unio=
+n (CJEU) last week. The CJEU struck down the 1 VTC for every 30 taxis ratio, =
+stating that such a restriction had to be justified on the basis of "the gene=
+ral interest", not the economic needs of the taxi sector. Elit&eacute; Taxi s=
+aid they were "very satisfied" with the ruling as they believe Barcelona's re=
+striction on VTCs can be justified on that basis, but wanted to organise a st=
+rike to make sure the message was clear that they wouldn't accept a downgradi=
+ng of the regulation in the Catalan capital. "We ask that order be restored b=
+ecause we all know that elections are coming and we don't know who will rule =
+next," Tito &Aacute;lvarez, Elit&eacute; Taxi Barcelona leader, said, referri=
+ng to the upcoming Spanish General Election on 23 July. He added: "By now tho=
+usands of authorisations are being requested and this can get out of hand.&nb=
+sp;We are fighting for the survival of the taxi and for the right to mobility=
+." Read more </span><span class=3D"eo-link-wrapper" style=3D'font-family: Ari=
+al, "Helvetica Neue", Helvetica, sans-serif; font-size: 16px; color: rgb(0, 0=
+, 0);'><a href=3D"https://www.totbarcelona.cat/economia/taxi-collapsa-barcelo=
+na-protesta-vtc-375623/" style=3D"color: inherit;" target=3D"_blank">here</a>=
+</span><span style=3D'font-family: Arial, "Helvetica Neue", Helvetica, sans-s=
+erif; font-size: 16px; color: rgb(0, 0, 0);'>. </span></li><li><span style=3D=
+'font-family: Arial, "Helvetica Neue", Helvetica, sans-serif; font-size: 16px=
+; color: rgb(0, 0, 0);'><strong>AMSTERDAM CITY COUNCIL PULLED OUT OF DUTCH GR=
+OCERY DELIVERY 'COVENANT': </strong>A deal between the four biggest Dutch mun=
+icipalities&nbsp;(Amsterdam, The Hague, Utrecht and Rotterdam) and the four m=
+ajor grocery delivery operators in the country (Getir, Gorillas, Flink and Th=
+uisbezorgd) fell through after Amsterdam City Council pulled out. The deal wo=
+uld have included a standard of behaviour for riders, investment in cycling t=
+raining and good equipment, and a platform for municipalities and delivery co=
+mpanies to communicate with one another. The Amsterdam City Council decided i=
+n last November to not go ahead with signing the 'covenant' because "the agre=
+ements were not strong enough in terms of content" and "lawsuits are pending =
+against a number of flash delivery drivers". The Department of Spatial Planni=
+ng in the municipality in particular had concerns due to the fact that they a=
+re still in conflict with some Q-commerce platforms about shutting down some =
+of their 'dark stores' and thus thought signing the covenant would send the w=
+rong signal. A spokesperson added that they would consider signing independen=
+t agreements with individual grocery delivery platforms in the future. Read m=
+ore </span><span class=3D"eo-link-wrapper" style=3D'font-family: Arial, "Helv=
+etica Neue", Helvetica, sans-serif; font-size: 16px; color: rgb(0, 0, 0);'><a=
+ href=3D"https://www.parool.nl/amsterdam/amsterdam-trok-stekker-uit-bezorgdea=
+l-met-flitsbezorgers-inhoudelijk-niet-sterk-genoeg~bba23584/" style=3D"color:=
+ inherit;" target=3D"_blank">here</a></span><span style=3D'font-family: Arial=
+, "Helvetica Neue", Helvetica, sans-serif; font-size: 16px; color: rgb(0, 0, =
+0);'>. </span></li><li><span style=3D'font-family: Arial, "Helvetica Neue", H=
+elvetica, sans-serif; font-size: 16px; color: rgb(0, 0, 0);'><strong>WOLT TO =
+INTRODUCE FACIAL RECOGNITION TECHNOLOGY IN FINLAND:</strong> Food delivery pl=
+atform Wolt has announced that it is introducing facial recognition technolog=
+y to identify the identity of its food delivery couriers in Finland, followin=
+g in the path of other platforms operating in Europe like Uber Eats. Recent m=
+edia stories in Finland have highlighted large numbers of undocumented worker=
+s delivering for Wolt, the company which was founded in Finland and is now ow=
+ned by American platform DoorDash.&nbsp;"In practice, courier partners occasi=
+onally receive a request to take a photo of themselves, which is compared to =
+the identity document received from them at the beginning of the assignment r=
+elationship," Wolt explained. Microsoft's facial recognition technology, used=
+ by Uber Eats, has been criticised for miss-identifying black and minority et=
+hnic people disproportionately, a problem that Microsoft itself has admitted.=
+ There have also been numerous reports of of undocumented workers finding way=
+s around  facial recognition technology. It's unclear what type of software W=
+olt plans to use. Read more </span><span class=3D"eo-link-wrapper" style=3D'f=
+ont-family: Arial, "Helvetica Neue", Helvetica, sans-serif; font-size: 16px; =
+color: rgb(0, 0, 0);'><a href=3D"https://www.hs.fi/talous/art-2000009653769.h=
+tml?utm_source=3DAll+WageIndicator+Newsletters&amp;utm_campaign=3D8cd8bf504e-=
+EMAIL_CAMPAIGN_2022_08_10_07_32_COPY_02&amp;utm_medium=3Demail&amp;utm_term=
+=3D0_bd1ac303f1-8cd8bf504e-195855550&amp;mc_cid=3D8cd8bf504e&amp;mc_eid=3Db2c=
+5f81807" style=3D"color: inherit;" target=3D"_blank">here</a></span><span sty=
+le=3D'font-family: Arial, "Helvetica Neue", Helvetica, sans-serif; font-size:=
+ 16px; color: rgb(0, 0, 0);'>.&nbsp;</span><br></li></ul></div>
+            </td>
+        </tr>
+    </tbody>
+</table><table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" alig=
+n=3D"center" width=3D"100%" bgcolor>
+    <tbody><tr>
+        <td width=3D"100%" style=3D'text-decoration: none; padding-top: 15px;=
+ padding-bottom: 15px; font-size: 20px; color: rgb(26, 26, 26); font-family: =
+Arial, "Helvetica Neue", Helvetica, sans-serif;' class=3D"container text-bloc=
+k"><h1 style=3D"margin-top: 0px; margin-bottom: 0px; font-size: 26px; line-he=
+ight: 34px; text-align: center;">In GEP this week</h1></td>
+    </tr>
+</tbody></table><table class=3D"container" align=3D"center" cellpadding=3D"0"=
+ cellspacing=3D"0" width=3D"100%" style=3D"margin-bottom: 5px; margin-top: 5p=
+x;" role=3D"presentation" bgcolor>
+    <tbody>
+        <tr>
+            <td align=3D"center" class=3D"hero" style=3D"border-collapse: col=
+lapse; border-spacing: 0; margin: 0;padding: 0;" valign=3D"top">
+                <a href=3D"https://braveneweurope.com/gig-economy-project-eu-=
+member-states-agree-platform-work-directive-position"><img src=3D"https://gal=
+lery.eomail5.com/8336bedf-4af9-11ed-afd1-0607cdff6e39%2F1686918558525-branden=
+burggep.jpg" width=3D"435" style=3D"width: 65%; max-width: 100%; object-fit: =
+cover; padding: 0px; outline: none; border: none; display: block;"></a>
+            </td>
+        </tr>
+    </tbody>
+</table></td>
+        </tr>
+    </tbody>
+</table>
+
+                                                <table class=3D"container" al=
+ign=3D"center" cellpadding=3D"0" cellspacing=3D"0" style=3D"margin-bottom: 0p=
+x; padding-top: 5px; padding-bottom: 5px;" bgcolor width=3D"100%" role=3D"pre=
+sentation">
+    <tbody>
+        <tr>
+            <td width=3D"100%" class=3D"container" style=3D"padding: 0 15px 1=
+5px;"><table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" align=
+=3D"center" width=3D"100%" bgcolor>
+    <tbody>
+        <tr>
+            <td class=3D"container" style=3D"padding-top: 15px; padding-botto=
+m: 15px;">
+                <div class=3D"text-block" style=3D'font-size: 15px; color: rg=
+b(132, 132, 132); font-family: "Times New Roman", Times, Baskerville, Georgia=
+, serif;'><span class=3D"eo-link-wrapper" style=3D"font-size: 22px;"><a href=
+=3D"https://braveneweurope.com/gig-economy-project-eu-member-states-agree-pla=
+tform-work-directive-position" target=3D"_blank"><span style=3D"color: rgb(0,=
+ 0, 0);"><strong>EU member-states agree Platform Work Directive position</str=
+ong></span><br></a></span><br>Both the platform lobby and unions reacted crit=
+ically to the Council&rsquo;s Platform Work Directive position.</div>
+            </td>
+        </tr>
+    </tbody>
+</table></td>
+        </tr>
+    </tbody>
+</table><table class=3D"container" align=3D"center" cellpadding=3D"0" cellspa=
+cing=3D"0" style=3D"margin-bottom: 0px; padding-top: 5px; padding-bottom: 5px=
+;" bgcolor width=3D"100%" role=3D"presentation">
+    <tbody>
+        <tr>
+            <td width=3D"100%" class=3D"container" style=3D"padding: 0 15px 1=
+5px;"><table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" align=
+=3D"center" width=3D"100%" bgcolor>
+    <tbody><tr>
+        <td width=3D"100%" style=3D'text-decoration: none; padding-top: 15px;=
+ padding-bottom: 15px; font-size: 20px; color: rgb(26, 26, 26); font-family: =
+Arial, "Helvetica Neue", Helvetica, sans-serif;' class=3D"container text-bloc=
+k"><div style=3D"text-align: center;"><span style=3D"font-family: Arial, 'Hel=
+vetica Neue', Helvetica, sans-serif;"><strong><span style=3D"font-size: 30px;=
+">From around the web</span></strong></span></div></td>
+    </tr>
+</tbody></table></td>
+        </tr>
+    </tbody>
+</table><table width=3D"100%" class=3D"container" align=3D"center" cellpaddin=
+g=3D"0" cellspacing=3D"0" style=3D"margin-bottom: 0px; padding-top: 5px; padd=
+ing-bottom: 5px; border-collapse: collapse;" bgcolor role=3D"presentation">
+    <tbody>
+    <tr>
+        <td width=3D"33.34%" class=3D"stack" valign=3D"top">
+            <table class=3D"container" width=3D"100%" align=3D"left" cellpadd=
+ing=3D"0" cellspacing=3D"0" style=3D"border-collapse:collapse; mso-table-lspa=
+ce:0pt; mso-table-rspace:0pt;" role=3D"presentation">
+                <tbody>
+                <tr>
+                    <td align=3D"center" style=3D"border-collapse: collapse; =
+border-spacing: 0; margin: 0;padding: 0 15px 15px;" valign=3D"top" class=3D"c=
+ontainer" width=3D"100%"><table class=3D"container" align=3D"center" cellpadd=
+ing=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"margin-bottom: 5px; margi=
+n-top: 5px;" role=3D"presentation" bgcolor>
+    <tbody>
+        <tr>
+            <td align=3D"center" class=3D"hero" style=3D"border-collapse: col=
+lapse; border-spacing: 0; margin: 0;padding: 0;" valign=3D"top">
+                <a href=3D"https://www.ft.com/content/bdcf5635-564f-4044-8f06=
+-a3917515557c?accessToken=3DzwAAAYi-mbOEkdO9z1Y1Vk9ARNOPBqORdRVVfA.MEYCIQC9HK=
+NGyruKkhfxsUPEPiP-ns-zmPgzWlmSVQ19_EyZegIhAKBs5bKwAfMNUw17Ssm3j0bgScMLjY0KNX_=
+srXZbZNpB&amp;segmentId=3De95a9ae7-622c-6235-5f87-51e412b47e97&amp;shareType=
+=3Denterprise"><img src=3D"https://gallery.eomail5.com/8336bedf-4af9-11ed-afd=
+1-0607cdff6e39%2F1686917426963-Screenshot+2023-06-16+at+14.10.03.png" width=
+=3D"203" style=3D"
+                        width: 100%;
+                        max-width: 100%;
+                        object-fit: cover;
+                        padding: 0;
+                        outline: none;
+                        border: none;
+                        display: block;
+                     "></a>
+            </td>
+        </tr>
+    </tbody>
+</table><table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" alig=
+n=3D"center" width=3D"100%" bgcolor>
+    <tbody>
+        <tr>
+            <td class=3D"container" style=3D"padding-top: 15px; padding-botto=
+m: 15px;">
+                <div class=3D"text-block" style=3D'font-size: 15px; color: rg=
+b(132, 132, 132); font-family: "Times New Roman", Times, Baskerville, Georgia=
+, serif;'><span class=3D"eo-link-wrapper" style=3D"color: rgb(0, 0, 0);"><a h=
+ref=3D"https://www.ft.com/content/bdcf5635-564f-4044-8f06-a3917515557c?access=
+Token=3DzwAAAYi-mbOEkdO9z1Y1Vk9ARNOPBqORdRVVfA.MEYCIQC9HKNGyruKkhfxsUPEPiP-ns=
+-zmPgzWlmSVQ19_EyZegIhAKBs5bKwAfMNUw17Ssm3j0bgScMLjY0KNX_srXZbZNpB&amp;segmen=
+tId=3De95a9ae7-622c-6235-5f87-51e412b47e97&amp;shareType=3Denterprise" style=
+=3D"color: inherit;" target=3D"_blank"><strong>Food delivery apps are getting=
+ lost in transit</strong></a></span><span style=3D"color: rgb(84, 172, 210);"=
+><br></span><br><span style=3D"font-family: Arial, 'Helvetica Neue', Helvetic=
+a, sans-serif;">Podcast exploring last week's investigation in the Sunday Tim=
+es on the sub-letting of riders accounts to undocumented migrants in the UK.<=
+/span><br></div>
+            </td>
+        </tr>
+    </tbody>
+</table></td>
+                </tr>
+                </tbody>
+            </table>
+          </td>
+          <td width=3D"33.33%" class=3D"stack" valign=3D"top">
+            <table class=3D"container" width=3D"100%" align=3D"left" cellpadd=
+ing=3D"0" cellspacing=3D"0" style=3D"border-collapse:collapse; mso-table-lspa=
+ce:0pt; mso-table-rspace:0pt;" role=3D"presentation">
+                <tbody>
+                <tr>
+                    <td align=3D"center" style=3D"border-collapse: collapse; =
+border-spacing: 0; margin: 0;padding: 0 15px 15px;" class=3D"container" width=
+=3D"100%" valign=3D"top"><table class=3D"container" align=3D"center" cellpadd=
+ing=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"margin-bottom: 5px; margi=
+n-top: 5px;" role=3D"presentation" bgcolor>
+    <tbody>
+        <tr>
+            <td align=3D"center" class=3D"hero" style=3D"border-collapse: col=
+lapse; border-spacing: 0; margin: 0;padding: 0;" valign=3D"top">
+                <a href=3D"https://www.thecity.nyc/2023/6/11/23757277/app-bas=
+ed-food-delivery-workers-landmark-minimum-pay-rate"><img src=3D"https://galle=
+ry.eomail5.com/8336bedf-4af9-11ed-afd1-0607cdff6e39%2F1686917983221-Screensho=
+t+2023-06-16+at+14.19.25.png" width=3D"203" style=3D"
+                        width: 100%;
+                        max-width: 100%;
+                        object-fit: cover;
+                        padding: 0;
+                        outline: none;
+                        border: none;
+                        display: block;
+                     "></a>
+            </td>
+        </tr>
+    </tbody>
+</table><table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" alig=
+n=3D"center" width=3D"100%" bgcolor>
+    <tbody>
+        <tr>
+            <td class=3D"container" style=3D"padding-top: 15px; padding-botto=
+m: 15px;">
+                <div class=3D"text-block" style=3D'font-size: 15px; color: rg=
+b(132, 132, 132); font-family: "Times New Roman", Times, Baskerville, Georgia=
+, serif;'><a href=3D"https://www.thecity.nyc/2023/6/11/23757277/app-based-foo=
+d-delivery-workers-landmark-minimum-pay-rate" target=3D"_blank"><strong><span=
+ style=3D"color: rgb(0, 0, 0);"><u>NYC Food Delivery Workers Secure Landmark =
+Minimum Pay Rate</u></span></strong><br></a><br><span style=3D"font-family: A=
+rial, 'Helvetica Neue', Helvetica, sans-serif;">Claudia Irizarry Ponte report=
+s for 'The City' on New York's pay deal for food delivery couriers, a comprom=
+ise that neither platforms nor worker representatives are full happy with.</s=
+pan></div>
+            </td>
+        </tr>
+    </tbody>
+</table></td>
+                </tr>
+                </tbody>
+              </table>
+            </td>
+            <td width=3D"33.33%" class=3D"stack" valign=3D"top">
+            <table class=3D"container" width=3D"100%" align=3D"left" cellpadd=
+ing=3D"0" cellspacing=3D"0" style=3D"border-collapse:collapse; mso-table-lspa=
+ce:0pt; mso-table-rspace:0pt;" role=3D"presentation">
+                <tbody>
+                <tr>
+                    <td align=3D"center" style=3D"border-collapse: collapse; =
+border-spacing: 0; margin: 0;padding: 0 15px 15px;" class=3D"container" width=
+=3D"100%" valign=3D"top"><table class=3D"container" align=3D"center" cellpadd=
+ing=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"margin-bottom: 5px; margi=
+n-top: 5px;" role=3D"presentation" bgcolor>
+    <tbody>
+        <tr>
+            <td align=3D"center" class=3D"hero" style=3D"border-collapse: col=
+lapse; border-spacing: 0; margin: 0;padding: 0;" valign=3D"top">
+                <a href=3D"https://labourreview.org/agitating-on-wheels/"><im=
+g src=3D"https://gallery.eomail5.com/8336bedf-4af9-11ed-afd1-0607cdff6e39%2F1=
+686918090290-Screenshot+2023-06-16+at+14.21.12.png" width=3D"203" style=3D"
+                        width: 100%;
+                        max-width: 100%;
+                        object-fit: cover;
+                        padding: 0;
+                        outline: none;
+                        border: none;
+                        display: block;
+                     "></a>
+            </td>
+        </tr>
+    </tbody>
+</table><table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" alig=
+n=3D"center" width=3D"100%" bgcolor>
+    <tbody>
+        <tr>
+            <td class=3D"container" style=3D"padding-top: 15px; padding-botto=
+m: 15px;">
+                <div class=3D"text-block" style=3D'font-size: 15px; color: rg=
+b(132, 132, 132); font-family: "Times New Roman", Times, Baskerville, Georgia=
+, serif;'><a href=3D"https://labourreview.org/agitating-on-wheels/" target=3D=
+"_blank"><span class=3D"eo-link-wrapper" style=3D"color: rgb(0, 0, 0);"><stro=
+ng><u>From Glovo to Uber: Five things you should know about the platform econ=
+omy</u></strong></span><span style=3D"color: rgb(84, 172, 210);"><u><br></u><=
+/span></a><br><span style=3D'font-size: 14px; font-family: Arial, "Helvetica =
+Neue", Helvetica, sans-serif;'>Felipe Corredor, Sergi Cutillas, N&uacute;ria =
+Soto, Isabel Chac&oacute;n and Tito &Aacute;lvarez of the Observatory of Algo=
+rithms, Work and Society in Spain write in 'Critic' on what you need to know =
+about the gig economy (in Catalan).</span></div>
+            </td>
+        </tr>
+    </tbody>
+</table></td>
+                </tr>
+                </tbody>
+              </table>
+            </td>
+    </tr>
+    </tbody>
+</table><table class=3D"container" align=3D"center" cellpadding=3D"0" cellspa=
+cing=3D"0" style=3D"margin-bottom: 0px; padding-top: 5px; padding-bottom: 5px=
+; background-color: #a2e8e2;" bgcolor=3D"#a2e8e2" width=3D"100%" role=3D"pres=
+entation">
+    <tbody>
+        <tr>
+            <td width=3D"100%" class=3D"container" style=3D"padding: 0 15px 1=
+5px;"><table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" align=
+=3D"center" width=3D"100%" style=3D"background-color: #a2e8e2;" bgcolor=3D"#a=
+2e8e2">
+    <tbody><tr>
+        <td width=3D"100%" style=3D'text-decoration: none; padding-top: 15px;=
+ padding-bottom: 15px; font-size: 20px; color: rgb(26, 26, 26); font-family: =
+Arial, "Helvetica Neue", Helvetica, sans-serif;' class=3D"container text-bloc=
+k"><h1 style=3D"margin-top: 0px; margin-bottom: 0px; font-size: 26px; line-he=
+ight: 34px; text-align: center;"><span style=3D"font-size: 30px;">Upcoming ev=
+ents</span></h1></td>
+    </tr>
+</tbody></table><table role=3D"presentation" cellspacing=3D"0" cellpadding=3D=
+"0" align=3D"center" width=3D"100%" style=3D"background-color: #ffffff;" bgco=
+lor=3D"#ffffff">
+    <tbody>
+        <tr>
+            <td class=3D"container" style=3D"padding-top: 15px; padding-botto=
+m: 15px;">
+                <div class=3D"text-block" style=3D'font-size: 15px; color: rg=
+b(132, 132, 132); font-family: "Times New Roman", Times, Baskerville, Georgia=
+, serif;'><span style=3D"font-family: Arial, 'Helvetica Neue', Helvetica, san=
+s-serif;"><span style=3D"color: rgb(0, 0, 0);"><span style=3D"font-family: Ar=
+ial, 'Helvetica Neue', Helvetica, sans-serif;"><span style=3D"color: rgb(0, 0=
+, 0);">- Manchester City Council, Lancaster University and University of York=
+ are holding an event titled <strong>'Work and the city: understanding the im=
+pact of gig economy platforms'</strong> at the People's History Museum, 21 Ju=
+ne 12.30-2.30pm. </span></span></span></span><span class=3D"eo-link-wrapper" =
+style=3D"font-family: Arial, 'Helvetica Neue', Helvetica, sans-serif;"><a hre=
+f=3D"https://www.eventbrite.com/e/work-and-the-city-understanding-the-impact-=
+of-gig-economy-platforms-tickets-641997129697" target=3D"_blank"><span style=
+=3D"color: rgb(0, 0, 0);"><span style=3D"font-family: Arial, 'Helvetica Neue'=
+, Helvetica, sans-serif;"><span style=3D"color: rgb(0, 0, 0);">Click here</sp=
+an></span></span></a></span><span style=3D"font-family: Arial, 'Helvetica Neu=
+e', Helvetica, sans-serif;"><span style=3D"color: rgb(0, 0, 0);"><span style=
+=3D"font-family: Arial, 'Helvetica Neue', Helvetica, sans-serif;"><span style=
+=3D"color: rgb(0, 0, 0);"> for full details.</span></span></span></span><br><=
+br><span style=3D"font-family: Arial, 'Helvetica Neue', Helvetica, sans-serif=
+;"><span style=3D"color: rgb(0, 0, 0);"><span style=3D"font-family: Arial, 'H=
+elvetica Neue', Helvetica, sans-serif;"><span style=3D"color: rgb(0, 0, 0);">=
+- More than <strong>100 migrant riders in Berlin demanding unpaid wages from =
+Wolt</strong> after the disappearance of one of its sub-contractors will <str=
+ong>protest</strong> on Monday 19 June, 3pm at Kottbusser Tor. Click </span><=
+/span></span></span><span class=3D"eo-link-wrapper" style=3D'font-family: Ari=
+al, "Helvetica Neue", Helvetica, sans-serif; color: rgb(0, 0, 0);'><a href=3D=
+"https://twitter.com/WorkersBerlin/status/1666111015216459782" style=3D"color=
+: inherit;" target=3D"_blank"><span style=3D"font-family: Arial, 'Helvetica N=
+eue', Helvetica, sans-serif;"><span style=3D"color: rgb(0, 0, 0);">here</span=
+></span></a></span><span style=3D"font-family: Arial, 'Helvetica Neue', Helve=
+tica, sans-serif;"><span style=3D"color: rgb(0, 0, 0);"><span style=3D"font-f=
+amily: Arial, 'Helvetica Neue', Helvetica, sans-serif;"><span style=3D"color:=
+ rgb(0, 0, 0);"> for details.</span></span></span></span><br><br><span style=
+=3D"font-family: Arial, 'Helvetica Neue', Helvetica, sans-serif;"><span style=
+=3D"color: rgb(0, 0, 0);">- The Platform Labor Project and the Global Digital=
+ Cultures Initiative are holding a hybrid international conference on '<stron=
+g>Global Perspectives on platforms, labour and social re-production</strong>'=
+, at the University of Amsterdam, 27-28 June. Details </span></span><span cla=
+ss=3D"eo-link-wrapper" style=3D'font-family: Arial, "Helvetica Neue", Helveti=
+ca, sans-serif; color: rgb(0, 0, 0);'><a href=3D"https://globaldigitalculture=
+s.uva.nl/events/global-perspectives-on-platforms-labor--social-reproduction.h=
+tml?cb" style=3D"color: inherit;" target=3D"_blank">here</a></span><span styl=
+e=3D"font-family: Arial, 'Helvetica Neue', Helvetica, sans-serif;"><span styl=
+e=3D"color: rgb(0, 0, 0);">.&nbsp;</span></span><span style=3D"font-family: A=
+rial, 'Helvetica Neue', Helvetica, sans-serif;"><br></span><br><span style=3D=
+'overflow-wrap: break-word; word-break: break-word; color: rgb(0, 0, 0); font=
+-family: Arial, "Helvetica Neue", Helvetica, sans-serif;'><em>Know of upcomin=
+g events we should be highlighting? Let us know at&nbsp;GEP@BraveNewEurope.co=
+m.</em></span></div>
+            </td>
+        </tr>
+    </tbody>
+</table></td>
+        </tr>
+    </tbody>
+</table><table class=3D"container" align=3D"center" cellpadding=3D"0" cellspa=
+cing=3D"0" style=3D"margin-bottom: 0px; padding-top: 5px; padding-bottom: 5px=
+; background-color: #A2E8E2;" bgcolor=3D"#A2E8E2" width=3D"100%" role=3D"pres=
+entation">
+    <tbody>
+        <tr>
+            <td width=3D"100%" class=3D"container" style=3D"padding: 0 15px 1=
+5px;"><table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" align=
+=3D"center" width=3D"100%" bgcolor>
+    <tbody><tr>
+        <td width=3D"100%" style=3D'text-decoration: none; padding-top: 15px;=
+ padding-bottom: 15px; font-size: 20px; color: rgb(26, 26, 26); font-family: =
+Arial, "Helvetica Neue", Helvetica, sans-serif;' class=3D"container text-bloc=
+k"><h1 style=3D"margin-top: 0px; margin-bottom: 0px; font-size: 26px; line-he=
+ight: 34px; text-align: center;"><span style=3D'font-size: 30px; font-family:=
+ Arial, "Helvetica Neue", Helvetica, sans-serif;'>Get Involved</span></h1></t=
+d>
+    </tr>
+</tbody></table><table role=3D"presentation" cellspacing=3D"0" cellpadding=3D=
+"0" align=3D"center" width=3D"100%" style=3D"background-color: #ffffff;" bgco=
+lor=3D"#ffffff">
+    <tbody>
+        <tr>
+            <td class=3D"container" style=3D"padding-top: 15px; padding-botto=
+m: 15px;">
+                <div class=3D"text-block" style=3D'font-size: 15px; color: rg=
+b(132, 132, 132); font-family: "Times New Roman", Times, Baskerville, Georgia=
+, serif;'><span style=3D'color: rgb(0, 0, 0); font-family: Arial, "Helvetica =
+Neue", Helvetica, sans-serif;'>The Gig Economy Project is a media network for=
+ gig workers and we welcome contributions from workers, writers, academics, a=
+ctivists - anyone who wants to stand up for workers' rights in the gig econom=
+y.</span><br><span style=3D'color: rgb(0, 0, 0); font-family: Arial, "Helveti=
+ca Neue", Helvetica, sans-serif;'><br>If you would like to write for <a href=
+=3D"https://braveneweurope.com/the-gig-economy-project" style=3D"color: inher=
+it;" target=3D"_blank">the site</a>, discuss arranging an interview with GEP,=
+ or simply have information about developments in the gig economy in Europe y=
+ou think we should be aware of, get in touch.&nbsp;<br>&#65279;<br>Contact pr=
+oject co-ordinator Ben Wray at&nbsp;GEP@BraveNewEurope.com&nbsp;or send a dir=
+ect message to <a href=3D"https://twitter.com/project_gig" style=3D"color: in=
+herit;" target=3D"_blank">the Twitter: @project_gig</a>.<br>&#65279;<br>And i=
+f you like the Gig Economy Project weekly newsletter, why not get your friend=
+s and colleagues to subscribe? </span><span class=3D"eo-link-wrapper" style=
+=3D'color: rgb(0, 0, 0); font-family: Arial, "Helvetica Neue", Helvetica, san=
+s-serif;'><a href=3D"https://braveneweurope.com/gig-economy-project" style=3D=
+"color: inherit;" target=3D"_blank">Here's the link</a></span><span style=3D'=
+color: rgb(0, 0, 0); font-family: Arial, "Helvetica Neue", Helvetica, sans-se=
+rif;'>.</span><br></div>
+            </td>
+        </tr>
+    </tbody>
+</table></td>
+        </tr>
+    </tbody>
+</table></td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <table role=3D"presentation" cellspacing=3D"0" cellpaddin=
+g=3D"0" align=3D"center" width=3D"700" class=3D"container">
+                       =20
+                        <tbody><tr>
+                            <td class=3D"container" bgcolor=3D"#3b3b3b" style=
+=3D"background-color: #3b3b3b;">
+                                <table role=3D"presentation" cellspacing=3D"0=
+" cellpadding=3D"0" align=3D"center" width=3D"100%">
+                                    <tbody>
+                                        <tr>
+                                            <td>
+                                                <table role=3D"presentation" =
+cellspacing=3D"0" cellpadding=3D"0" align=3D"center" width=3D"100%" bgcolor>
+                                                    <tbody>
+                                                        <tr>
+                                                            <td class=3D"cont=
+ainer" style=3D"padding-top: 20px;padding-bottom: 10px;">
+                                                                <div class=3D=
+"text-block" style=3D"font-size: 11px; text-align: center; color: #313638;"><=
+span style=3D"color: rgb(209, 213, 216);">You received this email because you=
+ subscribed to our list. You can <a href=3D"https://eocampaign1.com/unsubscri=
+be?ep=3D-1&amp;l=3D%3C%3CID%3E%3E&amp;lc=3D%3C%3CID%3E%3E&amp;p=3D9e52ba52-0b=
+84-11ee-b0a8-29a574660e76&amp;pt=3Dcampaign&amp;pv=3D4&amp;spa=3D1687073420&a=
+mp;t=3D1686990855&amp;s=3Df6839a6f48705a6600b54054945c6afafda380bc4bb67856c46=
+e35a6d7186ab4" style=3D"color:inherit!important;">unsubscribe</a> at any time.
+                                                                    <br><br>
+                                                                    BRAVE NEW=
+ EUROPE LTD<br>Biggar<br>Scotland<br>ML12 6GY<br>United Kingdom
+                                                                </span></div>
+                                                            </td>
+                                                        </tr>
+                                                    </tbody>
+                                                </table>
+                                                <table class=3D"container" al=
+ign=3D"center" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"ma=
+rgin-bottom: 10px; margin-top: 0px;" bgcolor>
+                                                    <tbody>
+                                                       <tr>
+                                                          <td align=3D"center=
+" class=3D"hero" style=3D"border-collapse: collapse; border-spacing: 0; margi=
+n: 0;padding: 0;" valign=3D"top">
+                                                             <a href=3D"https=
+://eocampaign1.com/rewards?lc=3D%3C%3CID%3E%3E&amp;p=3D9e52ba52-0b84-11ee-b0a=
+8-29a574660e76&amp;pt=3Dcampaign&amp;t=3D1686990855&amp;s=3D119309612439f1dc5=
+f1ec6c49133c7761441fe426b15694743a01c281600993f" style=3D"display: block;">
+                                                                <img src=3D"h=
+ttps://eogallery1.com/8324eba2-72c3-11ea-a3d0-06b4694bee2a%2F1586536266496-bo=
+ttom-badge.png" alt=3D"Powered by EmailOctopus" width=3D"150" style=3D"width:=
+ 150px;object-fit: cover;padding: 0;outline: none;border: none;display: block=
+;">
+                                                             </a>
+                                                          </td>
+                                                       </tr>
+                                                    </tbody>
+                                                 </table>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </td>
+                        </tr>
+                    </tbody></table>
+                </td>
+            </tr>
+
+        </tbody>
+    </table>
+
+
+
+
+
+
+</body></html>
+

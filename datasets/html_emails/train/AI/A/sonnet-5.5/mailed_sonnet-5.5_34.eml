@@ -1,0 +1,160 @@
+From: The Curious Engineer <hello@curiousengineer.fm>
+To: listener@example.com
+Subject: New episode 112: The Future of Batteries with Dr. Lena Ortiz
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en">
+<head>
+<meta charset=3D"utf-8">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1">
+<title>The Curious Engineer, Episode 112</title>
+<style>
+  body { margin:0; padding:0; background-color:#0F172A; font-family: 'Segoe U=
+I', Helvetica, Arial, sans-serif; color:#E2E8F0; }
+  a { color:#FBBF24; }
+  .container { width:600px; max-width:100%; background-color:#1E293B; }
+  .btn { display:block; text-decoration:none; font-weight:bold; font-size:15p=
+x; padding:14px 10px; text-align:center; border-radius:6px; }
+  @media only screen and (max-width:620px) {
+    .container { width:100% !important; }
+    .pad { padding-left:20px !important; padding-right:20px !important; }
+    .stack { display:block !important; width:100% !important; padding:0 0 10p=
+x 0 !important; }
+    h1 { font-size:26px !important; line-height:32px !important; }
+  }
+</style>
+</head>
+<body>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" border=3D"0" style=3D"background-color:#0F172A;padding:24px 0;">
+<tr><td align=3D"center">
+<table role=3D"presentation" class=3D"container" width=3D"600" cellpadding=3D=
+"0" cellspacing=3D"0" border=3D"0">
+
+  <tr>
+    <td align=3D"center" style=3D"padding:28px 30px 18px 30px;background-colo=
+r:#0F172A;">
+      <a href=3D"https://click.mailerlite.com/link/c/HUCeFK225AdGgagVBWS38z_x=
+x0-XjrIIoNqVDD1cv3c_9O_-zVIL0EIwVDS8N2tg20Rt-CQWPTtfgk_ZXY2_pP0zc4UrR567XWgec=
+v5AmE7r1Q" style=3D"text-decoration:none;color:#FBBF24;font-size:14px;letter-=
+spacing:4px;font-weight:bold;text-transform:uppercase;">The Curious Engineer<=
+/a>
+    </td>
+  </tr>
+
+  <tr>
+    <td style=3D"padding:0;">
+      <a href=3D"https://click.mailerlite.com/link/c/jrPOR8rVqFHgxkphZKA246KG=
+67KufSeBnw9EWwnm297kdYYJ5Fhqzr7n8Tw83azddNSmv4n16lXjF9enpmc4zSSv_GVps4iaVBAN5=
+7InSX84c3"><img src=3D"https://curiousengineer.fm/assets/episodes/112-cover.j=
+pg" alt=3D"Episode 112 artwork: lithium cells glowing against a dark backgrou=
+nd" width=3D"600" style=3D"display:block;width:100%;max-width:600px;height:au=
+to;background-color:#334155;"></a>
+    </td>
+  </tr>
+
+  <tr>
+    <td class=3D"pad" style=3D"padding:34px 40px 10px 40px;">
+      <div style=3D"font-size:12px;letter-spacing:2px;color:#FBBF24;font-weig=
+ht:bold;text-transform:uppercase;margin-bottom:10px;">Episode 112 &middot; 58=
+ min</div>
+      <h1 style=3D"margin:0 0 14px 0;font-size:30px;line-height:36px;color:#F=
+FFFFF;">What comes after lithium-ion? Battery tech with Dr. Lena Ortiz</h1>
+      <p style=3D"margin:0 0 14px 0;font-size:16px;line-height:26px;color:#CB=
+D5E1;">Your phone, your car and soon your home grid all depend on batteries, =
+yet the chemistry inside them has barely changed in thirty years. This week w=
+e sit down with materials scientist <strong style=3D"color:#FFFFFF;">Dr. Lena=
+ Ortiz</strong> to ask what is finally changing.</p>
+    </td>
+  </tr>
+
+  <tr>
+    <td class=3D"pad" style=3D"padding:0 40px 10px 40px;">
+      <div style=3D"font-size:14px;font-weight:bold;color:#FFFFFF;margin-bott=
+om:8px;">In this episode</div>
+      <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspaci=
+ng=3D"0" border=3D"0" style=3D"font-size:15px;line-height:22px;color:#CBD5E1;=
+">
+        <tr><td width=3D"22" valign=3D"top" style=3D"color:#FBBF24;padding:4p=
+x 0;">&#8226;</td><td style=3D"padding:4px 0;">Why solid-state batteries keep=
+ slipping and what is really blocking them</td></tr>
+        <tr><td valign=3D"top" style=3D"color:#FBBF24;padding:4px 0;">&#8226;=
+</td><td style=3D"padding:4px 0;">Sodium-ion: cheap, boring and possibly the =
+future of grid storage</td></tr>
+        <tr><td valign=3D"top" style=3D"color:#FBBF24;padding:4px 0;">&#8226;=
+</td><td style=3D"padding:4px 0;">How Lena's lab tests a cell for 10,000 char=
+ge cycles in a few weeks</td></tr>
+        <tr><td valign=3D"top" style=3D"color:#FBBF24;padding:4px 0;">&#8226;=
+</td><td style=3D"padding:4px 0;">What every engineer should know about therm=
+al runaway</td></tr>
+      </table>
+    </td>
+  </tr>
+
+  <tr>
+    <td class=3D"pad" style=3D"padding:20px 40px 10px 40px;">
+      <div style=3D"font-size:13px;color:#94A3B8;margin-bottom:12px;text-tran=
+sform:uppercase;letter-spacing:1px;">Listen now</div>
+      <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspaci=
+ng=3D"0" border=3D"0">
+        <tr>
+          <td class=3D"stack" width=3D"33%" style=3D"padding-right:6px;"><a h=
+ref=3D"https://click.mailerlite.com/link/c/M70qRZ5vFzNXj7m-9khuhA-3HopL5I8j6z=
+ZG-0FuIX4l0SSiCku-8BkQqlTaJyZmrnPpXBKRkuRjyak_mpP5sHALEg08LiY-oqEnB_X9_wJz_q"=
+ class=3D"btn" style=3D"background-color:#1DB954;color:#04210F;">Spotify</a><=
+/td>
+          <td class=3D"stack" width=3D"33%" style=3D"padding:0 3px;"><a href=
+=3D"https://click.mailerlite.com/link/c/NB37RqzU1E7mc4yzR1jybQsL_jVDSAf65qp7n=
+WzLO-HD8LpBUDpqyH0v-C4gjqJ-phlgCEBCkku57GGRw-20WxMtwz-3ZC5FlCe219nsA-0GCz" cl=
+ass=3D"btn" style=3D"background-color:#A855F7;color:#FFFFFF;">Apple Podcasts<=
+/a></td>
+          <td class=3D"stack" width=3D"33%" style=3D"padding-left:6px;"><a hr=
+ef=3D"https://click.mailerlite.com/link/c/y2HTNt4FUHm1YmJ8mdu3sqNShI8tnRSWEsR=
+sVUqisKhsBoGcGg7ElDzntQ1aXEGE1RLVS8ak7v8TB7HR_B3IpGrZKaokckvdgxkd41FWYaraQm" =
+class=3D"btn" style=3D"background-color:#FBBF24;color:#1E293B;">Website</a></=
+td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+
+  <tr>
+    <td class=3D"pad" style=3D"padding:20px 40px 34px 40px;">
+      <p style=3D"margin:0;font-size:14px;line-height:22px;color:#94A3B8;">Fu=
+ll show notes, papers mentioned and a transcript are on <a href=3D"https://cl=
+ick.mailerlite.com/link/c/bzxunwTrSTxdqjBQrFFrRO-19XzguDTYahhacJYzTsMmRh61TuB=
+zO9fon1OgrgZSmSr5emt9Jaos271IrIOM-0_ktrM6tvpErSd_Zmqq9a2VCX">curiousengineer.=
+fm</a>. Enjoyed it? Forward this to a friend who loves figuring out how thing=
+s work.</p>
+    </td>
+  </tr>
+
+  <tr>
+    <td class=3D"pad" align=3D"center" style=3D"background-color:#0F172A;padd=
+ing:24px 40px;">
+      <p style=3D"margin:0 0 8px 0;font-size:12px;line-height:19px;color:#647=
+48B;">You are subscribed to The Curious Engineer mailing list as listener@exa=
+mple.com.</p>
+      <p style=3D"margin:0;font-size:12px;color:#64748B;"><a href=3D"https://=
+click.mailerlite.com/link/c/YnskorB7tlHgtvzR7H6MIpqLcJFHxEESjkTv8buGUvVwCLK1D=
+BvljjG9eij_sEWCkcnf63tE-VS27ovBfj3_NCetnqd3ZEv35DVKFtWM0IpqX1" style=3D"color=
+:#94A3B8;">Preferences</a> &nbsp;|&nbsp; <a href=3D"https://click.mailerlite.=
+com/link/c/FdR0CvtDCi98_D3LEAOHYl8RR8O_gWWWWgXTd9VX1AYwCyIjfj7SaJV11gBO2xydtR=
+PV9l9KZytSoJ06N6htA7UZnfGxJHZqMl2_I7JTDXfHzo" style=3D"color:#94A3B8;">Unsubs=
+cribe</a></p>
+    </td>
+  </tr>
+
+</table>
+</td></tr>
+</table>
+<img src=3D"https://click.mailerlite.com/link/o/rinpMVe2n42FGJc0ewN8qsv_Ack5w=
+xzhTSCu9_78eTVgA7ljWsN820OaRzI9T4GLPjhnTGRUSGQ1rBwi6mJbnXGyS8j0j_bs8w_rhrGTRK=
+38w3" width=3D"1" height=3D"1" border=3D"0" alt=3D"" style=3D"height:1px !imp=
+ortant;width:1px !important;border-width:0 !important;margin:0 !important;pad=
+ding:0 !important"></body>
+</html>

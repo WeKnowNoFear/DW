@@ -1,0 +1,127 @@
+Delivered-To: sasacuvahin@gmail.com
+Received: by 2002:a05:6a11:2683:b0:735:7d72:1542 with SMTP id th3csp7221196pxb;
+        Wed, 8 Jul 2026 15:17:40 -0700 (PDT)
+X-Received: by 2002:ad4:5942:0:b0:8db:9981:6644 with SMTP id 6a1803df08f44-8ff8f2c597fmr18530156d6.0.1783549060108;
+        Wed, 08 Jul 2026 15:17:40 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1783549060; cv=none;
+        d=google.com; s=arc-20260327;
+        b=ifSk3CgZEC+AtPitHhIik0rMTAah8fLy2D6md79wSa70Z2Oy38hQzUdHVsn4BoLCJ3
+         O7zNC7hAOTycX9m3UjuLyIt9Co7NUtpqQBrscGdypLfm7Qq1a9FJQGVicl8l0spspi/9
+         kK8y8T/LVwIr1Fvc1+kaWmsLFBRMEFuzjQHXaDfJxTN/ulTofeUGHSSbS8iLKrbSsw0j
+         yy/ek2oDnpPisNA7GbkpjlNFoCu1KXRwakttazOiys77h4hA3bykAvYpJLDYeV935lZY
+         DHjFbY9f/NWHgxO4jgusFbcN1ZZdGcoGKzw5FmpqlMbGK/NlfH/U5Gf8k6aOeY52+86G
+         9Byw==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=content-transfer-encoding:mime-version:message-id:subject:from:to
+         :date:sender:dkim-signature:dkim-signature;
+        bh=538iXJAl1mytPd4I3OZHBnqeVXH4xddYJb5dMBJ68Tw=;
+        fh=F4FR988knycW6TVcWcVfQhGtjyXoN4OPttuW6CgDOnY=;
+        b=QybWndbGJjqx/Tgz1APgTvPXlstuZNLk7fpStCDn4ECjYp7SfB+k1FxhPMCmI/5eF0
+         z0FB0ZiT0AwV9M6aoczcA9HqxcjIMKDiDDY8yHROV/68M8jo060jwOGQq7EfUhKOU1TK
+         QJ0zVGl2kF8eJoegrAjQD0wFhNU4e5WqVTFo51whg0xEnxrAs48H6Sssd1cw5sy3Mwlg
+         pcyML+EJXfqcRQKJc+2im3XvcN+m2Cstrpj5FnrUt8xb0qZ2dXwDgCs5hYbNWKvWwOqS
+         NWRtvADrdYMDMe4q24z2OuvqXmoMJ3T69Ml/DxP0Wv+H1DOzTXGXH4H9qHkvZnfxePcS
+         JDHA==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@proxy6.net header.s=smtp header.b=NRwDEFgB;
+       dkim=pass header.i=@mailgun.org header.s=mg header.b=IiBsIfke;
+       spf=pass (google.com: domain of bounce+bdec76.b34047-sasacuvahin=gmail.com@proxy6.net designates 69.72.42.3 as permitted sender) smtp.mailfrom="bounce+bdec76.b34047-sasacuvahin=gmail.com@proxy6.net";
+       dmarc=pass (p=QUARANTINE sp=QUARANTINE dis=NONE) header.from=proxy6.net
+Return-Path: <bounce+bdec76.b34047-sasacuvahin=gmail.com@proxy6.net>
+Received: from v53.v51e342bd.use4.send.mailgun.net (v53.v51e342bd.use4.send.mailgun.net. [69.72.42.3])
+        by mx.google.com with UTF8SMTPS id 6a1803df08f44-8ffd9272c4asi3258556d6.416.2026.07.08.15.17.39
+        for <sasacuvahin@gmail.com>
+        (version=TLS1_2 cipher=ECDHE-ECDSA-AES128-GCM-SHA256 bits=128/128);
+        Wed, 08 Jul 2026 15:17:40 -0700 (PDT)
+Received-SPF: pass (google.com: domain of bounce+bdec76.b34047-sasacuvahin=gmail.com@proxy6.net designates 69.72.42.3 as permitted sender) client-ip=69.72.42.3;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@proxy6.net header.s=smtp header.b=NRwDEFgB;
+       dkim=pass header.i=@mailgun.org header.s=mg header.b=IiBsIfke;
+       spf=pass (google.com: domain of bounce+bdec76.b34047-sasacuvahin=gmail.com@proxy6.net designates 69.72.42.3 as permitted sender) smtp.mailfrom="bounce+bdec76.b34047-sasacuvahin=gmail.com@proxy6.net";
+       dmarc=pass (p=QUARANTINE sp=QUARANTINE dis=NONE) header.from=proxy6.net
+DKIM-Signature: a=rsa-sha256; v=1; c=relaxed/relaxed; d=proxy6.net; q=dns/txt; s=smtp; t=1783549059; x=1783556259;
+ h=Content-Transfer-Encoding: Content-Type: MIME-Version: Message-ID: Subject: Subject: From: From: To: To: Date: Sender: Sender: X-Feedback-Id;
+ bh=538iXJAl1mytPd4I3OZHBnqeVXH4xddYJb5dMBJ68Tw=;
+ b=NRwDEFgBpsJxEpHRrg352S4FWC6dGs4v8+AdMxzZQOYSMd1jbcw70iTVj35xynu974/u/pBI4KV40Q/veGdUnfnApzdYt0y3eILBlOBhkkUbeJjNxgqhEFFKTkKVxxb47bE/NkT1SkbJmxMed4KlRZ8ggtp5ua93CgipQPYfxhw=
+DKIM-Signature: a=rsa-sha256; v=1; c=relaxed/relaxed; d=mailgun.org; q=dns/txt; s=mg; t=1783549059; x=1783556259;
+ h=Content-Transfer-Encoding: Content-Type: MIME-Version: Message-ID: Subject: Subject: From: From: To: To: Date: Sender: Sender: X-Feedback-Id;
+ bh=538iXJAl1mytPd4I3OZHBnqeVXH4xddYJb5dMBJ68Tw=;
+ b=IiBsIfkeGUGQhnZeLbk3k9S6PoC0wVVMDN/bspiN4fZxAlPBAs3en/c0HgM4Ljm4PqgWN1K6keDCXJ5V7JqEs4WdTXTxV+tkT4pdU8KXIatVtUsBDHsxwVfz8E0SvqXW62wDMHIxvlx2UtcCToXCPgVb7mpJkpJ/LbUjHHD/euY=
+X-Mailgun-Sid: WyJmM2MyOCIsInNhc2FjdXZhaGluQGdtYWlsLmNvbSIsImIzNDA0NyJd
+X-Feedback-Id: support@proxy6.net::5a3b9740cd16820001ca9b23:mailgun
+Received: from px6.net (207510-2.fornex.cloud [162.248.166.252]) by
+ a5ebf9f58a98c41792158b61d1d64199ea81d0dd4fca9a6049e267166819957f with SMTP id
+ 6a4ecc83eb91a4489f4ba4c8; Wed, 08 Jul 2026 22:17:39 GMT
+X-Mailgun-Sending-Ip: 69.72.42.3
+Sender: support@proxy6.net
+Date: Thu, 9 Jul 2026 01:17:38 +0300
+To: sasacuvahin@gmail.com
+From: "PROXY6.net" <support@proxy6.net>
+Subject: =?UTF-8?B?0J7QutC+0L3Rh9Cw0L3QuNC1INGB0YDQvtC60LAg0LTQtdC50YHRgtCy0Lg=?=
+ =?UTF-8?B?0Y8g0L/RgNC+0LrRgdC4?=
+Message-ID: <33a555d28b2fa6823c6c745db63c7786@px6.net>
+X-Priority: 3
+MIME-Version: 1.0
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: base64
+
+PHRhYmxlIHdpZHRoPSIxMDAlIiBjZWxscGFkZGluZz0iMCIgY2VsbHNwYWNpbmc9IjAiIGJvcmRl
+cj0iMCIgYWxpZ249ImNlbnRlciIgc3R5bGU9ImZvbnQtc2l6ZToxNHB4O2ZvbnQtZmFtaWx5OmFy
+aWFsLHNhbnMtc2VyaWY7Y29sb3I6I2NjY2NjYztiYWNrZ3JvdW5kLWNvbG9yOiNmNWY1ZjU7Ij4K
+CTx0cj4KCQk8dGQ+CgkJCTx0YWJsZSBjZWxscGFkZGluZz0iMCIgY2VsbHNwYWNpbmc9IjAiIGJv
+cmRlcj0iMCIgYWxpZ249ImNlbnRlciI+CgkJCQk8dHI+CgkJCQkJPHRkIGNvbHNwYW49IjMiIHN0
+eWxlPSJwYWRkaW5nOjE1cHggMDt0ZXh0LWFsaWduOmNlbnRlciI+CgkJCQkJCTxhIGhyZWY9Imh0
+dHBzOi8vcHg2Lm5ldC8iIHRpdGxlPSJQUk9YWTYuTkVUIiB0YXJnZXQ9Il9ibGFuayIgc3R5bGU9
+ImZvbnQtc2l6ZToyNXB4O2ZvbnQtd2VpZ2h0OjcwMDtmb250LWZhbWlseTphcmlhbCx0YWhvbWEs
+c2Fucy1zZXJpZjtoZWlnaHQ6MzBweDtsaW5lLWhlaWdodDozMHB4O2NvbG9yOiMxMTExMTE7dGV4
+dC1kZWNvcmF0aW9uOm5vbmU7ZGlzcGxheTppbmxpbmUtYmxvY2s7Ij5QUk9YWTxzcGFuIHN0eWxl
+PSJjb2xvcjojQ0U1NDBBIj42PC9zcGFuPi5ORVQ8L2E+CgkJCQkJPC90ZD4KCQkJCTwvdHI+CgkJ
+CQk8dHI+CgkJCQkJPHRkIHdpZHRoPSIyMCI+PC90ZD4KCQkJCQk8dGQgd2lkdGg9IjgwMCIgYWxp
+Z249ImNlbnRlciI+CgkJCQkJCTx0YWJsZSB3aWR0aD0iMTAwJSIgY2VsbHBhZGRpbmc9IjAiIGNl
+bGxzcGFjaW5nPSIwIiBib3JkZXI9IjAiIHN0eWxlPSJiYWNrZ3JvdW5kLWNvbG9yOiNmZmZmZmYi
+PgoJCQkJCQkJPHRyPgoJCQkJCQkJCTx0ZCBzdHlsZT0icGFkZGluZzoxM3B4O3RleHQtYWxpZ246
+Y2VudGVyO2ZvbnQtc2l6ZToxN3B4O2xpbmUtaGVpZ2h0OjE5cHg7Y29sb3I6I2ZmZmZmZjtiYWNr
+Z3JvdW5kLWNvbG9yOiMxMTExMTE7Zm9udC1mYW1pbHk6YXJpYWwsc2Fucy1zZXJpZiI+CgkJCQkJ
+CQkJCdCe0LrQvtC90YfQsNC90LjQtSDRgdGA0L7QutCwINC00LXQudGB0YLQstC40Y8g0L/RgNC+
+0LrRgdC4CQkJCQkJCQk8L3RkPgoJCQkJCQkJPC90cj4KCQkJCQkJCTx0cj4KCQkJCQkJCQk8dGQg
+YWxpZ249ImNlbnRlciIgc3R5bGU9ImZvbnQtc2l6ZToxNHB4O2xpbmUtaGVpZ2h0OjIxcHg7YmFj
+a2dyb3VuZC1jb2xvcjojZmZmZmZmO2NvbG9yOiM0NDQ0NDQ7cGFkZGluZzoyNXB4O3RleHQtYWxp
+Z246bGVmdDtmb250LWZhbWlseTphcmlhbCxzYW5zLXNlcmlmIj4KCQkJCQkJCQkJ0JfQtNGA0LDQ
+stGB0YLQstGD0LnRgtC1ITxicj48YnI+CgkJCQkJCdCSINGB0LrQvtGA0L7QvCDQstGA0LXQvNC1
+0L3QuCDQsdGD0LTRg9GCINC+0YLQutC70Y7Rh9C10L3RiyA8Yj4xINC/0YDQvtC60YHQuDwvYj4s
+INC60L7RgtC+0YDRi9C1INCy0Ysg0L/RgNC40L7QsdGA0LXRgtCw0LvQuCDQvdCwINC90LDRiNC1
+0Lwg0YHQsNC50YLQtS48YnI+CgkJCQkgICAgICAgINCg0LXQutC+0LzQtdC90LTRg9C10Lwg0YHQ
+stC+0LXQstGA0LXQvNC10L3QvdC+INC40YUgPGEgaHJlZj0iaHR0cHM6Ly9weDYubmV0L3VzZXIv
+cHJveHk/c3RhdGU9ZXhwaXJpbmciPjxiPtC/0YDQvtC00LvQuNGC0Yw8L2I+PC9hPiwg0YfRgtC+
+0LHRiyDQvtC90Lgg0L3QtSDQvtGC0LrQu9GO0YfQuNC70LjRgdGMLjxociBzdHlsZT0iYm9yZGVy
+OjA7IHBhZGRpbmc6MDsgbWFyZ2luOjA7IGhlaWdodDoxcHg7IGJhY2tncm91bmQ6I2NjY2NjYzsg
+bWFyZ2luLXRvcDoyMHB4OyBtYXJnaW4tYm90dG9tOjIwcHgiPjxvbCBzdHlsZT0iZm9udC1zaXpl
+OnNtYWxsZXIiPjxsaT48Yj4wOS0wNy0yMDI2LCAxMDowMjwvYj4gLSAxOTYuMTYuNS43MDo5NjMz
+PC9saT48L29sPgkJCQkJCQkJCQkJCQkJCQkJPC90ZD4KCQkJCQkJCTwvdHI+CgkJCQkJCQkJCQkJ
+CQk8L3RhYmxlPgoJCQkJCTwvdGQ+CgkJCQkJPHRkIHdpZHRoPSIyMCI+PC90ZD4KCQkJCTwvdHI+
+CgkJCQk8dHI+CgkJCQkJPHRkIHdpZHRoPSIyMCI+PC90ZD4KCQkJCQk8dGQgc3R5bGU9InBhZGRp
+bmctdG9wOjIwcHgiPgoJCQkJCQk8dGFibGUgd2lkdGg9IjEwMCUiIGJvcmRlcj0iMCIgY2VsbHNw
+YWNpbmc9IjAiIGNlbGxwYWRkaW5nPSIwIiBhbGlnbj0iY2VudGVyIiBzdHlsZT0icGFkZGluZy1i
+b3R0b206MjBweDtmb250LXdlaWdodDozMDAiPgoJCQkJCQkJPHRyPgoJCQkJCQkJCTx0ZCBzdHls
+ZT0icGFkZGluZzowIDEwcHggMTBweCAxMHB4O2xpbmUtaGVpZ2h0OjE7Y29sb3I6I2ZmZmZmZjtm
+b250LXNpemU6MTdweDtmb250LXdlaWdodDo3MDAiIGFsaWduPSJjZW50ZXIiPgoJCQkJCQkJCQk8
+YSBocmVmPSJodHRwczovL3B4Ni5uZXQiIHN0eWxlPSJkaXNwbGF5OmlubGluZS1ibG9jazt2ZXJ0
+aWNhbC1hbGlnbjp0b3A7bWFyZ2luOjVweCAxMHB4O2NvbG9yOiNDRTU0MEEiPnB4Ni5uZXQ8L2E+
+CgkJCQkJCQkJCTxhIGhyZWY9Imh0dHBzOi8vcHJveHk2Lm5ldCIgc3R5bGU9ImRpc3BsYXk6aW5s
+aW5lLWJsb2NrO3ZlcnRpY2FsLWFsaWduOnRvcDttYXJnaW46NXB4IDEwcHg7Y29sb3I6I0NFNTQw
+QSI+cHJveHk2Lm5ldDwvYT4KCQkJCQkJCQkJPGEgaHJlZj0iaHR0cHM6Ly90Lm1lL3Byb3h5NiIg
+c3R5bGU9ImRpc3BsYXk6aW5saW5lLWJsb2NrO3ZlcnRpY2FsLWFsaWduOnRvcDttYXJnaW46NXB4
+IDEwcHg7Y29sb3I6IzQxOUZEOSI+dC5tZS9wcm94eTY8L2E+CgkJCQkJCQkJCTxhIGhyZWY9Imh0
+dHBzOi8vdC5tZS9wcm94eTZfYm90P3N0YXJ0IiBzdHlsZT0iZGlzcGxheTppbmxpbmUtYmxvY2s7
+dmVydGljYWwtYWxpZ246dG9wO21hcmdpbjo1cHggMTBweDtjb2xvcjojNDE5RkQ5Ij5AcHJveHk2
+X2JvdDwvYT4KCQkJCQkJCQk8L3RkPgoJCQkJCQkJPC90cj4KCQkJCQkJCTx0cj4KCQkJCQkJCQk8
+dGQgc3R5bGU9InBhZGRpbmc6MCAxMHB4O2ZvbnQtc2l6ZToxMnB4O2NvbG9yOiM4MjgyODI7bGlu
+ZS1oZWlnaHQ6MjBweDtmb250LWZhbWlseTphcmlhbCxzYW5zLXNlcmlmIiBhbGlnbj0iY2VudGVy
+Ij4KCQkJCQkJCQkJMjAxNi0yMDI2IMKpIFBST1hZNi5uZXQgLSBQZXJzb25hbCBhbm9ueW1vdXMg
+cHJveHk8YnI+PGEgaHJlZj0ibWFpbHRvOnN1cHBvcnRAcHJveHk2Lm5ldCIgc3R5bGU9InRleHQt
+ZGVjb3JhdGlvbjpub25lO2NvbG9yOiM4MjgyODIiPnN1cHBvcnRAcHJveHk2Lm5ldDwvYT4KCQkJ
+CQkJCQk8L3RkPgoJCQkJCQkJPC90cj4KCQkJCQkJPC90YWJsZT4KCQkJCQk8L3RkPgoJCQkJCTx0
+ZCB3aWR0aD0iMjAiPjwvdGQ+CgkJCQk8L3RyPgoJCQk8L3RhYmxlPgoJCTwvdGQ+Cgk8L3RyPgo8
+L3RhYmxlPg==
+

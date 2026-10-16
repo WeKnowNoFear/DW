@@ -1,0 +1,978 @@
+From: newsletter@raw.githubusercontent.com
+Subject: eCommerce Newsletter template
+X-Source-URL: =?utf-8?q?https=3A//raw=2Egithubusercontent=2Ecom/kipkitur/new?=
+ =?utf-8?q?sletter/34d4aaa32552f83f57bb3c9891a4aa346260cf5a/index=2Ehtml?=
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3=
+.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns=3D"http://www.w3.org/1999/xhtml">
+<head><meta name=3D"ROBOTS" content=3D"NOINDEX, NOFOLLOW">
+<link type=3D"text/css" rel=3D"stylesheet" href=3D"chrome-extension://ckhifbi=
+nlmakgeidlbbmplikmcofaedf/mm.css">
+
+<title>eCommerce Newsletter template</title>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8">
+
+<style type=3D"text/css">
+@media only screen and (min-width: 640px) {
+  table[class~=3Dbdn],
+td[class~=3Dbdn],
+span[class~=3Dbdn],
+ {
+    display: none !important;
+  }
+}
+@media only screen and (max-width: 640px) {
+  table[class~=3Dwrl],
+table[class~=3Dfrc],
+img[class~=3Dfrc] {
+    width: 300px !important;
+  }
+
+  table[class~=3Dfrc2] {
+    height: 2px !important;
+    width: 300px !important;
+  }
+
+  td[class~=3Drdb] {
+    display: block !important;
+    width: 300px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  table[class~=3Drdn],
+td[class~=3Drdn],
+span[class~=3Drdn] {
+    display: none !important;
+  }
+
+  table[class~=3Drwf],
+td[class~=3Drwf],
+img[class~=3Drwf] {
+    width: 100% !important;
+  }
+
+  td[class~=3Drha],
+img[class~=3Drha] {
+    height: auto !important;
+  }
+
+  span[class~=3Drnw] {
+    white-space: nowrap !important;
+  }
+
+  td[class~=3Drfl] {
+    font-size: 16px !important;
+  }
+
+  td[class~=3Drfn] {
+    font-size: 15px !important;
+  }
+
+  table[class~=3Drfm],
+td[class~=3Drfm] {
+    font-size: 13px !important;
+  }
+
+  table[class~=3Drmt] {
+    margin-top: 16px !important;
+  }
+
+  td[class~=3Dcs1] {
+    background: #dddddd !important;
+    color: #333333 !important;
+  }
+
+  span[class~=3Dopen],
+span[class~=3Dopen] {
+    color: #333333 !important;
+  }
+
+  span[class~=3Dphone],
+span[class~=3Dphone] a {
+    color: #ffffff !important;
+  }
+
+  td[class~=3Dlogo] {
+    padding-top: 10px !important;
+  }
+
+  table[class~=3Ddeal1of3] {
+    margin-top: 16px !important;
+  }
+
+  table[class~=3Ddeal1of3],
+td[height] {
+    height: auto !important;
+    padding-top: 6px !important;
+    padding-bottom: 8px !important;
+  }
+
+  td[class~=3Drfs1] {
+    font-size: 7px !important;
+    width: 85px !important;
+  }
+
+  td[class~=3Drfs2] {
+    font-size: 8px !important;
+    width: 37px !important;
+  }
+
+  td[class~=3Drfs3] {
+    font-size: 10px !important;
+  }
+
+  table[class~=3Dgif] {
+    height: 150px !important;
+  }
+
+  td[class~=3Dvouch] {
+    width: 59px !important;
+    font-size: 7px  !important;
+  }
+
+  td[class~=3Dvouchreact] {
+    width: 101px !important;
+    font-size: 12px  !important;
+  }
+
+  td[class~=3Dname],
+p[class~=3Drdn] {
+    background-size: 300px 25px;
+    !important;
+    font-size: 10px  !important;
+    margin-left: 45px  !important;
+  }
+
+  table[class~=3Dfrc136],
+td[class~=3Dfrc136],
+img[class~=3Dfrc136] {
+    width: 136px !important;
+  }
+
+  table[class~=3Dfrc42],
+td[class~=3Dfrc42],
+img[class~=3Dfrc42] {
+    width: 42px !important;
+    font-size: 10px  !important;
+  }
+
+  table[class~=3Dfrc122],
+td[class~=3Dfrc122],
+img[class~=3Dfrc122] {
+    width: 122px !important;
+  }
+
+  table[class~=3Dfrc164],
+td[class~=3Dfrc164],
+img[class~=3Dfrc164] {
+    width: 165px !important;
+  }
+
+  table[class~=3Dfrc160],
+td[class~=3Dfrc160],
+img[class~=3Dfrc160] {
+    width: 160px !important;
+  }
+
+  table[class~=3Dfrc140],
+td[class~=3Dfrc140],
+img[class~=3Dfrc140] {
+    width: 140px!important;
+    font-size: 10px  !important;
+  }
+
+  table[class~=3Dfrc48],
+td[class~=3Dfrc48],
+img[class~=3Dfrc48] {
+    width: 48px !important;
+  }
+
+  table[class~=3Dfrc92],
+td[class~=3Dfrc92],
+img[class~=3Dfrc92] {
+    width: 92px !important;
+  }
+
+  table[class~=3Dfrc150],
+td[class~=3Dfrc150],
+img[class~=3Dfrc150] {
+    width: 150px !important;
+  }
+
+  table[class~=3Dfrc86],
+td[class~=3Dfrc86],
+img[class~=3Dfrc86] {
+    width: 86px!important;
+    font-size: 10px  !important;
+  }
+
+  table[class~=3Dfrc64],
+td[class~=3Dfrc64],
+img[class~=3Dfrc64] {
+    width: 64px !important;
+  }
+}
+</style>
+
+</head>
+<body bgcolor=3D"#ffffff" style=3D"-webkit-text-size-adjust: 100%; font-famil=
+y: Arial, Helvetica, sans-serif; font-size: 13px; color: #333333; text-align:=
+ left;">
+
+
+
+<!-- html wrapper -->
+
+<table width=3D"100%" height=3D"24px" cellspacing=3D"0" cellpadding=3D"0"><tr=
+><td align=3D"center">
+ =20
+          <span style=3D"display:none; color:#f7f7f7; font-size:6px;"><p></p>=
+<br></span>
+  =20
+
+   <p style=3D"font-family: Roboto, Helvetica, Arial, Sans-Serif;line-height:=
+24px;font-size: 12px; color:#333333; text-align:center; direction:ltr">
+   =20
+    <a target=3D"_blank" href=3D"" style=3D"color:#8f96a0;">Click here</a> if=
+ this message doesn't display correctly.
+   =20
+   </p>
+</td></tr></table>
+
+<!-- /preheader -->
+
+<!-- header -->
+
+<!-- logo -->
+
+<!-- /header -->
+
+
+<table align=3D"center" width=3D"25%" cellspacing=3D"0" cellpadding=3D"0" sty=
+le=3D"margin-bottom:50px; margin-top: 30px"><tr><td align=3D"center"><a href=
+=3D"" title=3D"" data-linkto=3D"other" style=3D"text-decoration:none;"><span =
+style=3D"color:#8f96a0;">LOGO</span><img src=3D"" style=3D"-ms-interpolation-=
+mode: bicubic; display: block; padding: 0px; text-align: center; height: auto=
+; max-width: 100%; border: 0px;"></a></td></tr></table>
+
+<table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" dir=
+=3D"ltr" style=3D"text-transform:uppercase;width:100%; margin-bottom:8px">
+=20
+  <tr>
+   <td rowspan=3D"1" style=3D"text-align: center; vertical-align: middle; wid=
+th: 16%; background-color: #fff;font-size:11px;font-family: Roboto, Helvetica=
+, Arial, Sans-Serif;letter-spacing:0.5px;line-height:normal;font-style:normal=
+;">
+    <b><a data-linkto=3D"other" href=3D"" style=3D"text-decoration:none;" tit=
+le=3D""><span style=3D"color:#8f96a0;">Fashion</span></a></b></td><td rowspan=
+=3D"1" style=3D"text-align: center; vertical-align: middle; width: 16%; backg=
+round-color: #fff;font-size:11px;font-family: Roboto, Helvetica, Arial, Sans-=
+Serif;letter-spacing:0.5px;line-height:normal;font-style:normal;">
+    <b><a data-linkto=3D"other" href=3D"" style=3D"text-decoration:none;" tit=
+le=3D""><span style=3D"color:#8f96a0;">Phones</span></a></b></td><td rowspan=
+=3D"1" style=3D"text-align: center; vertical-align: middle; width: 16%; backg=
+round-color: #fff;font-size:11px;font-family: Roboto, Helvetica, Arial, Sans-=
+Serif;letter-spacing:0.5px;line-height:normal;font-style:normal;">
+    <b><a data-linkto=3D"other" href=3D"" style=3D"text-decoration:none;" tit=
+le=3D""><span style=3D"color:#8f96a0;">Computers</span></a></b></td><td rowsp=
+an=3D"1" style=3D"text-align: center; vertical-align: middle; width: 16%; bac=
+kground-color: #fff;font-size:11px;font-family: Roboto, Helvetica, Arial, San=
+s-Serif;letter-spacing:0.5px;line-height:normal;font-style:normal;">
+    <b><a data-linkto=3D"other" href=3D"" style=3D"text-decoration:none;" tit=
+le=3D""><span style=3D"color:#8f96a0;">Electronics</span></a></b></td></tr></=
+table>
+<table cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"min-width:=
+ 100%; " class=3D"stylingblock-content-wrapper"><tr><td class=3D"stylingblock=
+-content-wrapper camarker-inner">
+
+</td></tr></table>
+
+           =20
+<!-- header -->
+
+<!-- Block Begin : horizontal banner -->
+
+<!-- nav1 -->
+<table class=3D"frc rdn" width=3D"100%" cellpadding=3D"2" cellspacing=3D"0" s=
+tyle=3D"font-family:Arial, Helvetica, sans-serif; font-size:12px; color:#0000=
+00; border-bottom:3px solid #FFF; padding-top:8px; padding-bottom:8px">
+  <tr>
+   =20
+  </tr>
+</table>
+<!-- /nav1 -->
+
+<!-- Title -->
+  <table width=3D"600" align=3D"center" border=3D"0" cellpadding=3D"0" cellsp=
+acing=3D"0">
+<tr>
+    <td style=3D"width: 50%" valign=3D"middle">
+    <hr style=3D"border:1px solid #8f96a0; color:#8f96a0;" noshade=3D"noshade=
+">
+    </td>
+    <td style=3D"white-space: nowrap; font-family: 'Arial','Helvetica',Sans-s=
+erif; font-size:16px; color:#8f96a0;letter-spacing:0.03em;padding-left:10px;p=
+adding-right:10px;" align=3D"center">
+      <b> CASUAL SHIRTS </b>    </td>
+    <td style=3D"width: 50%" valign=3D"middle">
+    <hr style=3D"border:1px solid #f8f96a0; color:#8f96a0;" noshade=3D"noshad=
+e">
+    </td>
+  </tr>
+</table>=20
+ =20
+
+<!-- Block End : horizontal banner --> <!-- Block Begin : horizontal banner -=
+->
+
+
+<!-- /header -->
+
+
+
+<!-- Block Begin : horizontal banner -->
+
+
+<!-- nav2 -->
+<table class=3D"frc rdn" width=3D"100%" cellpadding=3D"2" cellspacing=3D"0" s=
+tyle=3D"font-family:Arial, Helvetica, sans-serif; font-size:12px; color:#0000=
+00; border-bottom:3px solid #FFF; padding-top:8px; padding-bottom:8px">
+  <tr>
+   =20
+  </tr>
+</table>
+<!-- /nav2 -->
+
+<!-- Block End : horizontal banner -->
+<div style=3D"margin-bottom:1px;">
+<!-- Title -->
+
+
+<!-- FIRST PRODUCT SHOWCASE -->
+
+<table class=3D"frc" width=3D"100%" align=3D"center" border=3D"0" cellpadding=
+=3D"2" cellspacing=3D"0" style=3D"font-family:Arial, Helvetica, Sans-Serif;bo=
+rder-top: 1px #ffffff solid; border-bottom: 1px #ffffff solid; background-col=
+or: #ffffff;">
+
+  <tr>
+    <td rowspan=3D"2" align=3D"right" valign=3D"top" style=3D"font-family:Ari=
+al, Helvetica, sans-serif; font-size:13px; color:#333333;">
+        <a href=3D"" target=3D"_blank" style=3D"font-size:18px; color:#000000=
+; text-decoration:none;"><img src=3D"https://images.unsplash.com/photo-148722=
+2477894-8943e31ef7b2?ixlib=3Drb-1.2.1&ixid=3DeyJhcHBfaWQiOjEyMDd9&auto=3Dform=
+at&fit=3Dcrop&w=3D500&q=3D60" width=3D"100%" border=3D"0" style=3D"-ms-interp=
+olation-mode: bicubic; display: block;" alt=3D"Men shirts new arrivals banner=
+"></a></td><!--make sure image is at least 250*590-->
+   =20
+        <td align=3D"left" valign=3D"top">
+    <a href=3D"" target=3D"_blank" style=3D"font-size:18px; color:#000000; te=
+xt-decoration:none;"><img src=3D"https://github.com/kipkitur/newsletter/blob/=
+master/images/mens_shirts_sku_1.jpg?raw=3Dtrue" width=3D"100%" border=3D"0" s=
+tyle=3D"-ms-interpolation-mode: bicubic; display: block;" alt=3D"CORAL FASHIO=
+NS Green/ Maroon Long Sleeve Checked Shirt"></a></td><!--make sure image is a=
+t least 350*200-->
+     =20
+  </tr>
+ =20
+    <td align=3D"left" valign=3D"bottom">
+    <a href=3D"" target=3D"_blank" style=3D"font-size:18px; color:#000000; te=
+xt-decoration:none;"><img src=3D"https://github.com/kipkitur/newsletter/blob/=
+master/images/mens_shirts_sku_2.jpg?raw=3Dtrue" width=3D"100%" border=3D"0" s=
+tyle=3D"-ms-interpolation-mode: bicubic; display: block;" alt=3D"Yves Enzo Da=
+rk Blue Long Sleeves Adjusted Shirt-Light Denim "></a><!--make sure image is =
+at least 350*200-->
+       =20
+        <a href=3D"" target=3D"_blank" style=3D"font-size:18px; color:#000000=
+; text-decoration:none;"><img src=3D"https://github.com/kipkitur/newsletter/b=
+lob/master/images/mens_shirts_sku_3.jpg?raw=3Dtrue" width=3D"100%" border=3D"=
+0" style=3D"-ms-interpolation-mode: bicubic; display: block;" alt=3D"Classy D=
+esigns Dark Blue Checked Shirt"></a><!--make sure image is at least 350*200-->
+  =20
+             =20
+ =20
+</td></table>
+<!-- separator -->
+<table class=3D"frc sep" width=3D"100%" cellpadding=3D"0" cellspacing=3D"0"><=
+tr><td height=3D"2"> </td></tr></table>
+<!-- /separator -->
+
+<!-- nav2 -->
+<table class=3D"frc rdn" width=3D"100%" cellpadding=3D"2" cellspacing=3D"0" s=
+tyle=3D"font-family:Arial, Helvetica, sans-serif; font-size:12px; color:#0000=
+00; border-bottom:3px solid #FFF; padding-top:8px; padding-bottom:8px">
+  <tr>
+   =20
+  </tr>
+</table>
+<!-- /nav2 -->
+
+<!-- Block Begin : horizontal banner -->
+
+<div style=3D"margin-bottom:10px;">
+
+<!-- Title -->
+<table width=3D"600" align=3D"center" border=3D"0" cellpadding=3D"0" cellspac=
+ing=3D"0">
+<tr>
+    <td style=3D"width: 50%" valign=3D"middle">
+    <hr style=3D"border:1px solid #8f96a0; color:#8f96a0;" noshade=3D"noshade=
+">
+    </td>
+    <td style=3D"white-space: nowrap; font-family: 'Arial','Helvetica',Sans-s=
+erif; font-size:16px; color:#8f96a0;letter-spacing:0.03em;padding-left:10px;p=
+adding-right:10px;" align=3D"center">
+      <b> FORMAL SHIRTS </b>    </td>
+    <td style=3D"width: 50%" valign=3D"middle">
+    <hr style=3D"border:1px solid #f8f96a0; color:#8f96a0;" noshade=3D"noshad=
+e">
+    </td>
+  </tr>
+</table>=20
+ =20
+</div>
+<!-- Block End : horizontal banner --> <!-- Block Begin : horizontal banner -=
+->
+
+<!-- nav2 -->
+<table class=3D"frc rdn" width=3D"100%" cellpadding=3D"2" cellspacing=3D"0" s=
+tyle=3D"font-family:Arial, Helvetica, sans-serif; font-size:12px; color:#0000=
+00; border-bottom:3px solid #FFF; padding-top:8px; padding-bottom:8px">
+  <tr>
+   =20
+  </tr>
+</table>
+<!-- /nav2 -->
+
+<!-- SECOND PRODUCT SHOWCASE -->
+
+<table class=3D"frc" width=3D"100%" align=3D"center" border=3D"0" cellpadding=
+=3D"2" cellspacing=3D"0" style=3D"font-family:Arial, Helvetica, Sans-Serif;bo=
+rder-top: 1px #ffffff solid; border-bottom: 1px #ffffff solid; background-col=
+or: #ffffff;">
+
+      <tr>
+    <td align=3D"left" valign=3D"top">
+    <a href=3D"" target=3D"_blank" style=3D"font-size:18px; color:#000000; te=
+xt-decoration:none;"><img src=3D"https://github.com/kipkitur/newsletter/blob/=
+master/images/Casual_Shirts_sku_1.jpg?raw=3Dtrue" width=3D"100%" border=3D"0"=
+ style=3D"-ms-interpolation-mode: bicubic; display: block;" alt=3D"Fashion Fu=
+sion Beige Long Sleeved Shirt with Chinese Collar"></a></td><!--make sure ima=
+ge is at least 350*200-->
+=20
+  <!-- LARGE IMAGE -->
+
+ <td rowspan=3D"2" align=3D"right" valign=3D"top" style=3D"font-family:Arial,=
+ Helvetica, sans-serif; font-size:13px; color:#333333;">
+ <a href=3D"" target=3D"_blank" style=3D"font-size:18px; color:#000000; text-=
+decoration:none;">
+ <img src=3D"https://images.unsplash.com/photo-1481608790904-6b47c88e5b00?ixl=
+ib=3Drb-1.2.1&ixid=3DeyJhcHBfaWQiOjEyMDd9&auto=3Dformat&fit=3Dcrop&w=3D500&q=
+=3D60" width=3D"100%" border=3D"0" style=3D"-ms-interpolation-mode: bicubic; =
+display: block;" alt=3D"Casual Shirts banner"></a></td><!-- END OF LARGE IMAG=
+E --><!--make sure image is at least 250*590-->
+  </tr>
+
+    <td align=3D"left" valign=3D"bottom">
+    <a href=3D"" target=3D"_blank" style=3D"font-size:18px; color:#000000; te=
+xt-decoration:none;"><img src=3D"https://github.com/kipkitur/newsletter/blob/=
+master/images/Casual_Shirts_sku_2.jpg?raw=3Dtrue" width=3D"100%" border=3D"0"=
+ style=3D"-ms-interpolation-mode: bicubic; display: block;" alt=3D"DASH Sky B=
+lue Long Sleeved Shirt"></a><!--make sure image is at least 350*200-->
+       =20
+       =20
+        <a href=3D"" target=3D"_blank" style=3D"font-size:18px; color:#000000=
+; text-decoration:none;"><img src=3D"https://github.com/kipkitur/newsletter/b=
+lob/master/images/Casual_Shirts_sku_3.jpg?raw=3Dtrue" width=3D"100%" border=
+=3D"0" style=3D"-ms-interpolation-mode: bicubic; display: block;" alt=3D"Fash=
+ion Fusion Grey Striped Long Sleeved Shirt with Double Chest Pocket"></a></td=
+><!--make sure image is at least 350*200-->
+             =20
+ =20
+</table>
+<!-- separator -->
+
+<!-- COPY PASTE HTML HERE TO ADD DIFFERENT PRODUCT. JUST EDIT THE href & IMAG=
+E src, AND THE DESCRIPTION TO FIT WHAT YOU NEED -->
+<!-- href=3DREPLACE WITH YOUR PRODUCT LINK -->
+<!-- src=3DREPLACE WITH YOUR DESIRED PRODUCT IMAGE -->
+<!-- alt=3DDISPLAY TXT THAT SHOULD APPEAR SHOULD THE IMAGE FAIL TO LOAD -->
+
+<!-- /separator -->
+
+
+<!-- separator -->
+<table class=3D"frc sep" width=3D"100%" cellpadding=3D"0" cellspacing=3D"0"><=
+tr><td height=3D"2"> </td></tr></table>
+<!-- /separator -->
+
+
+
+<!-- Block Begin : horizontal banner -->
+
+<!-- nav2 -->
+
+ =20
+<!-- nav2 -->
+<table class=3D"frc rdn" width=3D"100%" cellpadding=3D"2" cellspacing=3D"0" s=
+tyle=3D"font-family:Arial, Helvetica, sans-serif; font-size:12px; color:#0000=
+00; border-bottom:3px solid #FFF; padding-top:8px; padding-bottom:8px">
+  <tr>
+   =20
+  </tr>
+</table>
+<!-- /nav2 -->
+
+
+<!-- separator -->
+<table class=3D"frc sep" width=3D"100%" cellpadding=3D"0" cellspacing=3D"0"><=
+tr><td height=3D"2"> </td></tr></table>
+<!-- /separator -->
+
+
+<table class=3D"frc" width=3D"600" align=3D"center" border=3D"0" cellpadding=
+=3D"2" cellspacing=3D"0" style=3D"font-family:Arial, Helvetica, Sans-Serif;bo=
+rder-top: 1px #ffffff solid; border-bottom: 1px #ffffff solid; background-col=
+or: #ffffff;">
+                   =20
+<!--Horizontal banner-->=20
+  <tr>
+<td style=3D"border-bottom: 1px #ffffff solid; border-top: 1px #ffffff solid;=
+">
+    <a href=3D""><img src=3D"https://ci4.googleusercontent.com/proxy/OYboFgtQ=
+C5Gsmz0WAgqDbhRXs-4rzEdohMnuCRAmQ5expu0g2WOqC7AMduEJ58VaD9bFfgRs7DcSk4Hx6Cp09=
+-hALNj4efxjc6cgbzMtwTKF91ueReLCsy0867iuYm8t2ZEzlKU2vgNJ7XcDiw85Z22dysrO=3Ds0-=
+d-e1-ft#http://lzd-prod-crm.oss-ap-southeast-1.aliyuncs.com/nl/sg/2019917_163=
+7-Glowbottom_600x200+(10).jpg" border=3D"0" alt=3D"PROM_FS16" style=3D"-ms-in=
+terpolation-mode: bicubic;"></a>
+    </td>
+  </tr>
+</table>
+</div>
+<!-- Block End : horizontal banner --> <!-- Block Begin : horizontal banner -=
+->
+
+
+<!-- Block End : horizontal banner + 4 products --><!-- Portfolio Begin -->
+<table class=3D"frc rfm" width=3D"600" align=3D"center" cellspacing=3D"0" bgc=
+olor=3D"#FFFFFF" style=3D" margin-top:2px; padding-top:12px; font-family:Aria=
+l, Helvetica, sans-serif; font-size:16px; color:#030303; text-transform:upper=
+case;">
+  <tr>
+    <td height=3D"30" width=3D"500" align=3D"center" valign=3D"middle" style=
+=3D"background-color:#8f96a0;">
+    <a style=3D"color:#ffffff; font-family: 'Arial','Helvetica',Sans-serif; t=
+ext-decoration: none; font-size:14px;" target=3D"_blank">
+        Discover Our Great Product Range</a>
+    </td></tr>
+</table>
+
+<!-- portfolio headline -->
+<!-- category4 box -->
+<table class=3D"frc" width=3D"100%" align=3D"center" cellpadding=3D"0" cellsp=
+acing=3D"0" border=3D"0" style=3D"padding-bottom:4px" bgcolor=3D"#FFFFFF">
+  <tr>
+    <td align=3D"center">
+      <table class=3D"frc" width=3D"592" border=3D"0" cellpadding=3D"0" cells=
+pacing=3D"0">
+        <tr>
+          <td class=3D"rdb rwf" width=3D"296" align=3D"center" valign=3D"top">
+            <table cellspacing=3D"0" border=3D"0">
+              <tr>
+                <td width=3D"148" align=3D"center" valign=3D"top" bgcolor=3D"=
+#FFFFFF">
+                     =20
+
+                  <table class=3D"deal1of3 rwf" width=3D"150" cellpadding=3D"=
+2" cellspacing=3D"0" style=3D"border:0px solid #dedede; border-collapse:colla=
+pse; font-family:Arial, Helvetica, sans-serif; font-size:11px; color:#333333;=
+">
+<tr>
+        <td align=3D"right" height=3D"10">
+        <table cellspacing=3D"0" border=3D"0">
+       =20
+        <tr align=3D"center" height=3D"18px">
+            <td align=3D"right" height=3D"0">
+              <a href=3D"" target=3D"_blank" style=3D"color:#404040; text-dec=
+oration: none; display: block;font-family: 'Arial','Helvetica',Sans-serif; fo=
+nt-size:10px;"><span style=3D"color:white;text-align:right;background-color:#=
+FFAD33; border-radius: 2px;font-weight:bold;color:white;padding-right:0px;pad=
+ding-left:0px;white-space:pre-wrap;padding-top:2px;padding-bottom:0px;font-si=
+ze:13px;font-family: 'Arial','Helvetica',Sans-serif; font-size:13px;"> -10% <=
+/span></a>
+            </td>
+            <td bgcolor=3D"transparent" align=3D"left" style=3D"color:  #8D19=
+19;text-align:right;background-color:transparent; border-radius: 2px;font-siz=
+e:18px;colorpadding-left:0px;padding-left:50px;">
+                  <a href=3D"" target=3D"_blank"><span style=3D"border: 0px s=
+olid #8D1919;width:18px"></span></a>
+            </td>
+        </tr>
+
+        </table>
+        </td>
+        </tr>
+        <tr>
+          <td height=3D"170" valign=3D"middle" align=3D"center"><a href=3D"" =
+target=3D"_blank" style=3D"color: #030303;"><img width=3D"140" border=3D"0" s=
+rc=3D"https://encrypted-tbn0.gstatic.com/images?q=3Dtbn:ANd9GcRjQwjc5uFqxN4Hb=
+kAj3qyGR4B7D47EM0Swyl2MZKL171QtjIpN" alt=3D"SHOES" style=3D"-ms-interpolation=
+-mode: bicubic;"></a>
+                    </td>
+                </tr>
+         <tr style=3D"">
+                    <td align=3D"center" style=3D"line-height: 90%;">
+          <a href=3D"" target=3D"_blank" style=3D"color:black; text-decoratio=
+n: none; display: block;font-family: 'Arial','Helvetica',Sans-serif; font-siz=
+e:13px;line-height: 100%;"><span style=3D"font-size:0.850em;color:#808080;whi=
+te-space: pre;">SHOES =E2=96=BA</span></a><br>
+                    <span style=3D"text-decoration:line-through;color:black;f=
+ont-size:11px;"> $10.19</span>
+                    <span style=3D"text-decoration:none;color:#E60000;font-si=
+ze:12px;font-weight:bold;"> $9.19</span>
+                    </td>
+        </tr>
+   =20
+       =20
+      </table>
+
+
+                </td>
+                <td width=3D"148" align=3D"center" valign=3D"top" bgcolor=3D"=
+#FFFFFF">
+                     =20
+                  <table class=3D"deal1of3 rwf" width=3D"150" cellpadding=3D"=
+2" cellspacing=3D"0" style=3D"border:0px solid #dedede; border-collapse:colla=
+pse; font-family:Arial, Helvetica, sans-serif; font-size:11px; color:#333333;=
+">
+<tr>
+        <td align=3D"right" height=3D"10">
+        <table cellspacing=3D"0" border=3D"0">
+       =20
+        <tr align=3D"center" height=3D"18px">
+            <td align=3D"right" height=3D"0">
+              <a href=3D"" target=3D"_blank" style=3D"color:#404040; text-dec=
+oration: none; display: block;font-family: 'Arial','Helvetica',Sans-serif; fo=
+nt-size:10px;"><span style=3D"color:white;text-align:right;background-color:#=
+FFAD33; border-radius: 2px;font-weight:bold;color:white;padding-right:0px;pad=
+ding-left:0px;white-space:pre-wrap;padding-top:2px;padding-bottom:0px;font-si=
+ze:13px;font-family: 'Arial','Helvetica',Sans-serif; font-size:13px;"> -10% <=
+/span></a>
+            </td>
+            <td bgcolor=3D"transparent" align=3D"left" style=3D"color:  #8D19=
+19;text-align:right;background-color:transparent; border-radius: 2px;font-siz=
+e:18px;colorpadding-left:0px;padding-left:50px;">
+                  <a href=3D"" target=3D"_blank"><span style=3D"border: 0px s=
+olid #8D1919;width:18px"></span></a>
+            </td>
+        </tr>
+
+        </table>
+        </td>
+        </tr>
+        <tr>
+          <td height=3D"170" valign=3D"middle" align=3D"center"><a href=3D"" =
+target=3D"_blank" style=3D"color: #030303;"><img width=3D"140" border=3D"0" s=
+rc=3D"https://encrypted-tbn0.gstatic.com/images?q=3Dtbn:ANd9GcRjQwjc5uFqxN4Hb=
+kAj3qyGR4B7D47EM0Swyl2MZKL171QtjIpN" alt=3D"SHOES" style=3D"-ms-interpolation=
+-mode: bicubic;"></a>
+                    </td>
+                </tr>
+         <tr style=3D"">
+                    <td align=3D"center" style=3D"line-height: 90%;">
+          <a href=3D"" target=3D"_blank" style=3D"color:black; text-decoratio=
+n: none; display: block;font-family: 'Arial','Helvetica',Sans-serif; font-siz=
+e:13px;line-height: 100%;"><span style=3D"font-size:0.850em;color:#808080;whi=
+te-space: pre;">SHOES =E2=96=BA</span></a><br>
+                    <span style=3D"text-decoration:line-through;color:black;f=
+ont-size:11px;"> $10.19</span>
+                    <span style=3D"text-decoration:none;color:#E60000;font-si=
+ze:12px;font-weight:bold;"> $9.19</span>
+                    </td>
+        </tr>
+      =20
+       =20
+      </table>
+
+
+                </td>
+              </tr>
+  <tr>
+                <td width=3D"148" align=3D"center" valign=3D"top" bgcolor=3D"=
+#FFFFFF">
+                     =20
+                  <table class=3D"deal1of3 rwf" width=3D"150" cellpadding=3D"=
+2" cellspacing=3D"0" style=3D"border:0px solid #dedede; border-collapse:colla=
+pse; font-family:Arial, Helvetica, sans-serif; font-size:11px; color:#333333;=
+">
+<tr>
+        <td align=3D"right" height=3D"10">
+        <table cellspacing=3D"0" border=3D"0">
+       =20
+        <tr align=3D"center" height=3D"18px">
+            <td align=3D"right" height=3D"0">
+              <a href=3D"" target=3D"_blank" style=3D"color:#404040; text-dec=
+oration: none; display: block;font-family: 'Arial','Helvetica',Sans-serif; fo=
+nt-size:10px;"><span style=3D"color:white;text-align:right;background-color:#=
+FFAD33; border-radius: 2px;font-weight:bold;color:white;padding-right:0px;pad=
+ding-left:0px;white-space:pre-wrap;padding-top:2px;padding-bottom:0px;font-si=
+ze:13px;font-family: 'Arial','Helvetica',Sans-serif; font-size:13px;"> -10% <=
+/span></a>
+            </td>
+            <td bgcolor=3D"transparent" align=3D"left" style=3D"color:  #8D19=
+19;text-align:right;background-color:transparent; border-radius: 2px;font-siz=
+e:18px;colorpadding-left:0px;padding-left:50px;">
+                  <a href=3D"" target=3D"_blank"><span style=3D"border: 0px s=
+olid #8D1919;width:18px"></span></a>
+            </td>
+        </tr>
+
+        </table>
+        </td>
+        </tr>
+        <tr>
+          <td height=3D"170" valign=3D"middle" align=3D"center"><a href=3D"" =
+target=3D"_blank" style=3D"color: #030303;"><img width=3D"140" border=3D"0" s=
+rc=3D"https://encrypted-tbn0.gstatic.com/images?q=3Dtbn:ANd9GcRjQwjc5uFqxN4Hb=
+kAj3qyGR4B7D47EM0Swyl2MZKL171QtjIpN" alt=3D"SHOES" style=3D"-ms-interpolation=
+-mode: bicubic;"></a>
+                    </td>
+                </tr>
+         <tr style=3D"">
+                    <td align=3D"center" style=3D"line-height: 90%;">
+          <a href=3D"" target=3D"_blank" style=3D"color:black; text-decoratio=
+n: none; display: block;font-family: 'Arial','Helvetica',Sans-serif; font-siz=
+e:13px;line-height: 100%;"><span style=3D"font-size:0.850em;color:#808080;whi=
+te-space: pre;">SHOES =E2=96=BA</span></a><br>
+                    <span style=3D"text-decoration:line-through;color:black;f=
+ont-size:11px;"> $10.19</span>
+                    <span style=3D"text-decoration:none;color:#E60000;font-si=
+ze:12px;font-weight:bold;"> $9.19</span>
+                    </td>
+        </tr>
+      =20
+       =20
+      </table>
+
+
+
+                </td>
+                <td width=3D"148" align=3D"center" valign=3D"top" bgcolor=3D"=
+#FFFFFF">
+                     =20
+                  <table class=3D"deal1of3 rwf" width=3D"150" cellpadding=3D"=
+2" cellspacing=3D"0" style=3D"border:0px solid #dedede; border-collapse:colla=
+pse; font-family:Arial, Helvetica, sans-serif; font-size:11px; color:#333333;=
+">
+<tr>
+        <td align=3D"right" height=3D"10">
+        <table cellspacing=3D"0" border=3D"0">
+       =20
+        <tr align=3D"center" height=3D"18px">
+            <td align=3D"right" height=3D"0">
+              <a href=3D"" target=3D"_blank" style=3D"color:#404040; text-dec=
+oration: none; display: block;font-family: 'Arial','Helvetica',Sans-serif; fo=
+nt-size:10px;"><span style=3D"color:white;text-align:right;background-color:#=
+FFAD33; border-radius: 2px;font-weight:bold;color:white;padding-right:0px;pad=
+ding-left:0px;white-space:pre-wrap;padding-top:2px;padding-bottom:0px;font-si=
+ze:13px;font-family: 'Arial','Helvetica',Sans-serif; font-size:13px;"> -10% <=
+/span></a>
+            </td>
+            <td bgcolor=3D"transparent" align=3D"left" style=3D"color:  #8D19=
+19;text-align:right;background-color:transparent; border-radius: 2px;font-siz=
+e:18px;colorpadding-left:0px;padding-left:50px;">
+                  <a href=3D"" target=3D"_blank"><span style=3D"border: 0px s=
+olid #8D1919;width:18px"></span></a>
+            </td>
+        </tr>
+
+        </table>
+        </td>
+        </tr>
+        <tr>
+          <td height=3D"170" valign=3D"middle" align=3D"center"><a href=3D"" =
+target=3D"_blank" style=3D"color: #030303;"><img width=3D"140" border=3D"0" s=
+rc=3D"https://encrypted-tbn0.gstatic.com/images?q=3Dtbn:ANd9GcRjQwjc5uFqxN4Hb=
+kAj3qyGR4B7D47EM0Swyl2MZKL171QtjIpN" alt=3D"SHOES" style=3D"-ms-interpolation=
+-mode: bicubic;"></a>
+                    </td>
+                </tr>
+         <tr style=3D"">
+                    <td align=3D"center" style=3D"line-height: 90%;">
+          <a href=3D"" target=3D"_blank" style=3D"color:black; text-decoratio=
+n: none; display: block;font-family: 'Arial','Helvetica',Sans-serif; font-siz=
+e:13px;line-height: 100%;"><span style=3D"font-size:0.850em;color:#808080;whi=
+te-space: pre;">SHOES =E2=96=BA</span></a><br>
+                    <span style=3D"text-decoration:line-through;color:black;f=
+ont-size:11px;"> $10.19</span>
+                    <span style=3D"text-decoration:none;color:#E60000;font-si=
+ze:12px;font-weight:bold;"> $9.19</span>
+                    </td>
+        </tr>
+      =20
+       =20
+      </table>
+
+
+                </td>
+              </tr>
+             =20
+            </table>
+          </td>
+         =20
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+            =20
+                                               =20
+
+
+<!-- Portfolio End -->
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3=
+.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns=3D"http://www.w3.org/1999/xhtml">
+<head>
+<link type=3D"text/css" rel=3D"stylesheet" href=3D"chrome-extension://ckhifbi=
+nlmakgeidlbbmplikmcofaedf/mm.css">
+
+<title>Newsletter - Online Shopping for Genuine Phones, Electronics, Home&amp=
+;Living, Fashion &amp; more |  Pay on Delivery and Free Return</title>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8">
+<meta name=3D"keywords" content=3D"Deals, Discounts , offers on Mobile Phones=
+ &amp; Tablets, Electronics, Home &amp; Living , TVs &amp; Video, Free delive=
+ry &amp; Accessories, Smartphones,Toys, Shoes ,online shopping">
+<meta name=3D"description" content=3D"My online shop, Enjoy great discounts a=
+nd deals on all your shopping needs by shopping online at My shop. Free Deliv=
+ery">
+<div style=3D"margin-bottom:1px;">
+
+<!-- BEGIN FOOTER // -->
+                    <table align=3D"center" border=3D"0" cellpadding=3D"0" ce=
+llspacing=3D"0" style=3D"height:150px;width:100%; max-width:80%">
+                       =20
+                        <tr>
+                           =20
+                                               =20
+                      =20
+                        </tr><tr>
+                            <td class=3D"footerContentsmall" style=3D"padding=
+-top: 20px;text-align: center;font-size: 11px;-webkit-text-size-adjust: 100%;=
+-ms-text-size-adjust: 100%;mso-table-lspace: 0pt;mso-table-rspace: 0pt;backgr=
+ound-color: #f7f7f7;color: #727272;font-family: Lato, Open Sans;line-height: =
+150%;padding-right: 20px;padding-bottom: 20px;padding-left: 20px;" align=3D"c=
+enter" valign=3D"top">
+                            <div>
+          <span style=3D"font-size:11px;">We would like to hear from you. For=
+ any questions, suggestions or comments, please contact our</span></div><div>
+          <span style=3D"font-size:11px;">Customer Service Team at 000001100 =
+/ 0000 600 0000 or via our&nbsp;<a data-linkto=3D"other" href=3D"" style=3D"c=
+olor:#727272;text-decoration:underline;" title=3D"">contact form</a>.</span><=
+/div><div>
+          <span style=3D"font-size:11px;"><a data-linkto=3D"other" href=3D"" =
+style=3D"color:#727272;text-decoration:underline;" title=3D"">Click here</a>&=
+nbsp;if you no longer want to receive this email.</span></div>
+                            </td>
+                        </tr>
+
+                        <td style=3D"color: #6a6a6a;text-align: center;font-f=
+amily: Lato, Open Sans;font-size: 18px;-webkit-text-size-adjust: none;padding=
+-bottom: 0px;padding-left: 0;padding-right: 0;padding-top: 0px;-ms-text-size-=
+adjust: 100%;mso-table-lspace: 0pt;mso-table-rspace: 0pt;" align=3D"center">
+
+
+                            </td>
+                       =20
+                        <tr>
+                            <td style=3D"color: #6a6a6a;text-align: center;fo=
+nt-family: Lato, Open Sans;font-size: 13px;-webkit-text-size-adjust: none;pad=
+ding-bottom: 20px;padding-left: 0;padding-right: 0;padding-top: 0px;-ms-text-=
+size-adjust: 100%;mso-table-lspace: 0pt;mso-table-rspace: 0pt;" align=3D"cent=
+er">
+                                <div id=3D"social-buttons">
+                                    <a href=3D"" target=3D"_blank" style=3D"t=
+ext-decoration: none;-webkit-text-size-adjust: 100%;-ms-text-size-adjust: 100=
+%;">
+                                        <img src=3D"https://github.com/kipkit=
+ur/newsletter/blob/master/images/2016%20Email%20Newsletter%20Template-13.png?=
+raw=3Dtrue" alt=3D"Facebook" style=3D"-ms-interpolation-mode: bicubic; border=
+: 0; height: auto; line-height: 100%; text-decoration: none; opacity: 1.0; -m=
+s-filter: &quot; progid: DXImageTransform.Microsoft.Alpha(Opacity=3D100)&quot=
+; filter: alpha(opacity=3D100);" border=3D"0">
+                                    </a>
+                                    <a href=3D"" target=3D"_blank" style=3D"t=
+ext-decoration: none;-webkit-text-size-adjust: 100%;-ms-text-size-adjust: 100=
+%;">
+                                        <img src=3D"https://github.com/kipkit=
+ur/newsletter/blob/master/images/2016%20Email%20Newsletter%20Template-14.png?=
+raw=3Dtrue" alt=3D"Twitter" style=3D"-ms-interpolation-mode: bicubic; border:=
+ 0; height: auto; line-height: 100%; text-decoration: none; opacity: 1.0; -ms=
+-filter: &quot; progid: DXImageTransform.Microsoft.Alpha(Opacity=3D100)&quot;=
+ filter: alpha(opacity=3D100); padding-left: 7px;" border=3D"0">
+                                    </a>
+                                    <a href=3D"" target=3D"_blank" style=3D"t=
+ext-decoration: none;-webkit-text-size-adjust: 100%;-ms-text-size-adjust: 100=
+%;">
+                                        <img src=3D"https://github.com/kipkit=
+ur/newsletter/blob/master/images/2016%20Email%20Newsletter%20Template-15.png?=
+raw=3Dtrue" alt=3D"Instagram" style=3D"-ms-interpolation-mode: bicubic; borde=
+r: 0; height: auto; line-height: 100%; text-decoration: none; opacity: 1.0; -=
+ms-filter: &quot; progid: DXImageTransform.Microsoft.Alpha(Opacity=3D100)&quo=
+t; filter: alpha(opacity=3D100); padding-left: 7px;" border=3D"0">
+                                    </a>
+                                    <a href=3D"" target=3D"_blank" style=3D"t=
+ext-decoration: none;-webkit-text-size-adjust: 100%;-ms-text-size-adjust: 100=
+%;">
+                                        <img src=3D"https://github.com/kipkit=
+ur/newsletter/blob/master/images/2016%20Email%20Newsletter%20Template-16.png?=
+raw=3Dtrue" alt=3D"Youtube" style=3D"-ms-interpolation-mode: bicubic; border:=
+ 0; height: auto; line-height: 100%; text-decoration: none; opacity: 1.0; -ms=
+-filter: &quot; progid: DXImageTransform.Microsoft.Alpha(Opacity=3D100)&quot;=
+ filter: alpha(opacity=3D100); padding-left: 7px;" border=3D"0">
+                                    </a>
+               =20
+                                </div>
+                            </td>
+                            </tr>
+
+                        <tr>
+                           <td style=3D"text-align:center">
+        </td></tr></table>=20
+                       =20
+
+
+
+
+                       =20
+                    <!-- // END FOOTER -->
+     =20
+</div></head></html><table role=3D"presentation" width=3D"100%" cellpadding=
+=3D"0" cellspacing=3D"0" border=3D"0"><tr><td align=3D"center" style=3D"paddi=
+ng:20px;font-family:Arial,sans-serif;font-size:11px;line-height:150%;color:#8=
+a8a8a">You received this email because you subscribed to example.<br><a href=
+=3D"https://u3666662.ct.sendgrid.net/ls/click?upn=3DeLi7ULYQR8gHibaeXaDNEw6pg=
+Cfwcxsz4AWYeI5gfxaYD9CBRLeMCOsup2n_GxVF5uCzNyH9hsbgeL7CESWBKCyI8WwgpAXVKG9NB7=
+qNn3pYqkD7D-kqarl98gI6092xTMkLfYmFu6Pr5oIm7l1HniaMqMh1zBAUBNdsMFPexKch28DkTSE=
+Z" style=3D"color:#8a8a8a">Unsubscribe</a> | <a href=3D"https://u3666662.ct.s=
+endgrid.net/ls/click?upn=3D2qw03ySB7zfL9-f_oLCnUrNy6wu6_VK8Yx40OT-N5nD8bqc_iV=
+AmHJ9Ov_qpwOdQSNhB-ZrkHqnpczyeBMmFb-c5h9VK4DhydNUID7OPz7CZlMcNpPnMm59zvl59PyZ=
+qyvX4hS-d33RL3-tFwjDPAzyxb6BchMU50tJpnrwZ0knRtTSkEUuf" style=3D"color:#8a8a8a=
+">Manage preferences</a></td></tr></table><img src=3D"https://u3666662.ct.sen=
+dgrid.net/wf/open?upn=3DG6TK_BgB19KFY9T6LzWY6coqPEmH5x0lhhGmBYM7Qqr-VE3IbT3TR=
+_LznSfDLLQc89Yz7XejJZnaJ5qXbagf3BZCT0fzUSfOrUjuxB05MvZ5PyYfhLnP3wiZZNpFgJfORV=
+4lDFSeDHI5v3usAsxP7SHTm-6lO2yWfgpPz4Jz4NcczTMSL5qrFVv7FsXTUxzAy1C64RTomUNyEDY=
+51nfGuhMWzVHC" width=3D"1" height=3D"1" border=3D"0" alt=3D"" style=3D"height=
+:1px !important;width:1px !important;border-width:0 !important;margin:0 !impo=
+rtant;padding:0 !important"></body>
+
+
+</html>
+
+<!-- Footer End -->
+

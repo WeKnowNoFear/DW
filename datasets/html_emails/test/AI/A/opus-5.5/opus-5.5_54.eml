@@ -1,0 +1,187 @@
+From: ДомТехника <orders@domtehnika.ru>
+To: customer@example.com
+Subject: Заказ №10457 передан в доставку
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Заказ №10457 передан в доставку</title>
+<style>
+  body { margin: 0; padding: 0; background: #f2f4f7; }
+  a { text-decoration: none; }
+  img { border: 0; display: block; }
+  @media only screen and (max-width: 620px) {
+    .container { width: 100% !important; }
+    .px { padding-left: 18px !important; padding-right: 18px !important; }
+    .thumb { width: 56px !important; }
+    .step-label { font-size: 11px !important; }
+  }
+</style>
+</head>
+<body style="margin:0;padding:0;background:#f2f4f7;">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;mso-hide:all;">Курьер привезёт заказ 5 октября с 10:00 до 18:00. Отслеживайте доставку онлайн.</div>
+
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#f2f4f7;">
+  <tr>
+    <td align="center" style="padding:24px 12px;">
+
+      <table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:600px;background:#ffffff;border-radius:10px;overflow:hidden;font-family:Arial,Helvetica,sans-serif;color:#1e2633;">
+
+        <!-- Шапка -->
+        <tr>
+          <td class="px" style="padding:20px 32px;border-bottom:3px solid #00a651;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td><a href="https://domtehnika.ru" style="font-size:22px;font-weight:bold;color:#1e2633;">Дом<span style="color:#00a651;">Техника</span></a></td>
+                <td align="right" style="font-size:13px;color:#6b7585;">Заказ <strong style="color:#1e2633;">№10457</strong></td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <!-- Заголовок -->
+        <tr>
+          <td class="px" style="padding:32px 32px 8px;">
+            <div style="font-size:36px;line-height:40px;">&#128666;</div>
+            <h1 style="margin:10px 0 10px;font-size:24px;line-height:30px;color:#1e2633;">Ваш заказ уже в пути!</h1>
+            <p style="margin:0;font-size:15px;line-height:23px;color:#4b5563;">Здравствуйте! Заказ <strong>№10457</strong> собран, упакован и передан в службу доставки. Курьер позвонит вам заранее, примерно за час до приезда.</p>
+          </td>
+        </tr>
+
+        <!-- Статус -->
+        <tr>
+          <td class="px" style="padding:24px 32px 6px;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td width="25%" align="center" valign="top">
+                  <div style="width:28px;height:28px;line-height:28px;border-radius:14px;background:#00a651;color:#ffffff;font-size:14px;font-weight:bold;margin:0 auto;">&#10003;</div>
+                  <div class="step-label" style="font-size:12px;color:#4b5563;margin-top:6px;">Оформлен</div>
+                </td>
+                <td width="25%" align="center" valign="top">
+                  <div style="width:28px;height:28px;line-height:28px;border-radius:14px;background:#00a651;color:#ffffff;font-size:14px;font-weight:bold;margin:0 auto;">&#10003;</div>
+                  <div class="step-label" style="font-size:12px;color:#4b5563;margin-top:6px;">Собран</div>
+                </td>
+                <td width="25%" align="center" valign="top">
+                  <div style="width:28px;height:28px;line-height:28px;border-radius:14px;background:#ff8a00;color:#ffffff;font-size:14px;font-weight:bold;margin:0 auto;">3</div>
+                  <div class="step-label" style="font-size:12px;color:#1e2633;font-weight:bold;margin-top:6px;">В доставке</div>
+                </td>
+                <td width="25%" align="center" valign="top">
+                  <div style="width:28px;height:28px;line-height:28px;border-radius:14px;background:#e5e8ed;color:#9aa3b2;font-size:14px;font-weight:bold;margin:0 auto;">4</div>
+                  <div class="step-label" style="font-size:12px;color:#9aa3b2;margin-top:6px;">Доставлен</div>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <!-- Информация о доставке -->
+        <tr>
+          <td class="px" style="padding:22px 32px 6px;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#f0faf4;border-radius:8px;">
+              <tr>
+                <td style="padding:18px 20px;font-size:14px;line-height:22px;color:#1e2633;">
+                  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="font-size:14px;line-height:22px;">
+                    <tr><td width="45%" style="color:#6b7585;padding:3px 0;">Способ доставки</td><td style="padding:3px 0;font-weight:bold;">Курьер ДомТехника</td></tr>
+                    <tr><td style="color:#6b7585;padding:3px 0;">Ожидаемая дата</td><td style="padding:3px 0;font-weight:bold;">5 октября (пн), 10:00–18:00</td></tr>
+                    <tr><td style="color:#6b7585;padding:3px 0;">Трек-номер</td><td style="padding:3px 0;font-weight:bold;font-family:'Courier New',Courier,monospace;">DT-10457-0926</td></tr>
+                    <tr><td style="color:#6b7585;padding:3px 0;" valign="top">Адрес</td><td style="padding:3px 0;">г. Москва, ул. Профсоюзная, д. 12, кв. 45</td></tr>
+                  </table>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <!-- Кнопка отслеживания -->
+        <tr>
+          <td class="px" align="center" style="padding:22px 32px 8px;">
+            <a href="https://domtehnika.ru/track?order=10457&amp;utm_source=email&amp;utm_campaign=shipped" style="display:inline-block;background:#00a651;color:#ffffff;font-size:16px;font-weight:bold;padding:14px 38px;border-radius:6px;">Отследить заказ</a>
+          </td>
+        </tr>
+
+        <!-- Состав заказа -->
+        <tr>
+          <td class="px" style="padding:28px 32px 6px;">
+            <h2 style="margin:0 0 12px;font-size:18px;color:#1e2633;">Состав заказа</h2>
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="font-size:14px;line-height:20px;">
+              <tr>
+                <td class="thumb" width="72" valign="top" style="padding:12px 0;border-top:1px solid #eceff3;">
+                  <a href="https://domtehnika.ru/product/vesta-mw20"><img src="https://domtehnika.ru/img/products/vesta-mw20.jpg" width="60" height="60" alt="Микроволновая печь" style="width:60px;height:60px;border-radius:6px;background:#f2f4f7;"></a>
+                </td>
+                <td valign="top" style="padding:12px 10px;border-top:1px solid #eceff3;">
+                  <a href="https://domtehnika.ru/product/vesta-mw20" style="color:#1e2633;font-weight:bold;">Микроволновая печь Vesta MW-20, 20 л</a>
+                  <div style="color:#6b7585;font-size:13px;margin-top:2px;">1 шт.</div>
+                </td>
+                <td align="right" valign="top" style="padding:12px 0;border-top:1px solid #eceff3;white-space:nowrap;font-weight:bold;">6 990 ₽</td>
+              </tr>
+              <tr>
+                <td class="thumb" width="72" valign="top" style="padding:12px 0;border-top:1px solid #eceff3;">
+                  <a href="https://domtehnika.ru/product/vesta-hb800"><img src="https://domtehnika.ru/img/products/vesta-hb800.jpg" width="60" height="60" alt="Погружной блендер" style="width:60px;height:60px;border-radius:6px;background:#f2f4f7;"></a>
+                </td>
+                <td valign="top" style="padding:12px 10px;border-top:1px solid #eceff3;">
+                  <a href="https://domtehnika.ru/product/vesta-hb800" style="color:#1e2633;font-weight:bold;">Блендер погружной Vesta HB-800</a>
+                  <div style="color:#6b7585;font-size:13px;margin-top:2px;">1 шт.</div>
+                </td>
+                <td align="right" valign="top" style="padding:12px 0;border-top:1px solid #eceff3;white-space:nowrap;font-weight:bold;">3 490 ₽</td>
+              </tr>
+              <tr>
+                <td class="thumb" width="72" valign="top" style="padding:12px 0;border-top:1px solid #eceff3;">
+                  <a href="https://domtehnika.ru/product/vesta-kt17"><img src="https://domtehnika.ru/img/products/vesta-kt17.jpg" width="60" height="60" alt="Электрочайник" style="width:60px;height:60px;border-radius:6px;background:#f2f4f7;"></a>
+                </td>
+                <td valign="top" style="padding:12px 10px;border-top:1px solid #eceff3;">
+                  <a href="https://domtehnika.ru/product/vesta-kt17" style="color:#1e2633;font-weight:bold;">Электрочайник Vesta KT-17, стекло, 1,7 л</a>
+                  <div style="color:#6b7585;font-size:13px;margin-top:2px;">1 шт.</div>
+                </td>
+                <td align="right" valign="top" style="padding:12px 0;border-top:1px solid #eceff3;white-space:nowrap;font-weight:bold;">2 990 ₽</td>
+              </tr>
+            </table>
+
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="font-size:14px;line-height:22px;border-top:2px solid #1e2633;margin-top:4px;">
+              <tr><td style="padding:10px 0 2px;color:#6b7585;">Товары (3 шт.)</td><td align="right" style="padding:10px 0 2px;">13 470 ₽</td></tr>
+              <tr><td style="padding:2px 0;color:#6b7585;">Оплачено бонусами</td><td align="right" style="padding:2px 0;color:#00a651;">−980 ₽</td></tr>
+              <tr><td style="padding:2px 0;color:#6b7585;">Доставка</td><td align="right" style="padding:2px 0;">Бесплатно</td></tr>
+              <tr><td style="padding:10px 0 0;font-size:17px;font-weight:bold;">Итого</td><td align="right" style="padding:10px 0 0;font-size:20px;font-weight:bold;">12 490 ₽</td></tr>
+              <tr><td colspan="2" style="padding:4px 0 0;font-size:13px;color:#6b7585;">Оплачено онлайн банковской картой</td></tr>
+            </table>
+          </td>
+        </tr>
+
+        <!-- Помощь -->
+        <tr>
+          <td class="px" style="padding:28px 32px 30px;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#f7f8fa;border-radius:8px;">
+              <tr>
+                <td style="padding:16px 20px;font-size:13px;line-height:20px;color:#4b5563;">
+                  <strong style="color:#1e2633;">Нужно изменить дату или адрес?</strong><br>
+                  Это можно сделать на <a href="https://domtehnika.ru/track?order=10457" style="color:#00a651;text-decoration:underline;">странице отслеживания</a> или по телефону 8 800 350-10-45 (ежедневно, 8:00–22:00). При получении проверьте комплектность и внешний вид товара в присутствии курьера.
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <!-- Подвал -->
+        <tr>
+          <td class="px" align="center" style="padding:20px 32px 26px;background:#1e2633;font-size:12px;line-height:19px;color:#a3acba;">
+            <p style="margin:0 0 8px;">
+              <a href="https://domtehnika.ru/account/orders" style="color:#ffffff;">Мои заказы</a> &nbsp;&middot;&nbsp;
+              <a href="https://domtehnika.ru/help/return" style="color:#ffffff;">Возврат и обмен</a> &nbsp;&middot;&nbsp;
+              <a href="https://domtehnika.ru/help" style="color:#ffffff;">Помощь</a>
+            </p>
+            <p style="margin:0;">Это автоматическое уведомление о статусе заказа в интернет-магазине «ДомТехника».<br>&copy; 2026 ДомТехника &middot; domtehnika.ru</p>
+          </td>
+        </tr>
+
+      </table>
+
+    </td>
+  </tr>
+</table>
+</body>
+</html>

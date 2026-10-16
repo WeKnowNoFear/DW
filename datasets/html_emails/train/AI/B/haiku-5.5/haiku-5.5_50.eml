@@ -1,0 +1,202 @@
+From: Копилка <noreply@kopilka.com>
+To: customer@example.com
+Subject: Вход в аккаунт с нового устройства
+Date: Tue, 06 Oct 2026 18:40:27 +0300
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="color-scheme" content="light dark">
+    <meta name="supported-color-schemes" content="light dark">
+    <title>Копилка</title>
+    <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700" rel="stylesheet">
+    <style type="text/css">
+        @import url('https://fonts.googleapis.com/css?family=Roboto:300,400,500,700');
+
+        :root {
+            color-scheme: light dark;
+            supported-color-schemes: light dark;
+        }
+
+        td, a, p, span {
+            word-wrap: normal;
+            word-break: normal;
+            hyphens: none;
+            font-family: 'San Francisco', Segoe, Roboto, Arial, Helvetica, sans-serif !important;
+        }
+
+        .btn:hover {
+            background-color: #E4EBF3;
+        }
+
+        .alarmBlock:hover {
+            background-color: #48453e;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .bodyTable { background-color: #404041 !important; }
+            .contentTable { background-color: #333333 !important; }
+            .textColor1 { color: #ffffff !important; }
+            .textColor2 { color: #adadad !important; }
+            .link { color: #336fee !important; }
+            .line { background-color: #6D6F71 !important; }
+            .alarmBlock { background-color: #48453e !important; }
+            .btn { color: #428bf9 !important; background-color: #3c4149 !important; }
+        }
+    </style>
+</head>
+
+<body style="margin:0;padding:0;">
+    <table class="bodyTable" border="0" cellpadding="0" cellspacing="0" bgcolor="#f5f6f7" width="100%"
+        style="border-collapse:collapse;-webkit-text-size-adjust:none;-ms-text-size-adjust:none;word-wrap:normal;word-break:normal;hyphens:none;">
+        <tr>
+            <td align="center" style="padding-bottom:48px;">
+                <table class="contentTable" border="0" cellpadding="0" cellspacing="0" width="100%" bgcolor="#ffffff"
+                    style="width:100%;max-width:600px;box-sizing:border-box;">
+                    <tr>
+                        <td align="center" style="padding:0 20px;">
+                            <table border="0" cellpadding="0" cellspacing="0" width="100%" style="width:100%;max-width:536px;">
+
+                                <tr>
+                                    <td style="padding:20px 0 0px;">
+                                        <img src="https://static.kopilka.com/mail/logo_header.png" alt="Копилка" height="32" border="0" style="display:block;">
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                                            <tr>
+                                                <td class="textColor1"
+                                                    style="font-family:'San Francisco', Segoe, Roboto, Arial, Helvetica, sans-serif;font-size:20px;line-height:28px;color:#333333;font-weight:600;padding:32px 0 12px;">
+                                                    Вход в аккаунт с нового устройства
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td class="textColor1"
+                                                    style="font-family:'San Francisco', Segoe, Roboto, Arial, Helvetica, sans-serif;font-size:17px;line-height:24px;color:#333333;font-weight:normal;padding:4px 0 16px;">
+                                                    Анна Сергеевна, в ваш аккаунт Копилки выполнен вход с нового устройства. Если это были вы, ничего делать не нужно.
+                                                </td>
+                                            </tr>
+
+                                            <tr>
+                                                <td style="padding:8px 0 8px;">
+                                                    <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                                                        <tr>
+                                                            <td style="padding:4px 0 4px;">
+                                                                <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                                                                    <tr>
+                                                                        <td valign="top" width="24" style="font:bold 18px/22px Arial, Helvetica, sans-serif; color:#ffdd2d;">●</td>
+                                                                        <td class="textColor1" style="font-family:'San Francisco', Segoe, Roboto, Arial, Helvetica, sans-serif;font-size:17px;line-height:24px;color:#333333;font-weight:normal;padding-bottom:2px;">
+                                                                            Устройство: Android, Samsung Galaxy A54
+                                                                        </td>
+                                                                    </tr>
+                                                                </table>
+                                                            </td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td style="padding:4px 0 4px;">
+                                                                <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                                                                    <tr>
+                                                                        <td valign="top" width="24" style="font:bold 18px/22px Arial, Helvetica, sans-serif; color:#ffdd2d;">●</td>
+                                                                        <td class="textColor1" style="font-family:'San Francisco', Segoe, Roboto, Arial, Helvetica, sans-serif;font-size:17px;line-height:24px;color:#333333;font-weight:normal;padding-bottom:2px;">
+                                                                            Город: Казань
+                                                                        </td>
+                                                                    </tr>
+                                                                </table>
+                                                            </td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td style="padding:4px 0 4px;">
+                                                                <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                                                                    <tr>
+                                                                        <td valign="top" width="24" style="font:bold 18px/22px Arial, Helvetica, sans-serif; color:#ffdd2d;">●</td>
+                                                                        <td class="textColor1" style="font-family:'San Francisco', Segoe, Roboto, Arial, Helvetica, sans-serif;font-size:17px;line-height:24px;color:#333333;font-weight:normal;padding-bottom:2px;">
+                                                                            Время: 06.10.2026, 18:38 (МСК)
+                                                                        </td>
+                                                                    </tr>
+                                                                </table>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                            </tr>
+
+                                            <tr>
+                                                <td style="padding:16px 0 24px;">
+                                                    <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                                                        <tr>
+                                                            <td class="alarmBlock" bgcolor="#48453e" style="padding:16px 20px; border-radius:4px; font-family:'San Francisco', Segoe, Roboto, Arial, Helvetica, sans-serif;font-size:17px;line-height:24px;color:#333333;">
+                                                                Если входа не было, <a href="https://kopilka.com/ref?t=m&m=60834215779&c=NEW_DEVICE_26&to=https%3A%2F%2Fkopilka.com%2Fsecurity%2Fsessions%2F&hTo=9e4b07d2a1c85f3e6b0d94a7c12f58e3d6a0b24c9f17e8d5a3b6c0f2e1d4a897&_=0.5513208674" target="_blank" class="link" style="color:#336fee !important;text-decoration:none;">завершите все сеансы</a> и смените пароль.
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                            </tr>
+
+                                            <tr>
+                                                <td align="center" style="padding:24px 0 24px;">
+                                                    <table align="center" style="margin:0 auto;" cellpadding="0" cellspacing="0" border="0">
+                                                        <tr>
+                                                            <td class="btn" bgcolor="#ffdd2d" align="center" style="border-radius:4px;">
+                                                                <a href="https://kopilka.com/ref?t=m&m=60834215779&c=NEW_DEVICE_26&to=https%3A%2F%2Fkopilka.com%2Fsecurity%2Fsessions%2F&hTo=9e4b07d2a1c85f3e6b0d94a7c12f58e3d6a0b24c9f17e8d5a3b6c0f2e1d4a897&_=0.9042817365" target="_blank"
+                                                                    style="font-family:'San Francisco', Segoe, Roboto, Arial, Helvetica, sans-serif;display:inline-block;vertical-align:top;font-size:17px;line-height:24px;color:#333333;font-weight:normal;text-decoration:none;text-align:center;padding:16px 36px 16px;border-radius:4px;">
+                                                                    Посмотреть устройства
+                                                                </a>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td style="padding-bottom:48px;">
+                                        <table border="0" cellpadding="0" cellspacing="0" style="width:100%;">
+                                            <tr>
+                                                <td style="padding:40px 0 32px;">
+                                                    <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                                                        <tr>
+                                                            <td class="line" height="1" bgcolor="#494a4c" style="font-size:1px;line-height:1px;"></td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td align="center" style="padding:8px 0 8px;">
+                                                    <a href="https://link.mail.kopilka.com/k/144161381,=0WM8l8k_De-AsPUHEJZA8tQ/1928466,226781756,86025943,?aHR0cHM6Ly9rb3BpbGthLmNvbS9zZWN1cml0eS8=" target="_blank" class="textColor2"
+                                                       style="font-size:12px;line-height:20px;color:#adadad;text-decoration:none;">Подробнее о безопасности</a>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td align="center" style="padding:8px 0 8px;">
+                                                    <a href="https://link.mail.kopilka.com/k/4092,=0Zc22x7x1613UnzgdytSNfg/1928466,226781756,86025943,?aHR0cHM6Ly9rb3BpbGthLmNvbS8=" target="_blank" class="textColor2"
+                                                       style="font-size:12px;line-height:20px;color:#adadad;text-decoration:none;">Kopilka.com</a>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td align="center" style="padding-top:24px;">
+                                                    <img src="https://static.kopilka.com/mail/logo@2x.png" style="display:block;" height="49" border="0" alt="Копилка">
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+<img src="https://rd.mail.kopilka.com/1.gif/kopilka,1928466,226781756,86025943,,/20261006184027,personal" alt="" height="1" width="1" border="0">
+</body>
+</html>

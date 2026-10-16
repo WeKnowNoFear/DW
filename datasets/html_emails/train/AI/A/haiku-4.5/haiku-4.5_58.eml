@@ -1,0 +1,136 @@
+From: "Облако+" <alerts@oblakoplus.ru>
+To: user@example.com
+Subject: Внимание! Хранилище почти заполнено
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Хранилище почти заполнено</title>
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; background-color: #f5f5f5; margin: 0; padding: 0; }
+        .container { max-width: 600px; margin: 0 auto; background-color: #ffffff; }
+        .header { background: linear-gradient(135deg, #1e40af 0%, #2563eb 100%); padding: 30px; text-align: center; color: white; }
+        .header h1 { margin: 0; font-size: 26px; }
+        .header-subtitle { margin: 8px 0 0 0; font-size: 14px; opacity: 0.95; }
+        .content { padding: 30px; }
+        .warning-box { background: linear-gradient(135deg, #fee2e2 0%, #fecaca 100%); border-left: 5px solid #dc2626; padding: 20px; border-radius: 6px; margin: 20px 0; }
+        .warning-title { font-weight: bold; color: #991b1b; font-size: 16px; margin-bottom: 8px; }
+        .warning-text { color: #7f1d1d; line-height: 1.5; }
+        .storage-info { background-color: #f3f4f6; padding: 25px; border-radius: 8px; margin: 25px 0; }
+        .storage-label { color: #666; font-size: 13px; margin-bottom: 8px; }
+        .storage-value { font-size: 18px; font-weight: bold; color: #111827; }
+        .storage-bar { background-color: #e5e7eb; height: 20px; border-radius: 10px; margin: 15px 0; overflow: hidden; }
+        .storage-fill { background: linear-gradient(90deg, #fbbf24 0%, #f97316 100%); height: 100%; width: 95%; }
+        .storage-percent { text-align: right; color: #dc2626; font-weight: bold; margin-top: 8px; }
+        .action-section { margin: 25px 0; }
+        .action-title { font-size: 16px; font-weight: bold; color: #111827; margin-bottom: 12px; }
+        .action-item { background-color: #f9fafb; padding: 12px; margin: 8px 0; border-radius: 4px; border-left: 3px solid #2563eb; }
+        .action-number { display: inline-block; background-color: #dbeafe; color: #1e40af; width: 24px; height: 24px; border-radius: 50%; text-align: center; line-height: 24px; font-weight: bold; margin-right: 10px; }
+        .action-text { color: #374151; font-size: 14px; }
+        .pricing-box { background-color: #eff6ff; border: 1px solid #bfdbfe; padding: 20px; border-radius: 6px; margin: 20px 0; }
+        .pricing-title { font-weight: bold; color: #1e40af; margin-bottom: 12px; }
+        .pricing-option { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-bottom: 1px solid #dbeafe; }
+        .pricing-option:last-child { border-bottom: none; }
+        .pricing-plan { color: #1e3a8a; font-weight: 500; }
+        .pricing-price { color: #2563eb; font-weight: bold; }
+        .button { display: inline-block; background-color: #2563eb; color: white; padding: 12px 28px; text-decoration: none; border-radius: 6px; margin: 15px 0; font-weight: bold; }
+        .button-large { display: block; text-align: center; padding: 14px; font-size: 16px; }
+        .button-secondary { background-color: #e0e7ff; color: #1e40af; }
+        .info-box { background-color: #f0f9ff; border-left: 4px solid #0284c7; padding: 15px; margin: 20px 0; border-radius: 4px; }
+        .info-box strong { color: #0c4a6e; }
+        .footer { background-color: #f9fafb; padding: 20px; text-align: center; font-size: 12px; color: #666; border-top: 1px solid #e5e7eb; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>☁️ Облако+</h1>
+            <p class="header-subtitle">Облачное хранилище данных</p>
+        </div>
+
+        <div class="content">
+            <p>Привет, Иван!</p>
+            <p>Ваше облачное хранилище почти полностью заполнено. Пришло время очистить место или расширить объём.</p>
+
+            <div class="warning-box">
+                <div class="warning-title">⚠️ Хранилище почти заполнено!</div>
+                <div class="warning-text">
+                    Вы используете 95% доступного пространства. Вскоре вы не сможете загружать новые файлы.
+                </div>
+            </div>
+
+            <div class="storage-info">
+                <div class="storage-label">Использовано хранилище:</div>
+                <div class="storage-value">47.5 ГБ из 50 ГБ</div>
+                <div class="storage-bar">
+                    <div class="storage-fill"></div>
+                </div>
+                <div class="storage-percent">95% занято</div>
+                <div style="color: #666; font-size: 12px; margin-top: 10px;">
+                    Свободно: 2.5 ГБ
+                </div>
+            </div>
+
+            <div class="action-section">
+                <div class="action-title">Что вы можете сделать:</div>
+                <div class="action-item">
+                    <span class="action-number">1</span>
+                    <span class="action-text"><strong>Удалить ненужные файлы</strong> — пересмотрите и удалите старые или дубликаты файлов</span>
+                </div>
+                <div class="action-item">
+                    <span class="action-number">2</span>
+                    <span class="action-text"><strong>Увеличить объём хранилища</strong> — выберите новый тариф и расширьте место для файлов</span>
+                </div>
+                <div class="action-item">
+                    <span class="action-number">3</span>
+                    <span class="action-text"><strong>Очистить корзину</strong> — удаленные файлы всё ещё занимают место</span>
+                </div>
+            </div>
+
+            <div class="pricing-box">
+                <div class="pricing-title">📊 Доступные тарифы:</div>
+                <div class="pricing-option">
+                    <span class="pricing-plan">Стандартный (100 ГБ)</span>
+                    <span class="pricing-price">299 ₽/мес</span>
+                </div>
+                <div class="pricing-option">
+                    <span class="pricing-plan">Профессиональный (500 ГБ)</span>
+                    <span class="pricing-price">799 ₽/мес</span>
+                </div>
+                <div class="pricing-option">
+                    <span class="pricing-plan">Премиум (1 ТБ)</span>
+                    <span class="pricing-price">1 499 ₽/мес</span>
+                </div>
+                <div class="pricing-option">
+                    <span class="pricing-plan">Премиум+ (2 ТБ)</span>
+                    <span class="pricing-price">2 799 ₽/мес</span>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <strong>💡 Совет:</strong> Если вы выберете годовой план, получите скидку 20% на все тарифы!
+            </div>
+
+            <center>
+                <a href="https://oblakoplus.ru/dashboard/storage/upgrade" class="button button-large">🚀 Увеличить объём</a>
+                <a href="https://oblakoplus.ru/dashboard/files" class="button button-secondary button-large">Управлять файлами</a>
+            </center>
+
+            <p style="color: #666; font-size: 13px; text-align: center; margin-top: 20px;">
+                Вопросы? Свяжитесь с поддержкой: <a href="mailto:support@oblakoplus.ru" style="color: #2563eb;">support@oblakoplus.ru</a>
+            </p>
+        </div>
+
+        <div class="footer">
+            <p>© 2026 Облако+. Все права защищены.</p>
+            <p><a href="https://oblakoplus.ru" style="color: #2563eb;">oblakoplus.ru</a></p>
+        </div>
+    </div>
+</body>
+</html>

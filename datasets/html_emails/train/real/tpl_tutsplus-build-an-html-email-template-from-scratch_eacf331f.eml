@@ -1,0 +1,143 @@
+From: newsletter@raw.githubusercontent.com
+Subject:
+X-Source-URL: =?utf-8?q?https=3A//raw=2Egithubusercontent=2Ecom/tutsplus/bui?=
+ =?utf-8?q?ld-an-html-email-template-from-scratch/c71f943e0465390748f4e91c13?=
+ =?utf-8?q?8b7a508a2af3f7/index=2Ehtml?=
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<!DOCTYPE html>
+<html lang=3D"en" xmlns=3D"http://www.w3.org/1999/xhtml" xmlns:o=3D"urn:schem=
+as-microsoft-com:office:office">
+<head>
+	<meta charset=3D"UTF-8">
+	<meta name=3D"viewport" content=3D"width=3Ddevice-width,initial-scale=3D1">
+	<meta name=3D"x-apple-disable-message-reformatting">
+	<title></title>
+	<!--[if mso]>
+	<noscript>
+		<xml>
+			<o:OfficeDocumentSettings>
+				<o:PixelsPerInch>96</o:PixelsPerInch>
+			</o:OfficeDocumentSettings>
+		</xml>
+	</noscript>
+	<![endif]-->
+	<style>
+		table, td, div, h1, p {font-family: Arial, sans-serif;}
+	</style>
+</head>
+<body style=3D"margin:0;padding:0;">
+	<table role=3D"presentation" style=3D"width:100%;border-collapse:collapse;bo=
+rder:0;border-spacing:0;background:#ffffff;">
+		<tr>
+			<td align=3D"center" style=3D"padding:0;">
+				<table role=3D"presentation" style=3D"width:602px;border-collapse:collaps=
+e;border:1px solid #cccccc;border-spacing:0;text-align:left;">
+					<tr>
+						<td align=3D"center" style=3D"padding:40px 0 30px 0;background:#70bbd9;=
+">
+							<img src=3D"images/h1.png" alt=3D"" width=3D"300" style=3D"height:auto=
+;display:block;" />
+						</td>
+					</tr>
+					<tr>
+						<td style=3D"padding:36px 30px 42px 30px;">
+							<table role=3D"presentation" style=3D"width:100%;border-collapse:colla=
+pse;border:0;border-spacing:0;">
+								<tr>
+									<td style=3D"padding:0 0 36px 0;color:#153643;">
+										<h1 style=3D"font-size:24px;margin:0 0 20px 0;font-family:Arial,san=
+s-serif;">Creating Email Magic</h1>
+										<p style=3D"margin:0 0 12px 0;font-size:16px;line-height:24px;font-=
+family:Arial,sans-serif;">Lorem ipsum dolor sit amet, consectetur adipiscing =
+elit. In tempus adipiscing felis, sit amet blandit ipsum volutpat sed. Morbi =
+porttitor, eget accumsan et dictum, nisi libero ultricies ipsum, posuere nequ=
+e at erat.</p>
+										<p style=3D"margin:0;font-size:16px;line-height:24px;font-family:Ar=
+ial,sans-serif;"><a href=3D"http://www.example.com" style=3D"color:#ee4c50;te=
+xt-decoration:underline;">In tempus felis blandit</a></p>
+									</td>
+								</tr>
+								<tr>
+									<td style=3D"padding:0;">
+										<table role=3D"presentation" style=3D"width:100%;border-collapse:co=
+llapse;border:0;border-spacing:0;">
+											<tr>
+												<td style=3D"width:260px;padding:0;vertical-align:top;color:#1536=
+43;">
+													<p style=3D"margin:0 0 25px 0;font-size:16px;line-height:24px;fo=
+nt-family:Arial,sans-serif;"><img src=3D"images/left.gif" alt=3D"" width=3D"2=
+60" style=3D"height:auto;display:block;" /></p>
+													<p style=3D"margin:0 0 12px 0;font-size:16px;line-height:24px;fo=
+nt-family:Arial,sans-serif;">Lorem ipsum dolor sit amet, consectetur adipisci=
+ng elit. In tempus adipiscing felis, sit amet blandit ipsum volutpat sed. Mor=
+bi porttitor, eget accumsan dictum, est nisi libero ultricies ipsum, in posue=
+re mauris neque at erat.</p>
+													<p style=3D"margin:0;font-size:16px;line-height:24px;font-family=
+:Arial,sans-serif;"><a href=3D"http://www.example.com" style=3D"color:#ee4c50=
+;text-decoration:underline;">Blandit ipsum volutpat sed</a></p>
+												</td>
+												<td style=3D"width:20px;padding:0;font-size:0;line-height:0;">&nb=
+sp;</td>
+												<td style=3D"width:260px;padding:0;vertical-align:top;color:#1536=
+43;">
+													<p style=3D"margin:0 0 25px 0;font-size:16px;line-height:24px;fo=
+nt-family:Arial,sans-serif;"><img src=3D"images/right.gif" alt=3D"" width=3D"=
+260" style=3D"height:auto;display:block;" /></p>
+													<p style=3D"margin:0 0 12px 0;font-size:16px;line-height:24px;fo=
+nt-family:Arial,sans-serif;">Morbi porttitor, eget est accumsan dictum, nisi =
+libero ultricies ipsum, in posuere mauris neque at erat. Lorem ipsum dolor si=
+t amet, consectetur adipiscing elit. In tempus adipiscing felis, sit amet bla=
+ndit ipsum volutpat sed.</p>
+													<p style=3D"margin:0;font-size:16px;line-height:24px;font-family=
+:Arial,sans-serif;"><a href=3D"http://www.example.com" style=3D"color:#ee4c50=
+;text-decoration:underline;">In tempus felis blandit</a></p>
+												</td>
+											</tr>
+										</table>
+									</td>
+								</tr>
+							</table>
+						</td>
+					</tr>
+					<tr>
+						<td style=3D"padding:30px;background:#ee4c50;">
+							<table role=3D"presentation" style=3D"width:100%;border-collapse:colla=
+pse;border:0;border-spacing:0;font-size:9px;font-family:Arial,sans-serif;">
+								<tr>
+									<td style=3D"padding:0;width:50%;" align=3D"left">
+										<p style=3D"margin:0;font-size:14px;line-height:16px;font-family:Ar=
+ial,sans-serif;color:#ffffff;">
+											&reg; Someone, Somewhere 2021<br/><a href=3D"http://www.example.co=
+m" style=3D"color:#ffffff;text-decoration:underline;">Unsubscribe</a>
+										</p>
+									</td>
+									<td style=3D"padding:0;width:50%;" align=3D"right">
+										<table role=3D"presentation" style=3D"border-collapse:collapse;bord=
+er:0;border-spacing:0;">
+											<tr>
+												<td style=3D"padding:0 0 0 10px;width:38px;">
+													<a href=3D"http://www.twitter.com/" style=3D"color:#ffffff;"><im=
+g src=3D"images/tw.png" alt=3D"Twitter" width=3D"38" style=3D"height:auto;dis=
+play:block;border:0;" /></a>
+												</td>
+												<td style=3D"padding:0 0 0 10px;width:38px;">
+													<a href=3D"http://www.facebook.com/" style=3D"color:#ffffff;"><i=
+mg src=3D"images/fb.png" alt=3D"Facebook" width=3D"38" style=3D"height:auto;d=
+isplay:block;border:0;" /></a>
+												</td>
+											</tr>
+										</table>
+									</td>
+								</tr>
+							</table>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+</body>
+</html>

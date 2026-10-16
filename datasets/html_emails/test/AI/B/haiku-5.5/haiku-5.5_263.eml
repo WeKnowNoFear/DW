@@ -1,0 +1,112 @@
+From: Quillby Media <noreply@quillbymedia.com>
+To: customer@example.com
+Subject: Your subscription has ended - renew now and save 30%
+Date: Wed, 07 Oct 2026 08:05:31 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="x-apple-disable-message-reformatting">
+<meta name="format-detection" content="telephone=no,address=no,email=no,date=no,url=no">
+<meta name="color-scheme" content="light dark">
+<meta name="supported-color-schemes" content="light dark">
+<title>Your Quillby Media subscription has ended</title>
+<!--[if mso]>
+<style>* { font-family: sans-serif !important; }</style>
+<![endif]-->
+<style>
+html, body { margin: 0 auto !important; padding: 0 !important; height: 100% !important; width: 100% !important; }
+* { -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; }
+table, td { mso-table-lspace: 0pt !important; mso-table-rspace: 0pt !important; }
+table { border-spacing: 0 !important; border-collapse: collapse !important; table-layout: fixed !important; margin: 0 auto !important; }
+a { text-decoration: none; }
+img { -ms-interpolation-mode: bicubic; }
+a[x-apple-data-detectors] { color: inherit !important; text-decoration: none !important; }
+.button-td, .button-a { transition: all 100ms ease-in; }
+.button-td-primary:hover, .button-a-primary:hover { background: #555555 !important; border-color: #555555 !important; }
+@media screen and (max-width: 600px) {
+  .email-container { width: 100% !important; margin: auto !important; }
+  .stack-column, .stack-column-center { display: block !important; width: 100% !important; max-width: 100% !important; direction: ltr !important; }
+  .stack-column-center { text-align: center !important; }
+  .email-container p { font-size: 17px !important; }
+}
+@media (prefers-color-scheme: dark) {
+  .email-bg { background: #111111 !important; }
+  .darkmode-bg { background: #222222 !important; }
+  h1, h2, p, li, .darkmode-text { color: #F7F7F9 !important; }
+  td.button-td-primary, td.button-td-primary a { background: #ffffff !important; border-color: #ffffff !important; color: #222222 !important; }
+}
+</style>
+</head>
+<body width="100%" style="margin: 0; padding: 0 !important; mso-line-height-rule: exactly; background-color: #f2efe9;" class="email-bg">
+<center role="article" aria-roledescription="email" lang="en" style="width: 100%; background-color: #f2efe9;" class="email-bg">
+<div style="max-height:0; overflow:hidden; mso-hide:all;" aria-hidden="true">Your Quillby Media subscription has ended. Renew this week and save 30 percent on your plan.</div>
+<table align="center" role="presentation" cellspacing="0" cellpadding="0" border="0" width="600" style="margin: auto;" class="email-container">
+<tr>
+<td style="padding: 24px 0; text-align: center; font-family: Georgia, serif; font-size: 22px; color: #2b2b2b; letter-spacing: 1px;">QUILLBY MEDIA</td>
+</tr>
+<tr>
+<td style="background-color: #ffffff;" class="darkmode-bg">
+<table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+<tr>
+<td style="padding: 32px 28px 8px 28px; font-family: Arial, sans-serif; font-size: 15px; line-height: 22px; color: #3a3a3a;">
+<h1 style="margin: 0 0 14px 0; font-family: Georgia, serif; font-size: 28px; line-height: 34px; color: #222222; font-weight: normal;">Your Plus plan has ended</h1>
+<p style="margin: 0 0 12px 0;">Hi Alex,</p>
+<p style="margin: 0 0 12px 0;">Your annual Quillby Plus subscription expired on October 6, 2026. Your saved projects and libraries are kept for 60 days, but Plus tools such as export to 4K and team sharing are now paused.</p>
+<p style="margin: 0 0 12px 0;">Renew before October 20 and get <b>30% off</b> your next year, with your current library and settings kept as they are.</p>
+</td>
+</tr>
+<tr>
+<td style="padding: 8px 28px 28px 28px;">
+<table role="presentation" cellspacing="0" cellpadding="0" border="0" style="margin: 0;">
+<tr>
+<td class="button-td button-td-primary" style="border-radius: 4px; background: #c2552d;">
+<a class="button-a button-a-primary" href="https://quillbymedia.com/account/renew" style="background: #c2552d; border: 1px solid #a9441f; font-family: Arial, sans-serif; font-size: 15px; line-height: 15px; text-decoration: none; padding: 13px 22px; color: #ffffff; display: block; border-radius: 4px;">Renew with 30% off</a>
+</td>
+</tr>
+</table>
+<p style="margin: 14px 0 0 0; font-family: Arial, sans-serif; font-size: 13px; line-height: 19px; color: #7a7a7a;">Offer valid until October 20, 2026. Discount applies to the annual plan only.</p>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td style="padding: 20px 28px; background-color: #ffffff; font-family: Arial, sans-serif; font-size: 14px; line-height: 20px; color: #3a3a3a;" class="darkmode-bg">
+<table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+<tr>
+<th valign="top" width="50%" class="stack-column-center" style="font-weight: normal; text-align: left; padding-right: 10px;">
+<p style="margin: 0 0 6px 0; font-weight: bold;">What you keep</p>
+<p style="margin: 0;">Projects, fonts and brand kits stay in your library for 60 days after renewal.</p>
+</th>
+<th valign="top" width="50%" class="stack-column-center" style="font-weight: normal; text-align: left; padding-left: 10px;">
+<p style="margin: 0 0 6px 0; font-weight: bold;">What you get back</p>
+<p style="margin: 0;">Priority rendering, 4K export and team sharing for up to five seats.</p>
+</th>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td style="padding: 20px; font-family: Arial, sans-serif; font-size: 13px; line-height: 18px; color: #7a7a7a; text-align: center;">
+Questions about billing? Reply to this email or visit <a href="https://quillbymedia.com/help/billing" style="color: #c2552d; text-decoration: underline;">our help center</a>.
+</td>
+</tr>
+</table>
+<table align="center" role="presentation" cellspacing="0" cellpadding="0" border="0" width="600" style="margin: auto;" class="email-container">
+<tr>
+<td style="padding: 20px; font-family: Arial, sans-serif; font-size: 12px; line-height: 16px; text-align: center; color: #6b6b6b;">
+Quillby Media Ltd, 22 Mill Lane, Bristol BS1 5JA, United Kingdom<br><br>
+<a href="https://quillbymedia.com/account/preferences" style="color: #6b6b6b; text-decoration: underline;">Manage email preferences</a> &middot; <a href="https://quillbymedia.com/unsubscribe" style="color: #6b6b6b; text-decoration: underline;">Unsubscribe</a>
+</td>
+</tr>
+</table>
+</center>
+</body>
+</html>

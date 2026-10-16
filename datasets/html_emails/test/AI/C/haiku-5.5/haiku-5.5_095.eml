@@ -1,0 +1,99 @@
+From: Sterber <noreply@sterber.app>
+To: customer@example.com
+Subject: Important: Sterber subscription price changes on December 1
+Date: Sat, 10 Oct 2026 09:20:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="x-ua-compatible" content="IE=edge">
+<title>Sterber subscription price changes on December 1</title>
+<style>
+@media only screen and (max-width:620px) {
+  .container { width:100% !important; }
+  .px { padding-left:20px !important; padding-right:20px !important; }
+  .btn a { display:block !important; }
+  .price-col { display:block !important; width:100% !important; }
+}
+</style>
+</head>
+<body style="margin:0; padding:0; background-color:#0f0f14; -webkit-text-size-adjust:100%;">
+<div style="display:none; max-height:0; overflow:hidden; opacity:0; font-size:1px; line-height:1px; color:#0f0f14;">Starting December 1, your plan price changes. Here is what to know.</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#0f0f14;">
+  <tr>
+    <td align="center" style="padding:24px 12px;">
+      <table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px; max-width:600px; background-color:#1a1a24; border-radius:8px;">
+        <tr>
+          <td class="px" style="padding:28px 32px 8px 32px; font-family:Arial,Helvetica,sans-serif; font-size:20px; font-weight:bold; color:#f87171;">
+            Sterber
+          </td>
+        </tr>
+        <tr>
+          <td class="px" style="padding:12px 32px 0 32px; font-family:Arial,Helvetica,sans-serif; font-size:24px; font-weight:bold; line-height:30px; color:#f3f4f6;">
+            A small price change from December 1
+          </td>
+        </tr>
+        <tr>
+          <td class="px" style="padding:16px 32px; font-family:Arial,Helvetica,sans-serif; font-size:16px; line-height:24px; color:#c7cad1;">
+            <p style="margin:0 0 16px 0;">Hello,</p>
+            <p style="margin:0 0 16px 0;">Starting <strong style="color:#f3f4f6;">December 1, 2026</strong>, the price of your Sterber plan is changing. We are investing in a larger catalogue, 4K streaming and more device support, and this is our first price update in two years.</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="px" style="padding:0 32px 8px 32px;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#11111a; border-radius:8px;">
+              <tr>
+                <td class="price-col" width="50%" align="center" valign="top" style="padding:20px; font-family:Arial,Helvetica,sans-serif;">
+                  <div style="font-size:13px; color:#9ca3af; text-transform:uppercase; letter-spacing:1px;">Current price</div>
+                  <div style="font-size:28px; font-weight:bold; color:#9ca3af; padding-top:6px;">$9.99 / mo</div>
+                </td>
+                <td class="price-col" width="50%" align="center" valign="top" style="padding:20px; font-family:Arial,Helvetica,sans-serif; border-left:1px solid #2a2a38;">
+                  <div style="font-size:13px; color:#f87171; text-transform:uppercase; letter-spacing:1px;">From December 1</div>
+                  <div style="font-size:28px; font-weight:bold; color:#f3f4f6; padding-top:6px;">$11.99 / mo</div>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td class="px" style="padding:20px 32px; font-family:Arial,Helvetica,sans-serif; font-size:16px; line-height:24px; color:#c7cad1;">
+            <p style="margin:0 0 16px 0;">Nothing else changes. Your watch history, profiles and downloads stay exactly as they are, and you can cancel at any time.</p>
+            <p style="margin:0;">Want to lock in your current price? Switch to an annual plan before November 30 and keep $9.99 a month for the next 12 months.</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="px" align="center" style="padding:8px 32px 28px 32px;">
+            <table role="presentation" class="btn" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td align="center" style="background-color:#dc2626; border-radius:6px;">
+                  <a href="https://sterber.app/account/plan" style="display:inline-block; padding:14px 28px; font-family:Arial,Helvetica,sans-serif; font-size:16px; font-weight:bold; color:#ffffff; text-decoration:none;">Review my plan</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td class="px" style="padding:0 32px 28px 32px; font-family:Arial,Helvetica,sans-serif; font-size:14px; line-height:22px; color:#9ca3af; border-top:1px solid #2a2a38;">
+            <p style="margin:20px 0 0 0;">Questions? Reply to this email or visit <a href="https://sterber.app/help" style="color:#f87171;">our help center</a>.</p>
+          </td>
+        </tr>
+      </table>
+      <table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px; max-width:600px;">
+        <tr>
+          <td align="center" style="padding:20px 16px; font-family:Arial,Helvetica,sans-serif; font-size:12px; line-height:18px; color:#6b7280;">
+            You are receiving this email because you have an active Sterber subscription.<br>
+            <a href="https://sterber.app/privacy" style="color:#6b7280;">Privacy policy</a> &nbsp;|&nbsp; <a href="https://sterber.app/account/notifications" style="color:#6b7280;">Notification settings</a><br>
+            &copy; 2026 Sterber
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+</body>
+</html>

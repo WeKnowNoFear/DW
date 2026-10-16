@@ -1,0 +1,1288 @@
+Delivered-To: sasacuvahin@gmail.com
+Received: by 2002:a05:6020:ca1b:b0:290:5e6e:3077 with SMTP id kk27csp1437461wdb;
+        Tue, 4 Jul 2023 07:19:48 -0700 (PDT)
+X-Google-Smtp-Source: ACHHUZ6YNkNWUBCvQIgVYOF542oYGUf/8uAtz4jKW39BDU2QAdq+PPcHAkKvuMiGtYtwc5+xKBGv
+X-Received: by 2002:a05:6808:197:b0:3a1:e96c:2001 with SMTP id w23-20020a056808019700b003a1e96c2001mr10649266oic.55.1688480388385;
+        Tue, 04 Jul 2023 07:19:48 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1688480388; cv=none;
+        d=google.com; s=arc-20160816;
+        b=DoY45y2UzKZaLOMuJ36YzDKMGI3XQQ9FFTG7CAWvW2XvLqWwhqE7cl/KvWqUAn7iR7
+         r1qv8s7xMsDOx5msGyheW2LAINdi0kLxPZx05jdxR04KQ0JaLQ5I96AFcsRMJINdFlQn
+         GqH024hlyTjg+jQnO2/SmRZfuQxiCzy6jjsBn6JIAk8YgJXEB6Bofeaom1BNv3WnPsQK
+         vU+U2pnUnBJcCpd/kboJFaRCni/SBgg1y3VUQyx9j7Lx/jAbbPpFl3pFqQsNRe0dX++Y
+         KKDisOjCfGduouHIN71/tnGSp6jAA8ic2n+DVdyrC1fe1kfhUQf/uSOdPdbpFz/v/G4t
+         Ecng==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20160816;
+        h=content-transfer-encoding:message-id:mime-version:reply-to:to
+         :subject:date:from:dkim-signature;
+        bh=Icgnjb63w3knyhggH2PbkpSNlagXxSUuxzkBnOXrV4k=;
+        fh=pBcoNf22KpLZ3gti/GJQwfmrgUpYZEWeqr5mcwopSN0=;
+        b=ht1m/WFUgqhdcUz7XuhhwZ4/1wZSEI6hH+BHCoi7Yi0CRtNF3RetAokDSHCc3VNhJ3
+         12y5iTI9UbDC/jBrtJv2k66Uw2H3sdHUup9WmctF4pZx8jw3sXf0mmQPejtWOQLLr4bS
+         S1saEEik0x0p/Tb3wN+mHBTPFz5udMW3rqghXQxqSuaPBJOKFmpUWGfv8zGeUxadUjj+
+         Vsv0S1jlgZiXEMzVdHY7TFCbe2HzX1YkqBVkgRUw+7Be9xaP1yjN02AqtRRhtYDEGm01
+         xeEd4IbohycJWnduWnF8OZwDURKLVl83/nGmhC7rf+/qlaw032ECx5znz62EfnEA9f4+
+         s2Hg==
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@notificationmail.microsoft.com header.s=mscom header.b=cBoZiOwI;
+       spf=pass (google.com: domain of bounce@notificationmail.microsoft.com designates 130.248.129.98 as permitted sender) smtp.mailfrom=bounce@notificationmail.microsoft.com;
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=notificationmail.microsoft.com
+Return-Path: <bounce@notificationmail.microsoft.com>
+Received: from r98.engagement.microsoft.com (r98.engagement.microsoft.com. [130.248.129.98])
+        by mx.google.com with ESMTPS id n22-20020a635916000000b005538567360csi21548061pgb.60.2023.07.04.07.19.47
+        for <sasacuvahin@gmail.com>
+        (version=TLS1_2 cipher=ECDHE-ECDSA-AES128-GCM-SHA256 bits=128/128);
+        Tue, 04 Jul 2023 07:19:48 -0700 (PDT)
+Received-SPF: pass (google.com: domain of bounce@notificationmail.microsoft.com designates 130.248.129.98 as permitted sender) client-ip=130.248.129.98;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@notificationmail.microsoft.com header.s=mscom header.b=cBoZiOwI;
+       spf=pass (google.com: domain of bounce@notificationmail.microsoft.com designates 130.248.129.98 as permitted sender) smtp.mailfrom=bounce@notificationmail.microsoft.com;
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=notificationmail.microsoft.com
+Return-Path: <bounce@notificationmail.microsoft.com>
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+	d=notificationmail.microsoft.com; s=mscom; t=1688480387;
+	bh=Icgnjb63w3knyhggH2PbkpSNlagXxSUuxzkBnOXrV4k=;
+	h=From:Date:Subject:To:MIME-Version:Message-ID:Content-Type;
+	b=cBoZiOwILlfKRTF+ShdMmwKnE7otln2tpp+Tw7Y07w3GTQL2OufPYx/+3y7gnfNa3
+	 QYjz1n7okX0LAdxo+9hjBWNheHemLecbvr3Q4F4B8LpoVdHrYVhvLrV3YD8vDJAqBU
+	 bSAPLlOh74cHJuVTQ4xGkaoIjSxFQ3+wkpPYsSzk=
+X-MSFBL: u9nl69+KLYxD1gfuoLKsM1gEokxwq4Y9zBRvRauTFvE=|eyJnIjoiZGVmYXVsdF8
+	3ZGJjY2YxNC0wZTYzLTQxMTUtYjc3ZS01OTY4YmMzNjFkYTYiLCJiIjoiYXp1cmV
+	fbXNjb21fcHJvZDhfZGVmYXVsdF9tb21lbnR1bTQ1X210YTAxNl8xMzAuMjQ4LjE
+	yOS45OCIsInJjcHRfbWV0YSI6eyAiaW4iOiAibXNjb21fbWt0X3Byb2Q4IiwgInI
+	iOiAic2FzYWN1dmFoaW5AZ21haWwuY29tIiwgIm0iOiAiNDk1MTQwNDQ5IiwgImQ
+	iOiAiNDc1NDY4MDk5IiwgImkiOiAiRUE3NkFERTk1Nzc2RDJFQzdGMDAwMTAxQEF
+	kb2JlT3JnIiB9LCJyIjoic2FzYWN1dmFoaW5AZ21haWwuY29tIn0=
+Received: from [10.35.46.75] ([10.35.46.75:52110] helo=r99.engagement.microsoft.com)
+	by momentum45.or1.cpt.adobe.net (envelope-from <bounce@notificationmail.microsoft.com>)
+	(ecelerity 4.2.38.62370 r(:)) with ESMTP
+	id 07/29-21699-38A24A46; Tue, 04 Jul 2023 07:19:47 -0700
+From: "Microsoft OneDrive" <OneDrive@notificationmail.microsoft.com>
+Date: Tue, 04 Jul 2023 07:19:35 -0700
+Subject:      Get started on OneDrive for Windows
+To: <sasacuvahin@gmail.com>
+Reply-To: "noreply" <replies@microsoft.com>
+MIME-Version: 1.0
+X-mailer: nlserver, Build 7.0.0.10651
+Message-ID: <AC7000000001D833E611C571143mscom_mkt_prod8@notificationmail.microsoft.com>
+Content-Type: text/html;
+	charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE HTML> <html xmlns=3D"http://www.w3.org/1999/xhtml" xmlns:o=3D"urn=
+:schemas-microsoft-com:office:office" xmlns:v=3D"urn:schemas-microsoft-com:=
+vml" dir=3D"ltr" lang=3D"en-us">     <head>      <!--[if gte mso 9]>       =
+<xml>          <o:OfficeDocumentSettings>             <o:PixelsPerInch>96</=
+o:PixelsPerInch>          </o:OfficeDocumentSettings>       </xml>     <![e=
+ndif]-->            <meta http-equiv=3D"content-type" content=3D"text/html;=
+ charset=3DUTF-8"/>     <meta http-equiv=3D"X-UA-Compatible" content=3D"IE=
+=3Dedge"/>     <meta name=3D"HandheldFriendly" content=3D"true"/>     <meta=
+ name=3D"x-apple-disable-message-reformatting"/>  <title>Get started on One=
+Drive for Windows</title>  <link rel=3D"canonical" href=3D"/content/campaig=
+ns/microsoft-365-consumer/en-us/ado_1320/get-started-on-onedrive-for-window=
+s.html"/>  <link rel=3D"shortcut icon" href=3D"/apps/settings/wcm/designs/d=
+efault/favicon.ico"/>    <meta name=3D"viewport" content=3D"width=3Ddevice-=
+width, initial-scale=3D1.0"/>      <meta name=3D"format-detection" content=
+=3D"telephone=3Dno"/>     <meta name=3D"format-detection" content=3D"date=
+=3Dno"/>     <meta name=3D"format-detection" content=3D"address=3Dno"/>    =
+ <meta name=3D"format-detection" content=3D"email=3Dno"/>                  =
+                                                         <style media=3D"al=
+l" type=3D"text/css">      @-ms-viewport { width: device-width;}     </styl=
+e>     <style type=3D"text/css">   .desktop-block { display:block; }      .=
+rtl-template,  .rtl-template td { direction: rtl !important; text-align: ri=
+ght !important; }    .rtl-template .text-rtl-center td, .rtl-template .hero=
+-text-center{text-align:center !important}   .rtl-template .btn-rtl th { di=
+rection: rtl !important; }         .rtl-template ol, .rtl-template ul { mar=
+gin: 0 !important; padding-right: 22px !important;text-align: right !import=
+ant;direction: rtl !important; }         .rtl-template .social-icons { padd=
+ing-left: 12px !important; padding-right: 0 !important; }         .rtl-temp=
+late .text-align-right th { text-align: right !important;padding-right:0px =
+!important; padding-left:3px !important; }   .rtl-template .txt-align-right=
+, .rtl-template .block-text-align-right {text-align: right !important;}   .=
+rtl-template li { padding: 0 12px 8px 0 !important; }   .rtl-template .rati=
+ng-thumbs-up { padding-left: 30px; padding-right: 0; }   .rtl-template .rew=
+ard-tile-card {padding-left: 20px; padding-right: 0; }   .rtl-template .blo=
+ck-max-width, .rtl-template .btn-block-right {text-align: right !important;=
+}   .rtl-template .block-max-width-center {text-align: center !important;} =
+  u+.rtl-template a { color:#0067B8 !important; }    .rtl-template .table-r=
+uler td, .rtl-template .table-ruler th, .rtl-template .table-zebra td, .rtl=
+-template .table-zebra th,    .rtl-template .table-hr-icon td, .rtl-templat=
+e .table-zebra-icon td { padding: 20px 20px 20px 0 !important; text-align: =
+right !important; }   .rtl-template .table-ruler-mobile th, .rtl-template .=
+table-zebra-mobile th { text-align: right !important;  }   .rtl-template .t=
+ext-rtl-center td {text-align: center !important;}    .rtl-template .btn-rt=
+l th {direction: rtl !important;}    .rtl-template .tile-headline, .rtl-tem=
+plate .tile-paragraph { padding: 0 20px 0 20px;}   .rtl-template .small-til=
+e-image { padding: 20px 20px 0px 20px;}   .rtl-template .tile-button { padd=
+ing: 0 20px 20px 20px; }   .rtl-template .padd-left-right-40 { padding: 0 4=
+0px 0 40px !important;}   .rtl-template .padd-left-20 { padding-left: 20px =
+!important; padding-right: 0 !important;}   .rtl-template .intro-tile-image=
+ {padding:10px 10px 10px 20px}   .rtl-template .intro-tile-text {padding:0 =
+0 0 10px}    table.groupthree a {text-decoration: underline !important;}   =
+.txt-center ul li, .txt-center ol li{text-align: center !important; list-st=
+yle-position: inside;}          body {margin:0;padding:0;}          table t=
+d {border-collapse:collapse;margin:0;padding:0;}          table td p {margi=
+n:0;padding:0;}    table td p a {color:#0067B8;text-decoration:underline;fo=
+nt-weight: normal;}    table th {font-weight: normal !important;}    .table=
+-width{width:200px!important;height:27px!important;}      .mobile-social-pa=
+dd-right{padding-right:40px;}          .desktopHidden, .desktop-hidden, .au=
+topreview, .spacer-desktop-hide, .table-ruler-mobile, .table-zebra-mobile {=
+display: none !important;}          .gutter {padding:0 30px;}    .tile-pad-=
+large-4 {padding-left: 50px !important; padding-right: 50px !important;}   =
+               .tile-pad-large {padding-left: 30px !important; padding-righ=
+t: 30px !important;}                  .tile-pad-small-v1 {padding-left: 50p=
+x !important; padding-right: 50px !important;}                  .tile-pad-s=
+mall-v2 {padding-left: 84px !important; padding-right: 84px !important;}   =
+               .tile-pad-small-v3 {padding-left: 119px !important; padding-=
+right: 119px !important;}                  .tile-pad-small-v5 {padding-left=
+: 154px !important; padding-right: 154px !important;}    .padd-left-right-4=
+0 { padding:0 40px 0 40px !important;}    .padd-left-right-20 { padding:0 2=
+0px 0 20px !important;}    .padd-left-right-10 { padding:0 10px 0 10px !imp=
+ortant;}    .tile-small-box .btn-block {vertical-align:top}       .tile-ima=
+ge {padding: 10px 20px 10px 10px;}    .reward-tile-card {padding-right: 20p=
+x;}          .lg-tile-image, .lg-tile-headline, .lg-tile-paragraph, .lg-til=
+e-button {padding: 0 40px 0 40px;}          .tile-headline, .tile-paragraph=
+ { padding: 0 20px 0 20px;}          .small-tile-image { padding: 20px 20px=
+ 0px 20px;}          .tile-button { padding: 0 20px 20px 20px;}            =
+ .tile-txt-small {font-family: 'Segoe=C2=A0UI', Helvetica, Arial, sans-seri=
+f; font-size: 12px; font-style: normal; color: #505050; line-height: 16px; =
+letter-spacing: -0.01em; text-align: center; padding-left: 5px; padding-rig=
+ht: 5px; word-wrap: break-word; word-break: break-all;}          .tile-txt-=
+large {font-family: 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 14=
+px; font-style: normal; color: #505050; line-height: 20px; letter-spacing: =
+-0.01em; text-align: center; padding-left: 10px; padding-right: 10px; word-=
+wrap: break-word; word-break: break-all;}           .boxed-list-wrapper {pa=
+dding: 20px 30px 0;}    .block-padd-top-30 {padding-top: 0px;}    .rating-t=
+humbs-up {padding-right: 30px;}    .text-card-padding {padding: 0 80px 0px =
+80px;}          .rte-spacer-20 p,.rte-spacer-20 ul,.rte-spacer-20 ol {paddi=
+ng-bottom: 20px !important;}    .rte-spacer-10 p,.rte-spacer-10 ul,.rte-spa=
+cer-10 ol {padding-bottom: 10px !important;}          .rte-footerspacer-10 =
+p,.rte-footerspacer-10 ul,.rte-footerspacer-10 ol {padding-top: 10px !impor=
+tant;}    .semibold{font-weight:600;}    .strikethrough { text-decoration: =
+line-through;}     /* Tabular Data Start */    .spacer-ln-ht-0 {line-height=
+: 0px;font-size: 0px;}    .table-ruler-mobile td, .table-ruler-mobile th, .=
+table-zebra-mobile td, .table-zebra-mobile th, .table-hr-icon td, .table-ze=
+bra-icon td {         height: 30px !important; padding: 20px 0 20px 20px !i=
+mportant; text-align: left !important; word-wrap: break-word !important; ov=
+erflow-wrap: break-word !important; }     .table-ruler th, .table-ruler td =
+{ height: 30px !important; padding: 20px 0 20px 20px !important; text-align=
+: left !important; word-wrap: break-word !important; overflow-wrap: break-w=
+ord !important; }     .table-zebra th, .table-zebra td { height: 30px !impo=
+rtant; padding: 20px 0 20px 20px !important; text-align: left !important; w=
+ord-wrap: break-word !important; overflow-wrap: break-word !important; }   =
+        .table-ruler th, .table-ruler td, .table-ruler-mobile th, .table-ru=
+ler-mobile td, .table-hr-icon td {           border-bottom: 1px solid #E0E0=
+E0 !important;}          .table-zebra-mobile th, .table-zebra-mobile td {bo=
+rder-bottom : 1px solid #ffffff !important;}          .table-ruler-mobile, =
+.table-hr-icon {border-top: 1px solid #E0E0E0;}          .table-ruler-mobil=
+e th, .table-zebra-mobile th {font-weight: 600 !important;}          .table=
+-zebra-icon .odd-row td, .table-zebra .odd-row td, .table-zebra-mobile .odd=
+-row td {background-color: #F6F6F6;}          .table-zebra th, .table-zebra=
+-mobile th {background-color: #e7e7e7;}    .hero-text-center {text-align: c=
+enter !important;padding: 0 30px !important;}    .intro-tile-image { paddin=
+g:10px 20px 10px 10px !important;}    .intro-tile-text  {padding:0 10px 0 0=
+}    .intro-tile-text-20 {padding: 0 20px 0 0;}          .intro-tile-image-=
+20 {padding: 20px 20px 20px 20px !important;}          /* Tabular Data Ends=
+ */          @media only screen and (max-width: 640px) {          .mobileHi=
+de {display:none;line-height:0; mso-hide: all;max-height: 0; max-width: 0; =
+width:0;}          }     /* Responsive classes for mobile starts here */   =
+       @media only screen and (max-width: 480px) {             .wrapper, .t=
+able-hr-icon, .table-zebra-icon {width: 100%!important;}          /* Stack =
+*/    .text-card-padding {padding: 0px 40px 0px 40px !important;}          =
+img.photo {display:block !important; width:100% !important; height:auto !im=
+portant;}          .block, .block-text-align-right, .desktopHidden {width:1=
+00% !important; display:block !important;}          .blockLast {width:100% =
+!important; display:block !important; padding-bottom:20px !important;}    .=
+app-download-block th, .btn-block, .btn-block-right {display: block !import=
+ant; width: auto !important;}    .block-max-width, .block-max-width-center{=
+ max-width: none !important; display: block !important; width: auto !import=
+ant;}          .addressText {font-size:10px !important;}    .mobileHidden, =
+.table-ruler, .table-zebra {display: none !important;}       .mobileBody {w=
+idth:288px !important;}          .mobileBodyPadding {padding:10px 20px 35px=
+ 20px !important; width:288px !important;}          .mobileNoPadding {paddi=
+ng:0 !important;}          .mobileGutter {width:15px !important;}    .mobil=
+e-block-padd-top-30 {display: block !important;padding-top: 30px;width: 100=
+%;}          .mobileCTA {width:258px !important;}          .mobileCTABody {=
+margin:0 auto !important;}          .mobileHeight {height:auto !important;}=
+          .mobileOnly,           .mobileOnly img,           .mobileOnly,   =
+        .mobileOnly {display:block !important; margin:0 !important; padding=
+:20px 0 0 0 !important; overflow:visible !important; width:auto !important;=
+ max-height:inherit !important; height:1px !important; position: relative !=
+important; top: 0px !important; border-bottom:1px solid #1e90ff;}          =
+.mobileTopPad5 { padding-top: 5px !important; }          .mobileTopPad10 { =
+padding-top: 10px !important; }           .mobileWidthAdj { width: 70px !im=
+portant; }           .mobileBody { width: 288px !important;}          .hide=
+{display:none;}          .show{display:none;}          .desktophide{display=
+:block!important;}          .mobileFont{font-size:30px!important;line-heigh=
+t:30px!important;}          .mobilepadding-right{padding-right:40px;}      =
+    .icon-top-padding{padding-top:40px!important;}          .w-100p{width:1=
+00%!important;}          .p-0{padding:0!important;}          .flex{display:=
+block!important;width:100%!important;box-sizing:border-box!important;}     =
+     .thold{display:table!important;width:100%!important;}          .thead{=
+display:table-header-group!important;width:100%!important;}          .trow{=
+display:table-row!important;width:100%!important;}          .tfoot{display:=
+table-footer-group!important;width:100%!important;}          .pr-24{padding=
+-right:24px!important;}          .mobile-padding-20{padding-left:20px!impor=
+tant; padding-right:20px!important;}          .mobile-padding-rght-20{paddi=
+ng-left:0px!important; padding-right:20px!important;}          .mobile-soci=
+al-table{text-align:center!important;}          .mobile-social-padd-btm{pad=
+ding-bottom:35px!important;}    .mobile-social-padd-btm-top{padding-bottom:=
+35px!important;}          .mobile-social-marg-btm{margin-top:20px!important=
+;}    .mobile-social-inline{display:inline-block!important; padding-right:2=
+px!important;}    .mobile-social-margin-lft{margin-left:10px!important;}   =
+    .logo-mobile-img{width:85px!important;height:18px!important;}    .mobil=
+e-monthly-padd-left{padding-left:20px!important;}    .secondary-logo-padd-l=
+eft{ padding-left:0px!important;}          .secondary-logo-padd-left-20{ pa=
+dding-left:20px!important;}          .mobile-txt-center {text-align: center=
+!important;}          .social-text-pad-rght{padding-right:20px!important;pa=
+dding-bottom:0px!important;}    .followus-pad-top{padding-top:20px!importan=
+t;}    .banner-image-txt-only{max-height: 48.4%!important;}    .banner-hero=
+-imghgt-mobile{height: 160px!important;}         .card-padding {padding-lef=
+t: 20px!important; padding-right: 20px!important; padding-top: 40px!importa=
+nt; padding-bottom: 40px!important;}   .thead {display: table-header-group!=
+important; width: 100%!important;}   .mobile-card-table {width: 100%!import=
+ant;}   .mobile-txt-center {text-align: center!important;}   .mobile-card-i=
+mg-size {width: 100%!important;}   .tfoot {display: table-footer-group!impo=
+rtant; width: 100%!important;}   .mobile-card-padding-top-padd {padding-top=
+: 40px!important;}   .mobile-card-margin-btm40 {margin-bottom: 40px!importa=
+nt;}   .mobile-card-margin-btm30 {margin-bottom: 40px!important;}   .mobile=
+-cta-padd-bottom{padding-bottom:40px!important;}   .tile-pad-large-4 {paddi=
+ng-left: 20px !important; padding-right: 20px !important;}   .tile-pad-larg=
+e {padding-left: 60px !important; padding-right: 60px !important;}   .tile-=
+pad-small-v1 {padding-left: 20px !important; padding-right: 20px !important=
+;}   .tile-pad-small-v2 {padding-left: 20px !important; padding-right: 20px=
+ !important;}   .tile-pad-small-v3 {padding-left: 20px !important; padding-=
+right: 20px !important;}   .tile-pad-small-v5 {padding-left: 55px !importan=
+t; padding-right: 55px !important;}   .mob-padd-top-zero {padding-top: 0px =
+!important;}         .boxed-list-wrapper {padding: 20px 20px 0 !important;}=
+         .gutter {padding:0 20px!important;}   .mobile-padding-left-20{padd=
+ing-left:24px;}   .mobile-text-only-pad{padding-left: 0px !important;}   .m=
+ob-gutter { padding-left: 20px !important; padding-right: 20px !important; =
+}   .block-padd-top-30 { display: block !important; padding-top: 30px; }   =
+.mobile-bottom-padding-20 { padding: 0 0 20px 0 !important;}   .learn-more-=
+img{padding-top:40px; width: 100%;}   .hero-mobile { width: 100% !important=
+; max-width: 100% !important; height: auto !important;}         .hero-text-=
+center {padding: 0 20px !important;}     /*Tabular Data Starts */          =
+.spacer-mob-30 {height: 30px !important;}          .spacer-mob-20 {height: =
+20px !important;}                  .table-zebra-mobile, .table-ruler-mobile=
+ {display: table !important;}          .table-ruler-mobile td, .table-zebra=
+-mobile td, .table-ruler-mobile th, .table-zebra-mobile th {padding: 20px !=
+important;}          .table-hr-icon td, .table-zebra-icon td {min-width: 16=
+px !important; max-width: 150px !important;}          /*Tabular Data Ends *=
+/   .hero-xl-mobile,.hero-custom,.hero-lg-mobile,.hero-md-mobile,.hero-sm-m=
+obile {width: 100% !important; max-width: 100% !important; height: auto !im=
+portant;}   .rtl-template .block-text-align-right { text-align: right !impo=
+rtant;}         .thold { display: table !important; width: 100% !important;=
+ }   .thead { display: table-header-group !important; width: 100% !importan=
+t; }   .tfoot { display: table-footer-group !important; width: 100% !import=
+ant; }            }    /* Responsive classes for mobile Ends here */       =
+       ol , ul { margin:0 !important;padding-left:22px !important;text-alig=
+n: left !important;}    li{padding: 0 0 8px 12px !important;margin: 0 !impo=
+rtant;}    li a {text-decoration: underline; color: #0067B8;}          *[cl=
+ass].gmailfix {display:none; display:none!important;}       </style>      <=
+!--[if gte mso 16]>   <style type=3D"text/css">         .rtl-template,     =
+    .rtl-template td{         direction: ltr !important;         text-align=
+: right !important;         }         .rtl-template p {         direction: =
+rtl !important;         text-align: right !important;         }         .te=
+xt-rtl-center p{         direction: rtl !important;         text-align: cen=
+ter !important;         }    .cta-button{   font-weight:normal !important; =
+  }   li           {          margin: 0 0 8px 0 !important;          text-a=
+lign: left !important;          }          div.list li {          mso-speci=
+al-format: bullet;          }          div.list {          margin: 0 0 0 -2=
+0px;          }          div li.list-bottom{             margin-bottom: 28p=
+x !important;          }          .rtl-template li           {          mar=
+gin: 0 0 8px 0 !important;          text-align: right !important;          =
+direction : rtl !important;          }         .rtl-template div.list      =
+     {          Margin: 0 -20px 0 0;          }    .rtl-template .footeradd=
+ressrtl p,          .rtl-template .footeraddressrtl  {          direction: =
+ltr !important;           text-align:right !important;          }          =
+.footeraddressrtl {          mso-padding-alt: 0 30px !important;          }=
+      .txt-center ul li,          .txt-center ol li          {             =
+text-align:center !important;          }     .rte-spacer-20 p     {    mso-=
+margin-bottom-alt: 20px;    }    .rte-spacer-10 p     {          mso-margin=
+-bottom-alt: 10px;          }          .rte-footerspacer-10 p {          ms=
+o-margin-top-alt: 10px;          }          .rtl-template th.tileimage {   =
+        direction: ltr !important;          }       .table-hr-icon td,     =
+     .table-zebra-icon td,          .table-zebra td,          .table-zebra =
+th,          .table-zebra-mobile td,          .table-zebra-mobile th,      =
+    .table-ruler td,          .table-ruler th,          .table-ruler-mobile=
+ td,          .table-ruler-mobile th          {    mso-padding-alt: 20px 0 =
+20px 20px !important;          }    .rtl-template .table-ruler th,    .rtl-=
+template .table-zebra th {    direction: rtl !important;    }    .rtl-templ=
+ate .rating-thumbs-down {    padding-left:1px;        }    table {    borde=
+r-spacing: 0;     mso-margin-bottom-alt: 0;     mso-margin-top-alt: 0;     =
+mso-table-lspace: 0pt;     mso-table-rspace: 0pt;   }   td ,th {   mso-tabl=
+e-lspace: 0pt !important;   mso-table-rspace: 0pt !important;   }   .mso-li=
+ne-ht-rule {     mso-line-height-rule: exactly;   }         .hero-text-cent=
+er p{             text-align: center !important;         }         </style>=
+  <![endif]-->          </head>        <body dir=3D"ltr" style=3D"font-fami=
+ly:Segoe UI, Helvetica, Arial, sans-serif; font-size:12px; color:#4d4d4d; b=
+ackground-color:#ffffff; line-height:20px; -webkit-text-size-adjust: none;"=
+>        <div style=3D"display:none;max-height:0px;overflow:hidden;">Go to =
+your OneDrive</div>       <!--Gmail App Scaling Fix Don't Remove these &nbs=
+p; s its required for gmail apps -->       <div class=3D"gmailfix" style=3D=
+"white-space:nowrap; font:15px courier; line-height:0;">          &nbsp; &n=
+bsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;        =
+   &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &n=
+bsp;           &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;     =
+  </div>       <!--PARENT TABLE Starts Here -->                <table borde=
+r=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"660" align=3D"center" =
+class=3D"wrapper" style=3D"width:660px; margin:0 auto;" role=3D"main">     =
+         <tbody>         <tr>                <td>                   <!--SEC=
+ONDARY TABLE FOR OTHER COMPONENT Starts here -->       <!--[if gte mso 16]>=
+                   <table cellspacing=3D"0" cellpadding=3D"0" class=3D"" al=
+ign=3D"" style=3D"width:660px; margin:0 auto; margin-top:2px;">       <![en=
+dif]-->       <!--[if !mso]><!-->       <table cellspacing=3D"0" cellpaddin=
+g=3D"0" class=3D" wrapper" style=3D"width:660px; margin:0 auto; margin-top:=
+2px;">       <!--<![endif]-->                      <tbody>          <!-- Ey=
+ebrow component starts-->       <tr>          <td>                         =
+        <table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" width=3D"10=
+0%" style=3D"background-color: #ffffff;">             <tbody>              =
+   <tr>                     <td>                                           =
+                                    <table border=3D"0" cellspacing=3D"0" c=
+ellpadding=3D"0" width=3D"100%" style=3D"background-color: #ffffff;">      =
+                           <tbody>                                     <tr>=
+                                         <td class=3D"mobile-padding-20" al=
+ign=3D"center" style=3D"color:#2f2f2f; font-family:Segoe UI, Helvetica, Ari=
+al, sans-serif; font-size: 10px; line-height:14px;letter-spacing: -0.02em;p=
+adding:10px 30px 10px 30px;">                                             <=
+p style=3D"color:#2f2f2f; font-family:Segoe UI, Helvetica, Arial, sans-seri=
+f; font-size: 10px; line-height:14px;margin:0;padding:0;letter-spacing: -0.=
+02em;">                                                                    =
+                                  <a href=3D"https://t.notificationmail.mic=
+rosoft.com/r/=3Fid=3Dh1d833e61,1c571143,1c571145&e=3Db2NpZD0&s=3DSl3JGgfwY5=
+4gKHklSAEmM1oaoO8isdNuxG_0nUF9McY" class=3D"ms-rte-link" target=3D"_blank" =
+style=3D"color: rgb(47,47,47);" >Go to your OneDrive</a> |                 =
+                                                                           =
+      <a href=3D"https://t.notificationmail.microsoft.com/r/=3Fid=3Dh1d833e=
+61,1c571143,1c571146&e=3Db2NpZD0mcDE9QE4yelM3ZEVPMUhkU2VvRjJDcmthQS13Szd5VV=
+pPYnRMLXZ2cXVqdWZwRmlqWGc3RmVfSE1obGxlY0xuQTRaejlsdHpkQzFlVXd2cDZVS1FuUlhzd=
+G1rS0FpVEZlRWV6ZzhKaklpV25jb1g2N0dZbHI&s=3DIfMxgibEZhOkmKE1wW10O4-mgriGI8uG=
+RJy9sjTu6OM" style=3D"white-space: nowrap;font-weight:400;color:#2f2f2f;" >=
+                                                     View in browser       =
+                                          </a>                             =
+                </p>                                         </td>         =
+                            </tr>                                 </tbody> =
+                            </table>                                       =
+       </td>                 </tr>             </tbody>         </table>   =
+                </td>       </tr>       <!-- Eyebrow component ends-->     =
+                        <!-- HEADER SECTION STARTS HERE-->                 =
+      <tr>                        <td>                                     =
+       <table width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" border=3D"=
+0" bgcolor=3D"#ffffff">    <tbody>               <tr>        <td height=3D"=
+20px">&#xA0;</td>    </tr>       <tr>         <td class=3D"gutter">        =
+         <a target=3D"_blank" href=3D"https://t.notificationmail.microsoft.=
+com/r/=3Fid=3Dh1d833e61,1c571143,1c571147&e=3Db2NpZD0&s=3DlouT1V2FgM_Dz6oe1=
+6QG3_HR806L_h5QrlS7YFBgR18" ><img src=3D"https://cdn-dynmedia-1.microsoft.c=
+om/is/image/microsoftcorp/MSFT_logo_c_C-Gray-3=3Fscl=3D1&fmt=3Dpng-alpha" a=
+lt=3D"Microsoft Logo" style=3D"display:block; height:20px;" height=3D"20"/>=
+         </a>                           </td>      </tr>          <tr>     =
+   <td height=3D"20px">&#xA0;</td>    </tr>             </tbody>   </table>=
+                           </td>                       </tr>               =
+        <!-- HEADER SECTION ENDS HERE-->       <tr>                        =
+<td>                                                               <table b=
+order=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"100%" style=3D"bac=
+kground-color: #FFFFFF;">             <tbody>                              =
+                                                         <tr>             <=
+td height=3D"20">&#xA0;</td>         </tr>                                 =
+                                 <tr style=3D"text-align:center" align=3D"c=
+enter">                     <td class=3D"gutter" style=3D"text-align:center=
+ !important">                                                              =
+                                                          <p style=3D"color=
+:#000000;          font-family:Segoe UI, Helvetica, Arial, sans-serif;font-=
+style: normal;font-weight:600; font-size:32px;line-height:40px;letter-spaci=
+ng:-0.02em;margin:0; padding:0;" role=3D"heading" aria-level=3D"3"> Welcome=
+ to=C2=A0your=C2=A0OneDrive </p>                                           =
+                                    </td>                 </tr>            =
+                        <tr>             <td height=3D"20">&#xA0;</td>     =
+    </tr>                                                  <tr class=3D"txt=
+-center" style=3D"text-align:center" align=3D"center">                     =
+<td class=3D"hero-text-center" style=3D"color:#000000;font-family:Segoe UI,=
+ Helvetica, Arial, sans-serif; font-style: normal; font-weight: 400; font-s=
+ize: 16px; line-height: 24px; letter-spacing: -0.02em; margin:0; ">        =
+                 <p>OneDrive is your personal Microsoft cloud storage that =
+keeps your files protected, backed up, and accessible across your devices. =
+It comes with 5 GB of free storage and you can always purchase more storage=
+ with a=C2=A0paid=C2=A0subscription.</p>                      </td>        =
+         </tr>                                    <tr>             <td heig=
+ht=3D"20">&#xA0;</td>         </tr>                                <!-- Mul=
+tifield Starts -->                          <!-- Multifield Ends -->       =
+                   </tbody>         </table>                               =
+   <table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" s=
+tyle=3D"background-color: #FFFFFF;">          <tbody>                      =
+          <tr>             <td height=3D"20">&#xA0;</td>         </tr>     =
+              <tr>                <td>                                     =
+                                     <table border=3D"0" cellpadding=3D"0" =
+cellspacing=3D"0" width=3D"100%" style=3D"background-color: #FFFFFF;">     =
+  <tbody>          <tr>             <td class=3D"gutter">                <t=
+able border=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=3D"center">    =
+    <tr>                     <td>                         <table border=3D"=
+0" cellspacing=3D"0" cellpadding=3D"0" align=3D"center">                   =
+<tbody>                      <tr>                                          =
+                                                                           =
+                                                                           =
+                      <!--[if mso]>                                  <td cl=
+ass=3D"btn-block" >                                  <![endif]-->          =
+                                                           <!-- hide from o=
+utlook -->                                  <!--[if !mso]><\!-->           =
+                       <td class=3D"btn-block">                            =
+         <!-- <![endif]-->                                     <table class=
+=3D"btn-rtl" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=3D"cent=
+er">                                        <tbody>                        =
+                   <tr>                                              <td>  =
+                                               <table border=3D"0" cellspac=
+ing=3D"0" cellpadding=3D"0" width=3D"100%" dir=3D"ltr">                    =
+                                                                           =
+<th class=3D"block-max-width-center" align=3D"center" style=3D"border-radiu=
+s:2px; font-family:Segoe UI, Helvetica, Arial, sans-serif; font-style: norm=
+al; font-weight:600 !important; font-size:18px; line-height:24px; padding:8=
+px 20px; min-width:100px; border: 1px solid #0078d4;" bgcolor=3D"#0078d4"> =
+                <a href=3D"https://t.notificationmail.microsoft.com/r/=3Fid=
+=3Dh1d833e61,1c571143,1c571148&e=3Db2NpZD0&s=3DSd8gw-BBLN3a-iJRPqPMx2wTLtKT=
+jQaDD2ZHzZtrekQ" title=3D"Upload a file " style=3D"text-decoration:none; ; =
+color : #ffffff;" target=3D"_blank" ><strong class=3D"cta-button" style=3D"=
+color : #ffffff; font-weight:600;">Upload a file  </strong>                =
+ </a>             </th>                                                    =
+                </table>                                              </td>=
+                                           </tr>                           =
+             </tbody>                                     </table>         =
+                         </td>                                             =
+                                                                           =
+                 </tr>                   </tbody>      </table>            =
+     </td>                </tr>                </table>             </td>  =
+        </tr>       </tbody>    </table>                                   =
+                      </td>             </tr>                              =
+  <tr>             <td height=3D"20">&#xA0;</td>         </tr>             =
+   </tbody>       </table>                                    <table class=
+=3D"tile-small-box" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=
+=3D"100%" style=3D"background-color: #ffffff;">             <tbody>        =
+                                                                           =
+    <tr>             <td height=3D"20">&#xA0;</td>         </tr>           =
+                                                                <!-- Multif=
+ield Starts -->                                                   <tr>     =
+                    <td class=3D"gutter">                             <tabl=
+e class=3D"btn-rtl" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=
+=3D"100%">                                 <tr>                            =
+         <td>                                         <table class=3D"btn-r=
+tl" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"100%">       =
+                                      <tbody>                              =
+               <tr>                                                        =
+                                              <th width=3D"290" class=3D"bt=
+n-block" align=3D"center" bgcolor=3D"#ffffff" style=3D" #000000; word-break=
+:break-word; word-wrap:break-word; overflow-wrap:break-word;">             =
+                                                                      <tabl=
+e border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"100%" style=3D"=
+background-color: #ffffff">         <tbody>                                =
+           <tr>                     <td align=3D"center">                  =
+                                    <a target=3D"_blank" href=3D"https://t.=
+notificationmail.microsoft.com/r/=3Fid=3Dh1d833e61,1c571143,1c571149&e=3Db2=
+NpZD0&s=3DMAFShR0ET32T7X7PbhsHq5UniIDyJnM_uJlf9sJFDGY" ><img src=3D"https:/=
+/cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Spot-Illustration-Acce=
+ss%20290X160%20Big=3Fscl=3D1&fmt=3Dpng-alpha" alt=3D"A mobile device with O=
+neDrive logo together with photos of a cat and mountains." style=3D"vertica=
+l-align: bottom;" border=3D"0" class=3D"hero-mobile" height=3D"160" width=
+=3D"290"/>                              </a>                               =
+                                        </td>                 </tr>        =
+                                                                       <tr>=
+                                  <td height=3D"10" style=3D"font-size:0px;=
+line-height:0px" class=3D"spacer-ln-ht-0">&#xA0;</td>             </tr>    =
+                                 <tr>                     <td align=3D"cent=
+er">                                                                       =
+                                                                 <p style=
+=3D"color:#000000;          font-family:Segoe UI, Helvetica, Arial, sans-se=
+rif; font-style: normal;font-weight:600;font-size: 21px;line-height:28px;le=
+tter-spacing: -0.02em;margin:0; padding:0;" role=3D"heading" aria-level=3D"=
+3"> Access your files from anywhere </p>                                   =
+                            </td>                 </tr>                    =
+                                                                        <tr=
+>                                  <td height=3D"10" style=3D"font-size:0px=
+;line-height:0px" class=3D"spacer-ln-ht-0">&#xA0;</td>             </tr>   =
+                                  <tr>                                     =
+                              <td align=3D"center" style=3D"color:#000000;f=
+ont-family:Segoe UI, Helvetica, Arial, sans-serif;font-style: normal;font-w=
+eight: 400;font-size: 16px;line-height: 24px;letter-spacing: -0.02em;margin=
+:0; padding:0;">                             <html><head /><body>  <p>You c=
+an back up any file or photo on your computer and access them from the OneD=
+rive app on your phone, tablet or web browser.=C2=A0</p>   <p><a href=3D"ht=
+tps://t.notificationmail.microsoft.com/r/=3Fid=3Dh1d833e61,1c571143,1c57114=
+a&e=3Db2NpZD0&s=3DznnHza5l6ydbEpjtqM5J1vQ4re2NT7rAzT4MLK6lsf8" class=3D"ms-=
+rte-link" target=3D"_blank" style=3D"color: rgb(0,120,212);" >Get the mobil=
+e app</a></p>  </body></html>                         </td>                =
+                      </tr>                                       <!-- FIRS=
+T ADDITIONAL ELEMENT STARTS -->                          <!-- FIRST   ADDIT=
+IONAL ELEMENT ENDS -->              <!-- SECOUND ADDITIONAL ELEMENT STARTS =
+-->                          <!-- SECOUND ADDITIONAL ELEMENT ENDS -->      =
+       <!-- THIRD ADDITIONAL ELEMENT STARTS -->                          <!=
+-- THIRD ADDITIONAL ELEMENT ENDS -->                                <tr>   =
+          <td height=3D"20">&#xA0;</td>         </tr>               </tbody=
+>     </table>                                                             =
+                                                        </th>              =
+                                                                           =
+                                                                           =
+                                                                <th class=
+=3D"mobileHidden" style=3D"padding-right: 20px;"></th>                     =
+                                                                           =
+                  <th class=3D"desktopHidden" height=3D"20">&#xA0;</th>    =
+                                                                           =
+                                                                           =
+ <th width=3D"290" class=3D"btn-block" align=3D"center" bgcolor=3D"#ffffff"=
+ style=3D" #000000; word-break:break-word; word-wrap:break-word; overflow-w=
+rap:break-word;">                                                          =
+                         <table border=3D"0" cellspacing=3D"0" cellpadding=
+=3D"0" width=3D"100%" style=3D"background-color: #ffffff">         <tbody> =
+                                          <tr>                     <td alig=
+n=3D"center">                                                      <a targe=
+t=3D"_blank" href=3D"https://t.notificationmail.microsoft.com/r/=3Fid=3Dh1d=
+833e61,1c571143,1c57114b&e=3Db2NpZD0&s=3DxBh77fRZ4QNgRo5H62POxBFRX03NfOulqm=
+NPmnHsddU" ><img src=3D"https://cdn-dynmedia-1.microsoft.com/is/image/micro=
+softcorp/Spot-Illustration-Vault%20290X160%20Big=3Fscl=3D1&fmt=3Dpng-alpha"=
+ alt=3D"A vault with important documents of passport, driver&#39;s license,=
+ insurance card, and tickets." style=3D"vertical-align: bottom;" border=3D"=
+0" class=3D"hero-mobile" height=3D"160" width=3D"290"/>                    =
+          </a>                                                             =
+          </td>                 </tr>                                      =
+                                         <tr>                              =
+    <td height=3D"10" style=3D"font-size:0px;line-height:0px" class=3D"spac=
+er-ln-ht-0">&#xA0;</td>             </tr>                                  =
+   <tr>                     <td align=3D"center">                          =
+                                                                           =
+                                   <p style=3D"color:#000000;          font=
+-family:Segoe UI, Helvetica, Arial, sans-serif; font-style: normal;font-wei=
+ght:600;font-size: 21px;line-height:28px;letter-spacing: -0.02em;margin:0; =
+padding:0;" role=3D"heading" aria-level=3D"3"> Protect your most important =
+documents </p>                                                             =
+  </td>                 </tr>                                              =
+                                              <tr>                         =
+         <td height=3D"10" style=3D"font-size:0px;line-height:0px" class=3D=
+"spacer-ln-ht-0">&#xA0;</td>             </tr>                             =
+        <tr>                                                               =
+    <td align=3D"center" style=3D"color:#000000;font-family:Segoe UI, Helve=
+tica, Arial, sans-serif;font-style: normal;font-weight: 400;font-size: 16px=
+;line-height: 24px;letter-spacing: -0.02em;margin:0; padding:0;">          =
+                   <html><head /><body>  <p>Use Personal Vault to securely =
+store your sensitive documents (passport, driver's license) with your finge=
+rprint, face, PIN or a code.=C2=A0<a href=3D"https://t.notificationmail.mic=
+rosoft.com/r/=3Fid=3Dh1d833e61,1c571143,1c57114c&e=3Db2NpZD0&s=3D-6Pxyv7urS=
+KdhNie1NH-RbNi1eVegyNfCJma2BpVzkI" class=3D"ms-rte-link" target=3D"_blank" =
+style=3D"color: rgb(0,120,212);" >Learn More</a></p>  </body></html>       =
+                  </td>                                      </tr>         =
+                              <!-- FIRST ADDITIONAL ELEMENT STARTS -->     =
+                     <!-- FIRST   ADDITIONAL ELEMENT ENDS -->              =
+<!-- SECOUND ADDITIONAL ELEMENT STARTS -->                          <!-- SE=
+COUND ADDITIONAL ELEMENT ENDS -->             <!-- THIRD ADDITIONAL ELEMENT=
+ STARTS -->                          <!-- THIRD ADDITIONAL ELEMENT ENDS -->=
+                                <tr>             <td height=3D"20">&#xA0;</=
+td>         </tr>               </tbody>     </table>                      =
+                                                                           =
+                    </th>                                                  =
+                                                                           =
+                      </tr>                                             </t=
+body>                                         </table>                     =
+                </td>                                 </tr>                =
+             </table>                         </td>                     </t=
+r>                                                                 <tr>    =
+         <td height=3D"20">&#xA0;</td>         </tr>                       =
+                                          <tr>                         <td =
+class=3D"gutter">                             <table class=3D"btn-rtl" bord=
+er=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"100%">               =
+                  <tr>                                     <td>            =
+                             <table class=3D"btn-rtl" border=3D"0" cellspac=
+ing=3D"0" cellpadding=3D"0" width=3D"100%">                                =
+             <tbody>                                             <tr>      =
+                                                                           =
+                     <th width=3D"290" class=3D"btn-block" align=3D"center"=
+ bgcolor=3D"#ffffff" style=3D" #000000; word-break:break-word; word-wrap:br=
+eak-word; overflow-wrap:break-word;">                                      =
+                                             <table border=3D"0" cellspacin=
+g=3D"0" cellpadding=3D"0" width=3D"100%" style=3D"background-color: #ffffff=
+">         <tbody>                                           <tr>          =
+           <td align=3D"center">                                           =
+           <a target=3D"_blank" href=3D"https://t.notificationmail.microsof=
+t.com/r/=3Fid=3Dh1d833e61,1c571143,1c57114d&e=3Db2NpZD0&s=3DrJOMzZ4VPQmwIg5=
+CCj5IXRxNv1UryQVTmikajoM4LZo" ><img src=3D"https://cdn-dynmedia-1.microsoft=
+.com/is/image/microsoftcorp/Spot-Illustration-Backup%20290X160%20Big=3Fscl=
+=3D1&fmt=3Dpng-alpha" alt=3D"A laptop with a folder backing up through OneD=
+rive cloud." style=3D"vertical-align: bottom;" border=3D"0" class=3D"hero-m=
+obile" height=3D"160" width=3D"290"/>                              </a>    =
+                                                                   </td>   =
+              </tr>                                                        =
+                       <tr>                                  <td height=3D"=
+10" style=3D"font-size:0px;line-height:0px" class=3D"spacer-ln-ht-0">&#xA0;=
+</td>             </tr>                                     <tr>           =
+          <td align=3D"center">                                            =
+                                                                           =
+                 <p style=3D"color:#000000;          font-family:Segoe UI, =
+Helvetica, Arial, sans-serif; font-style: normal;font-weight:600;font-size:=
+ 21px;line-height:28px;letter-spacing: -0.02em;margin:0; padding:0;" role=
+=3D"heading" aria-level=3D"3"> Back up PC folders </p>                     =
+                                          </td>                 </tr>      =
+                                                                           =
+           <tr>                                  <td height=3D"10" style=3D=
+"font-size:0px;line-height:0px" class=3D"spacer-ln-ht-0">&#xA0;</td>       =
+      </tr>                                     <tr>                       =
+                                            <td align=3D"center" style=3D"c=
+olor:#000000;font-family:Segoe UI, Helvetica, Arial, sans-serif;font-style:=
+ normal;font-weight: 400;font-size: 16px;line-height: 24px;letter-spacing: =
+-0.02em;margin:0; padding:0;">                             <html><head /><b=
+ody>  <p>Automatically back up your Desktop, Documents and Pictures folders=
+, so you always have your files even if your PC is lost or stolen.=C2=A0<a =
+href=3D"https://t.notificationmail.microsoft.com/r/=3Fid=3Dh1d833e61,1c5711=
+43,1c57114e&e=3Db2NpZD0&s=3DcSl8MePJNp5DmuBp470nIS6hv8zIrYcYSdjrKkWttRY" cl=
+ass=3D"ms-rte-link" target=3D"_blank" style=3D"color: rgb(0,120,212);" >Lea=
+rn=C2=A0More</a></p>  </body></html>                         </td>         =
+                             </tr>                                       <!=
+-- FIRST ADDITIONAL ELEMENT STARTS -->                          <!-- FIRST =
+  ADDITIONAL ELEMENT ENDS -->              <!-- SECOUND ADDITIONAL ELEMENT =
+STARTS -->                          <!-- SECOUND ADDITIONAL ELEMENT ENDS --=
+>             <!-- THIRD ADDITIONAL ELEMENT STARTS -->                     =
+     <!-- THIRD ADDITIONAL ELEMENT ENDS -->                                =
+<tr>             <td height=3D"20">&#xA0;</td>         </tr>               =
+</tbody>     </table>                                                      =
+                                                               </th>       =
+                                                                           =
+                                                                           =
+                                                                       <th =
+class=3D"mobileHidden" style=3D"padding-right: 20px;"></th>                =
+                                                                           =
+                       <th class=3D"desktopHidden" height=3D"20">&#xA0;</th=
+>                                                                          =
+                                                                           =
+      <th width=3D"290" class=3D"btn-block" align=3D"center" bgcolor=3D"#ff=
+ffff" style=3D" #000000; word-break:break-word; word-wrap:break-word; overf=
+low-wrap:break-word;">                                                     =
+                              <table border=3D"0" cellspacing=3D"0" cellpad=
+ding=3D"0" width=3D"100%" style=3D"background-color: #ffffff">         <tbo=
+dy>                                           <tr>                     <td =
+align=3D"center">                                                          =
+                          <img src=3D"https://cdn-dynmedia-1.microsoft.com/=
+is/image/microsoftcorp/Spot%20Illustration%20-%20Share=3Fscl=3D1&fmt=3Dpng-=
+alpha" alt=3D"A flying paper plane carrying a file with it. " style=3D"vert=
+ical-align: bottom;" border=3D"0" class=3D"hero-mobile" height=3D"160" widt=
+h=3D"290"/>                                               </td>            =
+     </tr>                                                                 =
+              <tr>                                  <td height=3D"10" style=
+=3D"font-size:0px;line-height:0px" class=3D"spacer-ln-ht-0">&#xA0;</td>    =
+         </tr>                                     <tr>                    =
+ <td align=3D"center">                                                     =
+                                                                           =
+        <p style=3D"color:#000000;          font-family:Segoe UI, Helvetica=
+, Arial, sans-serif; font-style: normal;font-weight:600;font-size: 21px;lin=
+e-height:28px;letter-spacing: -0.02em;margin:0; padding:0;" role=3D"heading=
+" aria-level=3D"3"> Easily share files </p>                                =
+                               </td>                 </tr>                 =
+                                                                           =
+<tr>                                  <td height=3D"10" style=3D"font-size:=
+0px;line-height:0px" class=3D"spacer-ln-ht-0">&#xA0;</td>             </tr>=
+                                     <tr>                                  =
+                                 <td align=3D"center" style=3D"color:#00000=
+0;font-family:Segoe UI, Helvetica, Arial, sans-serif;font-style: normal;fon=
+t-weight: 400;font-size: 16px;line-height: 24px;letter-spacing: -0.02em;mar=
+gin:0; padding:0;">                             <p>Share links to your phot=
+os and files with anyone and choose whether they can only view or edit.</p>=
+                          </td>                                      </tr> =
+                                      <!-- FIRST ADDITIONAL ELEMENT STARTS =
+-->                          <!-- FIRST   ADDITIONAL ELEMENT ENDS -->      =
+        <!-- SECOUND ADDITIONAL ELEMENT STARTS -->                         =
+ <!-- SECOUND ADDITIONAL ELEMENT ENDS -->             <!-- THIRD ADDITIONAL=
+ ELEMENT STARTS -->                          <!-- THIRD ADDITIONAL ELEMENT =
+ENDS -->                                <tr>             <td height=3D"20">=
+&#xA0;</td>         </tr>               </tbody>     </table>              =
+                                                                           =
+                            </th>                                          =
+                                                                           =
+                              </tr>                                        =
+     </tbody>                                         </table>             =
+                        </td>                                 </tr>        =
+                     </table>                         </td>                =
+     </tr>                                                                <=
+!-- Multifield Ends -->                                                    =
+                                   <tr>             <td height=3D"20">&#xA0=
+;</td>         </tr>                                                 </tbod=
+y>         </table>                                    <table class=3D"tile=
+-small-box" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"100%"=
+ style=3D"background-color: #f2f2f2;">             <tbody>                 =
+                                                                      <tr> =
+            <td height=3D"20">&#xA0;</td>         </tr>                    =
+                                                       <!-- Multifield Star=
+ts -->                                                   <tr>              =
+           <td class=3D"gutter">                             <table class=
+=3D"btn-rtl" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"100%=
+">                                 <tr>                                    =
+ <td>                                         <table class=3D"btn-rtl" bord=
+er=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"100%">               =
+                              <tbody>                                      =
+       <tr>                                                                =
+                                      <th width=3D"100%" class=3D"btn-block=
+" align=3D"center" bgcolor=3D"#f2f2f2" style=3D" #000000; word-break:break-=
+word; word-wrap:break-word; overflow-wrap:break-word;">                    =
+                                                                           =
+                       <table border=3D"0" cellspacing=3D"0" cellpadding=3D=
+"0" width=3D"100%" style=3D"background-color: #f2f2f2">         <tbody>    =
+                  </tbody>     </table>  <table border=3D"0" cellspacing=3D=
+"0" cellpadding=3D"0" width=3D"100%" style=3D"background-color: #f2f2f2">  =
+       <tbody>             <tr>                                      <th va=
+lign=3D"top">                                                      <a targe=
+t=3D"_blank" href=3D"https://t.notificationmail.microsoft.com/r/=3Fid=3Dh1d=
+833e61,1c571143,1c57114f&e=3Db2NpZD0&s=3Dho1ShofNcHNReJJK8cyoewi9t_uI5cICYr=
+aJKKzlwjE" ><img src=3D"https://cdn-dynmedia-1.microsoft.com/is/image/micro=
+softcorp/diamond_revised_111016=3Fscl=3D1&fmt=3Dpng-alpha" alt=3D"Diamond I=
+con" style=3D"vertical-align: top;" border=3D"0" height=3D"48" width=3D"48"=
+/>                              </a>                                       =
+                                </th>                                  <th =
+style=3D"padding-right: 20px;"></th>                 <th valign=3D"middle" =
+align=3D"left" width=3D"100%">                     <table border=3D"0" cell=
+spacing=3D"0" cellpadding=3D"0" width=3D"100%">                         <tb=
+ody>                                                                       =
+                    <tr>                                     <td>          =
+                                                                           =
+                                                                           =
+                                <p style=3D"color:#000000;          font-fa=
+mily:Segoe UI, Helvetica, Arial, sans-serif;font-style: normal; font-weight=
+:600;font-size: 18px;line-height:24px;letter-spacing: -0.02em; margin:0; pa=
+dding:0;" role=3D"heading" aria-level=3D"3"> Get 1 TB and more by going pre=
+mium with Microsoft 365 </p>                                               =
+                                        </td>                              =
+   </tr>                                                                   =
+                                                                           =
+   <!-- FIRST ADDITIONAL ELEMENT STARTS -->                                =
+                          <!-- FIRST   ADDITIONAL ELEMENT ENDS -->         =
+                     <!-- SECOUND ADDITIONAL ELEMENT STARTS -->            =
+                                              <!-- SECOUND ADDITIONAL ELEME=
+NT ENDS -->                             <!-- THIRD ADDITIONAL ELEMENT START=
+S -->                                                          <!-- THIRD A=
+DDITIONAL ELEMENT ENDS -->                         </tbody>                =
+     </table>                 </th>             </tr>         </tbody>     =
+</table>                                                                   =
+                </th>                                                      =
+                                                                           =
+                  </tr>                                             </tbody=
+>                                         </table>                         =
+            </td>                                 </tr>                    =
+         </table>                         </td>                     </tr>  =
+                                                               <tr>        =
+     <td height=3D"20">&#xA0;</td>         </tr>                           =
+                                      <tr>                         <td clas=
+s=3D"gutter">                             <table class=3D"btn-rtl" border=
+=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"100%">                 =
+                <tr>                                     <td>              =
+                           <table class=3D"btn-rtl" border=3D"0" cellspacin=
+g=3D"0" cellpadding=3D"0" width=3D"100%">                                  =
+           <tbody>                                             <tr>        =
+                                                                           =
+                   <th width=3D"290" class=3D"btn-block" align=3D"center" b=
+gcolor=3D"#f2f2f2" style=3D" #000000; word-break:break-word; word-wrap:brea=
+k-word; overflow-wrap:break-word;">                                        =
+                                                                           =
+                        <table border=3D"0" cellspacing=3D"0" cellpadding=
+=3D"0" width=3D"100%" style=3D"background-color: #f2f2f2; text-align:left;"=
+>         <tbody>                                                          =
+                     <tr>                                  <td height=3D"10=
+" style=3D"font-size:0px;line-height:0px" class=3D"spacer-ln-ht-0">&#xA0;</=
+td>             </tr>                                     <tr>             =
+        <td class=3D"padd-left-right-20">                                  =
+                                                                           =
+                                   <p style=3D"color:#000000;          font=
+-family:Segoe UI, Helvetica, Arial, sans-serif;font-style: normal; font-wei=
+ght:600;font-size: 18px;line-height:24px;letter-spacing: -0.02em; margin:0;=
+ padding:0;" role=3D"heading" aria-level=3D"3"> Premium OneDrive features: =
+</p>                                                       </td>           =
+      </tr>                                                                =
+                                         <tr>                              =
+    <td height=3D"10" style=3D"font-size:0px;line-height:0px" class=3D"spac=
+er-ln-ht-0">&#xA0;</td>             </tr>                                  =
+   <tr>                     <td class=3D"padd-left-right-20">              =
+                <table class=3D"btn-rtl" border=3D"0" cellspacing=3D"0" cel=
+lpadding=3D"0" width=3D"100%">         <tbody>             <tr>            =
+     <td>                     <table class=3D"btn-rtl" border=3D"0" cellspa=
+cing=3D"0" cellpadding=3D"0">                         <tbody>              =
+                                                                           =
+  <tr>                                     <td>                            =
+             <table border=3D"0" cellspacing=3D"0" cellpadding=3D"0">      =
+      <tr>                                                 <td>            =
+                                         <table border=3D"0" cellspacing=3D=
+"0" cellpadding=3D"0">                                             <tbody> =
+                                                                           =
+                          <tr>                                             =
+            <th valign=3D"top">                                            =
+                                                                           =
+                                                                         <i=
+mg src=3D"https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/check=
+mark_revised=3Fscl=3D1&fmt=3Dpng-alpha" alt=3D"Checkmark" border=3D"0" heig=
+ht=3D"24" width=3D"24"/>                                                   =
+                                                                    </th>  =
+                                                       <th style=3D"padding=
+-right: 10px;"></th>                                                       =
+                                                                           =
+                                             <td valign=3D"top" align=3D"le=
+ft" style=3D"color:#000000 ;font-family:Segoe UI, Helvetica, Arial, sans-se=
+rif;font-style: normal;font-weight: normal;font-size: 16px;line-height: 24p=
+x;letter-spacing: -0.02em;margin:0; padding:0; text-align:left">           =
+                                                      <p>1 TB (1000 GB)</p>=
+                                                              </td>        =
+                                                                           =
+                              </tr>                                        =
+             <tr>                                                         <=
+td height=3D"10" style=3D"font-size: 0; line-height: 10px;">&nbsp;</td>    =
+                                                 </tr>                     =
+                                                                           =
+      <tr>                                                         <th vali=
+gn=3D"top">                                                                =
+                                                                           =
+                                                     <img src=3D"https://cd=
+n-dynmedia-1.microsoft.com/is/image/microsoftcorp/checkmark_revised=3Fscl=
+=3D1&fmt=3Dpng-alpha" alt=3D"Checkmark" border=3D"0" height=3D"24" width=3D=
+"24"/>                                                                     =
+                                                  </th>                    =
+                                     <th style=3D"padding-right: 10px;"></t=
+h>                                                                         =
+                                                                           =
+                           <td valign=3D"top" align=3D"left" style=3D"color=
+:#000000 ;font-family:Segoe UI, Helvetica, Arial, sans-serif;font-style: no=
+rmal;font-weight: normal;font-size: 16px;line-height: 24px;letter-spacing: =
+-0.02em;margin:0; padding:0; text-align:left">                             =
+                                    <p>Advanced security</p>               =
+                                               </td>                       =
+                                                                           =
+               </tr>                                                     <t=
+r>                                                         <td height=3D"10=
+" style=3D"font-size: 0; line-height: 10px;">&nbsp;</td>                   =
+                                  </tr>                                    =
+                                                                  <tr>     =
+                                                    <th valign=3D"top">    =
+                                                                           =
+                                                                           =
+                                      <img src=3D"https://cdn-dynmedia-1.mi=
+crosoft.com/is/image/microsoftcorp/checkmark_revised=3Fscl=3D1&fmt=3Dpng-al=
+pha" alt=3D"Checkmark" border=3D"0" height=3D"24" width=3D"24"/>           =
+                                                                           =
+                                 </th>                                     =
+                    <th style=3D"padding-right: 10px;"></th>               =
+                                                                           =
+                                                                           =
+          <td valign=3D"top" align=3D"left" style=3D"color:#000000 ;font-fa=
+mily:Segoe UI, Helvetica, Arial, sans-serif;font-style: normal;font-weight:=
+ normal;font-size: 16px;line-height: 24px;letter-spacing: -0.02em;margin:0;=
+ padding:0; text-align:left">                                              =
+                   <p>Productivity tools</p>                               =
+                               </td>                                       =
+                                                                          <=
+/tr>                                                     <tr>              =
+                                           <td height=3D"10" style=3D"font-=
+size: 0; line-height: 10px;">&nbsp;</td>                                   =
+                  </tr>                                                    =
+                                          </tbody>             </table>    =
+                                             </td>                         =
+                    </tr>                                         </table> =
+                                    </td>                                 <=
+/tr>                                                      </tbody>         =
+            </table>                 </td>             </tr>         </tbod=
+y>     </table>                      </td>                 </tr>           =
+               <!-- FIRST ADDITIONAL ELEMENT STARTS -->                    =
+      <!-- FIRST   ADDITIONAL ELEMENT ENDS -->              <!-- SECOUND AD=
+DITIONAL ELEMENT STARTS -->                          <!-- SECOUND ADDITIONA=
+L ELEMENT ENDS -->             <!-- THIRD ADDITIONAL ELEMENT STARTS -->    =
+                      <!-- THIRD ADDITIONAL ELEMENT ENDS -->               =
+                            <td style=3D"font-size:0; line-height:">&#xa0;<=
+/td>                      </tbody>     </table>                            =
+                                 </th>                                     =
+                                                                           =
+                                                                           =
+                                         <th class=3D"mobileHidden" style=
+=3D"padding-right: 20px;"></th>                                            =
+                                                                      <th c=
+lass=3D"desktopHidden" height=3D"20">&#xA0;</th>                           =
+                                                                           =
+                                                     <th width=3D"290" clas=
+s=3D"btn-block" align=3D"center" bgcolor=3D"#f2f2f2" style=3D" #000000; wor=
+d-break:break-word; word-wrap:break-word; overflow-wrap:break-word;">      =
+                                                                           =
+                                                          <table border=3D"=
+0" cellspacing=3D"0" cellpadding=3D"0" width=3D"100%" style=3D"background-c=
+olor: #f2f2f2; text-align:left;">         <tbody>                          =
+                                                     <tr>                  =
+                <td height=3D"10" style=3D"font-size:0px;line-height:0px" c=
+lass=3D"spacer-ln-ht-0">&#xA0;</td>             </tr>                      =
+               <tr>                     <td class=3D"padd-left-right-20">  =
+                                                                           =
+                                                                   <p style=
+=3D"color:#000000;          font-family:Segoe UI, Helvetica, Arial, sans-se=
+rif;font-style: normal; font-weight:600;font-size: 18px;line-height:24px;le=
+tter-spacing: -0.02em; margin:0; padding:0;" role=3D"heading" aria-level=3D=
+"3"> Premium versions of: </p>                                             =
+          </td>                 </tr>                                      =
+                           <!-- FIRST ADDITIONAL ELEMENT STARTS -->        =
+                                                                           =
+                                      <tr>             <td height=3D"20">&#=
+xA0;</td>         </tr>                                                    =
+<tr>                             <td class=3D"padd-left-right-20">         =
+                             <table border=3D"0" cellspacing=3D"0" cellpadd=
+ing=3D"0" width=3D"100%">         <tbody>                                  =
+         <tr>                     <td class=3D"btn-block" bgcolor=3D"#f2f2f=
+2">                         <table border=3D"0" cellspacing=3D"0" cellpaddi=
+ng=3D"0" width=3D"100%" align=3D"center">                             <tbod=
+y>                                 <tr>                                    =
+ <td class=3D"btn-block" style=3D"word-break:break-word; word-wrap:break-wo=
+rd; overflow-wrap:break-word;" bgcolor=3D"#f2f2f2">                        =
+                 <table border=3D"0" cellspacing=3D"0" cellpadding=3D"0">  =
+                                           <tbody>                         =
+                        <tr>                                               =
+                                                               <th class=3D=
+"desktop-block">                                                           =
+  <table border=3D"0" cellspacing=3D"0" cellpadding=3D"0">                 =
+                                                <tbody>                    =
+                                                 <tr>                      =
+                                                                           =
+                                                     <th align=3D"center" w=
+idth=3D"40" style=3D"word-break:break-word; word-wrap:break-word; overflow-=
+wrap:break-word;">                                                         =
+                        <a target=3D"_blank" href=3D"https://t.notification=
+mail.microsoft.com/r/=3Fid=3Dh1d833e61,1c571143,1c571150&e=3Db2NpZD0&s=3Dxn=
+FzoTCdrCAGqHTvrcf_HEsG8E6SP8_3tN76HOUJDnw" ><img src=3D"https://cdn-dynmedi=
+a-1.microsoft.com/is/image/microsoftcorp/Word_130x130_101681=3Fscl=3D1&fmt=
+=3Dpng-alpha" alt=3D"Word Icon" border=3D"0" height=3D"40" width=3D"40"/>  =
+                                                                           =
+     </a>                                                                  =
+               <p style=3D"color:#000000; font-family:Segoe UI,Helvetica ,A=
+rial,sans-serif; font-style:normal; font-weight:normal; font-size:14px; lin=
+e-height:18px; letter-spacing:-0.02em; margin:0; padding:0">               =
+                                                                           =
+                                                                           =
+ </p>                                                                      =
+       </th>                                                               =
+                                                                           =
+            <th align=3D"center" width=3D"40" style=3D"word-break:break-wor=
+d; word-wrap:break-word; overflow-wrap:break-word;">                       =
+                                                          <a target=3D"_bla=
+nk" href=3D"https://t.notificationmail.microsoft.com/r/=3Fid=3Dh1d833e61,1c=
+571143,1c571151&e=3Db2NpZD0&s=3Duqyalp-A2vhPSySspt6ywI6eRNC2163UJ8LYZMRV9Kw=
+" ><img src=3D"https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/=
+Excel_130x130_101681=3Fscl=3D1&fmt=3Dpng-alpha" alt=3D"Excel Icon" border=
+=3D"0" height=3D"40" width=3D"40"/>                                        =
+                                          </a>                             =
+                                                    <p style=3D"color:#0000=
+00; font-family:Segoe UI,Helvetica ,Arial,sans-serif; font-style:normal; fo=
+nt-weight:normal; font-size:14px; line-height:18px; letter-spacing:-0.02em;=
+ margin:0; padding:0">                                                     =
+                                                                           =
+                                      </p>                                 =
+                                            </th>                          =
+                                                                           =
+                                                 <th align=3D"center" width=
+=3D"40" style=3D"word-break:break-word; word-wrap:break-word; overflow-wrap=
+:break-word;">                                                             =
+                    <a target=3D"_blank" href=3D"https://t.notificationmail=
+.microsoft.com/r/=3Fid=3Dh1d833e61,1c571143,1c571152&e=3Db2NpZD0&s=3D2jZnQ4=
+lP4xKRDLwWVDMnvlapGZy6-GAo8VFt4_es58E" ><img src=3D"https://cdn-dynmedia-1.=
+microsoft.com/is/image/microsoftcorp/PowerPoint_130x130_101681=3Fscl=3D1&fm=
+t=3Dpng-alpha" alt=3D"PowerPoint Icon" border=3D"0" height=3D"40" width=3D"=
+40"/>                                                                      =
+            </a>                                                           =
+                      <p style=3D"color:#000000; font-family:Segoe UI,Helve=
+tica ,Arial,sans-serif; font-style:normal; font-weight:normal; font-size:14=
+px; line-height:18px; letter-spacing:-0.02em; margin:0; padding:0">        =
+                                                                           =
+                                                                           =
+        </p>                                                               =
+              </th>                                                        =
+                                                                           =
+                   <th align=3D"center" width=3D"40" style=3D"word-break:br=
+eak-word; word-wrap:break-word; overflow-wrap:break-word;">                =
+                                                                 <a target=
+=3D"_blank" href=3D"https://t.notificationmail.microsoft.com/r/=3Fid=3Dh1d8=
+33e61,1c571143,1c571153&e=3Db2NpZD0&s=3Dew1TtcystPOaOdcLtf6MfF5i15is-gb1zJm=
+N9kyF5lo" ><img src=3D"https://cdn-dynmedia-1.microsoft.com/is/image/micros=
+oftcorp/OneNote_130x130_101681=3Fscl=3D1&fmt=3Dpng-alpha" alt=3D"OneNote Ic=
+on" border=3D"0" height=3D"40" width=3D"40"/>                              =
+                                                    </a>                   =
+                                                              <p style=3D"c=
+olor:#000000; font-family:Segoe UI,Helvetica ,Arial,sans-serif; font-style:=
+normal; font-weight:normal; font-size:14px; line-height:18px; letter-spacin=
+g:-0.02em; margin:0; padding:0">                                           =
+                                                                           =
+                                                </p>                       =
+                                                      </th>                =
+                                                                           =
+                                                           <th align=3D"cen=
+ter" width=3D"40" style=3D"word-break:break-word; word-wrap:break-word; ove=
+rflow-wrap:break-word;">                                                   =
+                              <a target=3D"_blank" href=3D"https://t.notifi=
+cationmail.microsoft.com/r/=3Fid=3Dh1d833e61,1c571143,1c571154&e=3Db2NpZD0&=
+s=3Dd9TNvS_7H2mtD8n6YJ-bo1cqi45ZwJCHZ_rQ3Y9MmPE" ><img src=3D"https://cdn-d=
+ynmedia-1.microsoft.com/is/image/microsoftcorp/Outlook_130x130_101681=3Fscl=
+=3D1&fmt=3Dpng-alpha" alt=3D"Outlook Icon" border=3D"0" height=3D"40" width=
+=3D"40"/>                                                                  =
+                </a>                                                       =
+                          <p style=3D"color:#000000; font-family:Segoe UI,H=
+elvetica ,Arial,sans-serif; font-style:normal; font-weight:normal; font-siz=
+e:14px; line-height:18px; letter-spacing:-0.02em; margin:0; padding:0">    =
+                                                                           =
+                                                                           =
+            </p>                                                           =
+                  </th>                                                    =
+                                                                           =
+                       <th align=3D"center" width=3D"40" style=3D"word-brea=
+k:break-word; word-wrap:break-word; overflow-wrap:break-word;">            =
+                                                                     <a tar=
+get=3D"_blank" href=3D"https://t.notificationmail.microsoft.com/r/=3Fid=3Dh=
+1d833e61,1c571143,1c571155&e=3Db2NpZD0&s=3DYZB6wgQlgYk8laMdfnNXl5dUx0H8sAh4=
+1MWmO7ARJAU" ><img src=3D"https://cdn-dynmedia-1.microsoft.com/is/image/mic=
+rosoftcorp/OneDrive_130x130_101681=3Fscl=3D1&fmt=3Dpng-alpha" alt=3D"OneDri=
+ve Icon" border=3D"0" height=3D"40" width=3D"40"/>                         =
+                                                         </a>              =
+                                                                   <p style=
+=3D"color:#000000; font-family:Segoe UI,Helvetica ,Arial,sans-serif; font-s=
+tyle:normal; font-weight:normal; font-size:14px; line-height:18px; letter-s=
+pacing:-0.02em; margin:0; padding:0">                                      =
+                                                                           =
+                                                     </p>                  =
+                                                           </th>           =
+                                                                           =
+                                                        </tr>              =
+                                                   </tbody>                =
+                                             </table>                      =
+                                   </th>                                   =
+                                                                           =
+                                             </tr>                         =
+                    </tbody>                                         </tabl=
+e>                                     </td>                               =
+  </tr>                             </tbody>                         </tabl=
+e>                     </td>                 </tr>                      </t=
+body>     </table>                              </td>                      =
+   </tr>                                                                   =
+                  <!-- FIRST   ADDITIONAL ELEMENT ENDS -->              <!-=
+- SECOUND ADDITIONAL ELEMENT STARTS -->                          <!-- SECOU=
+ND ADDITIONAL ELEMENT ENDS -->             <!-- THIRD ADDITIONAL ELEMENT ST=
+ARTS -->                          <!-- THIRD ADDITIONAL ELEMENT ENDS -->   =
+                                        <td style=3D"font-size:0; line-heig=
+ht:">&#xa0;</td>                      </tbody>     </table>                =
+                                             </th>                         =
+                                                                           =
+                                               </tr>                       =
+                      </tbody>                                         </ta=
+ble>                                     </td>                             =
+    </tr>                             </table>                         </td=
+>                     </tr>                                                =
+                 <tr>             <td height=3D"20">&#xA0;</td>         </t=
+r>                                                                 <tr>    =
+                     <td class=3D"gutter">                             <tab=
+le class=3D"btn-rtl" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=
+=3D"100%">                                 <tr>                            =
+         <td>                                         <table class=3D"btn-r=
+tl" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"100%">       =
+                                      <tbody>                              =
+               <tr>                                                        =
+                                              <th width=3D"100%" class=3D"b=
+tn-block" align=3D"center" bgcolor=3D"#f2f2f2" style=3D" #000000; word-brea=
+k:break-word; word-wrap:break-word; overflow-wrap:break-word;">            =
+                                                                           =
+                                                    <table border=3D"0" cel=
+lspacing=3D"0" cellpadding=3D"0" width=3D"100%" style=3D"background-color: =
+#f2f2f2; text-align:center;">         <tbody>                              =
+                                                <!-- FIRST ADDITIONAL ELEME=
+NT STARTS -->                                                              =
+                         <tr>             <td height=3D"20">&#xA0;</td>    =
+     </tr>                           <tr>                         <td>     =
+                        <table border=3D"0" cellspacing=3D"0" cellpadding=
+=3D"0" style=3D"text-align:center" align=3D"center">                       =
+          <tbody>                                     <tr>                 =
+                        <td>                                               =
+                              <table border=3D"0" cellpadding=3D"0" cellspa=
+cing=3D"0" width=3D"100%" style=3D"background-color: ;">       <tbody>     =
+     <tr>             <td class=3D"btn-rtl">                <table border=
+=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=3D"center">        <tr>   =
+                  <td>                         <table border=3D"0" cellspac=
+ing=3D"0" cellpadding=3D"0" align=3D"center">                   <tbody>    =
+                  <tr>                                                     =
+                                                                           =
+                                                                           =
+           <!--[if mso]>                                  <td class=3D"btn-=
+block" >                                  <![endif]-->                     =
+                                                <!-- hide from outlook --> =
+                                 <!--[if !mso]><\!-->                      =
+            <td class=3D"btn-block">                                     <!=
+-- <![endif]-->                                     <table class=3D"btn-rtl=
+" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=3D"center">       =
+                                 <tbody>                                   =
+        <tr>                                              <td>             =
+                                    <table border=3D"0" cellspacing=3D"0" c=
+ellpadding=3D"0" width=3D"100%" dir=3D"ltr">                               =
+                                                                <th class=
+=3D"block-max-width-center" align=3D"center" style=3D"border-radius:2px; fo=
+nt-family:Segoe UI, Helvetica, Arial, sans-serif; font-style: normal; font-=
+weight:600 !important; font-size:18px; line-height:24px; padding:8px 20px; =
+min-width:100px; max-width:280px; border: 1px solid #107c10;" bgcolor=3D"#1=
+07c10">                 <a href=3D"https://t.notificationmail.microsoft.com=
+/r/=3Fid=3Dh1d833e61,1c571143,1c571156&e=3Db2NpZD0&s=3DWdEfJ5rby1M_9M6nZ6p8=
+Xu3ISk7zoA6ACyeTy1KL4KU" title=3D"Go premium" style=3D"text-decoration:none=
+; ; color : #ffffff;" target=3D"_blank" ><strong class=3D"cta-button" style=
+=3D"color : #ffffff; font-weight:600;">Go premium</strong>                 =
+</a>             </th>                                                     =
+               </table>                                              </td> =
+                                          </tr>                            =
+            </tbody>                                     </table>          =
+                        </td>                                              =
+                                                                           =
+                </tr>                   </tbody>      </table>             =
+    </td>                </tr>                </table>             </td>   =
+       </tr>       </tbody>    </table>                                    =
+      </td>                                     </tr>                      =
+                                                </tbody>                   =
+          </table>                         </td>                     </tr> =
+                                                                           =
+ <!-- FIRST   ADDITIONAL ELEMENT ENDS -->              <!-- SECOUND ADDITIO=
+NAL ELEMENT STARTS -->                          <!-- SECOUND ADDITIONAL ELE=
+MENT ENDS -->             <!-- THIRD ADDITIONAL ELEMENT STARTS -->         =
+                 <!-- THIRD ADDITIONAL ELEMENT ENDS -->                    =
+                       <td style=3D"font-size:0; line-height:">&#xa0;</td> =
+                     </tbody>     </table>                                 =
+                            </th>                                          =
+                                                                           =
+                              </tr>                                        =
+     </tbody>                                         </table>             =
+                        </td>                                 </tr>        =
+                     </table>                         </td>                =
+     </tr>                                                                <=
+!-- Multifield Ends -->                          </tbody>         </table> =
+               <table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" widt=
+h=3D"100%" style=3D"background-color:#e6e6e6;" bgcolor=3D"#e6e6e6">    <tbo=
+dy>    <tr>    <td height=3D"30" class=3D"spacer-ln-ht-0">&#xA0;</td>      =
+ </tr>                        <tr>             <td class=3D"gutter">       =
+         <table border=3D"0" cellspacing=3D"0" cellpadding=3D"0">          =
+  <tr>                         <td>                             <table bord=
+er=3D"0" cellspacing=3D"0" cellpadding=3D"0">                   <tr>       =
+                                        <th>                            <a =
+target=3D"_blank" href=3D"https://t.notificationmail.microsoft.com/r/=3Fid=
+=3Dh1d833e61,1c571143,1c571157&e=3Db2NpZD0&s=3D57zvYuPDqg9Qzfq85cVgYQbAgd81=
+6sGpJOFf77cNVc8" ><img src=3D"https://cdn-dynmedia-1.microsoft.com/is/image=
+/microsoftcorp/Facebook@2x%20Light%20Theme=3Fscl=3D1&fmt=3Dpng-alpha" alt b=
+order=3D"0" height=3D"31" width=3D"32"/>                             </a>  =
+                       </th>                                               =
+      <th style=3D"padding-right:12px;"></th>                              =
+                                          <th>                            <=
+a target=3D"_blank" href=3D"https://t.notificationmail.microsoft.com/r/=3Fi=
+d=3Dh1d833e61,1c571143,1c571806&e=3Db2NpZD0&s=3DafgoVMEQSI4TMsT-iB8dMNv5zRz=
+Ea45iXGc7RKQqeY4" ><img src=3D"https://cdn-dynmedia-1.microsoft.com/is/imag=
+e/microsoftcorp/Twitter@2x%20Light%20Theme=3Fscl=3D1&fmt=3Dpng-alpha" alt b=
+order=3D"0" height=3D"31" width=3D"32"/>                             </a>  =
+                       </th>                                               =
+                   </tr>      </table>                  </td>              =
+   </tr>                </table>             </td>          </tr>          =
+        <tr>        <td height=3D"20">&#xA0;</td>    </tr>        <tr>     =
+     <td class=3D"gutter">             <table width=3D"100%" border=3D"0" c=
+ellspacing=3D"0" cellpadding=3D"0">                <tr>                   <=
+td height=3D"1" style=3D"background:#e6e6e6;border:none;color:#e6e6e6;font-=
+size:1px;mso-line-height-rule:exactly;line-height:1px;">&#xA0;</td>        =
+        </tr>             </table>          </td>       </tr>    <tr>    <t=
+d height=3D"0" class=3D"spacer-ln-ht-0">&#xA0;</td>       </tr>    </tbody>=
+ </table>                           <table width=3D"100%" border=3D"0" cell=
+spacing=3D"0" cellpadding=3D"0" style=3D"background-color: #e6e6e6;">      =
+    <tbody>    <tr>                <td height=3D"0" class=3D"spacer-ln-ht-0=
+">&#xA0;</td>             </tr>             <tr>                <td class=
+=3D"txt-align-right" align=3D"left">                   <table border=3D"0" =
+cellspacing=3D"0" cellpadding=3D"0" width=3D"100%" class=3D"rte-footerspace=
+r-10">                      <tr>                         <td class=3D"gutte=
+r" style=3D"color:#2f2f2f;font-family:Segoe UI, Helvetica, Arial, sans-seri=
+f;font-size:10px;line-height:14px;letter-spacing:-0.02em;font-style:normal;=
+">                            <p>To help you get the most out of OneDrive, =
+Microsoft will provide personalized recommendations based on your usage. Mi=
+crosoft does not use your file contents in order to provide these recommend=
+ations.</p>                          </td>                      </tr>      =
+             </table>                </td>             </tr>             <t=
+r>                <td height=3D"0" class=3D"spacer-ln-ht-0">&#xA0;</td>    =
+         </tr>          </tbody>       </table>                            =
+          </td>                       </tr>                          <!-- F=
+OOTER SECTION STARTS HERE -->                          <tr>                =
+        <td>                                                               =
+   </td>                       </tr>                          <tr>         =
+               <td>                                         <table border=
+=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"100%" style=3D"backgrou=
+nd-color:#e6e6e6;">          <tbody>                                       =
+         <tr>             <td height=3D"20">&#xA0;</td>         </tr>      =
+                                           <tr>                <td class=3D=
+"gutter" style=3D"color:#2f2f2f;font-family:Segoe UI, Helvetica, Arial, san=
+s-serif;font-size:10px;line-height:14px;letter-spacing:-0.02em;font-style:n=
+ormal;">                   <p>This email was sent from an unmonitored inbox=
+. </p>                </td>             </tr>             <tr>             =
+   <td height=3D"5" style=3D"font-size:0px;line-height:5px">&#xA0;</td>    =
+         </tr>             <tr>                <td class=3D"gutter" style=
+=3D"color:#2f2f2f;font-family:Segoe UI, Helvetica, Arial, sans-serif;font-s=
+ize:10px;line-height:14px;letter-spacing:-0.02em;font-style:normal;">      =
+             <p>Copyright 2023 Microsoft Corporation. </p>                <=
+/td>             </tr>             <tr>                <td>                =
+                                                                           =
+    
+=09
+
+
+
+
+
+<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"100%">
+   <tr>
+   =09<td height=3D"20">&#xA0;</td>
+   </tr>
+   <!--Privacy text-->
+   
+     
+    
+   <tr>
+      <td class=3D"gutter" style=3D"font-family:Segoe UI,Helvetica,Arial,sa=
+ns-serif;font-size:10px;line-height:14px;color:#2f2f2f;">
+         <a title=3D"=D0=97=D0=B0=D1=8F=D0=B2=D0=BB=D0=B5=D0=BD=D0=B8=D0=B5=
+ =D0=BE =D0=BA=D0=BE=D0=BD=D1=84=D0=B8=D0=B4=D0=B5=D0=BD=D1=86=D0=B8=D0=B0=
+=D0=BB=D1=8C=D0=BD=D0=BE=D1=81=D1=82=D0=B8" href=3D"https://t.notificationm=
+ail.microsoft.com/r/=3Fid=3Dh1d833e61,1c571143,1c571889&e=3Db2NpZD0&s=3DV_i=
+_-ObNcXaPIs3OkuWldOf3rWHFlmMNu0V2-29p8yM" _label=3D"Privacy Link" _type=3D"=
+Email click" ><strong style=3D"color:#2f2f2f;text-decoration:underline;font=
+-weight: normal;">=D0=97=D0=B0=D1=8F=D0=B2=D0=BB=D0=B5=D0=BD=D0=B8=D0=B5 =
+=D0=BE =D0=BA=D0=BE=D0=BD=D1=84=D0=B8=D0=B4=D0=B5=D0=BD=D1=86=D0=B8=D0=B0=
+=D0=BB=D1=8C=D0=BD=D0=BE=D1=81=D1=82=D0=B8</strong></a>
+      </td>
+   </tr>
+   
+   <tr>
+      <td height=3D"5" style=3D"font-size:0px;line-height:5px">&#xA0;</td>
+   </tr>
+   <tr>
+      <!--[if gte mso 9]>
+=09=09=09=09<td class=3D"footeraddressrtl" style=3D"color:#2f2f2f;font-fami=
+ly:Segoe UI,Helvetica,Arial,sans-serif;font-size:10px;line-height:14px;lett=
+er-spacing:-0.02em;font-style:normal;">     
+=09=09=09<![endif]-->
+=09=09=09<!--[if !gte mso 9]><!-- -->
+=09=09=09=09<td class=3D"gutter" style=3D"color:#2f2f2f;font-family:Segoe U=
+I,Helvetica,Arial,sans-serif;font-size:10px;line-height:14px;letter-spacing=
+:-0.02em;font-style:normal;">
+=09=09=09<!--<![endif]-->
+      
+      <p>Microsoft Corporation,&#xA0;One Microsoft Way,&#xA0;Redmond, WA 98=
+052
+         </p>
+      
+      </td>
+   </tr>
+   
+</table>
+
+=09
+                </td>             </tr>                         <tr>       =
+                            <tr>             <td height=3D"20">&#xA0;</td> =
+        </tr>                      <td>                   <table border=3D"=
+0" cellspacing=3D"0" cellpadding=3D"0" width=3D"100%">                     =
+ <tr>                         <td class=3D"gutter" width=3D"100" style=3D"l=
+ine-height:14px;">                                 <img src=3D"https://cdn-=
+dynmedia-1.microsoft.com/is/image/microsoftcorp/microsoft%20logo-1=3Fscl=3D=
+1&fmt=3Dpng-alpha" alt=3D"Microsoft" style=3D"display:block; height:20px;" =
+height=3D"20"/>                          </td>                      </tr>  =
+                 </table>                </td>             </tr>           =
+                     <tr>             <td height=3D"30">&#xA0;</td>        =
+ </tr>                </tbody>       </table>                          </td=
+>                    </tr>                     <!-- FOOTER SECTION ENDS HER=
+E -->                       </tbody>                   </table>            =
+     </td>               </tr>                  </tbody>       </table>    =
+   <!--PARENT TABLE Ends Here -->       <p style=3D"line-height:1px;">&nbsp=
+;</p> 
+<img height=3D'0' width=3D'0' alt=3D'' src=3D'https://t.notificationmail.mi=
+crosoft.com/r/=3Fid=3Dh1d833e61,1c571143,1'/>
+</body> </html>
+

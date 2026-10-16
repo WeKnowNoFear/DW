@@ -1,0 +1,99 @@
+From: Kofisi <noreply@kofisi.app>
+To: customer@example.com
+Subject: Дайджест недели: лучшие материалы Kofisi
+Date: Sat, 10 Oct 2026 09:20:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>Дайджест недели Kofisi</title>
+<style>
+  body, table, td, p, a { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
+  table, td { mso-table-lspace: 0pt; mso-table-rspace: 0pt; border-collapse: collapse; }
+  img { border: 0; display: block; outline: none; text-decoration: none; }
+  body { margin: 0; padding: 0; width: 100% !important; background-color: #fdf6ee; }
+  @media only screen and (max-width: 620px) {
+    .container { width: 100% !important; }
+    .px { padding-left: 20px !important; padding-right: 20px !important; }
+    .h1 { font-size: 24px !important; }
+    .stack { display: block !important; width: 100% !important; }
+    .stack-pad { padding: 0 0 16px 0 !important; }
+  }
+</style>
+</head>
+<body style="margin:0; padding:0; background-color:#fdf6ee;">
+<div style="display:none; max-height:0; overflow:hidden; opacity:0;">Три лучших материала недели: уход за щенками, питание кошек и игры для активных собак.</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#fdf6ee;">
+  <tr>
+    <td align="center" style="padding:24px 12px;">
+      <table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px; max-width:600px; background-color:#ffffff; border-radius:12px;">
+        <tr>
+          <td class="px" style="padding:28px 40px; font-family:Arial, Helvetica, sans-serif; border-bottom:1px solid #f1e4d4;">
+            <span style="font-size:20px; font-weight:bold; color:#c2410c;">Kofisi</span>
+            <span style="font-size:13px; color:#a8a29e; padding-left:8px;">Дайджест недели</span>
+          </td>
+        </tr>
+        <tr>
+          <td class="px" style="padding:32px 40px 8px 40px; font-family:Arial, Helvetica, sans-serif;">
+            <h1 class="h1" style="margin:0 0 14px 0; font-size:28px; line-height:34px; color:#292524;">Лучшее за неделю</h1>
+            <p style="margin:0; font-size:16px; line-height:24px; color:#57534e;">
+              Собрали для вас материалы, которые помогут заботиться о питомцах: от первых дней щенка до выбора корма.
+            </p>
+          </td>
+        </tr>
+        <tr>
+          <td class="px" style="padding:24px 40px 8px 40px; font-family:Arial, Helvetica, sans-serif;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td style="padding:0 0 20px 0; font-family:Arial, Helvetica, sans-serif;">
+                  <p style="margin:0 0 6px 0; font-size:12px; font-weight:bold; letter-spacing:1px; color:#c2410c; text-transform:uppercase;">Статья</p>
+                  <a href="https://kofisi.app/blog/first-week-puppy" target="_blank" style="font-size:18px; font-weight:bold; line-height:24px; color:#292524; text-decoration:none;">Первая неделя с щенком: что важно знать</a>
+                  <p style="margin:6px 0 0 0; font-size:15px; line-height:22px; color:#57534e;">Режим дня, прививки и как приучить к лотку без стресса.</p>
+                </td>
+              </tr>
+              <tr>
+                <td style="padding:0 0 20px 0; border-top:1px solid #f1e4d4; padding-top:20px; font-family:Arial, Helvetica, sans-serif;">
+                  <p style="margin:0 0 6px 0; font-size:12px; font-weight:bold; letter-spacing:1px; color:#c2410c; text-transform:uppercase;">Гид</p>
+                  <a href="https://kofisi.app/guide/cat-food" target="_blank" style="font-size:18px; font-weight:bold; line-height:24px; color:#292524; text-decoration:none;">Как выбрать корм для кошки</a>
+                  <p style="margin:6px 0 0 0; font-size:15px; line-height:22px; color:#57534e;">Состав, возраст животного и на что смотреть на упаковке.</p>
+                </td>
+              </tr>
+              <tr>
+                <td style="padding:0 0 8px 0; border-top:1px solid #f1e4d4; padding-top:20px; font-family:Arial, Helvetica, sans-serif;">
+                  <p style="margin:0 0 6px 0; font-size:12px; font-weight:bold; letter-spacing:1px; color:#c2410c; text-transform:uppercase;">Видео</p>
+                  <a href="https://kofisi.app/video/active-dog-games" target="_blank" style="font-size:18px; font-weight:bold; line-height:24px; color:#292524; text-decoration:none;">5 игр для активных собак дома</a>
+                  <p style="margin:6px 0 0 0; font-size:15px; line-height:22px; color:#57534e;">Короткие упражнения на 10 минут, которые выматывают не хуже прогулки.</p>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td class="px" align="center" style="padding:24px 40px 36px 40px; font-family:Arial, Helvetica, sans-serif;">
+            <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td align="center" style="background-color:#c2410c; border-radius:8px;">
+                  <a href="https://kofisi.app/digest" target="_blank" style="display:inline-block; padding:14px 30px; font-size:16px; font-weight:bold; color:#ffffff; text-decoration:none; border-radius:8px;">Читать все материалы</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td class="px" style="background-color:#fdf6ee; padding:20px 40px; font-family:Arial, Helvetica, sans-serif; font-size:12px; line-height:18px; color:#a8a29e; text-align:center; border-radius:0 0 12px 12px;">
+            Kofisi · kofisi.app<br>
+            <a href="https://kofisi.app/unsubscribe" style="color:#a8a29e; text-decoration:underline;">Отписаться</a>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+</body>
+</html>

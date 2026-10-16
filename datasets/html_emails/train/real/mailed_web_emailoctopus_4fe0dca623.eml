@@ -1,0 +1,1436 @@
+From: newsletter@eocampaign1.com
+Subject: Fresh Fonts Newsletter Template
+X-Source-URL: =?utf-8?q?https=3A//eocampaign1=2Ecom/web-version=3Fp=3Df3574f?=
+ =?utf-8?q?42-c102-11eb-a3d0-06b4694bee2a=26pt=3Dcampaign=26t=3D1625616221?=
+ =?utf-8?q?=26s=3D9060fb5c34c164ae9d12175f8b0f390bc05ee6bc7a7cd5314abd84b811?=
+ =?utf-8?q?c6cba9?=
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en" prefix=3D"og: https://ogp.me/ns#"><head><title>Fresh Fonts =
+Newsletter Template</title><meta http-equiv=3D"Content-Type" content=3D"text/=
+html; charset=3Dutf-8"><meta name=3D"viewport" content=3D"width=3Ddevice-widt=
+h, initial-scale=3D1"><meta name=3D"color-scheme" content=3D"light"><meta nam=
+e=3D"supported-color-schemes" content=3D"light"><style type=3D"text/css">
+			/* FK Screamer */
+		=09
+			@font-face {
+				font-family: 'FKScreamer Upright'; src: url('https://anthonynoel.b-cdn.ne=
+t/freshfonts/webfonts/FKScreamer/FKScreamer-Upright.woff2') format('woff2'), =
+url('https://anthonynoel.b-cdn.net/freshfonts/webfonts/FKScreamer/FKScreamer-=
+Upright.woff') format('woff'); mso-font-alt: 'Impact'; font-weight: bold; fon=
+t-style: normal;
+			}
+			/* Neubau International Pro Web */
+			/* Start Style-linked family */
+			/* NB International Pro Bold Italic */
+		=09
+			@font-face {
+				font-family: 'nb_international_pro'; src: url('https://anthonynoel.b-cdn.=
+net/freshfonts/webfonts/nb_international/nb_international_pro_bold_italic-web=
+font.woff2') format('woff2'), url('https://anthonynoel.b-cdn.net/freshfonts/w=
+ebfonts/nb_international/nb_international_pro_bold_italic-webfont.woff') form=
+at('woff'); mso-font-alt: 'Arial'; font-weight: bold; font-style: italic;
+			}
+			/* NB International Pro Bold (family style linked) */
+		=09
+			@font-face {
+				font-family: 'nb_international_pro'; src: url('https://anthonynoel.b-cdn.=
+net/freshfonts/webfonts/nb_international/nb_international_pro_bold-webfont.wo=
+ff2') format('woff2'), url('https://anthonynoel.b-cdn.net/freshfonts/webfonts=
+/nb_international/nb_international_pro_bold-webfont.woff') format('woff'); ms=
+o-font-alt: 'Arial'; font-weight: bold; font-style: normal;
+			}
+		=09
+			@font-face {
+				font-family: 'nb_international_pro'; src: url('https://anthonynoel.b-cdn.=
+net/freshfonts/webfonts/nb_international/nb_international_pro_regular-webfont=
+.woff2') format('woff2'), url('https://anthonynoel.b-cdn.net/freshfonts/webfo=
+nts/nb_international/nb_international_pro_regular-webfont.woff') format('woff=
+'); mso-font-alt: 'Arial'; font-weight: normal; font-style: normal;
+			}
+			/* NB International Pro Reg Italic (family style linked) */
+		=09
+			@font-face {
+				font-family: 'nb_international_pro'; src: url('https://anthonynoel.b-cdn.=
+net/freshfonts/webfonts/nb_international/nb_international_pro_italic-webfont.=
+woff2') format('woff2'), url('https://anthonynoel.b-cdn.net/freshfonts/webfon=
+ts/nb_international/nb_international_pro_italic-webfont.woff') format('woff')=
+; mso-font-alt: 'Arial'; font-weight: normal; font-style: italic;
+			}
+		=09
+			@font-face {
+				font-family: 'nb_international_promedium'; src: url('https://anthonynoel.=
+b-cdn.net/freshfonts/webfonts/nb_international/nb_international_pro_medium-we=
+bfont.woff2') format('woff2'), url('https://anthonynoel.b-cdn.net/freshfonts/=
+webfonts/nb_international/nb_international_pro_medium-webfont.woff') format('=
+woff'); mso-font-alt: 'Arial'; font-weight: normal; font-style: normal;
+			}
+		=09
+			@font-face {
+				font-family: 'nb_international_proMdIt'; src: url('https://anthonynoel.b-=
+cdn.net/freshfonts/webfonts/nb_international/nb_international_pro_medium_ital=
+ic-webfont.woff2') format('woff2'), url('https://anthonynoel.b-cdn.net/freshf=
+onts/webfonts/nb_international/nb_international_pro_medium_italic-webfont.wof=
+f') format('woff'); mso-font-alt: 'Arial'; font-weight: normal; font-style: n=
+ormal;
+			}
+		=09
+			body,
+			#body {
+				background-image: linear-gradient(#0060E7, #0060E7); font-family: "nb_int=
+ernational_pro", roboto, helvetica, arial, sans-serif; font-size: 15px; line-=
+height: 23px;
+			}
+		=09
+			table.container td.wrapper {
+				padding: 40px 40px 48px 40px;
+			}
+		=09
+			.poster img {
+				width: 100%; max-width: 100%;
+			}
+		=09
+			.centered p {
+				text-align: center;
+			}
+		=09
+			.divider {
+				height: 0; line-height: 0; font-size: 0; padding-right: 40px; padding-lef=
+t: 40px;
+			}
+		=09
+			.divider hr {
+				border: 1px solid #E8EAD3;
+			}
+		=09
+			.wrapper {
+				color: #303030;
+			}
+		=09
+			.pink {
+				background-color: #ffdbd7;
+			}
+		=09
+			.orange {
+				background-color: #FF5631;
+			}
+		=09
+			.white {
+				background-color: #ffffff;
+			}
+		=09
+			td.deals td.centered {
+				padding: 49px 55px 49px 55px;
+			}
+		=09
+			.masthead {
+				border-top-left-radius: 15px; border-top-right-radius: 15px; background-c=
+olor: #303030; color: #F1F0EF;
+			}
+		=09
+			td.masthead {
+				padding-top: 50px;
+			}
+		=09
+			.credits {
+				border-bottom-left-radius: 15px; border-bottom-right-radius: 15px; backgr=
+ound-color: #303030;
+			}
+		=09
+			.footer p,
+			.credits p {
+				text-align: center; color: #F1F0EF;
+			}
+		=09
+			.promoted {
+				background-color: #F1F0EF; color: #303030;
+			}
+		=09
+			h1,
+			h2,
+			h3,
+			h4,
+			h5,
+			p {
+				font-weight: normal; margin: 0;
+			}
+		=09
+			p {
+				text-align: left; margin-bottom: 1em;
+			}
+		=09
+			.wrapper h2 {
+				font-family: "FKScreamer Upright", Impact, "Open Sans", Helvetica, Arial,=
+ sans-serif; font-weight: bold; font-size: 45px; color: #303030; letter-spaci=
+ng: 0; text-align: center; line-height: 40px;
+			}
+		=09
+			@media screen and (max-width: 480px) {
+				u + .wrapper h2 {
+					font-weight: bold !important;
+				}
+			}
+		=09
+			.wrapper h3 {
+				font-size: 23px; color: #303030; letter-spacing: 0; line-height: 23px;
+			}
+		=09
+			.wrapper h4 {
+				text-transform: uppercase; font-size: 18px; color: #0060E7; text-align: r=
+ight;
+			}
+		=09
+			.dark {
+				background-color: #303030;
+			}
+		=09
+			.dark p,
+			.dark h2 {
+				color: #ffffff; margin-bottom: 28px;
+			}
+		=09
+			.dark a {
+				color: #ffffff;
+			}
+		=09
+			p.callout {
+				margin: 30px auto 56px; font-family: "FKScreamer Upright", Roboto, Helvet=
+ica, Arial, sans-serif; font-size: 55px; color: #776bf7;
+			}
+		=09
+			.masthead p {
+				text-align: center;
+			}
+		=09
+			.overline {
+				padding-top: 10px; text-transform: uppercase; border-top: 1px solid; font=
+-size: 14px; letter-spacing: 0.1em;
+			}
+		=09
+			.overline .right {
+				text-align: right;
+			}
+		=09
+			a.browserPreview {
+				font-family: inherit; color: #E8EAD3; text-decoration: none; font-size: 1=
+2px;
+			}
+		=09
+			td.content {
+				padding-bottom: 30px;
+			}
+		=09
+			.title h2 {
+				padding-top: 20px; padding-bottom: 20px;
+			}
+		=09
+			.poster p {
+				padding-top: 15px; text-align: center; font-size: 12px;
+			}
+		=09
+			table.newsItems td {
+				border: 1px solid #ffffff; border-left: none; border-right: none;
+			}
+		=09
+			.newsItems td {
+				padding: 20px 0 20px 0;
+			}
+		=09
+			td.links a {
+				font-family: "nb_international_pro", Roboto, helvetica, arial, sans-serif=
+; color: #181818; letter-spacing: 0.5px; text-align: right; line-height: 17px=
+; text-decoration: underline;
+			}
+		=09
+			td.links .button a {
+				color: #ffffff; text-decoration: none; border-radius: 50px; -webkit-borde=
+r-radius: 50px; background-color: #303030; border-top: 20px solid #303030; bo=
+rder-bottom: 18px solid #303030; border-right: 40px solid #303030; border-lef=
+t: 40px solid #303030; display: inline-block;
+			}
+		=09
+			td .dark .button a {
+				color: #ffffff; text-decoration: none; border-radius: 50px; -webkit-borde=
+r-radius: 50px; background-color: #776bf7; border-top: 20px solid #776bf7; bo=
+rder-bottom: 18px solid #776bf7; border-right: 40px solid #776bf7; border-lef=
+t: 40px solid #776bf7; display: inline-block;
+			}
+		=09
+			td.light.button a {
+				color: #303030; text-decoration: none; border-radius: 50px; -webkit-borde=
+r-radius: 50px; background-color: #ffffff; border-top: 20px solid #ffffff; bo=
+rder-bottom: 18px solid #ffffff; border-right: 40px solid #ffffff; border-lef=
+t: 40px solid #ffffff; display: inline-block;
+			}
+		=09
+			td.somoIcon {
+				margin: 0 15px;
+			}
+		=09
+			.footer p {
+				font-size: 12px;
+			}
+		=09
+			.footer a {
+				margin: 0 10px; color: #F1F0EF;
+			}
+		=09
+			td.credits td.wrapper {
+				padding: 40px 80px 48px;
+			}
+			/*# sourceMappingURL=3Dff-styles.css.map */
+			/* CLIENT-SPECIFIC STYLES */
+		=09
+			body,
+			table,
+			td,
+			a {
+				-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%;
+			}
+		=09
+			table,
+			td {
+				mso-table-lspace: 0pt; mso-table-rspace: 0pt;
+			}
+		=09
+			img {
+				-ms-interpolation-mode: bicubic;
+			}
+			/* RESET STYLES */
+		=09
+			img {
+				border: 0; height: auto; line-height: 100%; outline: none; text-decoratio=
+n: none;
+			}
+		=09
+			table {
+				border-collapse: collapse !important;
+			}
+		=09
+			body {
+				height: 100% !important; margin: 0 !important; padding: 0 !important; wid=
+th: 100% !important;
+			}
+
+		</style><style type=3D"text/css">
+			@media screen and (max-width: 600px) {
+				p {
+					font-size: 1em; line-height: 1.4em !important;
+				}
+				.fluid-table {
+					width: 100% !important;
+				}
+				.poster img {
+					width: 100%; max-width: 100%;
+				}
+				table.container td.wrapper {
+					padding: 20px !important;
+				}
+				td.deals td.centered {
+					padding: 30px 20px !important;
+				}
+				td.deals td.wrapper {
+					padding: 30px 10px !important;
+				}
+				td.credits a {
+					color: #0060E7;
+				}
+				td.credits table {
+					width: 100%;
+				}
+				td.credits .button a {
+					margin: 25px 0;
+				}
+				/* p.callout {
+		font-size: 2em;
+	} */
+				td.links table {
+					width: 100%;
+				}
+				td.mobile-column {
+					text-align: center;
+				}
+				.masthead,
+				.credits {
+					border-radius: 0px;
+				}
+			}
+
+		</style><meta name=3D"robots" content=3D"noindex,nofollow"></head><body sty=
+le=3D"margin: 0px !important; padding: 0px !important;"><div style=3D"display=
+:none; font-size:0px; line-height:0px; max-height:0px; max-width:0px; opacity=
+:0; overflow:hidden; visibility:hidden; mso-hide:all;">The best font inspirat=
+ion, expertly curated.&nbsp;</div>
+<div style=3D"display: none; max-height: 0px; overflow: hidden;"> &nbsp;=E2=
+=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=
+=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=
+=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=
+=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=
+=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=
+=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=
+=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=
+=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=
+=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=
+=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=
+=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=
+=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=
+=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=
+=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=
+=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=
+=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=
+=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=
+=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=
+=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=
+=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=
+=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=
+=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=
+=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=
+=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=
+=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=
+=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=
+=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=
+=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=
+=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;
+</div>
+
+<table bgcolor=3D"#0060E7" cellpadding=3D"0" cellspacing=3D"0" id=3D"body" wi=
+dth=3D"100%"><tbody><tr><td align=3D"center">
+
+
+<table cellpadding=3D"0" cellspacing=3D"0" width=3D"100%"><tbody><tr><td alig=
+n=3D"center" style=3D"padding: 30px 20px 20px 20px;">
+<a class=3D"browserPreview" href=3D"https://click.mailerlite.com/link/c/rME10=
+BckAZL_WGFZmwmzzfAW1Ff8XA9Ptu0MoYiDqezhNYRg4a48oKFsdYXkdWfwuUChUeaJPWNjbqZ8yJ=
+tIvVeo53FEQbJPVi9ccAchnJ_wz2">View in Browser</a>
+</td></tr>
+<tr><td align=3D"center" style=3D"padding: 10px 20px 30px 20px;" width=3D"44">
+<img src=3D"https://anthonynoel.b-cdn.net/freshfonts/images/ff_logo.png" alt=
+=3D"Fresh Fonts Logo" width=3D"44" height=3D"60" class=3D"logo">
+</td></tr></tbody></table>
+
+
+<table cellpadding=3D"0" cellspacing=3D"0" class=3D"container fluid-table" wi=
+dth=3D"720"><tbody><tr><td class=3D"wrapper masthead" style=3D"padding: 40px =
+40px 48px 40px; background-color: #303030; color: #E8EAD3;">
+
+<table cellpadding=3D"0" cellspacing=3D"0" width=3D"100%"><tbody><tr><td alig=
+n=3D"center" valign=3D"top">
+
+<table cellpadding=3D"0" cellspacing=3D"0" width=3D"100%">
+<tbody><tr><td align=3D"center">
+
+
+<table cellpadding=3D"0" cellspacing=3D"0" width=3D"100%"><tbody><tr><td clas=
+s=3D"overline">
+
+
+<table align=3D"left" cellpadding=3D"0" cellspacing=3D"0" width=3D"47%"><tbod=
+y><tr><td class=3D"left">
+Issue #75
+</td></tr></tbody></table>
+
+
+<table align=3D"right" cellpadding=3D"0" cellspacing=3D"0" width=3D"47%"><tbo=
+dy><tr><td class=3D"right">
+Free Issue
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+</td></tr>
+
+<tr><td align=3D"center" class=3D"poster" valign=3D"top">
+<img src=3D"https://gallery.eomail4.com/378be821-4c34-11eb-a3d0-06b4694bee2a%=
+2F1622201204404-Issue75-02.png" alt=3D"Fresh Fonts Masthead" width=3D"642" he=
+ight=3D"271">
+</td></tr>
+<tr><td align=3D"center" class=3D"intro" valign=3D"top">
+
+<p>Hi again!
+<br>If this looks different to you, it=E2=80=99s because it is! We are curren=
+tly migrating from one ESP to another and we thought, why not introduce a new=
+ design, too? This has been quite an adventure, to be honest, and I can=E2=80=
+=99t thank&nbsp;<a href=3D"https://click.mailerlite.com/link/c/xDqRiXZJLKEufy=
+3GUiSzbv8DLZ-5nJhlEXaB2WXs5Wc7Zxsy_YRjFphGrg2qJ65RJl1oxwip760IGagCHsQIfQq6YL5=
+IiP9lhh6CQETr5Hkyui" target=3D"_blank">Anthony Noel</a> enough for his proble=
+m-solving skills and his patience (more like, sainthood) in coding this new l=
+ayout. That said, if you=E2=80=99re reading this in gmail, especially if you =
+have dark mode enabled, you=E2=80=99re probably not experiencing the real thi=
+ng, so I encourage you to take a look at it in your&nbsp;<a href=3D"https://c=
+lick.mailerlite.com/link/c/D-O5HyNZcseXthO0zZARa0_XY2fxpsOoRmLyHy6o_W2UrarFSl=
+LNpg-Elha50mgOeytY2hxVksZbf5TxC_mRIOroJfzROq6OmRJnlxZcUZ78o_">web browser</a>=
+.</p>
+
+<p>Enjoy! <img src=3D"https://anthonynoel.b-cdn.net/freshfonts/images/peace.p=
+ng" title alt width=3D"16" style=3D"display: inline-block;"> Noemi </p>
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+
+
+<table cellpadding=3D"0" cellspacing=3D"0" class=3D"container fluid-table" wi=
+dth=3D"720"><tbody><tr><td class=3D"wrapper promoted" style=3D"padding: 40px =
+40px 48px 40px; background-color: #F1F0EF;">
+
+<table cellpadding=3D"0" cellspacing=3D"0" width=3D"100%"><tbody><tr><td clas=
+s=3D"content title">
+
+<h2>Font family of the month</h2>
+</td></tr>
+
+<tr><td class=3D"content poster">
+<a href=3D"https://click.mailerlite.com/link/c/KK-c98npjS_t_90_kRG1mdAX0eP96w=
+Z6AWBqytMeDLlxeEWXzx_zwD3uMGUV1ksFtj01pc3BQScjQvjHLmHj6TgO41FiHK9tGppTnsmWxs0=
+BA2" target=3D"_blank"><img src=3D"https://gallery.eomail4.com/378be821-4c34-=
+11eb-a3d0-06b4694bee2a%2F1622678439433-Faubourg-09.png" alt=3D"Promoted Font"=
+ width=3D"642" height=3D"320"></a>
+</td></tr>
+<tr><td class=3D"content poster">
+<a href=3D"https://click.mailerlite.com/link/c/hm_BhITUc-iQlkAmuhjtCggMTc9CLr=
+U5C-4-RbU_g_jir1XYyC_hEVXUiUHryhApENOyq1gszzAjpxCmF4UmiJwMzZHBZrUTH9NvcIY4UaH=
+-By" target=3D"_blank"><img src=3D"https://gallery.eomail4.com/378be821-4c34-=
+11eb-a3d0-06b4694bee2a%2F1622678450965-Faubourg-11.png" alt=3D"Promoted Font"=
+ width=3D"642" height=3D"320"></a>
+</td></tr>
+
+<tr><td align=3D"center" valign=3D"top">
+
+<table cellpadding=3D"0" cellspacing=3D"0" width=3D"100%"><tbody><tr><td clas=
+s=3D"content">
+
+
+<table align=3D"left" cellpadding=3D"0" cellspacing=3D"0" width=3D"47%"><tbod=
+y><tr><td class=3D"left">
+
+<h3>Faubourg by Marie Boulanger</h3>
+</td></tr></tbody></table>
+
+
+<table align=3D"right" cellpadding=3D"0" cellspacing=3D"0" width=3D"47%"><tbo=
+dy><tr><td class=3D"right">
+
+<h4>Premium Feature</h4>
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+</td></tr>
+<tr><td align=3D"center" class=3D"content" style=3D"background-color: rgb(239=
+, 239, 239);" valign=3D"top">
+
+<p>For this edition of the Fresh Fonts newsletter, the spotlight is on the tw=
+o-weight display family Faubourg. Released by Positype, Marie Boulanger=E2=80=
+=99s debut typeface is a formal experiment in combining elements of French Ar=
+t Deco with eighteenth-century transitional serifs. Suited for branding and h=
+eadlines, Faubourg=E2=80=99s unexpected foray into hairlines, and mash-up of =
+shapes give it a recognisable and delightful charm.</p></td></tr>
+
+<tr><td align=3D"center" class=3D"content" valign=3D"top">
+
+<table cellpadding=3D"0" cellspacing=3D"0" width=3D"100%"><tbody><tr><td clas=
+s=3D"links">
+
+
+<table align=3D"left" cellpadding=3D"0" cellspacing=3D"0" width=3D"63%"><tbod=
+y><tr><td class=3D"mobile-column">
+
+
+<table cellpadding=3D"0" cellspacing=3D"0"><tbody><tr><td class=3D"button">
+<a href=3D"https://click.mailerlite.com/link/c/reWdsKrUMlW1TDYff7BYgd1dCjaRkp=
+wjfG37jYPgiwZimN-2XIZMdmcEDmvj-JCbRGybgkSt6fsZ9LoJstO-F8bzQGdvtsXP4PX85FFqEKB=
+8c1" target=3D"_blank">Get the full family for only $5 =E2=86=92</a>
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+
+
+<table align=3D"right" cellpadding=3D"0" cellspacing=3D"0" width=3D"33%"><tbo=
+dy><tr><td align=3D"right" class=3D"mobile-column" height=3D"55" valign=3D"mi=
+ddle">
+<a href=3D"https://click.mailerlite.com/link/c/LFHuLk1YZ_GXvne37UG5JLjziodzj8=
+yw-JvP-3rwuvfgFkjiXXjaN5c5Gv3MlOYSMPu-Ddb15SYF2XVZNTHKbqjJ5zcXUMAJYq406pjOcxt=
+xgo" target=3D"_blank">positype.com</a>
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+
+
+<table cellpadding=3D"0" cellspacing=3D"0" class=3D"container fluid-table" wi=
+dth=3D"720"><tbody><tr><td class=3D"wrapper white" style=3D"padding: 40px 40p=
+x 48px 40px; background-color: #ffffff;">
+
+<table cellpadding=3D"0" cellspacing=3D"0" width=3D"100%"><tbody><tr><td clas=
+s=3D"content title">
+
+<h2>From partner foundries</h2>
+</td></tr>
+<tr><td class=3D"content poster">
+<a href=3D"https://click.mailerlite.com/link/c/BBwpf8HQy_bbM3hrbrN4kAelyTWCcU=
+aUEy-A_0x4yJRJ2EF_y3oAckKfs9SSJ8gH8EBf9ByTtvjMgJQLP5XW9oVjwsbiq6Mcwx5VKqD3niq=
+cPd" target=3D"_blank"><img src=3D"https://gallery.eomail4.com/378be821-4c34-=
+11eb-a3d0-06b4694bee2a%2F1622041062845-MD_Primer-Waterfalls_2+%5BCROPPED%5D.p=
+ng" alt=3D"Poster placeeholer" width=3D"642" height=3D"320"></a>
+</td></tr>
+<tr><td class=3D"content">
+
+
+<table align=3D"left" cellpadding=3D"0" cellspacing=3D"0" width=3D"47%"><tbod=
+y><tr><td class=3D"left">
+
+<h3>MD Primer by Mass-Driver</h3>
+</td></tr></tbody></table>
+
+
+<table align=3D"right" cellpadding=3D"0" cellspacing=3D"0" width=3D"47%"><tbo=
+dy><tr><td class=3D"right">
+
+<h4>From =E2=82=AC60</h4>
+</td></tr></tbody></table>
+</td></tr>
+<tr><td align=3D"center" class=3D"content" valign=3D"top">
+
+<p>Welcome Mass-Driver, our newest partner foundry, and their new grotesque, =
+MD Primer. MD Primer revels in the quirks and inconsistencies of early sans s=
+erif designs, and is available in five weights. Not to mention, when you purc=
+hase fonts from Mass-Driver, you can do so under their <a href=3D"https://cli=
+ck.mailerlite.com/link/c/FfsVIDw1lhrOZfeRNMhHTMgxYwpDMK0xseaXUoXbl7Qui5bhLPjx=
+-XAaQfrS-EwFyX7VTbxQ1g6v9M--B72yfpXSx_9zug-NfADG8R8jJ9ESb9" target=3D"_blank"=
+>new licensing model</a>, a simple system which determines price based on the=
+ size of the company using the fonts, rather than on the number of actual use=
+rs.</p>
+
+<p><strong>=F0=9F=8E=81 Save 50% foundry wide at Mass-Driver with o</strong><=
+strong>ur&nbsp;</strong><a href=3D"https://click.mailerlite.com/link/c/jgrEOk=
+R1YP65CGyvhukVlLp9b74pTdUMJ18Etrj83G_Xc10SmPNsylbY9AWEf7JaZXmfZbKtH03fakMPQjl=
+TdNf60ymTYQc6z3yGCdPXAcU0uT" style=3D"text-size-adjust: 100%; user-select: au=
+to; font-family: nb_international_pro, roboto, helvetica, arial, sans-serif; =
+font-size: 15px; font-style: normal; font-variant-ligatures: normal; font-var=
+iant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text=
+-align: left; text-indent: 0px; text-transform: none; white-space: normal; wi=
+dows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color:=
+ rgb(255, 255, 255); text-decoration: none;" target=3D"_blank"><span style=3D=
+"font-size: 11pt; font-family: Arial; color: rgb(17, 85, 204); background-col=
+or: transparent; font-weight: 400; font-style: normal; font-variant: normal; =
+text-decoration: underline; text-decoration-skip-ink: none; vertical-align: b=
+aseline; white-space: pre-wrap;"><strong>Half Price Card</strong></span></a><=
+/p>
+</td></tr>
+<tr><td align=3D"center" class=3D"content" valign=3D"top">
+
+<table cellpadding=3D"0" cellspacing=3D"0" width=3D"100%"><tbody><tr><td clas=
+s=3D"links">
+
+
+<table align=3D"left" cellpadding=3D"0" cellspacing=3D"0" width=3D"63%"><tbod=
+y><tr><td class=3D"mobile-column">
+
+
+<table cellpadding=3D"0" cellspacing=3D"0"><tbody><tr><td class=3D"button">
+<a href=3D"https://click.mailerlite.com/link/c/XHvE8fuRwX2GDe_j0Ct8jUY-c0fPUr=
+Xjuvw8NcMAO9AXy5qhkwdoF_AJkOGH5pPclUpPaTBoiQfnk2mu1hCG1Oc8SKCxfHuPboYruUXI-Dn=
+6K9" target=3D"_blank">View MD Primer&nbsp;=E2=86=92</a>
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+
+
+<table align=3D"right" cellpadding=3D"0" cellspacing=3D"0" width=3D"33%"><tbo=
+dy><tr><td align=3D"right" class=3D"mobile-column" height=3D"55" valign=3D"mi=
+ddle">
+<a href=3D"https://click.mailerlite.com/link/c/qg7McFkQ0vbWdOaRtikjYEKlluroe3=
+ZyixKCVE-zhgq8Y6ZiQIWxZzarYwTdJ5_VdAPR1aABRDTv3yntre5iaaCJxNzHOT04AUardUdxkDu=
+x_t" target=3D"_blank">mass-driver.com</a>
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+
+<table cellpadding=3D"0" cellspacing=3D"0" class=3D"container fluid-table" wi=
+dth=3D"720"><tbody><tr><td class=3D"divider white" style=3D"height: 0;line-he=
+ight: 0;font-size: 0; padding-right: 40px; padding-left: 40px;background-colo=
+r: #ffffff;">
+<hr style=3D"border: 1px solid #E8EAD3;">
+</td></tr></tbody></table>
+
+<table cellpadding=3D"0" cellspacing=3D"0" class=3D"container fluid-table" wi=
+dth=3D"720"><tbody><tr><td class=3D"wrapper white" style=3D"padding: 40px 40p=
+x 48px 40px; background-color: #ffffff;">
+
+<table cellpadding=3D"0" cellspacing=3D"0" width=3D"100%"><tbody><tr><td clas=
+s=3D"content poster">
+<a href=3D"https://click.mailerlite.com/link/c/jSnJf9xZTlpXWnAXY0nbX9Nvb3QkUu=
+lpaXrSYE2ASq571c7urbzywND5qv4XmC_q05lEsnw20i4GU-NKCyq1NwopNOGe_WDIKUmdf60QUl2=
+R9D" target=3D"_blank"><img src=3D"https://gallery.eomail4.com/378be821-4c34-=
+11eb-a3d0-06b4694bee2a%2F1622040319593-PangramRounded.png" alt=3D"Poster plac=
+eeholer" width=3D"642" height=3D"320"></a>
+</td></tr>
+<tr><td class=3D"content">
+
+
+<table align=3D"left" cellpadding=3D"0" cellspacing=3D"0" width=3D"47%"><tbod=
+y><tr><td class=3D"left">
+
+<h3>Pangram Sans Rounded by Pangram Pangram</h3>
+</td></tr></tbody></table>
+
+
+<table align=3D"right" cellpadding=3D"0" cellspacing=3D"0" width=3D"47%"><tbo=
+dy><tr><td class=3D"right">
+
+<h4>From $30</h4>
+</td></tr></tbody></table>
+</td></tr>
+<tr><td align=3D"center" class=3D"content" valign=3D"top">
+
+<p><span style=3D"color: rgb(48, 48, 48); font-family: nb_international_pro, =
+roboto, helvetica, arial, sans-serif; font-size: 15px; font-style: normal; fo=
+nt-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; le=
+tter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-tr=
+ansform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-tex=
+t-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-th=
+ickness: initial; text-decoration-style: initial; text-decoration-color: init=
+ial; display: inline !important; float: none;">With support for Latin and Cyr=
+illic scripts, Pangram Sans Rounded joins the already extensive Pangram Sans =
+Collection. The design includes upright and italic fonts, along with a not-of=
+ten seen back-slanted Reclined style =E2=80=93 and this in six condensed widt=
+hs. The sausage shapes, especially in the heavier, slanted styles, will add a=
+ playful edge to your next project.</span></p>
+
+<p><strong>=F0=9F=8E=81 Save 50% foundry wide at Pangram Pangram with our&nbs=
+p;<a href=3D"https://click.mailerlite.com/link/c/uAaXGBgWPd9tel-RWMQkjGvrvGYD=
+5rq97tKPaJh6GjpUO1ARsvKqdbvGuyiKXGV-wYemsr-_IL8p50vMBe8OuNcgrc26x7j2infwWKFzq=
+kT1Dw" style=3D"text-size-adjust: 100%; user-select: auto; font-family: nb_in=
+ternational_pro, roboto, helvetica, arial, sans-serif; font-size: 15px; font-=
+style: normal; font-variant-ligatures: normal; font-variant-caps: normal; fon=
+t-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-ind=
+ent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing:=
+ 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); t=
+ext-decoration: none;" target=3D"_blank"><span style=3D"font-size: 11pt; font=
+-family: Arial; color: rgb(17, 85, 204); background-color: transparent; font-=
+weight: 400; font-style: normal; font-variant: normal; text-decoration: under=
+line; text-decoration-skip-ink: none; vertical-align: baseline; white-space: =
+pre-wrap;"><strong style=3D"font-weight: 700;">Half Price Card</strong></span=
+></a></strong></p>
+</td></tr>
+<tr><td align=3D"center" class=3D"content" valign=3D"top">
+
+<table cellpadding=3D"0" cellspacing=3D"0" width=3D"100%"><tbody><tr><td clas=
+s=3D"links">
+
+
+<table align=3D"left" cellpadding=3D"0" cellspacing=3D"0" width=3D"63%"><tbod=
+y><tr><td class=3D"mobile-column">
+
+
+<table cellpadding=3D"0" cellspacing=3D"0"><tbody><tr><td class=3D"button">
+<a href=3D"https://click.mailerlite.com/link/c/ypUJrfVvWBY-IpIZ-b3b7PIK4n9qvL=
+SYBVaAf2tNTsGpBv0sU2qwsZF-QebxrvY9C2IvWbZerV6FE3O1LmAEbCnvTq9ca2fHbYNlQz2HnDg=
+urK" target=3D"_blank">View Pangram Sans Rounded =E2=86=92</a>
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+
+
+<table align=3D"right" cellpadding=3D"0" cellspacing=3D"0" width=3D"33%"><tbo=
+dy><tr><td align=3D"right" class=3D"mobile-column" height=3D"55" valign=3D"mi=
+ddle">
+<a href=3D"https://click.mailerlite.com/link/c/mBpdrZ3h3j8j8FfNMRbajx_8MMPpM1=
+xAfkF8M4Lbk0EeIDG9KJWl7uQQQH8M_fEGM7o97iyQNorNRHHGSDnO7lHMHeeultmGMaPKhCRBUD4=
+yqF" target=3D"_blank">pangrampangram.com</a>
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+
+<table cellpadding=3D"0" cellspacing=3D"0" class=3D"container fluid-table" wi=
+dth=3D"720"><tbody><tr><td class=3D"divider white" style=3D"height: 0;line-he=
+ight: 0;font-size: 0; padding-right: 40px; padding-left: 40px;background-colo=
+r: #ffffff;">
+<hr style=3D"border: 1px solid #E8EAD3;">
+</td></tr></tbody></table>
+
+
+<table cellpadding=3D"0" cellspacing=3D"0" class=3D"container fluid-table" wi=
+dth=3D"720"><tbody><tr><td class=3D"wrapper white" style=3D"padding: 40px 40p=
+x 48px 40px; background-color: #ffffff;">
+
+<table cellpadding=3D"0" cellspacing=3D"0" width=3D"100%"><tbody><tr><td clas=
+s=3D"content title">
+
+<h2>Fresh releases</h2>
+</td></tr>
+<tr><td class=3D"content poster">
+<a href=3D"https://click.mailerlite.com/link/c/DAijN9UT6IeRXySPjUVIxafG8EJsVw=
+TJfrEZA_VEEB7jDOLgTDXfI3F08ww_zmuH8XIQj1FIPfUBAkP6x_MFzdfeLfxuyiadZWNZKTTGTmx=
+bSX" target=3D"_blank"><img src=3D"https://gallery.eomail4.com/378be821-4c34-=
+11eb-a3d0-06b4694bee2a%2F1622203050688-Dinamo_ABCGravity-Gravity.gif" alt=3D"=
+Poster placeeholer" width=3D"642" height=3D"346"></a>
+</td></tr>
+<tr><td class=3D"content poster">
+<a href=3D"https://click.mailerlite.com/link/c/OudM6is9kGkhKU9ozUyFpTyWAAdBKM=
+DwA1wyMctt3RMODKzwohqE57Rip6gUob-LV1MLnFV2FJzcz4j1_TeggmCVrMGZip-wDRr6In-U3IE=
+hEc" target=3D"_blank"><img src=3D"https://gallery.eomail4.com/378be821-4c34-=
+11eb-a3d0-06b4694bee2a%2F1622204707842-Screenshot+2021-05-28+at+14.24.42.png"=
+ alt=3D"Poster placeeholer" width=3D"642" height=3D"288"></a>
+</td></tr>
+<tr><td class=3D"content">
+
+
+<table align=3D"left" cellpadding=3D"0" cellspacing=3D"0" width=3D"47%"><tbod=
+y><tr><td class=3D"left">
+
+<h3>Gravity by Dinamo</h3>
+</td></tr></tbody></table>
+
+
+<table align=3D"right" cellpadding=3D"0" cellspacing=3D"0" width=3D"47%"><tbo=
+dy><tr><td class=3D"right">
+
+<h4>Early access</h4>
+</td></tr></tbody></table>
+</td></tr>
+<tr><td align=3D"center" class=3D"content" valign=3D"top">
+
+<p> Designed by Robert Janes, Gravity is a display font  in as many as twelve=
+ widths, ranging from XXXX Compressed to Wide. Special positioning features w=
+ill let you make its letters jump over the baseline or hang from the top, whi=
+le its many&nbsp;stylistic alternates will let you create playful, super comp=
+act title arrangements.&nbsp;And because Dinamo is Dinamo, along the typeface=
+ was also launched a stretchy <a href=3D"https://click.mailerlite.com/link/c/=
+-1Rfm2jJQs_3AeU90I-m1g-iazqifjXnhO2FkAibaL3jmz070ISqnVRsERIKgH4HVskFku4RbYCzU=
+Bx1mAlIQfK0sVnKCl_C-t1mXN0KDzXdrZ" target=3D"_blank">resistance band</a> to p=
+ut Gravity =E2=80=93 and your fitness levels =E2=80=93 to the test.</p>
+
+
+
+<p>
+
+</p>
+</td></tr>
+<tr><td align=3D"center" class=3D"content" valign=3D"top">
+
+<table cellpadding=3D"0" cellspacing=3D"0" width=3D"100%"><tbody><tr><td clas=
+s=3D"links">
+
+
+<table align=3D"left" cellpadding=3D"0" cellspacing=3D"0" width=3D"63%"><tbod=
+y><tr><td class=3D"mobile-column">
+
+
+<table cellpadding=3D"0" cellspacing=3D"0"><tbody><tr><td class=3D"button">
+<a href=3D"https://click.mailerlite.com/link/c/nWlfor4MF0AHBpgYITTwkV0HNxqEcI=
+yd_U7ODWAfV1_Y-VwyB7lPZ6JDs0e3mg-RkmDKfWSnQ_wKAiJET77cxap-6lLB2QCkjoxholkj_a6=
+2vK" target=3D"_blank">View Gravity (early access)&nbsp;=E2=86=92</a>
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+
+
+<table align=3D"right" cellpadding=3D"0" cellspacing=3D"0" width=3D"33%"><tbo=
+dy><tr><td align=3D"right" class=3D"mobile-column" height=3D"55" valign=3D"mi=
+ddle">
+<a href=3D"https://click.mailerlite.com/link/c/T6adEDedXCMzZBeul2IlSRIeWs25iU=
+9sxRTi1lC0md8VbAjmdDwcacI2-B4__twf8X0sz3dgaxJ9il6TQ4LxaxZ9dg8omr2jcnLi04oGXpm=
+6sH" target=3D"_blank">abcdinamo.com</a>
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+
+
+<table cellpadding=3D"0" cellspacing=3D"0" class=3D"container fluid-table" wi=
+dth=3D"720"><tbody><tr><td class=3D"divider white" style=3D"height: 0;line-he=
+ight: 0;font-size: 0; padding-right: 40px; padding-left: 40px;background-colo=
+r: #ffffff;">
+<hr style=3D"border: 1px solid #E8EAD3;">
+</td></tr></tbody></table>
+
+
+
+<table cellpadding=3D"0" cellspacing=3D"0" class=3D"container fluid-table" wi=
+dth=3D"720"><tbody><tr><td class=3D"wrapper white" style=3D"padding: 40px 40p=
+x 48px 40px; background-color: #ffffff;">
+
+<table cellpadding=3D"0" cellspacing=3D"0" width=3D"100%"><tbody><tr><td clas=
+s=3D"content poster">
+<a href=3D"https://click.mailerlite.com/link/c/GlsxYNY-awWgulxgICR7F5C1h189yp=
+IxZu2I76j4NYR1Ba6j9BcojNU9lykmVVjQ-Wmy5tJfxPBrRa4LkdSr8gMk40ZH3NibX3q7qZcvgEN=
+V5c" target=3D"_blank"><img src=3D"https://gallery.eomail4.com/378be821-4c34-=
+11eb-a3d0-06b4694bee2a%2F1622672255731-Mercure.png" alt=3D"Poster placeeholer=
+" width=3D"642" height=3D"320"></a>
+</td></tr>
+
+<tr><td class=3D"content">
+
+
+<table align=3D"left" cellpadding=3D"0" cellspacing=3D"0" width=3D"47%"><tbod=
+y><tr><td class=3D"left">
+
+<h3>Mercure by Abyme</h3>
+</td></tr></tbody></table>
+
+
+<table align=3D"right" cellpadding=3D"0" cellspacing=3D"0" width=3D"47%"><tbo=
+dy><tr><td class=3D"right">
+
+<h4>From =C2=A3120</h4>
+</td></tr></tbody></table>
+</td></tr>
+<tr><td align=3D"center" class=3D"content" valign=3D"top">
+
+<p>Charles Maz=C3=A9<span style=3D"font-size:11pt;font-family:Arial;color:#00=
+0000;background-color:transparent;font-weight:400;font-style:normal;font-vari=
+ant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white=
+-space:pre-wrap;"><span style=3D"color: rgb(48, 48, 48); font-family: nb_inte=
+rnational_pro, roboto, helvetica, arial, sans-serif; font-size: 15px; font-st=
+yle: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-=
+weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-inden=
+t: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0=
+px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); tex=
+t-decoration-thickness: initial; text-decoration-style: initial; text-decorat=
+ion-color: initial; display: inline !important; float: none;">=E2=80=99s</spa=
+n></span> Mercure draws from mid-nineteenth century typefaces crafted for tra=
+nscribing classical inscriptions in print. The result is a tight-knit family =
+comprising three styles (Regular, Italic, and  Transcript) along with a set o=
+f fragmented, false, broken or missing letters and symbols that were used for=
+ transcription. Together they offer a unique palette that can be imaginativel=
+y used for branding and editorial design.</p>
+
+<p>
+
+</p>
+</td></tr>
+<tr><td align=3D"center" class=3D"content" valign=3D"top">
+
+<table cellpadding=3D"0" cellspacing=3D"0" width=3D"100%"><tbody><tr><td clas=
+s=3D"links">
+
+
+<table align=3D"left" cellpadding=3D"0" cellspacing=3D"0" width=3D"63%"><tbod=
+y><tr><td class=3D"mobile-column">
+
+
+<table cellpadding=3D"0" cellspacing=3D"0"><tbody><tr><td class=3D"button">
+<a href=3D"https://click.mailerlite.com/link/c/e1MQArkHt6LRSoYIsGLgmF4iSjlLQQ=
+TQJnmUKKErEtMfNnwLt9-6aerj9_zjjTodzqWhIHg5_nxVjPYp9Emb_3Vghvidvo_yGW0i549bD3R=
+Pk_" target=3D"_blank">View Mercure&nbsp;=E2=86=92</a>
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+
+
+<table align=3D"right" cellpadding=3D"0" cellspacing=3D"0" width=3D"33%"><tbo=
+dy><tr><td align=3D"right" class=3D"mobile-column" height=3D"55" valign=3D"mi=
+ddle">
+<a href=3D"https://click.mailerlite.com/link/c/2XAzewuFuSg_8ku_JszXDJrgT2w30d=
+LpVKOxvjSCBLJ2q6gV0NZ02bU3jDtc87FhD-Fz0wl3tzYv8QB5M6LcFsjWTdC-glxNbahv9xC7goo=
+mzR" target=3D"_blank">abyme.net</a>
+<a href=3D"https://click.mailerlite.com/link/c/gGgg37ADCdYwaS61tk5fF8PvVPJK13=
+_C29ekbdk5mJXHb-41slKljadzquk-L0mulQ9YQpQgI4q7RIwWEJVjIuBnhoVa_nbtdaj06hY0s_6=
+aSx"></a>
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+
+
+<table cellpadding=3D"0" cellspacing=3D"0" class=3D"container fluid-table" wi=
+dth=3D"720"><tbody><tr><td class=3D"divider white" style=3D"height: 0;line-he=
+ight: 0;font-size: 0; padding-right: 40px; padding-left: 40px;background-colo=
+r: #ffffff;">
+<hr style=3D"border: 1px solid #E8EAD3;">
+</td></tr></tbody></table>
+
+<table cellpadding=3D"0" cellspacing=3D"0" class=3D"container fluid-table" wi=
+dth=3D"720"><tbody><tr><td class=3D"wrapper white" style=3D"padding: 40px 40p=
+x 48px 40px; background-color: #ffffff;">
+
+<table cellpadding=3D"0" cellspacing=3D"0" width=3D"100%"><tbody><tr><td clas=
+s=3D"content poster">
+<a href=3D"https://click.mailerlite.com/link/c/s8ae7E2rcbbhqrY1eKknUhHvFCD3It=
+KfYnk-8ioe8WP60O-PDxVaGMoFo7xirTnjku10IIqlMMnN4mhSgMC6zW50zAjvc2vsPafbVnyboJz=
+V-g" target=3D"_blank"><img src=3D"https://gallery.eomail4.com/378be821-4c34-=
+11eb-a3d0-06b4694bee2a%2F1622673229095-Staff-site-Grotesk7.png" alt=3D"Poster=
+ placeeholer" width=3D"642" height=3D"361"></a>
+</td></tr>
+<tr><td class=3D"content poster">
+<a href=3D"https://click.mailerlite.com/link/c/MD8UiqF7-tOz0KRGJ9qgUOl7zWRsgS=
+y6Cd9n49t6eWyBRUM_97KbMocnsqCUjXQh3TOGCVvmYR9KnQuUmZMVhr33B_Pyrl-GmXNDhWuQjr-=
+CtG" target=3D"_blank"><img src=3D"https://gallery.eomail4.com/378be821-4c34-=
+11eb-a3d0-06b4694bee2a%2F1622673523866-Staff-site-Grotesk2.png" alt=3D"Poster=
+ placeeholer" width=3D"642" height=3D"361"></a>
+</td></tr>
+<tr><td class=3D"content">
+
+
+<table align=3D"left" cellpadding=3D"0" cellspacing=3D"0" width=3D"47%"><tbod=
+y><tr><td class=3D"left">
+
+<h3>Staff Grotesk by Rui Abreu</h3>
+</td></tr></tbody></table>
+
+
+<table align=3D"right" cellpadding=3D"0" cellspacing=3D"0" width=3D"47%"><tbo=
+dy><tr><td class=3D"right">
+
+<h4>From =E2=82=AC42
+</h4>
+</td></tr></tbody></table>
+</td></tr>
+<tr><td align=3D"center" class=3D"content" valign=3D"top">
+
+<p>Staff Grotesk is a welcome addition to the multi-width Staff family. Tempe=
+ring the unusual features and large-size letterforms of his extensive neo-gro=
+tesque, Rui Abreu has created a new sans serif design intended for text setti=
+ngs. This subfamily, Staff Grotesk, comes in four weights and matching italic=
+s, all while keeping the integral vitality of the original.</p>
+</td></tr>
+<tr><td align=3D"center" class=3D"content" valign=3D"top">
+
+<table cellpadding=3D"0" cellspacing=3D"0" width=3D"100%"><tbody><tr><td clas=
+s=3D"links">
+
+
+<table align=3D"left" cellpadding=3D"0" cellspacing=3D"0" width=3D"63%"><tbod=
+y><tr><td class=3D"mobile-column">
+
+
+<table cellpadding=3D"0" cellspacing=3D"0"><tbody><tr><td class=3D"button">
+<a href=3D"https://click.mailerlite.com/link/c/3CEfX7D_PGYA8OMiYRx7lXuD63HXtZ=
+N9cnYjkq4HwewAHmoilCmXSkkAOJUlCJtkAk9XYFn3OaDFyutJ6LLfqfwIRZ8aNevc4TUFIDdmPz1=
+QGH" target=3D"_blank">View Staff Grotesk&nbsp;=E2=86=92</a>
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+
+
+<table align=3D"right" cellpadding=3D"0" cellspacing=3D"0" width=3D"33%"><tbo=
+dy><tr><td align=3D"right" class=3D"mobile-column" height=3D"55" valign=3D"mi=
+ddle">
+<a href=3D"https://click.mailerlite.com/link/c/t-tsYhWEbNbte7rHfJqnBBdk-Out_k=
+Y7-hP-5YBWem26roJGs2YmBKaBE1q3-OIu1DqSlxwVyDM8SKNWcJ4KDFRqxejDnZP88BUH7T3Il5T=
+Hpl" target=3D"_blank">r-typography.com</a>
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+
+
+<table cellpadding=3D"0" cellspacing=3D"0" class=3D"container fluid-table" wi=
+dth=3D"720"><tbody><tr><td class=3D"divider white" style=3D"height: 0;line-he=
+ight: 0;font-size: 0; padding-right: 40px; padding-left: 40px;background-colo=
+r: #ffffff;">
+<hr style=3D"border: 1px solid #E8EAD3;">
+</td></tr></tbody></table>
+
+<table cellpadding=3D"0" cellspacing=3D"0" class=3D"container fluid-table" wi=
+dth=3D"720"><tbody><tr><td class=3D"wrapper white" style=3D"padding: 40px 40p=
+x 48px 40px; background-color: #ffffff;">
+
+<table cellpadding=3D"0" cellspacing=3D"0" width=3D"100%"><tbody><tr><td clas=
+s=3D"content poster">
+<div class=3D"fr-img-space-wrap">
+<div class=3D"fr-img-space-wrap">
+<div class=3D"fr-img-space-wrap"><span class=3D"fr-img-caption null fr-dragga=
+ble" contenteditable=3D"false" draggable=3D"false" style=3D"width: 642px;"><s=
+pan class=3D"fr-img-wrap"><img src=3D"https://gallery.eomail4.com/378be821-4c=
+34-11eb-a3d0-06b4694bee2a%2F1622675742740-Screenshot+2021-06-03+at+01.15.11.p=
+ng" alt=3D"Poster placeeholer" width=3D"642" height=3D"408" class=3D" null" s=
+tyle=3D"width: 642px;"></span></span>
+
+<p class=3D"fr-img-space-wrap2">&nbsp;Self Modern in use on the website of <a=
+ href=3D"https://click.mailerlite.com/link/c/C4M7qhuZP6T-QHd22zZgO3H5gw-IijDo=
+3OfiqR9Jt6Pxx18mUD1WCnmd07DodsZVh9HKZUjRXLCe8PS4XsFEy-QeBWLVr513q4jBm-_Q1D2yf=
+Z" target=3D"_blank">Usted</a></p>
+</div></div></div>
+</td></tr>
+<tr><td class=3D"content">
+
+
+<table align=3D"left" cellpadding=3D"0" cellspacing=3D"0" width=3D"47%"><tbod=
+y><tr><td class=3D"left">
+
+<h3>Self Modern by Bretagne Type Foundry</h3>
+</td></tr></tbody></table>
+
+
+<table align=3D"right" cellpadding=3D"0" cellspacing=3D"0" width=3D"47%"><tbo=
+dy><tr><td class=3D"right">
+
+<h4>FROM =E2=82=AC60
+</h4></td></tr></tbody></table>
+</td></tr>
+<tr><td align=3D"center" class=3D"content" valign=3D"top">
+
+<p>Designed by Lucas Bihan, Self Modern finds its inspiration in traditional =
+serif Japanese typefaces. The deep ink traps, wide proportions and eccentric =
+details in the uprights, and the reverse contrast in the italic make this one=
+ a stand out design. Extended weights, drawn in collaboration with Roxane Gat=
+aud, were added to Self Modern this year.</p>
+
+<p>
+
+</p>
+</td></tr>
+<tr><td align=3D"center" class=3D"content" valign=3D"top">
+
+<table cellpadding=3D"0" cellspacing=3D"0" width=3D"100%"><tbody><tr><td clas=
+s=3D"links">
+
+
+<table align=3D"left" cellpadding=3D"0" cellspacing=3D"0" width=3D"63%"><tbod=
+y><tr><td class=3D"mobile-column">
+
+
+<table cellpadding=3D"0" cellspacing=3D"0"><tbody><tr><td class=3D"button">
+<a href=3D"https://click.mailerlite.com/link/c/EHliAUoCmDXQdj0vbn8WLFsgBHgVlK=
+x-PjQ9dtoICiFCIPl_x66aXrkZ9MA_Wgy6rMgU9pn6ekBu5vVRzVjN3tSnFMQYSuoLG9Ry3Vhu3Zc=
+z9o" target=3D"_blank">View Self Modern&nbsp;=E2=86=92</a>
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+
+
+<table align=3D"right" cellpadding=3D"0" cellspacing=3D"0" width=3D"33%"><tbo=
+dy><tr><td align=3D"right" class=3D"mobile-column" height=3D"55" valign=3D"mi=
+ddle">
+<a href=3D"https://click.mailerlite.com/link/c/5m3AsjdaQZHcXD8JFp--7YZpvQR2Eb=
+lWahjw0JmiijTBZ6-t8JMrZUEnytsIXWgPm_JD6Ae1P8InOR9nLmmx5l6fk-UCU6B1-6s_BPWZgPd=
+NQU" target=3D"_blank">bretagnebretagne.fr</a>
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+
+
+<table cellpadding=3D"0" cellspacing=3D"0" class=3D"container fluid-table" wi=
+dth=3D"720"><tbody><tr><td class=3D"divider white" style=3D"height: 0;line-he=
+ight: 0;font-size: 0; padding-right: 40px; padding-left: 40px;background-colo=
+r: #ffffff;">
+<hr style=3D"border: 1px solid #E8EAD3;">
+</td></tr></tbody></table>
+
+<table cellpadding=3D"0" cellspacing=3D"0" class=3D"container fluid-table" wi=
+dth=3D"720"><tbody><tr><td class=3D"wrapper white" style=3D"padding: 40px 40p=
+x 48px 40px; background-color: #ffffff;">
+
+<table cellpadding=3D"0" cellspacing=3D"0" width=3D"100%"><tbody><tr><td clas=
+s=3D"content poster">
+<a href=3D"https://click.mailerlite.com/link/c/kPvvvWM8XKX0a4v-B97fSX3rzp0B9Y=
+gHKKLqj9YrMX8XuE14YexslDEUFkKs2onhQ4xzLR6J5fqghZGvrFg_BY3tLSWKovJtiTjIngOELNN=
+mNT" target=3D"_blank"><img src=3D"https://gallery.eomail4.com/378be821-4c34-=
+11eb-a3d0-06b4694bee2a%2F1622674250439-TempelGrotesk_01.jpg" alt=3D"Poster pl=
+aceeholer" width=3D"642" height=3D"324"></a>
+</td></tr>
+<tr><td class=3D"content poster">
+<a href=3D"https://click.mailerlite.com/link/c/A9SZJ5ysUW7_0wd5df7msbjw7IW_Yw=
+tCvZjHV6dPAoMUENGNOH7URDEynu7QtkkXF0mbse8nGLXp8gg-pfn4NsBnAyz0Lt-k3e5cV1RsCti=
+-0G" target=3D"_blank"><img src=3D"https://gallery.eomail4.com/378be821-4c34-=
+11eb-a3d0-06b4694bee2a%2F1622674272338-TempelGrotesk_02.jpg" alt=3D"Poster pl=
+aceeholer" width=3D"642" height=3D"324"></a>
+</td></tr>
+<tr><td class=3D"content">
+
+
+<table align=3D"left" cellpadding=3D"0" cellspacing=3D"0" width=3D"47%"><tbod=
+y><tr><td class=3D"left">
+
+<h3>Tempel Grotesk by Raymund Schr=C3=B6der</h3>
+</td></tr></tbody></table>
+
+
+<table align=3D"right" cellpadding=3D"0" cellspacing=3D"0" width=3D"47%"><tbo=
+dy><tr><td class=3D"right">
+
+<h4>From =E2=82=AC80
+</h4>
+</td></tr></tbody></table>
+</td></tr>
+<tr><td align=3D"center" class=3D"content" valign=3D"top">
+
+<p>Stemming from wood type, Production Type=E2=80=99s latest offering, Tempel=
+ Grotesk, makes a strong impression. Its chunky, heavyset letter shapes, and =
+the white spaces within and between them build a rhythmic visual cadence. Ava=
+ilable in four widths from condensed to wide, it provides a ready toolkit for=
+ making striking typographic compositions.</p>
+</td></tr>
+<tr><td align=3D"center" class=3D"content" valign=3D"top">
+
+<table cellpadding=3D"0" cellspacing=3D"0" width=3D"100%"><tbody><tr><td clas=
+s=3D"links">
+
+
+<table align=3D"left" cellpadding=3D"0" cellspacing=3D"0" width=3D"63%"><tbod=
+y><tr><td class=3D"mobile-column">
+
+
+<table cellpadding=3D"0" cellspacing=3D"0"><tbody><tr><td class=3D"button">
+<a href=3D"https://click.mailerlite.com/link/c/Qk3wmv8WCwrznL6_KUfaTReWwkDrbP=
+JQ4oUmkBNnPwPfHglUUK52dUHxfVZnPq1Ytc82tugPOkiKackrPOa0JzBApLnmH3dfQONpnYmvUa0=
+NZT" target=3D"_blank">View Tempel Grotesk&nbsp;=E2=86=92</a>
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+
+
+<table align=3D"right" cellpadding=3D"0" cellspacing=3D"0" width=3D"33%"><tbo=
+dy><tr><td align=3D"right" class=3D"mobile-column" height=3D"55" valign=3D"mi=
+ddle">
+<a href=3D"https://click.mailerlite.com/link/c/SWrYSdMcJsEfpPwX51o4QIYSh67zFd=
+SQ8TFd7vJjdg8HIK1UbeTKl7eWvTcYMbnKKOrZbmQ2NjQPEUuqImmVAM7_24ylclAC1DiBl7AqVbP=
+Jpw" target=3D"_blank">productiontype.com</a>
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+
+
+
+<table cellpadding=3D"0" cellspacing=3D"0" class=3D"container fluid-table" wi=
+dth=3D"720"><tbody><tr><td class=3D"wrapper pink" style=3D"padding: 40px 40px=
+ 48px 40px; background-color: #ffdbd7;">
+
+<table cellpadding=3D"0" cellspacing=3D"0" width=3D"100%"><tbody><tr><td clas=
+s=3D"content title">
+
+<h2>In case you missed it</h2>
+</td></tr>
+<tr><td class=3D"content poster">
+<a href=3D"https://click.mailerlite.com/link/c/GtMur7Qf8G5ixvJIIwCo5GYwvIoyx1=
+PhKejHqodWDirgC7mzM3UELMru7KUvDW53g0TjBnP5KHgM-j97k8K3yv9wVg2ET8zGMYJC93nK8zA=
+uab" target=3D"_blank"><img src=3D"https://gallery.eomail4.com/378be821-4c34-=
+11eb-a3d0-06b4694bee2a%2F1622715398921-FormaDJR.png" alt=3D"Poster placeholde=
+r" width=3D"642" height=3D"320"></a>
+
+<p class=3D"caption">David Jonathan Ross=E2=80=99 <a href=3D"https://click.ma=
+ilerlite.com/link/c/6daITz4QuIYV7bPB7IR4JRfozJF96tba5mKCJaAL-UyUrNGk_3X-qXybO=
+LEQbfbHVjG4nZ6t464pUZ3-pJba2rLKaHEGiY4qbJP0Pu2shVo1nz" target=3D"_blank">Form=
+a</a>&nbsp;is now available as a variable font, with two new additional weigh=
+ts: Hairline and Black.</p>
+</td></tr>
+<tr><td class=3D"content">
+
+<table class=3D"newsItems"><tbody><tr><td valign=3D"top" width=3D"10%">
+=E2=86=97=EF=B8=8E
+</td>
+<td>
+
+<p>Jaune by J=C3=A9r=C3=A9my Landes has evolved into three optical sizes and =
+was published at NaN, with a fun, new <a href=3D"https://click.mailerlite.com=
+/link/c/HH8cHNU9uirJ97vkZsseFffEanS4dspwYgq6GDaUKABhDn507p-3X598x095NqR4XLqMF=
+MyIb7U7q7SZlFbtW6DASy4OsdVss-UXQh8b9dSBq4" target=3D"_blank">minisite</a>.</p>
+</td></tr>
+<tr><td valign=3D"top" width=3D"10%">
+=E2=86=97=EF=B8=8E
+</td>
+<td>Lava, Typotheque=E2=80=99s multilingual text typeface, now comes as a&nbs=
+p;<a href=3D"https://click.mailerlite.com/link/c/NXpJ4F0hPr1j--PdMUM1l-Fl14zR=
+KITlC61KA7cjQgA5pKFlhUGLHC_3pj5ILCYtvFF2klDX6me0TxN5e_-WUVj0NEHZfRWltZSXhLc1z=
+PmJTf" target=3D"_blank">variable font</a> with an axis that automatically op=
+timizes the font=E2=80=99s tracking based on its point size.</td></tr></tbody=
+></table>
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+
+
+<table cellpadding=3D"0" cellspacing=3D"0" class=3D"container fluid-table" wi=
+dth=3D"720"><tbody><tr><td class=3D"wrapper orange" style=3D"padding: 40px 40=
+px 48px 40px; background-color: #FF5631;">
+
+<table cellpadding=3D"0" cellspacing=3D"0" width=3D"100%"><tbody><tr><td clas=
+s=3D"content title">
+
+<h2>Goods</h2>
+</td></tr>
+<tr><td class=3D"content poster">
+<div class=3D"fr-img-space-wrap">
+<a href=3D"https://click.mailerlite.com/link/c/M_uOc3AkmsJwvFdhJZNQmx__rYILXI=
+mJrxpJ0K79D-_D-mL_LVrsxnfiYw-246r017oG2DSxznCpqEJM0KXgDM9XHpP7Gi_Kylj5IUjiilL=
+Pi6" target=3D"_blank"><img src=3D"https://gallery.eomail4.com/378be821-4c34-=
+11eb-a3d0-06b4694bee2a%2F1622206211336-XXXY_NewsletterImages4.jpg" alt=3D"Pos=
+ter placeholder" width=3D"642" height=3D"320" class=3D"null" style=3D"width: =
+642px;"></a>
+
+<p class=3D"fr-img-space-wrap2">&nbsp;Last days to back Marie Boulanger=E2=80=
+=99s unique book on the relationship between gender stereotypes and design pr=
+actices!</p>
+</div>
+</td></tr>
+<tr><td class=3D"content poster">
+<div class=3D"fr-img-space-wrap">
+<a href=3D"https://click.mailerlite.com/link/c/7MOsXiEYMdV74jTtm37XAAdaCCwIpq=
+TKa6NU0rv9venUXI7m6Q3U4bDHMnB8oHqZSJJyeIZutqNrsTRxCiVmhI2MCj8-kogl_1XxNDiawe1=
+X_A" target=3D"_blank"><img src=3D"https://gallery.eomail4.com/378be821-4c34-=
+11eb-a3d0-06b4694bee2a%2F1622732873782-Screenshot+2021-06-03+at+17.02.45.png"=
+ alt=3D"Poster placeholder" width=3D"642" height=3D"342" class=3D"null" style=
+=3D"width: 642px;"></a>
+
+<p class=3D"fr-img-space-wrap2">&nbsp;Fancy a new rug? Check the ones designe=
+d by Balmer H=C3=A4hlen in collaboration with Chic Cham.</p>
+</div>
+
+</td></tr></tbody></table>
+
+</td></tr></tbody></table>
+
+<table cellpadding=3D"0" cellspacing=3D"0" class=3D"container fluid-table" wi=
+dth=3D"720"><tbody><tr><td class=3D"deals" style=3D"background-color: #d1d1d1=
+;">
+
+<table background=3D"https://anthonynoel.b-cdn.net/freshfonts/images/dealsBG.=
+jpg"><tbody><tr><td class=3D"wrapper" style=3D"padding: 49px 55px 49px 55px;">
+
+<table><tbody><tr><td class=3D"dark centered" style=3D"padding: 49px 55px 49p=
+x 55px;">
+<center>
+
+<h2>Why pay for Fresh Fonts?</h2>
+
+<p style=3D"font-family: nb_international_pro, sans-serif;">We=E2=80=99re ful=
+ly supported by our members. We don=E2=80=99t run ads. We don=E2=80=99t sell =
+your data. Our responsibility will always be to create the best products in t=
+he interest of our members and our values. Plus, you=E2=80=99re supporting an=
+ independent business.</p>
+
+<p>For only</p>
+
+<p class=3D"callout">5$/month</p>
+
+
+<table cellpadding=3D"0" cellspacing=3D"0"><tbody><tr><td class=3D"button pur=
+ple">
+<a href=3D"https://click.mailerlite.com/link/c/Vj14FVbHXgmCcuw-iC0JRdkBu6bnit=
+FUCoeqjA9anw84XHQ1S1O7sRE76_Wgn7oUlJ508-OUV5odDKTPDynJrJv81XUwWoUO-MdL1watFZQ=
+mE_" target=3D"_blank">Become a member</a>
+</td></tr></tbody></table>
+</center>
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+
+
+<table cellpadding=3D"0" cellspacing=3D"0" class=3D"container fluid-table" wi=
+dth=3D"720"><tbody><tr><td class=3D"wrapper credits" style=3D"background-colo=
+r: #303030;">
+<center>
+
+<table align=3D"center" cellpadding=3D"0" cellspacing=3D"0" width=3D"80%"><tb=
+ody><tr><td class=3D"dark">
+<center>
+
+<h2>Thanks for reading!</h2>
+
+<p>If you liked this newsletter, why not forward it to a friend?</p>
+
+<table cellpadding=3D"0" cellspacing=3D"0"><tbody><tr><td class=3D"button lig=
+ht">
+<center>
+<a href=3D"mailto:%20?body=3DCheck%20out%20the%20latest%20Fresh%20Fonts%20new=
+sletter%20https://eocampaign1.com/web-version?p=3Df3574f42-c102-11eb-a3d0-06b=
+4694bee2a&amp;pt=3Dcampaign&amp;t=3D1625616221&amp;s=3D9060fb5c34c164ae9d1217=
+5f8b0f390bc05ee6bc7a7cd5314abd84b811c6cba9&amp;subject=3Dfwd:%20Latest%20Fres=
+h%20Fonts%20newsletter" target=3D"_blank">Forward to a friend</a>
+</center>
+</td></tr></tbody></table>
+</center>
+</td></tr>
+<tr><td class=3D"dark" style=3D"padding-top: 20px;">
+<center>
+
+<p>Fresh Fonts is curated by Noemi Stauffer and Christophe Bouche, two creati=
+ves who are passionate about discovering original type design work from aroun=
+d the world.</p>
+
+<p>
+How would you rate this month=E2=80=99s newsletter?&nbsp;
+<br>
+<a href=3D"https://click.mailerlite.com/link/c/dblOx78yvoVhmvZOCJHfs_T_Es3-PL=
+ptk9qagDtY_lMDr1uYq3dVbCv9zaWVgHRqjPxJ6EkXCaXdrpXZgtt1PCxa5xCUxU-dhYOnRgQQl1i=
+mMP" target=3D"_blank">Great</a> | <a href=3D"https://click.mailerlite.com/li=
+nk/c/DwUHbbtiqyotu0l9tXmGwPuI1amtaBQJLIfjhLs03gQ-TPvwKi0L682rfLDLsUCfuwLIm3LC=
+hU9WuQNKhDa_iU5_toDszboLLvC_7KHh0_x83F" target=3D"_blank">Good</a> | <a href=
+=3D"https://click.mailerlite.com/link/c/FX_2MdeMgeyIOrmSkSp--snk05YnNKcK1oCRN=
+1LjdnDG3InNpNTdnzDUbARXEsJD5RAteFGbigb5mceYLqyd7oHXuslXS_NPIojzrXMSGhgn2V" ta=
+rget=3D"_blank">Meh</a>
+</p>
+</center>
+</td></tr>
+
+<tr><td class=3D"dark">
+<hr>
+
+<table align=3D"left" cellpadding=3D"0" cellspacing=3D"0" width=3D"47%"><tbod=
+y><tr><td>
+
+<p>Support us
+<br>
+<a href=3D"https://click.mailerlite.com/link/c/Z4f31_Fv_w1sA-Jnrjpj4tIVHpT5_C=
+QjtJU_UhQz-yqaflDe44oXe_1f3kTINW6o01Bmjj1xLHF_3DlE9oE14gJ11WPy10d6W2rz0QlAycj=
+VhA" target=3D"_blank">Become a member&nbsp;&gt;</a></p>
+</td></tr></tbody></table>
+
+<table align=3D"right" cellpadding=3D"0" cellspacing=3D"0" width=3D"47%"><tbo=
+dy><tr><td>
+
+<p>Need help?
+<br>
+<a href=3D"mailto:support@freshfonts.io">support@freshfonts.io &gt;</a></p>
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+</center>
+</td></tr></tbody></table>
+
+
+
+<table cellpadding=3D"0" cellspacing=3D"0" class=3D"footer" width=3D"100%"><t=
+body><tr><td align=3D"center" style=3D"padding: 40px 20px 0px 20px;">
+<center>
+
+<p>Follow us</p>
+
+<table cellpadding=3D"0" cellspacing=3D"0"><tbody><tr><td class=3D"somoIcon">
+<a href=3D"https://click.mailerlite.com/link/c/3yAa4H-A3xU2bz6rwUI8_nighFTjJh=
+aWDGpXOEN8gReFID0KY4rm66X_jf-mxG6a88_bX5l0ZemhJiQrxerD4wOLSzKBwIkd48a9UQWszsT=
+gT0"><img src=3D"https://anthonynoel.b-cdn.net/freshfonts/images//instagram.p=
+ng" alt=3D"Instagram" width=3D"16" height=3D"16" class=3D"somoIcon"></a>
+</td>
+<td class=3D"somoIcon">
+<a href=3D"https://click.mailerlite.com/link/c/YnR5prR037RtaEXM-CtO6RrmxwH1OO=
+ZEVOUzmoeaafl8QhOvfnaTSv6x_ur7YYC6jzfXa9ofrcnLM5_j9NSxaOYAwUUPsc4fx7ZTdLFAz7n=
+IHd"><img src=3D"https://anthonynoel.b-cdn.net/freshfonts/images//twitter.png=
+" alt=3D"Twitter" width=3D"20" height=3D"16" class=3D"somoIcon"></a>
+</td>
+<td class=3D"somoIcon">
+<a href=3D"https://click.mailerlite.com/link/c/MpcqtH9jfYHSc9KC2TAT7itNoIQwXq=
+ERl1mvtXe6rIOR9UW3ptwP-EzoeDB9qb5vDwV4L2UA5NtNh1slm9pTmKtns443p_qxrzyMKc_umFY=
+y8Q"><img src=3D"https://anthonynoel.b-cdn.net/freshfonts/images//facebook.pn=
+g" alt=3D"Facebook" width=3D"7" height=3D"16" class=3D"somoIcon"></a>
+</td>
+<td class=3D"somoIcon">
+<a href=3D"https://click.mailerlite.com/link/c/GHaeYEqIWzsYtCGn6cQ81fUMOVOCR_=
+PluiCuoRTyLysU6pZyIJ-Z1W1dB7P1VJsOJ5R8ekvCfrjnpyjgpTuymimP1vWfjvhPl1sp-4Vl2jw=
+wHM"><img src=3D"https://anthonynoel.b-cdn.net/freshfonts/images//medium.png"=
+ alt=3D"Medium" width=3D"20" height=3D"16" class=3D"somoIcon"></a>
+</td>
+<td class=3D"somoIcon">
+<a href=3D"https://click.mailerlite.com/link/c/NDJrZ6BUcRSM9L9wr0dxeD1X3tvPYs=
+VooShu1ID71Y5uhts2ILVqxyvqKCOurhd7Tj1BXCRP5Lc7geGkrdrxxnDi4N23lXYQQ86I36DPf-P=
+jHW"><img src=3D"https://anthonynoel.b-cdn.net/freshfonts/images//behance.png=
+" alt=3D"Behance" width=3D"27" height=3D"17" class=3D"somoIcon"></a>
+</td></tr></tbody></table>
+</center>
+</td></tr>
+<tr><td align=3D"center" style=3D"padding: 10px 20px 30px 20px;">
+
+<p><a href=3D"https://click.mailerlite.com/link/c/0qQf8iJnfFgqrG6rqdC-VsG31xT=
+k7PLiwD1Y390pnqa2lMgoffmrgWFwW4YFMB_E6guW8sSQqml0bUuRWojS7ddbceCqMrTIoabpHhNk=
+1ipDnL">Unsubscribe</a> | <a href=3D"https://click.mailerlite.com/link/c/VBRt=
+a1Fb4Nlfe5VSCPxk2-nEX1R-jWk4PXfeS1kznaRi7J--SMOqnGu8V-0sUE0zhB1t6L-pPTCiu3Bbo=
+8W3xb7Y_f1NgHK1ZkVbQuslHkW82-">Privacy Policy</a>
+<br> =C2=A9 2021 Fresh Fonts. All Rights Reserved.
+<br>Rue de Gen=C3=A8ve 100, 1004 Lausanne, Switzerland</p>
+
+<p>
+<br>
+</p>
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+
+<img src=3D"https://click.mailerlite.com/link/o/W6mGUHY3lQwLgC0FT-ymE2g-wS3oq=
+P2wbIh5EwU1oUdcjvle3oix6e0v7YB7U5xOclPzJNKC9j90uDAv3jMixkBWCd_bP9HzQz192yY-Np=
+PWpz" width=3D"1" height=3D"1" border=3D"0" alt=3D"" style=3D"height:1px !imp=
+ortant;width:1px !important;border-width:0 !important;margin:0 !important;pad=
+ding:0 !important"></body></html>
+

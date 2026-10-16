@@ -1,0 +1,97 @@
+From: Hope River Foundation <events@hoperiver.org>
+To: eleanor.whitfield@example.com
+Subject: You are cordially invited: The Hope River Foundation Annual Gala, December 6
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hope River Foundation Annual Gala</title>
+<style>
+  body { margin:0; padding:0; background-color:#EFEBE4; font-family: Georgia, 'Times New Roman', serif; color:#1C1C1C; }
+  a { color:#8A6D2F; }
+  .container { width:600px; max-width:100%; background-color:#FFFFFF; border:1px solid #D9D2C3; }
+  .btn { display:inline-block; background-color:#14213D; color:#FFFFFF !important; text-decoration:none; padding:15px 44px; font-family:Georgia, serif; font-size:15px; letter-spacing:3px; text-transform:uppercase; }
+  @media only screen and (max-width:620px) {
+    .container { width:100% !important; }
+    .pad { padding-left:24px !important; padding-right:24px !important; }
+    h1 { font-size:28px !important; line-height:36px !important; }
+  }
+</style>
+</head>
+<body>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#EFEBE4;padding:24px 0;">
+<tr><td align="center">
+<table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" border="0">
+
+  <tr>
+    <td align="center" style="background-color:#14213D;padding:44px 40px 40px 40px;" class="pad">
+      <div style="font-size:12px;letter-spacing:4px;color:#C9A961;text-transform:uppercase;margin-bottom:22px;">Hope River Foundation</div>
+      <div style="width:60px;height:1px;background-color:#C9A961;margin:0 auto 22px auto;"></div>
+      <h1 style="margin:0;font-size:36px;line-height:44px;font-weight:normal;color:#FFFFFF;font-style:italic;">An Evening of Hope</h1>
+      <div style="font-size:14px;letter-spacing:3px;color:#C9A961;text-transform:uppercase;margin-top:14px;">The Annual Gala Dinner</div>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="pad" align="center" style="padding:44px 50px 10px 50px;">
+      <p style="margin:0 0 20px 0;font-size:17px;line-height:28px;color:#333333;">Dear Ms. Whitfield,</p>
+      <p style="margin:0 0 20px 0;font-size:17px;line-height:28px;color:#333333;">The Board of Directors and the staff of the Hope River Foundation request the pleasure of your company at our Annual Gala Dinner, an evening of fine dining, live music and a silent auction in support of clean water and education programs across the river valley.</p>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="pad" align="center" style="padding:10px 50px 20px 50px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-top:1px solid #C9A961;border-bottom:1px solid #C9A961;">
+        <tr>
+          <td align="center" style="padding:26px 10px;">
+            <div style="font-size:13px;letter-spacing:3px;color:#8A6D2F;text-transform:uppercase;">Saturday</div>
+            <div style="font-size:30px;color:#14213D;margin:6px 0;">December 6, 2026</div>
+            <div style="font-size:16px;color:#333333;margin-bottom:14px;">Reception at 6:30 in the evening<br>Dinner at 7:30</div>
+            <div style="font-size:16px;color:#333333;line-height:24px;"><strong>The Grand Meridian Ballroom</strong><br>1200 Riverside Avenue, Hartford, CT 06103</div>
+            <div style="font-size:14px;letter-spacing:3px;color:#8A6D2F;text-transform:uppercase;margin-top:16px;">Black Tie</div>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="pad" align="center" style="padding:20px 50px 6px 50px;">
+      <p style="margin:0 0 24px 0;font-size:16px;line-height:26px;color:#333333;">Kindly respond by <strong>Friday, November 14</strong>. Seating is limited and tables will be assigned in the order replies are received.</p>
+      <a href="https://hoperiver.org/gala/rsvp?guest=EW2026" class="btn">RSVP</a>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="pad" align="center" style="padding:36px 50px 12px 50px;">
+      <div style="width:40px;height:1px;background-color:#C9A961;margin:0 auto 22px auto;"></div>
+      <p style="margin:0 0 12px 0;font-size:16px;line-height:26px;color:#333333;">Unable to attend? Your generosity still makes a difference. Every $75 provides a family with safe drinking water for a year.</p>
+      <p style="margin:0 0 20px 0;font-size:16px;"><a href="https://hoperiver.org/donate?campaign=gala2026" style="color:#8A6D2F;text-decoration:underline;">Make a donation to the Foundation</a></p>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="pad" align="center" style="padding:10px 50px 40px 50px;">
+      <p style="margin:0 0 4px 0;font-size:16px;font-style:italic;color:#333333;">With sincere gratitude,</p>
+      <p style="margin:0;font-size:16px;color:#14213D;">Margaret Ellison<br><span style="font-size:13px;letter-spacing:1px;color:#777;">Chair, Hope River Foundation</span></p>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="pad" align="center" style="background-color:#F7F4EE;padding:24px 40px;border-top:1px solid #D9D2C3;">
+      <p style="margin:0 0 8px 0;font-size:12px;line-height:19px;color:#777777;">Hope River Foundation, 45 Water Street, Hartford, CT 06103 &middot; Tax ID 06-1234567. Contributions are tax-deductible to the extent permitted by law.</p>
+      <p style="margin:0;font-size:12px;color:#777777;">Questions? <a href="mailto:events@hoperiver.org">events@hoperiver.org</a> &nbsp;|&nbsp; <a href="https://hoperiver.org/unsubscribe" style="color:#777777;">Unsubscribe</a></p>
+    </td>
+  </tr>
+
+</table>
+</td></tr>
+</table>
+</body>
+</html>

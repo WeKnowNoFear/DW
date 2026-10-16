@@ -1,0 +1,134 @@
+From: Tidewater Analytics <noreply@tidewater-analytics.com>
+To: customer@example.com
+Subject: Payment received: your October receipt
+Date: Mon, 12 Oct 2026 08:05:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="x-apple-disable-message-reformatting" />
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="supported-color-schemes" content="light dark" />
+  <title>Payment received: your October receipt</title>
+  <style type="text/css" rel="stylesheet" media="all">
+  @import url("https://fonts.googleapis.com/css?family=Nunito+Sans:400,700&amp;display=swap");
+  body { width: 100% !important; height: 100%; margin: 0; -webkit-text-size-adjust: none; }
+  a { color: #0E7C86; }
+  img { border: none; }
+  td { word-break: break-word; }
+  body, td, th { font-family: "Nunito Sans", Helvetica, Arial, sans-serif; }
+  h1 { margin-top: 0; color: #1B2B34; font-size: 22px; font-weight: bold; text-align: left; }
+  p, ul, ol, blockquote { margin: .4em 0 1.1875em; font-size: 16px; line-height: 1.625; }
+  p.sub { font-size: 13px; }
+  .button { background-color: #0E7C86; border-top: 10px solid #0E7C86; border-right: 18px solid #0E7C86; border-bottom: 10px solid #0E7C86; border-left: 18px solid #0E7C86; display: inline-block; color: #FFF; text-decoration: none; border-radius: 3px; box-shadow: 0 2px 3px rgba(0, 0, 0, 0.16); box-sizing: border-box; }
+  .purchase { width: 100%; margin: 0; padding: 35px 0; }
+  .purchase_item { padding: 10px 0; color: #51545E; font-size: 15px; line-height: 18px; }
+  .purchase_heading { padding-bottom: 8px; border-bottom: 1px solid #EAEAEC; }
+  .purchase_heading p { margin: 0; color: #85878E; font-size: 12px; }
+  .purchase_footer { padding-top: 15px; border-top: 1px solid #EAEAEC; }
+  .purchase_total { margin: 0; text-align: right; font-weight: bold; color: #1B2B34; }
+  .purchase_total--label { padding: 0 15px 0 0; }
+  body { background-color: #EEF3F4; color: #51545E; }
+  p { color: #51545E; }
+  .email-wrapper { width: 100%; margin: 0; padding: 0; background-color: #EEF3F4; }
+  .email-masthead { padding: 25px 0; text-align: center; }
+  .email-masthead_name { font-size: 16px; font-weight: bold; color: #7A8A91; text-decoration: none; }
+  .email-body_inner { width: 570px; margin: 0 auto; padding: 0; background-color: #FFFFFF; }
+  .email-footer { width: 570px; margin: 0 auto; padding: 0; text-align: center; }
+  .email-footer p { color: #7A8A91; }
+  .body-action { width: 100%; margin: 30px auto; padding: 0; text-align: center; }
+  .body-sub { margin-top: 25px; padding-top: 25px; border-top: 1px solid #EAEAEC; }
+  .content-cell { padding: 45px; }
+  @media only screen and (max-width: 600px) { .email-body_inner, .email-footer { width: 100% !important; } }
+  </style>
+</head>
+<body style="width: 100% !important; height: 100%; -webkit-text-size-adjust: none; font-family: &quot;Nunito Sans&quot;, Helvetica, Arial, sans-serif; background-color: #EEF3F4; color: #51545E; margin: 0;" bgcolor="#EEF3F4">
+  <span style="display: none !important; visibility: hidden; mso-hide: all; font-size: 1px; line-height: 1px; max-height: 0; max-width: 0; opacity: 0; overflow: hidden;">Thanks, Alex. We received your October payment of $48.00.</span>
+  <table class="email-wrapper" width="100%" cellpadding="0" cellspacing="0" role="presentation" style="width: 100%; background-color: #EEF3F4; margin: 0; padding: 0;" bgcolor="#EEF3F4">
+    <tr>
+      <td align="center" style="font-family: &quot;Nunito Sans&quot;, Helvetica, Arial, sans-serif; font-size: 16px;">
+        <table class="email-content" width="100%" cellpadding="0" cellspacing="0" role="presentation" style="width: 100%; margin: 0; padding: 0;">
+          <tr>
+            <td class="email-masthead" align="center" style="font-family: &quot;Nunito Sans&quot;, Helvetica, Arial, sans-serif; font-size: 16px; text-align: center; padding: 25px 0;">
+              <a href="https://tidewater-analytics.com" class="email-masthead_name" style="color: #7A8A91; font-size: 16px; font-weight: bold; text-decoration: none;">Tidewater Analytics</a>
+            </td>
+          </tr>
+          <tr>
+            <td class="email-body" width="570" style="font-family: &quot;Nunito Sans&quot;, Helvetica, Arial, sans-serif; font-size: 16px; width: 100%; margin: 0; padding: 0;">
+              <table class="email-body_inner" align="center" width="570" cellpadding="0" cellspacing="0" role="presentation" style="width: 570px; background-color: #FFFFFF; margin: 0 auto; padding: 0;" bgcolor="#FFFFFF">
+                <tr>
+                  <td class="content-cell" style="font-family: &quot;Nunito Sans&quot;, Helvetica, Arial, sans-serif; font-size: 16px; padding: 45px;">
+                    <h1 style="margin-top: 0; color: #1B2B34; font-size: 22px; font-weight: bold; text-align: left;" align="left">Payment received, thank you</h1>
+                    <p style="font-size: 16px; line-height: 1.625; color: #51545E; margin: .4em 0 1.1875em;">Hi Alex, we have received your payment for the Tidewater Analytics Team plan for October 2026. Your receipt is below, and your subscription renews on November 1.</p>
+                    <table class="purchase" width="100%" cellpadding="0" cellspacing="0" role="presentation" style="width: 100%; margin: 0; padding: 35px 0;">
+                      <tr>
+                        <td>
+                          <table width="100%" cellpadding="0" cellspacing="0" role="presentation">
+                            <tr>
+                              <td class="purchase_heading" colspan="2" style="padding-bottom: 8px; border-bottom: 1px solid #EAEAEC;">
+                                <p style="margin: 0; color: #85878E; font-size: 12px;">Receipt #TA-2026-10417 &middot; October 12, 2026</p>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td class="purchase_item" style="padding: 10px 0; color: #51545E; font-size: 15px; line-height: 18px;">Team plan (5 seats), monthly</td>
+                              <td class="purchase_item" align="right" style="padding: 10px 0; color: #51545E; font-size: 15px; line-height: 18px; text-align: right;">$45.00</td>
+                            </tr>
+                            <tr>
+                              <td class="purchase_item" style="padding: 10px 0; color: #51545E; font-size: 15px; line-height: 18px;">Tax (VAT, 6.7%)</td>
+                              <td class="purchase_item" align="right" style="padding: 10px 0; color: #51545E; font-size: 15px; line-height: 18px; text-align: right;">$3.00</td>
+                            </tr>
+                            <tr>
+                              <td class="purchase_footer" colspan="2" style="padding-top: 15px; border-top: 1px solid #EAEAEC;">
+                                <p class="purchase_total" style="margin: 0; text-align: right; font-weight: bold; color: #1B2B34;">Total paid: $48.00 USD</p>
+                              </td>
+                            </tr>
+                          </table>
+                        </td>
+                      </tr>
+                    </table>
+                    <p style="font-size: 16px; line-height: 1.625; color: #51545E; margin: .4em 0 1.1875em;">Payment method: Visa ending in 4821</p>
+                    <table class="body-action" align="center" width="100%" cellpadding="0" cellspacing="0" role="presentation" style="width: 100%; text-align: center; margin: 30px auto; padding: 0;">
+                      <tr>
+                        <td align="center" style="font-family: &quot;Nunito Sans&quot;, Helvetica, Arial, sans-serif; font-size: 16px;">
+                          <a href="https://tidewater-analytics.com/billing/receipts/TA-2026-10417" target="_blank" class="button" style="color: #FFF; background-color: #0E7C86; display: inline-block; text-decoration: none; border-radius: 3px; border-color: #0E7C86; border-style: solid; border-width: 10px 18px;">View receipt</a>
+                        </td>
+                      </tr>
+                    </table>
+                    <p style="font-size: 16px; line-height: 1.625; color: #51545E; margin: .4em 0 1.1875em;">Questions about your invoice? Reply to this email or <a href="https://tidewater-analytics.com/help/billing" style="color: #0E7C86;">visit billing help</a>.</p>
+                    <p style="font-size: 16px; line-height: 1.625; color: #51545E; margin: .4em 0 1.1875em;">Thanks,<br />The Tidewater Analytics team</p>
+                    <table class="body-sub" role="presentation" style="margin-top: 25px; padding-top: 25px; border-top: 1px solid #EAEAEC;">
+                      <tr>
+                        <td style="font-family: &quot;Nunito Sans&quot;, Helvetica, Arial, sans-serif; font-size: 16px;">
+                          <p class="sub" style="font-size: 13px; line-height: 1.625; color: #51545E; margin: .4em 0 1.1875em;">Tidewater Analytics Inc. is billed through Stripe. Tax registration no. GB 412 889 370.</p>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td style="font-family: &quot;Nunito Sans&quot;, Helvetica, Arial, sans-serif; font-size: 16px;">
+              <table class="email-footer" align="center" width="570" cellpadding="0" cellspacing="0" role="presentation" style="width: 570px; text-align: center; margin: 0 auto; padding: 0;">
+                <tr>
+                  <td class="content-cell" align="center" style="font-family: &quot;Nunito Sans&quot;, Helvetica, Arial, sans-serif; font-size: 16px; padding: 45px;">
+                    <p class="sub" align="center" style="font-size: 13px; line-height: 1.625; text-align: center; color: #7A8A91; margin: .4em 0 1.1875em;">
+                      Tidewater Analytics Inc.<br />410 Quay Street, Floor 3<br />Halifax, NS B3J 1A2, Canada
+                    </p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

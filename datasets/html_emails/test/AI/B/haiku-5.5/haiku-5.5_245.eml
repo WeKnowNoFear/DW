@@ -1,0 +1,116 @@
+From: Lumenly <noreply@lumenly.io>
+To: customer@example.com
+Subject: Your Lumenly verification code
+Date: Sat, 10 Oct 2026 21:42:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="x-apple-disable-message-reformatting">
+    <title>Your Lumenly verification code</title>
+
+    <link href="https://fonts.googleapis.com/css?family=Nunito+Sans:200,300,400,600,700" rel="stylesheet">
+
+    <style>
+        html, body {
+            margin: 0 auto !important;
+            padding: 0 !important;
+            height: 100% !important;
+            width: 100% !important;
+            background: #f1f1f1;
+        }
+        * { -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; }
+        table, td { mso-table-lspace: 0pt !important; mso-table-rspace: 0pt !important; }
+        table { border-spacing: 0 !important; border-collapse: collapse !important; table-layout: fixed !important; margin: 0 auto !important; }
+        img { -ms-interpolation-mode: bicubic; }
+        a { text-decoration: none; }
+        .bg_white { background: #ffffff; }
+        .bg_dark { background: #000000; }
+        .email-section { padding: 2.5em; }
+        .btn { padding: 5px 15px; display: inline-block; }
+        .btn.btn-primary { border-radius: 5px; background: #f1c638; color: #000; }
+        h1, h2, h3, h4, h5, h6 { font-family: 'Nunito Sans', sans-serif; color: #000000; margin-top: 0; }
+        body { font-family: 'Nunito Sans', sans-serif; font-weight: 400; font-size: 15px; line-height: 1.8; color: rgba(0,0,0,.4); }
+        a { color: #f1c638; }
+        .logo h1 { margin: 0; }
+        .logo h1 a { color: #000000; font-size: 20px; font-weight: 700; font-family: 'Nunito Sans', sans-serif; }
+        .code { display: inline-block; font-size: 32px; font-weight: 700; letter-spacing: 8px; color: #000000; background: #fafafa; border: 1px solid #f1c638; border-radius: 5px; padding: 12px 24px; }
+        .footer { color: rgba(255,255,255,.5); }
+        .footer a { color: rgba(255,255,255,1); }
+        @media screen and (max-width: 500px) {
+            .code { font-size: 26px !important; letter-spacing: 6px !important; }
+        }
+    </style>
+</head>
+
+<body width="100%" style="margin: 0; padding: 0 !important; mso-line-height-rule: exactly; background-color: #222222;">
+    <center style="width: 100%; background-color: #f1f1f1;">
+    <div style="display: none; font-size: 1px; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden; mso-hide: all; font-family: sans-serif;">
+      Your code is 418 205. It expires in 10 minutes.&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;
+    </div>
+    <div style="max-width: 600px; margin: 0 auto;" class="email-container">
+      <table align="center" role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="margin: auto;">
+        <tr>
+          <td valign="top" class="bg_white" style="padding: 1em 2.5em;">
+            <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%">
+              <tr>
+                <td width="100%" class="logo" style="text-align: left;">
+                  <h1><a href="#">Lumenly</a></h1>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td valign="middle" class="bg_white">
+            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+              <tr>
+                <td class="bg_white email-section" style="text-align: center;">
+                  <h2 style="font-size: 28px; font-weight: 400; line-height: 1.4; margin-top: 0;">Confirm it's you</h2>
+                  <p style="margin: 0 0 20px 0;">Use this code to finish signing in to your Lumenly account. The code expires in 10 minutes.</p>
+                  <p style="margin: 0 0 20px 0;"><span class="code">418 205</span></p>
+                  <p style="margin: 0 0 20px 0;">If you didn't try to sign in, you can ignore this email. Someone may have typed your email address by mistake. Never share this code with anyone, including Lumenly support.</p>
+                  <p style="margin: 0;"><a href="https://lumenly.io/security" class="btn btn-primary">Review account security</a></p>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+      <table align="center" role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="margin: auto;">
+        <tr>
+          <td valign="middle" class="bg_dark footer email-section">
+            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="margin: auto;">
+              <tr>
+                <td width="100%" style="text-align: center;">
+                  <p style="font-size: 16px; margin-top: 0; color: #ffffff;">Lumenly Inc. 500 Market St, Suite 300, San Francisco, CA 94105, USA</p>
+                </td>
+              </tr>
+              <tr>
+                <td width="100%" style="text-align: center;">
+                  <p style="margin-top: 0;">Need help? Visit <a href="https://lumenly.io/help">our help center</a>. You received this email because a sign-in was requested for your account. <a href="https://lumenly.io/notifications">Manage email preferences</a></p>
+                </td>
+              </tr>
+              <tr>
+                <td width="100%" style="text-align: center;">
+                  <ul style="padding: 0; margin: 0; list-style: none;">
+                    <li style="display: inline-block; margin-right: 10px;"><a href="https://x.com/lumenly">X</a></li>
+                    <li style="display: inline-block; margin-right: 10px;"><a href="https://www.linkedin.com/company/lumenly">LinkedIn</a></li>
+                    <li style="display: inline-block;"><a href="https://github.com/lumenly">GitHub</a></li>
+                  </ul>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+    </div>
+  </center>
+</body>
+</html>

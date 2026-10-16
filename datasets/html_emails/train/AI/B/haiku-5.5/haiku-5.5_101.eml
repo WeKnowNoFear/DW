@@ -1,0 +1,163 @@
+From: Пульс Рассылки <noreply@pulsmail.ru>
+To: customer@example.com
+Subject: Восстановление доступа к аккаунту: задайте новый пароль
+Date: Sat, 10 Oct 2026 09:15:00 +0300
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <meta property="og:title" content="https://www.pulsmail.ru/subject" />
+    <title>Восстановление доступа</title>
+    <style type="text/css">
+        #outlook a{padding:0;}
+        body{width:100% !important; -webkit-text-size-adjust:none;}
+        .ReadMsgBody{width:100%;} .ExternalClass{width:100%;}
+        body{margin:0; padding:0;}
+        img{border:0; height:auto; line-height:100%; outline:none; text-decoration:none;}
+        table td{border-collapse:collapse;}
+        #backgroundTable{height:100% !important; margin:0; padding:0; width:100% !important;}
+        body, #backgroundTable{ background-color:#F5F7FA; }
+        #templateContainer{ border: 1px solid #DDE3EA; }
+        h1, .h1{ color:#1F2A37; display:block; font-family:Arial; font-size:28px; font-weight:bold; line-height:110%; margin:0 0 10px 0; text-align:left; }
+        h2, .h2{ color:#1F2A37; display:block; font-family:Arial; font-size:22px; font-weight:bold; line-height:110%; margin:0 0 10px 0; text-align:left; }
+        #templatePreheader{ background-color:#F5F7FA; }
+        .preheaderContent div{ color:#6B7785; font-family:Arial; font-size:10px; line-height:100%; text-align:left; }
+        .preheaderContent div a:link, .preheaderContent div a:visited{ color:#2F6FDB; font-weight:normal; text-decoration:underline; }
+        #templateHeader{ background-color:#FFFFFF; border-bottom:0; }
+        .headerContent{ color:#1F2A37; font-family:Arial; font-size:24px; font-weight:bold; line-height:100%; padding:0; text-align:center; vertical-align:middle; }
+        #templateContainer, .bodyContent{ background-color:#FFFFFF; }
+        .bodyContent div{ color:#4A5563; font-family:Arial; font-size:15px; line-height:150%; text-align:left; }
+        .bodyContent div a:link, .bodyContent div a:visited{ color:#2F6FDB; font-weight:normal; text-decoration:underline; }
+        .footerContent div{ color:#8A94A3; font-family:Arial; font-size:12px; line-height:125%; text-align:left; }
+        .footerContent div a:link, .footerContent div a:visited{ color:#2F6FDB; font-weight:normal; text-decoration:underline; }
+        #templateFooter{ background-color:#FFFFFF; border-top:0; }
+        #social{ background-color:#F5F7FA; border:0; }
+        #social div{ text-align:center; }
+        #utility{ background-color:#FFFFFF; border:0; }
+        #utility div{ text-align:center; }
+    </style>
+</head>
+<body leftmargin="0" marginwidth="0" topmargin="0" marginheight="0" offset="0">
+    <center>
+        <table border="0" cellpadding="0" cellspacing="0" height="100%" width="100%" id="backgroundTable">
+            <tr>
+                <td align="center" valign="top">
+                    <table border="0" cellpadding="10" cellspacing="0" width="600" id="templatePreheader">
+                        <tr>
+                            <td valign="top" class="preheaderContent">
+                                <table border="0" cellpadding="10" cellspacing="0" width="100%">
+                                    <tr>
+                                        <td valign="top">
+                                            <div>Ссылка для смены пароля действует 1 час.</div>
+                                        </td>
+                                        <td valign="top" width="190">
+                                            <div>Письмо не открывается корректно?<br /><a href="https://www.pulsmail.ru/archive" target="_blank">Открыть в браузере</a>.</div>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                    </table>
+                    <table border="0" cellpadding="0" cellspacing="0" width="600" id="templateContainer">
+                        <tr>
+                            <td align="center" valign="top">
+                                <table border="0" cellpadding="0" cellspacing="0" width="600" id="templateHeader">
+                                    <tr>
+                                        <td class="headerContent">
+                                            <span style="color:#2F6FDB;">Пульс</span> Рассылки
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align="center" valign="top">
+                                <table border="0" cellpadding="0" cellspacing="0" width="600" id="templateBody">
+                                    <tr>
+                                        <td valign="top">
+                                            <table border="0" cellpadding="0" cellspacing="0" width="600">
+                                                <tr>
+                                                    <td valign="top" class="bodyContent">
+                                                        <table border="0" cellpadding="20" cellspacing="0" width="100%">
+                                                            <tr>
+                                                                <td valign="top">
+                                                                    <div>
+                                                                        <h1 class="h1">Восстановление доступа</h1>
+                                                                        Мы получили запрос на сброс пароля для аккаунта, привязанного к этому адресу электронной почты.
+                                                                        <br /><br />
+                                                                        Чтобы задать новый пароль, нажмите кнопку ниже. Ссылка действует <strong>1 час</strong>, после этого её нужно будет запросить заново.
+                                                                        <br /><br />
+                                                                        <table border="0" cellpadding="0" cellspacing="0" align="left">
+                                                                            <tr>
+                                                                                <td style="background-color:#2F6FDB; border-radius:4px; padding:12px 24px;">
+                                                                                    <a href="https://www.pulsmail.ru/reset?token=7f3c9a1e" target="_blank" style="color:#FFFFFF; font-family:Arial; font-size:15px; font-weight:bold; text-decoration:none;">Задать новый пароль</a>
+                                                                                </td>
+                                                                            </tr>
+                                                                        </table>
+                                                                        <br /><br /><br />
+                                                                        Если вы не запрашивали смену пароля, просто проигнорируйте это письмо: ваш текущий пароль останется прежним.
+                                                                        <br /><br />
+                                                                        Если кнопка не работает, скопируйте ссылку в адресную строку браузера:<br />
+                                                                        <a href="https://www.pulsmail.ru/reset?token=7f3c9a1e" target="_blank">https://www.pulsmail.ru/reset?token=7f3c9a1e</a>
+                                                                    </div>
+                                                                </td>
+                                                            </tr>
+                                                        </table>
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align="center" valign="top">
+                                <table border="0" cellpadding="10" cellspacing="0" width="600" id="templateFooter">
+                                    <tr>
+                                        <td valign="top" class="footerContent">
+                                            <table border="0" cellpadding="10" cellspacing="0" width="100%">
+                                                <tr>
+                                                    <td colspan="2" valign="middle" id="social">
+                                                        <div>
+                                                            &nbsp;<a href="https://t.me/pulsmail">Telegram</a> | <a href="https://vk.com/pulsmail">ВКонтакте</a> | <a href="https://www.pulsmail.ru/help">Поддержка</a>&nbsp;
+                                                        </div>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td valign="top" width="350">
+                                                        <div>
+                                                            <em>Copyright &copy; 2026 ООО «Пульс Рассылки». Все права защищены.</em>
+                                                            <br />
+                                                            <strong>Адрес:</strong> 127015, Москва, ул. Новодмитровская, д. 2, стр. 4
+                                                        </div>
+                                                    </td>
+                                                    <td valign="top" width="190">
+                                                        <div>Служба безопасности аккаунта</div>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td colspan="2" valign="middle" id="utility">
+                                                        <div>
+                                                            &nbsp;<a href="https://www.pulsmail.ru/unsub">Отписаться от уведомлений</a> | <a href="https://www.pulsmail.ru/settings">Настройки уведомлений</a>&nbsp;
+                                                        </div>
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                    </table>
+                    <br />
+                </td>
+            </tr>
+        </table>
+    </center>
+</body>
+</html>

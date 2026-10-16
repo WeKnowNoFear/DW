@@ -1,0 +1,670 @@
+Delivered-To: sasacuvahin@gmail.com
+Received: by 2002:a05:6a10:8384:b0:74f:a9a0:d7bb with SMTP id n4csp746072pxh;
+        Fri, 25 Sep 2026 17:07:28 -0700 (PDT)
+X-Received: by 2002:a05:6870:1767:b0:48f:69d8:ca1b with SMTP id 586e51a60fabf-491e233b8dbmr11679995fac.0.1790381247454;
+        Fri, 25 Sep 2026 17:07:27 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1790381247; cv=none;
+        d=google.com; s=arc-20260327;
+        b=VmmP0h6VlsbBVjVC9LlJyupGNrSfK5Rt+AJbj9FWnZW3HrlN8Xq5paHfQyFsUx4ArZ
+         WcF4JCzwQbgDUft666CxHShSw0KO6ijQAewAWQGgh5orZvscb4oXEt5MinDeChYWC4Tj
+         uZJOk2jvd6qllPLGz0P3G8YQ6eE70FXgVnzixvX9jrH3zZf8xrbxpNRaHiiwoh0BLxTG
+         pcjJ01W5IJ/TLpAdweK1qvc23Ds5l+5jxEUrtlZiWOVNB+8V9Yqh68lsfCUdfdTpkGiV
+         8u0M+FZwSriGVPHc94yOIVYPKFPyNuS6xfE75eiRA9Cq7zfneWiZnuErxOJaxgohceKo
+         305w==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=subject:mime-version:date:to:message-id:from:dkim-signature;
+        bh=+CFvFRHwUZSx2ZlWGe0ZADrUSAElBXvIzVyl5LveorY=;
+        fh=F4FR988knycW6TVcWcVfQhGtjyXoN4OPttuW6CgDOnY=;
+        b=RTUrYBGsz+8NGJj8HOwQaO9OksoDTTTIk2fAnSJetThZvFraArumyTcccVZeqAMtjp
+         U69TpgnBAGkV7ccb7siJkfmwB27GstqCK7P/RHOvYpF5U9VZD5fqGuWZDuE0bYdPAWOV
+         s3LTBPC04i1edqOEiDn5Z5RYSn05S0BQMdvLWe1k8kfbcXN2r+obEQMPK/S1OCd99CvH
+         A02WJr2MRllcI462nqtt2HH41mDX3M+QTrQHZvBCLvzj8GRJXSxiO5KVY+KfczpUDqFn
+         TYrle0dfNK5niJzNX9yR/dZN2ypywIge6dTgr5MzBgUdWB+KfVlfxKDK7AHJrs6cgQj9
+         3m7Q==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@email.grok.com header.s=scph0526 header.b=apPyX08o;
+       spf=pass (google.com: domain of msprvs1=207297cq0j5mo=bounces-266693-2023@email.grok.com designates 137.22.248.76 as permitted sender) smtp.mailfrom="msprvs1=207297cq0j5mO=bounces-266693-2023@email.grok.com";
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=grok.com
+Return-Path: <msprvs1=207297cq0j5mO=bounces-266693-2023@email.grok.com>
+Received: from fvugwdk3.email.grok.com (fvugwdk3.email.grok.com. [137.22.248.76])
+        by mx.google.com with ESMTPS id 586e51a60fabf-49335e9e230si7132936fac.211.2026.09.25.17.07.26
+        for <sasacuvahin@gmail.com>
+        (version=TLS1_2 cipher=ECDHE-ECDSA-AES128-GCM-SHA256 bits=128/128);
+        Fri, 25 Sep 2026 17:07:27 -0700 (PDT)
+Received-SPF: pass (google.com: domain of msprvs1=207297cq0j5mo=bounces-266693-2023@email.grok.com designates 137.22.248.76 as permitted sender) client-ip=137.22.248.76;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@email.grok.com header.s=scph0526 header.b=apPyX08o;
+       spf=pass (google.com: domain of msprvs1=207297cq0j5mo=bounces-266693-2023@email.grok.com designates 137.22.248.76 as permitted sender) smtp.mailfrom="msprvs1=207297cq0j5mO=bounces-266693-2023@email.grok.com";
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=grok.com
+X-MSFBL: PuQc4PqLwbDrAUt1O52Ojj/9Zl34ttMEMLpsu0migus=|eyJzdWJhY2NvdW50X2l
+	kIjoiMjAyMyIsInRlbmFudF9pZCI6InNwYyIsImN1c3RvbWVyX2lkIjoiMjY2Njk
+	zIiwibWVzc2FnZV9pZCI6IjZhYjZiZDBjYjc2YTk0MGU3YTMzIiwiciI6InNhc2F
+	jdXZhaGluQGdtYWlsLmNvbSJ9
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=email.grok.com;
+	s=scph0526; t=1790381245; i=@email.grok.com;
+	bh=+CFvFRHwUZSx2ZlWGe0ZADrUSAElBXvIzVyl5LveorY=;
+	h=From:Message-ID:To:Date:Content-Type:Subject:From:To:Cc:Subject:
+	 Feedback-Id;
+	b=apPyX08oNjjc4rRD5mM7Qsy9ybwBHseJYPjtmnobn3EbxgCRGI2AZj+avOqSv7XiV
+	 f1JqcLOE+4vj65RJZgHn4Acm8wBamG8KFlnx39k0gDAE6PjuPy9dSyC6cqZCw29qtw
+	 7WFr9zzWvRUBO42gtR3nXfspa0t7B58MqMtw0P1S2ExUMkf6wltRYyLn9FcQUSxFOM
+	 muIdGaqPQEfCk82pJI3bzeqYRwdXP/c9MjhnsXlOqLF7NhpT2RsSWq9UHX8Wz6YgfH
+	 y+fEvR/UvgYO4mjP5jB1Xl4l0HZrfjtpwJ9hym87gKwxNRCnjyJwy00Dn2HMcleJDK
+	 rgsfQRjn4XxKA==
+Received: from [10.90.35.168] ([10.90.35.168])
+	by i-0f3508a20ae5ef307.mta1vrest.sd.prd.sparkpost (ecelerity 5.3.0.76435 r(msys-ecelerity:tags/5.3.0.19)) with REST
+	id 33/AF-64049-DBC07BA6; Sat, 26 Sep 2026 00:07:25 +0000
+From: "Grok" <updates@email.grok.com>
+Message-ID: <33.AF.64049.DBC07BA6@i-0f3508a20ae5ef307.mta1vrest.sd.prd.sparkpost>
+To: sasacuvahin@gmail.com
+Date: Sat, 26 Sep 2026 00:07:25 +0000
+Content-Type: multipart/alternative; boundary="_----7NkDPAU6vm+9hSIgT646gA===_9A/9F-64049-DBC07BA6"
+MIME-Version: 1.0
+Subject: Updates to our SpaceXAI Consumer Terms of Service
+
+--_----7NkDPAU6vm+9hSIgT646gA===_9A/9F-64049-DBC07BA6
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset="UTF-8"
+
+We've updated our Consumer Terms of Service =E2=80=94 please review the=0Ac=
+hanges.           SpaceXAI ( https://click.email.grok.com/f/a/3zRLxxG93m19-=
+NgfBMQihA~~/AAQRxRA~/QjQD72TDJPEIMfsnuxRPZ06M7zhweLYJnweIn8wNZsLFCIbcu0iwSV=
+DPfTKvHlQJvbWRtZ7sTC2ivsySrk9ZesuNqQA0n3AkgaQxhCnw053n7M3QGUNyixuyDrNWZfy5 =
+)=0AHi=0A=D0=A1=D0=B0=D1=88=D0=B0,=0AWe made some updates to our Terms of S=
+ervice - Consumer =0A( https://click.email.grok.com/f/a/lUscZCzv2dDGAC5xmyw=
+RPg~~/AAQRxRA~/DJ6tjlk_cYhfZKbdRo_iJ2OT9QGnvlGephMtOU7q4wR8UH_n88QxTJsO9gTC=
+sMrDGHHzdQJEroa8_6TfA-P3whgKsPNAr6d-hbFwQ6J48x0Ysz_6FIhagPutLr8QaQ-BtUEwHjB=
+wr7kYAlSLcGIvpA~~ ).=0AHere are examples of some changes: =E2=80=A2  Govern=
+ing law and=0Adisputes: We=E2=80=99ve updated our Terms to clarify how disp=
+utes are=0Aresolved. For users outside the EEA, UK, and Switzerland,=0Adisp=
+utes will be handled in Texas courts under Texas law, and if=0Athe court ve=
+nue in these Terms cannot be used, the dispute will=0Abe resolved through a=
+rbitration. We=E2=80=99ve also provided specific=0Aexamples of our corporat=
+e affiliates =E2=80=94 including X, Cursor, and=0ASpaceX entities =E2=80=94=
+ as to which these provisions apply. =E2=80=A2=0AClass action and jury tria=
+l waiver: Where permitted by law, we=E2=80=99ve=0Aupdated our Terms to stat=
+e that you and SpaceXAI waive the right=0Ato a jury trial, and, as in our p=
+rior Terms, you and SpaceXAI=0Awaive the right to bring or join a class, co=
+llective, or other=0Arepresentative action against the other. This applies =
+to all=0Ausers and, to the extent permitted by law, also covers our=0Acorpo=
+rate affiliates, including X, Cursor, and SpaceX entities.=0A=E2=80=A2  Use=
+r content and agentic actions: We=E2=80=99ve updated our=0ATerms to better =
+reflect that you are responsible for your use of=0Athe Service, including I=
+nputs, Outputs, and features that perform=0Aautonomous actions on your beha=
+lf, as well as made updates to our=0Adata retention policies for certain in=
+active users. =E2=80=A2=0AAdditional products and features: The Service may=
+ include=0Athird-party products and additional SpaceXAI offerings with=0Asu=
+pplemental terms. Those offerings are part of the Service.=0A=E2=80=A2  For=
+ recipients of the Service in the European Economic=0AArea, United Kingdom,=
+ or Switzerland: In addition to the changes=0Adescribed above, disputes wil=
+l be governed by Irish law and, to=0Athe extent permitted by law, brought i=
+n the courts of Ireland.=0AThe choice of Irish law does not take away prote=
+ctions that=0Acannot be waived under the law of the country where you live.=
+=0AWe encourage you to read these changes in full since they=0Agovern your =
+interactions and/or use of SpaceXAI services. The=0Acurrent Terms are avail=
+able at=0Ahttps://click.email.grok.com/f/a/HH4JhAkHBE8ifcPkmBqqpA~~/AAQRxRA=
+~/AElK1P4bGZ413oLFmDo0WpgdbW0IsbS0J4PBxB-hp_CcUZ67y8MPTMSK1YaM8EfhPT5xv4xST=
+FePB6KMYUpsJcs--8O9-00p3D6Y48QAyGCjN5dYSYGlQpfqq8XvI1RB =0A( https://click.=
+email.grok.com/f/a/hahxLbXVoUma0B3osFF-IA~~/AAQRxRA~/DJ6tjlk_cYhfZKbdRo_iJ2=
+OT9QGnvlGephMtOU7q4wR8UH_n88QxTJsO9gTCsMrDc1aTujWDJX1xCFnB4UbjL5P9iHdrtSYGl=
+HhBJyDsgOSOfhxlJIZr-rJwAkb5mlJsIc5C4uDzQEbl1KohGxXNOw~~ ). By=0Acontinuing =
+to use our services, you acknowledge and agree to our=0Aupdated Terms of Se=
+rvice. If you have any questions or=0Aconcerns, you can contact us at suppo=
+rt@x.ai. Thank you,=0ASpaceXAI Read the Terms       Read the Terms =0A( htt=
+ps://click.email.grok.com/f/a/TchIKdYX4BqA2OTVO_g8Pg~~/AAQRxRA~/DJ6tjlk_cYh=
+fZKbdRo_iJ2OT9QGnvlGephMtOU7q4wR8UH_n88QxTJsO9gTCsMrDignewT0xwlpX--oKVVdiEu=
+TFbi78oomKx_v444ge6xqQSvQMcgm38e8sLRxb4NC6Pmx3q2kJmpQHNC1z2JihSg~~ )=0ASpac=
+eXAI ( https://click.email.grok.com/f/a/_5Q1sQeK9WrJOGv3ZTXxPA~~/AAQRxRA~/Q=
+jQD72TDJPEIMfsnuxRPZ-qNFc_OgjYXteUuCM7EJRIgIgIxYtvqw3mMM-ED0iMBIFd09nfr4r53=
+3nTJPTPe1f2yYVdZCA2OqwRS_OHYniRLC9mi2n1CD0_zVs-g6dsz )   SpaceXAI =0A( http=
+s://click.email.grok.com/f/a/46hrqjENwSxpivFyk74c3Q~~/AAQRxRA~/QjQD72TDJPEI=
+MfsnuxRPZ86RrtO0tlbLFafpv7bhNKN5YjMT2OSf9IFHe0oiW6vf39UHnVFFVHYBgI7OEBBPf9d=
+D3VV6JbEZfeQg1M4AceTYgorlyfE_pKJpoj8T2qDk ) Download Cursor =0A( https://cl=
+ick.email.grok.com/f/a/PmHqZmqvUC752fdyEP46aA~~/AAQRxRA~/fRaWN0qot072_ECI9q=
+VsanJY__8hCYYIchG1UkJN3-loNdCRLf-fMbRkjhpJ4lXRew33syH43tz3LGVKJPCRXLau79IVb=
+riUWhc9Vb1Lm1DiwUe-MTq7E_l4NQWa9eEMA32VtITbBpNRbKlobuWx7g~~ ) =C2=B7 Downlo=
+ad Grok=0ABot ( https://click.email.grok.com/f/a/vU68oSyxacou2-sR5oRf5w~~/A=
+AQRxRA~/jukqXqiW68H1-bfZpJXxj6JukFlaDCi3diPX0uAEtrI7xiuYuxVmVQJ4kAJd6nrr-zx=
+0hchavMoZ8qT9j1Zis1jIcNJ4lA6TwGXDHO3bxwmqnx_lgDzR7bBcSNNyCYU3 ) =C2=B7 Spac=
+eXAI Console =0A( https://click.email.grok.com/f/a/ctE5mmeiV0T4b4fpTvCc9g~~=
+/AAQRxRA~/WC6IrU8moleq_mDGqXnMXQMq-iZ-uy_hvXRWmOxCWbInxLLzqjbp7Pc2HyJrnnpLh=
+1_uTcO5sTjNAdtk6bIBvXHpnp1MJb6GNXSsPpMmWu3RCqYcWmQAkRgDktdPAIsxgfxFLfPW1XFS=
+Vzh2m1Lqpg~~ ) =C2=B7 SpaceXAI Docs =0A( https://click.email.grok.com/f/a/5=
+IpncdjwoVvf5NUjPu419w~~/AAQRxRA~/qiYVASubyWsDKrvvHtvaqTsyTsf-Ie9jnlmNFnEPfY=
+Ej4ChsAZezf01Gls0V5nkQBrIKI3CBOv_0v-O_uX8RaCc_hLy18AIQglhGZ_c-1F1xYr0XF58UG=
+4yV3nfOGtCgUVpltbrWTOkLbojVCgQuDQ~~ ) =C2=A9=0A2026 xAI LLC.=0A1450 Page Mi=
+ll Rd., Palo Alto, CA 94=E2=80=8C304. =0A( https://click.email.grok.com/f/a=
+/DvDTRGKX2C5MruCcOvZ3pg~~/AAQRxRA~/zhHo8Ny03vpLZgPzKUAukRuEbd40P3kd4EB7Ek40=
+axYVeN1lOlrvPi3pPElbfKP4wzg0rGIM5Nz2r_FZc67JeCj7gIs3lDHPKrt9ZMH6gIWy9K6d3pC=
+x0HhwyRYCL9RhX2OuYtQdVmQX1OOTsx73GYnWpAiZgFUPHQ08x0Oonnm-tHQ3NVETJW38HnFX_S=
+gKE7UCJETaG5mL0DJQgZnN9g~~ )
+--_----7NkDPAU6vm+9hSIgT646gA===_9A/9F-64049-DBC07BA6
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset="UTF-8"
+
+<!DOCTYPE html>=0A<html lang=3D"en" xmlns:o=3D"urn:schemas-microsoft-com:of=
+fice:office" xmlns:v=3D"urn:schemas-microsoft-com:vml" xmlns:w=3D"urn:schem=
+as-microsoft-com:office:word">=0A=0A<head>=0A  <meta http-equiv=3D"Content-=
+Type" content=3D"text/html; charset=3DUTF-8">=0A  <meta name=3D"viewport" c=
+ontent=3D"width=3Ddevice-width, initial-scale=3D1.0">=0A  <meta http-equiv=
+=3D"X-UA-Compatible" content=3D"IE=3Dedge">=0A  <meta name=3D"x-apple-disab=
+le-message-reformatting">=0A  <meta name=3D"format-detection" content=3D"te=
+lephone=3Dno,address=3Dno,email=3Dno,date=3Dno,url=3Dno">=0A  <meta name=3D=
+"color-scheme" content=3D"normal">=0A  <meta name=3D"supported-color-scheme=
+s" content=3D"normal">=0A  <title>Updates to our SpaceXAI Consumer Terms of=
+ Service</title>=0A  <!--[if mso]>=0A    <noscript>=0A      <xml>=0A       =
+ <o:OfficeDocumentSettings>=0A          <o:PixelsPerInch>96</o:PixelsPerInc=
+h>=0A        </o:OfficeDocumentSettings>=0A      </xml>=0A    </noscript>=
+=0A  <![endif]-->=0A=0A  <style type=3D"text/css">=0A    /* Force single-sc=
+heme rendering so clients that honor color-scheme (Apple Mail, iOS Mail,=0A=
+       and Outlook web in part) skip the prefers-color-scheme: dark path an=
+d their auto-invert=0A       heuristics have fewer signals to act on. */=0A=
+    :root {=0A      color-scheme: normal;=0A      supported-color-schemes: =
+normal;=0A    }=0A=0A    /* Type scale (px): sm 14/18 | base 16/21 | medium=
+ 24/29 | large 32/35 | display 48/48 */=0A    /* Spacing tokens (between mo=
+dules, applied via spacer rows): xs 7 | sm 10 | md 16 | lg 21 | xl 32 | sec=
+tion 52 */=0A    /* Radius: 8px | Card pad: 12px | Buttons: pill (100px rad=
+ius, VML roundrect in Outlook =E2=80=94 resize VML width/height when copy c=
+hanges) */=0A    /* Palette: bg transparent | container transparent | text =
+#000 | secondary #7D7C78 */=0A    /* Borders: 5% #ECEBE8 | 10% #E0DFDD | 20=
+% #C7C6C3 */=0A=0A    /* Resets */=0A    body, table, td, div, p, a {=0A   =
+   -webkit-text-size-adjust: 100%;=0A      -ms-text-size-adjust: 100%;=0A  =
+    font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Robot=
+o,"Helvetica Neue",Arial,sans-serif;=0A    }=0A    p { margin: 0; mso-line-=
+height-rule: exactly; }=0A    table, td {=0A      mso-table-lspace: 0pt;=0A=
+      mso-table-rspace: 0pt;=0A      border-collapse: collapse;=0A    }=0A =
+   img {=0A      -ms-interpolation-mode: bicubic;=0A      border: 0;=0A    =
+  line-height: 100%;=0A      outline: none;=0A      text-decoration: none;=
+=0A      display: block;=0A    }=0A=0A    /* Root =E2=80=94 using #fefefe (=
+not #ffffff) so Outlook.com / new Outlook's dark-mode=0A       auto-invert =
+heuristic doesn't pattern-match "pure white light background". */=0A    bod=
+y {=0A      margin: 0;=0A      padding: 0;=0A      width: 100% !important;=
+=0A      height: 100% !important;=0A      background: #fefefe;=0A      colo=
+r: #000000;=0A    }=0A=0A    .body-link { color: #000000; text-decoration: =
+underline; }=0A=0A    /* Layout */=0A    .wrapper {=0A      width: 100%;=0A=
+      background: #fefefe;=0A      padding: 21px 0;=0A    }=0A    /* Fluid =
+hybrid container */=0A    .container {=0A      width: 100% !important;=0A  =
+    max-width: 620px !important;=0A      margin: 0 auto;=0A      background=
+: #fefefe;=0A    }=0A    .px-base {=0A      padding-left: 25px;=0A      pad=
+ding-right: 25px;=0A    }=0A    .px-header {=0A      padding-left: 15px;=0A=
+      padding-right: 15px;=0A    }=0A=0A    /* Type scale */=0A    .text-sm=
+ {=0A      font-size: 14px;=0A      line-height: 18px;=0A      mso-line-hei=
+ght-rule: exactly;=0A    }=0A    .text-base {=0A      font-size: 16px;=0A  =
+    line-height: 21px;=0A      mso-line-height-rule: exactly;=0A    }=0A   =
+ .text-medium {=0A      font-size: 24px;=0A      line-height: 29px;=0A     =
+ mso-line-height-rule: exactly;=0A    }=0A    .text-large {=0A      font-si=
+ze: 32px;=0A      line-height: 35px;=0A      mso-line-height-rule: exactly;=
+=0A    }=0A    .text-display {=0A      font-size: 48px;=0A      line-height=
+: 48px;=0A      mso-line-height-rule: exactly;=0A    }=0A    .text-code {=
+=0A      font-size: 14px;=0A      line-height: 18px;=0A      font-family: u=
+i-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono",=
+ monospace;=0A      mso-line-height-rule: exactly;=0A    }=0A    .font-semi=
+bold { font-weight: 600; }=0A=0A    /* Colors */=0A    .text-primary { colo=
+r: #000000; }=0A    .text-secondary { color: #7D7C78; }=0A=0A    /* Footer =
+=E2=80=94 same #808080 on links and body copy. -webkit-text-fill-color stop=
+s=0A       iOS Mail / Apple Mail dark mode from restyling <a> to a lighter =
+link color. */=0A    .footer-link,=0A    .footer-link span,=0A    .footer-t=
+ext,=0A    .footer-text span {=0A      color: #808080 !important;=0A      -=
+webkit-text-fill-color: #808080 !important;=0A    }=0A    .footer-link { te=
+xt-decoration: none !important; }=0A    /* iOS Mail / Gmail wrap street add=
+resses in an <a>; pin them to footer gray, no underline. */=0A    .footer-a=
+ddress,=0A    .footer-address span,=0A    .footer-address a,=0A    a[x-appl=
+e-data-detectors] {=0A      color: #808080 !important;=0A      -webkit-text=
+-fill-color: #808080 !important;=0A      text-decoration: none !important;=
+=0A      border-bottom: 0 !important;=0A      font-size: inherit !important=
+;=0A      font-family: inherit !important;=0A      font-weight: inherit !im=
+portant;=0A      line-height: inherit !important;=0A    }=0A=0A    /* Cards=
+ / metric cells =E2=80=94 separated borders so Outlook honors border-radius=
+ */=0A    .card-cell, .metric-cell {=0A      border-collapse: separate !imp=
+ortant;=0A      border-spacing: 0;=0A    }=0A    .col-header { font-weight:=
+ normal; vertical-align: top; }=0A    .hide-mobile { display: table-cell; }=
+=0A=0A    /* Data table */=0A    .data-table { width: 100%; border-collapse=
+: collapse; }=0A    .data-table td,=0A    .data-table th { vertical-align: =
+top; }=0A    .data-table th { border-bottom: 1px solid #E0DFDD; }=0A    .da=
+ta-table tr:not(:first-child):not(:last-child) td { border-bottom: 1px soli=
+d #E0DFDD; }=0A=0A    /* List markers =E2=80=94 table-based list for Outloo=
+k */=0A    .list-marker { width: 21px; vertical-align: top; }=0A=0A    /* F=
+eature row inside a card (icon + title + description), divider between rows=
+ */=0A    .feature-row-cell { vertical-align: top; }=0A    .feature-icon-ce=
+ll {=0A      width: 18px;=0A      padding-right: 12px;=0A      vertical-ali=
+gn: top;=0A      color: #000000;=0A    }=0A    .feature-divider-cell {=0A  =
+    border-top: 1px solid #E0DFDD;=0A      font-size: 1px;=0A      line-hei=
+ght: 1px;=0A      height: 1px;=0A    }=0A=0A    /* MSO fixed heights so Out=
+look respects card height */=0A    .mso-h-170 { mso-height-rule: exactly; h=
+eight: 170px; }=0A    .mso-h-209 { mso-height-rule: exactly; height: 209px;=
+ }=0A    .mso-h-227 { mso-height-rule: exactly; height: 227px; }=0A=0A    /=
+* Responsive gutters */=0A    @media screen and (max-width: 620px) {=0A    =
+  .px-base { padding-left: 20px !important; padding-right: 20px !important;=
+ }=0A      .px-header { padding-left: 10px !important; padding-right: 10px =
+!important; }=0A    }=0A    @media screen and (max-width: 520px) {=0A      =
+.px-base { padding-left: 16px !important; padding-right: 16px !important; =
+}=0A      .px-header { padding-left: 6px !important; padding-right: 6px !im=
+portant; }=0A    }=0A=0A    /* Mobile */=0A    @media screen and (max-width=
+: 479px) {=0A      .wrapper { padding: 0; }=0A      .container { width: 100=
+% !important; max-width: 100% !important; min-width: 0 !important; }=0A    =
+  .px-base { padding-left: 14px !important; padding-right: 14px !important;=
+ }=0A      .px-header { padding-left: 4px !important; padding-right: 4px !i=
+mportant; }=0A      .stack-2, .stack-3, .stack-2x { display: block !importa=
+nt; width: 100% !important; max-width: 100% !important; padding-bottom: 10p=
+x !important; }=0A      .mso-h-170, .mso-h-209, .mso-h-227 { height: auto !=
+important; }=0A      .hide-mobile { display: none !important; }=0A      .te=
+xt-display { font-size: 42px !important; line-height: 42px !important; }=0A=
+      .text-large { font-size: 28px !important; line-height: 32px !importan=
+t; }=0A=0A      .feature-icon-cell { display: block !important; width: auto=
+ !important; padding-right: 0 !important; padding-bottom: 16px !important; =
+}=0A      .feature-row-cell { display: block !important; width: 100% !impor=
+tant; }=0A    }=0A=0A   =0A    u + .body .spacexai-logo-blend { display: bl=
+ock !important; }=0A    u + .body .spacexai-logo-safe { display: none !impo=
+rtant; }=0A    /* Footer logo intentionally NOT blend-swapped: the wordmark=
+ is mid-gray, which is=0A       legible on both light and dark backgrounds.=
+ difference-blending a gray asset=0A       produces a darker, haloed result=
+ in Gmail dark mode (fuzzy "ghost" logo). */=0A    @supports (mix-blend-mod=
+e: difference) {=0A      .spacexai-logo-blend { display: block !important; =
+}=0A      .spacexai-logo-safe { display: none !important; }=0A    }=0A    [=
+data-ogsc] .spacexai-logo-blend, [data-ogsb] .spacexai-logo-blend { display=
+: none !important; }=0A    [data-ogsc] .spacexai-logo-safe, [data-ogsb] .sp=
+acexai-logo-safe { display: none !important; }=0A    [data-ogsc] .spacexai-=
+logo-white, [data-ogsb] .spacexai-logo-white { display: block !important; }=
+=0A    [data-ogsc] .footer-logo-blend, [data-ogsb] .footer-logo-blend { dis=
+play: none !important; }=0A    [data-ogsc] .footer-logo-safe, [data-ogsb] .=
+footer-logo-safe { display: none !important; }=0A    [data-ogsc] .footer-lo=
+go-white, [data-ogsb] .footer-logo-white { display: block !important; }=0A =
+   u + .body .footer-link,=0A    u + .body .footer-link span,=0A    u + .bo=
+dy .footer-text,=0A    u + .body .footer-text span,=0A    u + .body .footer=
+-address,=0A    u + .body .footer-address span,=0A    u + .body .footer-add=
+ress a,=0A    [data-ogsc] .footer-link, [data-ogsb] .footer-link,=0A    [da=
+ta-ogsc] .footer-link span, [data-ogsb] .footer-link span,=0A    [data-ogsc=
+] .footer-text, [data-ogsb] .footer-text,=0A    [data-ogsc] .footer-text sp=
+an, [data-ogsb] .footer-text span,=0A    [data-ogsc] .footer-address, [data=
+-ogsb] .footer-address,=0A    [data-ogsc] .footer-address a, [data-ogsb] .f=
+ooter-address a {=0A      color: #808080 !important;=0A      -webkit-text-f=
+ill-color: #808080 !important;=0A    }=0A    u + .body .footer-address a,=
+=0A    [data-ogsc] .footer-address a, [data-ogsb] .footer-address a {=0A   =
+   text-decoration: none !important;=0A      border-bottom: 0 !important;=
+=0A    }=0A=0A    /* Outlook.com / Outlook app dark mode =E2=80=94 keep but=
+tons legible and reveal the=0A       (light-mode invisible) outlines so pil=
+ls stay distinguishable on dark backgrounds. */=0A    [data-ogsc] .btn-prim=
+ary-td, [data-ogsb] .btn-primary-td { background-color: #000000 !important;=
+ border-color: #EDEBE4 !important; }=0A    [data-ogsc] .btn-primary-a, [dat=
+a-ogsb] .btn-primary-a { background-color: #000000 !important; color: #ffff=
+ff !important; }=0A    [data-ogsc] .btn-primary-a span, [data-ogsb] .btn-pr=
+imary-a span { color: #ffffff !important; }=0A    [data-ogsc] .btn-secondar=
+y-a, [data-ogsb] .btn-secondary-a, [data-ogsc] .btn-secondary-a span, [data=
+-ogsb] .btn-secondary-a span { color: #EDEBE4 !important; }=0A  </style>=0A=
+</head>=0A=0A<body class=3D"body" style=3D"background: #fefefe;">=0D=0A<div=
+ style=3D"color:transparent;visibility:hidden;opacity:0;font-size:0px;borde=
+r:0;max-height:1px;width:1px;margin:0px;padding:0px;border-width:0px!import=
+ant;display:none!important;line-height:0px!important;"><img border=3D"0" wi=
+dth=3D"1" height=3D"1" src=3D"https://click.email.grok.com/q/rWb99962iJoCej=
+i7RhHfsA~~/AAQRxRA~/YubKTFLhFReHA5NZXVSxVXxb0ENZBh2cem_8x7Y79vTQD0WMrdlUNtS=
+JfOw0AX7-Du4hxU7ehpPvg0aTDhgGDw~~" alt=3D""/></div>=0D=0A=0A<div style=3D"d=
+isplay:none !important;visibility:hidden;mso-hide:all;font-size:1px;color:#=
+ffffff;line-height:1px;max-height:0px;max-width:0px;opacity:0;overflow:hidd=
+en;">We've updated our Consumer Terms of Service =E2=80=94 please review th=
+e changes.</div>=0A<div style=3D"display:none !important;visibility:hidden;=
+mso-hide:all;font-size:1px;color:#ffffff;line-height:1px;max-height:0px;max=
+-width:0px;opacity:0;overflow:hidden;">=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+=EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =
+=E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=
+=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =
+=E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=
+=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=
+=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =
+=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=
+=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =
+=C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=
+=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+=EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =
+=E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=
+=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =
+=E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=
+=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=
+=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =
+=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=
+=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =
+=C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=
+=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+=EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =
+=E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=
+=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =
+=E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=
+=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=
+=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =
+=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=
+=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =
+=C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=
+=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+=EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =
+=E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=
+=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =
+=E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=
+=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=
+=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =
+=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=
+=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =
+=C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=
+=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+=EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =
+=E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=
+=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =
+=E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=
+=80=8C =C2=A0 =E2=80=87 =EF=BB=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=
+=BF =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =EF=BB=BF </div>=0A  <table role=3D"p=
+resentation" width=3D"100%" class=3D"wrapper" cellpadding=3D"0" cellspacing=
+=3D"0" border=3D"0" bgcolor=3D"#fefefe" style=3D"width: 100%;">=0A    <tr>=
+=0A      <td align=3D"center" valign=3D"top">=0A        <!--[if mso]>=0A   =
+     <table role=3D"presentation" width=3D"620" align=3D"center" cellpaddin=
+g=3D"0" cellspacing=3D"0" border=3D"0"><tr><td>=0A        <![endif]-->=0A  =
+      <table role=3D"presentation" class=3D"container" align=3D"center" wid=
+th=3D"100%" style=3D"max-width: 620px; margin: 0 auto;" cellpadding=3D"0" c=
+ellspacing=3D"0" border=3D"0" bgcolor=3D"#fefefe">=0A=0A          <tr data-=
+module=3D"header">=0A  <td align=3D"left" valign=3D"middle" class=3D"px-bas=
+e" height=3D"78" bgcolor=3D"#fefefe" style=3D"height:78px; mso-height-rule:=
+exactly; background-color:#fefefe; color:#000000;">=0A    <!--[if mso]>=0A =
+   <a href=3D"https://click.email.grok.com/f/a/bs0oeOBf8U8HJyEKTq6_hw~~/AAQ=
+RxRA~/ZKyoSFbF5-THuHYJENtJ31QR81HNdAWLw623qhaq1o-v1iD-_spuTbhpSxwVVvhQeN5S2=
+6XNWB2NrvhxRptCSTF985bdHZCwoDzoUAQfgHfQriEqomBlRNb-sUWO1AdKYS7BHGj7pi1Jy__s=
+4iTyyTtbND0EQzeaunzhVlzACWtlinaHST5vs2KFAukHOb4ywqfEBnK9UyBBa9VUgMOM2jpZYqN=
+8x5ojiSyzgdRPWitGo74bapRnVDnpd9tUj5RFUpKg131od2KFOQRqZpMNJiUhnx-JndK_k52gUf=
+RrO-U~" target=3D"_blank" style=3D"text-decoration:none;"><img src=3D"https=
+://braze-images.com/appboy/communication/assets/image_assets/images/6a984e3=
+ba8820500869ce1db/original.png=3F1788366395" width=3D"160" alt=3D"SpaceXAI"=
+ style=3D"width:160px; height:auto; display:block; border:0;"></a>=0A    <!=
+[endif]-->=0A    <!--[if !mso]><!-->=0A    <a href=3D"https://click.email.g=
+rok.com/f/a/DKQaU6fDRadDGCTOzg48Ag~~/AAQRxRA~/ZKyoSFbF5-THuHYJENtJ34PsqAQ2u=
+aC8ExnfE4VkkKbOOpL9bQXgmu3sJ0Z1EwPtQm22VLbdKYAwChDZoNSCGNdHMsr3R_DTNuqCB5TI=
+A7XK6aMcsRIYW6er0KvfcH5Q_IL4v8bY-Zkm5xptYglem0g-fV7gMwR6LpcRbDbXvgaXBdCGTWr=
+K3Z5bPaMzsYMhUreLfHFe7FJD1yakWtgP1-FSr_4As9YoKu4TQ6iWIG8ISbKkIqYAlcmSSSIPdv=
+3qlkulupcB49zutL-ECzmtj0pSqA2y3buOfiCeNXm3aQ4~" target=3D"_blank" aria-labe=
+l=3D"SpaceXAI" style=3D"text-decoration:none; display:block; font-size:0; l=
+ine-height:0; mso-hide:all;">=0A      <img class=3D"spacexai-logo-blend" sr=
+c=3D"https://braze-images.com/appboy/communication/assets/image_assets/imag=
+es/6a96a38d7c0b1800880ae832/original.png=3F1788257165" width=3D"160" alt=3D=
+"" style=3D"display:none; mso-hide:all; width:160px; mix-blend-mode:differe=
+nce; border:0;">=0A      <img class=3D"spacexai-logo-safe" src=3D"https://b=
+raze-images.com/appboy/communication/assets/image_assets/images/6a984e3ba88=
+20500869ce1db/original.png=3F1788366395" width=3D"160" alt=3D"" style=3D"di=
+splay:block; mso-hide:all; width:160px; border:0;">=0A      <img class=3D"s=
+pacexai-logo-white" src=3D"https://braze-images.com/appboy/communication/as=
+sets/image_assets/images/6a96a38d7c0b1800880ae832/original.png=3F1788257165=
+" width=3D"160" alt=3D"" style=3D"display:none; mso-hide:all; width:160px; =
+border:0;">=0A    </a>=0A    <!--<![endif]-->=0A  </td>=0A</tr>=0A=0A      =
+    <tr data-spacer=3D"lg"><td height=3D"21" style=3D"background-color:tran=
+sparent; height:21px; font-size:1px; line-height:1px; mso-line-height-rule:=
+exactly;">&nbsp;</td></tr>=0A=0A          <tr data-module=3D"paragraph">=0A=
+            <td class=3D"px-base">=0A              <div class=3D"text-base =
+text-primary" style=3D"background:transparent;">Hi =D0=A1=D0=B0=D1=88=D0=B0=
+,</div>=0A            </td>=0A          </tr>=0A=0A          <tr data-space=
+r=3D"md"><td height=3D"16" style=3D"background-color:transparent; height:16=
+px; font-size:1px; line-height:1px; mso-line-height-rule:exactly;">&nbsp;</=
+td></tr>=0A=0A          <tr data-module=3D"paragraph">=0A            <td cl=
+ass=3D"px-base">=0A              <div class=3D"text-base text-primary" styl=
+e=3D"background:transparent;">We made some updates to our <a href=3D"https:=
+//click.email.grok.com/f/a/hExrnJ6uVT_dD55vXVCK4w~~/AAQRxRA~/zJTiSn27sj40xh=
+WfzFMPRxNn7h0x5kbynaF7w_fEDBV_PAa7jmvsbVKk9X7bXWoNe6sOMya-TxcTCvkU229NlRLYw=
+b4TrylExg3UHbHGhKh5f7-HDrQrM9gC9dX1qh-z9QG7Ho2ANlTQb4VXSGwcZe9xjhCPr_xh-8Wh=
+UqaMG1O41UMTLRBrxKhpb4syzVOtfbaqMm4mYzA1L-DMmd1GRSQwq1XLv8tLOxuLAr9d43MjOUn=
+Frg9pUxGvwiNHOjCtLXQKTqrc1srkllsG_lmQt66m9WKtUKJW0PEZAYxddGMPq9IpFlWzIfCwE4=
+DiSeWWEK02IpfC80rNgfvqJu-RFg~~" class=3D"body-link" target=3D"_blank" style=
+=3D"text-decoration:underline;color:#000000">Terms of Service - Consumer</a=
+>.</div>=0A            </td>=0A          </tr>=0A=0A          <tr data-spac=
+er=3D"md"><td height=3D"16" style=3D"background-color:transparent; height:1=
+6px; font-size:1px; line-height:1px; mso-line-height-rule:exactly;">&nbsp;<=
+/td></tr>=0A=0A          <tr data-module=3D"paragraph">=0A            <td c=
+lass=3D"px-base">=0A              <div class=3D"text-base text-primary" sty=
+le=3D"background:transparent;">Here are examples of some changes:</div>=0A =
+           </td>=0A          </tr>=0A=0A          <tr data-spacer=3D"md"><t=
+d height=3D"16" style=3D"background-color:transparent; height:16px; font-si=
+ze:1px; line-height:1px; mso-line-height-rule:exactly;">&nbsp;</td></tr>=0A=
+=0A          <tr data-module=3D"list.bullet">=0A            <td class=3D"px=
+-base">=0A              <table role=3D"presentation" width=3D"100%" cellpad=
+ding=3D"0" cellspacing=3D"0" border=3D"0">=0A                <tr>=0A       =
+           <td class=3D"list-marker text-base text-primary" valign=3D"top" =
+style=3D"background-color:transparent; width:21px; font-size:16px; line-hei=
+ght:21px; color:#000000; mso-line-height-rule:exactly;">=E2=80=A2</td>=0A  =
+                <td class=3D"text-base text-primary" valign=3D"top" style=
+=3D"background-color:transparent; font-size:16px; line-height:21px; color:#=
+000000; mso-line-height-rule:exactly;">=0A<strong>Governing law and dispute=
+s:</strong> We=E2=80=99ve updated our Terms to clarify how disputes are res=
+olved. For users outside the EEA, UK, and Switzerland, disputes will be han=
+dled in Texas courts under Texas law, and if the court venue in these Terms=
+ cannot be used, the dispute will be resolved through arbitration. We=E2=80=
+=99ve also provided specific examples of our corporate affiliates =E2=80=94=
+ including X, Cursor, and SpaceX entities =E2=80=94 as to which these provi=
+sions apply.</td>=0A                </tr>=0A              </table>=0A      =
+      </td>=0A          </tr>=0A          <tr data-spacer=3D"list"><td heig=
+ht=3D"5" style=3D"background-color:transparent; height:5px; font-size:1px; =
+line-height:1px; mso-line-height-rule:exactly;">&nbsp;</td></tr>=0A        =
+  <tr data-module=3D"list.bullet">=0A            <td class=3D"px-base">=0A =
+             <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" =
+cellspacing=3D"0" border=3D"0">=0A                <tr>=0A                  =
+<td class=3D"list-marker text-base text-primary" valign=3D"top" style=3D"ba=
+ckground-color:transparent; width:21px; font-size:16px; line-height:21px; c=
+olor:#000000; mso-line-height-rule:exactly;">=E2=80=A2</td>=0A             =
+     <td class=3D"text-base text-primary" valign=3D"top" style=3D"backgroun=
+d-color:transparent; font-size:16px; line-height:21px; color:#000000; mso-l=
+ine-height-rule:exactly;">=0A<strong>Class action and jury trial waiver:</s=
+trong> Where permitted by law, we=E2=80=99ve updated our Terms to state tha=
+t you and SpaceXAI waive the right to a jury trial, and, as in our prior Te=
+rms, you and SpaceXAI waive the right to bring or join a class, collective,=
+ or other representative action against the other. This applies to all user=
+s and, to the extent permitted by law, also covers our corporate affiliates=
+, including X, Cursor, and SpaceX entities.</td>=0A                </tr>=0A=
+              </table>=0A            </td>=0A          </tr>=0A          <t=
+r data-spacer=3D"list"><td height=3D"5" style=3D"background-color:transpare=
+nt; height:5px; font-size:1px; line-height:1px; mso-line-height-rule:exactl=
+y;">&nbsp;</td></tr>=0A          <tr data-module=3D"list.bullet">=0A       =
+     <td class=3D"px-base">=0A              <table role=3D"presentation" wi=
+dth=3D"100%" cellpadding=3D"0" cellspacing=3D"0" border=3D"0">=0A          =
+      <tr>=0A                  <td class=3D"list-marker text-base text-prim=
+ary" valign=3D"top" style=3D"background-color:transparent; width:21px; font=
+-size:16px; line-height:21px; color:#000000; mso-line-height-rule:exactly;"=
+>=E2=80=A2</td>=0A                  <td class=3D"text-base text-primary" va=
+lign=3D"top" style=3D"background-color:transparent; font-size:16px; line-he=
+ight:21px; color:#000000; mso-line-height-rule:exactly;">=0A<strong>User co=
+ntent and agentic actions:</strong> We=E2=80=99ve updated our Terms to bett=
+er reflect that you are responsible for your use of the Service, including =
+Inputs, Outputs, and features that perform autonomous actions on your behal=
+f, as well as made updates to our data retention policies for certain inact=
+ive users.</td>=0A                </tr>=0A              </table>=0A        =
+    </td>=0A          </tr>=0A          <tr data-spacer=3D"list"><td height=
+=3D"5" style=3D"background-color:transparent; height:5px; font-size:1px; li=
+ne-height:1px; mso-line-height-rule:exactly;">&nbsp;</td></tr>=0A          =
+<tr data-module=3D"list.bullet">=0A            <td class=3D"px-base">=0A   =
+           <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" ce=
+llspacing=3D"0" border=3D"0">=0A                <tr>=0A                  <t=
+d class=3D"list-marker text-base text-primary" valign=3D"top" style=3D"back=
+ground-color:transparent; width:21px; font-size:16px; line-height:21px; col=
+or:#000000; mso-line-height-rule:exactly;">=E2=80=A2</td>=0A               =
+   <td class=3D"text-base text-primary" valign=3D"top" style=3D"background-=
+color:transparent; font-size:16px; line-height:21px; color:#000000; mso-lin=
+e-height-rule:exactly;">=0A<strong>Additional products and features:</stron=
+g> The Service may include third-party products and additional SpaceXAI off=
+erings with supplemental terms. Those offerings are part of the Service.</t=
+d>=0A                </tr>=0A              </table>=0A            </td>=0A =
+         </tr>=0A=0A          <tr data-spacer=3D"list"><td height=3D"5" sty=
+le=3D"background-color:transparent; height:5px; font-size:1px; line-height:=
+1px; mso-line-height-rule:exactly;">&nbsp;</td></tr>=0A          <tr data-m=
+odule=3D"list.bullet">=0A            <td class=3D"px-base">=0A             =
+ <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=
+=3D"0" border=3D"0">=0A                <tr>=0A                  <td class=
+=3D"list-marker text-base text-primary" valign=3D"top" style=3D"background-=
+color:transparent; width:21px; font-size:16px; line-height:21px; color:#000=
+000; mso-line-height-rule:exactly;">=E2=80=A2</td>=0A                  <td =
+class=3D"text-base text-primary" valign=3D"top" style=3D"background-color:t=
+ransparent; font-size:16px; line-height:21px; color:#000000; mso-line-heigh=
+t-rule:exactly;">=0A<strong>For recipients of the Service in the European E=
+conomic Area, United Kingdom, or Switzerland:</strong> In addition to the c=
+hanges described above, disputes will be governed by Irish law and, to the =
+extent permitted by law, brought in the courts of Ireland. The choice of Ir=
+ish law does not take away protections that cannot be waived under the law =
+of the country where you live.</td>=0A                </tr>=0A             =
+ </table>=0A            </td>=0A          </tr>=0A=0A          <tr data-spa=
+cer=3D"lg"><td height=3D"21" style=3D"background-color:transparent; height:=
+21px; font-size:1px; line-height:1px; mso-line-height-rule:exactly;">&nbsp;=
+</td></tr>=0A=0A          <tr data-module=3D"paragraph">=0A            <td =
+class=3D"px-base">=0A              <div class=3D"text-base text-primary" st=
+yle=3D"background:transparent;">We encourage you to read these changes in f=
+ull since they govern your interactions and/or use of SpaceXAI services. Th=
+e current Terms are available at <a href=3D"https://click.email.grok.com/f/=
+a/M_4kXXFzIl1WXe2srjYa9g~~/AAQRxRA~/zJTiSn27sj40xhWfzFMPRxNn7h0x5kbynaF7w_f=
+EDBV_PAa7jmvsbVKk9X7bXWoNieqMUGpFOZL_IJzIMjJ5fgWo-mQHZLOkCNzWW5cnoRY448-uSx=
+lKk-EYx5jMSIVDEoZJ-sj97j53nzj-6dkU807C4RH3EoqFmMKVNefANrv6Coxld6uIa5wn3jkUL=
+84onrjcORqjhcO1hw3SeTwvim9eV-_REZjeq9mVcAmsA_wGFXs5BC_2k-gV10cAkrRfrnc-kJDg=
+LnpHFVq82M5IWEeJS--tyLhoQH6D5_UchdANh_6FRpxFE2E6HNVGfGuefNCgyJPGh0yUxTDaQpF=
+iPw~~" class=3D"body-link" target=3D"_blank" style=3D"text-decoration:under=
+line;color:#000000">https://x.ai/legal/terms-of-service</a>. By continuing =
+to use our services, you acknowledge and agree to our updated Terms of Serv=
+ice.</div>=0A            </td>=0A          </tr>=0A          <tr data-space=
+r=3D"md"><td height=3D"16" style=3D"background-color:transparent; height:16=
+px; font-size:1px; line-height:1px; mso-line-height-rule:exactly;">&nbsp;</=
+td></tr>=0A          <tr data-module=3D"paragraph">=0A            <td class=
+=3D"px-base">=0A              <div class=3D"text-base text-primary" style=
+=3D"background:transparent;">If you have any questions or concerns, you can=
+ contact us at <a href=3D"mailto:support@x.ai" class=3D"body-link" style=3D=
+"text-decoration:underline;color:#000000">support@x.ai</a>.</div>=0A       =
+     </td>=0A          </tr>=0A=0A          <tr data-spacer=3D"md"><td heig=
+ht=3D"16" style=3D"background-color:transparent; height:16px; font-size:1px=
+; line-height:1px; mso-line-height-rule:exactly;">&nbsp;</td></tr>=0A=0A   =
+       <tr data-module=3D"paragraph">=0A            <td class=3D"px-base">=
+=0A              <div class=3D"text-base text-primary" style=3D"background:=
+transparent;">Thank you,<br>SpaceXAI</div>=0A            </td>=0A          =
+</tr>=0A=0A          <tr data-spacer=3D"xl"><td height=3D"32" style=3D"back=
+ground-color:transparent; height:32px; font-size:1px; line-height:1px; mso-=
+line-height-rule:exactly;">&nbsp;</td></tr>=0A=0A          <tr data-module=
+=3D"cta.primary">=0A            <td class=3D"px-base">=0A              <!--=
+[if mso]>=0A              <v:roundrect xmlns:v=3D"urn:schemas-microsoft-com=
+:vml" xmlns:w=3D"urn:schemas-microsoft-com:office:word" href=3D"https://cli=
+ck.email.grok.com/f/a/nM5YumkPXOXano-7R3tMPg~~/AAQRxRA~/zJTiSn27sj40xhWfzFM=
+PRxNn7h0x5kbynaF7w_fEDBV_PAa7jmvsbVKk9X7bXWoNEtMM4cbnqlpN-OG3Y-sQcRmvhqgzSo=
+pn0xObBlIwxWCJC03RgxdOsPZqavMdYGxbvV7KD9yI4QpoqdhTB1YCos-4PWVFdG3AWoH6eicu-=
+NGDmQ0G3kLbcckaAro2FqZd8Zt5CSdWY0Mim01LAh3WIQqJlwKrqIH5QPD7tcyX3oYYHI6FTILc=
+eeblq_zoomfgS4UxGEILi6j0oulq7vofxcxb96PyJGigAaW3_kvDZ-mIpHv2MTxjJneBEHUI9os=
+R0b9r2HFiJY7O1Yb46qR30Q~~" style=3D"height:43px; v-text-anchor:middle; widt=
+h:164px;" arcsize=3D"50%" stroked=3D"t" strokecolor=3D"#FFFFFF" strokeweigh=
+t=3D"1px" fillcolor=3D"#000000">=0A                <w:anchorlock/>=0A      =
+          <center style=3D"color:#ffffff; mso-color-alt:auto; font-family:A=
+rial, Helvetica, sans-serif; font-size:16px; line-height:19px;">Read the Te=
+rms</center>=0A              </v:roundrect>=0A              <![endif]-->=0A=
+              <!--[if !mso]><!-->=0A              <table role=3D"presentati=
+on" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" style=3D"border-collap=
+se:separate; border-spacing:0;">=0A                <tr>=0A                 =
+ <td align=3D"left" bgcolor=3D"#000000" class=3D"btn-primary-td" style=3D"b=
+ackground-color:#000000; border:1px solid #000000; border-radius:100px; pad=
+ding:11px 18px;">=0A                    <a href=3D"https://click.email.grok=
+.com/f/a/kXVEsS_Hd3dZs3jZPFBGGw~~/AAQRxRA~/zJTiSn27sj40xhWfzFMPRxNn7h0x5kb=
+ynaF7w_fEDBV_PAa7jmvsbVKk9X7bXWoNW9YLOwtapMQX90dr75i8BuL9_5G119s24w3V7lGOeL=
+kiiZ_T0S86JFecNkla_zVDD87eGx2jhR2RGpWVGhUr30xnkPey1w26z0LvU86LR3jHGlylU_ccV=
+qtsOGbTMZTCmatvR13XX-fO0BYbYRNtP7I_EzGRiFQ4Qa_t8Td04B-gzORzjgUkoanl_Od4LH24=
+r5pSRvp40bZ74SjW0ZACjrxxWYmcL6qnVvYLEYrz7BZh7MbrdRbVGsC40euoexjGbr1h9reAZSc=
+ROePQJEUKNQ~~" class=3D"btn-primary-a" style=3D"background-color:#000000; c=
+olor:#ffffff; display:inline-block; font-size:16px; line-height:19px; text-=
+decoration:none; mso-line-height-rule:exactly;">=0A                      <s=
+pan style=3D"color:#ffffff;">Read the Terms</span>=0A                    </=
+a>=0A                  </td>=0A                </tr>=0A              </tabl=
+e>=0A              <!--<![endif]-->=0A              </td>=0A          </tr>=
+=0A=0A          <tr>=0A    <td class=3D"px-base" style=3D"padding-top:52px;=
+">=0A      <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" ce=
+llspacing=3D"0" border=3D"0">=0A        <tr>=0A          <td class=3D"divid=
+er-cell" style=3D"border-top:1px solid #E0DFDD; font-size:1px; line-height:=
+1px;">&nbsp;</td>=0A        </tr>=0A      </table>=0A    </td>=0A  </tr>=0A=
+  <tr>=0A    <td class=3D"px-base" style=3D"padding-top:42px; padding-botto=
+m:72px;">=0A      <!--[if mso]>=0A  <a href=3D"https://click.email.grok.com=
+/f/a/X6a9LpEMWzf0jznXz2toHw~~/AAQRxRA~/ZKyoSFbF5-THuHYJENtJ3_WSRukO-u2VhDa3=
+BG8rBjUI3yiOJHesVWhOQfJu-8C3kuQDIADW0Xi4Sm_yqaNcpkPn3bqy78R8NDbruPRQNNpjjeu=
+7woiT2GSMdXKGQZhM8amarmdzFjd8Bed_8ShOrl5-rVbJvhBYGDbNXSktwb-fDGi3pmSXsR2JIv=
+gZgOfGXNj9TT0jC6NXOUP9jip5F7Cn1BY0PWZWL1BcTbcqI372BYvo0L8nk-HOde2CDlIuyWsWd=
+QacVmC_3ruN_w6nHaeoqk9RXqqryba7troUo3U~" style=3D"text-decoration:none;" ta=
+rget=3D"_blank">=0A    <img src=3D"https://braze-images.com/appboy/communic=
+ation/assets/image_assets/images/6a96a3020e19890088ae67cd/original.png=3F17=
+88257026" width=3D"120" height=3D"15" alt=3D"SpaceXAI" style=3D"display:blo=
+ck; width:120px; height:15px; border:0; margin-left:-1px;">=0A  </a>=0A  <!=
+[endif]-->=0A  <!--[if !mso]><!-->=0A  <a href=3D"https://click.email.grok.=
+com/f/a/wMhFYKwQydA4bN7BZ2X3Uw~~/AAQRxRA~/ZKyoSFbF5-THuHYJENtJ3w2gV7D0-4SlJ=
+icKe9-BmqegkHlMOBeZghXXhv3nSpII3mz--AQgtSPEewxmXXGNekfV-_Sn9OF_Tlx_UGN7luQh=
+Q48eKWNMhOCX5rVQXJM32s_nJ0Pa5PtuSzzHusVx_n8_hY-K04BmcSmQ15VxHFLV5crhsz9YyeC=
+stdmuW2aeaMCNHD6mVOXc0M430H1CVeIlOPlD9gbDzfhG5jnKM4daXYOeBAL-V_1DtDBXZZ9fry=
+KUM5ioVRJbfQuqIkLGzKLMEs5Su2wuoPklmELt1dA~" style=3D"text-decoration:none; =
+display:inline-block;" target=3D"_blank">=0A    <img class=3D"footer-logo-s=
+afe" src=3D"https://braze-images.com/appboy/communication/assets/image_asse=
+ts/images/6a96a3020e19890088ae67cd/original.png=3F1788257026" width=3D"120"=
+ alt=3D"SpaceXAI" style=3D"display:block; width:120px; height:auto; border:=
+0; margin-left:-1px;">=0A    <img class=3D"footer-logo-white" src=3D"https:=
+//braze-images.com/appboy/communication/assets/image_assets/images/6a96a38d=
+7c0b1800880ae832/original.png=3F1788257165" width=3D"120" alt=3D"" style=3D=
+"display:none; width:120px; height:auto; border:0; margin-left:-1px;">=0A  =
+</a>=0A  <!--<![endif]-->=0A      <table role=3D"presentation" width=3D"100=
+%" cellpadding=3D"0" cellspacing=3D"0" border=3D"0">=0A        <tr><td heig=
+ht=3D"21" style=3D"font-size:1px; line-height:1px;">&nbsp;</td></tr>=0A    =
+  </table>=0A      <div class=3D"footer-text" style=3D"font-size:14px; line=
+-height:21px; color:#808080; -webkit-text-fill-color:#808080; mso-line-heig=
+ht-rule:exactly;">=0A        <a href=3D"https://click.email.grok.com/f/a/C6=
+VwJNw70g0gYWOLCUtiag~~/AAQRxRA~/t4YpU0tsbyK4PWm4GU1CBYc5FubzpGj0xJmgR8fgwJw=
+dORqfz9GWzCYfCZaLp8lUERmz2-MeqWHll6vHnxmh8aOhTLpdaMQoOrwbXuaZNKDnedFrs8IOyN=
+CG0W33SFUpb2MNqdqYgstQ9qUThVBt8O1QQKUCJ9ftAMMwCaw_V4d5byTKhqXeIpnPivh_LUKAS=
+cXxfxj29V_xNQgC0eTSx-JviwSSGyLiTnr7JhWJSttHUSZcPDMlChBX-GOrV71m78ndu-v-U6eV=
+NaSAxOEsRhKO_FQVf4p1KFXYuZhoXxYYIgLQ8scLOZFoiR01vrWT" class=3D"footer-link"=
+ style=3D"color:#808080; -webkit-text-fill-color:#808080; text-decoration:n=
+one;"><span style=3D"color:#808080; -webkit-text-fill-color:#808080; text-d=
+ecoration:underline;">Download Cursor</span></a> =C2=B7=0A        <a href=
+=3D"https://click.email.grok.com/f/a/bBSl-LmpfHrGdKdTqzZWfg~~/AAQRxRA~/hxEp=
+T6gIklsr0Q_EOgDJ_Qp0DB3Imjp_G6zl_a1eS_UHmzdCkkQy3sZgyGrY38CCotWPhq4cXF8Bbq7=
+iYtiP4986EjZCPBJZg_-MJbnJDoH9V_7BeL730LqHdbc5Fj_Ln_qEsB7YaWh4kWlKapB5ojq1Tx=
+_IvyDSi9lypM0nhutkBGQmk7QzhQyRYSxiGGZAjn4yzbNmpXqviXVXdmK3TLoLZg1rZls6sk3xl=
+S7nAi4TtyFN3WAa1JEb4MrRVCeWTm2fMl3NAJxRVE_Ku00O-pg1Sb-Xndj-zbKv4OnZCYs~" cl=
+ass=3D"footer-link" style=3D"color:#808080; -webkit-text-fill-color:#808080=
+; text-decoration:none;"><span style=3D"color:#808080; -webkit-text-fill-co=
+lor:#808080; text-decoration:underline;">Download Grok Bot</span></a> =C2=
+=B7=0A        <a href=3D"https://click.email.grok.com/f/a/oyT14KAwF6_J_v0eN=
+cDPrg~~/AAQRxRA~/7xnbj_fP6EPuZUH2rLlMZGqmJkcsLLhIu6XZU7goR4eBhh65_ZpgOpRCJq=
+iaZZodwmzYXQ1XpjRWnbmQouvEDqQrAajmkaxhClvsAXJqDEpplWn-_K-2ZsqiyAWzqec5RXEPI=
+AmK2OujIeXLkqrZ7lZyMbgTQnQ2Jn9jpXhss6QpseSz8Xgsh4cfCFHkUxYoUaSPrjZ1IT3meMd1=
+xUss9DoVpbtpUTrOWJBm3gbGzNtTbWNAPSyru1u5jpM0oc0cfxHHemYZhGPUAx2q5LmXZtlQTep=
+jOtOPOhAYrWkWxXOwnQ4y2_qox79iA6TIl0y2" class=3D"footer-link" style=3D"color=
+:#808080; -webkit-text-fill-color:#808080; text-decoration:none;"><span sty=
+le=3D"color:#808080; -webkit-text-fill-color:#808080; text-decoration:under=
+line;">SpaceXAI Console</span></a> =C2=B7=0A        <a href=3D"https://clic=
+k.email.grok.com/f/a/rfMJJPlaMJnpUFpABmB-yg~~/AAQRxRA~/f9oyJSixEVzAIziM5p1B=
+pLgh94qdiwD8atNLaojKrECyEBuzulfw8xwQDJEdjt7aAWmGKFuFvxRinp2WiJrvXCdKlkgp27H=
+QLGomPuc8Vt8IVBrKmb8m2uVTbX1Xo1uePcP9-NB_aiWsc-WoQdaLy32whm594UxuZ0W70saBdA=
+p-4np9JI-4VUNOaQlNRwHpTiwufjt-yUqj7uiqByjCFdHqGzvdi4avo_WJuQOpZnIf-r6Ttafho=
+rSKGNWNNWUGnT8mIfwVjZetG06LRsaMcxHKC-g4heIdhUul5THUPOPWWq-85MsOp8Tc1Bo3Faag=
+" class=3D"footer-link" style=3D"color:#808080; -webkit-text-fill-color:#80=
+8080; text-decoration:none;"><span style=3D"color:#808080; -webkit-text-fil=
+l-color:#808080; text-decoration:underline;">SpaceXAI Docs</span></a>=0A   =
+   </div>=0A      <table role=3D"presentation" width=3D"100%" cellpadding=
+=3D"0" cellspacing=3D"0" border=3D"0">=0A        <tr><td height=3D"32" styl=
+e=3D"font-size:1px; line-height:1px;">&nbsp;</td></tr>=0A      </table>=0A =
+     <div class=3D"footer-text" style=3D"font-size:14px; line-height:18px; =
+color:#808080; -webkit-text-fill-color:#808080; mso-line-height-rule:exactl=
+y;">=0A        <span style=3D"color:#808080; -webkit-text-fill-color:#80808=
+0;">=C2=A9 2026 xAI LLC.</span><br>=0A        <a class=3D"footer-address" h=
+ref=3D"https://click.email.grok.com/f/a/beJKd9G8P9UogX9yUb03nw~~/AAQRxRA~/t=
+OZ_ZnnRPgp-vY_yGKbdZGVQLkzfdu_DUZeRVgzCwfmDHM9QkUDLnUtCMTw0gQ1k-hlf9jRYsF0P=
+iRcTYlHI3SOQx8g9AApr0SAfThzkqAxRmJoeP6Gn9yUIgLiM9bLMy4d-ACxtZx_94NCW7CzuLVB=
+q1u06daEyIiObgMlo4pvXxk0m1lFYIITvEn7vI-0gIQO4IWI2I-RuXhh8WRPR2TdDy6ofN8lUsc=
+QoR0598K66do3CPiANP2Q5xeltupVCM6Zyd79YQkF9I3S2DoyHJ5cquZQ71qYe7fjAz2g4t926a=
+kBgKvPIuTZt8W9G4PIj89rC9XhAv7SsQz0pWphfqpOeYVf68R8aQEKjjXiKMDPm1_KxHkLdhS3H=
+DtI0VgYGvMem4GRjS6weRXHPqVRJzg~~" style=3D"color:#808080; -webkit-text-fill=
+-color:#808080; text-decoration:none;" target=3D"_blank"><span style=3D"col=
+or:#808080; -webkit-text-fill-color:#808080; text-decoration:none;">1450 Pa=
+ge Mill Rd., Palo Alto, CA 94=E2=80=8C304.</span></a>=0A      </div>=0A    =
+</td>=0A  </tr>=0A=0A=0A        </table>=0A        <!--[if mso]>=0A        =
+</td></tr></table>=0A        <![endif]-->=0A        </td>=0A    </tr>=0A  <=
+/table>=0A</body>=0A=0A</html>
+--_----7NkDPAU6vm+9hSIgT646gA===_9A/9F-64049-DBC07BA6--
+

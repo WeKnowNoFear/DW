@@ -1,0 +1,72 @@
+From: Berte <noreply@berte.io>
+To: customer@example.com
+Subject: Your Berte trial ends tomorrow
+Date: Thu, 15 Oct 2026 16:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>Your trial ends tomorrow</title>
+</head>
+<body style="margin:0;padding:0;background-color:#FFF7ED;">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;">Your Berte free trial ends tomorrow. Choose a plan to keep your progress.</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#FFF7ED;">
+<tr>
+<td align="center" style="padding:24px 12px;">
+<table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:600px;background-color:#FFFFFF;border-radius:8px;">
+<tr>
+<td style="padding:28px 32px 0 32px;font-family:Arial,Helvetica,sans-serif;font-size:20px;font-weight:bold;color:#B45309;">Berte</td>
+</tr>
+<tr>
+<td style="padding:20px 32px 0 32px;font-family:Arial,Helvetica,sans-serif;font-size:26px;line-height:32px;font-weight:bold;color:#111827;">Your trial ends tomorrow</td>
+</tr>
+<tr>
+<td style="padding:14px 32px 0 32px;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:24px;color:#4B5563;">
+Hi {{first_name}}, your free trial of Berte ends on {{trial_end_date}}. After that, your account switches to read-only and new lessons are paused.
+</td>
+</tr>
+<tr>
+<td style="padding:20px 32px 0 32px;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:24px;color:#374151;">
+<strong>Keep going with:</strong>
+<ul style="margin:8px 0 0 0;padding-left:20px;">
+<li>Live coding projects and code reviews</li>
+<li>Your saved progress and portfolio</li>
+<li>Mentor office hours every week</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td align="left" style="padding:24px 32px 0 32px;">
+<table role="presentation" cellpadding="0" cellspacing="0" border="0">
+<tr>
+<td align="center" bgcolor="#EA580C" style="border-radius:6px;">
+<a href="https://berte.io/plans" target="_blank" style="display:inline-block;padding:13px 26px;font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:#FFFFFF;text-decoration:none;">Choose a plan</a>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td style="padding:24px 32px 28px 32px;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:21px;color:#4B5563;">
+Not ready yet? Reply to this email and we will extend your trial by a week.
+</td>
+</tr>
+<tr>
+<td style="padding:20px 32px;background-color:#FAFAF9;border-radius:0 0 8px 8px;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:18px;color:#78716C;">
+You are receiving this email because you started a trial on Berte.<br>
+{{company_address}}<br>
+<a href="https://berte.io/account/email-preferences" style="color:#78716C;">Manage email preferences</a>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</body>
+</html>

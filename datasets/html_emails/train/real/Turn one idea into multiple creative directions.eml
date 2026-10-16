@@ -1,0 +1,424 @@
+Delivered-To: sasacuvahin269@gmail.com
+Received: by 2002:a05:7208:210a:b0:10d:ced4:6daf with SMTP id w10csp2717084rbw;
+        Sun, 27 Sep 2026 20:36:47 -0700 (PDT)
+X-Received: by 2002:a05:6a21:e104:b0:3d7:eb3e:1c58 with SMTP id adf61e73a8af0-3de0e7136famr10349823637.8.1790566607456;
+        Sun, 27 Sep 2026 20:36:47 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1790566607; cv=none;
+        d=google.com; s=arc-20260327;
+        b=rLnXbOSpDt5FLFFMg+n4HRWAKQEbAqfb6b9O7OW/8IgtUcDVHx0GMopCI15SIXrjRJ
+         cpUmLszlnvXAjw874BgKSy12O0Se+yaav1TuhNo5EAqmrToNJLJXR+2tKF6pFibPnkK0
+         kalL5CELIHOppkBXhG3tQDdqkAbe5MgNmAOTZGjzq9RLS5YJl7wboTZrT9yqP8UL7b98
+         3H6o+0n+PzG8Ee762KQsRtKqLOoKeaM45/dvsh83y7ZbhvoqjZMbZ3OWXDAIumBsyamj
+         Cuh7FRVPiR00Edp58TfWN7Aopea0RkCoj1Cw6Lx9KfDgiFN/cD5pprvtItKKAlt4iX9E
+         zV0g==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=feedback-id:list-unsubscribe-post:list-unsubscribe:message-id
+         :content-transfer-encoding:mime-version:subject:to:from:date
+         :dkim-signature:dkim-signature;
+        bh=a7QHXLJBhUPBP5hS/nsLG4iEzuFsKDEBH5KOrRLS99E=;
+        fh=MC6kh9XPLNhTtMy0ttcNwTqGCMd1RoPQz4K/YcbMwp4=;
+        b=ilAH6vo0KLg7GnXgMf0iqDKRtZ4oZIaRBzNuPMNq77MCanSqvExNyao1C+JV52lM8n
+         p79eSaj+dW+93/qU7QJjzCIi5ySITuR2fbmNFP0MSAJ0wlx2wuXdnzYcwW3lOQPHMxYW
+         DFiwd5OYGiAVOYkGxgu5HRBzMSNqhxASO6v5WFafzbAhjNgWgO+LoqnrF0x1dTDTCaks
+         0ozbQn77C78PnRwXPJAp9lsh3zfqxcIiTFZa7pCzNL2xvC8OR0oVZK4aeFy3JWTfkku+
+         ptup1oDqqsTErBAlukcP0+qSwtW8k7gIVf8iRbdB5LPzt7aUOFmFnKrtsE6mvZHqeDZB
+         yXDw==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@whatsnew.sider.ai header.s=ljnuohebke6pr2jdwbocvtxqfdhplnge header.b=N5SbhK9M;
+       dkim=pass header.i=@amazonses.com header.s=hsbnp7p3ensaochzwyq5wwmceodymuwv header.b=Cufke9cr;
+       spf=pass (google.com: domain of 010101a0e61627e9-7c75be8e-d82a-4c77-b756-61463a561f8e-000000@reply.whatsnew.sider.ai designates 69.169.237.192 as permitted sender) smtp.mailfrom=010101a0e61627e9-7c75be8e-d82a-4c77-b756-61463a561f8e-000000@reply.whatsnew.sider.ai;
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=whatsnew.sider.ai
+Return-Path: <010101a0e61627e9-7c75be8e-d82a-4c77-b756-61463a561f8e-000000@reply.whatsnew.sider.ai>
+Received: from b237-192.smtp-out.us-west-2.amazonses.com (b237-192.smtp-out.us-west-2.amazonses.com. [69.169.237.192])
+        by mx.google.com with ESMTPS id 41be03b00d2f7-cc7877e0d57si14309619a12.156.2026.09.27.20.36.47
+        for <sasacuvahin269@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Sun, 27 Sep 2026 20:36:47 -0700 (PDT)
+Received-SPF: pass (google.com: domain of 010101a0e61627e9-7c75be8e-d82a-4c77-b756-61463a561f8e-000000@reply.whatsnew.sider.ai designates 69.169.237.192 as permitted sender) client-ip=69.169.237.192;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@whatsnew.sider.ai header.s=ljnuohebke6pr2jdwbocvtxqfdhplnge header.b=N5SbhK9M;
+       dkim=pass header.i=@amazonses.com header.s=hsbnp7p3ensaochzwyq5wwmceodymuwv header.b=Cufke9cr;
+       spf=pass (google.com: domain of 010101a0e61627e9-7c75be8e-d82a-4c77-b756-61463a561f8e-000000@reply.whatsnew.sider.ai designates 69.169.237.192 as permitted sender) smtp.mailfrom=010101a0e61627e9-7c75be8e-d82a-4c77-b756-61463a561f8e-000000@reply.whatsnew.sider.ai;
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=whatsnew.sider.ai
+DKIM-Signature: v=1; a=rsa-sha256; q=dns/txt; c=relaxed/simple;
+	s=ljnuohebke6pr2jdwbocvtxqfdhplnge; d=whatsnew.sider.ai;
+	t=1790566607;
+	h=Date:From:To:Subject:MIME-Version:Content-Type:Content-Transfer-Encoding:Message-ID:List-Unsubscribe:List-Unsubscribe-Post;
+	bh=s6JBEGlHi84r+D1A+fIzkRpEmCui5ajxOoPi4izEIyM=;
+	b=N5SbhK9MhtKrT1HsBytDddFEzxR7HdbRbhBQGYs1ZMi8OAn/JqBIyg8r/PvvWd33
+	6MdgGjR5181FXPo31ctdpISqJBzOdsbD63PQihYYAvgtH+ZUft6HRLg+RvHGYoDXuvM
+	2++/FyTM8FdwdZZBxPgx3q4565Nw5S1FC6yiPz1Cu/8KFQE2zeKvhaXK89aOXJX/c8R
+	VOyZT8o72ceg8oF7zWC5XqhdxyXjaERXcignCwv6YVmfKQEbw1qpSuIvJXXU7w9pLsn
+	PE1APD3+jKrkclHhNNCtV+eSYNIpU938wMZDTGh4UKa0O6Yxp9hGOQRx8KFM/KRHzlx
+	2ThYvK8QEw==
+DKIM-Signature: v=1; a=rsa-sha256; q=dns/txt; c=relaxed/simple;
+	s=hsbnp7p3ensaochzwyq5wwmceodymuwv; d=amazonses.com; t=1790566607;
+	h=Date:From:To:Subject:MIME-Version:Content-Type:Content-Transfer-Encoding:Message-ID:List-Unsubscribe:List-Unsubscribe-Post:Feedback-ID;
+	bh=s6JBEGlHi84r+D1A+fIzkRpEmCui5ajxOoPi4izEIyM=;
+	b=Cufke9crxH+guJgruRgr0WjaWl7EvrjjbTfCB5bETVNs+APz7ScSEOBICheBhtts
+	yH5OlTVAHbXJ+hdwFrZGto56pE7Yhkki3tm7JWSMZJJxuNjNvl43KQkfQ3oTuRnoELC
+	vHxqBe910++GpxrjxDQaPj/2q2yz2GM78PR0I+Tw=
+Date: Mon, 28 Sep 2026 03:36:46 +0000
+From: Sider AI <noreply@whatsnew.sider.ai>
+To: sasacuvahin269@gmail.com
+Subject: Turn one idea into multiple creative directions
+MIME-Version: 1.0
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+Message-ID: <010101a0e61627e9-7c75be8e-d82a-4c77-b756-61463a561f8e-000000@us-west-2.amazonses.com>
+List-Unsubscribe: <mailto:unsubscribe-010101a0e61627e9-7c75be8e-d82a-4c77-b756-61463a561f8e-000000@us-west-2.amazonses.com?subject=https://o.us-west-2.user-subscription.com/oc/a8815d94-076a-4a94-9c7e-817ffcddac01/c5468a93-aeaf-4b7b-ba89-1eb587fd94b0/010101a0e61627e9-7c75be8e-d82a-4c77-b756-61463a561f8e-000000%3Ft%3D5a2b61fc-0618-49a7-863c-e0dc5d2203fe>, <https://o.us-west-2.user-subscription.com/oc/a8815d94-076a-4a94-9c7e-817ffcddac01/c5468a93-aeaf-4b7b-ba89-1eb587fd94b0/010101a0e61627e9-7c75be8e-d82a-4c77-b756-61463a561f8e-000000?t=5a2b61fc-0618-49a7-863c-e0dc5d2203fe>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Feedback-ID: ::1.us-west-2.m/D13xGAYGR8PRBKkKajE5L0Lkxv7CepPlo6KLWm5lE=:AmazonSES
+X-SES-Outgoing: 2026.09.28-69.169.237.192
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.=
+w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns=3D"http://www.w3.org/1999/xhtml">
+<head>
+  <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8" =
+/>
+  <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D=
+1.0" />
+  <meta name=3D"x-apple-disable-message-reformatting" content=3D"" />
+  <title>Turn one idea into multiple creative directions</title>
+
+  <style type=3D"text/css">
+    body, table, td, a {
+      -webkit-text-size-adjust: 100%;
+      -ms-text-size-adjust: 100%;
+    }
+
+    table, td {
+      mso-table-lspace: 0pt;
+      mso-table-rspace: 0pt;
+    }
+
+    img {
+      border: 0;
+      outline: none;
+      text-decoration: none;
+    }
+
+    @media only screen and (max-width: 480px) {
+      .outer {
+        padding: 20px 16px !important;
+      }
+
+      .brand {
+        font-size: 22px !important;
+      }
+
+      .stat-value {
+        font-size: 14px !important;
+      }
+
+      .stat-label {
+        font-size: 11px !important;
+        line-height: 15px !important;
+      }
+
+      .stat {
+        padding-left: 8px !important;
+        padding-right: 8px !important;
+      }
+
+      .hero {
+        width: 100% !important;
+        height: auto !important;
+      }
+    }
+  </style>
+</head>
+
+<body style=3D"margin: 0; padding: 0; background-color: #ffffff; font-famil=
+y: Arial, Helvetica, sans-serif; font-size: 16px; line-height: 24px; color:=
+ #151620;">
+
+  <!-- Preheader -->
+  <div style=3D"display: none; font-size: 1px; line-height: 1px; max-height=
+: 0; max-width: 0; opacity: 0; overflow: hidden; mso-hide: all;">
+    Explore several creative directions from one brief with Sider Canvas.
+  </div>
+
+  <!-- SES open tracking -->
+  <img alt=3D"" src=3D"https://r.mail3.sider.ai/CI0/010101a0e61627e9-7c75be=
+8e-d82a-4c77-b756-61463a561f8e-000000/XNlkCF-Vy-WbffdO-Q3388c_x8orlmmFdHBSz=
+olzrHI=3D452" style=3D"display: none; width: 1px; height: 1px;">
+
+
+  <table role=3D"presentation" width=3D"100%" border=3D"0" cellpadding=3D"0=
+" cellspacing=3D"0" style=3D"width: 100%; background-color: #ffffff;">
+    <tr>
+      <td class=3D"outer" align=3D"center" style=3D"padding: 24px 32px;">
+
+        <!--[if mso]>
+        <table role=3D"presentation" width=3D"650" border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0">
+          <tr>
+            <td>
+        <![endif]-->
+
+        <table role=3D"presentation" width=3D"100%" border=3D"0" cellpaddin=
+g=3D"0" cellspacing=3D"0" style=3D"width: 100%; max-width: 650px; margin: 0=
+ auto;">
+
+          <!-- Brand header -->
+          <tr>
+            <td align=3D"center" style=3D"padding: 0 0 20px; border-bottom:=
+ 1px solid #eeeeef;">
+              <table role=3D"presentation" border=3D"0" cellpadding=3D"0" c=
+ellspacing=3D"0" style=3D"margin: 0 auto;">
+                <tr>
+                  <td valign=3D"middle" style=3D"padding-right: 6px;">
+                    <img
+                      src=3D"https://sider.ai/assets/website/logo.png"
+                      width=3D"32"
+                      height=3D"32"
+                      alt=3D""
+                      style=3D"display: block;"
+                    />
+                  </td>
+
+                  <td class=3D"brand" valign=3D"middle" style=3D"font-size:=
+ 28px; line-height: 32px; font-weight: 700; color: #0a0a0a;">
+                    Sider
+                  </td>
+
+                  <td class=3D"stat" valign=3D"middle" style=3D"padding: 0 =
+12px;">
+                    <div class=3D"stat-value" style=3D"font-size: 16px; lin=
+e-height: 21px; font-weight: 800; color: #0a0a0a;">
+                      2025
+                    </div>
+                    <div class=3D"stat-label" style=3D"font-size: 14px; lin=
+e-height: 20px; color: #242637; white-space: nowrap;">
+                      Editor=E2=80=99s pick
+                    </div>
+                  </td>
+
+                  <td class=3D"stat" valign=3D"middle" style=3D"padding: 0 =
+12px; border-left: 1px solid #e8e9ec;">
+                    <div class=3D"stat-value" style=3D"font-size: 16px; lin=
+e-height: 21px; font-weight: 800; color: #0a0a0a;">
+                      10M+
+                    </div>
+                    <div class=3D"stat-label" style=3D"font-size: 14px; lin=
+e-height: 20px; color: #242637; white-space: nowrap;">
+                      Active users
+                    </div>
+                  </td>
+
+                  <td class=3D"stat" valign=3D"middle" style=3D"padding: 0 =
+0 0 12px; border-left: 1px solid #e8e9ec;">
+                    <div class=3D"stat-value" style=3D"font-size: 16px; lin=
+e-height: 21px; font-weight: 800; color: #0a0a0a;">
+                      100K+
+                    </div>
+                    <div class=3D"stat-label" style=3D"font-size: 14px; lin=
+e-height: 20px; color: #242637; white-space: nowrap;">
+                      5-star ratings
+                    </div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Intro copy -->
+          <tr>
+            <td style=3D"padding-top: 20px; font-size: 16px; line-height: 2=
+4px; color: #242637;">
+
+              <p style=3D"margin: 0 0 14px;">
+                Hi User_wtlqwB,
+              </p>
+
+              <p style=3D"margin: 0 0 14px;">
+                Great ideas rarely arrive fully formed.
+              </p>
+
+              <p style=3D"margin: 0 0 14px;">
+                With <strong>Canvas</strong>, you can turn one brief into s=
+everal genuinely different creative directions at once. Choose the format y=
+ou need=E2=80=94<strong>Image, Web page, or Document</strong>=E2=80=94then =
+explore the variations side by side.
+              </p>
+
+            </td>
+          </tr>
+
+          <!-- CTA: placed before the image to keep it above the fold -->
+          <tr>
+            <td align=3D"center" style=3D"padding: 4px 0 22px;">
+              <table role=3D"presentation" border=3D"0" cellpadding=3D"0" c=
+ellspacing=3D"0" style=3D"margin: 0 auto;">
+                <tr>
+                  <td
+                    align=3D"center"
+                    bgcolor=3D"#6128ff"
+                    style=3D"background-color: #6128ff; border-radius: 999p=
+x; mso-padding-alt: 14px 28px;"
+                  >
+                    <a
+                      href=3D"https://r.mail3.sider.ai/CL0/https:%2F%2Fside=
+r.ai%2Fagents%2Fcanvas%3Futm_source=3Dsider%26utm_medium=3Demail%26utm_camp=
+aign=3Dcanvas_launch%26utm_content=3Dwith_image/1/010101a0e61627e9-7c75be8e=
+-d82a-4c77-b756-61463a561f8e-000000/PKbUpU3jyE8yGsesqTF_YUpDd9Pdbq4uBmSnbCi=
+-TTs=3D452"
+                      target=3D"_blank"
+                      style=3D"display: inline-block; padding: 14px 28px; b=
+order: 1px solid #6128ff; border-radius: 999px; background-color: #6128ff; =
+font-family: Arial, Helvetica, sans-serif; font-size: 17px; line-height: 22=
+px; font-weight: 700; color: #ffffff; text-decoration: none; text-align: ce=
+nter; mso-padding-alt: 0;"
+                    >
+                      Open Canvas
+                    </a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Hero image -->
+          <tr>
+            <td style=3D"padding: 0 0 24px;">
+
+              <!-- Replace https://blog-be.sider.ai/api/img/8ZcSezxfBMHXAM4=
+LmfTnr.png with the public URL of canvas-email-hero-final.png -->
+              <img
+                class=3D"hero"
+                src=3D"https://blog-be.sider.ai/api/img/8ZcSezxfBMHXAM4LmfT=
+nr.png"
+                width=3D"650"
+                alt=3D"Sider Canvas turns one brief into five different ima=
+ge directions"
+                style=3D"display: block; width: 100%; max-width: 650px; hei=
+ght: auto; border-radius: 16px;"
+              />
+
+            </td>
+          </tr>
+
+          <!-- Body copy -->
+          <tr>
+            <td style=3D"font-size: 16px; line-height: 24px; color: #242637=
+;">
+
+              <p style=3D"margin: 0 0 14px;">
+                Found a direction you like? Branch from it and keep refinin=
+g.
+              </p>
+
+              <p style=3D"margin: 0 0 14px;">
+                <strong>No more losing promising ideas in a linear chat.</s=
+trong>
+              </p>
+
+              <p style=3D"margin: 22px 0 0;">
+                Thanks,<br />
+                The Sider Team
+              </p>
+
+            </td>
+          </tr>
+
+          <!-- Divider -->
+          <tr>
+            <td style=3D"padding: 28px 0 22px;">
+              <table role=3D"presentation" width=3D"100%" border=3D"0" cell=
+padding=3D"0" cellspacing=3D"0">
+                <tr>
+                  <td style=3D"border-top: 1px solid #e8e9ec; font-size: 1p=
+x; line-height: 1px;">
+                    &#160;
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Social links -->
+          <tr>
+            <td align=3D"center">
+              <table role=3D"presentation" border=3D"0" cellpadding=3D"0" c=
+ellspacing=3D"0" style=3D"margin: 0 auto;">
+                <tr>
+                  <td style=3D"padding: 0 20px;">
+                    <a href=3D"https://r.mail3.sider.ai/CL0/https:%2F%2Fx.c=
+om%2FSider_AI/1/010101a0e61627e9-7c75be8e-d82a-4c77-b756-61463a561f8e-00000=
+0/GLV92Bu3vwbGOEq2Cg7frVa1R45v3ZUhGuhusQU2BgM=3D452" target=3D"_blank">
+                      <img src=3D"https://sider.ai/assets/email/social-medi=
+a/X.png" alt=3D"Sider X" width=3D"20" style=3D"display: block;" />
+                    </a>
+                  </td>
+
+                  <td style=3D"padding: 0 20px;">
+                    <a href=3D"https://r.mail3.sider.ai/CL0/https:%2F%2Fwww=
+.tiktok.com%2F@sider.ai/1/010101a0e61627e9-7c75be8e-d82a-4c77-b756-61463a56=
+1f8e-000000/aeyH9ARrfgxkQCSnK14XKGsoQF5ixU6xRMJ4RIzDjSw=3D452" target=3D"_b=
+lank">
+                      <img src=3D"https://sider.ai/assets/email/social-medi=
+a/TikTok.png" alt=3D"Sider TikTok" width=3D"20" style=3D"display: block;" /=
+>
+                    </a>
+                  </td>
+
+                  <td style=3D"padding: 0 20px;">
+                    <a href=3D"https://r.mail3.sider.ai/CL0/https:%2F%2Fwww=
+.youtube.com%2F@Sider_ai/1/010101a0e61627e9-7c75be8e-d82a-4c77-b756-61463a5=
+61f8e-000000/c5qAKMpNo_Subj7OuUyTkSbfey2NAK0UbqFcKLRZpBo=3D452" target=3D"_=
+blank">
+                      <img src=3D"https://sider.ai/assets/email/social-medi=
+a/YouTube.png" alt=3D"Sider YouTube" width=3D"20" style=3D"display: block;"=
+ />
+                    </a>
+                  </td>
+
+                  <td style=3D"padding: 0 20px;">
+                    <a href=3D"https://r.mail3.sider.ai/CL0/https:%2F%2Fwww=
+.facebook.com%2FSiderAIApp/1/010101a0e61627e9-7c75be8e-d82a-4c77-b756-61463=
+a561f8e-000000/G9IkHCfhG_ZE_lPJabfs877bInK6uBPSgYv62HmvUAM=3D452" target=3D=
+"_blank">
+                      <img src=3D"https://sider.ai/assets/email/social-medi=
+a/Facebook.png" alt=3D"Sider Facebook" width=3D"20" style=3D"display: block=
+;" />
+                    </a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Unsubscribe -->
+          <tr>
+            <td align=3D"center" style=3D"padding-top: 20px; font-size: 14p=
+x; line-height: 21px; color: #82838f;">
+              You=E2=80=99re receiving this because you have a Sider accoun=
+t.<br />
+              <a href=3D"https://r.mail3.sider.ai/CL0/https:%2F%2Fus-west-2=
+.user-subscription.com%2Fuw%2Fa8815d94-076a-4a94-9c7e-817ffcddac01%2Fc5468a=
+93-aeaf-4b7b-ba89-1eb587fd94b0%2F010101a0e61627e9-7c75be8e-d82a-4c77-b756-6=
+1463a561f8e-000000/1/010101a0e61627e9-7c75be8e-d82a-4c77-b756-61463a561f8e-=
+000000/YMO0biKWEn4rOGYn61GugKRMMi8PRSDxv0Ra11X1s6c=3D452" style=3D"color: #=
+696b79; text-decoration: underline;">
+                Unsubscribe
+              </a>
+            </td>
+          </tr>
+
+        </table>
+
+        <!--[if mso]>
+            </td>
+          </tr>
+        </table>
+        <![endif]-->
+
+      </td>
+    </tr>
+  </table>
+
+</body>
+</html>

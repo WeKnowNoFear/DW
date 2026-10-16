@@ -1,0 +1,180 @@
+From: Журнал «Соседи» <digest@sosedi-mag.ru>
+To: customer@example.com
+Subject: Дайджест новостей и материалов за неделю
+Date: Sat, 10 Oct 2026 07:00:00 +0300
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html>
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+        <meta property="og:title" content="Дайджест новостей и материалов за неделю" />
+        <title>Дайджест новостей и материалов за неделю</title>
+        <style type="text/css">
+            body { margin: 0; padding: 0; width: 100% !important; -webkit-text-size-adjust: none; }
+            img { border: 0; height: auto; line-height: 100%; outline: none; text-decoration: none; }
+            table td { border-collapse: collapse; }
+            #backgroundTable { height: 100% !important; margin: 0; padding: 0; width: 100% !important; }
+            body, #backgroundTable { background-color: #F5F3EE; }
+            #templateContainer { border: 1px solid #DDD8CC; }
+            h1, .h1 { color: #2B2620; display: block; font-family: Georgia, 'Times New Roman', serif; font-size: 30px; font-weight: bold; line-height: 110%; margin: 0 0 10px 0; text-align: left; }
+            h3, .h3 { color: #2B2620; display: block; font-family: Georgia, 'Times New Roman', serif; font-size: 20px; font-weight: bold; line-height: 120%; margin: 0 0 8px 0; text-align: left; }
+            h4, .h4 { color: #2B2620; display: block; font-family: Georgia, 'Times New Roman', serif; font-size: 17px; font-weight: bold; line-height: 120%; margin: 0 0 8px 0; text-align: left; }
+            #templatePreheader { background-color: #F5F3EE; }
+            .preheaderContent div { color: #7A7264; font-family: Arial, sans-serif; font-size: 11px; line-height: 100%; text-align: left; }
+            .preheaderContent div a { color: #7A4E2D; text-decoration: underline; }
+            #templateHeader { background-color: #FFFFFF; border-bottom: 0; }
+            .headerContent { color: #2B2620; font-family: Georgia, 'Times New Roman', serif; font-size: 34px; font-weight: bold; line-height: 100%; padding: 0; text-align: center; vertical-align: middle; }
+            #headerImage { height: auto; max-width: 600px; }
+            #templateContainer, .bodyContent { background-color: #FFFFFF; }
+            .bodyContent div { color: #4A443A; font-family: Arial, sans-serif; font-size: 15px; line-height: 160%; text-align: left; }
+            .bodyContent div a { color: #7A4E2D; font-weight: bold; text-decoration: underline; }
+            #templateSidebar { background-color: #F9F7F2; border-right: 0; }
+            .sidebarContent div { color: #4A443A; font-family: Arial, sans-serif; font-size: 13px; line-height: 150%; text-align: left; }
+            .sidebarContent div a { color: #7A4E2D; text-decoration: underline; }
+            #templateFooter { background-color: #FFFFFF; border-top: 0; }
+            .footerContent div { color: #8A8273; font-family: Arial, sans-serif; font-size: 12px; line-height: 125%; text-align: left; }
+            .footerContent div a { color: #7A4E2D; text-decoration: underline; }
+            #social { background-color: #F9F7F2; }
+            #social div, #utility div { text-align: center; }
+            #utility { background-color: #FFFFFF; }
+            .sep { border-top: 1px solid #E6E0D2; }
+        </style>
+    </head>
+    <body leftmargin="0" marginwidth="0" topmargin="0" marginheight="0" offset="0">
+        <center>
+            <table border="0" cellpadding="0" cellspacing="0" height="100%" width="100%" id="backgroundTable">
+                <tr>
+                    <td align="center" valign="top">
+                        <table border="0" cellpadding="10" cellspacing="0" width="600" id="templatePreheader">
+                            <tr>
+                                <td valign="top" class="preheaderContent">
+                                    <table border="0" cellpadding="10" cellspacing="0" width="100%">
+                                        <tr>
+                                            <td valign="top">
+                                                <div>Главное за неделю: новая линия маршрутов, интервью с реставраторами и весенние рецепты.</div>
+                                            </td>
+                                            <td valign="top" width="190">
+                                                <div>Письмо не открывается правильно? <br /><a href="https://sosedi-mag.ru/digest/2026-10-10" target="_blank">Открыть в браузере</a>.</div>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                        <table border="0" cellpadding="0" cellspacing="0" width="600" id="templateContainer">
+                            <tr>
+                                <td align="center" valign="top">
+                                    <table border="0" cellpadding="0" cellspacing="0" width="600" id="templateHeader">
+                                        <tr>
+                                            <td class="headerContent">
+                                                <img src="https://cdn.sosedi-mag.ru/mail/digest-header-600.jpg" style="max-width: 600px;" id="headerImage" alt="Журнал «Соседи»" />
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td align="center" valign="top">
+                                    <table border="0" cellpadding="0" cellspacing="0" width="600" id="templateBody">
+                                        <tr>
+                                            <td valign="top" width="200" id="templateSidebar">
+                                                <table border="0" cellpadding="0" cellspacing="0" width="200">
+                                                    <tr>
+                                                        <td valign="top" class="sidebarContent">
+                                                            <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                                                                <tr>
+                                                                    <td valign="top" style="padding: 20px 20px 10px 20px;">
+                                                                        <div><strong>В этом выпуске</strong></div>
+                                                                        <div style="margin-top: 10px;">— <a href="https://sosedi-mag.ru/routes">Новые маршруты осени</a></div>
+                                                                        <div style="margin-top: 6px;">— <a href="https://sosedi-mag.ru/interview">Интервью с реставратором</a></div>
+                                                                        <div style="margin-top: 6px;">— <a href="https://sosedi-mag.ru/recipes">Рецепты на субботу</a></div>
+                                                                        <div style="margin-top: 6px;">— <a href="https://sosedi-mag.ru/events">Афиша на неделю</a></div>
+                                                                    </td>
+                                                                </tr>
+                                                            </table>
+                                                        </td>
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                            <td valign="top">
+                                                <table border="0" cellpadding="0" cellspacing="0">
+                                                    <tr>
+                                                        <td valign="top" class="bodyContent">
+                                                            <table border="0" cellpadding="20" cellspacing="0" width="100%">
+                                                                <tr>
+                                                                    <td valign="top">
+                                                                        <div>
+                                                                            <h1 class="h1">Дайджест за неделю</h1>
+                                                                            <p style="margin: 0 0 18px 0;">Здравствуйте! Собрали для вас самое интересное из материалов журнала за последние семь дней.</p>
+                                                                            <h3 class="h3">Осенние маршруты без машины</h3>
+                                                                            <p style="margin: 0 0 6px 0;">Пять прогулок по городу и за его пределами, которые можно проехать на электричке и пройти пешком. Маршруты проверены редакцией и снабжены картами.</p>
+                                                                            <p style="margin: 0 0 22px 0;"><a href="https://sosedi-mag.ru/routes">Читать маршруты</a></p>
+                                                                            <div class="sep" style="height: 1px; line-height: 1px;">&nbsp;</div>
+                                                                            <h3 class="h3" style="margin-top: 18px;">Как реставраторы спасают старые фасады</h3>
+                                                                            <p style="margin: 0 0 6px 0;">Разговор с Дмитрием Лаптевым о том, почему штукатурку лучше не менять целиком и как найти мастеров, которые работают бережно.</p>
+                                                                            <p style="margin: 0 0 22px 0;"><a href="https://sosedi-mag.ru/interview">Читать интервью</a></p>
+                                                                            <div class="sep" style="height: 1px; line-height: 1px;">&nbsp;</div>
+                                                                            <h4 class="h4" style="margin-top: 18px;">Рецепты на субботу</h4>
+                                                                            <p style="margin: 0 0 22px 0;">Тыквенный суп с имбирём и запечённые яблоки с творогом — простые блюда для холодного вечера. <a href="https://sosedi-mag.ru/recipes">Все рецепты выпуска</a>.</p>
+                                                                            <p style="margin: 0;">Хорошей недели,<br />редакция журнала «Соседи»</p>
+                                                                        </div>
+                                                                    </td>
+                                                                </tr>
+                                                            </table>
+                                                        </td>
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td align="center" valign="top">
+                                    <table border="0" cellpadding="10" cellspacing="0" width="600" id="templateFooter">
+                                        <tr>
+                                            <td valign="top" class="footerContent">
+                                                <table border="0" cellpadding="10" cellspacing="0" width="100%">
+                                                    <tr>
+                                                        <td colspan="2" valign="middle" id="social">
+                                                            <div>
+                                                                &nbsp;<a href="https://vk.com/sosedimag">ВКонтакте</a> | <a href="https://t.me/sosedimag">Telegram</a> | <a href="https://sosedi-mag.ru/forward">Переслать другу</a>&nbsp;
+                                                            </div>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td valign="top" width="350">
+                                                            <div>
+                                                                <em>Журнал «Соседи», ООО «Медиа-Двор»</em>
+                                                                <br />
+                                                                Адрес редакции: 125009, Москва, ул. Тверская-Ямская, 14, офис 3
+                                                            </div>
+                                                        </td>
+                                                        <td valign="top" width="190">
+                                                            <div>Вы получили это письмо, потому что подписались на дайджест на сайте sosedi-mag.ru.</div>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td colspan="2" valign="middle" id="utility">
+                                                            <div>
+                                                                &nbsp;<a href="https://sosedi-mag.ru/unsub">Отписаться</a> | <a href="https://sosedi-mag.ru/preferences">Изменить настройки рассылки</a>&nbsp;
+                                                            </div>
+                                                        </td>
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                        <br />
+                    </td>
+                </tr>
+            </table>
+        </center>
+    </body>
+</html>

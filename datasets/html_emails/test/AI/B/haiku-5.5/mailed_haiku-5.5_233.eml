@@ -1,0 +1,207 @@
+From: Aegis Vault <noreply@aegisvault.io>
+To: customer@example.com
+Subject: Reset your password (link expires in 1 hour)
+Date: Mon, 05 Oct 2026 19:48:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en" xmlns=3D"http://www.w3.org/1999/xhtml" xmlns:v=3D"urn:schem=
+as-microsoft-com:vml" xmlns:o=3D"urn:schemas-microsoft-com:office:office">
+<head>
+    <meta charset=3D"utf-8">
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width">
+    <meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge">
+    <meta name=3D"x-apple-disable-message-reformatting">
+    <meta name=3D"format-detection" content=3D"telephone=3Dno,address=3Dno,em=
+ail=3Dno,date=3Dno,url=3Dno">
+    <meta name=3D"color-scheme" content=3D"light dark">
+    <meta name=3D"supported-color-schemes" content=3D"light dark">
+    <title>Reset your Aegis Vault password</title>
+
+    <!--[if gte mso 9]>
+    <xml>
+        <o:OfficeDocumentSettings>
+            <o:PixelsPerInch>96</o:PixelsPerInch>
+        </o:OfficeDocumentSettings>
+    </xml>
+    <![endif]-->
+
+    <!--[if mso]>
+        <style>
+            * { font-family: sans-serif !important; }
+        </style>
+    <![endif]-->
+
+    <style>
+        :root { color-scheme: light dark; supported-color-schemes: light dark=
+; }
+        html, body { margin: 0 auto !important; padding: 0 !important; height=
+: 100% !important; width: 100% !important; }
+        * { -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; }
+        div[style*=3D"margin: 16px 0"] { margin: 0 !important; }
+        #MessageViewBody, #MessageWebViewDiv { width: 100% !important; }
+        table, td { mso-table-lspace: 0pt !important; mso-table-rspace: 0pt !=
+important; }
+        table { border-spacing: 0 !important; border-collapse: collapse !impo=
+rtant; table-layout: fixed !important; margin: 0 auto !important; }
+        img { -ms-interpolation-mode: bicubic; }
+        a { text-decoration: none; }
+        a[x-apple-data-detectors], .unstyle-auto-detected-links a, .aBn { bor=
+der-bottom: 0 !important; cursor: default !important; color: inherit !importa=
+nt; text-decoration: none !important; font-size: inherit !important; font-fam=
+ily: inherit !important; font-weight: inherit !important; line-height: inheri=
+t !important; }
+        .im { color: inherit !important; }
+        .a6S { display: none !important; opacity: 0.01 !important; }
+        img.g-img + div { display: none !important; }
+
+        @media screen and (max-width: 480px) {
+            .stack-column { display: block !important; width: 100% !important=
+; max-width: 100% !important; direction: ltr !important; }
+            .center-on-narrow { text-align: center !important; display: block=
+ !important; margin-left: auto !important; margin-right: auto !important; flo=
+at: none !important; }
+            .email-container p { font-size: 17px !important; }
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .email-bg { background: #111111 !important; }
+            .darkmode-bg { background: #222222 !important; }
+            h1, h2, p, li, .darkmode-text, .email-container a:not([class]) { =
+color: #F7F7F9 !important; }
+            td.button-td-primary, td.button-td-primary a { background: #fffff=
+f !important; border-color: #ffffff !important; color: #222222 !important; }
+            .footer td { color: #aaaaaa !important; }
+        }
+    </style>
+</head>
+<body width=3D"100%" style=3D"margin: 0; padding: 0 !important; mso-line-heig=
+ht-rule: exactly; background-color: #15181C;" class=3D"email-bg">
+  <center role=3D"article" aria-roledescription=3D"email" lang=3D"en" style=
+=3D"width: 100%; background-color: #15181C;" class=3D"email-bg">
+
+    <div style=3D"max-height:0; overflow:hidden; mso-hide:all;" aria-hidden=
+=3D"true">
+        We received a request to reset your Aegis Vault master password. The =
+link below expires in one hour.
+    </div>
+    <div style=3D"display: none; font-size: 1px; line-height: 1px; max-height=
+: 0px; max-width: 0px; opacity: 0; overflow: hidden; mso-hide: all; font-fami=
+ly: sans-serif;">
+        &zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nb=
+sp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;
+    </div>
+
+    <div style=3D"max-width: 680px; margin: 0 auto;" class=3D"email-container=
+">
+        <table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" bord=
+er=3D"0" width=3D"100%" style=3D"margin: auto;">
+            <tr>
+                <td style=3D"padding: 28px 0; text-align: center;">
+                    <img src=3D"https://aegisvault.io/static/img/aegis-mark-l=
+ight.png" width=3D"44" height=3D"44" alt=3D"Aegis Vault" border=3D"0" style=
+=3D"height: auto; background: #ffffff; font-family: sans-serif; font-size: 15=
+px; line-height: 15px; color: #555555; margin: 0 auto; border-radius: 10px;">
+                </td>
+            </tr>
+
+            <tr>
+                <td style=3D"background-color: #1F2328; padding: 36px 32px 28=
+px 32px;" class=3D"darkmode-bg">
+                    <table role=3D"presentation" cellspacing=3D"0" cellpaddin=
+g=3D"0" border=3D"0" width=3D"100%">
+                        <tr>
+                            <td style=3D"font-family: sans-serif; font-size: =
+15px; line-height: 22px; color: #D9DEE3;">
+                                <h1 style=3D"margin: 0 0 14px 0; font-family:=
+ sans-serif; font-size: 24px; line-height: 30px; color: #F7F7F9; font-weight:=
+ bold;">Reset your master password</h1>
+                                <p style=3D"margin: 0 0 12px 0; color: #D9DEE=
+3;">Hi there,</p>
+                                <p style=3D"margin: 0 0 12px 0; color: #D9DEE=
+3;">Someone asked to reset the master password for your Aegis Vault account. =
+If that was you, use the button below to choose a new one.</p>
+                                <p style=3D"margin: 0 0 12px 0; color: #D9DEE=
+3;"><b>The link expires in 1 hour.</b> For security, it can only be used once=
+.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align=3D"left" style=3D"padding: 10px 0 24px =
+0;">
+                                <table align=3D"left" role=3D"presentation" c=
+ellspacing=3D"0" cellpadding=3D"0" border=3D"0" style=3D"margin: 0;">
+                                    <tr>
+                                        <td class=3D"button-td button-td-prim=
+ary" style=3D"border-radius: 6px; background: #3DDC97;">
+                                            <a class=3D"button-a button-a-pri=
+mary" href=3D"https://click.mailerlite.com/link/c/R2a-RJSHxwBB3b1GyM4r2CunQqU=
+Yk5eTIor3IbGkxVN9rM2ABezMRKaJyfLF301L_eQN8mZpCf3U9g8pCcdt9Ou_rINd1RyVj_k7ppqs=
+jFp4sD" style=3D"background: #3DDC97; border: 1px solid #3DDC97; font-family:=
+ sans-serif; font-size: 15px; line-height: 15px; text-decoration: none; paddi=
+ng: 14px 24px; color: #0B1A12; display: block; border-radius: 6px; font-weigh=
+t: bold;">Choose a new master password</a>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style=3D"font-family: sans-serif; font-size: =
+13px; line-height: 20px; color: #9AA3AD; padding-bottom: 20px; border-top: 1p=
+x solid #343A41; padding-top: 18px;">
+                                Request details: Firefox on Linux, Frankfurt,=
+ Germany (estimated), 5 October 2026 at 19:44 UTC.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style=3D"font-family: sans-serif; font-size: =
+13px; line-height: 20px; color: #9AA3AD;">
+                                Did not request this? Ignore this email. Your=
+ current password stays active, and nothing changes until the link is used.
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+
+            <tr>
+                <td style=3D"padding: 24px 20px; font-family: sans-serif; fon=
+t-size: 12px; line-height: 18px; text-align: center; color: #8A939C;" class=
+=3D"footer">
+                    Aegis Vault Ltd., 7 Lantern Court, Tallinn 10111, Estonia=
+<br>
+                    <a href=3D"https://click.mailerlite.com/link/c/WiAqecfnQM=
+a8GTdBAG04dV65zYIoKhwxXS2waIKYkhttBLy88qnjAiRk9OEe9vcHZmtgJjqrQf1EwiGJU12BkN0=
+-aJkmUp11ROzrkmnrKYGg5g" style=3D"color: #8A939C; text-decoration: underline;=
+">Security center</a> &nbsp;&middot;&nbsp;
+                    <a href=3D"https://click.mailerlite.com/link/c/_g7_EcEvwx=
+sparpStzINp6nEquQ5l45lTfZNn6_CqdBYb9oL6eA5HJV8073BpKpAmwAxwDM_efgTd24oUWZAXP3=
+hie-AHxgJUbU_Bq0YzhT1tT" style=3D"color: #8A939C; text-decoration: underline;=
+">Help</a><br><br>
+                    <a href=3D"https://click.mailerlite.com/link/c/4sqA9dmINu=
+GRBl2aKXfnyAb_7vYrs6SgLTDsrMVhrP6ZVy9tSnd13Ml7vPVlVPDJSzJSvAUvoL0pjkhVS7JxvFJ=
+nFsNu0vBWOoS0PJT0aCSZWp" style=3D"color: #8A939C; text-decoration: underline;=
+">Manage notification emails</a>
+                </td>
+            </tr>
+        </table>
+    </div>
+  </center>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" border=3D"0"><tr><td align=3D"center" style=3D"padding:20px;font-family:Ar=
+ial,sans-serif;font-size:11px;line-height:150%;color:#8a8a8a">You received th=
+is email because you subscribed to aegisvault.<br><a href=3D"https://click.ma=
+ilerlite.com/link/c/_yWHi9YR7a95HmwagyqVWWy9dwk08dit317o8BrBA8-mBdu9jTlBBs3fl=
+-y1F_Ww9MugZgewnotMjZKI60uGEqzk5HM8HoVsbAmM7VNdWk8M-F" style=3D"color:#8a8a8a=
+">Unsubscribe</a> | <a href=3D"https://click.mailerlite.com/link/c/EY2K-oAKJT=
+WL7tTUF2OVOYaRwyzrOn1pDd1CnxrReEGkyQe_fY7lTlOuUXxo-eb8iywkmoow6MhVr-DJUXTwhTx=
+IOQbym3Ef9EASP6SjqwSz_1" style=3D"color:#8a8a8a">Manage preferences</a></td><=
+/tr></table><img src=3D"https://click.mailerlite.com/link/o/NssHlhIqc5lflS1CC=
+mf8S_WJKAwszye_NuytFlfNg1MIe0z7rjB33pVwuxI3FuUW4m1k6OVLlFBenViiDdekfQonGGCMrG=
+IiRXpyUNXWzc4y6R" width=3D"1" height=3D"1" border=3D"0" alt=3D"" style=3D"hei=
+ght:1px !important;width:1px !important;border-width:0 !important;margin:0 !i=
+mportant;padding:0 !important"></body>
+</html>

@@ -1,0 +1,98 @@
+From: Northwind Community Press <noreply@northwind-press.org>
+To: customer@example.com
+Subject: Your account email address has been changed
+Date: Sun, 11 Oct 2026 14:32:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<title>Your account email address has been changed</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<style type="text/css">
+@media only screen and (max-width:480px) { .shell_content-cell { width: 100% !important; } .column { display: block !important; width: 100% !important; } }
+.text .text_content-cell p { margin: 0; padding: 0; }
+.text .text_content-cell ul, .text .text_content-cell ol { padding: 0; margin: 0 0 0 40px; }
+a { text-decoration: underline; }
+</style>
+</head>
+<body class="body" lang="en-US" align="center" style="-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; min-width: 100%; width: 100%; margin: 0px; padding: 0px;">
+<div style="color: transparent; display: none; font-size: 1px; line-height: 1px; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden;"><span>The email address on your Northwind Community Press account was updated.</span></div>
+<div style="background-color: #f7f3ea;">
+<table width="100%" border="0" cellpadding="0" cellspacing="0" style="background-color: #f7f3ea;" bgcolor="#f7f3ea">
+<tbody><tr>
+<td align="center" valign="top" style="padding: 15px 10px;">
+<table width="660" align="center" border="0" cellpadding="0" cellspacing="0" style="width: 660px;">
+<tbody><tr>
+<td class="shell_content-cell" style="background-color: #ffffff; padding: 0; border: 1px solid #b7a98a;" align="center" valign="top" bgcolor="#ffffff">
+
+<table class="layout" width="100%" border="0" cellpadding="0" cellspacing="0" style="table-layout: fixed;">
+<tbody><tr>
+<td class="column" style="width: 100%;" align="center" valign="top">
+<table width="100%" border="0" cellpadding="0" cellspacing="0">
+<tbody><tr>
+<td style="padding: 30px 30px 10px 30px; text-align: center; font-family: Times New Roman, Times, serif;" align="center">
+<img width="150" src="https://images.northwind-press.org/logo/northwind-mark.png" alt="Northwind Community Press" style="display: block; height: auto; max-width: 100%; margin: 0 auto;">
+</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+</tbody></table>
+
+<table width="100%" border="0" cellpadding="0" cellspacing="0">
+<tbody><tr>
+<td style="padding: 0 30px;">
+<div style="height: 1px; line-height: 1px; background-color: #8a6d3b;">&nbsp;</div>
+</td>
+</tr>
+</tbody></table>
+
+<table width="100%" border="0" cellpadding="0" cellspacing="0">
+<tbody><tr>
+<td class="text_content-cell" style="text-align: left; font-family: Times New Roman, Times, serif; color: #000000; font-size: 15px; line-height: 1.4; padding: 20px 30px;" align="left" valign="top">
+<p style="margin: 0;"><span style="font-size: 22px; color: #6b4f1d; font-weight: bold;">Your sign-in email has changed</span></p>
+<p style="margin: 0;"><br></p>
+<p style="margin: 0;">Hello Alex,</p>
+<p style="margin: 0;"><br></p>
+<p style="margin: 0;">This is a confirmation that the email address on your Northwind Community Press account was changed on <strong>October 11, 2026 at 2:30 PM UTC</strong>.</p>
+<p style="margin: 0;"><br></p>
+<p style="margin: 0;"><strong>Previous address:</strong> a***@example.net<br><strong>New address:</strong> customer@example.com</p>
+<p style="margin: 0;"><br></p>
+<p style="margin: 0;">You will use the new address to sign in and to receive order updates and library notices. Your password and saved reading lists have not changed.</p>
+<p style="margin: 0;"><br></p>
+<p style="margin: 0;"><span style="font-weight: bold;">Did not make this change?</span> Please secure your account right away by <a href="https://northwind-press.org/account/security" style="color: #8a6d3b;">reviewing your security settings</a> or contacting our support team at support@northwind-press.org.</p>
+</td>
+</tr>
+</tbody></table>
+
+<table width="100%" border="0" cellpadding="0" cellspacing="0">
+<tbody><tr>
+<td style="padding: 0 30px;">
+<div style="height: 1px; line-height: 1px; background-color: #8a6d3b;">&nbsp;</div>
+</td>
+</tr>
+</tbody></table>
+
+<table width="100%" border="0" cellpadding="0" cellspacing="0">
+<tbody><tr>
+<td class="text_content-cell" style="text-align: center; font-family: Times New Roman, Times, serif; color: #000000; font-size: 13px; line-height: 1.4; padding: 20px 30px;" align="center" valign="top">
+<p style="margin: 0;"><em>Northwind Community Press, 77 Millrace Lane, Asheville, NC 28801</em></p>
+<p style="margin: 0;"><br></p>
+<p style="margin: 0;"><a href="https://northwind-press.org/account/preferences" style="color: #6b4f1d;">Manage notification settings</a> | <a href="https://northwind-press.org/unsubscribe" style="color: #6b4f1d;">Unsubscribe from newsletters</a></p>
+</td>
+</tr>
+</tbody></table>
+
+</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+</tbody></table>
+</div>
+</body>
+</html>

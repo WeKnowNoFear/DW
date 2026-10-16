@@ -1,0 +1,89 @@
+From: Emberline Games <hello@emberlinegames.com>
+To: customer@example.com
+Subject: Ashfall closed beta is open - claim your spot
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Ashfall Closed Beta</title>
+<style>
+  body { margin:0; padding:0; background:#07080d; font-family:'Segoe UI',Helvetica,Arial,sans-serif; color:#c9ccd8; }
+  a { color:#19f0c8; }
+  .wrap { width:100%; background:#07080d; }
+  .container { width:600px; max-width:100%; margin:0 auto; background:#0e1018; }
+  .pad { padding:32px 36px; }
+  h1 { margin:0 0 12px; font-size:34px; line-height:1.15; color:#ffffff; letter-spacing:1px; text-transform:uppercase; }
+  h2 { margin:0 0 8px; font-size:18px; color:#ffffff; }
+  p { margin:0 0 16px; font-size:15px; line-height:1.6; }
+  .neon { color:#19f0c8; }
+  .pink { color:#ff2e93; }
+  .btn { display:inline-block; padding:16px 38px; background:#19f0c8; color:#05110e !important; font-weight:700; font-size:16px; letter-spacing:1px; text-transform:uppercase; text-decoration:none; border-radius:4px; }
+  .feature td { padding:14px 0; border-top:1px solid #1e2130; font-size:14px; line-height:1.5; }
+  @media (max-width:620px) { .pad { padding:24px 20px !important; } h1 { font-size:28px !important; } }
+</style>
+</head>
+<body>
+<div style="display:none;max-height:0;overflow:hidden;">The Ashfall closed beta starts October 17. Limited keys, first come first served.</div>
+<table class="wrap" role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+<tr><td align="center">
+<table class="container" role="presentation" width="600" cellpadding="0" cellspacing="0" border="0">
+  <tr><td style="padding:22px 36px;border-bottom:2px solid #19f0c8;">
+    <a href="https://emberlinegames.com" style="text-decoration:none;color:#ffffff;font-weight:800;font-size:16px;letter-spacing:4px;">EMBERLINE <span class="pink">GAMES</span></a>
+  </td></tr>
+
+  <tr><td>
+    <a href="https://emberlinegames.com/ashfall/trailer">
+      <img src="https://emberlinegames.com/img/ashfall-trailer-thumb.jpg" width="600" alt="Watch the Ashfall beta trailer" style="display:block;width:100%;height:auto;border:0;">
+    </a>
+  </td></tr>
+
+  <tr><td class="pad" style="padding-bottom:8px;">
+    <p style="font-size:12px;letter-spacing:3px;text-transform:uppercase;margin-bottom:10px;" class="pink">Closed beta &middot; Oct 17 - Oct 31</p>
+    <h1>The world burned.<br><span class="neon">Now you rebuild it.</span></h1>
+    <p>Ashfall, our co-op survival action game, is finally ready for players. We are opening the closed beta to a limited number of early supporters, and you are on the list.</p>
+    <p style="margin-bottom:28px;">Fight through the ember storms, scavenge the ruins of Cinder Valley and team up with up to three friends. Your feedback will shape the launch.</p>
+    <table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center"><tr><td align="center" style="border-radius:4px;box-shadow:0 0 18px #19f0c8;">
+      <a class="btn" href="https://emberlinegames.com/ashfall/beta-signup">Sign up for the beta</a>
+    </td></tr></table>
+    <p style="text-align:center;font-size:12px;color:#7c8196;margin:14px 0 0;">Free to join. PC (Windows) only during beta.</p>
+  </td></tr>
+
+  <tr><td class="pad">
+    <h2 class="neon" style="text-transform:uppercase;letter-spacing:2px;font-size:13px;">What is in the beta</h2>
+    <table class="feature" role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+      <tr><td width="40" class="pink" style="font-size:20px;font-weight:700;">01</td><td><strong style="color:#fff;">Co-op for 1-4 players.</strong><br>Drop in with friends or matchmake with other survivors.</td></tr>
+      <tr><td class="pink" style="font-size:20px;font-weight:700;">02</td><td><strong style="color:#fff;">Cinder Valley region.</strong><br>Three biomes, dynamic ember storms and the first boss fight.</td></tr>
+      <tr><td class="pink" style="font-size:20px;font-weight:700;">03</td><td><strong style="color:#fff;">Crafting and base building.</strong><br>Forge weapons from ash-forged alloys and fortify your camp.</td></tr>
+    </table>
+  </td></tr>
+
+  <tr><td class="pad" style="padding-top:0;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#141726;border:1px solid #2a2f48;border-radius:6px;">
+      <tr><td style="padding:20px 24px;font-size:14px;line-height:1.6;">
+        <strong style="color:#fff;">Minimum specs:</strong> Windows 10 64-bit, Intel i5-8400 / Ryzen 5 2600, 16 GB RAM, GTX 1060 6GB, 30 GB free space.
+      </td></tr>
+    </table>
+  </td></tr>
+
+  <tr><td style="padding:24px 36px 36px;border-top:1px solid #1e2130;font-size:12px;line-height:1.6;color:#6d7288;" align="center">
+    <p style="font-size:12px;margin-bottom:10px;">
+      <a href="https://emberlinegames.com/discord">Discord</a> &nbsp;|&nbsp;
+      <a href="https://emberlinegames.com/youtube">YouTube</a> &nbsp;|&nbsp;
+      <a href="https://emberlinegames.com/x">X</a>
+    </p>
+    <p style="font-size:12px;margin-bottom:6px;">You are receiving this email because you subscribed to Emberline Games updates.</p>
+    <p style="font-size:12px;margin:0;">Emberline Games, 412 Foundry Lane, Austin, TX 78701<br>
+    <a href="https://emberlinegames.com/unsubscribe" style="color:#8b90a8;">Unsubscribe</a> &nbsp;|&nbsp; <a href="https://emberlinegames.com/privacy" style="color:#8b90a8;">Privacy Policy</a></p>
+  </td></tr>
+</table>
+</td></tr>
+</table>
+</body>
+</html>

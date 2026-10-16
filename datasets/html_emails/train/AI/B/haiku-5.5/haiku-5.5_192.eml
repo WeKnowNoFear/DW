@@ -1,0 +1,130 @@
+From: Glyph House <noreply@glyphhouse.co>
+To: customer@example.com
+Subject: You're invited: Glyph House Live Type Lab on Thursday
+Date: Mon, 05 Oct 2026 09:12:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<title>Glyph House Live Type Lab</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="supported-color-schemes" content="light">
+<style type="text/css">
+@font-face {
+  font-family: 'GHDisplay'; src: url('https://cdn.glyphhouse.co/fonts/gh-display-bold.woff2') format('woff2');
+  mso-font-alt: 'Impact'; font-weight: bold; font-style: normal;
+}
+body, #body { background-color: #efe9dd; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 15px; line-height: 23px; }
+table.container td.wrapper { padding: 40px; }
+.masthead { border-top-left-radius: 15px; border-top-right-radius: 15px; background-color: #1d1b19; color: #f3efe8; }
+.credits { border-bottom-left-radius: 15px; border-bottom-right-radius: 15px; background-color: #1d1b19; }
+.wrapper { color: #2a2826; }
+.wrapper h2 { font-family: "GHDisplay", Impact, Arial, sans-serif; font-weight: bold; font-size: 42px; color: #2a2826; text-align: center; line-height: 40px; margin: 0; }
+.wrapper h3 { font-size: 22px; color: #2a2826; line-height: 26px; margin: 0; }
+.wrapper h4 { text-transform: uppercase; font-size: 16px; color: #c2410c; text-align: right; margin: 0; }
+p { margin: 0 0 1em 0; text-align: left; }
+.button a { color: #ffffff; text-decoration: none; border-radius: 50px; background-color: #1d1b19; border-top: 16px solid #1d1b19; border-bottom: 14px solid #1d1b19; border-right: 34px solid #1d1b19; border-left: 34px solid #1d1b19; display: inline-block; }
+.footer p, .credits p { text-align: center; color: #f3efe8; font-size: 12px; }
+.footer a { margin: 0 10px; color: #f3efe8; }
+@media screen and (max-width: 600px) {
+  table.container td.wrapper { padding: 20px !important; }
+}
+</style>
+</head>
+<body style="margin: 0px; padding: 0px;">
+<div style="display:none; font-size:0px; line-height:0px; max-height:0px; opacity:0; overflow:hidden;">Thursday, 7pm UTC: live type critique with our founders.&nbsp;</div>
+
+<table bgcolor="#efe9dd" cellpadding="0" cellspacing="0" id="body" width="100%"><tbody><tr><td align="center">
+
+<table cellpadding="0" cellspacing="0" width="100%"><tbody><tr><td align="center" style="padding: 30px 20px 20px 20px;">
+<a href="https://glyphhouse.co/mail/lab-invite" style="font-size:12px; color:#6b655c; text-decoration:underline;">View in browser</a>
+</td></tr>
+<tr><td align="center" style="padding: 10px 20px 30px 20px;">
+<span style="font-family:'Helvetica Neue', Arial, sans-serif; font-size:26px; font-weight:bold; color:#1d1b19; letter-spacing:-1px;">glyph house</span>
+</td></tr></tbody></table>
+
+<table cellpadding="0" cellspacing="0" class="container" width="720" style="width:720px; max-width:100%;"><tbody><tr><td class="wrapper masthead" style="padding: 40px; background-color: #1d1b19; color: #f3efe8;">
+<table cellpadding="0" cellspacing="0" width="100%"><tbody><tr><td style="font-size:14px; text-transform:uppercase; letter-spacing:1px; border-top:1px solid #f3efe8; padding-top:10px;">
+<table align="left" cellpadding="0" cellspacing="0" width="47%"><tbody><tr><td>Issue #34</td></tr></tbody></table>
+<table align="right" cellpadding="0" cellspacing="0" width="47%"><tbody><tr><td align="right">Live Event</td></tr></tbody></table>
+</td></tr></tbody></table>
+</td></tr>
+<tr><td align="center" style="background-color:#1d1b19; padding: 30px 40px 10px 40px;">
+<img src="https://cdn.glyphhouse.co/mail/lab-hero.png" alt="Type Lab hero" width="640" height="300" style="display:block; width:100%; max-width:640px; height:auto;">
+</td></tr>
+<tr><td align="center" style="background-color:#1d1b19; padding: 0 40px 40px 40px; color:#f3efe8;">
+<p style="text-align:center; color:#f3efe8;">Hi again! Every quarter we open the studio to anyone who wants real feedback on a typeface in progress. Bring a specimen, a work-in-progress, or just a question about spacing, and we will work through it together on screen.</p>
+<p style="text-align:center; color:#f3efe8;">Enjoy, <br>Mara and Teo</p>
+</td></tr></tbody></table>
+
+<table cellpadding="0" cellspacing="0" class="container" width="720" style="width:720px; max-width:100%;"><tbody><tr><td class="wrapper" style="padding: 40px; background-color: #f6f1e7;">
+<table cellpadding="0" cellspacing="0" width="100%"><tbody>
+<tr><td class="title"><h2>Thursday session</h2></td></tr>
+<tr><td style="padding: 20px 0;"><img src="https://cdn.glyphhouse.co/mail/lab-session.jpg" alt="Session preview" width="640" height="320" style="display:block; width:100%; height:auto;"></td></tr>
+<tr><td>
+<table align="left" cellpadding="0" cellspacing="0" width="47%"><tbody><tr><td><h3>Live Type Lab</h3></td></tr></tbody></table>
+<table align="right" cellpadding="0" cellspacing="0" width="47%"><tbody><tr><td align="right"><h4>Free for members</h4></td></tr></tbody></table>
+</td></tr>
+<tr><td style="padding: 20px 0 0 0;">
+<p>Each session runs for ninety minutes. We pick three submissions in advance, review the kerning, the counters and the rhythm of the lowercase, and then open the floor for questions. Recordings stay with the members who attended.</p>
+</td></tr>
+<tr><td style="padding-top: 10px;">
+<table cellpadding="0" cellspacing="0"><tbody><tr><td class="button"><a href="https://glyphhouse.co/lab/reserve" target="_blank">Reserve a seat</a></td></tr></tbody></table>
+</td></tr>
+</tbody></table>
+</td></tr></tbody></table>
+
+<table cellpadding="0" cellspacing="0" class="container" width="720" style="width:720px; max-width:100%;"><tbody><tr><td class="wrapper" style="padding: 40px; background-color: #ffffff;">
+<table cellpadding="0" cellspacing="0" width="100%"><tbody>
+<tr><td class="title"><h2>From the studio</h2></td></tr>
+<tr><td style="padding: 20px 0;"><img src="https://cdn.glyphhouse.co/mail/ferro-specimen.jpg" alt="Ferro specimen" width="640" height="300" style="display:block; width:100%; height:auto;"></td></tr>
+<tr><td>
+<table align="left" cellpadding="0" cellspacing="0" width="47%"><tbody><tr><td><h3>Ferro Serif by Glyph House</h3></td></tr></tbody></table>
+<table align="right" cellpadding="0" cellspacing="0" width="47%"><tbody><tr><td align="right"><h4>New</h4></td></tr></tbody></table>
+</td></tr>
+<tr><td style="padding: 20px 0 0 0;"><p>Ferro Serif is our first text family with an optical size axis. It was drawn for long reading on screens and tuned for print at small sizes. Four weights and matching italics are now available.</p></td></tr>
+<tr><td>
+<table cellpadding="0" cellspacing="0"><tbody><tr><td class="button"><a href="https://glyphhouse.co/fonts/ferro-serif" target="_blank">See Ferro Serif</a></td></tr></tbody></table>
+</td></tr>
+</tbody></table>
+</td></tr></tbody></table>
+
+<table cellpadding="0" cellspacing="0" class="container" width="720" style="width:720px; max-width:100%;"><tbody><tr><td class="wrapper" style="padding: 40px; background-color: #f6f1e7;">
+<table cellpadding="0" cellspacing="0" width="100%"><tbody>
+<tr><td class="title"><h2>Reading list</h2></td></tr>
+<tr><td style="padding: 20px 0 0 0;">
+<table cellpadding="0" cellspacing="0" width="100%" style="border-top:1px solid #d6cfc2;"><tbody>
+<tr><td style="padding: 16px 0; border-bottom:1px solid #d6cfc2;"><a href="https://glyphhouse.co/journal/counters" style="color:#2a2826; text-decoration:underline;">On counters and the eye</a></td></tr>
+<tr><td style="padding: 16px 0; border-bottom:1px solid #d6cfc2;"><a href="https://glyphhouse.co/journal/variable-axes" style="color:#2a2826; text-decoration:underline;">Variable axes, explained for designers</a></td></tr>
+<tr><td style="padding: 16px 0; border-bottom:1px solid #d6cfc2;"><a href="https://glyphhouse.co/journal/spacing-notes" style="color:#2a2826; text-decoration:underline;">Notes from a spacing workshop</a></td></tr>
+</tbody></table>
+</td></tr>
+</tbody></table>
+</td></tr></tbody></table>
+
+<table cellpadding="0" cellspacing="0" class="container" width="720" style="width:720px; max-width:100%;"><tbody><tr><td class="wrapper credits" style="background-color: #1d1b19; padding: 40px;">
+<table cellpadding="0" cellspacing="0" width="100%"><tbody>
+<tr><td align="center" style="color:#f3efe8;"><h2 style="color:#f3efe8;">Thanks for reading</h2>
+<p style="text-align:center; color:#f3efe8;">Glyph House is run by two people and a very patient kerning tool. If you enjoyed this issue, forward it to someone who cares about letters.</p>
+</td></tr>
+<tr><td class="footer" align="center" style="padding-top: 20px;">
+<p>Follow us</p>
+<a href="https://www.instagram.com/glyphhouse.co/" style="margin:0 10px; color:#f3efe8;">Instagram</a>
+<a href="https://www.behance.net/glyphhouse" style="margin:0 10px; color:#f3efe8;">Behance</a>
+<a href="https://glyphhouse.co/journal" style="margin:0 10px; color:#f3efe8;">Journal</a>
+<p style="margin-top:20px;">Questions? <a href="mailto:hello@glyphhouse.co" style="color:#f3efe8; margin:0;">hello@glyphhouse.co</a></p>
+</td></tr>
+<tr><td align="center" style="padding-top:20px;">
+<p>You receive this because you joined the Glyph House studio list. <a href="https://glyphhouse.co/unsubscribe" style="color:#f3efe8; margin:0;">Unsubscribe</a> | <a href="https://glyphhouse.co/privacy" style="color:#f3efe8; margin:0;">Privacy</a><br>&copy; 2026 Glyph House. Ulitsa Pekarskaya 14, Tbilisi, Georgia</p>
+</td></tr>
+</tbody></table>
+</td></tr></tbody></table>
+
+</td></tr></tbody></table>
+</body>
+</html>

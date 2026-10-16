@@ -1,0 +1,196 @@
+From: Byte Sized <hello@bytesized.dev>
+To: subscriber@example.com
+Subject: This Week's Bites: AI Safety, WebAssembly & React 19
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Byte Sized Weekly</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f5f5f5;
+      color: #333;
+    }
+    .container {
+      max-width: 600px;
+      margin: 0 auto;
+      background-color: #ffffff;
+    }
+    .header {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      padding: 30px 20px;
+      text-align: center;
+      color: white;
+    }
+    .header-title {
+      font-size: 28px;
+      font-weight: bold;
+      margin: 0;
+    }
+    .header-subtitle {
+      font-size: 14px;
+      opacity: 0.9;
+      margin: 8px 0 0 0;
+    }
+    .content {
+      padding: 30px 20px;
+    }
+    .intro {
+      font-size: 16px;
+      line-height: 1.6;
+      color: #555;
+      margin-bottom: 30px;
+    }
+    .link-item {
+      margin-bottom: 25px;
+      padding-bottom: 25px;
+      border-bottom: 1px solid #eee;
+    }
+    .link-item:last-of-type {
+      border-bottom: none;
+    }
+    .link-title {
+      font-size: 18px;
+      font-weight: 600;
+      color: #667eea;
+      margin: 0 0 8px 0;
+    }
+    .link-title a {
+      color: #667eea;
+      text-decoration: none;
+    }
+    .link-title a:hover {
+      text-decoration: underline;
+    }
+    .link-summary {
+      font-size: 14px;
+      line-height: 1.6;
+      color: #666;
+      margin: 0;
+    }
+    .source {
+      font-size: 12px;
+      color: #999;
+      margin-top: 8px;
+    }
+    .sponsor-block {
+      background-color: #f9f9f9;
+      border-left: 4px solid #fbbf24;
+      padding: 20px;
+      margin: 30px 0;
+      border-radius: 4px;
+    }
+    .sponsor-label {
+      font-size: 12px;
+      font-weight: bold;
+      color: #fbbf24;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+    .sponsor-title {
+      font-size: 16px;
+      font-weight: 600;
+      color: #333;
+      margin: 0 0 8px 0;
+    }
+    .sponsor-text {
+      font-size: 14px;
+      color: #666;
+      margin: 0;
+    }
+    .footer {
+      background-color: #f9f9f9;
+      padding: 30px 20px;
+      text-align: center;
+      font-size: 12px;
+      color: #999;
+      border-top: 1px solid #eee;
+    }
+    .footer-link {
+      color: #667eea;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1 class="header-title">Byte Sized</h1>
+      <p class="header-subtitle">Your weekly developer digest • October 1, 2026</p>
+    </div>
+
+    <div class="content">
+      <p class="intro">
+        Hey there! This week we're covering the latest in AI safety, WebAssembly breakthroughs, and why React 19 might change your workflow. Here are our top picks:
+      </p>
+
+      <div class="link-item">
+        <h3 class="link-title"><a href="https://arxiv.org/abs/2410.00123">Alignment in 2026: New Approaches to AI Safety Testing</a></h3>
+        <p class="link-summary">
+          A comprehensive review of novel testing frameworks for AI alignment. The paper introduces interactive evaluation methods that are showing promise in real-world settings.
+        </p>
+        <p class="source">arXiv • 8 min read</p>
+      </div>
+
+      <div class="link-item">
+        <h3 class="link-title"><a href="https://webassembly.org/news/2026-10/">WebAssembly GC: Garbage Collection Support Lands</a></h3>
+        <p class="link-summary">
+          After years of development, WasmGC is finally here. This enables writing high-performance languages on the web without manual memory management. Rust and Go toolchains are already shipping support.
+        </p>
+        <p class="source">WebAssembly Community • 6 min read</p>
+      </div>
+
+      <div class="link-item">
+        <h3 class="link-title"><a href="https://react.dev/blog/2026/10/react-19-released">React 19: The Compiler Changes Everything</a></h3>
+        <p class="link-summary">
+          React's new optimizing compiler removes the need for useMemo and useCallback. Performance improvements in real apps are averaging 35%. A genuine game-changer for large applications.
+        </p>
+        <p class="source">React Blog • 12 min read</p>
+      </div>
+
+      <div class="link-item">
+        <h3 class="link-title"><a href="https://github.blog/2026-10-ai-dev-tools/">GitHub's New AI-Assisted Debugging Tools</a></h3>
+        <p class="link-summary">
+          Copilot can now step through your code and explain what's happening. Early testers report a 40% reduction in debugging time for complex issues.
+        </p>
+        <p class="source">GitHub Blog • 5 min read</p>
+      </div>
+
+      <div class="link-item">
+        <h3 class="link-title"><a href="https://docs.deno.land/runtime/manual/npm_nodejs">Deno's Native Node Compatibility Layer</a></h3>
+        <p class="link-summary">
+          You can now import npm packages directly in Deno without any build step. This bridge closes the gap between runtimes and makes migrations painless.
+        </p>
+        <p class="source">Deno Docs • 7 min read</p>
+      </div>
+
+      <div class="sponsor-block">
+        <div class="sponsor-label">Sponsor</div>
+        <h3 class="sponsor-title">CodeVault: Secure Secrets Management for Teams</h3>
+        <p class="sponsor-text">
+          Stop hardcoding API keys. CodeVault automatically rotates credentials, audits access, and integrates with your CI/CD in minutes.
+          <a href="https://codevault.dev?ref=bytesized" style="color: #667eea; text-decoration: none;"><strong>Try free</strong></a>.
+        </p>
+      </div>
+    </div>
+
+    <div class="footer">
+      <p>
+        © 2026 Byte Sized. Part of the developer community.<br>
+        <a href="https://bytesized.dev" class="footer-link">Visit Website</a> |
+        <a href="https://bytesized.dev/unsubscribe?email=subscriber@example.com" class="footer-link">Unsubscribe</a> |
+        <a href="https://bytesized.dev/preferences" class="footer-link">Preferences</a>
+      </p>
+    </div>
+  </div>
+</body>
+</html>

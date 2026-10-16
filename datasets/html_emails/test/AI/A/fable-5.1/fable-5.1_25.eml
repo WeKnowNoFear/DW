@@ -1,0 +1,124 @@
+From: La Piazza Bistro <ciao@lapiazza-bistro.com>
+To: sophie.martin@gmail.com
+Subject: Autumn has arrived at La Piazza — new menu + wine tasting evening
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La Piazza — Autumn Menu</title>
+<style>
+  @media screen and (max-width:600px){
+    .container{width:100% !important;}
+    .px{padding-left:22px !important;padding-right:22px !important;}
+    .stack{display:block !important;width:100% !important;}
+    h1{font-size:32px !important;line-height:38px !important;}
+  }
+</style>
+</head>
+<body style="margin:0;padding:0;background-color:#f3ece2;">
+<div style="display:none;max-height:0;overflow:hidden;">Porcini risotto, braised short rib and an evening of Tuscan wines on October 23.</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f3ece2;">
+  <tr>
+    <td align="center" style="padding:28px 10px;">
+      <table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:600px;background-color:#fffaf3;">
+        <tr>
+          <td align="center" style="padding:28px 30px 22px 30px;">
+            <a href="https://www.lapiazza-bistro.com" style="font-family:Georgia,'Times New Roman',serif;font-size:30px;font-style:italic;color:#7a2e1d;text-decoration:none;">La Piazza</a>
+            <p style="margin:4px 0 0 0;font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:4px;color:#a07b5a;text-transform:uppercase;">Bistro · Cucina Italiana</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <img src="https://www.lapiazza-bistro.com/images/email/autumn-menu-2026.jpg" width="600" alt="Autumn dishes on a rustic wooden table: risotto, roasted squash and red wine" style="display:block;width:100%;max-width:600px;height:auto;border:0;background-color:#d9c3a5;">
+          </td>
+        </tr>
+        <tr>
+          <td class="px" align="center" style="padding:36px 48px 10px 48px;">
+            <p style="margin:0 0 8px 0;font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:3px;color:#c06a2b;text-transform:uppercase;font-weight:bold;">Benvenuto autunno</p>
+            <h1 style="margin:0 0 16px 0;font-family:Georgia,'Times New Roman',serif;font-size:36px;line-height:42px;font-weight:normal;color:#3b2418;">Our new autumn menu is here</h1>
+            <p style="margin:0;font-family:Georgia,'Times New Roman',serif;font-size:17px;line-height:27px;color:#5e4637;">Dear Sophie, as the evenings grow cooler, our kitchen has turned to the flavors of the Italian harvest — wild mushrooms, slow braises, roasted squash and fresh truffle. We can't wait to share them with you.</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="px" style="padding:26px 48px 10px 48px;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-top:1px solid #e6d8c4;">
+              <tr>
+                <td style="padding:16px 0;border-bottom:1px solid #e6d8c4;font-family:Georgia,'Times New Roman',serif;">
+                  <p style="margin:0 0 4px 0;font-size:17px;color:#3b2418;">Risotto ai Funghi Porcini <span style="float:right;color:#7a2e1d;">$26</span></p>
+                  <p style="margin:0;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:19px;color:#8a7262;">Carnaroli rice, porcini, aged parmigiano, thyme</p>
+                </td>
+              </tr>
+              <tr>
+                <td style="padding:16px 0;border-bottom:1px solid #e6d8c4;font-family:Georgia,'Times New Roman',serif;">
+                  <p style="margin:0 0 4px 0;font-size:17px;color:#3b2418;">Tortelli di Zucca <span style="float:right;color:#7a2e1d;">$24</span></p>
+                  <p style="margin:0;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:19px;color:#8a7262;">Butternut squash, amaretti, sage brown butter</p>
+                </td>
+              </tr>
+              <tr>
+                <td style="padding:16px 0;border-bottom:1px solid #e6d8c4;font-family:Georgia,'Times New Roman',serif;">
+                  <p style="margin:0 0 4px 0;font-size:17px;color:#3b2418;">Brasato al Barolo <span style="float:right;color:#7a2e1d;">$34</span></p>
+                  <p style="margin:0;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:19px;color:#8a7262;">Short rib braised in Barolo, soft polenta, gremolata</p>
+                </td>
+              </tr>
+              <tr>
+                <td style="padding:16px 0;border-bottom:1px solid #e6d8c4;font-family:Georgia,'Times New Roman',serif;">
+                  <p style="margin:0 0 4px 0;font-size:17px;color:#3b2418;">Torta di Castagne <span style="float:right;color:#7a2e1d;">$12</span></p>
+                  <p style="margin:0;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:19px;color:#8a7262;">Chestnut cake, mascarpone cream, honey</p>
+                </td>
+              </tr>
+            </table>
+            <p style="margin:16px 0 0 0;text-align:center;font-family:Arial,Helvetica,sans-serif;font-size:14px;"><a href="https://www.lapiazza-bistro.com/menu/autumn" style="color:#7a2e1d;font-weight:bold;text-decoration:underline;">See the full autumn menu</a></p>
+          </td>
+        </tr>
+        <!-- Wine tasting -->
+        <tr>
+          <td class="px" style="padding:30px 48px 10px 48px;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#5a1f16;">
+              <tr>
+                <td align="center" style="padding:30px 28px;">
+                  <p style="margin:0 0 8px 0;font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:3px;color:#e3b98a;text-transform:uppercase;">Special evening</p>
+                  <h2 style="margin:0 0 12px 0;font-family:Georgia,'Times New Roman',serif;font-size:26px;line-height:32px;font-weight:normal;color:#ffffff;">A Night in Tuscany: Wine Tasting</h2>
+                  <p style="margin:0 0 16px 0;font-family:Georgia,'Times New Roman',serif;font-size:15px;line-height:24px;color:#f1dfcc;">Join our sommelier for five wines from Chianti, Montalcino and Bolgheri, each paired with a small plate from our autumn menu.</p>
+                  <p style="margin:0;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#ffffff;"><strong>Thursday, October 23 · 7:00 PM</strong><br>$65 per person · Limited to 30 guests</p>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td align="center" style="padding:28px 48px 12px 48px;">
+            <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td align="center" bgcolor="#c06a2b" style="border-radius:4px;">
+                  <a href="https://www.lapiazza-bistro.com/reservations?utm_source=email&amp;utm_campaign=autumn2026" style="display:inline-block;padding:16px 40px;font-family:Arial,Helvetica,sans-serif;font-size:15px;font-weight:bold;letter-spacing:1px;color:#ffffff;text-decoration:none;text-transform:uppercase;">Reserve a table</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td class="px" align="center" style="padding:6px 48px 34px 48px;font-family:Arial,Helvetica,sans-serif;">
+            <p style="margin:0;font-size:13px;line-height:20px;color:#8a7262;">Prefer to call? Reach us at <a href="tel:+16175550192" style="color:#7a2e1d;text-decoration:none;font-weight:bold;">(617) 555-0192</a></p>
+          </td>
+        </tr>
+        <tr>
+          <td class="px" align="center" style="padding:24px 48px;background-color:#3b2418;font-family:Arial,Helvetica,sans-serif;">
+            <p style="margin:0 0 6px 0;font-size:13px;line-height:20px;color:#f1dfcc;">La Piazza Bistro · 85 Hanover Street · Boston, MA 02113</p>
+            <p style="margin:0 0 10px 0;font-size:12px;line-height:18px;color:#c4ad97;">Tue–Sun 5:00 PM – 10:30 PM · Closed Mondays</p>
+            <p style="margin:0;font-size:12px;line-height:18px;color:#c4ad97;">
+              <a href="https://www.instagram.com/lapiazzabistro" style="color:#f1dfcc;text-decoration:underline;">Instagram</a> ·
+              <a href="https://www.lapiazza-bistro.com/newsletter/unsubscribe" style="color:#f1dfcc;text-decoration:underline;">Unsubscribe</a></p>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+</body>
+</html>

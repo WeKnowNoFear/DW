@@ -1,0 +1,730 @@
+From: newsletter@raw.githubusercontent.com
+Subject: Alex
+X-Source-URL: =?utf-8?q?https=3A//raw=2Egithubusercontent=2Ecom/mailchimp/em?=
+ =?utf-8?q?ail-blueprints/4d4daa85a8107baf128b88dd3baaf16137befb8e/templates?=
+ =?utf-8?q?/fancy-50-25-25=2Ehtml?=
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3=
+.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html>
+    <head>
+        <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF=
+-8" />
+       =20
+        <!-- Facebook sharing information tags -->
+        <meta property=3D"og:title" content=3D"https://www.mailservice.com/mc=
+subject" />
+       =20
+        <title>Alex</title>
+		<style type=3D"text/css">
+			/* Client-specific Styles */
+			#outlook a{padding:0;} /* Force Outlook to provide a "view in browser" but=
+ton. */
+			body{width:100% !important;} .ReadMsgBody{width:100%;} .ExternalClass{widt=
+h:100%;} /* Force Hotmail to display emails at full width */
+			body{-webkit-text-size-adjust:none;} /* Prevent Webkit platforms from chan=
+ging default text sizes. */
+		=09
+			/* Reset Styles */
+			body{margin:0; padding:0;}
+			img{border:0; height:auto; line-height:100%; outline:none; text-decoration=
+:none;}
+			table td{border-collapse:collapse;}
+			#backgroundTable{height:100% !important; margin:0; padding:0; width:100% !=
+important;}
+		=09
+			/* Template Styles */
+		=09
+			/* /\/\/\/\/\/\/\/\/\/\ STANDARD STYLING: COMMON PAGE ELEMENTS /\/\/\/\/\/=
+\/\/\/\/\ */
+		=09
+			/**
+			* @tab Page
+			* @section background color
+			* @tip Set the background color for your email. You may want to choose one=
+ that matches your company's branding.
+			* @theme page
+			*/
+			body, #backgroundTable{
+				/*@editable*/ background-color:#FAFAFA;
+			}
+		=09
+			/**
+			* @tab Page
+			* @section email border
+			* @tip Set the border for your email.
+			*/
+			#templateContainer{
+				/*@editable*/ border: 1px solid #DDDDDD;
+			}
+		=09
+			/**
+			* @tab Page
+			* @section heading 1
+			* @tip Set the styling for all first-level headings in your emails. These =
+should be the largest of your headings.
+			* @style heading 1
+			*/
+			h1, .h1{
+				/*@editable*/ color:#202020;
+				display:block;
+				/*@editable*/ font-family:Arial;
+				/*@editable*/ font-size:34px;
+				/*@editable*/ font-weight:bold;
+				/*@editable*/ line-height:100%;
+				margin-top:0;
+				margin-right:0;
+				margin-bottom:10px;
+				margin-left:0;
+				/*@editable*/ text-align:left;
+			}
+
+			/**
+			* @tab Page
+			* @section heading 2
+			* @tip Set the styling for all second-level headings in your emails.
+			* @style heading 2
+			*/
+			h2, .h2{
+				/*@editable*/ color:#202020;
+				display:block;
+				/*@editable*/ font-family:Arial;
+				/*@editable*/ font-size:30px;
+				/*@editable*/ font-weight:bold;
+				/*@editable*/ line-height:100%;
+				margin-top:0;
+				margin-right:0;
+				margin-bottom:10px;
+				margin-left:0;
+				/*@editable*/ text-align:left;
+			}
+
+			/**
+			* @tab Page
+			* @section heading 3
+			* @tip Set the styling for all third-level headings in your emails.
+			* @style heading 3
+			*/
+			h3, .h3{
+				/*@editable*/ color:#202020;
+				display:block;
+				/*@editable*/ font-family:Arial;
+				/*@editable*/ font-size:26px;
+				/*@editable*/ font-weight:bold;
+				/*@editable*/ line-height:100%;
+				margin-top:0;
+				margin-right:0;
+				margin-bottom:10px;
+				margin-left:0;
+				/*@editable*/ text-align:left;
+			}
+
+			/**
+			* @tab Page
+			* @section heading 4
+			* @tip Set the styling for all fourth-level headings in your emails. These=
+ should be the smallest of your headings.
+			* @style heading 4
+			*/
+			h4, .h4{
+				/*@editable*/ color:#202020;
+				display:block;
+				/*@editable*/ font-family:Arial;
+				/*@editable*/ font-size:22px;
+				/*@editable*/ font-weight:bold;
+				/*@editable*/ line-height:100%;
+				margin-top:0;
+				margin-right:0;
+				margin-bottom:10px;
+				margin-left:0;
+				/*@editable*/ text-align:left;
+			}
+		=09
+			/* /\/\/\/\/\/\/\/\/\/\ STANDARD STYLING: PREHEADER /\/\/\/\/\/\/\/\/\/\ */
+		=09
+			/**
+			* @tab Header
+			* @section preheader style
+			* @tip Set the background color for your email's preheader area.
+			* @theme page
+			*/
+			#templatePreheader{
+				/*@editable*/ background-color:#FAFAFA;
+			}
+		=09
+			/**
+			* @tab Header
+			* @section preheader text
+			* @tip Set the styling for your email's preheader text. Choose a size and =
+color that is easy to read.
+			*/
+			.preheaderContent div{
+				/*@editable*/ color:#505050;
+				/*@editable*/ font-family:Arial;
+				/*@editable*/ font-size:10px;
+				/*@editable*/ line-height:100%;
+				/*@editable*/ text-align:left;
+			}
+		=09
+			/**
+			* @tab Header
+			* @section preheader link
+			* @tip Set the styling for your email's preheader links. Choose a color th=
+at helps them stand out from your text.
+			*/
+			.preheaderContent div a:link, .preheaderContent div a:visited, /* Yahoo! M=
+ail Override */ .preheaderContent div a .yshortcuts /* Yahoo! Mail Override *=
+/{
+				/*@editable*/ color:#336699;
+				/*@editable*/ font-weight:normal;
+				/*@editable*/ text-decoration:underline;
+			}
+		=09
+
+		=09
+			/* /\/\/\/\/\/\/\/\/\/\ STANDARD STYLING: HEADER /\/\/\/\/\/\/\/\/\/\ */
+		=09
+			/**
+			* @tab Header
+			* @section header style
+			* @tip Set the background color and border for your email's header area.
+			* @theme header
+			*/
+			#templateHeader{
+				/*@editable*/ background-color:#FFFFFF;
+				/*@editable*/ border-bottom:0;
+			}
+		=09
+			/**
+			* @tab Header
+			* @section header text
+			* @tip Set the styling for your email's header text. Choose a size and col=
+or that is easy to read.
+			*/
+			.headerContent{
+				/*@editable*/ color:#202020;
+				/*@editable*/ font-family:Arial;
+				/*@editable*/ font-size:34px;
+				/*@editable*/ font-weight:bold;
+				/*@editable*/ line-height:100%;
+				/*@editable*/ padding:0;
+				/*@editable*/ text-align:center;
+				/*@editable*/ vertical-align:middle;
+			}
+		=09
+			/**
+			* @tab Header
+			* @section header link
+			* @tip Set the styling for your email's header links. Choose a color that =
+helps them stand out from your text.
+			*/
+			.headerContent a:link, .headerContent a:visited, /* Yahoo! Mail Override *=
+/ .headerContent a .yshortcuts /* Yahoo! Mail Override */{
+				/*@editable*/ color:#336699;
+				/*@editable*/ font-weight:normal;
+				/*@editable*/ text-decoration:underline;
+			}
+		=09
+			#headerImage{
+				height:auto;
+				max-width:600px;
+			}
+		=09
+			/* /\/\/\/\/\/\/\/\/\/\ STANDARD STYLING: COLUMNS; LEFT, CENTER, RIGHT /\/=
+\/\/\/\/\/\/\/\/\ */
+		=09
+			/**
+			* @tab Columns
+			* @section left column text
+			* @tip Set the styling for your email's left column text. Choose a size an=
+d color that is easy to read.
+			*/
+			.leftColumnContent{
+				/*@editable*/ background-color:#FFFFFF;
+			}
+		=09
+			/**
+			* @tab Columns
+			* @section left column text
+			* @tip Set the styling for your email's left column text. Choose a size an=
+d color that is easy to read.
+			*/
+			.leftColumnContent div{
+				/*@editable*/ color:#505050;
+				/*@editable*/ font-family:Arial;
+				/*@editable*/ font-size:14px;
+				/*@editable*/ line-height:150%;
+				/*@editable*/ text-align:left;
+			}
+		=09
+			/**
+			* @tab Columns
+			* @section left column link
+			* @tip Set the styling for your email's left column links. Choose a color =
+that helps them stand out from your text.
+			*/
+			.leftColumnContent div a:link, .leftColumnContent div a:visited, /* Yahoo!=
+ Mail Override */ .leftColumnContent div a .yshortcuts /* Yahoo! Mail Overrid=
+e */{
+				/*@editable*/ color:#336699;
+				/*@editable*/ font-weight:normal;
+				/*@editable*/ text-decoration:underline;
+			}
+		=09
+			.leftColumnContent img{
+				display:inline;
+				height:auto;
+			}
+			/**
+			* @tab Columns
+			* @section center column text
+			* @tip Set the styling for your email's center column text. Choose a size =
+and color that is easy to read.
+			*/
+			.centerColumnContent{
+				/*@editable*/ background-color:#FFFFFF;
+			}
+		=09
+			/**
+			* @tab Columns
+			* @section center column text
+			* @tip Set the styling for your email's center column text. Choose a size =
+and color that is easy to read.
+			*/
+			.centerColumnContent div{
+				/*@editable*/ color:#505050;
+				/*@editable*/ font-family:Arial;
+				/*@editable*/ font-size:12px;
+				/*@editable*/ line-height:150%;
+				/*@editable*/ text-align:left;
+			}
+		=09
+			/**
+			* @tab Columns
+			* @section center column link
+			* @tip Set the styling for your email's center column links. Choose a colo=
+r that helps them stand out from your text.
+			*/
+			.centerColumnContent div a:link, .centerColumnContent div a:visited, /* Ya=
+hoo! Mail Override */ .centerColumnContent div a .yshortcuts /* Yahoo! Mail O=
+verride */{
+				/*@editable*/ color:#336699;
+				/*@editable*/ font-weight:normal;
+				/*@editable*/ text-decoration:underline;
+			}
+		=09
+			.centerColumnContent img{
+				display:inline;
+				height:auto;
+			}
+		=09
+			/**
+			* @tab Columns
+			* @section right column text
+			* @tip Set the styling for your email's right column text. Choose a size a=
+nd color that is easy to read.
+			*/
+			.rightColumnContent{
+				/*@editable*/ background-color:#FFFFFF;
+			}
+		=09
+			/**
+			* @tab Columns
+			* @section right column text
+			* @tip Set the styling for your email's right column text. Choose a size a=
+nd color that is easy to read.
+			*/
+			.rightColumnContent div{
+				/*@editable*/ color:#505050;
+				/*@editable*/ font-family:Arial;
+				/*@editable*/ font-size:12px;
+				/*@editable*/ line-height:150%;
+				/*@editable*/ text-align:left;
+			}
+		=09
+			/**
+			* @tab Columns
+			* @section right column link
+			* @tip Set the styling for your email's right column links. Choose a color=
+ that helps them stand out from your text.
+			*/
+			.rightColumnContent div a:link, .rightColumnContent div a:visited, /* Yaho=
+o! Mail Override */ .rightColumnContent div a .yshortcuts /* Yahoo! Mail Over=
+ride */{
+				/*@editable*/ color:#336699;
+				/*@editable*/ font-weight:normal;
+				/*@editable*/ text-decoration:underline;
+			}
+		=09
+			.rightColumnContent img{
+				display:inline;
+				height:auto;
+			}
+		=09
+			/* /\/\/\/\/\/\/\/\/\/\ STANDARD STYLING: FOOTER /\/\/\/\/\/\/\/\/\/\ */
+		=09
+			/**
+			* @tab Footer
+			* @section footer style
+			* @tip Set the background color and top border for your email's footer are=
+a.
+			* @theme footer
+			*/
+			#templateFooter{
+				/*@editable*/ background-color:#FFFFFF;
+				/*@editable*/ border-top:0;
+			}
+		=09
+			/**
+			* @tab Footer
+			* @section footer text
+			* @tip Set the styling for your email's footer text. Choose a size and col=
+or that is easy to read.
+			* @theme footer
+			*/
+			.footerContent div{
+				/*@editable*/ color:#707070;
+				/*@editable*/ font-family:Arial;
+				/*@editable*/ font-size:12px;
+				/*@editable*/ line-height:125%;
+				/*@editable*/ text-align:left;
+			}
+		=09
+			/**
+			* @tab Footer
+			* @section footer link
+			* @tip Set the styling for your email's footer links. Choose a color that =
+helps them stand out from your text.
+			*/
+			.footerContent div a:link, .footerContent div a:visited, /* Yahoo! Mail Ov=
+erride */ .footerContent div a .yshortcuts /* Yahoo! Mail Override */{
+				/*@editable*/ color:#336699;
+				/*@editable*/ font-weight:normal;
+				/*@editable*/ text-decoration:underline;
+			}
+		=09
+			.footerContent img{
+				display:inline;
+			}
+		=09
+			/**
+			* @tab Footer
+			* @section social bar style
+			* @tip Set the background color and border for your email's footer social =
+bar.
+			* @theme footer
+			*/
+			#social{
+				/*@editable*/ background-color:#FAFAFA;
+				/*@editable*/ border:0;
+			}
+		=09
+			/**
+			* @tab Footer
+			* @section social bar style
+			* @tip Set the background color and border for your email's footer social =
+bar.
+			*/
+			#social div{
+				/*@editable*/ text-align:center;
+			}
+		=09
+			/**
+			* @tab Footer
+			* @section utility bar style
+			* @tip Set the background color and border for your email's footer utility=
+ bar.
+			* @theme footer
+			*/
+			#utility{
+				/*@editable*/ background-color:#FFFFFF;
+				/*@editable*/ border:0;
+			}
+
+			/**
+			* @tab Footer
+			* @section utility bar style
+			* @tip Set the background color and border for your email's footer utility=
+ bar.
+			*/
+			#utility div{
+				/*@editable*/ text-align:center;
+			}
+		=09
+			#monkeyRewards img{
+				max-width:190px;
+			}
+		</style>
+	</head>
+    <body leftmargin=3D"0" marginwidth=3D"0" topmargin=3D"0" marginheight=3D"=
+0" offset=3D"0">
+    	<center>
+        	<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" height=3D"10=
+0%" width=3D"100%" id=3D"backgroundTable">
+            	<tr>
+                	<td align=3D"center" valign=3D"top">
+                        <!-- // Begin Template Preheader \\ -->
+                        <table border=3D"0" cellpadding=3D"10" cellspacing=3D=
+"0" width=3D"600" id=3D"templatePreheader">
+                            <tr>
+                                <td valign=3D"top" class=3D"preheaderContent">
+                               =20
+                                	<!-- // Begin Module: Standard Preheader \ -=
+->
+                                    <table border=3D"0" cellpadding=3D"10" ce=
+llspacing=3D"0" width=3D"100%">
+                                    	<tr>
+                                        	<td valign=3D"top">
+                                            	<div mc:edit=3D"std_preheader_co=
+ntent">
+                                                	 Use this area to offer a sh=
+ort teaser of your email's content. Text here will show in the preview area o=
+f some email clients.
+                                                </div>
+                                            </td>
+                                            <!-- Alex -->
+											<td valign=3D"top" width=3D"190">
+                                            	<div mc:edit=3D"std_preheader_li=
+nks">
+                                                	Is this email not displaying=
+ correctly?<br /><a href=3D"https://c87674bc0a.r.eu-west-1.d.sendibm9.com/mk/=
+cl/f/c2BhFYUnWJ4cdAcY0VD6nISoiHg7U3ZDk_PrKnpf3AQvhJNjdGOBeppzswmTG5yi-nF6gxwG=
+ysnBx_Ex4qxizVSeAHicQHtvjCsFTecXcDjHgkR2edVQ3IPj2UqN8WtORVQ5F1lFPtHo" target=
+=3D"_blank">View it in your browser</a>.
+                                                </div>
+                                            </td>
+											<!-- Alex -->
+                                        </tr>
+                                    </table>
+                                	<!-- // End Module: Standard Preheader \ -->
+                               =20
+                                </td>
+                            </tr>
+                        </table>
+                        <!-- // End Template Preheader \\ -->
+                    	<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" =
+width=3D"600" id=3D"templateContainer">
+                        	<tr>
+                            	<td align=3D"center" valign=3D"top">
+                                    <!-- // Begin Template Header \\ -->
+                                	<table border=3D"0" cellpadding=3D"0" cellsp=
+acing=3D"0" width=3D"600" id=3D"templateHeader">
+                                        <tr>
+                                            <td class=3D"headerContent">
+                                           =20
+                                            	<!-- // Begin Module: Standard H=
+eader Image \\ -->
+                                            	<img src=3D"http://gallery.mailc=
+himp.com/653153ae841fd11de66ad181a/images/placeholder_600.gif" style=3D"max-w=
+idth:600px;" id=3D"headerImage campaign-icon" mc:label=3D"header_image" mc:ed=
+it=3D"header_image" mc:allowdesigner mc:allowtext />
+                                            	<!-- // End Module: Standard Hea=
+der Image \\ -->
+                                           =20
+                                            </td>
+                                        </tr>
+                                    </table>
+                                    <!-- // End Template Header \\ -->
+                                </td>
+                            </tr>
+                        	<tr>
+                            	<td align=3D"center" valign=3D"top">
+                                    <!-- // Begin Template Body \\ -->
+                                	<table border=3D"0" cellpadding=3D"0" cellsp=
+acing=3D"0" width=3D"600" id=3D"templateBody">
+                                    	<tr>
+                                        	<td valign=3D"top" width=3D"280" cla=
+ss=3D"leftColumnContent">
+                                           =20
+                                                <!-- // Begin Module: Top Ima=
+ge with Content \\ -->
+                                                <table border=3D"0" cellpaddi=
+ng=3D"20" cellspacing=3D"0" width=3D"100%">
+                                                    <tr mc:repeatable>
+                                                        <td valign=3D"top">
+                                                            <img src=3D"http:=
+//gallery.mailchimp.com/653153ae841fd11de66ad181a/images/placeholder_260.gif"=
+ style=3D"max-width:260px;" mc:label=3D"image" mc:edit=3D"tiwc300_image00" />
+                                                            <div mc:edit=3D"t=
+iwc300_content00">
+ 	                                                           <h4 class=3D"h4"=
+>Heading 4</h4>
+                                                               <strong>Repeat=
+able content blocks:</strong> Repeatable sections are noted with plus and min=
+us signs so that you can add and subtract content blocks. You can also <a hre=
+f=3D"https://c87674bc0a.r.eu-west-1.d.sendibm9.com/mk/cl/f/D5QJ_56Gx3Q5Mz8aha=
+b6LOc_T2lnv5C0lxC9pVc3GOeg57_IXQQl-PaVdoT8pxD3gNrFdRGQ-x4KaJBOZ3EKQ97-Hb6a5WJ=
+yv5V5txBu5cJlPaun-gbfEn_1c6vHvdzjtLKIZ-ufns4A" target=3D"_blank">get a little=
+ fancy</a>: repeat blocks and remove all text to make image "gallery" section=
+s, or do the opposite and remove images for text-only blocks!
+                                                            </div>
+                                                        </td>
+                                                    </tr>
+                                                </table>
+                                                <!-- // End Module: Top Image=
+ with Content \\ -->
+                                          =20
+                                            </td>
+                                        	<td valign=3D"top" width=3D"130" cla=
+ss=3D"centerColumnContent">
+                                           =20
+                                                <!-- // Begin Module: Top Ima=
+ge with Content \\ -->
+                                                <table border=3D"0" cellpaddi=
+ng=3D"20" cellspacing=3D"0" width=3D"100%">
+                                                    <tr mc:repeatable>
+                                                        <td valign=3D"top">
+                                                            <img src=3D"http:=
+//gallery.mailchimp.com/653153ae841fd11de66ad181a/images/placeholder_110.gif"=
+ style=3D"max-width:110px;" mc:label=3D"image" mc:edit=3D"tiwc150_image00" />
+                                                            <div mc:edit=3D"t=
+iwc150_content00">
+ 	                                                           <h4 class=3D"h4"=
+>Heading 4</h4>
+                                                               <strong>Repeat=
+able content blocks:</strong> Repeatable sections are noted with plus and min=
+us signs so that you can add and subtract content blocks. You can also <a hre=
+f=3D"https://c87674bc0a.r.eu-west-1.d.sendibm9.com/mk/cl/f/2f9Hm-cePXxI2zRz4q=
+x5AwP6RvhG6ZcMTS5OrooaiCsj2yX8dIpTe0ImP3r3-nToz9KB7VFs2WiuuQhTbYqBRZr1XNmXI9w=
+BAW5PyC5EEgUX1FT3hTItaL_gzpCEg8CWt9PrH90uSEJc" target=3D"_blank">get a little=
+ fancy</a>: repeat blocks and remove all text to make image "gallery" section=
+s, or do the opposite and remove images for text-only blocks!
+                                                            </div>
+                                                        </td>
+                                                    </tr>
+                                                </table>
+                                                <!-- // End Module: Top Image=
+ with Content \\ -->
+                                           =20
+                                            </td>
+                                        	<td valign=3D"top" width=3D"130" cla=
+ss=3D"rightColumnContent">
+                                           =20
+                                                <!-- // Begin Module: Top Ima=
+ge with Content \\ -->
+                                                <table border=3D"0" cellpaddi=
+ng=3D"20" cellspacing=3D"0" width=3D"100%">
+                                                    <tr mc:repeatable>
+                                                        <td valign=3D"top">
+                                                            <img src=3D"http:=
+//gallery.mailchimp.com/653153ae841fd11de66ad181a/images/placeholder_110.gif"=
+ style=3D"max-width:110px;" mc:label=3D"image" mc:edit=3D"tiwc150_image01" />
+                                                            <div mc:edit=3D"t=
+iwc150_content01">
+ 	                                                           <h4 class=3D"h4"=
+>Heading 4</h4>
+                                                               <strong>Repeat=
+able content blocks:</strong> Repeatable sections are noted with plus and min=
+us signs so that you can add and subtract content blocks. You can also <a hre=
+f=3D"https://c87674bc0a.r.eu-west-1.d.sendibm9.com/mk/cl/f/gm1FJjfHRMiViT0jq1=
+Rwq2_ghoa61zzqgEg_XHjT1xFPZsCAckOyFbMR_Wxusr4QIixVtVNn-Adwjq6RdRZT0aq4X1P7Q6N=
+zRNopZPtfkjjgVc4P-ZFdakMLtadmjiZKMdiT3tuoQ64m" target=3D"_blank">get a little=
+ fancy</a>: repeat blocks and remove all text to make image "gallery" section=
+s, or do the opposite and remove images for text-only blocks!
+                                                            </div>
+                                                        </td>
+                                                    </tr>
+                                                </table>
+                                                <!-- // End Module: Top Image=
+ with Content \\ -->
+                                           =20
+                                            </td>
+                                        </tr>
+                                    </table>
+                                    <!-- // End Template Body \\ -->
+                                </td>
+                            </tr>
+                        	<tr>
+                            	<td align=3D"center" valign=3D"top">
+                                    <!-- // Begin Template Footer \\ -->
+                                	<table border=3D"0" cellpadding=3D"10" cells=
+pacing=3D"0" width=3D"600" id=3D"templateFooter">
+                                    	<tr>
+                                        	<td valign=3D"top" class=3D"footerCo=
+ntent">
+                                           =20
+                                                <!-- // Begin Module: Standar=
+d Footer \\ -->
+                                                <table border=3D"0" cellpaddi=
+ng=3D"10" cellspacing=3D"0" width=3D"100%">
+                                                    <tr>
+                                                        <td colspan=3D"2" val=
+ign=3D"middle" id=3D"social">
+                                                            <div mc:edit=3D"s=
+td_social">
+                                                                &nbsp;<a href=
+=3D"https://c87674bc0a.r.eu-west-1.d.sendibm9.com/mk/cl/f/nKlChrCdrQ3QhfE-SGF=
+04PGqM0w6rCZTCFbclPLTP2Tq624K8lLy-fcJlHMmjnu0Pg-_xhWm4-8Gwnw1dHIIPczBDcbTFAje=
+kwT_kliPmXeJhrDIzFhXS9t-lFzx8gc21jU0Q6lYVI4q">follow on Twitter</a> | <a href=
+=3D"https://c87674bc0a.r.eu-west-1.d.sendibm9.com/mk/cl/f/RexEc3ZMzajXTerHyTv=
+rkEn7ZYte6OnGn7h3UT1a7Lj2Nlr0KHuT9Pm-hxWQrL7fsUdcKWkAPzpaUVTNxAvXeiO_XMe75t-z=
+U39zkQxh12agO97pHAKOERnr7wRnvFDIXRQVfjkrS1vR">friend on Facebook</a> | <a hre=
+f=3D"https://c87674bc0a.r.eu-west-1.d.sendibm9.com/mk/cl/f/1VLakB0K3pXBGv6ytE=
+dI8VkanGRolADoEuqUvPMpWJpalMYZB_MaFBGCs0RKFkt1X1k2arB-kdAqFjskG6BRnnBR_KxEvB7=
+vN9Nt9MUN8G7OFBgo4EI8Xd0JFrxDLD2ZoYG4z33fmdie">forward to a friend</a>&nbsp;
+                                                            </div>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td valign=3D"top" wi=
+dth=3D"350">
+                                                            <div mc:edit=3D"s=
+td_footer">
+																<em>Copyright &copy; Alex Alex, All rights reserved.</em>
+																<br />
+																Alex Alex
+																<br />
+																<strong>Our mailing address is:</strong>
+																<br />
+																AlexAlex=20
+                                                            </div>
+                                                        </td>
+                                                        <td valign=3D"top" wi=
+dth=3D"190" id=3D"monkeyRewards">
+                                                            <div mc:edit=3D"m=
+onkeyrewards">
+                                                                Alex Alex Alex
+                                                            </div>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td colspan=3D"2" val=
+ign=3D"middle" id=3D"utility">
+                                                            <div mc:edit=3D"s=
+td_utility">
+                                                                &nbsp;<a href=
+=3D"https://c87674bc0a.r.eu-west-1.d.sendibm9.com/mk/cl/f/IVEjMFsORFpLGo0HToh=
+qceo2Agu-80SCANbJxqHREUyyEVNt0pKWOEpL6qWxjIcZouWZ_oHz-pDoW27-Z2dvqq7dkSWAjSDe=
+Kf3qbxX81pFktyucRouCHJW5_LD8UZn16k6XZqtqgn-Z">unsubscribe from this list</a> =
+| <a href=3D"https://c87674bc0a.r.eu-west-1.d.sendibm9.com/mk/cl/f/vubjvVph1O=
+AJeq0yeUrrbvJN2RWCWVtV9l-2ZuBmAJ_ZaLD6PeiN9BaZC_Hxndf5SzThK2yyHAKbvOHUrSOex5p=
+xY63ObZ5WTAg8ZVYVnRWheKfeZDF3TfRfhSKDD6mdInxGWn7upsLo">update subscription pr=
+eferences</a>&nbsp;
+                                                            </div>
+                                                        </td>
+                                                    </tr>
+                                                </table>
+                                                <!-- // End Module: Standard =
+Footer \\ -->
+                                           =20
+                                            </td>
+                                        </tr>
+                                    </table>
+                                    <!-- // End Template Footer \\ -->
+                                </td>
+                            </tr>
+                        </table>
+                        <br />
+                    </td>
+                </tr>
+            </table>
+        </center>
+    <img src=3D"https://c87674bc0a.r.eu-west-1.d.sendibm9.com/mk/op/hvuYHmzvh=
+f-kZZ-dskXaoYIR30dd379oRXxSzbMUYKvHxl7nq1sasBMo5g77pAJbC6OriBEpLK-6EX5huA0ciB=
+ZgUYUKbTQv3ycmjVOcVl__tf" width=3D"1" height=3D"1" border=3D"0" alt=3D"" styl=
+e=3D"height:1px !important;width:1px !important;border-width:0 !important;mar=
+gin:0 !important;padding:0 !important"></body>
+</html>

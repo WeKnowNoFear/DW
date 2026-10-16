@@ -1,0 +1,59 @@
+From: La Piazza Bistro <hello@lapiazza-bistro.com>
+To: margaret.chen@email.com
+Subject: Discover Our New Autumn Menu & Wine Tasting Evening
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>La Piazza Autumn Menu</title>
+</head>
+<body style="margin: 0; padding: 0; font-family: Georgia, serif; background-color: #f5f1e8;">
+    <div style="max-width: 600px; margin: 0 auto; background-color: #ffffff;">
+        <!-- Header -->
+        <div style="background: linear-gradient(135deg, #8b4513 0%, #a0522d 100%); padding: 40px 20px; text-align: center;">
+            <h1 style="color: #ffd700; margin: 0; font-size: 32px; letter-spacing: 2px;">LA PIAZZA</h1>
+            <p style="color: #f0e68c; margin: 5px 0 0 0; font-size: 14px;">ITALIAN BISTRO</p>
+        </div>
+
+        <!-- Main Content -->
+        <div style="padding: 40px 30px;">
+            <h2 style="color: #8b4513; font-size: 24px; margin: 0 0 20px 0;">Autumn's Flavors Await</h2>
+            <p style="color: #333; line-height: 1.6; font-size: 15px; margin: 0 0 20px 0;">Dear Margaret,</p>
+            <p style="color: #333; line-height: 1.6; font-size: 15px; margin: 0 0 20px 0;">We're thrilled to unveil our new autumn menu, featuring seasonal ingredients sourced from local farms. From our signature risotto ai funghi porcini to our herb-crusted branzino, each dish celebrates the harvest season.</p>
+
+            <!-- Menu Highlights -->
+            <div style="background-color: #faf6f0; border-left: 4px solid #a0522d; padding: 20px; margin: 25px 0;">
+                <h3 style="color: #8b4513; margin: 0 0 15px 0; font-size: 16px;">Menu Highlights</h3>
+                <ul style="color: #333; margin: 0; padding-left: 20px;">
+                    <li style="margin-bottom: 8px;">Tagliatelle al Ragù di Cinghiale</li>
+                    <li style="margin-bottom: 8px;">Zuppa di Castagne e Funghi</li>
+                    <li style="margin-bottom: 8px;">Ossobuco alla Milanese</li>
+                    <li>Panna Cotta al Tartufo Bianco</li>
+                </ul>
+            </div>
+
+            <h3 style="color: #8b4513; font-size: 18px; margin: 30px 0 15px 0;">Wine Tasting Evening</h3>
+            <p style="color: #333; line-height: 1.6; font-size: 15px; margin: 0 0 15px 0;"><strong>Saturday, October 12th | 7:00 PM</strong></p>
+            <p style="color: #333; line-height: 1.6; font-size: 15px; margin: 0 0 20px 0;">Join us for an exclusive evening featuring five Italian wines paired with our autumn specialties. Our sommelier will guide you through each selection.</p>
+
+            <!-- CTA Button -->
+            <div style="text-align: center; margin: 35px 0;">
+                <a href="https://lapiazza-bistro.com/reservations?event=wine-tasting" style="background-color: #a0522d; color: #ffffff; padding: 14px 40px; text-decoration: none; border-radius: 4px; font-weight: bold; display: inline-block; font-size: 16px;">RESERVE YOUR TABLE</a>
+            </div>
+
+            <p style="color: #666; font-size: 13px; line-height: 1.6; margin: 30px 0 15px 0;"><strong>Restaurant Hours:</strong><br>Monday–Thursday: 5:00 PM – 10:00 PM<br>Friday–Saturday: 5:00 PM – 11:00 PM<br>Sunday: 5:00 PM – 9:00 PM</p>
+        </div>
+
+        <!-- Footer -->
+        <div style="background-color: #faf6f0; padding: 25px 30px; text-align: center; border-top: 1px solid #e0d5c7;">
+            <p style="color: #666; font-size: 13px; margin: 0 0 10px 0;">La Piazza Bistro | 1247 Riverside Drive | 555-0187</p>
+            <p style="color: #999; font-size: 12px; margin: 0;">lapiazza-bistro.com | <a href="mailto:hello@lapiazza-bistro.com" style="color: #a0522d; text-decoration: none;">hello@lapiazza-bistro.com</a></p>
+        </div>
+    </div>
+</body>
+</html>

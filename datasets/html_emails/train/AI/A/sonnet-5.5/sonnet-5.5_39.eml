@@ -1,0 +1,122 @@
+From: Maple Grove Public Library <news@maplegrovelibrary.org>
+To: patron@example.com
+Subject: October at Maple Grove Library: new arrivals, story time and holiday hours
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maple Grove Public Library Newsletter</title>
+<style>
+  body { margin:0; padding:0; background-color:#EEF1EA; font-family: Georgia, 'Times New Roman', serif; color:#2A2A2A; }
+  a { color:#9B2C2C; }
+  .container { width:600px; max-width:100%; background-color:#FFFFFF; }
+  .sans { font-family: Helvetica, Arial, sans-serif; }
+  .btn { display:inline-block; background-color:#9B2C2C; color:#FFFFFF !important; text-decoration:none; padding:11px 24px; font-family:Helvetica, Arial, sans-serif; font-size:14px; font-weight:bold; border-radius:4px; }
+  @media only screen and (max-width:620px) {
+    .container { width:100% !important; }
+    .pad { padding-left:20px !important; padding-right:20px !important; }
+  }
+</style>
+</head>
+<body>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#EEF1EA;padding:24px 0;">
+<tr><td align="center">
+<table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" border="0">
+
+  <tr>
+    <td align="center" style="background-color:#1F4D3A;padding:30px 30px 26px 30px;">
+      <div class="sans" style="font-size:12px;letter-spacing:3px;color:#BFD8C8;text-transform:uppercase;">October 2026</div>
+      <a href="https://maplegrovelibrary.org" style="text-decoration:none;color:#FFFFFF;font-size:30px;line-height:38px;display:block;margin-top:6px;">Maple Grove Public Library</a>
+      <div class="sans" style="font-size:13px;color:#BFD8C8;margin-top:6px;">The Monthly Newsletter</div>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="pad" style="padding:30px 40px 6px 40px;">
+      <p class="sans" style="margin:0;font-size:15px;line-height:24px;color:#444;">Dear neighbors, autumn is the best time to curl up with a good book. Here is what is happening at your library this month.</p>
+    </td>
+  </tr>
+
+  <!-- New arrivals -->
+  <tr>
+    <td class="pad" style="padding:24px 40px 6px 40px;">
+      <h2 style="margin:0 0 4px 0;font-size:22px;color:#1F4D3A;">New Arrivals</h2>
+      <div style="height:2px;width:50px;background-color:#9B2C2C;margin-bottom:14px;"></div>
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="sans" style="font-size:14px;line-height:21px;">
+        <tr><td style="padding:10px 0;border-bottom:1px solid #E6E6E0;"><strong style="font-family:Georgia,serif;font-size:16px;">The Salt Orchard</strong> by Helen Marsh<br><span style="color:#666;">Fiction. A multigenerational novel set on the Maine coast.</span></td></tr>
+        <tr><td style="padding:10px 0;border-bottom:1px solid #E6E6E0;"><strong style="font-family:Georgia,serif;font-size:16px;">Quiet Machines</strong> by Dev Anand<br><span style="color:#666;">Nonfiction. How everyday automation quietly shapes our lives.</span></td></tr>
+        <tr><td style="padding:10px 0;border-bottom:1px solid #E6E6E0;"><strong style="font-family:Georgia,serif;font-size:16px;">A Field Guide to Backyard Birds of the Northeast</strong> by Tomas Reyes<br><span style="color:#666;">Reference. Updated with 40 new species photographs.</span></td></tr>
+        <tr><td style="padding:10px 0;"><strong style="font-family:Georgia,serif;font-size:16px;">The Midnight Lantern</strong> by Cleo Park<br><span style="color:#666;">Young adult. A spooky mystery just in time for Halloween.</span></td></tr>
+      </table>
+      <p class="sans" style="margin:12px 0 0 0;font-size:14px;"><a href="https://maplegrovelibrary.org/catalog/new-arrivals">See all new arrivals in the catalog</a></p>
+    </td>
+  </tr>
+
+  <!-- Story time -->
+  <tr>
+    <td class="pad" style="padding:26px 40px 6px 40px;">
+      <h2 style="margin:0 0 4px 0;font-size:22px;color:#1F4D3A;">Kids Story Time</h2>
+      <div style="height:2px;width:50px;background-color:#9B2C2C;margin-bottom:14px;"></div>
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="sans" style="font-size:14px;line-height:21px;background-color:#F6F8F3;">
+        <tr><td style="padding:12px 16px;border-bottom:1px solid #E3E8DC;width:42%;"><strong>Baby Bounce</strong><br><span style="color:#666;">Ages 0 to 2</span></td><td style="padding:12px 16px;border-bottom:1px solid #E3E8DC;">Tuesdays, 10:00 AM</td></tr>
+        <tr><td style="padding:12px 16px;border-bottom:1px solid #E3E8DC;"><strong>Toddler Tales</strong><br><span style="color:#666;">Ages 2 to 4</span></td><td style="padding:12px 16px;border-bottom:1px solid #E3E8DC;">Wednesdays, 10:30 AM</td></tr>
+        <tr><td style="padding:12px 16px;"><strong>Pajama Story Night</strong><br><span style="color:#666;">All ages, wear your PJs!</span></td><td style="padding:12px 16px;">Thursday, Oct 22, 6:30 PM</td></tr>
+      </table>
+      <p class="sans" style="margin:12px 0 0 0;font-size:14px;color:#555;">No registration needed. Sessions take place in the Children's Room.</p>
+    </td>
+  </tr>
+
+  <!-- Book club -->
+  <tr>
+    <td class="pad" style="padding:26px 40px 6px 40px;">
+      <h2 style="margin:0 0 4px 0;font-size:22px;color:#1F4D3A;">Book Club Pick of the Month</h2>
+      <div style="height:2px;width:50px;background-color:#9B2C2C;margin-bottom:14px;"></div>
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+          <td width="110" valign="top" style="padding-right:18px;"><img src="https://maplegrovelibrary.org/images/newsletter/the-salt-orchard.jpg" alt="Cover of The Salt Orchard" width="110" style="display:block;width:110px;height:auto;background-color:#DDE3D6;"></td>
+          <td valign="top" class="sans" style="font-size:14px;line-height:22px;color:#444;">
+            <strong style="font-family:Georgia,serif;font-size:18px;color:#2A2A2A;">The Salt Orchard</strong><br>
+            by Helen Marsh<br><br>
+            Join us for lively conversation on Wednesday, October 28 at 7:00 PM in the Community Room. Copies are available at the circulation desk. Refreshments provided.<br><br>
+            <a href="https://maplegrovelibrary.org/events/book-club-october" class="btn">Reserve a copy</a>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+
+  <!-- Closures -->
+  <tr>
+    <td class="pad" style="padding:30px 40px 34px 40px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#FDF3E7;border-left:4px solid #9B2C2C;">
+        <tr>
+          <td class="sans" style="padding:18px 22px;font-size:14px;line-height:22px;color:#444;">
+            <strong style="font-family:Georgia,serif;font-size:18px;color:#9B2C2C;">Holiday Closures</strong><br>
+            Monday, Oct 12: Indigenous Peoples' Day, closed<br>
+            Wednesday, Nov 11: Veterans Day, closed<br>
+            Thursday and Friday, Nov 26 and 27: Thanksgiving, closed<br>
+            <span style="color:#777;">Our book drop and digital library remain available 24/7.</span>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="pad sans" align="center" style="background-color:#1F4D3A;padding:26px 40px;">
+      <p style="margin:0 0 8px 0;font-size:13px;line-height:20px;color:#D4E5DA;">Maple Grove Public Library<br>120 Maple Avenue, Maple Grove, MN 55369<br>Open Mon to Thu 9 to 8, Fri and Sat 9 to 5, Sun 1 to 5 &middot; (763) 555-0142</p>
+      <p style="margin:0;font-size:12px;color:#BFD8C8;"><a href="https://maplegrovelibrary.org/newsletter/preferences" style="color:#FFFFFF;">Update preferences</a> &nbsp;|&nbsp; <a href="https://maplegrovelibrary.org/newsletter/unsubscribe" style="color:#FFFFFF;">Unsubscribe</a></p>
+    </td>
+  </tr>
+
+</table>
+</td></tr>
+</table>
+</body>
+</html>

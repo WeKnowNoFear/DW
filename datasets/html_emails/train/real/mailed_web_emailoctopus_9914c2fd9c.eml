@@ -1,0 +1,958 @@
+From: newsletter@eocampaign1.com
+Subject: Liquid Weekly
+X-Source-URL: =?utf-8?q?https=3A//eocampaign1=2Ecom/web-version=3Fp=3D5790e7?=
+ =?utf-8?q?b2-5b9f-11ec-96e5-06b4694bee2a=26pt=3Dcampaign=26t=3D1639358634?=
+ =?utf-8?q?=26s=3Dbdd0b275934e26f3716d4521772673b4a487582dd0dd66a45e06ed5aa4?=
+ =?utf-8?q?11db1f?=
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html prefix=3D"og: https://ogp.me/ns#"><head><meta name=3D"viewport" content=
+=3D"width=3Ddevice-width"><meta http-equiv=3D"Content-Type" content=3D"text/h=
+tml; charset=3DUTF-8"><title>Liquid Weekly</title><style>
+      /* -------------------------------------
+          GLOBAL RESETS
+      ------------------------------------- */
+      /*All the styling goes here*/
+     =20
+      img {
+        border: none; -ms-interpolation-mode: bicubic; max-width: 100%;
+      }
+     =20
+      body {
+        background-color: #f6f6f6; font-family: sans-serif; -webkit-font-smoo=
+thing: antialiased; font-size: 14px; line-height: 1.4; margin: 0; padding: 0;=
+ -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%;
+      }
+     =20
+      table {
+        border-collapse: separate; mso-table-lspace: 0pt; mso-table-rspace: 0=
+pt; width: 100%; color: #444;
+      }
+     =20
+      table td {
+        font-family: sans-serif; font-size: 14px; vertical-align: top;
+      }
+      /* -------------------------------------
+          BODY & CONTAINER
+      ------------------------------------- */
+     =20
+      .body {
+        background-color: #f6f6f6; width: 100%;
+      }
+      /* Set a max-width, and make it display as block so it will automatical=
+ly stretch to that width, but will also shrink down on a phone or something */
+     =20
+      .container {
+        display: block; margin: 0 auto !important;
+        /* makes it centered */
+        max-width: 580px; padding: 10px; width: 580px;
+      }
+      /* This should also be a block element, so that it will fill 100% of th=
+e .container */
+     =20
+      .content {
+        box-sizing: border-box; display: block; margin: 0 auto; max-width: 58=
+0px; padding: 10px;
+      }
+      /* -------------------------------------
+          HEADER, FOOTER, MAIN
+      ------------------------------------- */
+     =20
+      .main {
+        background: #ffffff; border-radius: 3px; width: 100%;
+      }
+     =20
+      .wrapper {
+        box-sizing: border-box;
+      }
+     =20
+      .content-block {
+        padding-bottom: 10px; padding-top: 10px;
+      }
+     =20
+      .footer {
+        clear: both; margin-top: 10px; text-align: center; width: 100%;
+      }
+     =20
+      .footer td,
+      .footer p,
+      .footer span,
+      .footer a {
+        color: #999999; font-size: 12px; text-align: center;
+      }
+      /* -------------------------------------
+          TYPOGRAPHY
+      ------------------------------------- */
+     =20
+      h1,
+      h2,
+      h3,
+      h4 {
+        color: #373737; font-family: times; font-weight: 400; line-height: 1.=
+4; margin: 0;=20
+      }
+     =20
+      h1 {
+        font-size: 24px; font-weight: 600; text-align: left;
+      }
+     =20
+      p,
+      ul,
+      ol {
+        font-family: sans-serif; font-size: 14px; font-weight: normal; margin=
+: 0; margin-bottom: 15px;
+      }
+     =20
+      p li,
+      ul li,
+      ol li {
+        list-style-position: inside; margin-left: 5px;
+      }
+     =20
+      a {
+        color: #1b77b5; text-decoration: underline;
+      }
+      /* -------------------------------------
+          BUTTONS
+      ------------------------------------- */
+     =20
+      .btn {
+        box-sizing: border-box; width: 100%;
+      }
+     =20
+      .btn > tbody > tr > td {
+        padding-bottom: 15px;
+      }
+     =20
+      .btn table {
+        width: auto;
+      }
+     =20
+      .btn table td {
+        background-color: #ffffff; border-radius: 5px; text-align: center;
+      }
+     =20
+      .btn a {
+        background-color: #ffffff; border: solid 1px #3498db; border-radius: =
+5px; box-sizing: border-box; color: #3498db; cursor: pointer; display: inline=
+-block; font-size: 14px; font-weight: bold; margin: 0; padding: 12px 25px; te=
+xt-decoration: none; text-transform: capitalize;
+      }
+     =20
+      .btn-primary table td {
+        background-color: #3498db;
+      }
+     =20
+      .btn-primary a {
+        background-color: #3498db; border-color: #3498db; color: #ffffff;
+      }
+      /* -------------------------------------
+          OTHER STYLES THAT MIGHT BE USEFUL
+      ------------------------------------- */
+     =20
+      .last {
+        margin-bottom: 0;
+      }
+     =20
+      .first {
+        margin-top: 0;
+      }
+     =20
+      .align-center {
+        text-align: center;
+      }
+     =20
+      .align-right {
+        text-align: right;
+      }
+     =20
+      .align-left {
+        text-align: left;
+      }
+     =20
+      .clear {
+        clear: both;
+      }
+     =20
+      .mt0 {
+        margin-top: 0;
+      }
+     =20
+      .mb0 {
+        margin-bottom: 0;
+      }
+     =20
+      .preheader {
+        color: transparent; display: none; height: 0; max-height: 0; max-widt=
+h: 0; opacity: 0; overflow: hidden; mso-hide: all; visibility: hidden; width:=
+ 0;
+      }
+     =20
+      .powered-by a {
+        text-decoration: none;
+      }
+     =20
+      hr {
+        border: 0; border-bottom: 1px solid #f6f6f6; margin: 20px 0;
+      }
+      /* -------------------------------------
+          RESPONSIVE AND MOBILE FRIENDLY STYLES
+      ------------------------------------- */
+     =20
+      @media only screen and (max-width: 620px) {
+        table[class=3Dbody] h1 {
+          font-size: 28px !important; margin-bottom: 10px !important;
+        }
+        table[class=3Dbody] p,
+        table[class=3Dbody] ul,
+        table[class=3Dbody] ol,
+        table[class=3Dbody] td,
+        table[class=3Dbody] span,
+        table[class=3Dbody] a {
+          font-size: 16px !important;
+        }
+        table[class=3Dbody] .wrapper,
+        table[class=3Dbody] .article {
+          padding: 10px !important;
+        }
+        table[class=3Dbody] .content {
+          padding: 0 !important;
+        }
+        table[class=3Dbody] .container {
+          padding: 0 !important; width: 100% !important;
+        }
+        table[class=3Dbody] .main {
+          border-left-width: 0 !important; border-radius: 0 !important; borde=
+r-right-width: 0 !important;
+        }
+        table[class=3Dbody] .btn table {
+          width: 100% !important;
+        }
+        table[class=3Dbody] .btn a {
+          width: 100% !important;
+        }
+        table[class=3Dbody] .img-responsive {
+          height: auto !important; max-width: 100% !important; width: auto !i=
+mportant;
+        }
+      }
+      /* -------------------------------------
+          PRESERVE THESE STYLES IN THE HEAD
+      ------------------------------------- */
+     =20
+      @media all {
+        .ExternalClass {
+          width: 100%;
+        }
+        .ExternalClass,
+        .ExternalClass p,
+        .ExternalClass span,
+        .ExternalClass font,
+        .ExternalClass td,
+        .ExternalClass div {
+          line-height: 100%;
+        }
+        .apple-link a {
+          color: inherit !important; font-family: inherit !important; font-si=
+ze: inherit !important; font-weight: inherit !important; line-height: inherit=
+ !important; text-decoration: none !important;
+        }
+        #MessageViewBody a {
+          color: inherit; text-decoration: none; font-size: inherit; font-fam=
+ily: inherit; font-weight: inherit; line-height: inherit;
+        }
+        .btn-primary table td:hover {
+          background-color: #34495e !important;
+        }
+        .btn-primary a:hover {
+          background-color: #34495e !important; border-color: #34495e !import=
+ant;
+        }
+      }
+      /* Custom */
+     =20
+      .article {
+        margin-top: 15px; margin-bottom: 10px
+      }
+     =20
+      .article-title {
+        font-size: 16px;
+      }
+     =20
+      .article-body {
+        font-size: 16px;
+      }
+
+      .article-body > ul {
+        margin-top: 10px;
+        padding-left: 0px;
+        font-size: 16px;
+      }
+
+      .article-body.code-snippet {
+        margin-top: 20px;
+        margin-bottom: 20px;
+      }
+
+      .article-body > ul > li {
+        margin-top: 5px;
+      }
+     =20
+      .article-author {
+        text-transform: uppercase; font-size: 12px; color: #7a7a7a; margin-to=
+p:5px;
+      }
+     =20
+      table.article-section {
+        padding: 20px;
+      }
+     =20
+      .article-changelog {
+        background-color: #f0f0f0;
+      }
+
+      .article-tip {
+        background-color: #f2fbff;
+      }
+
+      .article-image {
+        margin-top: 10px;
+      }
+
+      .karl-says {
+       =20
+      }
+     =20
+      .karl-says > tbody > tr > td > h1 {
+        font-size:14px;
+        font-style: italic;
+        font-weight: 500;
+      }
+
+      .newsletter-header {
+        padding: 5px;
+      }
+    </style><meta name=3D"robots" content=3D"noindex,nofollow"></head><body><=
+div style=3D"display:none; font-size:0px; line-height:0px; max-height:0px; ma=
+x-width:0px; opacity:0; overflow:hidden; visibility:hidden; mso-hide:all;">Ja=
+nuary 1st is the Deadline for Shopify App Authentication Using Tokens&nbsp;</=
+div>
+
+
+
+
+
+
+
+
+
+
+
+
+    <span class=3D"preheader">Shopify Development news and articles</span>
+
+    <table cellpadding=3D"0" cellspacing=3D"0" class=3D"body"><tbody><tr><td>=
+&nbsp;</td>
+          <td class=3D"container">
+            <div class=3D"content">
+
+             =20
+
+              <table cellpadding=3D"0" cellspacing=3D"0" class=3D"main">
+                <tbody><tr><td class=3D"wrapper">
+
+                      <table cellpadding=3D"0" cellspacing=3D"0"><tbody><tr><=
+td>
+
+                              <table cellpadding=3D"0" cellspacing=3D"0" clas=
+s=3D"newsletter-header"><tbody><tr><td>Issue #18 - 12/14/2021</td>
+                                    <td style=3D"text-align: right;"><a href=
+=3D"https://u61410745.ct.sendgrid.net/ls/click?upn=3D8SoR8AXvxEJIELIViwJ61-lr=
+OGz-dF3mSvN8q0begabZ0Rp89TU0SCi_bfAuOEpEberqgETAzNb8QloUKPpuIM58q5GCTXYrw_gcv=
+5y99uIVTA5b2mfSgFFrTCo0flwpgK1bkxqL-4ebs_NkBU2_3Dh_FSXPcT82FgwDTFNrEqgaVW6Wvl=
+QH">Read Online</a></td></tr></tbody></table>
+                             =20
+                              <table cellpadding=3D"0" cellspacing=3D"0"><tbo=
+dy><tr style=3D"background-color: #3b3239; color:white;"><td style=3D"text-al=
+ign: center;">
+                                      <div style=3D"margin:20px; color:white;=
+ font-size:26px;font-family:Romans; font-weight:600;">Liquid Weekly</div>
+                                    </td></tr></tbody></table>
+
+                              <table cellpadding=3D"0" cellspacing=3D"0" clas=
+s=3D"article-section karl-says"><tbody><tr><td><h1>Karl Says</h1><br></td></t=
+r>
+                                  <tr><td>
+                                      Scrooge had his old pal Marley around t=
+o warn him, you've got me!  Don't follow my foolish example of putting off ap=
+p maintenance - upgrade your Shopify apps to use tokens rather than cookies f=
+or authentication before it's too late! Learn more below while you still can!=
+!  Also, this is the last issue of 2021. Have a merry holiday season and we'l=
+l see you back in your inbox in 2022!
+                                    </td></tr></tbody></table>
+
+                             =20
+                                                                             =
+            =20
+                              <table cellpadding=3D"0" cellspacing=3D"0" clas=
+s=3D"article-section"><tbody><tr><td><h1>News &amp; Articles</h1></td></tr>
+                                  <tr><td>
+
+
+                                      <div class=3D"article">
+                                        <div class=3D"article-title">
+                                          <a href=3D"https://u61410745.ct.sen=
+dgrid.net/ls/click?upn=3DNPG5mBa1TzdYHypgQa2RWOYlNbCpq3f96SB_a9rbW7B2l3o0KfCP=
+Dq6XA-gClNJqjyfEuLbmumXmFFlKzAdO4ceVT40RqVVHK3xXDJqqHfE-s8QDHsLUmACsgZ9tYTsSF=
+uEVvhbZd6-tsCAe-0x4jGDDlYjnFEjg7STMrOUV7wAtoGNdqgb8">Authenticate an embedded=
+ app using session tokens</a>
+                                        </div>
+                                        <div class=3D"article-body">
+                                          Here's the place to get started if =
+you need to update an old app from cookie to token based authentication. Buck=
+le up - it's a wild ride!
+                                        </div>
+                                        <div class=3D"article-author">
+                                           Shopify
+                                        </div>
+                                      </div>
+
+                                      <div class=3D"article">
+                                        <div class=3D"article-title">
+                                          <a href=3D"https://u61410745.ct.sen=
+dgrid.net/ls/click?upn=3DOu0iKnOs1INCWfOioGMSdJs-LhNNfxUAN3h4jI2Z9fvo-NqQdNlA=
+yHYAUBaUeT20IsRmImm-UkyuTSOme4Fk_iQNFhgNWomSS5ta64RHl8beigYVtZZidp21_kSRYkIjW=
+HR_GuP8l-uWlAI1IG2jDc_0KFya8pzlSX7wARWmxRpr6f0_sp7f">Authenticate a server-si=
+de rendered embedded app using Rails and Turbolinks </a>
+                                        </div>
+                                        <div class=3D"article-body">
+                                          Is your app based on Rails? Is it e=
+mbedded and serves multiple pages (as opposed to an SPA)?  Then click here to=
+ learn about the fun and exciting hoops you get to jump through by using Turb=
+olinks and some magic.
+                                        </div>
+                                        <div class=3D"article-author">
+                                           Shopify
+                                        </div>
+                                      </div>
+
+                                       <div class=3D"article">
+                                        <div class=3D"article-title">
+                                          <a href=3D"https://u61410745.ct.sen=
+dgrid.net/ls/click?upn=3D7XD-Ej7YZ2RVwgAxyDWn2JOdSv0OydUCYqAtkhFKdJJpL8PJkGb3=
+IfuYx3QXYaFb5VdMbfLAigVqZ6d2iKnmixlaiqQzL1LRb7izWoVF27s6vjmV3-zO58ovtFmqTtQPW=
+TEMpGk4rueFV3JJvI_BXEnUnbjHERgcvS-QhYzoRE1eFf6Dy2DF">A demo app created using=
+ Rails, App Bridge, and Turbolinks </a>
+                                        </div>
+                                        <div class=3D"article-body">
+                                          Need to see a working demo to go al=
+ong with the tutorial on Rails + App Bridge + Turbolinks?  Shopify's got you =
+covered!
+                                        </div>
+                                        <div class=3D"article-author">
+                                           Shopify
+                                        </div>
+                                      </div>
+
+                                       <div class=3D"article">
+                                        <div class=3D"article-title">
+                                          <a href=3D"https://u61410745.ct.sen=
+dgrid.net/ls/click?upn=3DQbpK2YSPHcoJW3AEqn8emBkq4eVgPF_2SX_pg9knECMTo_M4Do6W=
+-die0w4s81NFIz3EtBjJVTxv1cCS5H2xGwTKddYZWkKXDHAROuI_Dlkzu8o8e-JWAsG396Fi62vTk=
+im5XFgKJNHd2IO2S5BdR_V7Ns9USh-t8tZHSNIA50gy4rMtK_5o">Shopify App Bridge</a>
+                                        </div>
+                                        <div class=3D"article-body">
+                                          Need to migrate from the EASDK and =
+/ or refamiliarize yourself with App Bridge while you are paying off technica=
+l debt on your app? Check out this primer on App Bridge.
+                                        </div>
+                                        <div class=3D"article-author">
+                                           Shopify
+                                        </div>
+                                      </div>
+
+                                      <div class=3D"article">
+                                        <div class=3D"article-title">
+                                          <a href=3D"https://u61410745.ct.sen=
+dgrid.net/ls/click?upn=3DPQE2Jg19LLk-08La86art2VsjaG_R3U6wzjwIxeczyQUYBuvGbAV=
+kXBvL2zaInFIh_rJHsIZ98SdNfr9HOFl7Dq3rPDqnzHxeD-JdYmwTHIFffUvYYeBcOek6JH2f60i0=
+iI3ZMVvo0vlkj2AKJ5N0zgnFiOPT1RBmkoNIAAUfKJB1CL81Jst">Find the root cause of y=
+our productivity problem with the "5 Whys" technique</a>
+                                        </div>
+                                        <div class=3D"article-body">
+                                          The 5 Whys technique was developed =
+in the 1930s by Sakichi Toyoda, the founder of the automotive manufacturer To=
+yota Industries. The idea is simple: ask "why" 5 times, until you get to the =
+root cause of your issue.
+                                        </div>
+                                        <div class=3D"article-author">
+                                          Karine Bengualid
+                                        </div>
+                                      </div>
+
+                                      <div class=3D"article">
+                                        <div class=3D"article-title">
+                                          <a href=3D"https://u61410745.ct.sen=
+dgrid.net/ls/click?upn=3DLWxRlaUqcbyuRC1vjDZe7KqW19JAT_Xi5OQaMSoSjzx-_SKtRtay=
+jSx97iihRTicpGPCDOaIsXifVxHyHrSxpCpqVoKdltb5Zjp09032KktXZwiNPnGQzxPQCECsmp3VN=
+2grFoLMvHR54GhPTqaAUorM5ucFEm7fyWhcqzBuCfqYumye8Eqi">Seven ways to test for a=
+ccessibility of your web site with browser Developer Tools</a>
+                                        </div>
+                                        <div class=3D"article-body">
+                                          Browsers come with developer tools =
+built-in and these have great accessibility testing features. Here=E2=80=99s =
+how to use the ones in the Developer Tools of browsers like Microsoft Edge an=
+d Google Chrome.
+                                        </div>
+                                        <div class=3D"article-author">
+                                          Christian Heilmann
+                                        </div>
+                                      </div>
+
+                                     =20
+                                     =20
+                                    </td></tr></tbody></table>
+
+                              <table cellpadding=3D"0" cellspacing=3D"0" clas=
+s=3D"article-section"><tbody><tr><td><h1>Code &amp; Tools</h1></td></tr>
+                                  <tr><td>
+                                   =20
+                                     =20
+                                       <div class=3D"article">
+                                        <div class=3D"article-title">
+                                          <a href=3D"https://u61410745.ct.sen=
+dgrid.net/ls/click?upn=3DKJ0-hJ-XRqBRwFGrhzfXW8IWGUxUZYx3hblB4QLBaoZyD1xkqrQO=
+18PswM26VFXTTkTABkag3Dd_LCNglmLh7OYzK5QYBIT7BLiGabQXDU3l1TqWFBgnodr_3T8_DHc2d=
+fP0czIB4W-EZiZ5l6KAp6oRlGdMEbB43HCUC4z09Zrg_wYLGapw">HypeCart - Cart Drawer a=
+pp with Awesome Upsell Features</a>
+                                        </div>
+                                        <div class=3D"article-body">
+                                          HypeCart is an app that provides a =
+slick slide in cart with incredible support for upsells.
+                                          This past month the ROI for merchan=
+ts was over 7000%!
+                                          You can add free gifts to the cart =
+automatically, set upsells based on the cart contents and create good looking=
+ progress bars for free shipping and more.
+                                          After a purchase is made you can ad=
+d additional upsells using the thank you page builder.<br>
+                                          Check it out today and start your f=
+ree 7 day trial (free for development stores)
+                                        </div>
+                                        <div class=3D"article-author">
+                                           HypeCart <span class=3D"tag-sponso=
+r" style=3D"text-transform: uppercase; margin-left: 4px; font-size: 0.9em; bo=
+rder-radius: 2px; background-color: #ffc; color: #997 !important; padding: 1p=
+x 4px; border: 1px solid #eeb;">sponsor</span>
+                                        </div>
+                                      </div>
+
+                                      <div class=3D"article">
+                                        <div class=3D"article-title">
+                                          <a href=3D"https://u61410745.ct.sen=
+dgrid.net/ls/click?upn=3DJGxHXl-gzT4ZQ4asg60OQQfjB0XPjbaR02eg01py84UShGYY939B=
+XVyS6ZNpcdicDTXo_6AzrBj6sgNIbDEA_MWtBFmFHcI_Ax18PLdOX3o4rCzUE8Wha1q5OzaxyRgMB=
+zqrYfa59Y1X35Q8PbwRGnU59uBXaRb2xQgpuBLl2dIvZDLyf9uy">How to use the Shopify C=
+LI for Building Themes</a>
+                                        </div>
+                                        <div class=3D"article-body">
+                                          Shopify CLI helps you build Shopify=
+ apps. It quickly generates Node.js, Ruby on Rails, and PHP apps, app extensi=
+ons, Shopify Scripts (beta), and Shopify themes. You can also use it for Shop=
+ify themes and when automating many common development tasks
+                                        </div>
+                                        <div class=3D"article-author">
+                                          Liam Griffin
+                                        </div>
+                                      </div>
+
+                                      <div class=3D"article">
+                                        <div class=3D"article-title">
+                                          <a href=3D"https://u61410745.ct.sen=
+dgrid.net/ls/click?upn=3D6Ir6NtK_H_02DP5kSBpMwMPPkzjq5UkEJQIyUzmTHJ7nEHeMWFyn=
+4YDRTkHsJpP76V_sDsD_fh2MGff8xx4t8guHDbmzMNpmfLrPZcqNos_iOS0LrFgVzMGySu-nrfptV=
+oECg_VreU2TPhJfWQTmgzDYDoEnZRiLAF3OxgAZjVN72LRTgVY_">Lazy Git</a>
+                                        </div>
+                                        <div class=3D"article-body">
+                                          A simple terminal UI for git comman=
+ds, written in Go with the gocui library.
+                                        </div>
+                                        <div class=3D"article-author">
+                                          Jesse Duffield
+                                        </div>
+                                      </div>
+
+                                      <div class=3D"article">
+                                        <div class=3D"article-title">
+                                          <a href=3D"https://u61410745.ct.sen=
+dgrid.net/ls/click?upn=3DGGoEYsR84DA-Ovozps3xpEFP14Nk4avbm4OAbATjzhUr4dee5gn3=
+yI5shVAlTQotvPv1NyRGs9yORY70S-CnsWtdZ5vRn8v0IkPYxO74nrOgSPfW48kyFARPySLAo8pOC=
+I9wL2AjKlaQM-nBAPc8V5yjAefToby_DHaavNQF8IhC9g6Svsog">Cocoa Culture</a>
+                                        </div>
+                                        <div class=3D"article-body">
+                                          There's more to programming than cr=
+anking out code.  Hansen Hsu worked on the AppKit team at Apple, and he=E2=80=
+=99s here to talk about this mushy concept called culture. How does it manife=
+st? How does it affect what people build? And how can it lead to beautiful so=
+ftware?
+                                        </div>
+                                        <div class=3D"article-author">
+                                          Hansen Hu
+                                        </div>
+                                      </div>
+
+                                      <div class=3D"article">
+                                        <div class=3D"article-title">
+                                          <a href=3D"https://u61410745.ct.sen=
+dgrid.net/ls/click?upn=3DwCGvUVmcUBbYWYhN40EZ2s5Hqp3NXafgG3z9ODDAJ3VSeKqbJf0C=
+X3f-pu4oB_dD2fUGJ1AQX1DFR0h0Uy0vyniDlcdtfVoKT2LSXlVX-e4MTa50rt7alnQSOv5cE48tY=
+xyAUN_g1ddvgIPuY5lyJAY9hpeDHG7v390OF3RL69Ke2jYPzI2r">How to get a product and=
+ its metafields?</a>
+                                        </div>
+                                        <div class=3D"article-body">
+                                          In this Github Issue on the shopify=
+_api project Skillmatic attempts to retrieve a product's metafields in a sing=
+le call to the REST API and ends up resorting to GraphQL. Hopefully his solut=
+ion can help others facing a similar issue. What do you think of his solution=
+? Is there another way to achieve the same result?
+                                        </div>
+                                        <div class=3D"article-author">
+                                          Skillmatic
+                                        </div>
+                                      </div>
+
+                                        <div class=3D"article">
+                                        <div class=3D"article-title">
+                                          <a href=3D"https://u61410745.ct.sen=
+dgrid.net/ls/click?upn=3DL-kdWXS7Luw-cmS9W2RZ0mcDuRASJ_EaLgBpY4FO9nkdINCpikrG=
+fO4mjRHC10WM2JEjszxeqXNJzcfL59BrgPXlKH5VKh4woK9L91tjwu7pFdpp1fj2hPVLV6P7ifeDh=
+E1L09aYJlwyj2RsID6N2idaHHfaMHocn2ChVRPLoMlUJ1qFeGz5">The Matrix is Unreal</a>
+                                        </div>
+                                        <div class=3D"article-body">
+                                          OK - this is just for fun. Deep in =
+our hearts most programmers at one time or another wanted to create games for=
+ a living. Check out The Matrix Awakens, An Unreal Engine 5 Experience that h=
+as been launched. The cutting-edge showcase can be downloaded for free on Pla=
+yStation 5 and Xbox Series X/S.
+                                        </div>
+                                        <div class=3D"article-author">
+                                          Mike Seymour
+                                        </div>
+                                      </div>
+
+                                     =20
+
+                                     =20
+                                     =20
+                                    </td></tr></tbody></table>
+                             =20
+                              <table cellpadding=3D"0" cellspacing=3D"0" clas=
+s=3D"article-section article-changelog"><tbody><tr><td><h1>Changelog</h1></td=
+></tr>
+                                  <tr><td>
+                                    =20
+                                     =20
+                                      <h2>Theme</h2>
+                                      <div class=3D"article">
+                                        <div class=3D"article-title">
+                                          <a href=3D"https://u61410745.ct.sen=
+dgrid.net/ls/click?upn=3Dx2CcSmQuLGq3IBPqpoJVMBcbYjrR3SWRp2TaoMQao2rAqn26KE25=
+02mzisVc0LDxbVqYIFU2tdn72uMGlL_26PLPzl0_rjv3LDbh1BrDIsSkz09VwlxKlbicbxcqYTEg-=
+d8Bn1nhq8bz6FQz6jqbdsa49sQCU2RdpdzZaxOSmWoBwAfhHfcy">JSON templates now have =
+limit of 1000 per theme</a>
+                                        </div>
+                                        <div class=3D"article-body">
+                                          The limit for JSON templates is inc=
+reased from 50 per template to 1000 per theme. After this limit is reached, y=
+ou can't create more JSON templates on the theme.
+                                        </div>
+                                         <div class=3D"article-author">
+                                          12/10/2021
+                                        </div>
+                                      </div>
+
+                                      <div class=3D"article">
+                                        <div class=3D"article-title">
+                                          <a href=3D"https://u61410745.ct.sen=
+dgrid.net/ls/click?upn=3Dqwa1qy-qJcZe-WYL4RLtFsykarsIvRCu7O6Kmb5mIXohKisDKtqU=
+QJBqRpLvs5J7IVq2nJ5U3wqC0dPk2jIFYTeo1BjeTTYI7pR4ANMfNcjf6ibcxQbY3HK65QiJbKPzi=
+6w1DSvfoiSSFaO0i_NVMyIv7YHjWhSgEBs5nipZ9TDhLDbyuT9w">Support for .usdz 3D mod=
+els as product media</a>
+                                        </div>
+                                        <div class=3D"article-body">
+                                          Products can now accept 3D models i=
+n the .usdz format. Apps on iPhone that scan or create 3D models from photos =
+will often output .usdz files and now you can add these to Shopify without co=
+nverting to another format.
+                                        </div>
+                                         <div class=3D"article-author">
+                                          12/10/2021
+                                        </div>
+                                      </div>
+
+
+                                      <h2>API</h2>
+                                    =20
+
+                                      <div class=3D"article">
+                                        <div class=3D"article-title">
+                                          <a href=3D"https://u61410745.ct.sen=
+dgrid.net/ls/click?upn=3DlO41DRElqo9azTQ7shl-MgTQLCb1NKRUb99DnAAYQIkrVd6hsW-e=
+_c2m-xHu0j2nSP_qpn4vLe76yfvJYLkynPoAun705zLqd4OJoqu6yJgh3vXOEua9gRrfLplBFZvPC=
+Tfje8GfBNczzj85cSrcv35vVPHIsUwShvC50JxITyMnyHjgl4pJ">2022-01 release notes (R=
+elease candidate)</a>
+                                        </div>
+                                        <div class=3D"article-body">
+                                          Release notes for an RC version of =
+an upcoming API change are now available.=20
+                                        </div>
+                                         <div class=3D"article-author">
+                                          12/10/2021
+                                        </div>
+                                      </div>
+
+                                      <div class=3D"article">
+                                        <div class=3D"article-title">
+                                          <a href=3D"https://u61410745.ct.sen=
+dgrid.net/ls/click?upn=3DsED8Tu3I8ao6__e184VCljcnFZoErFjdvLeta_EfX1hldyqgj7AK=
+WeIGPeRx-yn5Ul2c-Y1G0XjHEwtry5Ej76ZLA83XofELYFJ02lDSbz__PCEk7cB1jX-k400G7nO8i=
+HCoxPpvruDjjfs2UJ8fs_17sCL71DbGkqBDR6axBwrYER7L40Uw">Locale fields are now ap=
+pended with language and country codes</a>
+                                        </div>
+                                        <div class=3D"article-body">
+                                          If available, the language and coun=
+try/region codes of a customer can now be appended to locale fields to provid=
+e more granularity for our partners.
+                                        </div>
+                                         <div class=3D"article-author">
+                                          12/10/2021
+                                        </div>
+                                      </div>
+
+                                      <div class=3D"article">
+                                        <div class=3D"article-title">
+                                          <a href=3D"https://u61410745.ct.sen=
+dgrid.net/ls/click?upn=3DU2ygLWwv873KlDtZdtTUt10jpgSPFd2C5eCvU12Xe3MWFdEVPjcz=
+Wp3vhpxvPAeV8z0lgajcbyiXSLQYiLfAVpUodMeEMXCVzG9LLwIF2JEaasz4jY2OPs8LnE1ScB7pU=
+vMsuhIcL4g3bU9FG-TKiCydVc6h7rgg7gJur9i1Lb_Uk0bbOo7u">Cleaning up deprecations=
+ in the Storefront API</a>
+                                        </div>
+                                        <div class=3D"article-body">At this y=
+ear's Unite conference, Shopify announced that they wanted to make some sweep=
+ing changes and improvements to the Storefront API.  A large number of previo=
+usly deprecated fields have been removed from the unstable and upcoming 2022-=
+01 versions of the Storefront API. Be sure to click for the complete list
+                                        </div>
+                                         <div class=3D"article-author">
+                                          12/10/2021
+                                        </div>
+                                      </div>
+
+                                      <div class=3D"article">
+                                        <div class=3D"article-title">
+                                          <a href=3D"https://u61410745.ct.sen=
+dgrid.net/ls/click?upn=3D21Y3twmJ3OEhO93Hn-fikEJjv-XvnX43JPpkc5oABymLCg4Y6QHi=
+aqIzkvo1TZu5KxTXUw0ebRGn-4aKAaztOrDTAarGcnRrECgeqBFc-ROWDVeuSyBASqnipi_nVXxXF=
+xuxAB3DjkV-vKYwMsJbY-zSG8lut-xWCiHjGNF8P5GL3s8xbnsU">Adding the manually_revo=
+ked value to theCustomerPaymentMethodRevocationReason enum</a>
+                                        </div>
+                                        <div class=3D"article-body">As of Gra=
+phQL API version 2021-10, running the CustomerPaymentMethodRevoke mutation ca=
+n now set the customer_payment_method.revoked_reason field to manually_revoke=
+d                                        </div>
+                                         <div class=3D"article-author">
+                                          12/6/2021
+                                        </div>
+                                      </div>
+
+                                      <div class=3D"article">
+                                        <div class=3D"article-title">
+                                          <a href=3D"https://u61410745.ct.sen=
+dgrid.net/ls/click?upn=3DMqm3tKJpxl74UIMU8JMKbnZ7xrDwFcl0q_OtHh4S5FRjFmmGY1zJ=
+HVTcSNUtuTh5REpxzMqtXeNOcd7kPuidZrllX8IEiuePlPzmXmPKwaXb13-f-vuFuz6KcnnxJ5jUQ=
+WFdkOi1Z-Co1upmMkvlzXacLM7qmnb-xT7b2xngKPAZAOtL29YQ">Contract notes for subsc=
+riptions</a>
+                                        </div>
+                                        <div class=3D"article-body">
+                                          Shopify has added support for contr=
+act notes to the 2022-01 API version. Contract notes are carried over from or=
+der notes on the initial order, if present.
+                                        </div>
+                                         <div class=3D"article-author">
+                                          12/6/2021
+                                        </div>
+                                      </div>
+
+                                     =20
+                                    </td></tr></tbody></table>
+
+                            =20
+
+                              <table cellpadding=3D"0" cellspacing=3D"0" clas=
+s=3D"article-section"><tbody><tr><td><h1>Jobs</h1></td></tr>
+                                  <tr><td>
+
+                                      <div class=3D"article">
+                                        <div class=3D"article-title">
+                                          <a href=3D"https://u61410745.ct.sen=
+dgrid.net/ls/click?upn=3DJSEc_d5GNysQp3n2Hr1WayfLiHQahDl_ZJY65q7KHeyuUCD2-QeS=
+GRev3MyLuTCogNkfYvXSI9-mvuykKTAnKWBAbgZToLN5l_Joe15I1wodeF27GR-iTV-R86ykiWbLi=
+5VOw7rReW9egN4xfmLGCN5NWDnazPm6HWKYu25BBLRDUCAr0lZ8">Marketing, Remote, FT</a>
+                                        </div>
+                                        <div class=3D"article-body">
+                                          <a href=3D"https://u61410745.ct.sen=
+dgrid.net/ls/click?upn=3DbxpmEgpgUizatl4AxTRmNqEE37M2ldpe33fQe2pqvVOGJUp9wNVg=
+FNEQD8SRn_u-Kf8g12Vfcgm9p9OL-zdYSNTv1h8xKfnmKwQ0gi-ykuyIb2spFrneNvkWFIcKs0Bc6=
+J45MXNbZZxyKAWB3xVQCP_YHZASIVrFT8iWAYxse1k6ug5tgCS8">Skafos</a>, a next-gen p=
+ersonalization platform for ecommerce merchants is seeking a Marketing Manage=
+r to help them level up in 2022.
+                                        </div>
+                                        <div class=3D"article-author">
+                                          <a href=3D"https://u61410745.ct.sen=
+dgrid.net/ls/click?upn=3DgKWDGInAB8KpBdZHOXOHAILl8AjT1mmrtERtirxcK0cKrJsuHSL-=
+7k4LHiv-NyzxCJWn-Ksq3HU8u79phTIdaHUWro25IXE2WSqqUQpzozEqvXeLztNJyXzAO4g-nWsPc=
+6zz4ZlE9LWSKMU2l0Kxd0IRwv-pvPJxD8YCG6OXIiRdO7BD61ly">Learn more and Apply</a>
+                                        </div>
+                                      </div>
+
+                                      <div class=3D"article">
+                                        <div class=3D"article-title">
+                                          <a href=3D"https://u61410745.ct.sen=
+dgrid.net/ls/click?upn=3Dh9c1OPxPsW7hJLCeLXmYKi8v9seya8zhGEdt8pYAfJugyw9HJQR9=
+hiJm0JjS2J_g0XDvUoYW7WscsZUsyYTCwo6Sttpqvsa2JcKXtTjgpqmRruvbAGcWmzUuP5nx3FcLh=
+RjM-5ZHvHQe2DyB7dPZ6Ly9xaqTjSYESxfJRen6I5dVvn1y1tlp">HR, Remote, FT</a>
+                                        </div>
+                                        <div class=3D"article-body">
+                                          <a href=3D"https://u61410745.ct.sen=
+dgrid.net/ls/click?upn=3DbvA_M8YdxIlYZcQw6_rcQuaNUvEF5Hc1YtSNDdQPUyNbX6UG31qz=
+jdkNxn3mhsZ8gXKLel8wNsuVLLqxSagXGEOsxC4jtaYKvVWT0ZFx4spxEfA0LoIYSdEStabEtNL1g=
+EU2mNJHlavYEqgGaOZBU1rlE8H4edfHzXvrfaWVp7vO0g_sxw1d">Prismfly</a>, a quickly =
+growing Conversion Rate Optimization, Development, &amp; Design consultancy i=
+s hiring a Head of People
+                                        </div>
+                                        <div class=3D"article-author">
+                                          <a href=3D"https://u61410745.ct.sen=
+dgrid.net/ls/click?upn=3D2ZTvoicI9sD67DS8GzQUXzV0CSi8gWfp0VsQsKhpV-bOlGa6H3hj=
+poJmTsI0l6bwfn8-3DwDFSa8Nc7IsCKzkg24H6XgEtZwYeHsB0xRiv0_ELYPej7olaxZ3OLjE-85y=
+uN2gnIHXloXRjqKqbictUNUvsnikuIRGCr45pjR08ptitFrOZtf">Learn more and Apply</a>
+                                        </div>
+                                      </div>
+
+                                      <div class=3D"article">
+                                        <div class=3D"article-title">
+                                          <a>Front-End, Remote, Hourly</a>
+                                        </div>
+                                        <div class=3D"article-body">
+                                          Front end =E2=80=98Shopify=E2=80=99=
+ (2.0) dev required to work with existing dev on a Dawn2.0 theme customizatio=
+n. From layout changes, styling customization and some custom JS driven funct=
+ionality. Project on Jira/task by task Github PRs/comms on slack. Hourly rate=
+ fitting skills and experience. Fluent written and verbal English essential.
+                                        </div>
+                                        <div class=3D"article-author">
+                                          Contact james@bibble.com
+                                        </div>
+                                      </div>
+                                   =20
+                                      <div class=3D"article">
+                                        <div class=3D"article-title">
+                                          <a>Front-End, Freelance</a>
+                                        </div>
+                                        <div class=3D"article-body">
+                                          Awtomatic is looking to hire a supp=
+ort engineer for our app's onboarding team. Likely a fit for someone that is =
+interested in freelance or contract-to-hire type engagement. Ideal candidate =
+is in US/CA friendly timezones.
+                                        </div>
+                                        <div class=3D"article-author">
+                                          Contact careers@awtomatic.app
+                                        </div>
+                                      </div>
+
+                                    =20
+
+                                                                             =
+                                =20
+                                    </td></tr></tbody></table>
+                             =20
+                             =20
+                              <table cellpadding=3D"0" cellspacing=3D"0" clas=
+s=3D"article-section article-tip"><tbody><tr><td><h1>Tip of the Week</h1></td=
+></tr>
+                                  <tr><td>
+                                     =20
+
+                                      <div class=3D"article">
+                                        <div class=3D"article-title"></div>
+                                        <div class=3D"article-body">
+                                          <br><strong>How to Edit Metafield D=
+efinitions</strong><br><br>
+
+                                          <p>Once you create a metafield you =
+can't edit the definition. But, there is a work around</p>
+                                          <p>When you remove the metafield-wi=
+th-definition by clicking the delete button, you can choose between just dele=
+ting the definition or deleting both the definition and the metafield values.=
+</p>
+                                          <p> When you choose the first optio=
+n, you can select the metafield in the 'Metafields without a definition' tab.=
+ There you can click on 'Add definition' and set up the validation options in=
+ the way you want. This works fine for adding preset choices.</p>
+                                         =20
+                                        </div>
+                                      </div>
+                                    </td></tr></tbody></table>
+                             =20
+                            </td></tr></tbody></table>
+                    </td></tr>
+
+                  </tbody></table>
+             =20
+
+             =20
+              <div class=3D"footer">
+
+                <table cellpadding=3D"0" cellspacing=3D"0"><tbody><tr><td>
+                        <a href=3D"https://u61410745.ct.sendgrid.net/ls/click=
+?upn=3D38gg7qcNXEb0r-v6yryKplyCry-_EqlOO8j8qNEy9fZhRwn-bdDWkpBUFeQ6Na2xhnflUt=
+MQUDEUsK9LSY8JIiYBfrVdctM4pNwuzO92Ga3b3nt7D_BKnZGPzwps7TFg0xpRoTXAKUUG0WgGnJ6=
+xkId6e50Qwb2n6UUbH9XA2FjWwwHS1A4v">https://liquidweekly.com</a>
+                      </td>
+                      <td>
+                        <a href=3D"https://u61410745.ct.sendgrid.net/ls/click=
+?upn=3DbWX0_uRRlxokriheeJbDhOmM1ZpfNQTQzl8n-NRREuJi-aM5OfGXClEmRgKCJTa1OcsHsH=
+CX1PhvXKP_dzWZOAp6c4Ep6DTaO7dgZzPyDxhAAXf0asvSgvUa0UW67AUhGqSG7zKlzrga_fYNB_f=
+AJAxZToVrMrurvfEOmwKakVJpLM2Yu4EH">https://twitter.com/liquidweekly</a>
+                      </td></tr>
+
+                    <tr><td class=3D"content-block" colspan=3D"2">
+                        <span class=3D"apple-link">5601 Maleka CT, Columbus, =
+OH 43235, USA</span></td></tr>
+                    <tr><td class=3D"content-block powered-by" colspan=3D"2">
+                        <a href=3D"https://u61410745.ct.sendgrid.net/ls/click=
+?upn=3DhIcrtqRdVzRRWycGLQiiHkbZjbqEW12NN0d2kB2Rix1Xh9z9z8PghewREfEGsDng8YnHU_=
+1EqcHa4GbBKvt9URKFZH-QK0suS7zWt1yX7S2UVb9c10-G5iyB-UVSKGVL6jkFY8PuRRnokQLt8KX=
+AbK3q6x_PgA46kugtwDkZRpgBBiMePTBm">Unsubscribe from this list</a>
+                        <br>
+                        <a href=3D"https://u61410745.ct.sendgrid.net/ls/click=
+?upn=3DT9iKRiTpmTbke440QOVYlvD_atos8koGokQOs2wFDz2-qVEd3lnbhrG5lc4-oomzY7AD3d=
+F7n7JTrUOmiiZPdYklsKZ9aIBS9-qBaOa-sEnukROGnIWILF7YaHMYSLoHh3y7_EY-VVoR2oiFd_s=
+TBHvKO-L1BeY5jnqcXZRwVGa7j4GtMtoP">Created with EmailOctopus</a>
+                      </td></tr></tbody></table>
+              </div>
+             =20
+
+            </div>
+          </td>
+          <td>&nbsp;</td></tr></tbody></table>
+ =20
+<img src=3D"https://u61410745.ct.sendgrid.net/wf/open?upn=3DJHDi2gEu-8yiGeCit=
+Y02-JFTfeT3dhWWZpzIEGJ5HOE4i5k3N3a05-xaP6NZlAqcloWsCiWmdgH_62nxYEcHaW-8MrSeho=
+yhKgCwITJip6xcXITjVUX5LP-PJK4aQc9EzYB6NGIrnzb3U1aH6LuiLejziyaEkRrs2ovr45qZZ0E=
+JB_TuvAnX3sngJzxC02BmHkb9cHQKHwoVBNSNakUJLd3XGjqU" width=3D"1" height=3D"1" b=
+order=3D"0" alt=3D"" style=3D"height:1px !important;width:1px !important;bord=
+er-width:0 !important;margin:0 !important;padding:0 !important"></body></html>
+

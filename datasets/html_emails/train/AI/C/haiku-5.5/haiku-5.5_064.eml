@@ -1,0 +1,81 @@
+From: Zenon <noreply@zenon.net>
+To: customer@example.com
+Subject: Your year with Zenon
+Date: Sat, 10 Oct 2026 09:15:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your year with Zenon</title>
+<style>
+@media only screen and (max-width: 620px) {
+  .container { width: 100% !important; max-width: 100% !important; }
+  .px { padding-left: 20px !important; padding-right: 20px !important; }
+  .stat-cell { display: block !important; width: 100% !important; padding: 0 0 12px 0 !important; }
+  h1 { font-size: 24px !important; }
+}
+</style>
+</head>
+<body style="margin:0; padding:0; background-color:#F4F4F4; font-family:Arial,Helvetica,sans-serif;">
+<div style="display:none; max-height:0; overflow:hidden; opacity:0;">Look back at your 2026 with Zenon: favorite picks, milestones and a thank you.</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#F4F4F4;">
+<tr>
+<td align="center" style="padding:24px 10px;">
+<table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px; max-width:600px; background-color:#FFFFFF; border-radius:8px;">
+<tr>
+<td class="px" style="padding:24px 32px; background-color:#2F6B3A; border-radius:8px 8px 0 0;">
+<span style="font-size:22px; font-weight:bold; color:#FFFFFF;">Zenon</span>
+</td>
+</tr>
+<tr>
+<td class="px" style="padding:32px; color:#222222; font-size:16px; line-height:24px;">
+<h1 style="margin:0 0 8px 0; font-size:28px; line-height:34px; color:#222222;">Your year with Zenon</h1>
+<p style="margin:0 0 24px 0; color:#555555;">2026 in review, {{first_name}}</p>
+<p style="margin:0 0 24px 0;">Thank you for spending this year with us and our pets. Here is a quick look back at your year.</p>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:0 0 24px 0;">
+<tr>
+<td class="stat-cell" width="33%" align="center" valign="top" style="padding:16px 8px; background-color:#F1F7F2; border-radius:6px;">
+<div style="font-size:28px; font-weight:bold; color:#2F6B3A;">{{orders_count}}</div>
+<div style="font-size:13px; color:#555555; margin-top:4px;">orders</div>
+</td>
+<td width="2%"></td>
+<td class="stat-cell" width="33%" align="center" valign="top" style="padding:16px 8px; background-color:#F1F7F2; border-radius:6px;">
+<div style="font-size:28px; font-weight:bold; color:#2F6B3A;">{{pets_count}}</div>
+<div style="font-size:13px; color:#555555; margin-top:4px;">pets cared for</div>
+</td>
+<td width="2%"></td>
+<td class="stat-cell" width="33%" align="center" valign="top" style="padding:16px 8px; background-color:#F1F7F2; border-radius:6px;">
+<div style="font-size:28px; font-weight:bold; color:#2F6B3A;">{{loyalty_points}}</div>
+<div style="font-size:13px; color:#555555; margin-top:4px;">loyalty points</div>
+</td>
+</tr>
+</table>
+<p style="margin:0 0 16px 0;"><strong>Your favorites this year:</strong> {{top_product}} was the item you ordered most often.</p>
+<p style="margin:0 0 24px 0;">Next year we plan to add new food recipes, a pet-care guide and free delivery for members. Stay tuned.</p>
+<table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center" style="margin:0 auto 24px auto;">
+<tr>
+<td align="center" bgcolor="#2F6B3A" style="border-radius:6px;">
+<a href="https://zenon.net/shop" target="_blank" style="display:inline-block; padding:14px 28px; font-family:Arial,Helvetica,sans-serif; font-size:16px; font-weight:bold; color:#FFFFFF; text-decoration:none; border-radius:6px;">Shop new arrivals</a>
+</td>
+</tr>
+</table>
+<p style="margin:0; font-size:14px; color:#555555;">Thank you for being part of the Zenon family. Happy holidays!</p>
+</td>
+</tr>
+<tr>
+<td class="px" style="padding:20px 32px; background-color:#F9F9FB; border-top:1px solid #E5E5EA; border-radius:0 0 8px 8px; font-size:12px; line-height:18px; color:#777777;">
+<p style="margin:0 0 8px 0;"><a href="https://zenon.net/account" style="color:#2F6B3A;">Manage preferences</a> &nbsp;|&nbsp; <a href="https://zenon.net/help" style="color:#2F6B3A;">Help center</a></p>
+<p style="margin:0;">Zenon, pet supply store. <a href="https://zenon.net/unsubscribe" style="color:#777777;">Unsubscribe</a></p>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</body>
+</html>

@@ -1,0 +1,132 @@
+From: La Piazza Bistro <info@lapiazza-bistro.com>
+To: customer@example.com
+Subject: Our autumn menu is here, plus a wine tasting evening
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en">
+<head>
+<meta charset=3D"utf-8">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1">
+<title>La Piazza - Autumn Menu</title>
+<style>
+  body { margin:0; padding:0; background:#f6efe4; font-family:Georgia,'Times =
+New Roman',serif; color:#3a2a22; }
+  .container { width:600px; max-width:100%; background:#fffaf2; }
+  h1 { font-size:32px; font-weight:normal; font-style:italic; margin:0 0 12px=
+; color:#7a2e1d; }
+  h2 { font-size:22px; font-weight:normal; margin:0 0 10px; color:#7a2e1d; }
+  p { margin:0 0 14px; font-size:16px; line-height:1.65; }
+  .dish td { padding:10px 0; border-bottom:1px dotted #d9c7ac; font-size:15px=
+; line-height:1.45; }
+  .dish .name { font-weight:bold; }
+  .dish .desc { color:#7b6a5c; font-style:italic; font-size:14px; }
+  .btn { display:inline-block; padding:15px 34px; background:#7a2e1d; color:#=
+fffaf2 !important; text-decoration:none; font-family:Helvetica,Arial,sans-ser=
+if; font-size:14px; letter-spacing:2px; text-transform:uppercase; }
+  @media (max-width:620px) { .pad { padding:24px 20px !important; } }
+</style>
+</head>
+<body>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" border=3D"0" style=3D"background:#f6efe4;">
+<tr><td align=3D"center" style=3D"padding:20px 10px;">
+<table class=3D"container" role=3D"presentation" width=3D"600" cellpadding=3D=
+"0" cellspacing=3D"0" border=3D"0">
+
+  <tr><td align=3D"center" style=3D"padding:30px 20px 18px;">
+    <a href=3D"https://u31606309.ct.sendgrid.net/ls/click?upn=3Dv479Ho0kc8ivx=
+pyICuuQg-36MD3VTc0niv2cheOfxSOxiYRb5G5SrB_zIhcjUNI6PbiXIhLJOYuSD0HsDgnqINUCVQ=
+CXAKY52PAo20tGXLUQiUbhP8d2DK4aFh58iDa8DVsjqG1HMI9GffY-V0nVmAQcn04L9Qit-NPChWR=
+aM0rS0wuGrkT_" style=3D"text-decoration:none;color:#7a2e1d;font-size:30px;let=
+ter-spacing:6px;text-transform:uppercase;">La Piazza</a>
+    <div style=3D"font-family:Helvetica,Arial,sans-serif;font-size:11px;lette=
+r-spacing:4px;text-transform:uppercase;color:#a08a74;margin-top:6px;">Bistro =
+&middot; Cucina Italiana</div>
+  </td></tr>
+
+  <tr><td>
+    <img src=3D"https://lapiazza-bistro.com/images/autumn-menu-hero.jpg" widt=
+h=3D"600" alt=3D"Autumn dishes at La Piazza" style=3D"display:block;width:100=
+%;height:auto;border:0;">
+  </td></tr>
+
+  <tr><td class=3D"pad" align=3D"center" style=3D"padding:34px 44px 18px;">
+    <h1>Benvenuto, autunno</h1>
+    <p>The leaves are turning and the kitchen is, too. Our autumn menu is now=
+ served, built around porcini, chestnuts, pumpkin and the first truffles of t=
+he season.</p>
+  </td></tr>
+
+  <tr><td class=3D"pad" style=3D"padding:0 44px 24px;">
+    <h2 style=3D"border-bottom:1px solid #d9c7ac;padding-bottom:8px;">From th=
+e new menu</h2>
+    <table class=3D"dish" role=3D"presentation" width=3D"100%" cellpadding=3D=
+"0" cellspacing=3D"0" border=3D"0">
+      <tr><td><span class=3D"name">Pumpkin tortelli</span><br><span class=3D"=
+desc">brown butter, sage, amaretti crumble</span></td><td align=3D"right" val=
+ign=3D"top">$19</td></tr>
+      <tr><td><span class=3D"name">Porcini risotto</span><br><span class=3D"d=
+esc">aged parmesan, thyme, a touch of white truffle</span></td><td align=3D"r=
+ight" valign=3D"top">$24</td></tr>
+      <tr><td><span class=3D"name">Slow-braised wild boar</span><br><span cla=
+ss=3D"desc">creamy polenta, juniper, red wine reduction</span></td><td align=
+=3D"right" valign=3D"top">$31</td></tr>
+      <tr><td><span class=3D"name">Roasted chestnut tiramisu</span><br><span =
+class=3D"desc">mascarpone, espresso, dark chocolate</span></td><td align=3D"r=
+ight" valign=3D"top">$12</td></tr>
+    </table>
+    <p style=3D"margin-top:14px;font-size:14px;"><a href=3D"https://u31606309=
+.ct.sendgrid.net/ls/click?upn=3DY5iaTlREWSiM8QsEAP2SbBeHZLVpZID3D48InD78b6Zgd=
+kdoIu9P_INM7kibDERFfdCK6rae59BdNvfXjQSn5iaNLy68nHTnHM90MEvANjKE2rJ4XPzXCnjbXi=
+kDbnZd3UcE5tp1iDWvz2IUBuLt0v8PoLSYYBFnGJrcH4YISU04RvZG9bxQ" style=3D"color:#7=
+a2e1d;">See the full autumn menu</a></p>
+  </td></tr>
+
+  <tr><td class=3D"pad" style=3D"padding:30px 44px;background:#7a2e1d;color:#=
+fffaf2;">
+    <div style=3D"font-family:Helvetica,Arial,sans-serif;font-size:11px;lette=
+r-spacing:3px;text-transform:uppercase;color:#e8c9a5;margin-bottom:8px;">Save=
+ the date</div>
+    <h2 style=3D"color:#fffaf2;font-size:26px;">An evening of Piedmont wines<=
+/h2>
+    <p style=3D"color:#f3e4d1;">Join us on <strong>Thursday, October 23 at 7:=
+00 PM</strong> for a guided tasting of five wines from Piedmont, led by our s=
+ommelier Marco Bellini and paired with small plates from Chef Elena.</p>
+    <p style=3D"color:#f3e4d1;margin-bottom:0;">$55 per person. Only 24 seats=
+ available.</p>
+  </td></tr>
+
+  <tr><td align=3D"center" class=3D"pad" style=3D"padding:34px 44px;">
+    <p>Reserve your table for dinner or save a seat at the tasting.</p>
+    <a class=3D"btn" href=3D"https://u31606309.ct.sendgrid.net/ls/click?upn=
+=3D2hAXn7n2SW7X23PqPdFUTDXFQgsY2sm0jNzV2_hc6EksKRzgMxlwjzwgFIpLwz0AGNAVWwm7-P=
+bHMCzwAlwnB4M5UhyiHZGA9bqmz9tpv-jTKalAIoQahfXZd8r17PzvK7lj1tPL7ga4V_nw-ZNkOSV=
+vkvnYZ1qH9bvpUXlbxnUFWNtGy0vd">Reserve a table</a>
+    <p style=3D"font-size:13px;color:#7b6a5c;margin:16px 0 0;">Or call us at =
+(415) 555-0188</p>
+  </td></tr>
+
+  <tr><td align=3D"center" style=3D"padding:22px 30px;border-top:1px solid #e=
+6d8c2;font-family:Helvetica,Arial,sans-serif;font-size:12px;line-height:1.7;c=
+olor:#9a8878;">
+    La Piazza Bistro &middot; 27 Via Verde Street, San Francisco, CA 94110<br>
+    Tue-Thu 5-10 PM &middot; Fri-Sat 5-11 PM &middot; Sun 4-9 PM<br>
+    <a href=3D"https://u31606309.ct.sendgrid.net/ls/click?upn=3DNSYF9IYCwETRp=
+Nviis2L2Op9fuJ3Hg2ovIuNHmmghVpGhJbhsoAqyHYrWkPG6RAoK83I05cs-DiC6pTMAkLFBhwr8m=
+Am4qn6d3ePOdCv0LjcHkW8dE25Zt2N5gigMlQagGJjGn0L8kwGFuqFiyrzNXBHf1b_xHWyYQs27Qy=
+ZTLsbinmIqEsR" style=3D"color:#9a8878;">Unsubscribe</a>
+  </td></tr>
+</table>
+</td></tr>
+</table>
+<img src=3D"https://u31606309.ct.sendgrid.net/wf/open?upn=3D_8nizmgcb8JeqVw3w=
+F-4W845wBNlwyyzGHrYEmU5bTINTo7F9_nzVq1d3A0TzJheh6jYDUXb8b6hGrsvlQBTw_xMFP0AGO=
+UwpsvXKFJ5eeD5omCjgPjFnwGefA6x3amDUdQ1CROyq2-kbGOXklrbSvxTNaOooRCXGWKHmPfQCOE=
+KiDIWVr2lTs24yNNDhOE-2zHt4i-qEVame3hEwjxRF5iiNsCm" width=3D"1" height=3D"1" b=
+order=3D"0" alt=3D"" style=3D"height:1px !important;width:1px !important;bord=
+er-width:0 !important;margin:0 !important;padding:0 !important"></body>
+</html>

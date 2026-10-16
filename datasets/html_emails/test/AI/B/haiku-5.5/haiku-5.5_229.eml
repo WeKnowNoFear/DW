@@ -1,0 +1,102 @@
+From: Brightwell Newsletters <noreply@brightwellmail.com>
+To: customer@example.com
+Subject: Reset your password (link valid for 1 hour)
+Date: Sat, 10 Oct 2026 08:17:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="x-apple-disable-message-reformatting">
+    <title>Reset your Brightwell password</title>
+    <!--[if mso]>
+        <style>
+            * { font-family: sans-serif !important; }
+        </style>
+    <![endif]-->
+    <style>
+        html, body { margin: 0 auto !important; padding: 0 !important; height: 100% !important; width: 100% !important; }
+        * { -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; }
+        table, td { mso-table-lspace: 0pt !important; mso-table-rspace: 0pt !important; }
+        table { border-spacing: 0 !important; border-collapse: collapse !important; table-layout: fixed !important; margin: 0 auto !important; }
+        img { -ms-interpolation-mode: bicubic; max-width: 100% !important; height: auto !important; }
+        a { text-decoration: none; color: #1B6E4F !important; }
+        @media screen and (max-width: 480px) {
+            .fluid { width: 100% !important; max-width: 100% !important; height: auto !important; margin-left: auto !important; margin-right: auto !important; }
+            .stack-column { display: block !important; width: 100% !important; max-width: 100% !important; direction: ltr !important; }
+            .email-container p { font-size: 17px !important; }
+        }
+    </style>
+</head>
+<body width="100%" style="margin: 0; padding: 0 !important; mso-line-height-rule: exactly; background-color: #F3F5F4;">
+  <center style="width: 100%; background-color: #F3F5F4;">
+    <div style="display: none; font-size: 1px; line-height: 1px; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden; mso-hide: all; font-family: sans-serif;">
+      We received a request to reset your Brightwell password. The link below works for one hour.
+    </div>
+    <div style="display: none; font-size: 1px; line-height: 1px; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden; mso-hide: all; font-family: sans-serif;">
+      &zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;
+    </div>
+
+    <div style="max-width: 600px; margin: 0 auto;" class="email-container">
+        <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="margin: auto;">
+            <tr>
+                <td style="padding: 24px 0; text-align: center;">
+                    <img src="https://brightwellmail.com/assets/logo-brightwell.png" width="180" height="40" alt="Brightwell" border="0" style="height: auto; font-family: sans-serif; font-size: 18px; line-height: 40px; color: #1B6E4F; font-weight: bold;">
+                </td>
+            </tr>
+
+            <tr>
+                <td style="background-color: #ffffff; border-radius: 6px; padding: 32px 32px 8px 32px;">
+                    <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                        <tr>
+                            <td style="font-family: sans-serif; font-size: 15px; line-height: 22px; color: #3A3F3D;">
+                                <h1 style="margin: 0 0 14px 0; font-size: 24px; line-height: 30px; color: #1E2321; font-weight: bold;">Reset your password</h1>
+                                <p style="margin: 0 0 12px 0;">Hello,</p>
+                                <p style="margin: 0 0 12px 0;">We received a request to reset the password for your Brightwell account. To choose a new password, click the button below.</p>
+                                <p style="margin: 0 0 12px 0;"><b>This link is valid for 1 hour.</b> After that you will need to request a new one.</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 12px 0 24px 0;">
+                                <table align="left" role="presentation" cellspacing="0" cellpadding="0" border="0">
+                                    <tr>
+                                        <td style="border-radius: 6px; background: #1B6E4F;">
+                                            <a href="https://brightwellmail.com/reset?token=7f3c91ab-22d4-4e0e-9a61-5c8d0b2e7f14" style="background: #1B6E4F; border: 1px solid #1B6E4F; font-family: sans-serif; font-size: 15px; line-height: 15px; text-decoration: none; padding: 14px 24px; color: #ffffff; display: block; border-radius: 6px; font-weight: bold;">Reset password</a>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style="font-family: sans-serif; font-size: 13px; line-height: 20px; color: #6B7370; padding-bottom: 24px;">
+                                If the button does not work, copy and paste this address into your browser:<br>
+                                <a href="https://brightwellmail.com/reset?token=7f3c91ab-22d4-4e0e-9a61-5c8d0b2e7f14" style="color: #1B6E4F; word-break: break-all;">https://brightwellmail.com/reset?token=7f3c91ab-22d4-4e0e-9a61-5c8d0b2e7f14</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style="font-family: sans-serif; font-size: 13px; line-height: 20px; color: #6B7370; padding-bottom: 24px; border-top: 1px solid #E3E8E6; padding-top: 18px;">
+                                Didn't ask for this? You can ignore this email. Your password will not change unless you use the link above.
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+
+            <tr>
+                <td style="padding: 20px; font-family: sans-serif; font-size: 12px; line-height: 18px; text-align: center; color: #6B7370;">
+                    Brightwell Newsletters Ltd.<br>
+                    42 Canal Street, Bristol BS1 5AH, United Kingdom<br><br>
+                    <a href="https://brightwellmail.com/help" style="color: #6B7370; text-decoration: underline;">Help center</a> &nbsp;|&nbsp;
+                    <a href="https://brightwellmail.com/preferences" style="color: #6B7370; text-decoration: underline;">Email preferences</a>
+                </td>
+            </tr>
+        </table>
+    </div>
+  </center>
+</body>
+</html>

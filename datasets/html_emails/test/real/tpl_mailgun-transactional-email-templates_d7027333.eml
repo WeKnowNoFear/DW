@@ -1,0 +1,163 @@
+From: newsletter@raw.githubusercontent.com
+Subject: Actionable emails e.g. reset password
+X-Source-URL: =?utf-8?q?https=3A//raw=2Egithubusercontent=2Ecom/mailgun/tran?=
+ =?utf-8?q?sactional-email-templates/e05e59e8c1e0fa7ffbacc7a165a609fd37c590b?=
+ =?utf-8?q?5/templates/inlined/action=2Ehtml?=
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3=
+.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns=3D"http://www.w3.org/1999/xhtml" style=3D"font-family: 'Helvetica=
+ Neue', Helvetica, Arial, sans-serif; box-sizing: border-box; font-size: 14px=
+; margin: 0;">
+<head>
+<meta name=3D"viewport" content=3D"width=3Ddevice-width" />
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8" />
+<title>Actionable emails e.g. reset password</title>
+
+
+<style type=3D"text/css">
+img {
+max-width: 100%;
+}
+body {
+-webkit-font-smoothing: antialiased; -webkit-text-size-adjust: none; width: 1=
+00% !important; height: 100%; line-height: 1.6em;
+}
+body {
+background-color: #f6f6f6;
+}
+@media only screen and (max-width: 640px) {
+  body {
+    padding: 0 !important;
+  }
+  h1 {
+    font-weight: 800 !important; margin: 20px 0 5px !important;
+  }
+  h2 {
+    font-weight: 800 !important; margin: 20px 0 5px !important;
+  }
+  h3 {
+    font-weight: 800 !important; margin: 20px 0 5px !important;
+  }
+  h4 {
+    font-weight: 800 !important; margin: 20px 0 5px !important;
+  }
+  h1 {
+    font-size: 22px !important;
+  }
+  h2 {
+    font-size: 18px !important;
+  }
+  h3 {
+    font-size: 16px !important;
+  }
+  .container {
+    padding: 0 !important; width: 100% !important;
+  }
+  .content {
+    padding: 0 !important;
+  }
+  .content-wrap {
+    padding: 10px !important;
+  }
+  .invoice {
+    width: 100% !important;
+  }
+}
+</style>
+</head>
+
+<body itemscope itemtype=3D"http://schema.org/EmailMessage" style=3D"font-fam=
+ily: 'Helvetica Neue',Helvetica,Arial,sans-serif; box-sizing: border-box; fon=
+t-size: 14px; -webkit-font-smoothing: antialiased; -webkit-text-size-adjust: =
+none; width: 100% !important; height: 100%; line-height: 1.6em; background-co=
+lor: #f6f6f6; margin: 0;" bgcolor=3D"#f6f6f6">
+
+<table class=3D"body-wrap" style=3D"font-family: 'Helvetica Neue',Helvetica,A=
+rial,sans-serif; box-sizing: border-box; font-size: 14px; width: 100%; backgr=
+ound-color: #f6f6f6; margin: 0;" bgcolor=3D"#f6f6f6"><tr style=3D"font-family=
+: 'Helvetica Neue',Helvetica,Arial,sans-serif; box-sizing: border-box; font-s=
+ize: 14px; margin: 0;"><td style=3D"font-family: 'Helvetica Neue',Helvetica,A=
+rial,sans-serif; box-sizing: border-box; font-size: 14px; vertical-align: top=
+; margin: 0;" valign=3D"top"></td>
+		<td class=3D"container" width=3D"600" style=3D"font-family: 'Helvetica Neue=
+',Helvetica,Arial,sans-serif; box-sizing: border-box; font-size: 14px; vertic=
+al-align: top; display: block !important; max-width: 600px !important; clear:=
+ both !important; margin: 0 auto;" valign=3D"top">
+			<div class=3D"content" style=3D"font-family: 'Helvetica Neue',Helvetica,Ar=
+ial,sans-serif; box-sizing: border-box; font-size: 14px; max-width: 600px; di=
+splay: block; margin: 0 auto; padding: 20px;">
+				<table class=3D"main" width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" =
+itemprop=3D"action" itemscope itemtype=3D"http://schema.org/ConfirmAction" st=
+yle=3D"font-family: 'Helvetica Neue',Helvetica,Arial,sans-serif; box-sizing: =
+border-box; font-size: 14px; border-radius: 3px; background-color: #fff; marg=
+in: 0; border: 1px solid #e9e9e9;" bgcolor=3D"#fff"><tr style=3D"font-family:=
+ 'Helvetica Neue',Helvetica,Arial,sans-serif; box-sizing: border-box; font-si=
+ze: 14px; margin: 0;"><td class=3D"content-wrap" style=3D"font-family: 'Helve=
+tica Neue',Helvetica,Arial,sans-serif; box-sizing: border-box; font-size: 14p=
+x; vertical-align: top; margin: 0; padding: 20px;" valign=3D"top">
+							<meta itemprop=3D"name" content=3D"Confirm Email" style=3D"font-family=
+: 'Helvetica Neue',Helvetica,Arial,sans-serif; box-sizing: border-box; font-s=
+ize: 14px; margin: 0;" /><table width=3D"100%" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"font-family: 'Helvetica Neue',Helvetica,Arial,sans-serif; box=
+-sizing: border-box; font-size: 14px; margin: 0;"><tr style=3D"font-family: '=
+Helvetica Neue',Helvetica,Arial,sans-serif; box-sizing: border-box; font-size=
+: 14px; margin: 0;"><td class=3D"content-block" style=3D"font-family: 'Helvet=
+ica Neue',Helvetica,Arial,sans-serif; box-sizing: border-box; font-size: 14px=
+; vertical-align: top; margin: 0; padding: 0 0 20px;" valign=3D"top">
+										Please confirm your email address by clicking the link below.
+									</td>
+								</tr><tr style=3D"font-family: 'Helvetica Neue',Helvetica,Arial,sans-=
+serif; box-sizing: border-box; font-size: 14px; margin: 0;"><td class=3D"cont=
+ent-block" style=3D"font-family: 'Helvetica Neue',Helvetica,Arial,sans-serif;=
+ box-sizing: border-box; font-size: 14px; vertical-align: top; margin: 0; pad=
+ding: 0 0 20px;" valign=3D"top">
+										We may need to send you critical information about our service and =
+it is important that we have an accurate email address.
+									</td>
+								</tr><tr style=3D"font-family: 'Helvetica Neue',Helvetica,Arial,sans-=
+serif; box-sizing: border-box; font-size: 14px; margin: 0;"><td class=3D"cont=
+ent-block" itemprop=3D"handler" itemscope itemtype=3D"http://schema.org/HttpA=
+ctionHandler" style=3D"font-family: 'Helvetica Neue',Helvetica,Arial,sans-ser=
+if; box-sizing: border-box; font-size: 14px; vertical-align: top; margin: 0; =
+padding: 0 0 20px;" valign=3D"top">
+										<a href=3D"http://www.mailgun.com" class=3D"btn-primary" itemprop=
+=3D"url" style=3D"font-family: 'Helvetica Neue',Helvetica,Arial,sans-serif; b=
+ox-sizing: border-box; font-size: 14px; color: #FFF; text-decoration: none; l=
+ine-height: 2em; font-weight: bold; text-align: center; cursor: pointer; disp=
+lay: inline-block; border-radius: 5px; text-transform: capitalize; background=
+-color: #348eda; margin: 0; border-color: #348eda; border-style: solid; borde=
+r-width: 10px 20px;">Confirm email address</a>
+									</td>
+								</tr><tr style=3D"font-family: 'Helvetica Neue',Helvetica,Arial,sans-=
+serif; box-sizing: border-box; font-size: 14px; margin: 0;"><td class=3D"cont=
+ent-block" style=3D"font-family: 'Helvetica Neue',Helvetica,Arial,sans-serif;=
+ box-sizing: border-box; font-size: 14px; vertical-align: top; margin: 0; pad=
+ding: 0 0 20px;" valign=3D"top">
+										&mdash; The Mailgunners
+									</td>
+								</tr></table></td>
+					</tr></table><div class=3D"footer" style=3D"font-family: 'Helvetica Neue=
+',Helvetica,Arial,sans-serif; box-sizing: border-box; font-size: 14px; width:=
+ 100%; clear: both; color: #999; margin: 0; padding: 20px;">
+					<table width=3D"100%" style=3D"font-family: 'Helvetica Neue',Helvetica,A=
+rial,sans-serif; box-sizing: border-box; font-size: 14px; margin: 0;"><tr sty=
+le=3D"font-family: 'Helvetica Neue',Helvetica,Arial,sans-serif; box-sizing: b=
+order-box; font-size: 14px; margin: 0;"><td class=3D"aligncenter content-bloc=
+k" style=3D"font-family: 'Helvetica Neue',Helvetica,Arial,sans-serif; box-siz=
+ing: border-box; font-size: 12px; vertical-align: top; color: #999; text-alig=
+n: center; margin: 0; padding: 0 0 20px;" align=3D"center" valign=3D"top">Fol=
+low <a href=3D"http://twitter.com/mail_gun" style=3D"font-family: 'Helvetica =
+Neue',Helvetica,Arial,sans-serif; box-sizing: border-box; font-size: 12px; co=
+lor: #999; text-decoration: underline; margin: 0;">@Mail_Gun</a> on Twitter.<=
+/td>
+						</tr></table></div></div>
+		</td>
+		<td style=3D"font-family: 'Helvetica Neue',Helvetica,Arial,sans-serif; box-=
+sizing: border-box; font-size: 14px; vertical-align: top; margin: 0;" valign=
+=3D"top"></td>
+	</tr></table></body>
+</html>

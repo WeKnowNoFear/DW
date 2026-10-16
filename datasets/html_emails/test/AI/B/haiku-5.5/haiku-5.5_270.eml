@@ -1,0 +1,66 @@
+From: Лавка Соседей <noreply@lavkasosedey.ru>
+To: customer@example.com
+Subject: Ваш аккаунт будет удалён из-за неактивности через 30 дней
+Date: Tue, 06 Oct 2026 11:30:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>Ваш аккаунт будет удалён</title>
+<style type="text/css">
+body { margin: 0; padding: 0; background-color: #f4f6f8; }
+table, td { border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
+img { border: 0; display: block; }
+@media only screen and (max-width: 600px) {
+  .wrapper { width: 100% !important; }
+  .px-40 { padding-left: 20px !important; padding-right: 20px !important; }
+  .h1 { font-size: 22px !important; }
+}
+</style>
+</head>
+<body style="margin: 0; padding: 0; background-color: #f4f6f8; font-family: 'Helvetica Neue', Arial, sans-serif;">
+<div style="display: none; max-height: 0; overflow: hidden;">Вход не выполнялся 11 месяцев. Войдите, чтобы сохранить аккаунт.</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color: #f4f6f8;">
+<tr>
+<td align="center" style="padding: 24px 12px;">
+<table class="wrapper" role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" style="width: 600px; max-width: 600px; background-color: #ffffff; border-radius: 8px;">
+<tr>
+<td align="center" style="padding: 28px 24px 18px 24px; border-bottom: 3px solid #2e7d4f;">
+<p style="margin: 0; font-size: 24px; font-weight: bold; color: #2e7d4f;">Лавка Соседей</p>
+</td>
+</tr>
+<tr>
+<td class="px-40" style="padding: 32px 40px; font-size: 16px; line-height: 24px; color: #2d3748;">
+<h1 class="h1" style="margin: 0 0 16px 0; font-size: 24px; line-height: 30px; color: #1a202c;">Аккаунт будет удалён через 30 дней</h1>
+<p style="margin: 0 0 16px 0;">Здравствуйте!</p>
+<p style="margin: 0 0 16px 0;">Мы заметили, что вы давно не заходили в свой аккаунт в «Лавке Соседей». Согласно правилам сервиса, неактивные аккаунты удаляются через 30 дней без входа.</p>
+<p style="margin: 0 0 16px 0;">Чтобы сохранить аккаунт, историю заказов и бонусные баллы, просто войдите в приложение или на сайт. Это займёт не больше минуты.</p>
+<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin: 24px 0;">
+<tr>
+<td align="center" bgcolor="#2e7d4f" style="border-radius: 6px; padding: 14px 32px;">
+<a href="https://lavkasosedey.ru/keep-account" style="font-size: 16px; font-weight: bold; color: #ffffff; text-decoration: none;">Сохранить аккаунт</a>
+</td>
+</tr>
+</table>
+<p style="margin: 0 0 16px 0; font-size: 14px; color: #4a5568;">Если вы не хотите сохранять аккаунт, ничего делать не нужно. Данные будут удалены автоматически по истечении срока.</p>
+<p style="margin: 0;">С уважением,<br>команда «Лавки Соседей»</p>
+</td>
+</tr>
+<tr>
+<td align="center" style="padding: 20px 24px; background-color: #f0f4f1; border-radius: 0 0 8px 8px; font-size: 12px; line-height: 18px; color: #718096;">
+<p style="margin: 0 0 6px 0;">ООО «Лавка Соседей», г. Казань, ул. Садовая, 14</p>
+<p style="margin: 0;">Вы получили это письмо, потому что зарегистрированы на lavkasosedey.ru. <a href="https://lavkasosedey.ru/unsubscribe" style="color: #718096;">Отписаться от рассылки</a></p>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</body>
+</html>

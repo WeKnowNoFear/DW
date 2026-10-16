@@ -1,0 +1,542 @@
+From: newsletter@raw.githubusercontent.com
+Subject: Go Survey Email
+X-Source-URL: =?utf-8?q?https=3A//raw=2Egithubusercontent=2Ecom/sendwithus/t?=
+ =?utf-8?q?emplates/5b250273e8344328fe3062f5cc254067858b6ba0/templates/go/su?=
+ =?utf-8?q?rvey=2Ehtml?=
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3=
+.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns=3D"http://www.w3.org/1999/xhtml">
+  <head>
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8" =
+/>
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D=
+1" />
+    <title>Go Survey Email</title>
+    <!-- Designed by https://github.com/kaytcat -->
+    <!-- Header image designed by Freepik.com -->
+
+    <style type=3D"text/css">
+    /* Take care of image borders and formatting */
+
+    img { max-width: 600px; outline: none; text-decoration: none; -ms-interpo=
+lation-mode: bicubic;}
+    a img { border: none; }
+    table { border-collapse: collapse !important; }
+    #outlook a { padding:0; }
+    .ReadMsgBody { width: 100%; }
+    .ExternalClass {width:100%;}
+    .backgroundTable {margin:0 auto; padding:0; width:100%;!important;}
+    table td {border-collapse: collapse;}
+    .ExternalClass * {line-height: 115%;}
+
+
+    /* General styling */
+
+    td {
+      font-family: Arial, sans-serif;
+      color: #5e5e5e;
+      font-size: 16px;
+      text-align: left;
+    }
+
+    body {
+      -webkit-font-smoothing:antialiased;
+      -webkit-text-size-adjust:none;
+      width: 100%;
+      height: 100%;
+      color: #5e5e5e;
+      font-weight: 400;
+      font-size: 16px;
+    }
+
+
+    h1 {
+      margin: 10px 0;
+    }
+
+    a {
+      color: #2b934f;
+      text-decoration: none;
+    }
+
+
+    .body-padding {
+      padding: 0 75px;
+    }
+
+
+    .force-full-width {
+      width: 100% !important;
+    }
+
+    .icons {
+      text-align: right;
+      padding-right: 30px;
+    }
+
+    .logo {
+      text-align: left;
+      padding-left: 30px;
+    }
+
+    .computer-image {
+      padding-left: 30px;
+    }
+
+    .header-text {
+      text-align: left;
+      padding-right: 30px;
+      padding-left: 20px;
+    }
+
+    .header {
+      color: #232925;
+      font-size: 24px;
+    }
+
+    .pusher {
+      width: 115px;
+    }
+
+    .step-center {
+      text-align: center;
+      font-size: 14px;
+    }
+
+    .survey-info-left {
+      text-align: right;
+      padding-right: 210px;
+    }
+
+    .survey-info-right {
+      text-align: left;
+      padding-right: 60px;
+    }
+
+    </style>
+
+    <style type=3D"text/css" media=3D"screen">
+        @media screen {
+          @import url(http://fonts.googleapis.com/css?family=3DPT+Sans:400,70=
+0);
+          /* Thanks Outlook 2013! */
+          * {
+            font-family: 'PT Sans', 'Helvetica Neue', 'Arial', 'sans-serif' !=
+important;
+          }
+        }
+    </style>
+
+    <style type=3D"text/css" media=3D"only screen and (max-width: 599px)">
+      /* Mobile styles */
+      @media only screen and (max-width: 599px) {
+
+        table[class*=3D"w320"] {
+          width: 320px !important;
+        }
+
+        td[class*=3D"icons"] {
+          display: block !important;
+          text-align: center !important;
+          padding: 0 !important;
+        }
+
+
+        td[class*=3D"pusher"] {
+          width: 0px !important;
+          display: none !important;
+        }
+
+        td[class=3D"survey-info-right"] {
+          text-align: right !important;
+          padding: 0 !important;
+        }
+
+        td[class=3D"survey-info-left"] {
+          text-align: left !important;
+          padding: 0 !important;
+        }
+
+        a[class=3D"mobile-dot"] {
+          width: 25px !important;
+          height: 27px !important;
+        }
+
+        td[class*=3D"logo"] {
+          display: block !important;
+          text-align: center !important;
+          padding: 0 !important;
+        }
+
+        td[class*=3D"computer-image"] {
+          display: block !important;
+          width: 230px !important;
+          padding: 0 45px !important;
+          border-bottom: 1px solid #e3e3e3 !important;
+        }
+
+
+        td[class*=3D"header-text"] {
+          display: block !important;
+          text-align: center !important;
+          padding: 0 25px!important;
+          padding-bottom: 25px !important;
+        }
+
+        *[class*=3D"mobile-hide"] {
+          display: none !important;
+          width: 0 !important;
+          height: 0 !important;
+          line-height: 0 !important;
+          font-size: 0 !important;
+        }
+
+
+      }
+    </style>
+  </head>
+  <body  offset=3D"0" class=3D"body" style=3D"padding:0; margin:0; display:bl=
+ock; background:#ffffff; -webkit-text-size-adjust:none" bgcolor=3D"#ffffff">
+  <table align=3D"center" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" =
+height=3D"100%">
+    <tr>
+      <td align=3D"center" valign=3D"top" style=3D"background-color:#ffffff" =
+width=3D"100%">
+
+      <center>
+        <table cellspacing=3D"0" cellpadding=3D"0" width=3D"600" class=3D"w32=
+0">
+          <tr>
+            <td align=3D"center" valign=3D"top" style=3D"background-color: #e=
+bebeb;">
+
+              <table class=3D"force-full-width" cellspacing=3D"0" cellpadding=
+=3D"0" bgcolor=3D"#232925">
+                <tr>
+                  <td style=3D"background-color:#232925" class=3D"logo">
+                    <br>
+                    <a href=3D"#"><img src=3D"https://www.filepicker.io/api/f=
+ile/VbAkyOP8RbGOZKUELbAX" alt=3D"Logo"></a>
+                  </td>
+                  <td class=3D"icons">
+                    <br>
+                    <a href=3D"#"><img src=3D"https://www.filepicker.io/api/f=
+ile/Rw9fFADxSxK1JyEuQanm" alt=3D"facebook"></a>
+                    <a href=3D"#"><img src=3D"https://www.filepicker.io/api/f=
+ile/WzHKffHYQKe7xpO35hSw" alt=3D"twitter"></a>
+                    <a href=3D"#"><img src=3D"https://www.filepicker.io/api/f=
+ile/doa3fyePR0Kdnu55nlNo" alt=3D"google+"></a>
+                    <a href=3D"#"><img src=3D"https://www.filepicker.io/api/f=
+ile/dresyXUMRjalUp3zvwXC" alt=3D"instagram"></a>
+                  </td>
+                </tr>
+              </table>
+
+              <table cellspacing=3D"0" cellpadding=3D"0" class=3D"force-full-=
+width" bgcolor=3D"#232925">
+                <tr>
+                  <td class=3D"computer-image">
+                    <br>
+                    <br class=3D"mobile-hide" />
+                    <img style=3D"display:block;" width=3D"224" height=3D"213=
+" src=3D"https://www.filepicker.io/api/file/CoMxXSlVRDuRQWNwnMzV" alt=3D"hell=
+o">
+                  </td>
+                  <td style=3D"color: #ffffff;" class=3D"header-text">
+                    <br>
+                    <br>
+                    <span style=3D"font-size: 24px;">We need your help!</span=
+><br>
+                    We want to know how we can make Awesome Inc better and wo=
+uld love to know what you think about us. Click below to rate how satisfied y=
+ou are with us from 0-10. Your opinion matters!
+                    <br>
+                  </td>
+                </tr>
+              </table>
+
+
+              <table class=3D"force-full-width" cellspacing=3D"0" cellpadding=
+=3D"0" bgcolor=3D"#ebebeb">
+                <tr>
+                  <td style=3D"padding:30px 30px 0;">
+
+                    <table cellspacing=3D"0" cellpadding=3D"0" width=3D"100%">
+                      <tr>
+                        <td class=3D"survey-info-left">
+                          Unsatisfied
+                        </td>
+                        <td class=3D"survey-info-right">
+                          Satisfied
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+                <tr>
+                  <td style=3D"padding: 0 30px 0">
+
+                    <table cellspacing=3D"0" cellpadding=3D"0" width=3D"100%"=
+ >
+                      <tr>
+
+                      <td class=3D"pusher">&nbsp;</td>
+                        <td>
+                          <div><!--[if mso]>
+                            <v:rect xmlns:v=3D"urn:schemas-microsoft-com:vml"=
+ xmlns:w=3D"urn:schemas-microsoft-com:office:word" href=3D"http://" style=3D"=
+height:27px;v-text-anchor:middle;width:31px;" stroke=3D"f" fill=3D"t">
+                              <v:fill type=3D"tile" src=3D"https://www.filepi=
+cker.io/api/file/NZdPLR160129NSmcowJK" color=3D"#ffffff" />
+                              <w:anchorlock/>
+                              <center style=3D"color:#ffffff;font-family:sans=
+-serif;font-size:13px;font-weight:bold;">&nbsp;</center>
+                            </v:rect>
+                          <![endif]--><a class=3D"mobile-dot" href=3D"http://"
+                          style=3D"background-color:#ebebeb;background-image:=
+url(https://www.filepicker.io/api/file/NZdPLR160129NSmcowJK);color:#ffffff;di=
+splay:inline-block;font-family:sans-serif;font-size:13px;font-weight:bold;lin=
+e-height:27px;text-align:center;text-decoration:none;width:31px;-webkit-text-=
+size-adjust:none;mso-hide:all;">&nbsp;</a></div>
+                        </td>
+                        <td>
+                          <div><!--[if mso]>
+                            <v:rect xmlns:v=3D"urn:schemas-microsoft-com:vml"=
+ xmlns:w=3D"urn:schemas-microsoft-com:office:word" href=3D"http://" style=3D"=
+height:27px;v-text-anchor:middle;width:31px;" stroke=3D"f" fill=3D"t">
+                              <v:fill type=3D"tile" src=3D"https://www.filepi=
+cker.io/api/file/NZdPLR160129NSmcowJK" color=3D"#ffffff" />
+                              <w:anchorlock/>
+                              <center style=3D"color:#ffffff;font-family:sans=
+-serif;font-size:13px;font-weight:bold;">&nbsp;</center>
+                            </v:rect>
+                          <![endif]--><a class=3D"mobile-dot" href=3D"http://"
+                          style=3D"background-color:#ebebeb;background-image:=
+url(https://www.filepicker.io/api/file/NZdPLR160129NSmcowJK);color:#ffffff;di=
+splay:inline-block;font-family:sans-serif;font-size:13px;font-weight:bold;lin=
+e-height:27px;text-align:center;text-decoration:none;width:31px;-webkit-text-=
+size-adjust:none;mso-hide:all;">&nbsp;</a></div>
+                        </td>
+                        <td>
+                          <div><!--[if mso]>
+                            <v:rect xmlns:v=3D"urn:schemas-microsoft-com:vml"=
+ xmlns:w=3D"urn:schemas-microsoft-com:office:word" href=3D"http://" style=3D"=
+height:27px;v-text-anchor:middle;width:31px;" stroke=3D"f" fill=3D"t">
+                              <v:fill type=3D"tile" src=3D"https://www.filepi=
+cker.io/api/file/NZdPLR160129NSmcowJK" color=3D"#ffffff" />
+                              <w:anchorlock/>
+                              <center style=3D"color:#ffffff;font-family:sans=
+-serif;font-size:13px;font-weight:bold;">&nbsp;</center>
+                            </v:rect>
+                          <![endif]--><a class=3D"mobile-dot" href=3D"http://"
+                          style=3D"background-color:#ebebeb;background-image:=
+url(https://www.filepicker.io/api/file/NZdPLR160129NSmcowJK);color:#ffffff;di=
+splay:inline-block;font-family:sans-serif;font-size:13px;font-weight:bold;lin=
+e-height:27px;text-align:center;text-decoration:none;width:31px;-webkit-text-=
+size-adjust:none;mso-hide:all;">&nbsp;</a></div>
+                        </td>
+                        <td>
+                          <div><!--[if mso]>
+                            <v:rect xmlns:v=3D"urn:schemas-microsoft-com:vml"=
+ xmlns:w=3D"urn:schemas-microsoft-com:office:word" href=3D"http://" style=3D"=
+height:27px;v-text-anchor:middle;width:31px;" stroke=3D"f" fill=3D"t">
+                              <v:fill type=3D"tile" src=3D"https://www.filepi=
+cker.io/api/file/NZdPLR160129NSmcowJK" color=3D"#ffffff" />
+                              <w:anchorlock/>
+                              <center style=3D"color:#ffffff;font-family:sans=
+-serif;font-size:13px;font-weight:bold;">&nbsp;</center>
+                            </v:rect>
+                          <![endif]--><a class=3D"mobile-dot" href=3D"http://"
+                          style=3D"background-color:#ebebeb;background-image:=
+url(https://www.filepicker.io/api/file/NZdPLR160129NSmcowJK);color:#ffffff;di=
+splay:inline-block;font-family:sans-serif;font-size:13px;font-weight:bold;lin=
+e-height:27px;text-align:center;text-decoration:none;width:31px;-webkit-text-=
+size-adjust:none;mso-hide:all;">&nbsp;</a></div>
+                        </td>
+                        <td>
+                          <div><!--[if mso]>
+                            <v:rect xmlns:v=3D"urn:schemas-microsoft-com:vml"=
+ xmlns:w=3D"urn:schemas-microsoft-com:office:word" href=3D"http://" style=3D"=
+height:27px;v-text-anchor:middle;width:31px;" stroke=3D"f" fill=3D"t">
+                              <v:fill type=3D"tile" src=3D"https://www.filepi=
+cker.io/api/file/NZdPLR160129NSmcowJK" color=3D"#ffffff" />
+                              <w:anchorlock/>
+                              <center style=3D"color:#ffffff;font-family:sans=
+-serif;font-size:13px;font-weight:bold;">&nbsp;</center>
+                            </v:rect>
+                          <![endif]--><a class=3D"mobile-dot" href=3D"http://"
+                          style=3D"background-color:#ebebeb;background-image:=
+url(https://www.filepicker.io/api/file/NZdPLR160129NSmcowJK);color:#ffffff;di=
+splay:inline-block;font-family:sans-serif;font-size:13px;font-weight:bold;lin=
+e-height:27px;text-align:center;text-decoration:none;width:31px;-webkit-text-=
+size-adjust:none;mso-hide:all;">&nbsp;</a></div>
+                        </td>
+                        <td>
+                          <div><!--[if mso]>
+                            <v:rect xmlns:v=3D"urn:schemas-microsoft-com:vml"=
+ xmlns:w=3D"urn:schemas-microsoft-com:office:word" href=3D"http://" style=3D"=
+height:27px;v-text-anchor:middle;width:31px;" stroke=3D"f" fill=3D"t">
+                              <v:fill type=3D"tile" src=3D"https://www.filepi=
+cker.io/api/file/NZdPLR160129NSmcowJK" color=3D"#ffffff" />
+                              <w:anchorlock/>
+                              <center style=3D"color:#ffffff;font-family:sans=
+-serif;font-size:13px;font-weight:bold;">&nbsp;</center>
+                            </v:rect>
+                          <![endif]--><a class=3D"mobile-dot" href=3D"http://"
+                          style=3D"background-color:#ebebeb;background-image:=
+url(https://www.filepicker.io/api/file/NZdPLR160129NSmcowJK);color:#ffffff;di=
+splay:inline-block;font-family:sans-serif;font-size:13px;font-weight:bold;lin=
+e-height:27px;text-align:center;text-decoration:none;width:31px;-webkit-text-=
+size-adjust:none;mso-hide:all;">&nbsp;</a></div>
+                        </td>
+                        <td>
+                          <div><!--[if mso]>
+                            <v:rect xmlns:v=3D"urn:schemas-microsoft-com:vml"=
+ xmlns:w=3D"urn:schemas-microsoft-com:office:word" href=3D"http://" style=3D"=
+height:27px;v-text-anchor:middle;width:31px;" stroke=3D"f" fill=3D"t">
+                              <v:fill type=3D"tile" src=3D"https://www.filepi=
+cker.io/api/file/NZdPLR160129NSmcowJK" color=3D"#ffffff" />
+                              <w:anchorlock/>
+                              <center style=3D"color:#ffffff;font-family:sans=
+-serif;font-size:13px;font-weight:bold;">&nbsp;</center>
+                            </v:rect>
+                          <![endif]--><a class=3D"mobile-dot" href=3D"http://"
+                          style=3D"background-color:#ebebeb;background-image:=
+url(https://www.filepicker.io/api/file/NZdPLR160129NSmcowJK);color:#ffffff;di=
+splay:inline-block;font-family:sans-serif;font-size:13px;font-weight:bold;lin=
+e-height:27px;text-align:center;text-decoration:none;width:31px;-webkit-text-=
+size-adjust:none;mso-hide:all;">&nbsp;</a></div>
+                        </td>
+                        <td>
+                          <div><!--[if mso]>
+                            <v:rect xmlns:v=3D"urn:schemas-microsoft-com:vml"=
+ xmlns:w=3D"urn:schemas-microsoft-com:office:word" href=3D"http://" style=3D"=
+height:27px;v-text-anchor:middle;width:31px;" stroke=3D"f" fill=3D"t">
+                              <v:fill type=3D"tile" src=3D"https://www.filepi=
+cker.io/api/file/NZdPLR160129NSmcowJK" color=3D"#ffffff" />
+                              <w:anchorlock/>
+                              <center style=3D"color:#ffffff;font-family:sans=
+-serif;font-size:13px;font-weight:bold;">&nbsp;</center>
+                            </v:rect>
+                          <![endif]--><a class=3D"mobile-dot" href=3D"http://"
+                          style=3D"background-color:#ebebeb;background-image:=
+url(https://www.filepicker.io/api/file/NZdPLR160129NSmcowJK);color:#ffffff;di=
+splay:inline-block;font-family:sans-serif;font-size:13px;font-weight:bold;lin=
+e-height:27px;text-align:center;text-decoration:none;width:31px;-webkit-text-=
+size-adjust:none;mso-hide:all;">&nbsp;</a></div>
+                        </td>
+                        <td>
+                          <div><!--[if mso]>
+                            <v:rect xmlns:v=3D"urn:schemas-microsoft-com:vml"=
+ xmlns:w=3D"urn:schemas-microsoft-com:office:word" href=3D"http://" style=3D"=
+height:27px;v-text-anchor:middle;width:31px;" stroke=3D"f" fill=3D"t">
+                              <v:fill type=3D"tile" src=3D"https://www.filepi=
+cker.io/api/file/NZdPLR160129NSmcowJK" color=3D"#ffffff" />
+                              <w:anchorlock/>
+                              <center style=3D"color:#ffffff;font-family:sans=
+-serif;font-size:13px;font-weight:bold;">1</center>
+                            </v:rect>
+                          <![endif]--><a class=3D"mobile-dot" href=3D"http://"
+                          style=3D"background-color:#ebebeb;background-image:=
+url(https://www.filepicker.io/api/file/NZdPLR160129NSmcowJK);color:#ffffff;di=
+splay:inline-block;font-family:sans-serif;font-size:13px;font-weight:bold;lin=
+e-height:27px;text-align:center;text-decoration:none;width:31px;-webkit-text-=
+size-adjust:none;mso-hide:all;">&nbsp;</a></div>
+                        </td>
+                        <td>
+                          <div><!--[if mso]>
+                            <v:rect xmlns:v=3D"urn:schemas-microsoft-com:vml"=
+ xmlns:w=3D"urn:schemas-microsoft-com:office:word" href=3D"http://" style=3D"=
+height:27px;v-text-anchor:middle;width:31px;" stroke=3D"f" fill=3D"t">
+                              <v:fill type=3D"tile" src=3D"https://www.filepi=
+cker.io/api/file/NZdPLR160129NSmcowJK" color=3D"#ffffff" />
+                              <w:anchorlock/>
+                              <center style=3D"color:#ffffff;font-family:sans=
+-serif;font-size:13px;font-weight:bold;">1</center>
+                            </v:rect>
+                          <![endif]--><a class=3D"mobile-dot" href=3D"http://"
+                          style=3D"background-color:#ebebeb;background-image:=
+url(https://www.filepicker.io/api/file/NZdPLR160129NSmcowJK);color:#ffffff;di=
+splay:inline-block;font-family:sans-serif;font-size:13px;font-weight:bold;lin=
+e-height:27px;text-align:center;text-decoration:none;width:31px;-webkit-text-=
+size-adjust:none;mso-hide:all;">&nbsp;</a></div>
+                        </td>
+                        <td>
+                          <div><!--[if mso]>
+                            <v:rect xmlns:v=3D"urn:schemas-microsoft-com:vml"=
+ xmlns:w=3D"urn:schemas-microsoft-com:office:word" href=3D"http://" style=3D"=
+height:27px;v-text-anchor:middle;width:31px;" stroke=3D"f" fill=3D"t">
+                              <v:fill type=3D"tile" src=3D"https://www.filepi=
+cker.io/api/file/NZdPLR160129NSmcowJK" color=3D"#ffffff" />
+                              <w:anchorlock/>
+                              <center style=3D"color:#ffffff;font-family:sans=
+-serif;font-size:13px;font-weight:bold;">1</center>
+                            </v:rect>
+                          <![endif]--><a class=3D"mobile-dot" href=3D"http://"
+                          style=3D"background-color:#ebebeb;background-image:=
+url(https://www.filepicker.io/api/file/NZdPLR160129NSmcowJK);color:#ffffff;di=
+splay:inline-block;font-family:sans-serif;font-size:13px;font-weight:bold;lin=
+e-height:27px;text-align:center;text-decoration:none;width:31px;-webkit-text-=
+size-adjust:none;mso-hide:all;">&nbsp;</a></div>
+                        </td>
+
+                        <td class=3D"pusher">&nbsp;</td>
+
+                      </tr>
+                      <tr>
+                        <td class=3D"pusher">&nbsp;</td>
+                        <td class=3D"step-center">0</td>
+                        <td class=3D"step-center">1</td>
+                        <td class=3D"step-center">2</td>
+                        <td class=3D"step-center">3</td>
+                        <td class=3D"step-center">4</td>
+                        <td class=3D"step-center">5</td>
+                        <td class=3D"step-center">6</td>
+                        <td class=3D"step-center">7</td>
+                        <td class=3D"step-center">8</td>
+                        <td class=3D"step-center">9</td>
+                        <td class=3D"step-center">10</td>
+                        <td class=3D"pusher">&nbsp;</td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+              </table>
+
+
+              <table cellspacing=3D"0" cellpadding=3D"30" width=3D"100%">
+                <tr>
+                  <td style=3D"text-align:center;">
+                    Thank you for your time!  <br />
+                    <b>Awesome Team</b>
+
+                  </td>
+                </tr>
+              </table>
+
+
+              <table class=3D"force-full-width" cellspacing=3D"0" cellpadding=
+=3D"20" bgcolor=3D"#2b934f">
+                <tr>
+                  <td style=3D"background-color:#2b934f; color:#ffffff; font-=
+size: 14px; text-align: center;">
+                    =C2=A9 2014 All Rights Reserved
+                  </td>
+                </tr>
+              </table>
+
+
+            </td>
+          </tr>
+        </table>
+
+      </center>
+      </td>
+    </tr>
+  </table>
+  </body>
+</html>

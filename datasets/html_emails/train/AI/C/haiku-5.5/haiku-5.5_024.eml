@@ -1,0 +1,93 @@
+From: Darte <noreply@darte.ru>
+To: customer@example.com
+Subject: Новая функция в Darte: подбор корма по возрасту питомца
+Date: Sat, 10 Oct 2026 12:45:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!doctype html>
+<html lang="ru" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>Новая функция в Darte</title>
+  <style type="text/css">
+    body, table, td, a { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
+    table, td { mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
+    img { -ms-interpolation-mode: bicubic; border: 0; outline: none; text-decoration: none; }
+    body { margin: 0 !important; padding: 0 !important; width: 100% !important; background-color: #f3f6f1; }
+    @media only screen and (max-width: 600px) {
+      .container { width: 100% !important; }
+      .padded { padding-left: 20px !important; padding-right: 20px !important; }
+      .col { display: block !important; width: 100% !important; }
+    }
+  </style>
+</head>
+<body style="margin:0; padding:0; background-color:#f3f6f1;">
+  <div style="display:none; max-height:0; overflow:hidden; opacity:0; color:transparent;">
+    Теперь подобрать корм по возрасту и весу питомца можно за минуту.
+  </div>
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f3f6f1;">
+    <tr>
+      <td align="center" style="padding:32px 12px;">
+        <table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px; max-width:600px; background-color:#ffffff; border-radius:10px; overflow:hidden;">
+          <tr>
+            <td align="center" bgcolor="#2e7d4f" class="padded" style="padding:28px 40px; font-family:Georgia, 'Times New Roman', serif; font-size:28px; color:#ffffff;">
+              Darte
+            </td>
+          </tr>
+          <tr>
+            <td class="padded" style="padding:32px 40px 8px 40px; font-family:Arial, Helvetica, sans-serif; font-size:24px; line-height:30px; font-weight:bold; color:#1d3b2a; text-align:center;">
+              Подбор корма по возрасту питомца
+            </td>
+          </tr>
+          <tr>
+            <td class="padded" style="padding:12px 40px 0 40px; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:24px; color:#333333;">
+              <p style="margin:0 0 16px 0;">Здравствуйте!</p>
+              <p style="margin:0 0 16px 0;">Мы запустили новый раздел в каталоге: укажите возраст, вес и особенности питомца, и мы подберём подходящий корм. Работает для собак, кошек, хомяков и попугаев.</p>
+            </td>
+          </tr>
+          <tr>
+            <td class="padded" style="padding:8px 40px 24px 40px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td class="col" valign="top" width="50%" style="padding:12px; font-family:Arial, Helvetica, sans-serif; font-size:14px; line-height:22px; color:#333333;">
+                    <strong style="color:#2e7d4f;">1. Укажите питомца</strong><br>
+                    Вид, возраст и вес. Это займёт меньше минуты.
+                  </td>
+                  <td class="col" valign="top" width="50%" style="padding:12px; font-family:Arial, Helvetica, sans-serif; font-size:14px; line-height:22px; color:#333333;">
+                    <strong style="color:#2e7d4f;">2. Получите подборку</strong><br>
+                    Корма, которые подходят именно вашему питомцу.
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td align="center" class="padded" style="padding:0 40px 32px 40px;">
+              <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td align="center" bgcolor="#2e7d4f" style="border-radius:6px;">
+                    <a href="https://darte.ru/feed-selector" target="_blank" style="display:inline-block; padding:14px 30px; font-family:Arial, Helvetica, sans-serif; font-size:16px; font-weight:bold; color:#ffffff; text-decoration:none;">Подобрать корм</a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:0 40px;"><hr style="border:0; border-top:1px solid #e4ebe2; margin:0;"></td>
+          </tr>
+          <tr>
+            <td align="center" class="padded" style="padding:20px 40px 28px 40px; font-family:Arial, Helvetica, sans-serif; font-size:12px; line-height:18px; color:#7a8579;">
+              Вы получили это письмо, потому что подписаны на новости магазина Darte.<br>
+              <a href="https://darte.ru/unsubscribe" style="color:#7a8579;">Отписаться</a> &middot; <a href="https://darte.ru" style="color:#7a8579;">darte.ru</a>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

@@ -1,0 +1,142 @@
+From: Tidewater Weekly <editor@tidewaterweekly.com>
+To: customer@example.com
+Subject: Your weekly digest of news and reads
+Date: Sat, 10 Oct 2026 07:30:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html prefix="og: https://ogp.me/ns#">
+<head>
+  <meta name="viewport" content="width=device-width">
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title>Tidewater Weekly</title>
+  <style>
+    img { border: none; -ms-interpolation-mode: bicubic; max-width: 100%; }
+    body { background-color: #f6f6f6; font-family: sans-serif; -webkit-font-smoothing: antialiased; font-size: 14px; line-height: 1.4; margin: 0; padding: 0; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; }
+    table { border-collapse: separate; mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%; color: #444; }
+    table td { font-family: sans-serif; font-size: 14px; vertical-align: top; }
+    .body { background-color: #f6f6f6; width: 100%; }
+    .container { display: block; margin: 0 auto !important; max-width: 580px; padding: 10px; width: 580px; }
+    .content { box-sizing: border-box; display: block; margin: 0 auto; max-width: 580px; padding: 10px; }
+    .main { background: #ffffff; border-radius: 3px; width: 100%; }
+    .footer { clear: both; margin-top: 10px; text-align: center; width: 100%; }
+    .footer td, .footer p, .footer span, .footer a { color: #999999; font-size: 12px; text-align: center; }
+    h1, h2, h3, h4 { color: #373737; font-family: Georgia, serif; font-weight: 400; line-height: 1.4; margin: 0; }
+    h1 { font-size: 24px; font-weight: 600; text-align: left; }
+    h2 { font-size: 18px; }
+    p, ul, ol { font-family: sans-serif; font-size: 14px; font-weight: normal; margin: 0; margin-bottom: 15px; }
+    a { color: #1b6f8a; text-decoration: underline; }
+    .article { margin-top: 15px; margin-bottom: 10px; }
+    .article-title { font-size: 16px; }
+    .article-body { font-size: 15px; }
+    .article-author { text-transform: uppercase; font-size: 12px; color: #7a7a7a; margin-top: 5px; }
+    table.article-section { padding: 20px; }
+    .article-tip { background-color: #eefaf6; }
+    .article-changelog { background-color: #f0f0f0; }
+    .editor-note { background-color: #fbf8f1; }
+    .newsletter-header { padding: 5px; }
+    @media only screen and (max-width: 620px) {
+      table[class=body] .container { padding: 0 !important; width: 100% !important; }
+      table[class=body] .main { border-left-width: 0 !important; border-radius: 0 !important; border-right-width: 0 !important; }
+      table[class=body] .content { padding: 0 !important; }
+      table[class=body] .article-body { font-size: 16px !important; }
+    }
+  </style>
+</head>
+<body>
+  <div style="display:none; font-size:0px; line-height:0px; max-height:0px; max-width:0px; opacity:0; overflow:hidden; visibility:hidden; mso-hide:all;">Harbor fees, a new ferry route, and this week's best reads&nbsp;</div>
+
+  <table cellpadding="0" cellspacing="0" class="body"><tbody><tr><td>&nbsp;</td>
+    <td class="container">
+      <div class="content">
+        <table cellpadding="0" cellspacing="0" class="main">
+          <tbody><tr><td>
+
+            <table cellpadding="0" cellspacing="0"><tbody><tr><td>
+              <table cellpadding="0" cellspacing="0" class="newsletter-header"><tbody><tr>
+                <td>Issue #212 &middot; 10/10/2026</td>
+                <td style="text-align: right;"><a href="https://tidewaterweekly.com/issues/212">Read online</a></td>
+              </tr></tbody></table>
+
+              <table cellpadding="0" cellspacing="0"><tbody><tr style="background-color: #1d4b5c; color:white;"><td style="text-align: center;">
+                <div style="margin:20px; color:white; font-size:26px; font-family:Georgia, serif; font-weight:600;">Tidewater Weekly</div>
+              </td></tr></tbody></table>
+
+              <table cellpadding="0" cellspacing="0" class="article-section editor-note"><tbody><tr><td><h1>From the Editor</h1><br></td></tr>
+                <tr><td>
+                  Hello, and welcome back. This week the harbor board voted on the summer fee schedule, the ferry company announced a new route to the north shore, and our readers sent in more great reading than we could fit. Enjoy the issue, and see you next Saturday!
+                </td></tr>
+              </tbody></table>
+
+              <table cellpadding="0" cellspacing="0" class="article-section"><tbody><tr><td><h1>News &amp; Articles</h1></td></tr>
+                <tr><td>
+                  <div class="article">
+                    <div class="article-title"><a href="https://tidewaterweekly.com/news/harbor-fees">Harbor board approves new summer fee schedule</a></div>
+                    <div class="article-body">Berth prices rise by 4 percent for seasonal boats, while day-visitor parking stays the same. The new rates start on May 1.</div>
+                    <div class="article-author">Mara Lindqvist</div>
+                  </div>
+
+                  <div class="article">
+                    <div class="article-title"><a href="https://tidewaterweekly.com/news/north-shore-ferry">Ferry adds a north shore route this spring</a></div>
+                    <div class="article-body">The three-stop line runs every 40 minutes on weekdays. The company says the route cuts the drive to the library by about twenty minutes.</div>
+                    <div class="article-author">Owen Park</div>
+                  </div>
+
+                  <div class="article">
+                    <div class="article-title"><a href="https://tidewaterweekly.com/features/kelp-farms">Inside the kelp farms expanding along the coast</a></div>
+                    <div class="article-body">Three growers have added new lines this season. We talk to them about the seaweed market, the paperwork, and what they wish they had known in year one.</div>
+                    <div class="article-author">Priya Nandakumar</div>
+                  </div>
+                </td></tr>
+              </tbody></table>
+
+              <table cellpadding="0" cellspacing="0" class="article-section"><tbody><tr><td><h1>Reads &amp; Events</h1></td></tr>
+                <tr><td>
+                  <div class="article">
+                    <div class="article-title"><a href="https://example-books.org/tidewater-reading-list">Ten books for autumn evenings by the water</a></div>
+                    <div class="article-body">Our librarians picked a mix of new fiction, local history and one very long cookbook.</div>
+                    <div class="article-author">Tidewater Library</div>
+                  </div>
+
+                  <div class="article">
+                    <div class="article-title"><a href="https://tidewaterweekly.com/events/harvest-market">Harvest market, Saturday 9 to 2 at Pier Four</a></div>
+                    <div class="article-body">Forty vendors, live music in the afternoon, and free parking on the east lot.</div>
+                    <div class="article-author">Events desk</div>
+                  </div>
+                </td></tr>
+              </tbody></table>
+
+              <table cellpadding="0" cellspacing="0" class="article-section article-tip"><tbody><tr><td><h1>Tip of the Week</h1></td></tr>
+                <tr><td>
+                  <div class="article">
+                    <div class="article-body">
+                      <strong>Check the tide before you walk the flats.</strong><br><br>
+                      The official tide tables are posted at the harbor office and online. Plan for a margin of at least forty minutes either side of low tide, and tell someone where you are going.
+                    </div>
+                  </div>
+                </td></tr>
+              </tbody></table>
+            </td></tr></tbody></table>
+
+          </td></tr></tbody></table>
+
+        <div class="footer">
+          <table cellpadding="0" cellspacing="0"><tbody><tr>
+            <td><a href="https://tidewaterweekly.com">tidewaterweekly.com</a></td>
+            <td><a href="https://twitter.com/tidewaterweekly">@tidewaterweekly</a></td>
+          </tr>
+          <tr><td colspan="2" style="padding-top:10px;">
+            <span>Tidewater Media Co., 41 Gull Point Road, Port Alder, WA 98362, USA</span>
+          </td></tr>
+          <tr><td colspan="2" style="padding-top:10px;">
+            <a href="https://tidewaterweekly.com/unsubscribe">Unsubscribe from this list</a><br>
+            <a href="https://tidewaterweekly.com/preferences">Update your preferences</a>
+          </td></tr></tbody></table>
+        </div>
+      </div>
+    </td>
+    <td>&nbsp;</td></tr></tbody></table>
+</body>
+</html>

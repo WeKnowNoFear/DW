@@ -1,0 +1,181 @@
+Return-Path: <users-return-123079-archive-asf-public=cust-asf.ponee.io@spamassassin.apache.org>
+X-Original-To: archive-asf-public@cust-asf.ponee.io
+Delivered-To: archive-asf-public@cust-asf.ponee.io
+Received: from mxout1-he-de.apache.org (mxout1-he-de.apache.org [95.216.194.37])
+	by mx-eu-01.ponee.io (Postfix) with ESMTPS id B174C18065E
+	for <archive-asf-public@cust-asf.ponee.io>; Sun, 11 Oct 2020 16:10:03 +0200 (CEST)
+Received: from mail.apache.org (mailroute1-lw-us.apache.org [207.244.88.153])
+	by mxout1-he-de.apache.org (ASF Mail Server at mxout1-he-de.apache.org) with SMTP id CA7DF642C1
+	for <archive-asf-public@cust-asf.ponee.io>; Sun, 11 Oct 2020 14:09:53 +0000 (UTC)
+Received: (qmail 4322 invoked by uid 500); 11 Oct 2020 14:09:51 -0000
+Mailing-List: contact users-help@spamassassin.apache.org; run by ezmlm
+Precedence: bulk
+list-help: <mailto:users-help@spamassassin.apache.org>
+list-unsubscribe: <mailto:users-unsubscribe@spamassassin.apache.org>
+List-Post: <mailto:users@spamassassin.apache.org>
+List-Id: <users.spamassassin.apache.org>
+Delivered-To: mailing list users@spamassassin.apache.org
+Received: (qmail 4311 invoked by uid 99); 11 Oct 2020 14:09:51 -0000
+Received: from spamproc1-he-de.apache.org (HELO spamproc1-he-de.apache.org) (116.203.196.100)
+    by apache.org (qpsmtpd/0.29) with ESMTP; Sun, 11 Oct 2020 14:09:51 +0000
+Received: from localhost (localhost [127.0.0.1])
+	by spamproc1-he-de.apache.org (ASF Mail Server at spamproc1-he-de.apache.org) with ESMTP id 79FAD1FF39C
+	for <users@spamassassin.apache.org>; Sun, 11 Oct 2020 14:09:50 +0000 (UTC)
+X-Virus-Scanned: Debian amavisd-new at spamproc1-he-de.apache.org
+X-Spam-Flag: NO
+X-Spam-Score: -2.364
+X-Spam-Level:
+X-Spam-Status: No, score=-2.364 tagged_above=-999 required=6.31
+	tests=[HTML_MESSAGE=0.2, KAM_DMARC_STATUS=0.01,
+	KAM_LAZY_DOMAIN_SECURITY=1, NICE_REPLY_A=-3.576, SPF_NONE=0.001,
+	URIBL_BLOCKED=0.001] autolearn=disabled
+Received: from mx1-ec2-va.apache.org ([116.203.227.195])
+	by localhost (spamproc1-he-de.apache.org [116.203.196.100]) (amavisd-new, port 10024)
+	with ESMTP id mg4dk0tCfM1G for <users@spamassassin.apache.org>;
+	Sun, 11 Oct 2020 14:09:49 +0000 (UTC)
+Received-SPF: None (mailfrom) identity=mailfrom; client-ip=74.208.146.30; helo=s18506069.onlinehome-server.com; envelope-from=ramon@forcewise.com; receiver=<UNKNOWN> 
+Received: from s18506069.onlinehome-server.com (s18506069.onlinehome-server.com [74.208.146.30])
+	by mx1-ec2-va.apache.org (ASF Mail Server at mx1-ec2-va.apache.org) with ESMTPS id 51FCCBC312
+	for <users@spamassassin.apache.org>; Sun, 11 Oct 2020 14:09:49 +0000 (UTC)
+Received: from [192.168.1.73] (chez-ramon [172.14.8.91])
+	(authenticated bits=0)
+	by s18506069.onlinehome-server.com (8.14.4/8.14.4) with ESMTP id 09BE9fCp013873
+	(version=TLSv1/SSLv3 cipher=DHE-RSA-AES128-SHA bits=128 verify=NO)
+	for <users@spamassassin.apache.org>; Sun, 11 Oct 2020 09:09:42 -0500
+From: Ramon F Herrera <ramon@forcewise.com>
+Subject: Re: The most efficient SPAM implementation ever
+To: users@spamassassin.apache.org
+References: <0cba9a71-99f2-eae0-cc18-4375dd5712b6@forcewise.com>
+ <E3F6346B-6F9F-4C0F-BA32-55D7AF3FC7EF@billmail.scconsult.com>
+Organization: ForceWise Corp.
+Message-ID: <1500aacf-b4d3-5022-0053-fb3464d4c6de@forcewise.com>
+Date: Sun, 11 Oct 2020 09:09:40 -0500
+User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64; rv:68.0) Gecko/20100101
+ Thunderbird/68.12.1
+MIME-Version: 1.0
+In-Reply-To: <E3F6346B-6F9F-4C0F-BA32-55D7AF3FC7EF@billmail.scconsult.com>
+Content-Type: multipart/alternative;
+ boundary="------------9D29677E886B3023BE73C81A"
+Content-Language: en-US
+
+This is a multi-part message in MIME format.
+--------------9D29677E886B3023BE73C81A
+Content-Type: text/plain; charset=utf-8; format=flowed
+Content-Transfer-Encoding: 7bit
+
+There you go, Bill:
+
+http://www.forcewise.com/~ramon/sysadmin/SolidWorks-SPAM
+http://www.forcewise.com/~ramon/sysadmin/SolidWorks-SPAM.mbox (both 
+files are hardlinked)
+
+Yesterday I was upset and removed all the offending messages. I will add 
+more as soon as they arrive.
+
+Thanks!
+
+-Ramon
+
+On 10/10/2020 11:49 AM, Bill Cole wrote:
+> On 10 Oct 2020, at 10:52, Ramon F Herrera wrote:
+>
+>> Hello all:
+>>
+>> I have been a very satisfied user of spamassassin for a long time. 
+>> Now I am facing a challenge, a problem that I cannot resolve.
+>>
+>> Years ago I was an active participant in the SolidWorks forum:
+>>
+>> https://forum.solidworks.com
+>>
+>> Unfortunately, there is a group there who when don't approve of a 
+>> thread their response is to send you a barrage of e-mails, some sort 
+>> of DOS attack. I have received thousands of those, during several years.
+>>
+>> I dutifully have those messages processed by sa-learn, but it is 
+>> clear that they are immune to spamassassin. Instead of going up, 
+>> their score goes down.
+>>
+>> I tried another approach (suggested by some of you folks): block the 
+>> sender by sendmail, as seen below. Such defensive strategy was 
+>> helpful for a couple years but now the spam has come back with a 
+>> vengeance. Currently, my last line of defense is the only one that 
+>> recognizes that stealth spam: the Thunderbird mail client.
+>>
+>> Please help.
+>
+> Without actual samples of the spam, there's nothing anyone else can do 
+> to help figure out why SA isn't catching it and how it might get caught.
+>
+
+--------------9D29677E886B3023BE73C81A
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 7bit
+
+<html>
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  </head>
+  <body>
+    <p>There you go, Bill:</p>
+    <p><a class="moz-txt-link-freetext"
+        href="http://www.forcewise.com/~ramon/sysadmin/SolidWorks-SPAM">http://www.forcewise.com/~ramon/sysadmin/SolidWorks-SPAM</a><br>
+      <a class="moz-txt-link-freetext"
+        href="http://www.forcewise.com/~ramon/sysadmin/SolidWorks-SPAM.mbox">http://www.forcewise.com/~ramon/sysadmin/SolidWorks-SPAM.mbox</a>
+      (both files are hardlinked)<br>
+    </p>
+    <p>Yesterday I was upset and removed all the offending messages. I
+      will add more as soon as they arrive.<br>
+    </p>
+    <p>Thanks!</p>
+    <p>-Ramon<br>
+      <br>
+    </p>
+    <div class="moz-cite-prefix">On 10/10/2020 11:49 AM, Bill Cole
+      wrote:<br>
+    </div>
+    <blockquote type="cite"
+      cite="mid:E3F6346B-6F9F-4C0F-BA32-55D7AF3FC7EF@billmail.scconsult.com">On
+      10 Oct 2020, at 10:52, Ramon F Herrera wrote: <br>
+      <br>
+      <blockquote type="cite">Hello all: <br>
+        <br>
+        I have been a very satisfied user of spamassassin for a long
+        time. Now I am facing a challenge, a problem that I cannot
+        resolve. <br>
+        <br>
+        Years ago I was an active participant in the SolidWorks forum: <br>
+        <br>
+        <a class="moz-txt-link-freetext"
+          href="https://forum.solidworks.com">https://forum.solidworks.com</a>
+        <br>
+        <br>
+        Unfortunately, there is a group there who when don't approve of
+        a thread their response is to send you a barrage of e-mails,
+        some sort of DOS attack. I have received thousands of those,
+        during several years. <br>
+        <br>
+        I dutifully have those messages processed by sa-learn, but it is
+        clear that they are immune to spamassassin. Instead of going up,
+        their score goes down. <br>
+        <br>
+        I tried another approach (suggested by some of you folks): block
+        the sender by sendmail, as seen below. Such defensive strategy
+        was helpful for a couple years but now the spam has come back
+        with a vengeance. Currently, my last line of defense is the only
+        one that recognizes that stealth spam: the Thunderbird mail
+        client. <br>
+        <br>
+        Please help. <br>
+      </blockquote>
+      <br>
+      Without actual samples of the spam, there's nothing anyone else
+      can do to help figure out why SA isn't catching it and how it
+      might get caught. <br>
+      <br>
+    </blockquote>
+  </body>
+</html>
+
+--------------9D29677E886B3023BE73C81A--
+

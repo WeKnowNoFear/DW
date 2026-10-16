@@ -1,0 +1,114 @@
+From: Ratro <noreply@ratro.net>
+To: customer@example.com
+Subject: Reset your Ratro password
+Date: Sat, 10 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en">
+<head>
+  <meta charset=3D"UTF-8">
+  <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1">
+  <meta name=3D"x-apple-disable-message-reformatting">
+  <title>Reset your Ratro password</title>
+  <style>
+    @media only screen and (max-width: 600px) {
+      .container { width: 100% !important; }
+      .px { padding-left: 20px !important; padding-right: 20px !important; }
+      .btn { width: 100% !important; box-sizing: border-box; }
+    }
+  </style>
+</head>
+<body style=3D"margin:0; padding:0; background-color:#f5f5f4; font-family:Ari=
+al, Helvetica, sans-serif;">
+  <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"background-color:#f5f5f4;">
+    <tr>
+      <td align=3D"center" style=3D"padding:24px 12px;">
+        <table role=3D"presentation" class=3D"container" width=3D"600" cellpa=
+dding=3D"0" cellspacing=3D"0" style=3D"width:600px; max-width:600px; backgrou=
+nd-color:#ffffff; border-radius:8px;">
+          <tr>
+            <td class=3D"px" style=3D"padding:28px 40px 0 40px; font-size:20p=
+x; font-weight:bold; color:#1c1917;">Ratro</td>
+          </tr>
+          <tr>
+            <td class=3D"px" style=3D"padding:24px 40px 0 40px;">
+              <h1 style=3D"margin:0 0 12px 0; font-size:22px; line-height:30p=
+x; color:#1c1917;">Reset your password</h1>
+              <p style=3D"margin:0 0 16px 0; font-size:16px; line-height:24px=
+; color:#57534e;">Hello,</p>
+              <p style=3D"margin:0 0 16px 0; font-size:16px; line-height:24px=
+; color:#57534e;">We received a request to reset the password for your Ratro =
+account. Click the button below to choose a new password.</p>
+            </td>
+          </tr>
+          <tr>
+            <td class=3D"px" align=3D"left" style=3D"padding:8px 40px 24px 40=
+px;">
+              <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0=
+">
+                <tr>
+                  <td align=3D"center" style=3D"border-radius:6px; background=
+-color:#1c1917;">
+                    <a class=3D"btn" href=3D"https://25d856fc5e.r.eu-west-1.d=
+.sendibm17.com/mk/cl/f/tHV9goNWkhPJn2y8RHzoyle55VA0VNk40W58DBI6PIR7DSymomal9u=
+i4uPMvSyDmNe4hqEOa95lzInifwxJgsTSUfSkKJ5YTVoRtqo6ip3a_XsrYc5F5IdkcCCWQ8CDQ_jf=
+14Jy7Izp0" target=3D"_blank" style=3D"display:inline-block; padding:12px 28px=
+; font-size:16px; font-weight:bold; color:#ffffff; text-decoration:none; bord=
+er-radius:6px;">Reset password</a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td class=3D"px" style=3D"padding:0 40px 8px 40px;">
+              <p style=3D"margin:0 0 16px 0; font-size:16px; line-height:24px=
+; color:#57534e;">This link expires in <strong>60 minutes</strong>. After tha=
+t, you'll need to request a new one.</p>
+              <p style=3D"margin:0 0 16px 0; font-size:16px; line-height:24px=
+; color:#57534e;"><strong>Didn't request this?</strong> You can safely ignore=
+ this email. Your password won't change until you use the link above. If you'=
+re worried about your account, reply to this email and our team will look int=
+o it.</p>
+            </td>
+          </tr>
+          <tr>
+            <td class=3D"px" style=3D"padding:12px 40px 24px 40px; border-top=
+:1px solid #e7e5e4;">
+              <p style=3D"margin:0 0 8px 0; font-size:13px; line-height:20px;=
+ color:#78716c;">If the button doesn't work, copy and paste this link into yo=
+ur browser:<br>
+                <a href=3D"https://25d856fc5e.r.eu-west-1.d.sendibm17.com/mk/=
+cl/f/GDMooHE3htDtUsc7ccRSWnl319oKbZ6veakU8-vYNp3RqDNnPimXyacXFJZgm5xrylxeGJHT=
+nyef_sM9DcLgwCqBLUv2YnDp7b1Um2DfgFzOhiodBFKL_TLO4Zjd5G_WJu5uXdp-myvc" style=
+=3D"color:#1c1917; word-break:break-all;">https://ratro.net/reset-password?to=
+ken=3DEXAMPLE_TOKEN</a></p>
+              <p style=3D"margin:12px 0 0 0; font-size:12px; line-height:18px=
+; color:#a8a29e;">Ratro online accounting service, 1 Example Street, Suite 10=
+0</p>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" border=3D"0"><tr><td align=3D"center" style=3D"padding:20px;font-family:Ar=
+ial,sans-serif;font-size:11px;line-height:150%;color:#8a8a8a">You received th=
+is email because you subscribed to ratro.<br><a href=3D"https://25d856fc5e.r.=
+eu-west-1.d.sendibm17.com/mk/cl/f/WjNik5Eu0yf83EQdZXw9xneIkdcuvptLf33W7mmVrIW=
+XpciJJ4Exn6Uv9f9LHVKTwF_Pnpa9tfbaDIoXG9y8MUhMXAV81kYfRZ-Zz0KUprdX9nUhVkhojSVh=
+iASEh9eb2vO5ZX2sgJKq" style=3D"color:#8a8a8a">Unsubscribe</a> | <a href=3D"ht=
+tps://25d856fc5e.r.eu-west-1.d.sendibm17.com/mk/cl/f/C4OOLx0LeFvqopN_cHZFKYQy=
+FGO8Pe1f22axNqcshvE_21T5pav6qcwTOwTcHnVK_IW1Ak2exeBknIPsoErE172mjQU2_trzJMq_N=
+GxWnYnuQFlEQlgisRhuMuAibc96i4XNH-qQ5vzM" style=3D"color:#8a8a8a">Manage prefe=
+rences</a></td></tr></table><img src=3D"https://25d856fc5e.r.eu-west-1.d.send=
+ibm17.com/mk/op/MR2kF8lSFd_f5brIwYj0wf4Z9Q0nqWh6ducszdJ8kYt6pyHtXXkwSZRP05ujN=
+LXtcALh6ZRAxo9HYYeUS-jDOdPWMcmlR5r5sHQpiaWMCNWoDj" width=3D"1" height=3D"1" b=
+order=3D"0" alt=3D"" style=3D"height:1px !important;width:1px !important;bord=
+er-width:0 !important;margin:0 !important;padding:0 !important"></body>
+</html>

@@ -1,0 +1,308 @@
+From: Thinkloom <noreply@thinkloom.com>
+To: customer@example.com
+Subject: Picks for you this week
+Date: Wed, 07 Oct 2026 12:05:26 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en">
+<head>
+  <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8" />
+  <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1.=
+0" />
+  <meta name=3D"x-apple-disable-message-reformatting" content=3D"" />
+  <title>Picks for you this week</title>
+
+  <style type=3D"text/css">
+    body, table, td, a {
+      -webkit-text-size-adjust: 100%;
+      -ms-text-size-adjust: 100%;
+    }
+
+    table, td {
+      mso-table-lspace: 0pt;
+      mso-table-rspace: 0pt;
+    }
+
+    img {
+      border: 0;
+      outline: none;
+      text-decoration: none;
+    }
+
+    @media only screen and (max-width: 480px) {
+      .outer {
+        padding: 20px 16px !important;
+      }
+
+      .brand {
+        font-size: 22px !important;
+      }
+
+      .stat-value {
+        font-size: 14px !important;
+      }
+
+      .stat-label {
+        font-size: 11px !important;
+        line-height: 15px !important;
+      }
+
+      .stat {
+        padding-left: 8px !important;
+        padding-right: 8px !important;
+      }
+
+      .hero {
+        width: 100% !important;
+        height: auto !important;
+      }
+    }
+  </style>
+</head>
+
+<body style=3D"margin: 0; padding: 0; background-color: #ffffff; font-family:=
+ Arial, Helvetica, sans-serif; font-size: 16px; line-height: 24px; color: #15=
+1620;">
+
+  <!-- Preheader -->
+  <div style=3D"display: none; font-size: 1px; line-height: 1px; max-height: =
+0; max-width: 0; opacity: 0; overflow: hidden; mso-hide: all;">
+    Three reading picks and one new study plan, chosen from what you have bee=
+n exploring.
+  </div>
+
+  <!-- SES open tracking -->
+  <img alt=3D"" src=3D"https://r.mail.thinkloom.com/OP0/010101a2b7d30c48-91f4=
+e2a6-0c3b-4d7e-8a21-5e9b6f3c7d04-000000/Wc5Hn0RkYs2LmTq8ZbXv1JgEoPa7uFd=3D452=
+" style=3D"display: none; width: 1px; height: 1px;">
+
+  <table role=3D"presentation" width=3D"100%" border=3D"0" cellpadding=3D"0" =
+cellspacing=3D"0" style=3D"width: 100%; background-color: #ffffff;">
+    <tr>
+      <td class=3D"outer" align=3D"center" style=3D"padding: 24px 32px;">
+
+        <table role=3D"presentation" width=3D"100%" border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" style=3D"width: 100%; max-width: 650px; margin: 0 au=
+to;">
+
+          <!-- Brand header -->
+          <tr>
+            <td align=3D"center" style=3D"padding: 0 0 20px; border-bottom: 1=
+px solid #eeeeef;">
+              <table role=3D"presentation" border=3D"0" cellpadding=3D"0" cel=
+lspacing=3D"0" style=3D"margin: 0 auto;">
+                <tr>
+                  <td valign=3D"middle" style=3D"padding-right: 6px;">
+                    <img src=3D"https://thinkloom.com/assets/email/logo-32.pn=
+g" width=3D"32" height=3D"32" alt=3D"" style=3D"display: block;" />
+                  </td>
+
+                  <td class=3D"brand" valign=3D"middle" style=3D"font-size: 2=
+8px; line-height: 32px; font-weight: 700; color: #0a0a0a;">
+                    Thinkloom
+                  </td>
+
+                  <td class=3D"stat" valign=3D"middle" style=3D"padding: 0 12=
+px;">
+                    <div class=3D"stat-value" style=3D"font-size: 16px; line-=
+height: 21px; font-weight: 800; color: #0a0a0a;">
+                      4.8
+                    </div>
+                    <div class=3D"stat-label" style=3D"font-size: 14px; line-=
+height: 20px; color: #242637; white-space: nowrap;">
+                      App rating
+                    </div>
+                  </td>
+
+                  <td class=3D"stat" valign=3D"middle" style=3D"padding: 0 0 =
+0 12px; border-left: 1px solid #e8e9ec;">
+                    <div class=3D"stat-value" style=3D"font-size: 16px; line-=
+height: 21px; font-weight: 800; color: #0a0a0a;">
+                      2M+
+                    </div>
+                    <div class=3D"stat-label" style=3D"font-size: 14px; line-=
+height: 20px; color: #242637; white-space: nowrap;">
+                      Readers
+                    </div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Intro copy -->
+          <tr>
+            <td style=3D"padding-top: 20px; font-size: 16px; line-height: 24p=
+x; color: #242637;">
+
+              <p style=3D"margin: 0 0 14px;">
+                Hi there,
+              </p>
+
+              <p style=3D"margin: 0 0 14px;">
+                Based on the topics you've been reading lately, we put togeth=
+er a short list of picks for the week.
+              </p>
+
+            </td>
+          </tr>
+
+          <!-- CTA -->
+          <tr>
+            <td align=3D"center" style=3D"padding: 4px 0 22px;">
+              <table role=3D"presentation" border=3D"0" cellpadding=3D"0" cel=
+lspacing=3D"0" style=3D"margin: 0 auto;">
+                <tr>
+                  <td align=3D"center" bgcolor=3D"#0f766e" style=3D"backgroun=
+d-color: #0f766e; border-radius: 999px; mso-padding-alt: 14px 28px;">
+                    <a href=3D"https://u14169653.ct.sendgrid.net/ls/click?upn=
+=3DGoRZ08sYHrJaPiRqjHHHrA0yg0UbFA7gjMBnxGqoPcuNMf-5Jr5AFuBowTIasli3c25Pm949WE=
+xt0ANwzroOIgqQ2SWUqVihiYmFLryet6tlZmKi9Dwy2nFjSKEAJqbcB6tJICxW2fbQ-YBVW9GonNH=
+10uda8CGyVcGbfpLihbtBeyhMcMuq" target=3D"_blank" style=3D"display: inline-blo=
+ck; padding: 14px 28px; border: 1px solid #0f766e; border-radius: 999px; back=
+ground-color: #0f766e; font-family: Arial, Helvetica, sans-serif; font-size: =
+17px; line-height: 22px; font-weight: 700; color: #ffffff; text-decoration: n=
+one; text-align: center; mso-padding-alt: 0;">
+                      See my picks
+                    </a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Picks -->
+          <tr>
+            <td style=3D"padding: 0 0 24px;">
+              <table role=3D"presentation" width=3D"100%" border=3D"0" cellpa=
+dding=3D"0" cellspacing=3D"0" style=3D"border: 1px solid #e8e9ec; border-radi=
+us: 16px;">
+                <tr>
+                  <td style=3D"padding: 20px; font-size: 16px; line-height: 2=
+4px; color: #242637;">
+                    <div style=3D"font-size: 14px; color: #82838f;">Essay</di=
+v>
+                    <div style=3D"font-weight: 700; color: #0a0a0a;">Why slow=
+ reading still wins in a fast week</div>
+                    <div style=3D"font-size: 14px; line-height: 20px;">Eight =
+minutes, one idea worth keeping.</div>
+                  </td>
+                </tr>
+                <tr>
+                  <td style=3D"border-top: 1px solid #e8e9ec; padding: 20px; =
+font-size: 16px; line-height: 24px; color: #242637;">
+                    <div style=3D"font-size: 14px; color: #82838f;">Course</d=
+iv>
+                    <div style=3D"font-weight: 700; color: #0a0a0a;">Note-tak=
+ing for busy people, 5 lessons</div>
+                    <div style=3D"font-size: 14px; line-height: 20px;">Short =
+daily sessions you can finish on a commute.</div>
+                  </td>
+                </tr>
+                <tr>
+                  <td style=3D"border-top: 1px solid #e8e9ec; padding: 20px; =
+font-size: 16px; line-height: 24px; color: #242637;">
+                    <div style=3D"font-size: 14px; color: #82838f;">Reading l=
+ist</div>
+                    <div style=3D"font-weight: 700; color: #0a0a0a;">Ten shor=
+t books on thinking clearly</div>
+                    <div style=3D"font-size: 14px; line-height: 20px;">Chosen=
+ by our editors, each under three hours.</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Body copy -->
+          <tr>
+            <td style=3D"font-size: 16px; line-height: 24px; color: #242637;">
+
+              <p style=3D"margin: 0 0 14px;">
+                <strong>Want fewer picks?</strong> You can change how often w=
+e send recommendations in your settings.
+              </p>
+
+              <p style=3D"margin: 22px 0 0;">
+                Thanks,<br />
+                The Thinkloom Team
+              </p>
+
+            </td>
+          </tr>
+
+          <!-- Divider -->
+          <tr>
+            <td style=3D"padding: 28px 0 22px;">
+              <table role=3D"presentation" width=3D"100%" border=3D"0" cellpa=
+dding=3D"0" cellspacing=3D"0">
+                <tr>
+                  <td style=3D"border-top: 1px solid #e8e9ec; font-size: 1px;=
+ line-height: 1px;">&#160;</td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Social links -->
+          <tr>
+            <td align=3D"center">
+              <table role=3D"presentation" border=3D"0" cellpadding=3D"0" cel=
+lspacing=3D"0" style=3D"margin: 0 auto;">
+                <tr>
+                  <td style=3D"padding: 0 20px;">
+                    <a href=3D"https://u14169653.ct.sendgrid.net/ls/click?upn=
+=3DlqxdZanBUVdGxqpCCJpTaTkjFjEgKwzVd-3hJR19olS8kOYGForQzMVSmJX00pmBpJW_dixdJN=
+Dk9mRLwo1mCKI8TfMcheNnjws33gn_MxwfiZZctTrqlln5uCbKOjgHod4eqJDA450K8IO20G0N32-=
+KqVUOL6DA83IPGVSueiJbbFKcdFYw" target=3D"_blank">
+                      <img src=3D"https://thinkloom.com/assets/email/social/x=
+-20.png" alt=3D"Thinkloom X" width=3D"20" style=3D"display: block;" />
+                    </a>
+                  </td>
+                  <td style=3D"padding: 0 20px;">
+                    <a href=3D"https://u14169653.ct.sendgrid.net/ls/click?upn=
+=3DgLItNCDT7XW8cAMwVIMwLUDPg3NCiyGBwFJ4zvYRsF17CEuTTX_eomMth19RDIpSqTX1saQr14=
+dMoArDjzDH2rHk2urORuLxbdyMtSlfxSJ7XNpb-gCPVWdM1V9KsaEt_5OAN6KlLuvmMxYgAaKQHiq=
+hI-feM7tWmTIuU-g0pu9DOIFu73TN" target=3D"_blank">
+                      <img src=3D"https://thinkloom.com/assets/email/social/y=
+outube-20.png" alt=3D"Thinkloom YouTube" width=3D"20" style=3D"display: block=
+;" />
+                    </a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Unsubscribe -->
+          <tr>
+            <td align=3D"center" style=3D"padding-top: 20px; font-size: 14px;=
+ line-height: 21px; color: #82838f;">
+              You're receiving this because you have a Thinkloom account.<br =
+/>
+              <a href=3D"https://u14169653.ct.sendgrid.net/ls/click?upn=3DwrQ=
+PY8CORQIlNIKe5WRTXYItkecHrRPRqX-CQ4rRMi9S-HGdtUFeQyTiBvD5_MgMV72bLGz9-lyoCsT8=
+54iNw6w189FBLp_Hp6vdvlr5YF6O9NZkRDaz5g7z7mizM0Qpj6qBPrNH_6NzdYLZhTjDxriKulpte=
+VJnmfQE0kfChL-l25r7U2wZ" style=3D"color: #696b79; text-decoration: underline;=
+">
+                Unsubscribe
+              </a>
+            </td>
+          </tr>
+
+        </table>
+
+      </td>
+    </tr>
+  </table>
+
+<img src=3D"https://u14169653.ct.sendgrid.net/wf/open?upn=3DlZarxA2w8oTf65pNK=
+XhxWIdxAUoIyNTWjGGizb1D0J0uOQTqZFUsAeR2oQth5wXcYUdbAknn_caTyrp9-UdCE2baG42oWV=
+VET5xOmvuNr24qptlRfRJflTY8anoQEekUQFa_f-DTPCekZgFmMUHFtxtwJK4gvagh1pXtY_RRF2T=
+e3_JHq1Nr5VycRbnERLlMFi6Z6p6G8VTIavzFpuR7KoHOAbL2" width=3D"1" height=3D"1" b=
+order=3D"0" alt=3D"" style=3D"height:1px !important;width:1px !important;bord=
+er-width:0 !important;margin:0 !important;padding:0 !important"></body>
+</html>

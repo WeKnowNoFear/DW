@@ -1,0 +1,157 @@
+From: Troteon <noreply@troteon.com>
+To: customer@example.com
+Subject: Action required: your Troteon payment failed
+Date: Sat, 10 Oct 2026 10:15:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en" xmlns=3D"http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset=3D"utf-8">
+  <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1">
+  <meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge">
+  <meta name=3D"x-apple-disable-message-reformatting">
+  <title>Action required: your Troteon payment failed</title>
+  <style>
+    body { margin: 0; padding: 0; background-color: #eef2f5; }
+    table { border-collapse: collapse; }
+    img { border: 0; display: block; }
+    a { color: #0a66c2; }
+    @media only screen and (max-width: 620px) {
+      .container { width: 100% !important; }
+      .px { padding-left: 22px !important; padding-right: 22px !important; }
+    }
+  </style>
+</head>
+<body style=3D"margin:0; padding:0; background-color:#eef2f5;">
+  <div style=3D"display:none; max-height:0; overflow:hidden; font-size:1px; l=
+ine-height:1px; color:#eef2f5;">
+    We could not process your latest Troteon payment. Update your card to kee=
+p riding.
+  </div>
+  <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=
+=3D"0" border=3D"0" style=3D"background-color:#eef2f5;">
+    <tr>
+      <td align=3D"center" style=3D"padding: 32px 12px;">
+        <table role=3D"presentation" class=3D"container" width=3D"580" cellpa=
+dding=3D"0" cellspacing=3D"0" border=3D"0" style=3D"width:580px; max-width:58=
+0px; background-color:#ffffff; border-radius:10px;">
+          <tr>
+            <td class=3D"px" style=3D"padding: 28px 40px 14px 40px; border-bo=
+ttom: 1px solid #e5eaef; font-family: Arial, Helvetica, sans-serif;">
+              <p style=3D"margin:0; font-size:22px; font-weight:bold; color:#=
+0a2540;">Troteon</p>
+            </td>
+          </tr>
+          <tr>
+            <td class=3D"px" style=3D"padding: 28px 40px 8px 40px; font-famil=
+y: Arial, Helvetica, sans-serif;">
+              <h1 style=3D"margin:0 0 14px 0; font-size:23px; line-height:30p=
+x; color:#0a2540; font-weight:bold;">Your payment didn't go through</h1>
+              <p style=3D"margin:0 0 14px 0; font-size:15px; line-height:24px=
+; color:#374151;">
+                Hi,
+              </p>
+              <p style=3D"margin:0 0 14px 0; font-size:15px; line-height:24px=
+; color:#374151;">
+                We tried to charge your card for your latest Troteon rides, b=
+ut the payment was declined. Your account is still active, but please update =
+your payment method within 7 days to avoid interruptions.
+              </p>
+            </td>
+          </tr>
+          <tr>
+            <td class=3D"px" style=3D"padding: 0 40px 8px 40px; font-family: =
+Arial, Helvetica, sans-serif;">
+              <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" c=
+ellspacing=3D"0" border=3D"0" style=3D"background-color:#fff7ed; border:1px s=
+olid #fed7aa; border-radius:8px;">
+                <tr>
+                  <td style=3D"padding:16px 18px; font-family: Arial, Helveti=
+ca, sans-serif; font-size:14px; line-height:22px; color:#7c2d12;">
+                    <strong>Amount due:</strong> 18.50 EUR<br>
+                    <strong>Card:</strong> Visa ending in 4242<br>
+                    <strong>Reason:</strong> card declined
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td class=3D"px" align=3D"left" style=3D"padding: 24px 40px 8px 4=
+0px; font-family: Arial, Helvetica, sans-serif;">
+              <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0=
+" border=3D"0">
+                <tr>
+                  <td align=3D"center" bgcolor=3D"#0a66c2" style=3D"border-ra=
+dius:6px;">
+                    <a href=3D"https://f5f4bf68f8.r.eu-west-1.d.sendibm1.com/=
+mk/cl/f/nHKtJJZYjp8j2gjkZ4cqUuX4H6WcvTrCinc2fSKrTV4x3yWGY02biG-NzwNMFKx3M4klx=
+IhsPwCca1Ya4CNAaALa6a6kr8hO4yJ0WMJp9GG-5YcMidonh8H4amhBHo04YtI8gyPYrxqR" targ=
+et=3D"_blank" style=3D"display:inline-block; padding:13px 26px; font-family: =
+Arial, Helvetica, sans-serif; font-size:15px; font-weight:bold; color:#ffffff=
+; text-decoration:none; border-radius:6px;">Update payment method</a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td class=3D"px" style=3D"padding: 16px 40px 28px 40px; font-fami=
+ly: Arial, Helvetica, sans-serif;">
+              <p style=3D"margin:0 0 12px 0; font-size:14px; line-height:22px=
+; color:#6b7280;">
+                Common reasons for a declined card include an expired date, i=
+nsufficient funds, or a bank security block. Contact your bank if the problem=
+ continues.
+              </p>
+              <p style=3D"margin:0; font-size:14px; line-height:22px; color:#=
+6b7280;">
+                Questions? Reply to this email or visit our <a href=3D"https:=
+//f5f4bf68f8.r.eu-west-1.d.sendibm1.com/mk/cl/f/qB8GnzSUTrE1H92kKMqJxat2BGXaQ=
+gGixzGTyZsD3ovZcjTvM6ZHFv9p5RqSMKw8g8oHz5Pu2usr1PAnGLtRZqzwPj_OUGmVegfXkVzcrk=
+o31dPBdB7fvilKLgxXhWNsSfevYCSTQbje" style=3D"color:#0a66c2;">help center</a>.
+              </p>
+            </td>
+          </tr>
+          <tr>
+            <td class=3D"px" style=3D"padding: 20px 40px 28px 40px; backgroun=
+d-color:#f8fafc; border-radius:0 0 10px 10px; font-family: Arial, Helvetica, =
+sans-serif; font-size:12px; line-height:18px; color:#6b7280; text-align:cente=
+r;">
+              <p style=3D"margin:0 0 6px 0;">Troteon car sharing =C2=B7 trote=
+on.com</p>
+              <p style=3D"margin:0 0 6px 0;"><a href=3D"https://f5f4bf68f8.r.=
+eu-west-1.d.sendibm1.com/mk/cl/f/zlAGf-eYZTykkgGg6LmZLwLHoslYl_s-oMSU3wUXc-uA=
+-pfJPvHSplRKtddMnKZ_Gtz4eZUVT7FJmM06YPMjyEQC0mY4WNyl6MjG-reKsarSKQUOwjK3Bj1ER=
+77ApMCk5R3uTsPBGAo7" style=3D"color:#6b7280;">Notification settings</a> &nbsp=
+;=C2=B7&nbsp; <a href=3D"https://f5f4bf68f8.r.eu-west-1.d.sendibm1.com/mk/cl/=
+f/ToeIzrnqZTF2VueRVP_ZaGaaBMP5DC-oIG8jLCdE3Fc8g1O1eX_ixpY5y6dmHL2eqnFPX_z_oxU=
+Wr_GoMrLSbujVuxciorvHorSYO0M4XAQqhCJD8XHrRIqFajrZU3zoOTBmF-G6W6j0" style=3D"c=
+olor:#6b7280;">Privacy</a></p>
+              <p style=3D"margin:0;">&copy; 2026 Troteon. All rights reserved=
+.</p>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" border=3D"0"><tr><td align=3D"center" style=3D"padding:20px;font-family:Ar=
+ial,sans-serif;font-size:11px;line-height:150%;color:#8a8a8a">You received th=
+is email because you subscribed to troteon.<br><a href=3D"https://f5f4bf68f8.=
+r.eu-west-1.d.sendibm1.com/mk/cl/f/pzlkMfb4ako5eDzJN2TdMBS3NutJ4L7sCAB4N789KI=
+8rKMdp_u8K5AjxzXHXbNxwkORHN2Xd7HVZrKw95CkBB7a_mLYnSrMIX2Wgs8n3Vo4RbcwYmTon44M=
+g_d9DoG9cSfh9mfvNF_AG" style=3D"color:#8a8a8a">Unsubscribe</a> | <a href=3D"h=
+ttps://f5f4bf68f8.r.eu-west-1.d.sendibm1.com/mk/cl/f/N6umgwJCpc1KlKQj3DTCoyOb=
+eIC1crwNPVPsbC4fvQa-SF2TMoZ8Y9WfwYXDVsuHaEPP-e4eHeB68CYvpxOHxRn73-lME48EGgwfH=
+fWM8yIjMi4N2IM9m8czHAuBc1KXM88EDgwYbjAO" style=3D"color:#8a8a8a">Manage prefe=
+rences</a></td></tr></table><img src=3D"https://f5f4bf68f8.r.eu-west-1.d.send=
+ibm1.com/mk/op/jxV_vkIfw4hEzVe8f8hqwhUJov21L-04h7wWvb0gBSmxG4ei1I1CAqSLtFC5Cn=
+H-ORQaJX5aLibq0jF0lnfC2wz_QslejSyQi8rv8MMaMXfSs8" width=3D"1" height=3D"1" bo=
+rder=3D"0" alt=3D"" style=3D"height:1px !important;width:1px !important;borde=
+r-width:0 !important;margin:0 !important;padding:0 !important"></body>
+</html>
