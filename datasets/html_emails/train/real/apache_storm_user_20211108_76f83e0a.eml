@@ -1,0 +1,133 @@
+Return-Path: <user-return-14906-archive-asf-public=cust-asf.ponee.io@storm.apache.org>
+X-Original-To: archive-asf-public@cust-asf.ponee.io
+Delivered-To: archive-asf-public@cust-asf.ponee.io
+Received: from mxout1-ec2-va.apache.org (mxout1-ec2-va.apache.org [3.227.148.255])
+	by mx-eu-03.ponee.io (Postfix) with ESMTPS id 4C01A3E6CF
+	for <archive-asf-public@cust-asf.ponee.io>; Mon,  8 Nov 2021 15:32:28 +0100 (CET)
+Received: from mail.apache.org (mailroute1-lw-us.apache.org [207.244.88.153])
+	by mxout1-ec2-va.apache.org (ASF Mail Server at mxout1-ec2-va.apache.org) with SMTP id 6113C400A0
+	for <archive-asf-public@cust-asf.ponee.io>; Mon,  8 Nov 2021 14:32:27 +0000 (UTC)
+Received: (qmail 22199 invoked by uid 500); 8 Nov 2021 14:32:26 -0000
+Mailing-List: contact user-help@storm.apache.org; run by ezmlm
+Precedence: bulk
+List-Help: <mailto:user-help@storm.apache.org>
+List-Unsubscribe: <mailto:user-unsubscribe@storm.apache.org>
+List-Post: <mailto:user@storm.apache.org>
+List-Id: <user.storm.apache.org>
+Reply-To: user@storm.apache.org
+Delivered-To: mailing list user@storm.apache.org
+Received: (qmail 22189 invoked by uid 99); 8 Nov 2021 14:32:26 -0000
+Received: from spamproc1-he-de.apache.org (HELO spamproc1-he-de.apache.org) (116.203.196.100)
+    by apache.org (qpsmtpd/0.29) with ESMTP; Mon, 08 Nov 2021 14:32:26 +0000
+Received: from localhost (localhost [127.0.0.1])
+	by spamproc1-he-de.apache.org (ASF Mail Server at spamproc1-he-de.apache.org) with ESMTP id BFECA1FF539
+	for <user@storm.apache.org>; Mon,  8 Nov 2021 14:32:25 +0000 (UTC)
+X-Virus-Scanned: Debian amavisd-new at spamproc1-he-de.apache.org
+X-Spam-Flag: NO
+X-Spam-Score: 0.199
+X-Spam-Level:
+X-Spam-Status: No, score=0.199 tagged_above=-999 required=6.31
+	tests=[HTML_MESSAGE=0.2, SPF_PASS=-0.001] autolearn=disabled
+Received: from mx1-ec2-va.apache.org ([116.203.227.195])
+	by localhost (spamproc1-he-de.apache.org [116.203.196.100]) (amavisd-new, port 10024)
+	with ESMTP id nRq5O0hxdxta for <user@storm.apache.org>;
+	Mon,  8 Nov 2021 14:32:25 +0000 (UTC)
+Received-SPF: Pass (mailfrom) identity=mailfrom; client-ip=150.254.173.11; helo=berula.man.poznan.pl; envelope-from=pwozniak@man.poznan.pl; receiver=<UNKNOWN> 
+Received: from berula.man.poznan.pl (berula.man.poznan.pl [150.254.173.11])
+	by mx1-ec2-va.apache.org (ASF Mail Server at mx1-ec2-va.apache.org) with ESMTPS id CAD2EBD836
+	for <user@storm.apache.org>; Mon,  8 Nov 2021 14:32:24 +0000 (UTC)
+Received: from localhost (caladium.man.poznan.pl [150.254.173.56])
+	by berula.man.poznan.pl (8.15.2/8.15.2/AV) with ESMTP id 1A8EWHrL026603
+	for <user@storm.apache.org>; Mon, 8 Nov 2021 15:32:17 +0100 (CET)
+X-Virus-Scanned: by PSNC antivirus scanner at man.poznan.pl
+Received: from berula.man.poznan.pl ([150.254.173.11])
+	by localhost (caladium.man.poznan.pl [150.254.173.56]) (amavisd-new, port 10028)
+	with ESMTP id gQONGe9guJ8m for <user@storm.apache.org>;
+	Mon,  8 Nov 2021 15:31:55 +0100 (CET)
+Received: from 1.11-dbcipw-pawelw (pimpstar-openvpn.man.poznan.pl [150.254.169.100])
+	(authenticated bits=0)
+	by berula.man.poznan.pl (8.15.2/8.15.2/MSA) with ESMTPSA id 1A8EViqR025887
+	(version=TLSv1.2 cipher=AES256-GCM-SHA384 bits=256 verify=NOT)
+	for <user@storm.apache.org>; Mon, 8 Nov 2021 15:31:45 +0100 (CET)
+To: user@storm.apache.org
+From: pwozniak <pwozniak@man.poznan.pl>
+Subject: How to test topologies properly
+Message-ID: <16157bf2-f527-b946-efc4-35ab321b7920@man.poznan.pl>
+Date: Mon, 8 Nov 2021 15:31:44 +0100
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:78.0) Gecko/20100101
+ Thunderbird/78.10.0
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="------------E141471C37BADC0D3ADD4200"
+Content-Language: en-US
+X-Greylist: ACL  matched, not delayed by milter-greylist-4.6.4 (berula.man.poznan.pl [150.254.173.11]); Mon, 08 Nov 2021 15:31:45 +0100 (CET)
+
+This is a multi-part message in MIME format.
+--------------E141471C37BADC0D3ADD4200
+Content-Type: text/plain; charset=utf-8; format=flowed
+Content-Transfer-Encoding: 7bit
+
+Hi,
+
+I have my Storm 1.1.3 cluster with some topologies that I would like to 
+test (as a hole).
+
+
+1. How (in general) should it be done. Maybe I should run the topology 
+in the LocalCluster or use test framework dedicated for this 
+(org.apache.storm.testing)?
+
+2. TBH I have some tests for my topology that are using test framework 
+(for example classses like:MkClusterParam, Testing.withLocalCluster, 
+...) but I cannot find any reasonable tutorial, description how it 
+should be used. Can you provide me such a tutorial or another source 
+where I can find our how to use this framework?
+
+3. What about the mocking? Some of my bolts uses some external 
+resources. How I can mock communication like this?
+
+
+Regards,
+
+Pawel
+
+
+--------------E141471C37BADC0D3ADD4200
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 7bit
+
+<html>
+  <head>
+
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+  </head>
+  <body>
+    <p>Hi,</p>
+    <p>I have my Storm 1.1.3 cluster with some topologies that I would
+      like to test (as a hole). <br>
+    </p>
+    <p><br>
+    </p>
+    <p>1. How (in general) should it be done. Maybe I should run the
+      topology in the LocalCluster or use test framework dedicated for
+      this (<span style="color:#000000;">org.apache.storm.testing</span>)?</p>
+    <p>2. TBH I have some tests for my topology that are using test
+      framework (for example classses like:<span style="color:#000000;">MkClusterParam,
+      </span><span style="color:#000000;">Testing</span>.withLocalCluster,
+      ...) but I cannot find any reasonable tutorial, description how it
+      should be used. Can you provide me such a tutorial or another
+      source where I can find our how to use this framework?</p>
+    <p>3. What about the mocking? Some of my bolts uses some external
+      resources. How I can mock communication like this?<span
+        style="font-style:italic;"><br>
+      </span></p>
+    <p><span style="font-style:italic;"><br>
+      </span></p>
+    <p><span style="font-style:italic;">Regards,</span></p>
+    <p><span style="font-style:italic;">Pawel<br>
+      </span></p>
+  </body>
+</html>
+
+--------------E141471C37BADC0D3ADD4200--
+

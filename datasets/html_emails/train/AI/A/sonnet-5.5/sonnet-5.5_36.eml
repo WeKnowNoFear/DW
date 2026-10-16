@@ -1,0 +1,78 @@
+From: MailNest Security <security@mailnest.com>
+To: alex.rivera@example.com
+Subject: Your MailNest password was changed
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your password was changed</title>
+<style>
+  body { margin:0; padding:0; background-color:#F5F7FA; font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; color:#1F2933; }
+  .container { width:560px; max-width:100%; background-color:#FFFFFF; border-radius:8px; border:1px solid #E4E7EB; }
+  .btn { display:inline-block; background-color:#E8590C; color:#FFFFFF !important; text-decoration:none; padding:13px 28px; font-size:15px; font-weight:600; border-radius:6px; }
+  @media only screen and (max-width:580px) {
+    .container { width:100% !important; border-radius:0 !important; border-left:none !important; border-right:none !important; }
+    .pad { padding-left:20px !important; padding-right:20px !important; }
+  }
+</style>
+</head>
+<body>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#F5F7FA;padding:24px 0;">
+<tr><td align="center">
+<table role="presentation" class="container" width="560" cellpadding="0" cellspacing="0" border="0">
+
+  <tr>
+    <td class="pad" style="padding:28px 36px 0 36px;">
+      <span style="font-size:22px;font-weight:700;color:#2563EB;">MailNest</span>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="pad" style="padding:24px 36px 6px 36px;">
+      <h1 style="margin:0 0 14px 0;font-size:24px;line-height:30px;color:#111827;">Your password was changed</h1>
+      <p style="margin:0 0 14px 0;font-size:15px;line-height:24px;color:#374151;">Hi Alex,</p>
+      <p style="margin:0;font-size:15px;line-height:24px;color:#374151;">The password for your MailNest account <strong>alex.rivera@example.com</strong> was just changed. Here are the details of the change:</p>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="pad" style="padding:16px 36px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#F9FAFB;border:1px solid #E5E7EB;border-radius:6px;font-size:14px;line-height:20px;">
+        <tr><td width="110" style="padding:12px 16px 4px 16px;color:#6B7280;">Date and time</td><td style="padding:12px 16px 4px 0;color:#111827;">October 1, 2026, 10:00 UTC</td></tr>
+        <tr><td style="padding:4px 16px;color:#6B7280;">Device</td><td style="padding:4px 16px 4px 0;color:#111827;">Chrome on Windows</td></tr>
+        <tr><td style="padding:4px 16px 12px 16px;color:#6B7280;">Location</td><td style="padding:4px 16px 12px 0;color:#111827;">Denver, Colorado, US (approximate)</td></tr>
+      </table>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="pad" style="padding:6px 36px 6px 36px;">
+      <p style="margin:0 0 10px 0;font-size:15px;line-height:24px;color:#374151;"><strong>If this was you</strong>, no action is needed. You can safely ignore this email.</p>
+      <p style="margin:0 0 20px 0;font-size:15px;line-height:24px;color:#374151;"><strong>If this wasn't you</strong>, someone else may have access to your account. Reset your password right away and contact our support team.</p>
+      <a href="https://mailnest.com/account/reset-password" class="btn">Reset my password</a>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="pad" style="padding:22px 36px 6px 36px;">
+      <p style="margin:0;font-size:14px;line-height:22px;color:#4B5563;">Need help? <a href="https://mailnest.com/support/contact" style="color:#2563EB;">Contact MailNest Support</a> or reply to this message. We recommend turning on <a href="https://mailnest.com/account/security" style="color:#2563EB;">two-step verification</a> for extra protection.</p>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="pad" style="padding:26px 36px 28px 36px;">
+      <p style="margin:0;font-size:12px;line-height:18px;color:#9CA3AF;border-top:1px solid #E5E7EB;padding-top:16px;">This is a security notification sent to alex.rivera@example.com and cannot be turned off. MailNest, Inc., 500 Howard Street, San Francisco, CA 94105. <a href="https://mailnest.com/privacy" style="color:#9CA3AF;">Privacy Policy</a></p>
+    </td>
+  </tr>
+
+</table>
+</td></tr>
+</table>
+</body>
+</html>

@@ -1,0 +1,182 @@
+From: Clean Oceans Trust <donations@cleanoceans.org>
+To: customer@example.com
+Subject: Thank you for your $50 donation - your receipt #COT-2026-104857
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en">
+<head>
+<meta charset=3D"utf-8">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1.0">
+<title>Donation Receipt - Clean Oceans Trust</title>
+<style>
+  body { margin: 0; padding: 0; background-color: #e8f3f6; font-family: 'Helv=
+etica Neue', Helvetica, Arial, sans-serif; color: #12343f; }
+  table { border-collapse: collapse; }
+  .container { width: 600px; max-width: 100%; background-color: #ffffff; bord=
+er-radius: 10px; overflow: hidden; }
+  .header { background-color: #0b5e78; padding: 30px 32px; text-align: center=
+; }
+  .brand { color: #ffffff; font-size: 24px; font-weight: 700; text-decoration=
+: none; letter-spacing: 0.5px; }
+  .wave { color: #8fd3e6; font-size: 13px; letter-spacing: 3px; text-transfor=
+m: uppercase; margin-top: 6px; }
+  .hero { padding: 36px 32px 16px; text-align: center; }
+  h1 { font-size: 28px; margin: 0 0 12px; color: #0b5e78; }
+  p { font-size: 15px; line-height: 1.65; color: #3d5a63; margin: 0 0 14px; }
+  .impact { background-color: #f0f8fa; border-radius: 8px; padding: 20px; tex=
+t-align: center; }
+  .impact-num { font-size: 34px; font-weight: 800; color: #0b5e78; }
+  .receipt { padding: 16px 32px; }
+  .receipt-box { border: 1px solid #d5e6eb; border-radius: 8px; }
+  .receipt-box td { padding: 12px 18px; font-size: 14px; border-bottom: 1px s=
+olid #edf4f6; }
+  .receipt-box .label { color: #6c858c; width: 45%; }
+  .receipt-box .value { color: #12343f; font-weight: 600; text-align: right; }
+  .receipt-title { font-size: 13px; text-transform: uppercase; letter-spacing=
+: 2px; color: #0b5e78; font-weight: 700; margin: 12px 0 10px; }
+  .tax { padding: 8px 32px 16px; }
+  .tax-box { background-color: #fafcfc; border-left: 4px solid #2bb3c9; paddi=
+ng: 14px 18px; font-size: 13px; line-height: 1.6; color: #4d666d; }
+  .share { padding: 24px 32px 36px; text-align: center; }
+  .button { display: inline-block; background-color: #2bb3c9; color: #ffffff =
+!important; text-decoration: none; font-weight: 700; font-size: 16px; padding=
+: 14px 34px; border-radius: 30px; }
+  .footer { background-color: #0b5e78; color: #b9dfe9; font-size: 12px; text-=
+align: center; line-height: 1.7; padding: 24px 32px; }
+  .footer a { color: #ffffff; }
+  @media only screen and (max-width: 620px) {
+    .hero, .receipt, .tax, .share, .footer { padding-left: 16px !important; p=
+adding-right: 16px !important; }
+  }
+</style>
+</head>
+<body>
+<div style=3D"display:none;max-height:0;overflow:hidden;">Your gift is alread=
+y at work protecting our oceans. Your official receipt is inside.</div>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" style=3D"background-color:#e8f3f6;padding:28px 0;">
+  <tr>
+    <td align=3D"center">
+      <table role=3D"presentation" class=3D"container" width=3D"600" cellpadd=
+ing=3D"0" cellspacing=3D"0">
+        <tr>
+          <td class=3D"header">
+            <a href=3D"https://u62819688.ct.sendgrid.net/ls/click?upn=3DOT3tw=
+tCBOY8x8UVKW_h-17Lwu0Ua3tnsThn5YY7t11wsd0bUqK8P3ehY2KLyJjy-KtWEzujq2Q0SFenrTn=
+WzvY0e8lnOg0F-x_Wx7ZZIhxmi5aF7dlhA-sX70ofXn9rpMVPLpBzndU3x12aIxknEly5Ovs8FPPY=
+rQ1EpITA0Sjr215fG9y_f" class=3D"brand">&#127754; Clean Oceans Trust</a>
+            <div class=3D"wave">Protecting blue planet, together</div>
+          </td>
+        </tr>
+        <tr>
+          <td class=3D"hero">
+            <h1>Thank you for making waves!</h1>
+            <p>Your generous donation of <strong>$50.00</strong> helps us rem=
+ove plastic from coastlines, protect marine habitats and educate the next gen=
+eration of ocean guardians.</p>
+            <div class=3D"impact">
+              <div class=3D"impact-num">~25 kg</div>
+              <p style=3D"margin:4px 0 0;">of ocean plastic can be collected =
+and recycled through our beach clean-up programs thanks to a gift like yours.=
+</p>
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td class=3D"receipt">
+            <div class=3D"receipt-title">Official Donation Receipt</div>
+            <table role=3D"presentation" class=3D"receipt-box" width=3D"100%"=
+ cellpadding=3D"0" cellspacing=3D"0">
+              <tr><td class=3D"label">Receipt number</td><td class=3D"value">=
+COT-2026-104857</td></tr>
+              <tr><td class=3D"label">Date of donation</td><td class=3D"value=
+">October 1, 2026</td></tr>
+              <tr><td class=3D"label">Donor</td><td class=3D"value">customer@=
+example.com</td></tr>
+              <tr><td class=3D"label">Donation type</td><td class=3D"value">O=
+ne-time gift</td></tr>
+              <tr><td class=3D"label">Designation</td><td class=3D"value">Whe=
+re Most Needed</td></tr>
+              <tr><td class=3D"label">Payment method</td><td class=3D"value">=
+Visa ending in 4242</td></tr>
+              <tr><td class=3D"label" style=3D"border-bottom:none;font-weight=
+:700;color:#12343f;">Amount</td><td class=3D"value" style=3D"border-bottom:no=
+ne;font-size:18px;color:#0b5e78;">$50.00 USD</td></tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td class=3D"tax">
+            <div class=3D"tax-box">
+              <strong>Tax information:</strong> Clean Oceans Trust is a regis=
+tered 501(c)(3) nonprofit organization (EIN 84-3920176). No goods or services=
+ were provided in exchange for this contribution, so your donation of $50.00 =
+is fully tax-deductible to the extent allowed by law. Please keep this email =
+as your official receipt for tax purposes.
+            </div>
+            <p style=3D"font-size:13px;margin-top:14px;text-align:center;">Ne=
+ed a PDF copy? <a href=3D"https://u62819688.ct.sendgrid.net/ls/click?upn=3D5D=
+feRnCJQ4maGnzc-7itcNHalfsw9UnZnpjtqO8QFR-CghbBFxpbDWNGC30yvcc7I7Yomk5YpHiQnHv=
+j3n2QfiLJgPs6CXoUGC_SUCNXfJCWqXlZBRVivz-SLHhDcnIo2ZySm_ciuaQvth-gMlJfF_8ELuRx=
+yb1q5Z1VDyCUENgOAVpdcALU" style=3D"color:#0b5e78;font-weight:600;">Download y=
+our receipt</a></p>
+          </td>
+        </tr>
+        <tr>
+          <td class=3D"share" style=3D"border-top:1px solid #edf4f6;">
+            <p style=3D"font-size:17px;color:#12343f;font-weight:700;margin-b=
+ottom:6px;">Spread the ripple</p>
+            <p>Every share helps us reach more people who care about the ocea=
+n. Tell your friends why you gave!</p>
+            <a href=3D"https://u62819688.ct.sendgrid.net/ls/click?upn=3D1bZsF=
+sad1yW8CqURM0NtOc5IKndGWqZhoiPFQTsCZHoq3-N5_DS3c0NT-9ePFDprysDrKe5iCjX9uBCE8y=
+YM4L13LDWjlRsDTtqvRm6Xt7975bWAshQCoNWaSPB2bvmha_WnMPxXSdoVm4uftO_VfW_4fY0YXdP=
+cQiNgoIv0RO5khVQpbcZw" class=3D"button">Share my support</a>
+          </td>
+        </tr>
+        <tr>
+          <td class=3D"footer">
+            Clean Oceans Trust &middot; 1200 Harbor Drive, San Diego, CA 9210=
+1<br>
+            Questions about your gift? Contact <a href=3D"mailto:donorcare@cl=
+eanoceans.org">donorcare@cleanoceans.org</a><br>
+            <a href=3D"https://u62819688.ct.sendgrid.net/ls/click?upn=3DLszGa=
+4OYNENxjNsMY8vll3MYQgjOBMtzEfO9KH38wWH8FrptmKebJDAPGrG7Q7OrkU9vvPQWhsjL9T_46K=
+3LHOGejKf_Yc_noNEd8oE9d9YhvJtZxU5ELcQBW020ZuGuLUdDjeiDJFq3HT0Q2XUnX2a9yWOcG0r=
+ST4e3O0gG6W9D5_U23vwU">Our impact</a> &middot; <a href=3D"https://u62819688.c=
+t.sendgrid.net/ls/click?upn=3DtFKLQHXzwJlVvLDLvx4bS0Fx4SiNYesc6fs4DCT-Uwr7Ino=
+0BMER2sgh0_xp2dc2M_zYFs8usynUXM_06fYqnQtbmryKIBGuCDoQizieO4UUnXcvcac2xDLm0duE=
+6U9ctMzWEm-yyC5cwrJ-Y8VREHmoKXmNRtnLa9n40hxsv6VeAeKKxt-Q">Privacy policy</a> =
+&middot; <a href=3D"https://u62819688.ct.sendgrid.net/ls/click?upn=3Do5yF1-7k=
+3EmXIhGxZCPk18nAo0E4Mvnb98UZALU28hYdiWOCV7spP1im935BIcLinW6GWyTW5HU3N1x41a2ON=
+ANW3j4uMr2wI1LbNkUrr9eXP5sh-HIKII1C8ocntyhnWB-gEwma6f0bGplEcUrHLlVI7P5MuVdBIz=
+Pbylj24nrLRgZ13557">Email preferences</a>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" border=3D"0"><tr><td align=3D"center" style=3D"padding:20px;font-family:Ar=
+ial,sans-serif;font-size:11px;line-height:150%;color:#8a8a8a">You received th=
+is email because you subscribed to cleanoceans.<br><a href=3D"https://u628196=
+88.ct.sendgrid.net/ls/click?upn=3D9PSROrpjFHkdY-5CmP88-ZN4-2Sqbcj0YNWVcla2cFB=
+nFFGhuIzE6XHClDA0VFuRNJHU3JgUghKcgTpqOt1kgU-T7huXFnVuWJENQupyEav3FDjxHtNK8kx1=
+sQH4Afgskudc05aLTPflFGoBxb4wVZ46LPCe9NG9b1mIECrf4eDQSgw_P9Ad" style=3D"color:=
+#8a8a8a">Unsubscribe</a> | <a href=3D"https://u62819688.ct.sendgrid.net/ls/cl=
+ick?upn=3DNV1-L8X85QBV2CBMoE_jiuNVzhrZmD23PrbWxdBa7C8L1WbsREZZmM_cO7CI3yKvCVF=
+zYBLoUXqajHeOhFW6pHBknYxZaCNP6IoekXBgKDPUflcVHMlOdv-WG1bTJyHv2YfPXY0nus9sMl2I=
+W0CxL6pew3yk-2fSSId38a0JTa2DiLEddujF" style=3D"color:#8a8a8a">Manage preferen=
+ces</a></td></tr></table><img src=3D"https://u62819688.ct.sendgrid.net/wf/ope=
+n?upn=3DeODxO4gn6tlgU5SZ4a6IVk_rPz39WlNhhpSJJPiJBZbjz6dzINabQZrm6TlrneE7Im2Em=
+akZpxQroEjHDB9ILzXr3CNUoRU2HB_h3S8vYBtqKtugWo8SctVqp3n_I4IkisNJOFWxTd2uRF_b8X=
+hAawJmFMR82NqAPlkkk61w3_YKQdbpobZGwslM84ooJCqYt7SUVO69T_fWfQcHlFv3Svgq1prC" w=
+idth=3D"1" height=3D"1" border=3D"0" alt=3D"" style=3D"height:1px !important;=
+width:1px !important;border-width:0 !important;margin:0 !important;padding:0 =
+!important"></body>
+</html>

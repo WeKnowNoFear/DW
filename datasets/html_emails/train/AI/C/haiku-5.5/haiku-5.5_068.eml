@@ -1,0 +1,80 @@
+From: Onnex <noreply@onnex.ru>
+To: customer@example.com
+Subject: Приглашаем на вебинар: печать фото без лишних хлопот
+Date: Sat, 10 Oct 2026 10:25:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Приглашаем на вебинар</title>
+  <style>
+    @media only screen and (max-width: 600px) {
+      .container { width: 100% !important; }
+      .px { padding-left: 16px !important; padding-right: 16px !important; }
+      .btn { width: 100% !important; box-sizing: border-box; }
+    }
+    @media (prefers-color-scheme: dark) {
+      .bg { background-color: #121418 !important; }
+      .card { background-color: #1c2026 !important; }
+      .text { color: #e8ecf1 !important; }
+      .muted { color: #98a2b3 !important; }
+    }
+  </style>
+</head>
+<body style="margin:0; padding:0; background-color:#eef2f7;">
+  <div style="display:none; max-height:0; overflow:hidden; opacity:0;">Бесплатный вебинар: как получить идеальные фото к выходным. Места ограничены.</div>
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="bg" style="background-color:#eef2f7;">
+    <tr>
+      <td align="center" style="padding:24px 12px;">
+        <table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" class="container card" style="width:600px; max-width:600px; background-color:#ffffff; border-radius:8px;">
+          <tr>
+            <td class="px" style="padding:24px 32px; border-bottom:1px solid #e5e7eb;">
+              <span class="text" style="font-family:Arial,Helvetica,sans-serif; font-size:22px; font-weight:bold; color:#1d4ed8;">Onnex</span>
+              <span class="muted" style="font-family:Arial,Helvetica,sans-serif; font-size:14px; color:#667085;">&nbsp;&middot;&nbsp;фотопечать</span>
+            </td>
+          </tr>
+          <tr>
+            <td class="px" style="padding:32px;">
+              <p class="muted" style="margin:0 0 8px 0; font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:bold; letter-spacing:1px; text-transform:uppercase; color:#1d4ed8;">Бесплатный вебинар</p>
+              <h1 class="text" style="margin:0 0 16px 0; font-family:Arial,Helvetica,sans-serif; font-size:24px; line-height:1.3; color:#101828;">Как печатать фото, которые не стыдно дарить</h1>
+              <p class="text" style="margin:0 0 20px 0; font-family:Arial,Helvetica,sans-serif; font-size:16px; line-height:1.5; color:#344054;">Приглашаем вас на вебинар о подготовке снимков к печати: цветокоррекция, выбор бумаги и размеров, быстрый заказ фотокниг и календарей.</p>
+
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f8fafc; border-radius:6px; margin:0 0 24px 0;">
+                <tr>
+                  <td style="padding:16px 20px; font-family:Arial,Helvetica,sans-serif; font-size:15px; line-height:1.8; color:#344054;">
+                    <strong>Когда:</strong> 22 октября 2026, 19:00 (мск)<br>
+                    <strong>Длительность:</strong> около 60 минут, затем вопросы<br>
+                    <strong>Формат:</strong> онлайн, запись придёт всем участникам
+                  </td>
+                </tr>
+              </table>
+
+              <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:0 auto 24px auto;">
+                <tr>
+                  <td align="center" style="border-radius:6px; background-color:#1d4ed8;">
+                    <a class="btn" href="https://onnex.ru/webinar" target="_blank" style="display:inline-block; padding:14px 28px; font-family:Arial,Helvetica,sans-serif; font-size:16px; font-weight:bold; color:#ffffff; text-decoration:none; border-radius:6px;">Зарегистрироваться бесплатно</a>
+                  </td>
+                </tr>
+              </table>
+
+              <p class="text" style="margin:0; font-family:Arial,Helvetica,sans-serif; font-size:15px; line-height:1.5; color:#344054;">Не сможете прийти? Зарегистрируйтесь, и мы пришлём запись.</p>
+            </td>
+          </tr>
+          <tr>
+            <td class="px muted" style="padding:24px 32px; border-top:1px solid #e5e7eb; font-family:Arial,Helvetica,sans-serif; font-size:13px; line-height:1.6; color:#667085;">
+              Вы получили это письмо, потому что подписаны на новости Onnex.<br>
+              <a href="https://onnex.ru/unsubscribe" style="color:#667085;">Отписаться</a> &middot; <a href="https://onnex.ru/preferences" style="color:#667085;">Изменить настройки</a>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

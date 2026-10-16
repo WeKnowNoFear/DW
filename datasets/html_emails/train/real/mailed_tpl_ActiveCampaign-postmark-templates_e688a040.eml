@@ -1,0 +1,646 @@
+From: newsletter@raw.githubusercontent.com
+Subject: 
+X-Source-URL: =?utf-8?q?https=3A//raw=2Egithubusercontent=2Ecom/ActiveCampai?=
+ =?utf-8?q?gn/postmark-templates/fa73527acb4eb59cf673a54572d213e908f1515c/te?=
+ =?utf-8?q?mplates-inlined/basic/user-invitation/content=2Ehtml?=
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3=
+.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns=3D"http://www.w3.org/1999/xhtml" xmlns=3D"http://www.w3.org/1999/=
+xhtml" style=3D"color-scheme: light dark; supported-color-schemes: light dark=
+;">
+  <head>
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D=
+1.0" />
+    <meta name=3D"x-apple-disable-message-reformatting" />
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8" =
+/>
+    <meta name=3D"color-scheme" content=3D"light dark" />
+    <meta name=3D"supported-color-schemes" content=3D"light dark" />
+    <title></title>
+    <style type=3D"text/css" rel=3D"stylesheet" media=3D"all">
+    /* Base ------------------------------ */
+   =20
+    @import url("https://fonts.googleapis.com/css?family=3DNunito+Sans:400,70=
+0&amp;display=3Dswap");
+    body {
+      width: 100% !important;
+      height: 100%;
+      margin: 0;
+      -webkit-text-size-adjust: none;
+    }
+   =20
+    a {
+      color: #3869D4;
+    }
+   =20
+    a img {
+      border: none;
+    }
+   =20
+    td {
+      word-break: break-word;
+    }
+   =20
+    .preheader {
+      display: none !important;
+      visibility: hidden;
+      mso-hide: all;
+      font-size: 1px;
+      line-height: 1px;
+      max-height: 0;
+      max-width: 0;
+      opacity: 0;
+      overflow: hidden;
+    }
+    /* Type ------------------------------ */
+   =20
+    body,
+    td,
+    th {
+      font-family: "Nunito Sans", Helvetica, Arial, sans-serif;
+    }
+   =20
+    h1 {
+      margin-top: 0;
+      color: #333333;
+      font-size: 22px;
+      font-weight: bold;
+      text-align: left;
+    }
+   =20
+    h2 {
+      margin-top: 0;
+      color: #333333;
+      font-size: 16px;
+      font-weight: bold;
+      text-align: left;
+    }
+   =20
+    h3 {
+      margin-top: 0;
+      color: #333333;
+      font-size: 14px;
+      font-weight: bold;
+      text-align: left;
+    }
+   =20
+    td,
+    th {
+      font-size: 16px;
+    }
+   =20
+    p,
+    ul,
+    ol,
+    blockquote {
+      margin: .4em 0 1.1875em;
+      font-size: 16px;
+      line-height: 1.625;
+    }
+   =20
+    p.sub {
+      font-size: 13px;
+    }
+    /* Utilities ------------------------------ */
+   =20
+    .align-right {
+      text-align: right;
+    }
+   =20
+    .align-left {
+      text-align: left;
+    }
+   =20
+    .align-center {
+      text-align: center;
+    }
+   =20
+    .u-margin-bottom-none {
+      margin-bottom: 0;
+    }
+    /* Buttons ------------------------------ */
+   =20
+    .button {
+      background-color: #3869D4;
+      border-top: 10px solid #3869D4;
+      border-right: 18px solid #3869D4;
+      border-bottom: 10px solid #3869D4;
+      border-left: 18px solid #3869D4;
+      display: inline-block;
+      color: #FFF;
+      text-decoration: none;
+      border-radius: 3px;
+      box-shadow: 0 2px 3px rgba(0, 0, 0, 0.16);
+      -webkit-text-size-adjust: none;
+      box-sizing: border-box;
+    }
+   =20
+    .button--green {
+      background-color: #22BC66;
+      border-top: 10px solid #22BC66;
+      border-right: 18px solid #22BC66;
+      border-bottom: 10px solid #22BC66;
+      border-left: 18px solid #22BC66;
+    }
+   =20
+    .button--red {
+      background-color: #FF6136;
+      border-top: 10px solid #FF6136;
+      border-right: 18px solid #FF6136;
+      border-bottom: 10px solid #FF6136;
+      border-left: 18px solid #FF6136;
+    }
+   =20
+    @media only screen and (max-width: 500px) {
+      .button {
+        width: 100% !important;
+        text-align: center !important;
+      }
+    }
+    /* Attribute list ------------------------------ */
+   =20
+    .attributes {
+      margin: 0 0 21px;
+    }
+   =20
+    .attributes_content {
+      background-color: #F4F4F7;
+      padding: 16px;
+    }
+   =20
+    .attributes_item {
+      padding: 0;
+    }
+    /* Related Items ------------------------------ */
+   =20
+    .related {
+      width: 100%;
+      margin: 0;
+      padding: 25px 0 0 0;
+      -premailer-width: 100%;
+      -premailer-cellpadding: 0;
+      -premailer-cellspacing: 0;
+    }
+   =20
+    .related_item {
+      padding: 10px 0;
+      color: #CBCCCF;
+      font-size: 15px;
+      line-height: 18px;
+    }
+   =20
+    .related_item-title {
+      display: block;
+      margin: .5em 0 0;
+    }
+   =20
+    .related_item-thumb {
+      display: block;
+      padding-bottom: 10px;
+    }
+   =20
+    .related_heading {
+      border-top: 1px solid #CBCCCF;
+      text-align: center;
+      padding: 25px 0 10px;
+    }
+    /* Discount Code ------------------------------ */
+   =20
+    .discount {
+      width: 100%;
+      margin: 0;
+      padding: 24px;
+      -premailer-width: 100%;
+      -premailer-cellpadding: 0;
+      -premailer-cellspacing: 0;
+      background-color: #F4F4F7;
+      border: 2px dashed #CBCCCF;
+    }
+   =20
+    .discount_heading {
+      text-align: center;
+    }
+   =20
+    .discount_body {
+      text-align: center;
+      font-size: 15px;
+    }
+    /* Social Icons ------------------------------ */
+   =20
+    .social {
+      width: auto;
+    }
+   =20
+    .social td {
+      padding: 0;
+      width: auto;
+    }
+   =20
+    .social_icon {
+      height: 20px;
+      margin: 0 8px 10px 8px;
+      padding: 0;
+    }
+    /* Data table ------------------------------ */
+   =20
+    .purchase {
+      width: 100%;
+      margin: 0;
+      padding: 35px 0;
+      -premailer-width: 100%;
+      -premailer-cellpadding: 0;
+      -premailer-cellspacing: 0;
+    }
+   =20
+    .purchase_content {
+      width: 100%;
+      margin: 0;
+      padding: 25px 0 0 0;
+      -premailer-width: 100%;
+      -premailer-cellpadding: 0;
+      -premailer-cellspacing: 0;
+    }
+   =20
+    .purchase_item {
+      padding: 10px 0;
+      color: #51545E;
+      font-size: 15px;
+      line-height: 18px;
+    }
+   =20
+    .purchase_heading {
+      padding-bottom: 8px;
+      border-bottom: 1px solid #EAEAEC;
+    }
+   =20
+    .purchase_heading p {
+      margin: 0;
+      color: #85878E;
+      font-size: 12px;
+    }
+   =20
+    .purchase_footer {
+      padding-top: 15px;
+      border-top: 1px solid #EAEAEC;
+    }
+   =20
+    .purchase_total {
+      margin: 0;
+      text-align: right;
+      font-weight: bold;
+      color: #333333;
+    }
+   =20
+    .purchase_total--label {
+      padding: 0 15px 0 0;
+    }
+   =20
+    body {
+      background-color: #F2F4F6;
+      color: #51545E;
+    }
+   =20
+    p {
+      color: #51545E;
+    }
+   =20
+    .email-wrapper {
+      width: 100%;
+      margin: 0;
+      padding: 0;
+      -premailer-width: 100%;
+      -premailer-cellpadding: 0;
+      -premailer-cellspacing: 0;
+      background-color: #F2F4F6;
+    }
+   =20
+    .email-content {
+      width: 100%;
+      margin: 0;
+      padding: 0;
+      -premailer-width: 100%;
+      -premailer-cellpadding: 0;
+      -premailer-cellspacing: 0;
+    }
+    /* Masthead ----------------------- */
+   =20
+    .email-masthead {
+      padding: 25px 0;
+      text-align: center;
+    }
+   =20
+    .email-masthead_logo {
+      width: 94px;
+    }
+   =20
+    .email-masthead_name {
+      font-size: 16px;
+      font-weight: bold;
+      color: #A8AAAF;
+      text-decoration: none;
+      text-shadow: 0 1px 0 white;
+    }
+    /* Body ------------------------------ */
+   =20
+    .email-body {
+      width: 100%;
+      margin: 0;
+      padding: 0;
+      -premailer-width: 100%;
+      -premailer-cellpadding: 0;
+      -premailer-cellspacing: 0;
+    }
+   =20
+    .email-body_inner {
+      width: 570px;
+      margin: 0 auto;
+      padding: 0;
+      -premailer-width: 570px;
+      -premailer-cellpadding: 0;
+      -premailer-cellspacing: 0;
+      background-color: #FFFFFF;
+    }
+   =20
+    .email-footer {
+      width: 570px;
+      margin: 0 auto;
+      padding: 0;
+      -premailer-width: 570px;
+      -premailer-cellpadding: 0;
+      -premailer-cellspacing: 0;
+      text-align: center;
+    }
+   =20
+    .email-footer p {
+      color: #A8AAAF;
+    }
+   =20
+    .body-action {
+      width: 100%;
+      margin: 30px auto;
+      padding: 0;
+      -premailer-width: 100%;
+      -premailer-cellpadding: 0;
+      -premailer-cellspacing: 0;
+      text-align: center;
+    }
+   =20
+    .body-sub {
+      margin-top: 25px;
+      padding-top: 25px;
+      border-top: 1px solid #EAEAEC;
+    }
+   =20
+    .content-cell {
+      padding: 45px;
+    }
+    /*Media Queries ------------------------------ */
+   =20
+    @media only screen and (max-width: 600px) {
+      .email-body_inner,
+      .email-footer {
+        width: 100% !important;
+      }
+    }
+   =20
+    @media (prefers-color-scheme: dark) {
+      body,
+      .email-body,
+      .email-body_inner,
+      .email-content,
+      .email-wrapper,
+      .email-masthead,
+      .email-footer {
+        background-color: #333333 !important;
+        color: #FFF !important;
+      }
+      p,
+      ul,
+      ol,
+      blockquote,
+      h1,
+      h2,
+      h3,
+      span,
+      .purchase_item {
+        color: #FFF !important;
+      }
+      .attributes_content,
+      .discount {
+        background-color: #222 !important;
+      }
+      .email-masthead_name {
+        text-shadow: none !important;
+      }
+    }
+   =20
+    :root {
+      color-scheme: light dark;
+      supported-color-schemes: light dark;
+    }
+    </style>
+    <!--[if mso]>
+    <style type=3D"text/css">
+      .f-fallback  {
+        font-family: Arial, sans-serif;
+      }
+    </style>
+  <![endif]-->
+    <style type=3D"text/css" rel=3D"stylesheet" media=3D"all">
+    body {
+      width: 100% !important;
+      height: 100%;
+      margin: 0;
+      -webkit-text-size-adjust: none;
+    }
+   =20
+    body {
+      font-family: "Nunito Sans", Helvetica, Arial, sans-serif;
+    }
+   =20
+    body {
+      background-color: #F2F4F6;
+      color: #51545E;
+    }
+    </style>
+  </head>
+  <body style=3D"width: 100% !important; height: 100%; -webkit-text-size-adju=
+st: none; font-family: &quot;Nunito Sans&quot;, Helvetica, Arial, sans-serif;=
+ background-color: #F2F4F6; color: #51545E; margin: 0;" bgcolor=3D"#F2F4F6">
+    <span class=3D"preheader" style=3D"display: none !important; visibility: =
+hidden; mso-hide: all; font-size: 1px; line-height: 1px; max-height: 0; max-w=
+idth: 0; opacity: 0; overflow: hidden;">Alex with Alex has invited you to use=
+ [Product Name] to collaborate with them.</span>
+    <table class=3D"email-wrapper" width=3D"100%" cellpadding=3D"0" cellspaci=
+ng=3D"0" role=3D"presentation" style=3D"width: 100%; -premailer-width: 100%; =
+-premailer-cellpadding: 0; -premailer-cellspacing: 0; background-color: #F2F4=
+F6; margin: 0; padding: 0;" bgcolor=3D"#F2F4F6">
+      <tr>
+        <td align=3D"center" style=3D"word-break: break-word; font-family: &q=
+uot;Nunito Sans&quot;, Helvetica, Arial, sans-serif; font-size: 16px;">
+          <table class=3D"email-content" width=3D"100%" cellpadding=3D"0" cel=
+lspacing=3D"0" role=3D"presentation" style=3D"width: 100%; -premailer-width: =
+100%; -premailer-cellpadding: 0; -premailer-cellspacing: 0; margin: 0; paddin=
+g: 0;">
+            <tr>
+              <td class=3D"email-masthead" style=3D"word-break: break-word; f=
+ont-family: &quot;Nunito Sans&quot;, Helvetica, Arial, sans-serif; font-size:=
+ 16px; text-align: center; padding: 25px 0;" align=3D"center">
+                <a href=3D"https://u58743914.ct.sendgrid.net/ls/click?upn=3Dg=
+nzc4Y9fo2-pdg9gUNzuULmxw6eS64yGYUTOKCJlToU_GyE0KXPqK6gyPHxCtvl_qizWb7AZzBNQfh=
+gIBRdQVE0HP7gqpgPueFf0qbftR8CupvP2tYeO1hFui5bItnYGITl0HezV9xJNc0ji5z_J8TQbWIW=
+GYQ8EGYSOq9lhKAHUgcteMPWn" class=3D"f-fallback email-masthead_name" style=3D"=
+color: #A8AAAF; font-size: 16px; font-weight: bold; text-decoration: none; te=
+xt-shadow: 0 1px 0 white;">
+                [Product Name]
+              </a>
+              </td>
+            </tr>
+            <!-- Email Body -->
+            <tr>
+              <td class=3D"email-body" width=3D"570" cellpadding=3D"0" cellsp=
+acing=3D"0" style=3D"word-break: break-word; font-family: &quot;Nunito Sans&q=
+uot;, Helvetica, Arial, sans-serif; font-size: 16px; width: 100%; -premailer-=
+width: 100%; -premailer-cellpadding: 0; -premailer-cellspacing: 0; margin: 0;=
+ padding: 0;">
+                <table class=3D"email-body_inner" align=3D"center" width=3D"5=
+70" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"width:=
+ 570px; -premailer-width: 570px; -premailer-cellpadding: 0; -premailer-cellsp=
+acing: 0; background-color: #FFFFFF; margin: 0 auto; padding: 0;" bgcolor=3D"=
+#FFFFFF">
+                  <!-- Body content -->
+                  <tr>
+                    <td class=3D"content-cell" style=3D"word-break: break-wor=
+d; font-family: &quot;Nunito Sans&quot;, Helvetica, Arial, sans-serif; font-s=
+ize: 16px; padding: 45px;">
+                      <div class=3D"f-fallback">
+                        <h1 style=3D"margin-top: 0; color: #333333; font-size=
+: 22px; font-weight: bold; text-align: left;" align=3D"left">Hi, Alex!</h1>
+                        <p style=3D"font-size: 16px; line-height: 1.625; colo=
+r: #51545E; margin: .4em 0 1.1875em;">Alex with Alex has invited you to use [=
+Product Name] to collaborate with them. Use the button below to set up your a=
+ccount and get started:</p>
+                        <!-- Action -->
+                        <table class=3D"body-action" align=3D"center" width=
+=3D"100%" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"=
+width: 100%; -premailer-width: 100%; -premailer-cellpadding: 0; -premailer-ce=
+llspacing: 0; text-align: center; margin: 30px auto; padding: 0;">
+                          <tr>
+                            <td align=3D"center" style=3D"word-break: break-w=
+ord; font-family: &quot;Nunito Sans&quot;, Helvetica, Arial, sans-serif; font=
+-size: 16px;">
+                              <!-- Border based button
+           https://litmus.com/blog/a-guide-to-bulletproof-buttons-in-email-de=
+sign -->
+                              <table width=3D"100%" border=3D"0" cellspacing=
+=3D"0" cellpadding=3D"0" role=3D"presentation">
+                                <tr>
+                                  <td align=3D"center" style=3D"word-break: b=
+reak-word; font-family: &quot;Nunito Sans&quot;, Helvetica, Arial, sans-serif=
+; font-size: 16px;">
+                                    <a href=3D"https://u58743914.ct.sendgrid.=
+net/ls/click?upn=3DPi72fu3tJCPm_sK34wtjVYh0UORSye0IkS02PJ1B24DvEGeEPy3yPq05x6=
+XPQN2Q9BfRnD-r4H07pR1rBBJ7GcWkxaxIWV5x16jwbZkTIbhR7PuBk7JDtAAaoFQ6MKF9pEi54u-=
+jMTtAkfqA17oA6nUeMfR9smw3bAs-rH4ROEIRmE2ZOCnc" class=3D"f-fallback button" ta=
+rget=3D"_blank" style=3D"color: #FFF; background-color: #3869D4; display: inl=
+ine-block; text-decoration: none; border-radius: 3px; box-shadow: 0 2px 3px r=
+gba(0, 0, 0, 0.16); -webkit-text-size-adjust: none; box-sizing: border-box; b=
+order-color: #3869D4; border-style: solid; border-width: 10px 18px;">Set up a=
+ccount</a>
+                                  </td>
+                                </tr>
+                              </table>
+                            </td>
+                          </tr>
+                        </table>
+                        <p style=3D"font-size: 16px; line-height: 1.625; colo=
+r: #51545E; margin: .4em 0 1.1875em;">If you have any questions for Alex, you=
+ can reply to this email and it will go right to them. Alternatively, feel fr=
+ee to <a href=3D"mailto:Alex" style=3D"color: #3869D4;">contact our customer =
+success team</a> anytime. (We're lightning quick at replying.) We also offer =
+<a href=3D"https://u58743914.ct.sendgrid.net/ls/click?upn=3DeP29v4BkorbnVgPF1=
+8H3dcnfm1Oa6NYc8Hu06vgbBuP29XVaURH2U2MqcJ9OEvIxD97-ORHR60F3IxRrlmexLrz3mzaIGg=
+M3k7AXy97B4Q9hLcAcPh3u83Whbi47WXTkuIcyNqqiF8lIOsk5rixdUdCEcwPG3zQR7Bb4MHoo2XH=
+eN5R3jja2" style=3D"color: #3869D4;">live chat</a> during business hours.</p>
+                        <p style=3D"font-size: 16px; line-height: 1.625; colo=
+r: #51545E; margin: .4em 0 1.1875em;">Welcome aboard,
+                          <br />The [Product Name] team</p>
+                        <p style=3D"font-size: 16px; line-height: 1.625; colo=
+r: #51545E; margin: .4em 0 1.1875em;"><strong>P.S.</strong> Need help getting=
+ started? Check out our <a href=3D"https://u58743914.ct.sendgrid.net/ls/click=
+?upn=3Dws_BB3CG5C6ljKPkuGZwlE9BXg4IO5grWXud1yuMZCHnQ9Un953sDzg2-r9iHa87tN2GaI=
+MRVk26QBaLNErULw0SEBju7SG7QYj9WybQ9lhAmy0z2gtfLITDAT_ZB6IPZhD5J80xfZBG4Gv_ten=
+oTCZkdidAQ3u094lSMosZO38BUyAjC4-w" style=3D"color: #3869D4;">help documentati=
+on</a>.</p>
+                        <!-- Sub copy -->
+                        <table class=3D"body-sub" role=3D"presentation" style=
+=3D"margin-top: 25px; padding-top: 25px; border-top-width: 1px; border-top-co=
+lor: #EAEAEC; border-top-style: solid;">
+                          <tr>
+                            <td style=3D"word-break: break-word; font-family:=
+ &quot;Nunito Sans&quot;, Helvetica, Arial, sans-serif; font-size: 16px;">
+                              <p class=3D"f-fallback sub" style=3D"font-size:=
+ 13px; line-height: 1.625; color: #51545E; margin: .4em 0 1.1875em;">If you=
+=E2=80=99re having trouble with the button above, copy and paste the URL belo=
+w into your web browser.</p>
+                              <p class=3D"f-fallback sub" style=3D"font-size:=
+ 13px; line-height: 1.625; color: #51545E; margin: .4em 0 1.1875em;">Alex</p>
+                            </td>
+                          </tr>
+                        </table>
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+            <tr>
+              <td style=3D"word-break: break-word; font-family: &quot;Nunito =
+Sans&quot;, Helvetica, Arial, sans-serif; font-size: 16px;">
+                <table class=3D"email-footer" align=3D"center" width=3D"570" =
+cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"width: 570=
+px; -premailer-width: 570px; -premailer-cellpadding: 0; -premailer-cellspacin=
+g: 0; text-align: center; margin: 0 auto; padding: 0;">
+                  <tr>
+                    <td class=3D"content-cell" align=3D"center" style=3D"word=
+-break: break-word; font-family: &quot;Nunito Sans&quot;, Helvetica, Arial, s=
+ans-serif; font-size: 16px; padding: 45px;">
+                      <p class=3D"f-fallback sub align-center" style=3D"font-=
+size: 13px; line-height: 1.625; text-align: center; color: #A8AAAF; margin: .=
+4em 0 1.1875em;" align=3D"center">
+                        [Company Name, LLC]
+                        <br />1234 Street Rd.
+                        <br />Suite 1234
+                      </p>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=
+=3D"0" border=3D"0"><tr><td align=3D"center" style=3D"padding:20px;font-famil=
+y:Arial,sans-serif;font-size:11px;line-height:150%;color:#8a8a8a">You receive=
+d this email because you subscribed to mailservice.<br><a href=3D"https://u58=
+743914.ct.sendgrid.net/ls/click?upn=3Du0CayEGb7B-BRDVxIb2tHOoNe2sSVrK0qEVCgTz=
+P-mLceWL8LDIn5oB76zqVmCOR3GZU38_A5WwPf8e3jC5Nu6ZxavA7tDV346SBKAZyLwoeX3abqYaf=
+RDNg1fqaG4wCkiZ2t_n1cisprK0n1Ctp6NgQfVbxO6_HJYlO-zNdvtzfDut_zvlz" style=3D"co=
+lor:#8a8a8a">Unsubscribe</a> | <a href=3D"https://u58743914.ct.sendgrid.net/l=
+s/click?upn=3D6MCcXPPwntQoq18Ixl_HBC_l70G8lJfPX5n5AOHklgbOrJAX6TH7QnZqSCjj5N-=
+dhx3VRsAfepG57y97jPT9jWbh6oJ7QXN6f5jj4bV8Tkb2YygvPa2yn8UOSvx_rQX3xCaOsCr0Dhs8=
+0pQpiRuh9UbZ0VJsOCmAeOIcQcHl7zO72ITKPrVp" style=3D"color:#8a8a8a">Manage pref=
+erences</a></td></tr></table><img src=3D"https://u58743914.ct.sendgrid.net/wf=
+/open?upn=3DJNRbE_STBa-RczPOUnbtC_w6R9zxSuFHw5p9PTcG3nvBmaElagf0LABg_QTcocMEO=
+mLHyECaiOqVeA01rR6ByWJPrp8XQ7zIKbDBPrsAbb_msCpBMYRV3cN6qnuOxadmeHTNBOHnwVd833=
+Jpp1bQcZliJoG7ZiYkJHydk_52qX7Ctsryhixy6gIt4GRFWl3nmF2Inefbr8xK9cnol0wrCmPmmpE=
+f" width=3D"1" height=3D"1" border=3D"0" alt=3D"" style=3D"height:1px !import=
+ant;width:1px !important;border-width:0 !important;margin:0 !important;paddin=
+g:0 !important"></body>
+</html>

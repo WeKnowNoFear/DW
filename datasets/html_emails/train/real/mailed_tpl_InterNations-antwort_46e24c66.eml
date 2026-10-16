@@ -1,0 +1,197 @@
+From: newsletter@raw.githubusercontent.com
+Subject: Single Column
+X-Source-URL: =?utf-8?q?https=3A//raw=2Egithubusercontent=2Ecom/InterNations?=
+ =?utf-8?q?/antwort/ff8b8d697d687c8e3d0a4e49fcc718dc7568861b/single-column/b?=
+ =?utf-8?q?uild=2Ehtml?=
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3=
+.org/TR/html4/loose.dtd">
+<html xmlns=3D"http://www.w3.org/1999/xhtml"=20
+ xmlns:v=3D"urn:schemas-microsoft-com:vml"
+ xmlns:o=3D"urn:schemas-microsoft-com:office:office">
+<head>
+  <!--[if gte mso 9]><xml>
+   <o:OfficeDocumentSettings>
+    <o:AllowPNG/>
+    <o:PixelsPerInch>96</o:PixelsPerInch>
+   </o:OfficeDocumentSettings>
+  </xml><![endif]-->
+  <!-- fix outlook zooming on 120 DPI windows devices -->
+  <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8">
+  <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1"=
+> <!-- So that mobile will display zoomed in -->
+  <meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge"> <!-- enable med=
+ia queries for windows phone 8 -->
+  <meta name=3D"format-detection" content=3D"date=3Dno"> <!-- disable auto da=
+te linking in iOS 7-9 -->
+  <meta name=3D"format-detection" content=3D"telephone=3Dno"> <!-- disable au=
+to telephone linking in iOS 7-9 -->
+  <title>Single Column</title>
+ =20
+  <style type=3D"text/css">
+body {
+  margin: 0;
+  padding: 0;
+  -ms-text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+
+table {
+  border-spacing: 0;
+}
+
+table td {
+  border-collapse: collapse;
+}
+
+.ExternalClass {
+  width: 100%;
+}
+
+.ExternalClass,
+.ExternalClass p,
+.ExternalClass span,
+.ExternalClass font,
+.ExternalClass td,
+.ExternalClass div {
+  line-height: 100%;
+}
+
+.ReadMsgBody {
+  width: 100%;
+  background-color: #ebebeb;
+}
+
+table {
+  mso-table-lspace: 0pt;
+  mso-table-rspace: 0pt;
+}
+
+img {
+  -ms-interpolation-mode: bicubic;
+}
+
+.yshortcuts a {
+  border-bottom: none !important;
+}
+
+@media screen and (max-width: 599px) {
+  .force-row,
+  .container {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+}
+@media screen and (max-width: 400px) {
+  .container-padding {
+    padding-left: 12px !important;
+    padding-right: 12px !important;
+  }
+}
+.ios-footer a {
+  color: #aaaaaa !important;
+  text-decoration: underline;
+}
+a[href^=3D"x-apple-data-detectors:"],
+a[x-apple-data-detectors] {
+  color: inherit !important;
+  text-decoration: none !important;
+  font-size: inherit !important;
+  font-family: inherit !important;
+  font-weight: inherit !important;
+  line-height: inherit !important;
+}
+</style>
+</head>
+
+<body style=3D"margin:0; padding:0;" bgcolor=3D"#F0F0F0" leftmargin=3D"0" top=
+margin=3D"0" marginwidth=3D"0" marginheight=3D"0">
+
+<!-- 100% background wrapper (grey background) -->
+<table border=3D"0" width=3D"100%" height=3D"100%" cellpadding=3D"0" cellspac=
+ing=3D"0" bgcolor=3D"#F0F0F0">
+  <tr>
+    <td align=3D"center" valign=3D"top" bgcolor=3D"#F0F0F0" style=3D"backgrou=
+nd-color: #F0F0F0;">
+
+      <br>
+
+      <!-- 600px container (white background) -->
+      <table border=3D"0" width=3D"600" cellpadding=3D"0" cellspacing=3D"0" c=
+lass=3D"container" style=3D"width:600px;max-width:600px">
+        <tr>
+          <td class=3D"container-padding header" align=3D"left" style=3D"font=
+-family:Helvetica, Arial, sans-serif;font-size:24px;font-weight:bold;padding-=
+bottom:12px;color:#DF4726;padding-left:24px;padding-right:24px">
+            Antwort v1.0
+          </td>
+        </tr>
+        <tr>
+          <td class=3D"container-padding content" align=3D"left" style=3D"pad=
+ding-left:24px;padding-right:24px;padding-top:12px;padding-bottom:12px;backgr=
+ound-color:#ffffff">
+            <br>
+
+<div class=3D"title" style=3D"font-family:Helvetica, Arial, sans-serif;font-s=
+ize:18px;font-weight:600;color:#374550">Single Column Fluid Layout</div>
+<br>
+
+<div class=3D"body-text" style=3D"font-family:Helvetica, Arial, sans-serif;fo=
+nt-size:14px;line-height:20px;text-align:left;color:#333333">
+  This is an example of a single column fluid layout. There are no columns. B=
+ecause the container table width is set to 100%, it automatically resizes its=
+elf to all devices. The magic of good old fashioned HTML.
+  <br><br>
+
+  The media query change we make is to decrease the content margin from 24px =
+to 12px for devices up to max width of 400px.
+  <br><br>
+</div>
+
+          </td>
+        </tr>
+        <tr>
+          <td class=3D"container-padding footer-text" align=3D"left" style=3D=
+"font-family:Helvetica, Arial, sans-serif;font-size:12px;line-height:16px;col=
+or:#aaaaaa;padding-left:24px;padding-right:24px">
+            <br><br>
+            Sample Footer text: =C2=A9 2015 Acme, Inc.
+            <br><br>
+
+            You are receiving this email because you opted in on our website.=
+ Update your <a href=3D"#" style=3D"color:#aaaaaa">email preferences</a> or <=
+a href=3D"#" style=3D"color:#aaaaaa">unsubscribe</a>.
+            <br><br>
+
+            <strong>Acme, Inc.</strong><br>
+            <span class=3D"ios-footer">
+              123 Main St.<br>
+              Springfield, MA 12345<br>
+            </span>
+            <a href=3D"https://ac16f59871.r.eu-west-1.d.sendibm15.com/mk/cl/f=
+/eqUe_xtMEEa35uuVaX2-kZGzVpF9mSr_B2v6DVIBfCpJRWhFQB9_IlKi_a9yiFZBLrw8SzUEgHWB=
+oIxcdaa9-kuOkBhRmgzqFwK7_WvMNmDzcDrVAyTafhYGMrJEqKByZU3-6TTfeqfp" style=3D"co=
+lor:#aaaaaa">www.acme-inc.com</a><br>
+
+            <br><br>
+
+          </td>
+        </tr>
+      </table>
+<!--/600px container -->
+
+
+    </td>
+  </tr>
+</table>
+<!--/100% background wrapper-->
+
+<img src=3D"https://ac16f59871.r.eu-west-1.d.sendibm15.com/mk/op/Ho1XeO8F9iKd=
+IO-56OTlFt73CV8CmRfJswyM-LGR5JiQJSXT8PemMyq9bROHRN2PMMmA4zxg6Quw65keWmNFX7Cbb=
+tfy4XKPkpitNWREhUiaI4" width=3D"1" height=3D"1" border=3D"0" alt=3D"" style=
+=3D"height:1px !important;width:1px !important;border-width:0 !important;marg=
+in:0 !important;padding:0 !important"></body>
+</html>

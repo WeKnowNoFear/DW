@@ -1,0 +1,445 @@
+From: newsletter@raw.githubusercontent.com
+Subject:
+X-Source-URL: =?utf-8?q?https=3A//raw=2Egithubusercontent=2Ecom/ckissi/respo?=
+ =?utf-8?q?nsive-html-email-templates/b0fceb4211d6525cd865d9149f6a2f460b2a8d?=
+ =?utf-8?q?97/Reset?= password/reset-password.html
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<!doctype html>
+<html xmlns=3D"http://www.w3.org/1999/xhtml" xmlns:v=3D"urn:schemas-microsoft=
+-com:vml" xmlns:o=3D"urn:schemas-microsoft-com:office:office">
+
+<head>
+    <title>
+
+    </title>
+    <!--[if !mso]><!-- -->
+    <meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge">
+    <!--<![endif]-->
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8">
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D=
+1">
+    <style type=3D"text/css">
+        #outlook a {
+            padding: 0;
+        }
+
+        .ReadMsgBody {
+            width: 100%;
+        }
+
+        .ExternalClass {
+            width: 100%;
+        }
+
+        .ExternalClass * {
+            line-height: 100%;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            -webkit-text-size-adjust: 100%;
+            -ms-text-size-adjust: 100%;
+        }
+
+        table,
+        td {
+            border-collapse: collapse;
+            mso-table-lspace: 0pt;
+            mso-table-rspace: 0pt;
+        }
+
+        img {
+            border: 0;
+            height: auto;
+            line-height: 100%;
+            outline: none;
+            text-decoration: none;
+            -ms-interpolation-mode: bicubic;
+        }
+
+        p {
+            display: block;
+            margin: 13px 0;
+        }
+    </style>
+    <!--[if !mso]><!-->
+    <style type=3D"text/css">
+        @media only screen and (max-width:480px) {
+            @-ms-viewport {
+                width: 320px;
+            }
+            @viewport {
+                width: 320px;
+            }
+        }
+    </style>
+    <!--<![endif]-->
+    <!--[if mso]>
+        <xml>
+        <o:OfficeDocumentSettings>
+          <o:AllowPNG/>
+          <o:PixelsPerInch>96</o:PixelsPerInch>
+        </o:OfficeDocumentSettings>
+        </xml>
+        <![endif]-->
+    <!--[if lte mso 11]>
+        <style type=3D"text/css">
+          .outlook-group-fix { width:100% !important; }
+        </style>
+        <![endif]-->
+
+
+    <style type=3D"text/css">
+        @media only screen and (min-width:480px) {
+            .mj-column-per-100 {
+                width: 100% !important;
+            }
+        }
+    </style>
+
+
+    <style type=3D"text/css">
+    </style>
+
+</head>
+
+<body style=3D"background-color:#f9f9f9;">
+
+
+    <div style=3D"background-color:#f9f9f9;">
+
+
+        <!--[if mso | IE]>
+      <table
+         align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" st=
+yle=3D"width:600px;" width=3D"600"
+      >
+        <tr>
+          <td style=3D"line-height:0px;font-size:0px;mso-line-height-rule:exa=
+ctly;">
+      <![endif]-->
+
+
+        <div style=3D"background:#f9f9f9;background-color:#f9f9f9;Margin:0px =
+auto;max-width:600px;">
+
+            <table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacin=
+g=3D"0" role=3D"presentation" style=3D"background:#f9f9f9;background-color:#f=
+9f9f9;width:100%;">
+                <tbody>
+                    <tr>
+                        <td style=3D"border-bottom:#333957 solid 5px;directio=
+n:ltr;font-size:0px;padding:20px 0;text-align:center;vertical-align:top;">
+                            <!--[if mso | IE]>
+                  <table role=3D"presentation" border=3D"0" cellpadding=3D"0"=
+ cellspacing=3D"0">
+               =20
+        <tr>
+     =20
+        </tr>
+     =20
+                  </table>
+                <![endif]-->
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </div>
+
+
+        <!--[if mso | IE]>
+          </td>
+        </tr>
+      </table>
+     =20
+      <table
+         align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" st=
+yle=3D"width:600px;" width=3D"600"
+      >
+        <tr>
+          <td style=3D"line-height:0px;font-size:0px;mso-line-height-rule:exa=
+ctly;">
+      <![endif]-->
+
+
+        <div style=3D"background:#fff;background-color:#fff;Margin:0px auto;m=
+ax-width:600px;">
+
+            <table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacin=
+g=3D"0" role=3D"presentation" style=3D"background:#fff;background-color:#fff;=
+width:100%;">
+                <tbody>
+                    <tr>
+                        <td style=3D"border:#dddddd solid 1px;border-top:0px;=
+direction:ltr;font-size:0px;padding:20px 0;text-align:center;vertical-align:t=
+op;">
+                            <!--[if mso | IE]>
+                  <table role=3D"presentation" border=3D"0" cellpadding=3D"0"=
+ cellspacing=3D"0">
+               =20
+        <tr>
+     =20
+            <td
+               style=3D"vertical-align:bottom;width:600px;"
+            >
+          <![endif]-->
+
+                            <div class=3D"mj-column-per-100 outlook-group-fix=
+" style=3D"font-size:13px;text-align:left;direction:ltr;display:inline-block;=
+vertical-align:bottom;width:100%;">
+
+                                <table border=3D"0" cellpadding=3D"0" cellspa=
+cing=3D"0" role=3D"presentation" style=3D"vertical-align:bottom;" width=3D"10=
+0%">
+
+                                    <tr>
+                                        <td align=3D"center" style=3D"font-si=
+ze:0px;padding:10px 25px;word-break:break-word;">
+
+                                            <table align=3D"center" border=3D=
+"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"border=
+-collapse:collapse;border-spacing:0px;">
+                                                <tbody>
+                                                    <tr>
+                                                        <td style=3D"width:64=
+px;">
+
+                                                            <img height=3D"au=
+to" src=3D"https://i.imgur.com/KO1vcE9.png" style=3D"border:0;display:block;o=
+utline:none;text-decoration:none;width:100%;" width=3D"64" />
+
+                                                        </td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+
+                                        </td>
+                                    </tr>
+
+                                    <tr>
+                                        <td align=3D"center" style=3D"font-si=
+ze:0px;padding:10px 25px;padding-bottom:40px;word-break:break-word;">
+
+                                            <div style=3D"font-family:'Helvet=
+ica Neue',Arial,sans-serif;font-size:38px;font-weight:bold;line-height:1;text=
+-align:center;color:#555;">
+                                                Oops!
+                                            </div>
+
+                                        </td>
+                                    </tr>
+
+                                    <tr>
+                                        <td align=3D"center" style=3D"font-si=
+ze:0px;padding:10px 25px;padding-bottom:40px;word-break:break-word;">
+
+                                            <div style=3D"font-family:'Helvet=
+ica Neue',Arial,sans-serif;font-size:18px;line-height:1;text-align:center;col=
+or:#555;">
+                                                It seems that you=E2=80=99ve =
+forgotten your password.
+                                            </div>
+
+                                        </td>
+                                    </tr>
+
+                                    <tr>
+                                        <td align=3D"center" style=3D"font-si=
+ze:0px;padding:10px 25px;word-break:break-word;">
+
+                                            <table align=3D"center" border=3D=
+"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"border=
+-collapse:collapse;border-spacing:0px;">
+                                                <tbody>
+                                                    <tr>
+                                                        <td style=3D"width:12=
+8px;">
+
+                                                            <img height=3D"au=
+to" src=3D"https://i.imgur.com/247tYSw.png" style=3D"border:0;display:block;o=
+utline:none;text-decoration:none;width:100%;" width=3D"128" />
+
+                                                        </td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+
+                                        </td>
+                                    </tr>
+
+                                    <tr>
+                                        <td align=3D"center" style=3D"font-si=
+ze:0px;padding:10px 25px;padding-top:30px;padding-bottom:50px;word-break:brea=
+k-word;">
+
+                                            <table align=3D"center" border=3D=
+"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"border=
+-collapse:separate;line-height:100%;">
+                                                <tr>
+                                                    <td align=3D"center" bgco=
+lor=3D"#2F67F6" role=3D"presentation" style=3D"border:none;border-radius:3px;=
+color:#ffffff;cursor:auto;padding:15px 25px;" valign=3D"middle">
+                                                        <p style=3D"backgroun=
+d:#2F67F6;color:#ffffff;font-family:'Helvetica Neue',Arial,sans-serif;font-si=
+ze:15px;font-weight:normal;line-height:120%;Margin:0;text-decoration:none;tex=
+t-transform:none;">
+                                                            Reset Password
+                                                        </p>
+                                                    </td>
+                                                </tr>
+                                            </table>
+
+                                        </td>
+                                    </tr>
+
+                                    <tr>
+                                        <td align=3D"center" style=3D"font-si=
+ze:0px;padding:10px 25px;padding-bottom:40px;word-break:break-word;">
+
+                                            <div style=3D"font-family:'Helvet=
+ica Neue',Arial,sans-serif;font-size:16px;line-height:20px;text-align:center;=
+color:#7F8FA4;">
+                                                If you did not make this requ=
+est, just ignore this email. Otherwise please click the button above to reset=
+ your password.
+                                            </div>
+
+                                        </td>
+                                    </tr>
+
+                                </table>
+
+                            </div>
+
+                            <!--[if mso | IE]>
+            </td>
+         =20
+        </tr>
+     =20
+                  </table>
+                <![endif]-->
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </div>
+
+
+        <!--[if mso | IE]>
+          </td>
+        </tr>
+      </table>
+     =20
+      <table
+         align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" st=
+yle=3D"width:600px;" width=3D"600"
+      >
+        <tr>
+          <td style=3D"line-height:0px;font-size:0px;mso-line-height-rule:exa=
+ctly;">
+      <![endif]-->
+
+
+        <div style=3D"Margin:0px auto;max-width:600px;">
+
+            <table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacin=
+g=3D"0" role=3D"presentation" style=3D"width:100%;">
+                <tbody>
+                    <tr>
+                        <td style=3D"direction:ltr;font-size:0px;padding:20px=
+ 0;text-align:center;vertical-align:top;">
+                            <!--[if mso | IE]>
+                  <table role=3D"presentation" border=3D"0" cellpadding=3D"0"=
+ cellspacing=3D"0">
+               =20
+        <tr>
+     =20
+            <td
+               style=3D"vertical-align:bottom;width:600px;"
+            >
+          <![endif]-->
+
+                            <div class=3D"mj-column-per-100 outlook-group-fix=
+" style=3D"font-size:13px;text-align:left;direction:ltr;display:inline-block;=
+vertical-align:bottom;width:100%;">
+
+                                <table border=3D"0" cellpadding=3D"0" cellspa=
+cing=3D"0" role=3D"presentation" width=3D"100%">
+                                    <tbody>
+                                        <tr>
+                                            <td style=3D"vertical-align:botto=
+m;padding:0;">
+
+                                                <table border=3D"0" cellpaddi=
+ng=3D"0" cellspacing=3D"0" role=3D"presentation" width=3D"100%">
+
+                                                    <tr>
+                                                        <td align=3D"center" =
+style=3D"font-size:0px;padding:0;word-break:break-word;">
+
+                                                            <div style=3D"fon=
+t-family:'Helvetica Neue',Arial,sans-serif;font-size:12px;font-weight:300;lin=
+e-height:1;text-align:center;color:#575757;">
+                                                                Some Firm Ltd=
+, 35 Avenue. City 10115, USA
+                                                            </div>
+
+                                                        </td>
+                                                    </tr>
+
+                                                    <tr>
+                                                        <td align=3D"center" =
+style=3D"font-size:0px;padding:10px;word-break:break-word;">
+
+                                                            <div style=3D"fon=
+t-family:'Helvetica Neue',Arial,sans-serif;font-size:12px;font-weight:300;lin=
+e-height:1;text-align:center;color:#575757;">
+                                                                <a href=3D"" =
+style=3D"color:#575757">Unsubscribe</a> from our emails
+                                                            </div>
+
+                                                        </td>
+                                                    </tr>
+
+                                                </table>
+
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+
+                            </div>
+
+                            <!--[if mso | IE]>
+            </td>
+         =20
+        </tr>
+     =20
+                  </table>
+                <![endif]-->
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </div>
+
+
+        <!--[if mso | IE]>
+          </td>
+        </tr>
+      </table>
+      <![endif]-->
+
+
+    </div>
+
+</body>
+
+</html>

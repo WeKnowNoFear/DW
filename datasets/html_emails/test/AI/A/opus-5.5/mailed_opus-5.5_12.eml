@@ -1,0 +1,315 @@
+From: Planly <updates@planly.com>
+To: customer@example.com
+Subject: New in Planly: Gantt view, dark mode & Slack integration
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en">
+<head>
+  <meta charset=3D"utf-8">
+  <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1.=
+0">
+  <meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge">
+  <title>What's new in Planly</title>
+  <style>
+    body { margin: 0; padding: 0; background-color: #f2f4f8; }
+    table { border-collapse: collapse; }
+    img { border: 0; display: block; outline: none; text-decoration: none; he=
+ight: auto; }
+    a { color: #4f46e5; }
+    @media only screen and (max-width: 620px) {
+      .container { width: 100% !important; }
+      .px { padding-left: 24px !important; padding-right: 24px !important; }
+      .hero-title { font-size: 26px !important; line-height: 32px !important;=
+ }
+      .screenshot { width: 100% !important; }
+      .feature-icon { width: 40px !important; }
+    }
+  </style>
+</head>
+<body style=3D"margin:0; padding:0; background-color:#f2f4f8;">
+
+  <div style=3D"display:none; max-height:0; overflow:hidden; mso-hide:all; fo=
+nt-size:1px; line-height:1px; color:#f2f4f8;">
+    Plan on a timeline, work in the dark, and keep your team in sync from Sla=
+ck.
+  </div>
+
+  <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=
+=3D"0" border=3D"0" style=3D"background-color:#f2f4f8;">
+    <tr>
+      <td align=3D"center" style=3D"padding:32px 12px;">
+
+        <table role=3D"presentation" class=3D"container" width=3D"600" cellpa=
+dding=3D"0" cellspacing=3D"0" border=3D"0" style=3D"width:600px; max-width:60=
+0px;">
+
+          <!-- Logo bar -->
+          <tr>
+            <td style=3D"padding:0 8px 20px 8px;">
+              <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" c=
+ellspacing=3D"0" border=3D"0">
+                <tr>
+                  <td align=3D"left">
+                    <a href=3D"https://click.mailerlite.com/link/c/G9_yvftMGI=
+b9Em9kapixhzY-xjYGq3kY11J9id-CSx4R1UrdFnybajXkCwlQufh_LiXWIAeWdLsEmY-rBqMWGJ8=
+oeWgYh36E-6vjGppfh6udG8" style=3D"text-decoration:none; font-family:'Segoe UI=
+', Helvetica, Arial, sans-serif; font-size:22px; font-weight:700; color:#1118=
+27;">
+                      <span style=3D"display:inline-block; width:22px; height=
+:22px; background-color:#4f46e5; border-radius:6px; vertical-align:middle; ma=
+rgin-right:8px;"></span><span style=3D"vertical-align:middle;">Planly</span>
+                    </a>
+                  </td>
+                  <td align=3D"right" style=3D"font-family:'Segoe UI', Helvet=
+ica, Arial, sans-serif; font-size:13px; color:#6b7280;">
+                    Product update &middot; October 2026
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Main card -->
+          <tr>
+            <td style=3D"background-color:#ffffff; border-radius:14px; overfl=
+ow:hidden;">
+              <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" c=
+ellspacing=3D"0" border=3D"0">
+
+                <!-- Hero -->
+                <tr>
+                  <td class=3D"px" style=3D"padding:44px 48px 24px 48px; font=
+-family:'Segoe UI', Helvetica, Arial, sans-serif;">
+                    <span style=3D"display:inline-block; background-color:#ee=
+f2ff; color:#4f46e5; font-size:12px; font-weight:700; letter-spacing:1px; tex=
+t-transform:uppercase; padding:6px 12px; border-radius:999px;">3 new features=
+</span>
+                    <h1 class=3D"hero-title" style=3D"margin:18px 0 12px 0; f=
+ont-size:32px; line-height:40px; font-weight:700; color:#111827;">
+                      See the big picture, in any light
+                    </h1>
+                    <p style=3D"margin:0; font-size:16px; line-height:26px; c=
+olor:#4b5563;">
+                      We've been listening to your feedback. This month's rel=
+ease brings timeline planning, a long-requested dark mode, and a Slack integr=
+ation that keeps everyone on the same page &mdash; without the status meeting=
+s.
+                    </p>
+                  </td>
+                </tr>
+
+                <!-- Screenshot -->
+                <tr>
+                  <td class=3D"px" align=3D"center" style=3D"padding:8px 24px=
+ 8px 24px;">
+                    <a href=3D"https://click.mailerlite.com/link/c/fnm6hSYI72=
+QV6U5cCCZ7OJ-kcB9KZOuBfaKOByHBdHwd7eadtY7SRH5Sz3Ll2ArRkn8szgySul8wXCFdgHb2knv=
+VcMMDhYO79qlmr4nZnam612" style=3D"text-decoration:none;">
+                      <img class=3D"screenshot" src=3D"https://planly.com/ima=
+ges/email/2026-10/gantt-view-screenshot.png" width=3D"552" alt=3D"Planly's ne=
+w Gantt view showing project tasks on a timeline with dependencies and milest=
+ones" style=3D"width:552px; max-width:100%; border-radius:10px; border:1px so=
+lid #e5e7eb; background-color:#eef2ff; font-family:'Segoe UI', Helvetica, Ari=
+al, sans-serif; font-size:14px; color:#4f46e5;">
+                    </a>
+                  </td>
+                </tr>
+
+                <!-- Feature 1 -->
+                <tr>
+                  <td class=3D"px" style=3D"padding:36px 48px 0 48px;">
+                    <table role=3D"presentation" width=3D"100%" cellpadding=
+=3D"0" cellspacing=3D"0" border=3D"0">
+                      <tr>
+                        <td class=3D"feature-icon" width=3D"52" valign=3D"top=
+">
+                          <div style=3D"width:40px; height:40px; background-c=
+olor:#eef2ff; border-radius:10px; text-align:center; line-height:40px; font-f=
+amily:'Segoe UI', Helvetica, Arial, sans-serif; font-size:18px; color:#4f46e5=
+; font-weight:700;">&#9636;</div>
+                        </td>
+                        <td valign=3D"top" style=3D"font-family:'Segoe UI', H=
+elvetica, Arial, sans-serif;">
+                          <h2 style=3D"margin:0 0 6px 0; font-size:18px; line=
+-height:26px; font-weight:700; color:#111827;">Gantt view</h2>
+                          <p style=3D"margin:0 0 8px 0; font-size:15px; line-=
+height:24px; color:#4b5563;">
+                            See your entire project on a timeline. Drag bars =
+to reschedule, link tasks with dependencies, and mark milestones so bottlenec=
+ks show up before they slow you down. Switch any project to Gantt from the vi=
+ew menu.
+                          </p>
+                          <a href=3D"https://click.mailerlite.com/link/c/DVqk=
+Qt19z5ojb5aY03J1NmL8ESN2Qy7LxRwO64W-9CVlXXeCuF9dmHcTh4jSmWCsChN--tR1jlUSDDLlY=
+qc3xlP0YgydhSkBHzJA0FP3h_4FK-" style=3D"font-size:14px; font-weight:600; colo=
+r:#4f46e5; text-decoration:none;">Explore Gantt view &rarr;</a>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+
+                <!-- Feature 2 -->
+                <tr>
+                  <td class=3D"px" style=3D"padding:28px 48px 0 48px;">
+                    <table role=3D"presentation" width=3D"100%" cellpadding=
+=3D"0" cellspacing=3D"0" border=3D"0">
+                      <tr>
+                        <td class=3D"feature-icon" width=3D"52" valign=3D"top=
+">
+                          <div style=3D"width:40px; height:40px; background-c=
+olor:#1f2937; border-radius:10px; text-align:center; line-height:40px; font-f=
+amily:'Segoe UI', Helvetica, Arial, sans-serif; font-size:18px; color:#facc15=
+;">&#9790;</div>
+                        </td>
+                        <td valign=3D"top" style=3D"font-family:'Segoe UI', H=
+elvetica, Arial, sans-serif;">
+                          <h2 style=3D"margin:0 0 6px 0; font-size:18px; line=
+-height:26px; font-weight:700; color:#111827;">Dark mode</h2>
+                          <p style=3D"margin:0 0 8px 0; font-size:15px; line-=
+height:24px; color:#4b5563;">
+                            Easier on the eyes for late-night planning sessio=
+ns. Turn it on in <strong style=3D"color:#111827;">Settings &rarr; Appearance=
+</strong>, or let Planly follow your system theme automatically on web, deskt=
+op and mobile.
+                          </p>
+                          <a href=3D"https://click.mailerlite.com/link/c/sLHm=
+27Xsm-LEc0K_MqzrYEM9dwQn1vfNSHtWr49ACnxRmq7YZCIaGn4GH72RxqMZZQo0wi9Vj7nFVsMPH=
+6dPacT4HQf-11N6MoCFpw63f_EzSK" style=3D"font-size:14px; font-weight:600; colo=
+r:#4f46e5; text-decoration:none;">Try dark mode &rarr;</a>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+
+                <!-- Feature 3 -->
+                <tr>
+                  <td class=3D"px" style=3D"padding:28px 48px 0 48px;">
+                    <table role=3D"presentation" width=3D"100%" cellpadding=
+=3D"0" cellspacing=3D"0" border=3D"0">
+                      <tr>
+                        <td class=3D"feature-icon" width=3D"52" valign=3D"top=
+">
+                          <div style=3D"width:40px; height:40px; background-c=
+olor:#fdf2f8; border-radius:10px; text-align:center; line-height:40px; font-f=
+amily:'Segoe UI', Helvetica, Arial, sans-serif; font-size:20px; font-weight:7=
+00; color:#db2777;">#</div>
+                        </td>
+                        <td valign=3D"top" style=3D"font-family:'Segoe UI', H=
+elvetica, Arial, sans-serif;">
+                          <h2 style=3D"margin:0 0 6px 0; font-size:18px; line=
+-height:26px; font-weight:700; color:#111827;">Slack integration</h2>
+                          <p style=3D"margin:0 0 8px 0; font-size:15px; line-=
+height:24px; color:#4b5563;">
+                            Get task updates, mentions and due-date reminders=
+ right in Slack. Turn any message into a Planly task with the <code style=3D"=
+background-color:#f3f4f6; padding:2px 6px; border-radius:4px; font-size:13px;=
+ color:#111827;">/planly</code> command, and post project summaries to a chan=
+nel every Monday.
+                          </p>
+                          <a href=3D"https://click.mailerlite.com/link/c/wqGU=
+qKpXbyUFNn-2TN0nHmnnemL7CkvEOGKbmr68jr4-nPXRyam5KI-GbayduvfZHmXPLetF71GPq1O5q=
+bvEXO1w0fbbUdpbaFaaQy6tY9utgy" style=3D"font-size:14px; font-weight:600; colo=
+r:#4f46e5; text-decoration:none;">Connect Slack &rarr;</a>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+
+                <!-- CTA -->
+                <tr>
+                  <td align=3D"center" class=3D"px" style=3D"padding:40px 48p=
+x 16px 48px;">
+                    <table role=3D"presentation" cellpadding=3D"0" cellspacin=
+g=3D"0" border=3D"0">
+                      <tr>
+                        <td align=3D"center" bgcolor=3D"#4f46e5" style=3D"bor=
+der-radius:8px;">
+                          <a href=3D"https://click.mailerlite.com/link/c/b6jh=
+i2vvA7WYvoUIiSih5aq6rvNt0BQENvXz-IPSlgsDEUUS6tCHZBm3kdSP-UAct0lIhMi27Pufx7mJQ=
+Hkjp8uJRM9IGffw1xYSc_xchcT6ck" style=3D"display:inline-block; padding:15px 34=
+px; font-family:'Segoe UI', Helvetica, Arial, sans-serif; font-size:16px; fon=
+t-weight:600; color:#ffffff; text-decoration:none; border-radius:8px;">See wh=
+at's new</a>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+                <tr>
+                  <td align=3D"center" class=3D"px" style=3D"padding:0 48px 4=
+4px 48px; font-family:'Segoe UI', Helvetica, Arial, sans-serif; font-size:13p=
+x; line-height:20px; color:#6b7280;">
+                    All three features are available today on every plan &mda=
+sh; no update required.
+                  </td>
+                </tr>
+
+              </table>
+            </td>
+          </tr>
+
+          <!-- Feedback strip -->
+          <tr>
+            <td class=3D"px" style=3D"padding:24px 32px 0 32px; font-family:'=
+Segoe UI', Helvetica, Arial, sans-serif; font-size:14px; line-height:22px; co=
+lor:#4b5563;" align=3D"center">
+              Have an idea for what we should build next? <a href=3D"https://=
+click.mailerlite.com/link/c/_KAP5PsqQSV1dI2banRoqBWtIxLK9earSofY5rNI2gU8-uK9-=
+K6XFgBQ4qdmhe1FI6NkbHrftuybO9S6FB3x9WS5UTSrQ0PXUd2XI9vZN8oCfg" style=3D"color=
+:#4f46e5; font-weight:600; text-decoration:none;">Share it on our roadmap</a>.
+            </td>
+          </tr>
+
+          <!-- Footer -->
+          <tr>
+            <td class=3D"px" align=3D"center" style=3D"padding:24px 32px 8px =
+32px; font-family:'Segoe UI', Helvetica, Arial, sans-serif; font-size:12px; l=
+ine-height:19px; color:#9ca3af;">
+              <p style=3D"margin:0 0 8px 0;">
+                <a href=3D"https://click.mailerlite.com/link/c/gwRTHZHRFEK4Sr=
+HKK6aKpNVeQXBz9f2QninYpz4USPJuwnyFtKj67lkanW46LyWgHaQt4mHC1I8GAN9XB1kYl96XNOh=
+Lyk1Oui5edPyir1cVO-" style=3D"color:#6b7280; text-decoration:underline;">Blog=
+</a> &nbsp;&middot;&nbsp;
+                <a href=3D"https://click.mailerlite.com/link/c/MhrMRV42PVmv1l=
+De_E5AnESNnvEHPwzwVhxKSO_jnXw7IAQnKq0zr_htAm7GeqjfWa-XDLJAAJ1axWAFUYJjZw_evQt=
+mUlIDSm8qzWUfHNUvXg" style=3D"color:#6b7280; text-decoration:underline;">Chan=
+gelog</a> &nbsp;&middot;&nbsp;
+                <a href=3D"https://click.mailerlite.com/link/c/sFQK8tvGeOUEfZ=
+joCcaIUr8UvzIg-eV1CCQUTZEVitHA4MXffSU-Aza6qZXaKbMG6Vdn6ObQ0YSPeYPY_ruzvLxfGEc=
+hZEine28mFWERklMsgt" style=3D"color:#6b7280; text-decoration:underline;">Help=
+ center</a>
+              </p>
+              <p style=3D"margin:0 0 8px 0;">
+                You're receiving product updates because you have a Planly ac=
+count.<br>
+                <a href=3D"https://click.mailerlite.com/link/c/YnrsBu0pIaqKQM=
+rsHtvKEctDqhbdmyq5vuHEQh-mDQDuPWo-0xJJ0-WKh66UBWiJaya7fgYFEWhq-ypQ28u1i-z2xsL=
+P856zxMytiJ3vuvxuCz" style=3D"color:#6b7280; text-decoration:underline;">Mana=
+ge email preferences</a> or <a href=3D"https://click.mailerlite.com/link/c/kz=
+PwuBRdXs-dLfmJMjvNRuxtGVX4dCDSeJ1uyz6JoTzRDA5UkcRFeIR9UShxS9qCxyba9a1i3MMY6K7=
+SvmIFUWUfWrr6awQqVHnohVT0wMjs20" style=3D"color:#6b7280; text-decoration:unde=
+rline;">unsubscribe</a>.
+              </p>
+              <p style=3D"margin:0;">Planly, Inc. &middot; 500 Market Street,=
+ Suite 1200 &middot; San Francisco, CA 94105</p>
+            </td>
+          </tr>
+
+        </table>
+
+      </td>
+    </tr>
+  </table>
+<img src=3D"https://click.mailerlite.com/link/o/51dHgOZM9eFz2IvKPztd3OICr0iLC=
+MhA9jStIypfiQ0FdUEjxuUuZJ4K47h34WLKu0De7d6kfienrLLbVYMqno9NcdJGigh4vyjLwdKAc1=
+LhHk" width=3D"1" height=3D"1" border=3D"0" alt=3D"" style=3D"height:1px !imp=
+ortant;width:1px !important;border-width:0 !important;margin:0 !important;pad=
+ding:0 !important"></body>
+</html>

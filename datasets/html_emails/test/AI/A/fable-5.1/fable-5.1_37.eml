@@ -1,0 +1,121 @@
+From: Daily Grind <rewards@dailygrind.cafe>
+To: customer@example.com
+Subject: You're 2 stamps away from a free coffee ☕ (and this weekend counts double)
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Daily Grind Rewards</title>
+<style>
+  body { margin: 0; padding: 0; background-color: #f4ede4; font-family: Georgia, 'Times New Roman', serif; color: #3b2a1e; }
+  table { border-collapse: collapse; }
+  .wrapper { width: 100%; background-color: #f4ede4; padding: 24px 0; }
+  .container { width: 600px; max-width: 100%; background-color: #ffffff; border-radius: 12px; overflow: hidden; }
+  .header { background-color: #3b2a1e; padding: 28px 32px; text-align: center; }
+  .logo { color: #f4ede4; font-size: 28px; font-weight: bold; letter-spacing: 1px; text-decoration: none; }
+  .tagline { color: #d9b99b; font-family: Arial, Helvetica, sans-serif; font-size: 12px; letter-spacing: 3px; text-transform: uppercase; margin-top: 6px; }
+  .content { padding: 36px 32px 12px; text-align: center; }
+  h1 { font-size: 30px; margin: 0 0 12px; color: #3b2a1e; }
+  p { font-family: Arial, Helvetica, sans-serif; font-size: 16px; line-height: 1.6; margin: 0 0 16px; color: #5a4636; }
+  .stamp { display: inline-block; width: 40px; height: 40px; line-height: 40px; border-radius: 50%; font-size: 20px; margin: 4px; }
+  .stamp-filled { background-color: #b5651d; color: #ffffff; }
+  .stamp-empty { background-color: #ffffff; border: 2px dashed #b5651d; color: #b5651d; line-height: 36px; width: 36px; height: 36px; }
+  .progress-label { font-family: Arial, Helvetica, sans-serif; font-size: 14px; font-weight: bold; color: #b5651d; text-transform: uppercase; letter-spacing: 2px; margin-top: 12px; }
+  .promo { background-color: #b5651d; padding: 32px; text-align: center; }
+  .promo h2 { color: #ffffff; font-size: 26px; margin: 0 0 8px; }
+  .promo p { color: #fbe9d7; margin-bottom: 20px; }
+  .badge { display: inline-block; background-color: #fbe9d7; color: #3b2a1e; font-family: Arial, Helvetica, sans-serif; font-size: 12px; font-weight: bold; letter-spacing: 2px; padding: 6px 14px; border-radius: 20px; margin-bottom: 14px; }
+  .button { display: inline-block; background-color: #3b2a1e; color: #ffffff !important; font-family: Arial, Helvetica, sans-serif; font-size: 16px; font-weight: bold; text-decoration: none; padding: 14px 32px; border-radius: 30px; }
+  .button-light { background-color: #ffffff; color: #b5651d !important; }
+  .details { padding: 28px 32px; }
+  .details td { font-family: Arial, Helvetica, sans-serif; font-size: 14px; color: #5a4636; padding: 8px 0; vertical-align: top; }
+  .footer { background-color: #f9f5f0; padding: 24px 32px; text-align: center; font-family: Arial, Helvetica, sans-serif; font-size: 12px; color: #9a8676; line-height: 1.6; }
+  .footer a { color: #b5651d; text-decoration: underline; }
+  @media only screen and (max-width: 620px) {
+    .content, .promo, .details, .footer { padding-left: 20px !important; padding-right: 20px !important; }
+    h1 { font-size: 24px !important; }
+  }
+</style>
+</head>
+<body>
+<div style="display:none;max-height:0;overflow:hidden;">Just 2 more stamps until your next coffee is on us. Plus: double stamps all weekend long.</div>
+<table role="presentation" class="wrapper" width="100%" cellpadding="0" cellspacing="0">
+  <tr>
+    <td align="center">
+      <table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0">
+        <tr>
+          <td class="header">
+            <a href="https://dailygrind.cafe" class="logo">Daily Grind</a>
+            <div class="tagline">Rewards Club</div>
+          </td>
+        </tr>
+        <tr>
+          <td class="content">
+            <h1>So close you can smell it.</h1>
+            <p>Hi there, you've collected <strong>8 of 10 stamps</strong> on your Daily Grind card. Two more visits and your next coffee is on us, any size and any drink.</p>
+            <div style="margin: 24px 0 8px;">
+              <span class="stamp stamp-filled">&#9749;</span>
+              <span class="stamp stamp-filled">&#9749;</span>
+              <span class="stamp stamp-filled">&#9749;</span>
+              <span class="stamp stamp-filled">&#9749;</span>
+              <span class="stamp stamp-filled">&#9749;</span>
+              <br>
+              <span class="stamp stamp-filled">&#9749;</span>
+              <span class="stamp stamp-filled">&#9749;</span>
+              <span class="stamp stamp-filled">&#9749;</span>
+              <span class="stamp stamp-empty">9</span>
+              <span class="stamp stamp-empty">&#127873;</span>
+            </div>
+            <div class="progress-label">8 / 10 stamps &middot; 2 to go</div>
+            <p style="margin-top: 24px;"><a href="https://dailygrind.cafe/rewards" class="button">View my rewards card</a></p>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding: 12px 32px 36px;"></td>
+        </tr>
+        <tr>
+          <td class="promo">
+            <div class="badge">THIS WEEKEND ONLY</div>
+            <h2>Double Stamps Weekend</h2>
+            <p>Saturday, October 3 &amp; Sunday, October 4: every drink you buy earns <strong>2 stamps</strong> instead of one. One visit this weekend and your free coffee is unlocked.</p>
+            <a href="https://dailygrind.cafe/double-stamps" class="button button-light">Find your nearest Daily Grind</a>
+          </td>
+        </tr>
+        <tr>
+          <td class="details">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+              <tr>
+                <td width="36" style="font-size: 20px;">&#10004;</td>
+                <td><strong>Works on everything:</strong> espresso, lattes, cold brew, teas and seasonal specials.</td>
+              </tr>
+              <tr>
+                <td width="36" style="font-size: 20px;">&#10004;</td>
+                <td><strong>Just scan and sip:</strong> show your card in the Daily Grind app or give your phone number at the till.</td>
+              </tr>
+              <tr>
+                <td width="36" style="font-size: 20px;">&#10004;</td>
+                <td><strong>Try the new Maple Pecan Latte:</strong> our fall favorite is back for the season.</td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td class="footer">
+            Daily Grind &middot; 214 Roast Street, Portland, OR 97205<br>
+            You're receiving this because you're a member of Daily Grind Rewards.<br>
+            Double stamps apply to purchases made October 3–4, 2026 at participating locations. Free drink reward expires 90 days after it is earned.<br><br>
+            <a href="https://dailygrind.cafe/account/preferences">Email preferences</a> &middot; <a href="https://dailygrind.cafe/unsubscribe">Unsubscribe</a> &middot; <a href="https://dailygrind.cafe/rewards/terms">Rewards terms</a>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+</body>
+</html>

@@ -1,0 +1,591 @@
+From: newsletter@raw.githubusercontent.com
+Subject: Cleave Survey
+X-Source-URL: =?utf-8?q?https=3A//raw=2Egithubusercontent=2Ecom/sendwithus/t?=
+ =?utf-8?q?emplates/5b250273e8344328fe3062f5cc254067858b6ba0/templates/cleav?=
+ =?utf-8?q?e/survey=2Ehtml?=
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3=
+.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns=3D"http://www.w3.org/1999/xhtml">
+<head>
+  <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8" />
+  <meta name=3D"viewport" content=3D"width=3D320, initial-scale=3D1" />
+  <title>Cleave Survey</title>
+  <style type=3D"text/css" media=3D"screen">
+
+    /* ----- Client Fixes ----- */
+
+    /* Force Outlook to provide a "view in browser" message */
+    #outlook a {
+      padding: 0;
+    }
+
+    /* Force Hotmail to display emails at full width */
+    .ReadMsgBody {
+      width: 100%;
+    }
+
+    .ExternalClass {
+      width: 100%;
+    }
+
+    /* Force Hotmail to display normal line spacing */
+    .ExternalClass,
+    .ExternalClass p,
+    .ExternalClass span,
+    .ExternalClass font,
+    .ExternalClass td,
+    .ExternalClass div {
+      line-height: 100%;
+    }
+
+
+     /* Prevent WebKit and Windows mobile changing default text sizes */
+    body, table, td, p, a, li, blockquote {
+      -webkit-text-size-adjust: 100%;
+      -ms-text-size-adjust: 100%;
+    }
+
+    /* Remove spacing between tables in Outlook 2007 and up */
+    table, td {
+      mso-table-lspace: 0pt;
+      mso-table-rspace: 0pt;
+    }
+
+    /* Allow smoother rendering of resized image in Internet Explorer */
+    img {
+      -ms-interpolation-mode: bicubic;
+    }
+
+     /* ----- Reset ----- */
+
+    html,
+    body,
+    .body-wrap,
+    .body-wrap-cell {
+      margin: 0;
+      padding: 0;
+      background: #ffffff;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 16px;
+      color: #89898D;
+      text-align: left;
+    }
+
+    img {
+      border: 0;
+      line-height: 100%;
+      outline: none;
+      text-decoration: none;
+    }
+
+    table {
+      border-collapse: collapse !important;
+    }
+
+    td, th {
+      text-align: left;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 16px;
+      color: #89898D;
+      line-height:1.5em;
+    }
+
+    /* ----- General ----- */
+
+    h1, h2 {
+      line-height: 1.1;
+      text-align: right;
+    }
+
+    h1 {
+      margin-top: 0;
+      margin-bottom: 10px;
+      font-size: 24px;
+    }
+
+    h2 {
+      margin-top: 0;
+      margin-bottom: 60px;
+      font-weight: normal;
+      font-size: 17px;
+    }
+
+    .outer-padding {
+      padding: 50px 0;
+    }
+
+    .col-1 {
+      border-right: 1px solid #D9DADA;
+      width: 180px;
+    }
+
+    td.hide-for-desktop-text {
+      font-size: 0;
+      height: 0;
+      display: none;
+      color: #ffffff;
+    }
+
+    img.hide-for-desktop-image {
+      font-size: 0 !important;
+      line-height: 0 !important;
+      width: 0 !important;
+      height: 0 !important;
+      display: none !important;
+    }
+
+    .body-cell {
+      background-color: #ffffff;
+      padding-top: 60px;
+      vertical-align: top;
+    }
+
+    .body-cell-left-pad {
+      padding-left: 30px;
+      padding-right: 14px;
+    }
+
+    /* ----- Modules ----- */
+
+    .brand td {
+      padding-top: 25px;
+    }
+
+    .brand a {
+      font-size: 16px;
+      line-height: 59px;
+      font-weight: bold;
+    }
+
+    .data-table th,
+    .data-table td {
+      width: 350px;
+      padding-top: 5px;
+      padding-bottom: 5px;
+      padding-left: 5px;
+    }
+
+    .data-table th {
+      background-color: #f9f9f9;
+      color: #f8931e;
+    }
+
+    .data-table td {
+      padding-bottom: 30px;
+    }
+
+    .data-table .data-table-amount {
+      font-weight: bold;
+      font-size: 20px;
+    }
+
+    .pushers {
+      width: 50px;
+    }
+
+    .step {
+      width: 50px;
+      height: 50px;
+      text-align: center;
+    }
+
+
+  </style>
+
+  <style type=3D"text/css" media=3D"only screen and (max-width: 650px)">
+    @media only screen and (max-width: 650px) {
+      table[class*=3D"w320"] {
+        width: 320px !important;
+      }
+
+      td[class*=3D"col-1"] {
+        border: none;
+      }
+
+      td[class*=3D"hide-for-mobile"] {
+        font-size: 0 !important; line-height: 0 !important; width: 0 !importa=
+nt;
+        height: 0 !important; display: none !important;
+      }
+
+      img[class*=3D"hide-for-desktop-image"]{
+        width: 176px !important;
+        height: 135px !important;
+        display:block !important;
+        padding-left: 60px;
+      }
+
+      td[class*=3D"hide-for-desktop-image"] {
+        width: 100% !important;
+        display: block !important;
+        text-align: right !important;
+      }
+
+      td[class*=3D"hide-for-desktop-text"] {
+        display: block !important;
+        text-align: center !important;
+        font-size: 16px !important;
+        height: 61px !important;
+        padding-top: 30px !important;
+        padding-bottom: 20px !important;
+        color: #89898D !important;
+      }
+
+      td[class*=3D"mobile-padding"] {
+        padding-top: 15px;
+      }
+
+      td[class*=3D"outer-padding"] {
+        padding: 0 !important;
+      }
+
+      td[class*=3D"body-cell-left-pad"] {
+        padding-left: 20px;
+        padding-right: 20px;
+      }
+
+      a[class=3D"mobile-steps"] {
+        width: 25px !important;
+        height: 25px !important;
+        font-size: 14px !important;
+        line-height: 25px !important;
+
+      }
+    }
+
+  </style>
+</head>
+
+<body class=3D"body" style=3D"padding:0; margin:0; display:block; background:=
+#ffffff; -webkit-text-size-adjust:none" bgcolor=3D"#ffffff">
+<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" bgcolo=
+r=3D"#ffffff">
+<tr>
+  <td class=3D"outer-padding" valign=3D"top" align=3D"left">
+  <center>
+    <table class=3D"w320" cellspacing=3D"0" cellpadding=3D"0" width=3D"600">
+      <tr>
+
+        <td class=3D"col-1 hide-for-mobile">
+
+          <table cellspacing=3D"0" cellpadding=3D"0" width=3D"100%">
+            <tr>
+              <td class=3D"hide-for-mobile" style=3D"padding:30px 0 10px 0;">
+                <img width=3D"40" height=3D"31" src=3D"https://www.filepicker=
+.io/api/file/GNoaqKTQX6VXtdvaywb1" alt=3D"logo" />
+              </td>
+            </tr>
+
+            <tr>
+              <td class=3D"hide-for-mobile"  height=3D"150" valign=3D"top" >
+                <b>
+                  <span>Awesome Co</span>
+                  </b>
+                <br>
+                <span>1337 Swuby Lane Victoria, BC A1B 2C3</span>
+              </td>
+            </tr>
+
+            <tr>
+              <td class=3D"hide-for-mobile" style=3D"height:180px; width:299p=
+x;">
+                <img width=3D"180" height=3D"299"src=3D"https://www.filepicke=
+r.io/api/file/3UaTJxcRScNj3PEVofl4" alt=3D"large logo" />
+              </td>
+            </tr>
+          </table>
+        </td>
+
+        <td valign=3D"top" class=3D"col-2">
+          <table cellspacing=3D"0" cellpadding=3D"0" width=3D"100%">
+            <tr>
+              <td class=3D"body-cell body-cell-left-pad">
+                <table cellspacing=3D"0" cellpadding=3D"0" width=3D"100%">
+                  <tr>
+                    <td>
+
+
+                      <table cellspacing=3D"0" cellpadding=3D"10" width=3D"10=
+0%">
+                        <tr>
+                          <td class=3D"mobile-padding">
+                            Hi Alex,
+                          </td>
+                          <td class=3D"mobile-padding" style=3D"text-align:ri=
+ght ;">
+                            05/10/2014
+                          </td>
+                        </tr>
+                      </table>
+
+                      <table cellspacing=3D"0" cellpadding=3D"10" width=3D"10=
+0%">
+                        <tr>
+                          <td>
+                            <b>Your opinion matters a lot!</b><br>
+                            Please take a moment to let us know how happy you=
+ are with your service from Awesome Co. Click below to rate your happyness fr=
+om 1-10.
+                            <br />
+                            <br />
+                          </td>
+                        </tr>
+                      </table>
+
+
+                      <table cellspacing=3D"0" cellpadding=3D"0" width=3D"100=
+%">
+                        <tr>
+                          <td>
+
+
+                            <table cellspacing=3D"0" cellpadding=3D"0" width=
+=3D"100%">
+                              <tr>
+                                <td class=3D"pushers">&nbsp;</td>
+                                <td>
+                                  <div><!--[if mso]>
+                                    <v:rect xmlns:v=3D"urn:schemas-microsoft-=
+com:vml" xmlns:w=3D"urn:schemas-microsoft-com:office:word" href=3D"http://" s=
+tyle=3D"height:30px;v-text-anchor:middle;width:30px;" strokecolor=3D"#e3e3e3"=
+ fillcolor=3D"#ffffff">
+                                      <w:anchorlock/>
+                                      <center style=3D"color:#89898D;font-fam=
+ily:sans-serif;font-size:16px;font-weight:400;">1</center>
+                                    </v:rect>
+                                    <![endif]--><a class=3D"mobile-steps" hre=
+f=3D"http://"
+                                    style=3D"background-color:#ffffff;border:=
+1px solid #e3e3e3;color:#89898D;display:inline-block;font-size:16px;font-weig=
+ht:400;line-height:30px;text-align:center;text-decoration:none;width:30px;-we=
+bkit-text-size-adjust:none;mso-hide:all;">1</a>
+                                  </div>
+                                </td>
+                                <td>
+                                  <div><!--[if mso]>
+                                    <v:rect xmlns:v=3D"urn:schemas-microsoft-=
+com:vml" xmlns:w=3D"urn:schemas-microsoft-com:office:word" href=3D"http://" s=
+tyle=3D"height:30px;v-text-anchor:middle;width:30px;" strokecolor=3D"#e3e3e3"=
+ fillcolor=3D"#f3f3f3">
+                                      <w:anchorlock/>
+                                      <center style=3D"color:#89898D;font-fam=
+ily:sans-serif;font-size:16px;font-weight:400;">2</center>
+                                    </v:rect>
+                                    <![endif]--><a class=3D"mobile-steps" hre=
+f=3D"http://"
+                                    style=3D"background-color:#f3f3f3;border:=
+1px solid #e3e3e3;color:#89898D;display:inline-block;font-size:16px;font-weig=
+ht:400;line-height:30px;text-align:center;text-decoration:none;width:30px;-we=
+bkit-text-size-adjust:none;mso-hide:all;">2</a>
+                                  </div>
+                                </td>
+                                <td>
+                                  <div><!--[if mso]>
+                                    <v:rect xmlns:v=3D"urn:schemas-microsoft-=
+com:vml" xmlns:w=3D"urn:schemas-microsoft-com:office:word" href=3D"http://" s=
+tyle=3D"height:30px;v-text-anchor:middle;width:30px;" strokecolor=3D"#e3e3e3"=
+ fillcolor=3D"#ececec">
+                                      <w:anchorlock/>
+                                      <center style=3D"color:#89898D;font-fam=
+ily:sans-serif;font-size:16px;font-weight:400;">3</center>
+                                    </v:rect>
+                                    <![endif]--><a class=3D"mobile-steps" hre=
+f=3D"http://"
+                                    style=3D"background-color:#ececec;border:=
+1px solid #e3e3e3;color:#89898D;display:inline-block;font-size:16px;font-weig=
+ht:400;line-height:30px;text-align:center;text-decoration:none;width:30px;-we=
+bkit-text-size-adjust:none;mso-hide:all;">3</a>
+                                  </div>
+                                </td>
+                                <td>
+                                  <div><!--[if mso]>
+                                    <v:rect xmlns:v=3D"urn:schemas-microsoft-=
+com:vml" xmlns:w=3D"urn:schemas-microsoft-com:office:word" href=3D"http://" s=
+tyle=3D"height:30px;v-text-anchor:middle;width:30px;" strokecolor=3D"#e3e3e3"=
+ fillcolor=3D"#e3e3e3">
+                                      <w:anchorlock/>
+                                      <center style=3D"color:#89898D;font-fam=
+ily:sans-serif;font-size:16px;font-weight:400;">4</center>
+                                    </v:rect>
+                                    <![endif]--><a class=3D"mobile-steps" hre=
+f=3D"http://"
+                                    style=3D"background-color:#e3e3e3;border:=
+1px solid #e3e3e3;color:#89898D;display:inline-block;font-size:16px;font-weig=
+ht:400;line-height:30px;text-align:center;text-decoration:none;width:30px;-we=
+bkit-text-size-adjust:none;mso-hide:all;">4</a>
+                                  </div>
+                                </td>
+                                <td>
+                                 <div><!--[if mso]>
+                                    <v:rect xmlns:v=3D"urn:schemas-microsoft-=
+com:vml" xmlns:w=3D"urn:schemas-microsoft-com:office:word" href=3D"http://" s=
+tyle=3D"height:30px;v-text-anchor:middle;width:30px;" strokecolor=3D"#e3e3e3"=
+ fillcolor=3D"#cecece">
+                                      <w:anchorlock/>
+                                      <center style=3D"color:#89898D;font-fam=
+ily:sans-serif;font-size:16px;font-weight:400;">5</center>
+                                    </v:rect>
+                                    <![endif]--><a class=3D"mobile-steps" hre=
+f=3D"http://"
+                                    style=3D"background-color:#d8d8d8;border:=
+1px solid #e3e3e3;color:#89898D;display:inline-block;font-size:16px;font-weig=
+ht:400;line-height:30px;text-align:center;text-decoration:none;width:30px;-we=
+bkit-text-size-adjust:none;mso-hide:all;">5</a>
+                                  </div>
+                                </td>
+                                <td>
+                                 <div><!--[if mso]>
+                                    <v:rect xmlns:v=3D"urn:schemas-microsoft-=
+com:vml" xmlns:w=3D"urn:schemas-microsoft-com:office:word" href=3D"http://" s=
+tyle=3D"height:30px;v-text-anchor:middle;width:30px;" strokecolor=3D"#e3e3e3"=
+ fillcolor=3D"#cecece">
+                                      <w:anchorlock/>
+                                      <center style=3D"color:#89898D;font-fam=
+ily:sans-serif;font-size:16px;font-weight:400;">6</center>
+                                    </v:rect>
+                                    <![endif]--><a class=3D"mobile-steps" hre=
+f=3D"http://"
+                                    style=3D"background-color:#cecece;border:=
+1px solid #e3e3e3;color:#89898D;display:inline-block;font-size:16px;font-weig=
+ht:400;line-height:30px;text-align:center;text-decoration:none;width:30px;-we=
+bkit-text-size-adjust:none;mso-hide:all;">6</a>
+                                  </div>
+                                </td>
+                                <td>
+                                 <div><!--[if mso]>
+                                    <v:rect xmlns:v=3D"urn:schemas-microsoft-=
+com:vml" xmlns:w=3D"urn:schemas-microsoft-com:office:word" href=3D"http://" s=
+tyle=3D"height:30px;v-text-anchor:middle;width:30px;" strokecolor=3D"#e3e3e3"=
+ fillcolor=3D"#c5c5c5">
+                                      <w:anchorlock/>
+                                      <center style=3D"color:#89898D;font-fam=
+ily:sans-serif;font-size:16px;font-weight:400;">7</center>
+                                    </v:rect>
+                                    <![endif]--><a class=3D"mobile-steps" hre=
+f=3D"http://"
+                                    style=3D"background-color:#c5c5c5;border:=
+1px solid #e3e3e3;color:#89898D;display:inline-block;font-size:16px;font-weig=
+ht:400;line-height:30px;text-align:center;text-decoration:none;width:30px;-we=
+bkit-text-size-adjust:none;mso-hide:all;">7</a>
+                                  </div>
+                                </td>
+                                <td>
+                                 <div><!--[if mso]>
+                                    <v:rect xmlns:v=3D"urn:schemas-microsoft-=
+com:vml" xmlns:w=3D"urn:schemas-microsoft-com:office:word" href=3D"http://" s=
+tyle=3D"height:30px;v-text-anchor:middle;width:30px;" strokecolor=3D"#e3e3e3"=
+ fillcolor=3D"#b8b8b8">
+                                      <w:anchorlock/>
+                                      <center style=3D"color:#787879;font-fam=
+ily:sans-serif;font-size:16px;font-weight:400;">8</center>
+                                    </v:rect>
+                                    <![endif]--><a class=3D"mobile-steps" hre=
+f=3D"http://"
+                                    style=3D"background-color:#b8b8b8;border:=
+1px solid #e3e3e3;color:#787879;display:inline-block;font-size:16px;font-weig=
+ht:400;line-height:30px;text-align:center;text-decoration:none;width:30px;-we=
+bkit-text-size-adjust:none;mso-hide:all;">8</a>
+                                  </div>
+                                </td>
+                                <td>
+                                 <div><!--[if mso]>
+                                    <v:rect xmlns:v=3D"urn:schemas-microsoft-=
+com:vml" xmlns:w=3D"urn:schemas-microsoft-com:office:word" href=3D"http://" s=
+tyle=3D"height:30px;v-text-anchor:middle;width:30px;" strokecolor=3D"#e3e3e3"=
+ fillcolor=3D"#acacac">
+                                      <w:anchorlock/>
+                                      <center style=3D"color:#727272;font-fam=
+ily:sans-serif;font-size:16px;font-weight:400;">9</center>
+                                    </v:rect>
+                                    <![endif]--><a class=3D"mobile-steps" hre=
+f=3D"http://"
+                                    style=3D"background-color:#acacac;border:=
+1px solid #e3e3e3;color:#727272;display:inline-block;font-size:16px;font-weig=
+ht:400;line-height:30px;text-align:center;text-decoration:none;width:30px;-we=
+bkit-text-size-adjust:none;mso-hide:all;">9</a>
+                                  </div>
+                                </td>
+                                <td>
+                                 <div><!--[if mso]>
+                                    <v:rect xmlns:v=3D"urn:schemas-microsoft-=
+com:vml" xmlns:w=3D"urn:schemas-microsoft-com:office:word" href=3D"http://" s=
+tyle=3D"height:30px;v-text-anchor:middle;width:30px;" strokecolor=3D"#e3e3e3"=
+ fillcolor=3D"#a5a5a5">
+                                      <w:anchorlock/>
+                                      <center style=3D"color:#696969;font-fam=
+ily:sans-serif;font-size:16px;font-weight:400;">10</center>
+                                    </v:rect>
+                                    <![endif]--><a class=3D"mobile-steps" hre=
+f=3D"http://"
+                                    style=3D"background-color:#a5a5a5;border:=
+1px solid #e3e3e3;color:#696969;display:inline-block;font-size:16px;font-weig=
+ht:400;line-height:30px;text-align:center;text-decoration:none;width:30px;-we=
+bkit-text-size-adjust:none;mso-hide:all;">10</a>
+                                  </div>
+                                </td>
+                                <td class=3D"pushers">&nbsp;</td>
+                              </tr>
+                            </table>
+
+                          </td>
+                        </tr>
+                        <tr>
+
+                          <table cellspacing=3D"0" cellpadding=3D"0" width=3D=
+"100%">
+                            <tr>
+                              <td style=3D"text-align:center; font-size: 14px=
+;">
+                                (1 being unhappy - 10 being very happy)
+                              </td>
+                            </tr>
+                          </table>
+                        </tr>
+                      </table>
+
+
+
+                      <table cellspacing=3D"0" cellpadding=3D"0" width=3D"100=
+%">
+                        <tr>
+                          <td style=3D"text-align:center;padding-top:30px;">
+                            <img src=3D"https://www.filepicker.io/api/file/F7=
+k2y1vcTu2AVmcPTkPJ" alt=3D"signature" />
+                          </td>
+                        </tr>
+                      </table>
+
+                      <table cellspacing=3D"0" cellpadding=3D"0" width=3D"100=
+%">
+                        <tr>
+                          <td class=3D"hide-for-desktop-text">
+                            <b>
+                              <span>Awesome Co</span>
+                            </b>
+                            <br>
+                            <span>1337 Swuby Lane<br>Victoria, BC A1B 2C3</sp=
+an>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                </table>
+
+              </td>
+            </tr>
+          </table>
+        </td>
+
+      </tr>
+    </table>
+  </center>
+  </td>
+</tr>
+</table>
+</body>
+</html>

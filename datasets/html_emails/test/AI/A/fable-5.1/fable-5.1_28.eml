@@ -1,0 +1,113 @@
+From: LearnLoop <courses@learnloop.com>
+To: customer@example.com
+Subject: New course: Intro to Machine Learning starts Monday
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Intro to Machine Learning starts Monday</title>
+<style>
+  body { margin: 0; padding: 0; background-color: #f2f4fb; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; color: #1e2240; }
+  .container { max-width: 600px; margin: 0 auto; background-color: #ffffff; border-radius: 10px; overflow: hidden; }
+  .topbar { padding: 20px 32px; }
+  .logo { font-size: 22px; font-weight: 800; color: #3b4cca; text-decoration: none; }
+  .hero { background: linear-gradient(135deg, #3b4cca 0%, #7b5cf0 100%); background-color: #3b4cca; padding: 44px 32px; color: #ffffff; text-align: center; }
+  .eyebrow { font-size: 12px; letter-spacing: 2px; text-transform: uppercase; opacity: 0.85; margin: 0 0 10px; }
+  .hero h1 { font-size: 30px; line-height: 1.2; margin: 0 0 12px; }
+  .hero p { font-size: 16px; margin: 0 0 24px; opacity: 0.95; }
+  .btn { display: inline-block; background-color: #ffc93c; color: #1e2240 !important; padding: 14px 32px; border-radius: 30px; font-weight: 700; text-decoration: none; font-size: 15px; }
+  .btn-dark { background-color: #3b4cca; color: #ffffff !important; }
+  .section { padding: 32px; }
+  h2 { font-size: 20px; margin: 0 0 16px; }
+  p { font-size: 15px; line-height: 1.6; margin: 0 0 14px; }
+  .facts td { font-size: 14px; color: #4a4f72; padding: 8px 0; }
+  .module { border: 1px solid #e3e6f5; border-radius: 8px; padding: 14px 18px; margin-bottom: 10px; }
+  .module-num { display: inline-block; background-color: #eef0ff; color: #3b4cca; font-weight: 700; font-size: 12px; padding: 3px 9px; border-radius: 12px; margin-bottom: 6px; }
+  .module h3 { font-size: 16px; margin: 0 0 4px; }
+  .module p { font-size: 14px; color: #5a5f80; margin: 0; }
+  .instructor { background-color: #f7f8fd; border-radius: 10px; padding: 20px; }
+  .instructor img { border-radius: 50%; display: block; }
+  .footer { padding: 24px 32px; font-size: 12px; color: #8a8fae; text-align: center; line-height: 1.6; }
+  .footer a { color: #8a8fae; }
+</style>
+</head>
+<body>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f2f4fb; padding: 24px 0;">
+  <tr>
+    <td align="center">
+      <table role="presentation" class="container" width="100%" cellpadding="0" cellspacing="0" border="0">
+        <tr><td class="topbar"><a href="https://learnloop.com" class="logo">LearnLoop</a></td></tr>
+        <tr>
+          <td class="hero">
+            <p class="eyebrow">New course &middot; Starts Monday, October 5</p>
+            <h1>Intro to Machine Learning</h1>
+            <p>Go from zero to building your first predictive models in 6 weeks &mdash; no PhD required.</p>
+            <a href="https://learnloop.com/courses/intro-to-machine-learning/enroll" class="btn">Enroll now</a>
+          </td>
+        </tr>
+        <tr>
+          <td class="section">
+            <table role="presentation" width="100%" class="facts" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td>&#128197; <strong>6 weeks</strong>, self-paced</td>
+                <td>&#9201; ~4 hrs / week</td>
+                <td>&#127891; Certificate included</td>
+              </tr>
+            </table>
+            <p style="margin-top: 16px;">Machine learning powers everything from movie recommendations to fraud detection. In this beginner-friendly course, you'll learn the core ideas behind ML and apply them in hands-on Python projects using real datasets.</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="section" style="padding-top: 0;">
+            <h2>What you'll learn</h2>
+            <div class="module"><span class="module-num">Module 1</span><h3>What is Machine Learning?</h3><p>Key concepts, types of learning, and where ML is used today.</p></div>
+            <div class="module"><span class="module-num">Module 2</span><h3>Python &amp; Data Foundations</h3><p>NumPy, pandas, and preparing data for modeling.</p></div>
+            <div class="module"><span class="module-num">Module 3</span><h3>Regression Models</h3><p>Linear and logistic regression, loss functions, and gradient descent.</p></div>
+            <div class="module"><span class="module-num">Module 4</span><h3>Classification &amp; Decision Trees</h3><p>k-NN, decision trees, random forests, and evaluation metrics.</p></div>
+            <div class="module"><span class="module-num">Module 5</span><h3>Unsupervised Learning</h3><p>Clustering with k-means and dimensionality reduction with PCA.</p></div>
+            <div class="module"><span class="module-num">Module 6</span><h3>Final Project</h3><p>Build, evaluate, and present an end-to-end ML model.</p></div>
+          </td>
+        </tr>
+        <tr>
+          <td class="section" style="padding-top: 0;">
+            <h2>Meet your instructor</h2>
+            <table role="presentation" width="100%" class="instructor" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td width="110" valign="top">
+                  <img src="https://learnloop.com/images/instructors/maya-chen.jpg" width="96" height="96" alt="Dr. Maya Chen">
+                </td>
+                <td valign="top">
+                  <p style="margin: 0 0 4px;"><strong>Dr. Maya Chen</strong></p>
+                  <p style="font-size: 13px; color: #5a5f80; margin: 0 0 8px;">Data Scientist &amp; ML Educator</p>
+                  <p style="font-size: 14px; margin: 0;">Maya has spent 10 years building ML systems in industry and has taught more than 40,000 learners. She's known for making complex ideas feel simple.</p>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td class="section" style="text-align: center; padding-top: 0;">
+            <h2>Ready to start learning?</h2>
+            <p>Seats in the first cohort are filling up. Enroll today and get access the moment the course opens on Monday.</p>
+            <a href="https://learnloop.com/courses/intro-to-machine-learning/enroll" class="btn btn-dark">Enroll in the course</a>
+          </td>
+        </tr>
+        <tr>
+          <td class="footer">
+            You're receiving this email because you subscribed to course updates from LearnLoop.<br>
+            <a href="https://learnloop.com/account/preferences">Email preferences</a> &middot; <a href="https://learnloop.com/unsubscribe">Unsubscribe</a><br>
+            &copy; 2026 LearnLoop Inc.
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+</body>
+</html>

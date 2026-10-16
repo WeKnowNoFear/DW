@@ -1,0 +1,186 @@
+From: Emberline Games <hello@emberlinegames.com>
+To: player@example.com
+Subject: The Wait is Over =?unknown-8bit?b?4oCT?= Ashfall Beta Access Inside
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset=3D"utf-8">
+  <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1.=
+0">
+  <title>Ashfall Beta</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #0a0e27;
+      color: #e0e0e0;
+    }
+    .container {
+      max-width: 600px;
+      margin: 0 auto;
+      background-color: #0f1535;
+    }
+    .header {
+      background: linear-gradient(135deg, #1a1f3a 0%, #2d1b4e 100%);
+      padding: 40px 20px;
+      text-align: center;
+    }
+    .logo {
+      font-size: 28px;
+      font-weight: bold;
+      color: #00ff88;
+      text-shadow: 0 0 20px rgba(0, 255, 136, 0.5);
+      margin-bottom: 10px;
+    }
+    .tagline {
+      font-size: 14px;
+      color: #00ffcc;
+      letter-spacing: 2px;
+    }
+    .content {
+      padding: 40px 30px;
+    }
+    .title {
+      font-size: 32px;
+      color: #ff4d94;
+      margin: 20px 0;
+      text-shadow: 0 0 10px rgba(255, 77, 148, 0.3);
+    }
+    .subtitle {
+      font-size: 18px;
+      color: #00ff88;
+      margin: 20px 0;
+    }
+    .description {
+      font-size: 16px;
+      line-height: 1.6;
+      color: #c0c0c0;
+      margin: 20px 0;
+    }
+    .thumbnail {
+      width: 100%;
+      max-width: 500px;
+      height: 280px;
+      background: linear-gradient(45deg, #2d1b4e, #1a1f3a);
+      border: 2px solid #00ffcc;
+      border-radius: 8px;
+      margin: 30px 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      color: #00ff88;
+    }
+    .cta-button {
+      display: inline-block;
+      background: linear-gradient(135deg, #00ff88, #00ffcc);
+      color: #0a0e27;
+      padding: 16px 40px;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+      font-size: 16px;
+      margin: 30px 0;
+      transition: all 0.3s;
+    }
+    .cta-button:hover {
+      box-shadow: 0 0 30px rgba(0, 255, 136, 0.6);
+    }
+    .features {
+      background-color: #1a1f3a;
+      padding: 20px;
+      border-left: 4px solid #00ff88;
+      margin: 30px 0;
+      border-radius: 4px;
+    }
+    .features li {
+      color: #00ffcc;
+      margin: 10px 0;
+    }
+    .footer {
+      background-color: #0a0e27;
+      padding: 30px;
+      text-align: center;
+      font-size: 12px;
+      color: #666666;
+      border-top: 1px solid #1a1f3a;
+    }
+    .footer-link {
+      color: #00ff88;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <div class=3D"container">
+    <div class=3D"header">
+      <div class=3D"logo">ASHFALL</div>
+      <div class=3D"tagline">BETA ACCESS GRANTED</div>
+    </div>
+
+    <div class=3D"content">
+      <div class=3D"title">Your Legend Awaits</div>
+      <div class=3D"subtitle">Emberline Games invites you to experience Ashfa=
+ll</div>
+
+      <p class=3D"description">
+        You've been selected as one of our elite testers. Ashfall is a dark f=
+antasy action RPG that redefines next-gen combat. Be among the first to shape=
+ its destiny.
+      </p>
+
+      <div class=3D"thumbnail">[Trailer Thumbnail - gameplay footage]</div>
+
+      <p class=3D"description">
+        In Ashfall, every choice matters. Explore a breathtaking world ravage=
+d by ancient magic, master devastating combat abilities, and uncover the secr=
+ets of the fallen kingdoms.
+      </p>
+
+      <div class=3D"features">
+        <strong>Beta Features:</strong>
+        <ul>
+          <li>Complete story campaign (Act 1 & 2)</li>
+          <li>Multiplayer co-op for up to 4 players</li>
+          <li>Comprehensive skill system with 50+ abilities</li>
+          <li>Dynamic weather & day/night cycles</li>
+          <li>Your feedback shapes final release</li>
+        </ul>
+      </div>
+
+      <div style=3D"text-align: center;">
+        <a href=3D"https://click.mailerlite.com/link/c/tyT2aeF6jrVvUIvj3lsl8V=
+ZdGAFCNWdMgpzYPIbZLKeMKBNFYs4YjgcVz9C5-P7hzzlBildYsElNcAXbOTTUQNGAqJhDPhZhGnk=
+BI1sihYOq8_" class=3D"cta-button">Claim Beta Access</a>
+      </div>
+
+      <p class=3D"description">
+        The beta runs from October 1 =E2=80=93 December 15. You'll get exclus=
+ive cosmetics and early-bird founder status in the live game.
+      </p>
+    </div>
+
+    <div class=3D"footer">
+      <p>=C2=A9 2026 Emberline Games. All rights reserved.</p>
+      <p>
+        <a href=3D"https://click.mailerlite.com/link/c/8mrZmtYCqGo9D7NhBBJwmG=
+JA2TBBMZGrAy-RZP2GqWlHN1t3smqNV0gNqLsNPYuUSZhkV_ufxCI3RJiyNz2KJxwIxDOQ66qo1Md=
+wHMhJt1VD8b" class=3D"footer-link">Visit Website</a> |
+        <a href=3D"https://click.mailerlite.com/link/c/qYL6Gvtn3EqvDMn0wp9NS-=
+fRAodN2ONoZBwE2zUvWE9tXHVnW3sUUdX1KxIweYEJIzgtcQYWqIFj2Oc6uAdlZzndYTIperE3Urt=
+EPzPzzyhU5N" class=3D"footer-link">Unsubscribe</a>
+      </p>
+    </div>
+  </div>
+<img src=3D"https://click.mailerlite.com/link/o/lWdvd8XqF2DDleVMvJsfhbO_JxeP8=
+6Qd_6IgWb7E8YOVQNaemJ9rjUrmmguS7hmFTIr15fRcMs2lgZZL1gU84xGnUGh7YH74pzmpvuLcPF=
+U6zm" width=3D"1" height=3D"1" border=3D"0" alt=3D"" style=3D"height:1px !imp=
+ortant;width:1px !important;border-width:0 !important;margin:0 !important;pad=
+ding:0 !important"></body>
+</html>

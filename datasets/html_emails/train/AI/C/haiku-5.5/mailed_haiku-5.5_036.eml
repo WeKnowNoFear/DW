@@ -1,0 +1,145 @@
+From: Vasite <noreply@vasite.app>
+To: customer@example.com
+Subject: What's new at Vasite this month
+Date: Sat, 10 Oct 2026 09:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en">
+<head>
+<meta charset=3D"UTF-8">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1">
+<meta name=3D"x-apple-disable-message-reformatting">
+<title>What's new at Vasite this month</title>
+<style>
+body { margin: 0; padding: 0; background-color: #f4f5f7; }
+table { border-collapse: collapse; }
+img { border: 0; display: block; }
+a { color: #4f46e5; }
+@media only screen and (max-width: 620px) {
+  .container { width: 100% !important; }
+  .px { padding-left: 20px !important; padding-right: 20px !important; }
+  .btn { width: 100% !important; }
+}
+</style>
+</head>
+<body style=3D"margin:0; padding:0; background-color:#f4f5f7; font-family:Ari=
+al, Helvetica, sans-serif; color:#1f2937;">
+<div style=3D"display:none; max-height:0; overflow:hidden;">Speaking practice=
+, a new streak view and our October roadmap.</div>
+
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" border=3D"0" style=3D"background-color:#f4f5f7;">
+  <tr>
+    <td align=3D"center" style=3D"padding:24px 12px;">
+      <table role=3D"presentation" class=3D"container" width=3D"600" cellpadd=
+ing=3D"0" cellspacing=3D"0" border=3D"0" style=3D"width:600px; max-width:600p=
+x; background-color:#ffffff;">
+
+        <tr>
+          <td class=3D"px" style=3D"padding:24px 40px; border-bottom:1px soli=
+d #e5e7eb;">
+            <span style=3D"font-size:22px; font-weight:bold; color:#4f46e5;">=
+Vasite</span>
+            <span style=3D"font-size:13px; color:#6b7280; padding-left:8px;">=
+Monthly update</span>
+          </td>
+        </tr>
+
+        <tr>
+          <td class=3D"px" style=3D"padding:36px 40px 12px 40px;">
+            <h1 style=3D"margin:0 0 12px 0; font-size:26px; line-height:1.25;=
+ color:#111827;">What's new at Vasite this month</h1>
+            <p style=3D"margin:0 0 16px 0; font-size:16px; line-height:1.6; c=
+olor:#374151;">
+              Hi there! Every month we share what our team has shipped, what =
+we are working on next and what our learners are achieving. Here is the Octob=
+er roundup.
+            </p>
+          </td>
+        </tr>
+
+        <tr>
+          <td class=3D"px" style=3D"padding:12px 40px;">
+            <h2 style=3D"margin:0 0 8px 0; font-size:18px; color:#111827;">Ne=
+w: speaking practice with feedback</h2>
+            <p style=3D"margin:0 0 16px 0; font-size:15px; line-height:1.6; c=
+olor:#374151;">
+              Record a short answer and get instant notes on pronunciation, p=
+ace and word choice. It is available in all 14 supported languages.
+            </p>
+            <h2 style=3D"margin:0 0 8px 0; font-size:18px; color:#111827;">Im=
+proved: a clearer streak calendar</h2>
+            <p style=3D"margin:0 0 16px 0; font-size:15px; line-height:1.6; c=
+olor:#374151;">
+              The streak view now shows your weekly goals and lets you move a=
+ missed day to a rest day without losing progress.
+            </p>
+            <h2 style=3D"margin:0 0 8px 0; font-size:18px; color:#111827;">Co=
+ming in November</h2>
+            <p style=3D"margin:0 0 16px 0; font-size:15px; line-height:1.6; c=
+olor:#374151;">
+              Offline lessons for commuters and a beta of group practice room=
+s. Tell us what you would like to see in the feedback form in the app.
+            </p>
+          </td>
+        </tr>
+
+        <tr>
+          <td class=3D"px" align=3D"center" style=3D"padding:20px 40px 36px 4=
+0px;">
+            <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" =
+border=3D"0" class=3D"btn">
+              <tr>
+                <td align=3D"center" style=3D"background-color:#4f46e5; borde=
+r-radius:6px;">
+                  <a href=3D"https://u97524349.ct.sendgrid.net/ls/click?upn=
+=3Drs2nuJ75KjNe0pw6SZlbLe28ysPYIjdWuJ6jXSYy1OixdRHoTqd91M79ao1WrctEyWq-dZVFjA=
+8QXrzPLCUiucNU1CTUrLgRfhJOlcZW0bVfOuHBkRFutV-hvon0XZfuxlGYS3m9oUHyXliOECCWXNK=
+zK7KDgDLs37IRY3inQSZj0aXNhV4_" target=3D"_blank" style=3D"display:inline-bloc=
+k; padding:14px 28px; font-size:16px; font-weight:bold; color:#ffffff; text-d=
+ecoration:none;">Read the full update</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <tr>
+          <td class=3D"px" style=3D"padding:24px 40px; background-color:#f9fa=
+fb; border-top:1px solid #e5e7eb;">
+            <p style=3D"margin:0 0 8px 0; font-size:13px; line-height:1.5; co=
+lor:#6b7280; text-align:center;">
+              You are receiving this email because you signed up for Vasite u=
+pdates at vasite.app.
+            </p>
+            <p style=3D"margin:0; font-size:13px; line-height:1.5; color:#6b7=
+280; text-align:center;">
+              <a href=3D"https://u97524349.ct.sendgrid.net/ls/click?upn=3D21d=
+j8uWmK8Dc5Ldt6_r_zbo2NYVtn8LVYOIz2LMCcYJnMV7TS6ziR258qkS2kycqDu9ZBlYK_A5Y7XU0=
+L_nk9TDIe3n4Sol-O1BKJh0gtpemXx3119u6EBwwWA-zi0wMy1jqff385u26pV2lM7bjuBGTLkWJX=
+d-nSfa3YSvQzgeHPV8ZQxtt" style=3D"color:#6b7280;">Manage preferences</a> &nbs=
+p;|&nbsp;
+              <a href=3D"https://u97524349.ct.sendgrid.net/ls/click?upn=3Dqgc=
+XS95NoMIrhkaAKsaW7wi_dJ218dp-Xspk39nsEfHXRCYUam01TnC20uvteWidrmEcUdWEH-yLjIYa=
+sH4Mb7MANNKo7VW2XlYxlCvExVbo9XkfyrnYRa6tW8eQjoCBhcIRlY8xkFbIqelUhSu9Dok4YS0-x=
+xJnuXQdFNpgmTxuxHwIGHdZ" style=3D"color:#6b7280;">Unsubscribe</a>
+            </p>
+            <p style=3D"margin:12px 0 0 0; font-size:12px; color:#9ca3af; tex=
+t-align:center;">Vasite &copy; 2026. Language learning for everyone.</p>
+          </td>
+        </tr>
+
+      </table>
+    </td>
+  </tr>
+</table>
+<img src=3D"https://u97524349.ct.sendgrid.net/wf/open?upn=3D3kSwqrg-XJXiyvSRp=
+LCwjo9vJSWhSjwhe0o5a_ozRCN4ztHthT7hC3UVxO9d_x9uaH3ji4skD9gx3jX-lX8x_gtsLkev1u=
+mcAbAxclMCpEGiQFlivDg9DkD7s8w57jAfMsD8Zcab962Ku66e7VtVFiyPNiCp6HGQpTGJvCAHGfw=
+VUQibtn4ma5JPFkR3KYb5rRG___QEp53CVyqJ8kobp2to9GK1" width=3D"1" height=3D"1" b=
+order=3D"0" alt=3D"" style=3D"height:1px !important;width:1px !important;bord=
+er-width:0 !important;margin:0 !important;padding:0 !important"></body>
+</html>

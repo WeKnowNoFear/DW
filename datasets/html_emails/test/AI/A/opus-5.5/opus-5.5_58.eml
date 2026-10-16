@@ -1,0 +1,176 @@
+From: Облако+ <noreply@oblakoplus.ru>
+To: customer@example.com
+Subject: Хранилище почти заполнено: занято 95% из 50 ГБ
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Облако+: место в хранилище заканчивается</title>
+<style>
+  body { margin: 0; padding: 0; background: #eef3f9; }
+  a { text-decoration: none; }
+  @media only screen and (max-width: 620px) {
+    .container { width: 100% !important; }
+    .px { padding-left: 20px !important; padding-right: 20px !important; }
+    .plan { display: block !important; width: 100% !important; box-sizing: border-box; padding: 0 0 12px 0 !important; }
+  }
+</style>
+</head>
+<body style="margin:0;padding:0;background:#eef3f9;">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;mso-hide:all;">Осталось 2,5 ГБ свободного места. Увеличьте объём или освободите место, чтобы синхронизация не остановилась.</div>
+
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#eef3f9;">
+  <tr>
+    <td align="center" style="padding:24px 12px;">
+
+      <table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:600px;background:#ffffff;border-radius:14px;overflow:hidden;font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:#1b2536;">
+
+        <!-- Шапка -->
+        <tr>
+          <td class="px" style="padding:22px 36px;border-bottom:1px solid #e6ebf2;">
+            <a href="https://oblakoplus.ru" style="font-size:22px;font-weight:bold;color:#1b2536;">&#9729;&#65039; Облако<span style="color:#2f80ed;">+</span></a>
+          </td>
+        </tr>
+
+        <!-- Заголовок -->
+        <tr>
+          <td class="px" style="padding:34px 36px 6px;">
+            <h1 style="margin:0 0 12px;font-size:24px;line-height:31px;color:#1b2536;">Место в хранилище заканчивается</h1>
+            <p style="margin:0;font-size:15px;line-height:23px;color:#4a5567;">Здравствуйте! В вашем Облаке+ осталось совсем немного свободного места. Когда хранилище заполнится, новые файлы перестанут загружаться и синхронизироваться между устройствами.</p>
+          </td>
+        </tr>
+
+        <!-- Индикатор -->
+        <tr>
+          <td class="px" style="padding:26px 36px 6px;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#f7f9fc;border-radius:12px;">
+              <tr>
+                <td style="padding:22px 24px;">
+                  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                    <tr>
+                      <td style="font-size:15px;color:#4a5567;">Занято <strong style="color:#1b2536;">47,5 ГБ</strong> из 50 ГБ</td>
+                      <td align="right" style="font-size:22px;font-weight:bold;color:#e5484d;">95%</td>
+                    </tr>
+                  </table>
+                  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:12px;background:#e3e8ef;border-radius:8px;">
+                    <tr>
+                      <td width="62%" style="height:14px;line-height:14px;font-size:0;background:#2f80ed;border-radius:8px 0 0 8px;">&nbsp;</td>
+                      <td width="20%" style="height:14px;line-height:14px;font-size:0;background:#7b61ff;">&nbsp;</td>
+                      <td width="8%" style="height:14px;line-height:14px;font-size:0;background:#f2994a;">&nbsp;</td>
+                      <td width="5%" style="height:14px;line-height:14px;font-size:0;background:#9aa5b5;">&nbsp;</td>
+                      <td width="5%" style="height:14px;line-height:14px;font-size:0;">&nbsp;</td>
+                    </tr>
+                  </table>
+                  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:14px;font-size:13px;line-height:22px;color:#4a5567;">
+                    <tr>
+                      <td><span style="display:inline-block;width:10px;height:10px;border-radius:5px;background:#2f80ed;"></span>&nbsp; Фото и видео — 31,2 ГБ</td>
+                      <td><span style="display:inline-block;width:10px;height:10px;border-radius:5px;background:#7b61ff;"></span>&nbsp; Документы — 9,8 ГБ</td>
+                    </tr>
+                    <tr>
+                      <td><span style="display:inline-block;width:10px;height:10px;border-radius:5px;background:#f2994a;"></span>&nbsp; Резервные копии — 4,1 ГБ</td>
+                      <td><span style="display:inline-block;width:10px;height:10px;border-radius:5px;background:#9aa5b5;"></span>&nbsp; Другое — 2,4 ГБ</td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <!-- Тарифы -->
+        <tr>
+          <td class="px" style="padding:30px 36px 6px;">
+            <h2 style="margin:0 0 6px;font-size:20px;color:#1b2536;">Выберите подходящий тариф</h2>
+            <p style="margin:0 0 18px;font-size:14px;line-height:21px;color:#6b7689;">Все ваши файлы останутся на месте — просто станет больше пространства.</p>
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td class="plan" width="33%" valign="top" style="padding:0 6px 0 0;">
+                  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:1px solid #dfe5ee;border-radius:12px;">
+                    <tr>
+                      <td align="center" style="padding:20px 12px;">
+                        <div style="font-size:13px;color:#6b7689;font-weight:bold;text-transform:uppercase;letter-spacing:1px;">Стандарт</div>
+                        <div style="font-size:28px;font-weight:bold;color:#1b2536;margin:8px 0 2px;">100 ГБ</div>
+                        <div style="font-size:15px;color:#4a5567;"><strong>99 ₽</strong>/мес</div>
+                        <div style="font-size:12px;color:#8b95a7;margin-top:8px;">В 2 раза больше места</div>
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+                <td class="plan" width="34%" valign="top" style="padding:0 3px;">
+                  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:2px solid #2f80ed;border-radius:12px;background:#f3f8ff;">
+                    <tr>
+                      <td align="center" style="padding:10px 12px 20px;">
+                        <div style="display:inline-block;background:#2f80ed;color:#ffffff;font-size:11px;font-weight:bold;border-radius:10px;padding:3px 10px;margin-bottom:6px;">Популярный</div>
+                        <div style="font-size:13px;color:#2f80ed;font-weight:bold;text-transform:uppercase;letter-spacing:1px;">Плюс</div>
+                        <div style="font-size:28px;font-weight:bold;color:#1b2536;margin:8px 0 2px;">500 ГБ</div>
+                        <div style="font-size:15px;color:#4a5567;"><strong>249 ₽</strong>/мес</div>
+                        <div style="font-size:12px;color:#8b95a7;margin-top:8px;">Семейный доступ до 4 человек</div>
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+                <td class="plan" width="33%" valign="top" style="padding:0 0 0 6px;">
+                  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:1px solid #dfe5ee;border-radius:12px;">
+                    <tr>
+                      <td align="center" style="padding:20px 12px;">
+                        <div style="font-size:13px;color:#6b7689;font-weight:bold;text-transform:uppercase;letter-spacing:1px;">Максимум</div>
+                        <div style="font-size:28px;font-weight:bold;color:#1b2536;margin:8px 0 2px;">2 ТБ</div>
+                        <div style="font-size:15px;color:#4a5567;"><strong>599 ₽</strong>/мес</div>
+                        <div style="font-size:12px;color:#8b95a7;margin-top:8px;">Для фото, видео и бэкапов</div>
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+            </table>
+            <p style="margin:14px 0 0;font-size:13px;line-height:20px;color:#6b7689;text-align:center;">&#127873; При оплате за год — два месяца в подарок</p>
+          </td>
+        </tr>
+
+        <!-- Кнопка -->
+        <tr>
+          <td class="px" align="center" style="padding:24px 36px 8px;">
+            <a href="https://oblakoplus.ru/tariffs?utm_source=email&amp;utm_medium=notification&amp;utm_campaign=storage_95" style="display:inline-block;background:#2f80ed;color:#ffffff;font-size:16px;font-weight:bold;padding:15px 42px;border-radius:8px;">Увеличить объём</a>
+          </td>
+        </tr>
+
+        <!-- Альтернатива -->
+        <tr>
+          <td class="px" style="padding:26px 36px 32px;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-top:1px solid #e6ebf2;">
+              <tr>
+                <td style="padding-top:20px;font-size:14px;line-height:22px;color:#4a5567;">
+                  <strong style="color:#1b2536;">Пока не готовы менять тариф?</strong><br>
+                  Освободите место: удалите дубликаты фотографий, очистите корзину и старые резервные копии. Наш помощник подскажет, какие файлы занимают больше всего места.<br>
+                  <a href="https://oblakoplus.ru/cleanup" style="color:#2f80ed;font-weight:bold;">Открыть помощник по очистке &rarr;</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <!-- Подвал -->
+        <tr>
+          <td class="px" align="center" style="padding:22px 36px 28px;background:#f5f7fa;border-top:1px solid #e6ebf2;font-size:12px;line-height:19px;color:#8b95a7;">
+            <p style="margin:0 0 8px;">
+              <a href="https://oblakoplus.ru/help" style="color:#4a5567;">Помощь</a> &nbsp;&middot;&nbsp;
+              <a href="https://oblakoplus.ru/account" style="color:#4a5567;">Мой аккаунт</a> &nbsp;&middot;&nbsp;
+              <a href="https://oblakoplus.ru/apps" style="color:#4a5567;">Приложения</a>
+            </p>
+            <p style="margin:0;">Это служебное уведомление о состоянии вашего хранилища.<br>Изменить настройки уведомлений можно в <a href="https://oblakoplus.ru/account/notifications" style="color:#8b95a7;text-decoration:underline;">личном кабинете</a>.<br>&copy; 2026 Облако+</p>
+          </td>
+        </tr>
+
+      </table>
+
+    </td>
+  </tr>
+</table>
+</body>
+</html>

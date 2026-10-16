@@ -1,0 +1,56 @@
+From: Mipixva <noreply@mipixva.io>
+To: customer@example.com
+Subject: Your Mipixva email address was changed
+Date: Sat, 10 Oct 2026 09:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Email address changed</title>
+<style>
+  body { margin: 0; padding: 0; background-color: #f4f5f7; }
+  table { border-collapse: collapse; }
+  img { border: 0; display: block; }
+  @media only screen and (max-width: 620px) {
+    .container { width: 100% !important; }
+    .px { padding-left: 20px !important; padding-right: 20px !important; }
+    .h1 { font-size: 24px !important; line-height: 30px !important; }
+  }
+</style>
+</head>
+<body>
+<div style="display:none;max-height:0;overflow:hidden;">Your account email address was changed. If this wasn't you, contact us right away.</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#f4f5f7;">
+<tr><td align="center" style="padding:24px 12px;">
+<table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" style="width:600px;max-width:600px;background-color:#ffffff;border-radius:8px;">
+<tr><td class="px" style="padding:28px 40px;border-bottom:1px solid #e6e8ec;font-family:Arial,Helvetica,sans-serif;font-size:20px;font-weight:bold;color:#111827;">Mipixva</td></tr>
+<tr><td class="px" style="padding:36px 40px 12px 40px;font-family:Arial,Helvetica,sans-serif;">
+<h1 class="h1" style="margin:0 0 16px 0;font-size:26px;line-height:32px;color:#111827;">Your email address has been changed</h1>
+<p style="margin:0 0 16px 0;font-size:16px;line-height:24px;color:#374151;">Hi %%first_name%%,</p>
+<p style="margin:0 0 16px 0;font-size:16px;line-height:24px;color:#374151;">The email address on your Mipixva account was changed on <strong>%%change_date%%</strong>.</p>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#f9fafb;border-radius:6px;margin:8px 0 24px 0;">
+<tr><td style="padding:16px 20px;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:#374151;">
+<strong>Previous email:</strong> %%old_email%%<br>
+<strong>New email:</strong> %%new_email%%
+</td></tr></table>
+<p style="margin:0 0 24px 0;font-size:16px;line-height:24px;color:#374151;">If you made this change, no action is needed. Account and order notices will now be sent to the new address.</p>
+<p style="margin:0 0 24px 0;font-size:16px;line-height:24px;color:#374151;"><strong>Didn't make this change?</strong> Secure your account and contact our support team right away.</p>
+<table role="presentation" cellpadding="0" cellspacing="0" style="margin:0 0 32px 0;"><tr><td style="border-radius:6px;background-color:#2563eb;">
+<a href="https://mipixva.io/account/security" target="_blank" style="display:inline-block;padding:14px 28px;font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:#ffffff;text-decoration:none;border-radius:6px;">Secure my account</a>
+</td></tr></table>
+</td></tr>
+<tr><td class="px" style="padding:24px 40px 32px 40px;border-top:1px solid #e6e8ec;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:18px;color:#6b7280;text-align:center;">
+Mipixva Electronics &middot; mipixva.io<br>
+Questions? Write to <a href="mailto:support@mipixva.io" style="color:#2563eb;">support@mipixva.io</a><br>
+<a href="https://mipixva.io/account/notifications" style="color:#6b7280;">Notification settings</a>
+</td></tr>
+</table>
+</td></tr>
+</table>
+</body>
+</html>

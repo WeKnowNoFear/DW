@@ -1,0 +1,175 @@
+From: Corvid Learning <noreply@corvidlearn.io>
+To: customer@example.com
+Subject: New sign-in to your Corvid Learning account
+Date: Thu, 08 Oct 2026 18:44:10 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3=
+.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns=3D"http://www.w3.org/1999/xhtml">
+<head>
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8" =
+/>
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D=
+1.0" />
+    <title>New sign-in to Corvid Learning</title>
+    <style type=3D"text/css">
+        body, table, td, p, a { -webkit-text-size-adjust:100%; -ms-text-size-=
+adjust:100%; }
+        table, td { mso-table-lspace:0pt; mso-table-rspace:0pt; }
+        img { -ms-interpolation-mode:bicubic; border:0; outline:none; text-de=
+coration:none; }
+        table { border-collapse:collapse !important; }
+        body { margin:0; padding:0; width:100% !important; background-color:#=
+F4F1EC; }
+        .wrap { width:600px; background-color:#FFFFFF; }
+        .body-pad { padding:28px 36px; }
+        .row-label { color:#6B6259; font-family:Arial, Helvetica, sans-serif;=
+ font-size:13px; padding:8px 0; width:120px; vertical-align:top; }
+        .row-value { color:#2B2620; font-family:Arial, Helvetica, sans-serif;=
+ font-size:14px; padding:8px 0; vertical-align:top; }
+        .btn a { background-color:#2E5C8A; color:#FFFFFF; display:inline-bloc=
+k; font-family:Arial, Helvetica, sans-serif; font-size:15px; font-weight:bold=
+; padding:12px 26px; text-decoration:none; border-radius:4px; }
+        @media only screen and (max-width: 480px) {
+            .wrap { width:100% !important; }
+            .body-pad { padding:20px !important; }
+            .row-label { width:100px !important; }
+        }
+    </style>
+</head>
+<body leftmargin=3D"0" topmargin=3D"0" marginwidth=3D"0" marginheight=3D"0">
+<table width=3D"100%" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" bgcolo=
+r=3D"#F4F1EC">
+    <tr>
+        <td align=3D"center" valign=3D"top" style=3D"padding:20px 10px;">
+            <table class=3D"wrap" width=3D"600" border=3D"0" cellpadding=3D"0=
+" cellspacing=3D"0" style=3D"border:1px solid #E2DCD2;">
+                <tr>
+                    <td align=3D"left" valign=3D"middle" style=3D"background-=
+color:#1F3A5C; padding:20px 36px;">
+                        <table border=3D"0" cellpadding=3D"0" cellspacing=3D"=
+0">
+                            <tr>
+                                <td valign=3D"middle" style=3D"padding-right:=
+10px;">
+                                    <img src=3D"https://static.corvidlearn.io=
+/mail/logo-bird-28.png" width=3D"28" height=3D"28" alt=3D"" style=3D"display:=
+block;" />
+                                </td>
+                                <td valign=3D"middle" style=3D"color:#FFFFFF;=
+ font-family:Georgia, 'Times New Roman', serif; font-size:20px;">Corvid Learn=
+ing</td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class=3D"body-pad" align=3D"left" valign=3D"top" styl=
+e=3D"padding:28px 36px; color:#2B2620; font-family:Arial, Helvetica, sans-ser=
+if; font-size:15px; line-height:150%;">
+                        <h1 style=3D"margin:0 0 14px 0; font-family:Georgia, =
+'Times New Roman', serif; font-size:24px; line-height:120%; color:#1F3A5C;">A=
+ new device signed in</h1>
+                        <p style=3D"margin:0 0 18px 0;">Hi Alex,</p>
+                        <p style=3D"margin:0 0 18px 0;">We noticed a sign-in =
+to your Corvid Learning account from a device we do not recognise. If this wa=
+s you, there is nothing else to do.</p>
+
+                        <table border=3D"0" cellpadding=3D"0" cellspacing=3D"=
+0" width=3D"100%" style=3D"background-color:#FAF8F4; border:1px solid #E7E1D6=
+; margin-bottom:22px;">
+                            <tr>
+                                <td style=3D"padding:12px 18px;">
+                                    <table border=3D"0" cellpadding=3D"0" cel=
+lspacing=3D"0" width=3D"100%">
+                                        <tr>
+                                            <td class=3D"row-label">Device</t=
+d>
+                                            <td class=3D"row-value">Firefox o=
+n Ubuntu Linux</td>
+                                        </tr>
+                                        <tr>
+                                            <td class=3D"row-label">Location<=
+/td>
+                                            <td class=3D"row-value">Lisbon, P=
+ortugal (approximate)</td>
+                                        </tr>
+                                        <tr>
+                                            <td class=3D"row-label">Time</td>
+                                            <td class=3D"row-value">8 October=
+ 2026, 19:41 UTC</td>
+                                        </tr>
+                                        <tr>
+                                            <td class=3D"row-label">IP addres=
+s</td>
+                                            <td class=3D"row-value">185.23.11=
+4.9</td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+
+                        <p style=3D"margin:0 0 22px 0;"><strong>If this was n=
+ot you</strong>, secure your account now. Change your password and sign out o=
+f all other sessions.</p>
+
+                        <table border=3D"0" cellpadding=3D"0" cellspacing=3D"=
+0" class=3D"btn">
+                            <tr>
+                                <td align=3D"center" bgcolor=3D"#2E5C8A" styl=
+e=3D"border-radius:4px;">
+                                    <a href=3D"https://click.mailerlite.com/l=
+ink/c/TGFKQQD3tb0oKKDHfajJJ7aH1Wo6X3Zbr4DNdLbae1KJNxB5cPxSh9VD0rEh9ejsnfzIjGu=
+0YOxXNgRVxeyIvDvJVsj7Znvu0NvIBcE2udJBpd" target=3D"_blank">Secure my account<=
+/a>
+                                </td>
+                            </tr>
+                        </table>
+
+                        <p style=3D"margin:24px 0 0 0; color:#6B6259; font-si=
+ze:13px; line-height:150%;">Corvid Learning will never ask for your password =
+by email. If you need help, reply through the <a href=3D"https://click.mailer=
+lite.com/link/c/1RQ0di5SkIfDDzHmvQ0l8KvMPhpPo2xdGWR0gl3Y8wA3ZlCiWflpT22Yb7KaA=
+23piDpoPCUzSe1NhjfnLTNWbSnY7hURbc5b7b7P8qtVQ61cFR" style=3D"color:#2E5C8A;">h=
+elp centre</a>.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td align=3D"left" valign=3D"top" style=3D"background-col=
+or:#F4F1EC; border-top:1px solid #E2DCD2; padding:18px 36px; color:#8A8075; f=
+ont-family:Arial, Helvetica, sans-serif; font-size:12px; line-height:150%;">
+                        You are receiving this security notice because your e=
+mail is linked to a Corvid Learning account.<br />
+                        Corvid Learning Ltd., 22 Harbour Yard, Dublin 2, Irel=
+and<br /><br />
+                        <a href=3D"https://click.mailerlite.com/link/c/uZEmXb=
+IhzKllovkDSLwB4NVD0_IbXpN34jTkkmdhyDa0ISxFp4Xf19Lvhy9EO__ZEoeA-g9X5zb9DK8Jxmb=
+VC9pczqAA65K6nsWUdiSvgsrwqr" style=3D"color:#6B6259;">Privacy policy</a> &nbs=
+p;|&nbsp; <a href=3D"https://click.mailerlite.com/link/c/Fy7cFaF32X--hKnL8Hm9=
+4F4RnntL3eCVPJ1XJePP_6sX-b9qWhJOQd5LSBGHmoOB_A_0URO8P_a3oPxep6sncCMy61sX8dTw3=
+N_ExXOHJ1RHXT" style=3D"color:#6B6259;">Notification settings</a>
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+</table>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" border=3D"0"><tr><td align=3D"center" style=3D"padding:20px;font-family:Ar=
+ial,sans-serif;font-size:11px;line-height:150%;color:#8a8a8a">You received th=
+is email because you subscribed to corvidlearn.<br><a href=3D"https://click.m=
+ailerlite.com/link/c/dZ2aHnWk01rQXw9mPNoVbGnZCa_-GfPJk-Pk4Vp_pIvaK5kEizr2fT3G=
+cR3zzbpIjMUuYgUjx_rlyhprZekgnv_hhnjeg9hcXZMZFwTOfpNInm" style=3D"color:#8a8a8=
+a">Unsubscribe</a> | <a href=3D"https://click.mailerlite.com/link/c/iOID55lsV=
+B6bHpFbkp-UraqVkcqocxEr_YEyqKRk4ziQJ110B2KmH5Fz0ggBuuHbyIpTuX9WEtW2CvL119lpQQ=
+JwTCf3YEkVDU_psXGsxc7nIt" style=3D"color:#8a8a8a">Manage preferences</a></td>=
+</tr></table><img src=3D"https://click.mailerlite.com/link/o/VfZ4gqQerAWX7wsw=
+dDycykZia3cYlRlz_CvcMmu2ngcjra3m4ypcprfPbUR39Y8IqvF3k7rtQFXnyc63-jaU1WNUh1pes=
+KHO8aSYMOsak1iSZT" width=3D"1" height=3D"1" border=3D"0" alt=3D"" style=3D"he=
+ight:1px !important;width:1px !important;border-width:0 !important;margin:0 !=
+important;padding:0 !important"></body>
+</html>

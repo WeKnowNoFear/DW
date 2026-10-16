@@ -1,0 +1,90 @@
+From: SoleCraft <hello@solecraft.com>
+To: marcus.lee@example.com
+Subject: Back in stock: Runner X2 in White
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Runner X2 is back in stock</title>
+<style>
+  body { margin:0; padding:0; background-color:#F4F4F4; font-family: Helvetica, Arial, sans-serif; color:#111111; }
+  .container { width:600px; max-width:100%; background-color:#FFFFFF; }
+  .btn { display:inline-block; background-color:#111111; color:#FFFFFF !important; text-decoration:none; padding:16px 40px; font-size:16px; font-weight:bold; letter-spacing:1px; text-transform:uppercase; }
+  @media only screen and (max-width:620px) {
+    .container { width:100% !important; }
+    .pad { padding-left:20px !important; padding-right:20px !important; }
+    h1 { font-size:28px !important; line-height:34px !important; }
+  }
+</style>
+</head>
+<body>
+<div style="display:none;max-height:0;overflow:hidden;">The Runner X2 in white is available again. Limited quantities.</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#F4F4F4;padding:20px 0;">
+<tr><td align="center">
+<table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" border="0">
+
+  <tr>
+    <td align="center" style="padding:24px 30px;border-bottom:1px solid #EEEEEE;">
+      <a href="https://solecraft.com" style="text-decoration:none;color:#111111;font-size:24px;font-weight:900;letter-spacing:4px;">SOLECRAFT</a>
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center" style="background-color:#EDEDED;padding:0;">
+      <a href="https://solecraft.com/products/runner-x2-white"><img src="https://solecraft.com/cdn/email/runner-x2-white-hero.jpg" alt="SoleCraft Runner X2 in white" width="600" style="display:block;width:100%;max-width:600px;height:auto;"></a>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="pad" align="center" style="padding:40px 50px 10px 50px;">
+      <div style="display:inline-block;background-color:#E5322D;color:#FFFFFF;font-size:11px;font-weight:bold;letter-spacing:2px;padding:5px 12px;text-transform:uppercase;">Back in stock</div>
+      <h1 style="margin:18px 0 12px 0;font-size:36px;line-height:42px;font-weight:900;color:#111111;">The Runner X2 in White is back.</h1>
+      <p style="margin:0 0 8px 0;font-size:16px;line-height:26px;color:#444444;">You asked, and we listened. The sneaker that sold out in nine days has just been restocked, but this run is small and we will not be making more before spring.</p>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="pad" align="center" style="padding:10px 50px 10px 50px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-top:1px solid #EEEEEE;border-bottom:1px solid #EEEEEE;">
+        <tr>
+          <td align="center" width="33%" style="padding:16px 4px;font-size:13px;color:#444444;"><strong style="display:block;font-size:15px;color:#111;">Cushioned</strong>foam midsole</td>
+          <td align="center" width="33%" style="padding:16px 4px;font-size:13px;color:#444444;border-left:1px solid #EEEEEE;border-right:1px solid #EEEEEE;"><strong style="display:block;font-size:15px;color:#111;">240 g</strong>per shoe</td>
+          <td align="center" width="33%" style="padding:16px 4px;font-size:13px;color:#444444;"><strong style="display:block;font-size:15px;color:#111;">$129</strong>free shipping</td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="pad" align="center" style="padding:24px 50px 10px 50px;">
+      <p style="margin:0 0 6px 0;font-size:15px;color:#E5322D;font-weight:bold;">Limited quantities. Popular sizes may go within days.</p>
+      <p style="margin:0;font-size:14px;color:#666666;">Available in US sizes 6 to 13 while stock lasts.</p>
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center" style="padding:20px 30px 44px 30px;">
+      <a href="https://solecraft.com/products/runner-x2-white?utm_source=email&utm_medium=restock" class="btn">Shop now</a>
+      <p style="margin:18px 0 0 0;font-size:13px;color:#888888;">30-day returns. Free exchanges on every order.</p>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="pad" align="center" style="background-color:#111111;padding:28px 40px;">
+      <p style="margin:0 0 10px 0;font-size:12px;line-height:19px;color:#AAAAAA;">You are getting this email because you asked to be notified when the Runner X2 (White) was back in stock.</p>
+      <p style="margin:0 0 10px 0;font-size:12px;line-height:19px;color:#AAAAAA;">SoleCraft Footwear Inc., 77 Mercer Street, New York, NY 10012</p>
+      <p style="margin:0;font-size:12px;color:#AAAAAA;"><a href="https://solecraft.com/account/notifications" style="color:#FFFFFF;">Notification settings</a> &nbsp;|&nbsp; <a href="https://solecraft.com/unsubscribe" style="color:#FFFFFF;">Unsubscribe</a></p>
+    </td>
+  </tr>
+
+</table>
+</td></tr>
+</table>
+</body>
+</html>

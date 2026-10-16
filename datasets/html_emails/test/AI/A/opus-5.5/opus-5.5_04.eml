@@ -1,0 +1,278 @@
+From: VoltBay <deals@voltbay.com>
+To: customer@example.com
+Subject: Black Friday is ON: up to 40% off headphones, laptops & smart watches
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VoltBay Black Friday &ndash; Up to 40% Off</title>
+  <style>
+    body { margin: 0; padding: 0; background-color: #0b0b12; }
+    table { border-collapse: collapse; }
+    a { text-decoration: none; }
+    @media only screen and (max-width: 620px) {
+      .container { width: 100% !important; }
+      .px { padding-left: 20px !important; padding-right: 20px !important; }
+      .col { display: block !important; width: 100% !important; box-sizing: border-box; }
+      .headline { font-size: 40px !important; line-height: 44px !important; }
+      .timer td.unit { padding: 0 4px !important; }
+    }
+  </style>
+</head>
+<body style="margin:0; padding:0; background-color:#0b0b12;">
+
+  <div style="display:none; max-height:0; overflow:hidden; opacity:0; font-size:1px; line-height:1px; color:#0b0b12;">
+    The biggest sale of the year is live. Up to 40% off headphones, laptops and smart watches &ndash; but not for long.
+  </div>
+
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#0b0b12;">
+    <tr>
+      <td align="center" style="padding:20px 10px;">
+
+        <table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px; max-width:600px; background-color:#14141f;">
+
+          <!-- Top bar -->
+          <tr>
+            <td align="center" style="background-color:#ffd60a; padding:10px 20px; font-family:Arial, Helvetica, sans-serif; font-size:13px; font-weight:bold; color:#0b0b12; letter-spacing:1px; text-transform:uppercase;">
+              &#9889; Free shipping on all Black Friday orders &#9889;
+            </td>
+          </tr>
+
+          <!-- Logo -->
+          <tr>
+            <td align="center" class="px" style="padding:28px 40px 8px 40px;">
+              <a href="https://voltbay.com" style="font-family:Arial Black, Arial, Helvetica, sans-serif; font-size:28px; font-weight:900; color:#ffffff; letter-spacing:2px;">
+                VOLT<span style="color:#ffd60a;">BAY</span>
+              </a>
+            </td>
+          </tr>
+
+          <!-- Hero -->
+          <tr>
+            <td align="center" class="px" style="padding:24px 40px 8px 40px; font-family:Arial, Helvetica, sans-serif;">
+              <div style="font-size:14px; font-weight:bold; color:#ffd60a; letter-spacing:4px; text-transform:uppercase; padding-bottom:10px;">Black Friday Sale</div>
+              <h1 class="headline" style="margin:0; font-family:Arial Black, Arial, Helvetica, sans-serif; font-size:56px; line-height:58px; font-weight:900; color:#ffffff; text-transform:uppercase;">
+                Up to <span style="color:#ffd60a;">40% Off</span>
+              </h1>
+              <p style="margin:16px 0 0 0; font-size:17px; line-height:26px; color:#b9b9cc;">
+                Headphones. Laptops. Smart watches.<br>Our lowest prices of the year &mdash; while stock lasts.
+              </p>
+            </td>
+          </tr>
+
+          <!-- Countdown -->
+          <tr>
+            <td align="center" class="px" style="padding:28px 40px 8px 40px;">
+              <div style="font-family:Arial, Helvetica, sans-serif; font-size:12px; font-weight:bold; color:#ff4d6d; letter-spacing:3px; text-transform:uppercase; padding-bottom:12px;">
+                &#9200; Hurry &mdash; deals end in
+              </div>
+              <table role="presentation" class="timer" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td class="unit" align="center" style="padding:0 6px;">
+                    <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                      <tr><td align="center" style="width:72px; height:72px; background-color:#23233a; border:1px solid #33335a; border-radius:10px; font-family:Arial Black, Arial, sans-serif; font-size:32px; font-weight:900; color:#ffffff;">02</td></tr>
+                      <tr><td align="center" style="padding-top:6px; font-family:Arial, sans-serif; font-size:11px; color:#8e8ea8; letter-spacing:2px;">DAYS</td></tr>
+                    </table>
+                  </td>
+                  <td class="unit" align="center" style="padding:0 6px;">
+                    <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                      <tr><td align="center" style="width:72px; height:72px; background-color:#23233a; border:1px solid #33335a; border-radius:10px; font-family:Arial Black, Arial, sans-serif; font-size:32px; font-weight:900; color:#ffffff;">14</td></tr>
+                      <tr><td align="center" style="padding-top:6px; font-family:Arial, sans-serif; font-size:11px; color:#8e8ea8; letter-spacing:2px;">HOURS</td></tr>
+                    </table>
+                  </td>
+                  <td class="unit" align="center" style="padding:0 6px;">
+                    <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                      <tr><td align="center" style="width:72px; height:72px; background-color:#23233a; border:1px solid #33335a; border-radius:10px; font-family:Arial Black, Arial, sans-serif; font-size:32px; font-weight:900; color:#ffffff;">37</td></tr>
+                      <tr><td align="center" style="padding-top:6px; font-family:Arial, sans-serif; font-size:11px; color:#8e8ea8; letter-spacing:2px;">MINS</td></tr>
+                    </table>
+                  </td>
+                  <td class="unit" align="center" style="padding:0 6px;">
+                    <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                      <tr><td align="center" style="width:72px; height:72px; background-color:#23233a; border:1px solid #ff4d6d; border-radius:10px; font-family:Arial Black, Arial, sans-serif; font-size:32px; font-weight:900; color:#ff4d6d;">09</td></tr>
+                      <tr><td align="center" style="padding-top:6px; font-family:Arial, sans-serif; font-size:11px; color:#8e8ea8; letter-spacing:2px;">SECS</td></tr>
+                    </table>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Main CTA -->
+          <tr>
+            <td align="center" class="px" style="padding:32px 40px 40px 40px;">
+              <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td align="center" bgcolor="#ffd60a" style="border-radius:50px; box-shadow:0 0 24px rgba(255,214,10,0.45);">
+                    <a href="https://voltbay.com/black-friday" target="_blank" style="display:inline-block; padding:20px 56px; font-family:Arial Black, Arial, Helvetica, sans-serif; font-size:20px; font-weight:900; color:#0b0b12; text-transform:uppercase; letter-spacing:1px; border-radius:50px;">
+                      Shop the Sale &rarr;
+                    </a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Grid title -->
+          <tr>
+            <td align="center" class="px" style="padding:8px 40px 20px 40px; border-top:1px solid #23233a; font-family:Arial, Helvetica, sans-serif;">
+              <h2 style="margin:28px 0 0 0; font-size:24px; color:#ffffff; text-transform:uppercase; letter-spacing:1px;">Doorbuster Deals</h2>
+            </td>
+          </tr>
+
+          <!-- Product grid -->
+          <tr>
+            <td class="px" style="padding:0 24px 16px 24px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <!-- Product 1 -->
+                  <td class="col" width="50%" valign="top" style="padding:8px;">
+                    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#1d1d2d; border-radius:12px;">
+                      <tr>
+                        <td align="center" style="padding:24px 16px 8px 16px; position:relative;">
+                          <div style="display:inline-block; background-color:#ff4d6d; color:#ffffff; font-family:Arial, sans-serif; font-size:12px; font-weight:bold; padding:4px 10px; border-radius:20px; margin-bottom:12px;">-40%</div>
+                          <div style="height:110px; line-height:110px; font-size:64px;">&#127911;</div>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td align="center" style="padding:0 16px 22px 16px; font-family:Arial, Helvetica, sans-serif;">
+                          <div style="font-size:16px; font-weight:bold; color:#ffffff; padding-bottom:4px;">AuraSound Pro ANC Headphones</div>
+                          <div style="font-size:13px; color:#8e8ea8; padding-bottom:10px;">Wireless &middot; 40h battery</div>
+                          <div style="padding-bottom:14px;">
+                            <span style="font-size:22px; font-weight:bold; color:#ffd60a;">$149.99</span>
+                            <span style="font-size:14px; color:#6c6c86; text-decoration:line-through; padding-left:6px;">$249.99</span>
+                          </div>
+                          <a href="https://voltbay.com/p/aurasound-pro-anc" style="display:inline-block; padding:10px 22px; border:2px solid #ffd60a; border-radius:30px; font-size:13px; font-weight:bold; color:#ffd60a; text-transform:uppercase;">Grab Deal</a>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                  <!-- Product 2 -->
+                  <td class="col" width="50%" valign="top" style="padding:8px;">
+                    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#1d1d2d; border-radius:12px;">
+                      <tr>
+                        <td align="center" style="padding:24px 16px 8px 16px;">
+                          <div style="display:inline-block; background-color:#ff4d6d; color:#ffffff; font-family:Arial, sans-serif; font-size:12px; font-weight:bold; padding:4px 10px; border-radius:20px; margin-bottom:12px;">-32%</div>
+                          <div style="height:110px; line-height:110px; font-size:64px;">&#128187;</div>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td align="center" style="padding:0 16px 22px 16px; font-family:Arial, Helvetica, sans-serif;">
+                          <div style="font-size:16px; font-weight:bold; color:#ffffff; padding-bottom:4px;">VoltBook Air 14&quot; Laptop</div>
+                          <div style="font-size:13px; color:#8e8ea8; padding-bottom:10px;">16GB RAM &middot; 512GB SSD</div>
+                          <div style="padding-bottom:14px;">
+                            <span style="font-size:22px; font-weight:bold; color:#ffd60a;">$749.00</span>
+                            <span style="font-size:14px; color:#6c6c86; text-decoration:line-through; padding-left:6px;">$1,099.00</span>
+                          </div>
+                          <a href="https://voltbay.com/p/voltbook-air-14" style="display:inline-block; padding:10px 22px; border:2px solid #ffd60a; border-radius:30px; font-size:13px; font-weight:bold; color:#ffd60a; text-transform:uppercase;">Grab Deal</a>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+                <tr>
+                  <!-- Product 3 -->
+                  <td class="col" width="50%" valign="top" style="padding:8px;">
+                    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#1d1d2d; border-radius:12px;">
+                      <tr>
+                        <td align="center" style="padding:24px 16px 8px 16px;">
+                          <div style="display:inline-block; background-color:#ff4d6d; color:#ffffff; font-family:Arial, sans-serif; font-size:12px; font-weight:bold; padding:4px 10px; border-radius:20px; margin-bottom:12px;">-36%</div>
+                          <div style="height:110px; line-height:110px; font-size:64px;">&#8986;</div>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td align="center" style="padding:0 16px 22px 16px; font-family:Arial, Helvetica, sans-serif;">
+                          <div style="font-size:16px; font-weight:bold; color:#ffffff; padding-bottom:4px;">Pulse X2 Smart Watch</div>
+                          <div style="font-size:13px; color:#8e8ea8; padding-bottom:10px;">GPS &middot; Heart rate &middot; AMOLED</div>
+                          <div style="padding-bottom:14px;">
+                            <span style="font-size:22px; font-weight:bold; color:#ffd60a;">$179.00</span>
+                            <span style="font-size:14px; color:#6c6c86; text-decoration:line-through; padding-left:6px;">$279.00</span>
+                          </div>
+                          <a href="https://voltbay.com/p/pulse-x2-smartwatch" style="display:inline-block; padding:10px 22px; border:2px solid #ffd60a; border-radius:30px; font-size:13px; font-weight:bold; color:#ffd60a; text-transform:uppercase;">Grab Deal</a>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                  <!-- Product 4 -->
+                  <td class="col" width="50%" valign="top" style="padding:8px;">
+                    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#1d1d2d; border-radius:12px;">
+                      <tr>
+                        <td align="center" style="padding:24px 16px 8px 16px;">
+                          <div style="display:inline-block; background-color:#ff4d6d; color:#ffffff; font-family:Arial, sans-serif; font-size:12px; font-weight:bold; padding:4px 10px; border-radius:20px; margin-bottom:12px;">-40%</div>
+                          <div style="height:110px; line-height:110px; font-size:64px;">&#127925;</div>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td align="center" style="padding:0 16px 22px 16px; font-family:Arial, Helvetica, sans-serif;">
+                          <div style="font-size:16px; font-weight:bold; color:#ffffff; padding-bottom:4px;">BassPods Wireless Earbuds</div>
+                          <div style="font-size:13px; color:#8e8ea8; padding-bottom:10px;">Noise cancelling &middot; IPX5</div>
+                          <div style="padding-bottom:14px;">
+                            <span style="font-size:22px; font-weight:bold; color:#ffd60a;">$59.99</span>
+                            <span style="font-size:14px; color:#6c6c86; text-decoration:line-through; padding-left:6px;">$99.99</span>
+                          </div>
+                          <a href="https://voltbay.com/p/basspods-wireless" style="display:inline-block; padding:10px 22px; border:2px solid #ffd60a; border-radius:30px; font-size:13px; font-weight:bold; color:#ffd60a; text-transform:uppercase;">Grab Deal</a>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Category links -->
+          <tr>
+            <td align="center" class="px" style="padding:16px 40px 36px 40px; font-family:Arial, Helvetica, sans-serif; font-size:14px; font-weight:bold;">
+              <a href="https://voltbay.com/black-friday/headphones" style="color:#ffffff; padding:0 10px;">Headphones</a>
+              <span style="color:#33335a;">|</span>
+              <a href="https://voltbay.com/black-friday/laptops" style="color:#ffffff; padding:0 10px;">Laptops</a>
+              <span style="color:#33335a;">|</span>
+              <a href="https://voltbay.com/black-friday/smart-watches" style="color:#ffffff; padding:0 10px;">Smart Watches</a>
+            </td>
+          </tr>
+
+          <!-- Secondary CTA banner -->
+          <tr>
+            <td align="center" class="px" style="background-color:#ffd60a; padding:28px 40px; font-family:Arial, Helvetica, sans-serif;">
+              <div style="font-family:Arial Black, Arial, sans-serif; font-size:22px; font-weight:900; color:#0b0b12; text-transform:uppercase; padding-bottom:6px;">Once they&rsquo;re gone, they&rsquo;re gone</div>
+              <div style="font-size:14px; color:#3a3a1a; padding-bottom:18px;">Limited quantities on all doorbuster deals.</div>
+              <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td align="center" bgcolor="#0b0b12" style="border-radius:50px;">
+                    <a href="https://voltbay.com/black-friday" target="_blank" style="display:inline-block; padding:14px 40px; font-family:Arial, Helvetica, sans-serif; font-size:15px; font-weight:bold; color:#ffd60a; text-transform:uppercase; border-radius:50px;">
+                      See All Deals
+                    </a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Footer -->
+          <tr>
+            <td align="center" class="px" style="padding:28px 40px; font-family:Arial, Helvetica, sans-serif; font-size:12px; line-height:19px; color:#6c6c86;">
+              <p style="margin:0 0 10px 0;">
+                Prices valid while supplies last. Discounts shown are off regular VoltBay prices. See <a href="https://voltbay.com/black-friday/terms" style="color:#8e8ea8; text-decoration:underline;">offer terms</a> for details.
+              </p>
+              <p style="margin:0 0 10px 0;">
+                <a href="https://voltbay.com/account" style="color:#8e8ea8; text-decoration:underline;">My Account</a> &nbsp;&middot;&nbsp;
+                <a href="https://voltbay.com/help" style="color:#8e8ea8; text-decoration:underline;">Help</a> &nbsp;&middot;&nbsp;
+                <a href="https://voltbay.com/email/preferences" style="color:#8e8ea8; text-decoration:underline;">Email Preferences</a> &nbsp;&middot;&nbsp;
+                <a href="https://voltbay.com/email/unsubscribe" style="color:#8e8ea8; text-decoration:underline;">Unsubscribe</a>
+              </p>
+              <p style="margin:0;">&copy; 2026 VoltBay. All rights reserved.</p>
+            </td>
+          </tr>
+
+        </table>
+
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

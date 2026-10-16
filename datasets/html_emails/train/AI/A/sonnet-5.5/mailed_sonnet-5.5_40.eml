@@ -1,0 +1,205 @@
+From: Metricly <team@metricly.io>
+To: jordan.kim@example.com
+Subject: Your Metricly trial ends in 3 days
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en">
+<head>
+<meta charset=3D"utf-8">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1">
+<title>Your Metricly trial ends in 3 days</title>
+<style>
+  body { margin:0; padding:0; background-color:#F4F5FB; font-family: -apple-s=
+ystem, 'Segoe UI', Helvetica, Arial, sans-serif; color:#1E1B3A; }
+  .container { width:600px; max-width:100%; background-color:#FFFFFF; border-=
+radius:10px; }
+  .btn { display:inline-block; background-color:#6D4AFF; color:#FFFFFF !impor=
+tant; text-decoration:none; padding:15px 34px; font-size:16px; font-weight:60=
+0; border-radius:8px; }
+  @media only screen and (max-width:620px) {
+    .container { width:100% !important; border-radius:0 !important; }
+    .pad { padding-left:16px !important; padding-right:16px !important; }
+    .plan td, .plan th { font-size:12px !important; padding:8px 4px !importan=
+t; }
+  }
+</style>
+</head>
+<body>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" border=3D"0" style=3D"background-color:#F4F5FB;padding:24px 0;">
+<tr><td align=3D"center">
+<table role=3D"presentation" class=3D"container" width=3D"600" cellpadding=3D=
+"0" cellspacing=3D"0" border=3D"0">
+
+  <tr>
+    <td class=3D"pad" style=3D"padding:28px 40px 0 40px;">
+      <span style=3D"font-size:22px;font-weight:800;color:#6D4AFF;">Metricly<=
+/span>
+    </td>
+  </tr>
+
+  <tr>
+    <td class=3D"pad" style=3D"padding:22px 40px 8px 40px;">
+      <div style=3D"display:inline-block;background-color:#FFF1DB;color:#B453=
+09;font-size:12px;font-weight:700;padding:5px 12px;border-radius:20px;margin-=
+bottom:14px;">3 DAYS LEFT</div>
+      <h1 style=3D"margin:0 0 14px 0;font-size:28px;line-height:34px;color:#1=
+E1B3A;">Your trial ends on October 4</h1>
+      <p style=3D"margin:0 0 12px 0;font-size:15px;line-height:24px;color:#4B=
+4868;">Hi Jordan,</p>
+      <p style=3D"margin:0;font-size:15px;line-height:24px;color:#4B4868;">In=
+ the last 11 days your team connected 4 data sources and built 7 dashboards. =
+To keep them running without interruption, pick a plan before your trial ends=
+. After that, your workspace becomes read-only and data syncing pauses.</p>
+    </td>
+  </tr>
+
+  <tr>
+    <td class=3D"pad" style=3D"padding:22px 40px 6px 40px;">
+      <table role=3D"presentation" class=3D"plan" width=3D"100%" cellpadding=
+=3D"0" cellspacing=3D"0" border=3D"0" style=3D"border-collapse:collapse;font-=
+size:14px;line-height:20px;">
+        <tr>
+          <th align=3D"left" style=3D"padding:12px 8px;border-bottom:2px soli=
+d #E3E1F2;color:#7A779A;font-weight:600;font-size:12px;text-transform:upperca=
+se;"> </th>
+          <th align=3D"center" style=3D"padding:12px 8px;border-bottom:2px so=
+lid #E3E1F2;color:#1E1B3A;">Starter</th>
+          <th align=3D"center" style=3D"padding:12px 8px;border-bottom:2px so=
+lid #6D4AFF;background-color:#F1EDFF;color:#6D4AFF;">Pro<br><span style=3D"fo=
+nt-size:10px;font-weight:600;">MOST POPULAR</span></th>
+          <th align=3D"center" style=3D"padding:12px 8px;border-bottom:2px so=
+lid #E3E1F2;color:#1E1B3A;">Business</th>
+        </tr>
+        <tr>
+          <td style=3D"padding:12px 8px;border-bottom:1px solid #EDECF6;color=
+:#4B4868;">Price per month</td>
+          <td align=3D"center" style=3D"padding:12px 8px;border-bottom:1px so=
+lid #EDECF6;"><strong>$29</strong></td>
+          <td align=3D"center" style=3D"padding:12px 8px;border-bottom:1px so=
+lid #EDECF6;background-color:#F8F6FF;"><strong>$89</strong></td>
+          <td align=3D"center" style=3D"padding:12px 8px;border-bottom:1px so=
+lid #EDECF6;"><strong>$249</strong></td>
+        </tr>
+        <tr>
+          <td style=3D"padding:12px 8px;border-bottom:1px solid #EDECF6;color=
+:#4B4868;">Team members</td>
+          <td align=3D"center" style=3D"padding:12px 8px;border-bottom:1px so=
+lid #EDECF6;">3</td>
+          <td align=3D"center" style=3D"padding:12px 8px;border-bottom:1px so=
+lid #EDECF6;background-color:#F8F6FF;">15</td>
+          <td align=3D"center" style=3D"padding:12px 8px;border-bottom:1px so=
+lid #EDECF6;">Unlimited</td>
+        </tr>
+        <tr>
+          <td style=3D"padding:12px 8px;border-bottom:1px solid #EDECF6;color=
+:#4B4868;">Data sources</td>
+          <td align=3D"center" style=3D"padding:12px 8px;border-bottom:1px so=
+lid #EDECF6;">3</td>
+          <td align=3D"center" style=3D"padding:12px 8px;border-bottom:1px so=
+lid #EDECF6;background-color:#F8F6FF;">15</td>
+          <td align=3D"center" style=3D"padding:12px 8px;border-bottom:1px so=
+lid #EDECF6;">Unlimited</td>
+        </tr>
+        <tr>
+          <td style=3D"padding:12px 8px;border-bottom:1px solid #EDECF6;color=
+:#4B4868;">Dashboards</td>
+          <td align=3D"center" style=3D"padding:12px 8px;border-bottom:1px so=
+lid #EDECF6;">10</td>
+          <td align=3D"center" style=3D"padding:12px 8px;border-bottom:1px so=
+lid #EDECF6;background-color:#F8F6FF;">Unlimited</td>
+          <td align=3D"center" style=3D"padding:12px 8px;border-bottom:1px so=
+lid #EDECF6;">Unlimited</td>
+        </tr>
+        <tr>
+          <td style=3D"padding:12px 8px;border-bottom:1px solid #EDECF6;color=
+:#4B4868;">Data history</td>
+          <td align=3D"center" style=3D"padding:12px 8px;border-bottom:1px so=
+lid #EDECF6;">90 days</td>
+          <td align=3D"center" style=3D"padding:12px 8px;border-bottom:1px so=
+lid #EDECF6;background-color:#F8F6FF;">2 years</td>
+          <td align=3D"center" style=3D"padding:12px 8px;border-bottom:1px so=
+lid #EDECF6;">Unlimited</td>
+        </tr>
+        <tr>
+          <td style=3D"padding:12px 8px;border-bottom:1px solid #EDECF6;color=
+:#4B4868;">Scheduled reports</td>
+          <td align=3D"center" style=3D"padding:12px 8px;border-bottom:1px so=
+lid #EDECF6;color:#B0AECB;">&ndash;</td>
+          <td align=3D"center" style=3D"padding:12px 8px;border-bottom:1px so=
+lid #EDECF6;background-color:#F8F6FF;color:#6D4AFF;">&#10003;</td>
+          <td align=3D"center" style=3D"padding:12px 8px;border-bottom:1px so=
+lid #EDECF6;color:#6D4AFF;">&#10003;</td>
+        </tr>
+        <tr>
+          <td style=3D"padding:12px 8px;border-bottom:1px solid #EDECF6;color=
+:#4B4868;">SSO and audit log</td>
+          <td align=3D"center" style=3D"padding:12px 8px;border-bottom:1px so=
+lid #EDECF6;color:#B0AECB;">&ndash;</td>
+          <td align=3D"center" style=3D"padding:12px 8px;border-bottom:1px so=
+lid #EDECF6;background-color:#F8F6FF;color:#B0AECB;">&ndash;</td>
+          <td align=3D"center" style=3D"padding:12px 8px;border-bottom:1px so=
+lid #EDECF6;color:#6D4AFF;">&#10003;</td>
+        </tr>
+        <tr>
+          <td style=3D"padding:12px 8px;color:#4B4868;">Support</td>
+          <td align=3D"center" style=3D"padding:12px 8px;">Email</td>
+          <td align=3D"center" style=3D"padding:12px 8px;background-color:#F8=
+F6FF;">Priority</td>
+          <td align=3D"center" style=3D"padding:12px 8px;">Dedicated manager<=
+/td>
+        </tr>
+      </table>
+      <p style=3D"margin:10px 0 0 0;font-size:12px;color:#7A779A;">Prices sho=
+wn per month, billed annually. Monthly billing is available at checkout.</p>
+    </td>
+  </tr>
+
+  <tr>
+    <td class=3D"pad" align=3D"center" style=3D"padding:28px 40px 10px 40px;">
+      <a href=3D"https://metricly.us18.list-manage.com/track/click?u=3D393bfa=
+c3c601e3a0897dd3fe3&amp;id=3D094e8e891c&amp;e=3Dd8e506546b" class=3D"btn">Upg=
+rade my account</a>
+      <p style=3D"margin:14px 0 0 0;font-size:13px;color:#7A779A;">Need more =
+time or a custom plan? <a href=3D"https://metricly.us18.list-manage.com/track=
+/click?u=3D393bfac3c601e3a0897dd3fe3&amp;id=3D4587d5e53c&amp;e=3Dd8e506546b" =
+style=3D"color:#6D4AFF;">Talk to our team</a>.</p>
+    </td>
+  </tr>
+
+  <tr>
+    <td class=3D"pad" style=3D"padding:24px 40px 30px 40px;">
+      <p style=3D"margin:0;font-size:14px;line-height:22px;color:#4B4868;">Yo=
+ur data stays safe for 30 days after the trial ends, so you can upgrade at an=
+y time and pick up where you left off.</p>
+    </td>
+  </tr>
+
+  <tr>
+    <td class=3D"pad" align=3D"center" style=3D"background-color:#F9F9FD;padd=
+ing:22px 40px;border-radius:0 0 10px 10px;border-top:1px solid #ECEBF5;">
+      <p style=3D"margin:0 0 8px 0;font-size:12px;line-height:19px;color:#8A8=
+7A8;">Metricly Analytics Ltd., 22 Bishopsgate, London EC2N 4AG, United Kingdo=
+m</p>
+      <p style=3D"margin:0;font-size:12px;color:#8A87A8;"><a href=3D"https://=
+metricly.us18.list-manage.com/track/click?u=3D393bfac3c601e3a0897dd3fe3&amp;i=
+d=3D806a617a8d&amp;e=3Dd8e506546b" style=3D"color:#6D4AFF;">Email preferences=
+</a> &nbsp;|&nbsp; <a href=3D"https://metricly.us18.list-manage.com/track/cli=
+ck?u=3D393bfac3c601e3a0897dd3fe3&amp;id=3Da6cee69472&amp;e=3Dd8e506546b" styl=
+e=3D"color:#6D4AFF;">Unsubscribe</a></p>
+    </td>
+  </tr>
+
+</table>
+</td></tr>
+</table>
+<img src=3D"https://metricly.us18.list-manage.com/track/open.php?u=3D393bfac3=
+c601e3a0897dd3fe3&amp;id=3Da0d03e167e&amp;e=3Dd8e506546b" width=3D"1" height=
+=3D"1" border=3D"0" alt=3D"" style=3D"height:1px !important;width:1px !import=
+ant;border-width:0 !important;margin:0 !important;padding:0 !important"></bod=
+y>
+</html>

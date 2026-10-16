@@ -1,0 +1,79 @@
+From: Helix Mobile <noreply@helixmobile.org>
+To: customer@example.com
+Subject: Password changed successfully
+Date: Sat, 10 Oct 2026 07:31:58 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Password changed successfully</title>
+<style type="text/css">
+body { margin:0; padding:0; -webkit-text-size-adjust:100%; }
+table, td { border-collapse:collapse; }
+a { color:#5B3FD9; }
+@media only screen and (max-width:480px) {
+  .container { width:100% !important; }
+  .pad { padding-left:18px !important; padding-right:18px !important; }
+}
+</style>
+</head>
+<body style="margin:0; padding:0; background-color:#F5F5FA; font-family:Arial,Helvetica,sans-serif; color:#1E1E2A;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#F5F5FA;">
+  <tr>
+    <td align="center" style="padding:24px 10px;">
+      <table role="presentation" class="container" width="560" cellpadding="0" cellspacing="0" border="0" style="width:560px; background-color:#ffffff; border-radius:8px;">
+        <tr>
+          <td class="pad" style="padding:24px 28px 0 28px;">
+            <span style="font-size:19px; font-weight:bold; color:#5B3FD9;">helix<span style="color:#1E1E2A;">mobile</span></span>
+          </td>
+        </tr>
+        <tr>
+          <td class="pad" style="padding:22px 28px 6px 28px;">
+            <h1 style="margin:0 0 14px 0; font-size:21px; line-height:28px; color:#1E1E2A;">Your password has been changed</h1>
+            <p style="margin:0 0 14px 0; font-size:15px; line-height:23px; color:#4A4A5A;">Hello,</p>
+            <p style="margin:0 0 14px 0; font-size:15px; line-height:23px; color:#4A4A5A;">We are confirming that the password for your Helix Mobile account was changed on 10 October 2026 at 07:30 UTC.</p>
+            <p style="margin:0 0 14px 0; font-size:15px; line-height:23px; color:#4A4A5A;">You do not need to do anything else if this was you.</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="pad" style="padding:6px 28px 16px 28px;">
+            <table role="presentation" width="100%" cellpadding="12" cellspacing="0" border="0" style="background-color:#F3F1FF; border-radius:6px; font-size:14px; line-height:21px; color:#4A4A5A;">
+              <tr>
+                <td>
+                  <strong style="color:#1E1E2A;">Account:</strong> m.okafor@example.com<br/>
+                  <strong style="color:#1E1E2A;">Browser:</strong> Firefox on macOS<br/>
+                  <strong style="color:#1E1E2A;">Region:</strong> Warsaw, Poland (approximate)
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td class="pad" style="padding:4px 28px 26px 28px;">
+            <p style="margin:0 0 16px 0; font-size:15px; line-height:23px; color:#4A4A5A;"><strong>Did not change your password?</strong> Let us know from the Security page of your account. We will help you regain control and sign out other sessions.</p>
+            <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td bgcolor="#5B3FD9" style="border-radius:6px;">
+                  <a href="https://helixmobile.org/security" style="display:inline-block; padding:12px 22px; font-size:14px; font-weight:bold; color:#ffffff; text-decoration:none;">Go to Security settings</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td class="pad" style="padding:18px 28px; background-color:#FAFAFC; border-radius:0 0 8px 8px; border-top:1px solid #ECECF3;">
+            <p style="margin:0 0 6px 0; font-size:12px; line-height:18px; color:#7A7A8C;">This message was sent automatically to the email address on your account. Helix Mobile will never ask you for your password by email.</p>
+            <p style="margin:0; font-size:12px; line-height:18px; color:#7A7A8C;">Helix Mobile sp. z o.o., ul. Marszalkowska 84, 00-514 Warszawa, Poland</p>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+</body>
+</html>

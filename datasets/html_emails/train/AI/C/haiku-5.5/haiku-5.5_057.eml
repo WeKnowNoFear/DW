@@ -1,0 +1,74 @@
+From: Valu <noreply@valu.com>
+To: customer@example.com
+Subject: Пароль в Valu был изменён
+Date: Sat, 10 Oct 2026 10:05:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Пароль в Valu был изменён</title>
+  <style>
+    @media only screen and (max-width: 620px) {
+      .container { width: 100% !important; }
+      .px { padding-left: 16px !important; padding-right: 16px !important; }
+    }
+  </style>
+</head>
+<body style="margin:0; padding:0; background-color:#eef2f7;">
+  <div style="display:none; max-height:0; overflow:hidden;">Мы изменили пароль вашего аккаунта Valu</div>
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#eef2f7;">
+    <tr>
+      <td align="center" style="padding:24px 12px;">
+        <table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" style="width:600px; max-width:600px; background-color:#ffffff; border-radius:8px;">
+          <tr>
+            <td class="px" style="padding:28px 32px 0 32px; font-family:Helvetica, Arial, sans-serif; font-size:20px; font-weight:bold; color:#1d4ed8;">
+              Valu
+            </td>
+          </tr>
+          <tr>
+            <td class="px" style="padding:20px 32px 8px 32px; font-family:Helvetica, Arial, sans-serif; font-size:22px; font-weight:bold; color:#111827;">
+              Пароль был изменён
+            </td>
+          </tr>
+          <tr>
+            <td class="px" style="padding:8px 32px 16px 32px; font-family:Helvetica, Arial, sans-serif; font-size:15px; line-height:23px; color:#374151;">
+              <p style="margin:0 0 16px 0;">Здравствуйте, {{first_name}}!</p>
+              <p style="margin:0 0 16px 0;">Пароль для вашего аккаунта Valu был изменён {{change_date}} в {{change_time}}.</p>
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#f3f4f6; border-radius:6px;">
+                <tr>
+                  <td style="padding:14px 16px; font-family:Helvetica, Arial, sans-serif; font-size:14px; line-height:22px; color:#374151;">
+                    <strong>Аккаунт:</strong> {{email}}<br>
+                    <strong>Устройство:</strong> {{device}}<br>
+                    <strong>Примерное местоположение:</strong> {{location}}
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td class="px" style="padding:8px 32px 24px 32px; font-family:Helvetica, Arial, sans-serif; font-size:15px; line-height:23px; color:#374151;">
+              <p style="margin:0 0 16px 0;"><strong>Если это были не вы</strong>, срочно восстановите доступ. Ссылка действует 24 часа.</p>
+              <a href="https://valu.com/account/recover" target="_blank" style="display:inline-block; background-color:#1d4ed8; color:#ffffff; text-decoration:none; font-family:Helvetica, Arial, sans-serif; font-size:15px; font-weight:bold; padding:12px 24px; border-radius:6px;">Восстановить доступ</a>
+            </td>
+          </tr>
+          <tr>
+            <td class="px" style="padding:0 32px 28px 32px; font-family:Helvetica, Arial, sans-serif; font-size:14px; line-height:22px; color:#6b7280;">
+              Если это вы, ничего делать не нужно. Это письмо отправлено автоматически, отвечать на него не нужно.
+            </td>
+          </tr>
+          <tr>
+            <td class="px" style="padding:16px 32px; background-color:#f9fafb; border-radius:0 0 8px 8px; font-family:Helvetica, Arial, sans-serif; font-size:12px; line-height:18px; color:#9ca3af; text-align:center;">
+              Valu, платформа для фрилансеров &middot; <a href="https://valu.com/help" style="color:#9ca3af;">Помощь</a>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

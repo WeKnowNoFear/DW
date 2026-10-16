@@ -1,0 +1,148 @@
+From: BrewMaster <deals@brewmaster.com>
+To: customer@example.com
+Subject: 24 HOURS ONLY: 25% off every BrewMaster machine
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>BrewMaster Flash Sale - 25% Off</title>
+  <style>
+    body { margin: 0; padding: 0; background-color: #1a1210; }
+    table { border-collapse: collapse; }
+    img { border: 0; display: block; outline: none; text-decoration: none; height: auto; }
+    @media only screen and (max-width: 620px) {
+      .container { width: 100% !important; }
+      .px { padding-left: 22px !important; padding-right: 22px !important; }
+      .big { font-size: 64px !important; line-height: 68px !important; }
+      .product { display: block !important; width: 100% !important; padding: 0 0 18px 0 !important; }
+    }
+  </style>
+</head>
+<body style="margin:0; padding:0; background-color:#1a1210;">
+
+  <div style="display:none; max-height:0; overflow:hidden; mso-hide:all; font-size:1px; line-height:1px; color:#1a1210;">
+    Use code BREW25 at checkout. Ends in 24 hours &mdash; no extensions.
+  </div>
+
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#1a1210;">
+    <tr>
+      <td align="center" style="padding:24px 12px;">
+
+        <table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px; max-width:600px; background-color:#241915;">
+
+          <!-- Urgency bar -->
+          <tr>
+            <td align="center" style="background-color:#e8432d; padding:10px 20px; font-family:Arial, Helvetica, sans-serif; font-size:13px; font-weight:bold; letter-spacing:2px; text-transform:uppercase; color:#ffffff;">
+              &#9889; Flash sale &middot; Ends in 24 hours &#9889;
+            </td>
+          </tr>
+
+          <!-- Logo -->
+          <tr>
+            <td align="center" style="padding:26px 20px 0 20px;">
+              <a href="https://brewmaster.com" style="text-decoration:none; font-family:Georgia, 'Times New Roman', serif; font-size:24px; font-weight:bold; letter-spacing:3px; color:#f2c48d;">BREWMASTER</a>
+            </td>
+          </tr>
+
+          <!-- Hero -->
+          <tr>
+            <td align="center" class="px" style="padding:30px 40px 0 40px; font-family:Arial, Helvetica, sans-serif;">
+              <p style="margin:0; font-size:16px; letter-spacing:4px; text-transform:uppercase; color:#f2c48d;">Every machine</p>
+              <p class="big" style="margin:6px 0 0 0; font-family:Arial Black, Arial, Helvetica, sans-serif; font-size:88px; line-height:90px; font-weight:900; color:#ffffff;">25% OFF</p>
+              <p style="margin:14px 0 0 0; font-size:17px; line-height:26px; color:#d9c7b8;">
+                Espresso, drip, cold brew &mdash; the whole lineup. For one day only.
+              </p>
+            </td>
+          </tr>
+
+          <!-- Code -->
+          <tr>
+            <td align="center" class="px" style="padding:28px 40px 0 40px;">
+              <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="border:2px dashed #f2c48d; border-radius:8px;">
+                <tr>
+                  <td align="center" style="padding:14px 34px; font-family:Arial, Helvetica, sans-serif;">
+                    <p style="margin:0; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:#d9c7b8;">Use code at checkout</p>
+                    <p style="margin:4px 0 0 0; font-family:'Courier New', Courier, monospace; font-size:32px; font-weight:bold; letter-spacing:5px; color:#f2c48d;">BREW25</p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- CTA -->
+          <tr>
+            <td align="center" class="px" style="padding:28px 40px 0 40px;">
+              <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td bgcolor="#e8432d" style="border-radius:6px;">
+                    <a href="https://brewmaster.com/sale?code=BREW25" style="display:inline-block; padding:17px 48px; font-family:Arial, Helvetica, sans-serif; font-size:17px; font-weight:bold; letter-spacing:1px; text-transform:uppercase; color:#ffffff; text-decoration:none; border-radius:6px;">Shop the sale</a>
+                  </td>
+                </tr>
+              </table>
+              <p style="margin:14px 0 0 0; font-family:Arial, Helvetica, sans-serif; font-size:14px; color:#e8432d; font-weight:bold;">
+                &#9200; Ends Friday, October 2 at 6:00 AM ET
+              </p>
+            </td>
+          </tr>
+
+          <!-- Products -->
+          <tr>
+            <td class="px" style="padding:36px 30px 10px 30px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td class="product" width="33%" align="center" valign="top" style="padding:0 8px;">
+                    <a href="https://brewmaster.com/products/pro-espresso?code=BREW25"><img src="https://brewmaster.com/images/email/pro-espresso.png" width="160" alt="BrewMaster Pro Espresso" style="width:160px; max-width:100%; margin:0 auto; background-color:#2f221d;"></a>
+                    <p style="margin:12px 0 4px 0; font-family:Arial, Helvetica, sans-serif; font-size:15px; font-weight:bold; color:#ffffff;">Pro Espresso</p>
+                    <p style="margin:0; font-family:Arial, Helvetica, sans-serif; font-size:14px; color:#8f7d71;"><s>$599</s> &nbsp;<span style="color:#f2c48d; font-weight:bold;">$449</span></p>
+                  </td>
+                  <td class="product" width="33%" align="center" valign="top" style="padding:0 8px;">
+                    <a href="https://brewmaster.com/products/drip-elite?code=BREW25"><img src="https://brewmaster.com/images/email/drip-elite.png" width="160" alt="BrewMaster Drip Elite" style="width:160px; max-width:100%; margin:0 auto; background-color:#2f221d;"></a>
+                    <p style="margin:12px 0 4px 0; font-family:Arial, Helvetica, sans-serif; font-size:15px; font-weight:bold; color:#ffffff;">Drip Elite</p>
+                    <p style="margin:0; font-family:Arial, Helvetica, sans-serif; font-size:14px; color:#8f7d71;"><s>$199</s> &nbsp;<span style="color:#f2c48d; font-weight:bold;">$149</span></p>
+                  </td>
+                  <td class="product" width="33%" align="center" valign="top" style="padding:0 8px;">
+                    <a href="https://brewmaster.com/products/cold-brew-tower?code=BREW25"><img src="https://brewmaster.com/images/email/cold-brew-tower.png" width="160" alt="BrewMaster Cold Brew Tower" style="width:160px; max-width:100%; margin:0 auto; background-color:#2f221d;"></a>
+                    <p style="margin:12px 0 4px 0; font-family:Arial, Helvetica, sans-serif; font-size:15px; font-weight:bold; color:#ffffff;">Cold Brew Tower</p>
+                    <p style="margin:0; font-family:Arial, Helvetica, sans-serif; font-size:14px; color:#8f7d71;"><s>$249</s> &nbsp;<span style="color:#f2c48d; font-weight:bold;">$186</span></p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Perks -->
+          <tr>
+            <td align="center" class="px" style="padding:20px 40px 34px 40px; font-family:Arial, Helvetica, sans-serif; font-size:13px; line-height:20px; color:#bfa898;">
+              Free shipping on every machine &nbsp;&middot;&nbsp; 2-year warranty &nbsp;&middot;&nbsp; 30-day returns
+            </td>
+          </tr>
+
+          <!-- Footer -->
+          <tr>
+            <td class="px" align="center" style="background-color:#140d0b; padding:22px 36px; font-family:Arial, Helvetica, sans-serif; font-size:11px; line-height:18px; color:#7a6a60;">
+              <p style="margin:0 0 8px 0;">
+                Offer valid October 1, 2026 6:00 AM ET through October 2, 2026 6:00 AM ET on coffee machines at brewmaster.com only. Excludes accessories, beans, refurbished items and gift cards. Cannot be combined with other offers. One use per customer.
+              </p>
+              <p style="margin:0 0 8px 0;">
+                <a href="https://brewmaster.com/account/email-preferences" style="color:#a8968a; text-decoration:underline;">Email preferences</a> &nbsp;&middot;&nbsp;
+                <a href="https://brewmaster.com/unsubscribe" style="color:#a8968a; text-decoration:underline;">Unsubscribe</a> &nbsp;&middot;&nbsp;
+                <a href="https://brewmaster.com/privacy" style="color:#a8968a; text-decoration:underline;">Privacy</a>
+              </p>
+              <p style="margin:0;">BrewMaster Appliances &middot; 88 Grindstone Way &middot; Seattle, WA 98104</p>
+            </td>
+          </tr>
+
+        </table>
+
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

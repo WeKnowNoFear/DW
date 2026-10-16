@@ -1,0 +1,679 @@
+Return-Path: <users-return-27997-archive-asf-public=cust-asf.ponee.io@cloudstack.apache.org>
+X-Original-To: archive-asf-public-internal@cust-asf2.ponee.io
+Delivered-To: archive-asf-public-internal@cust-asf2.ponee.io
+Received: from cust-asf.ponee.io (cust-asf.ponee.io [163.172.22.183])
+	by cust-asf2.ponee.io (Postfix) with ESMTP id C44A6200C59
+	for <archive-asf-public-internal@cust-asf2.ponee.io>; Mon, 17 Apr 2017 22:40:18 +0200 (CEST)
+Received: by cust-asf.ponee.io (Postfix)
+	id C2C64160BAB; Mon, 17 Apr 2017 20:40:18 +0000 (UTC)
+Delivered-To: archive-asf-public@cust-asf.ponee.io
+Received: from mail.apache.org (hermes.apache.org [140.211.11.3])
+	by cust-asf.ponee.io (Postfix) with SMTP id 48BCC160B92
+	for <archive-asf-public@cust-asf.ponee.io>; Mon, 17 Apr 2017 22:40:17 +0200 (CEST)
+Received: (qmail 43073 invoked by uid 500); 17 Apr 2017 20:40:16 -0000
+Mailing-List: contact users-help@cloudstack.apache.org; run by ezmlm
+Precedence: bulk
+List-Help: <mailto:users-help@cloudstack.apache.org>
+List-Unsubscribe: <mailto:users-unsubscribe@cloudstack.apache.org>
+List-Post: <mailto:users@cloudstack.apache.org>
+List-Id: <users.cloudstack.apache.org>
+Reply-To: users@cloudstack.apache.org
+Delivered-To: mailing list users@cloudstack.apache.org
+Received: (qmail 43061 invoked by uid 99); 17 Apr 2017 20:40:15 -0000
+Received: from pnap-us-west-generic-nat.apache.org (HELO spamd3-us-west.apache.org) (209.188.14.142)
+    by apache.org (qpsmtpd/0.29) with ESMTP; Mon, 17 Apr 2017 20:40:15 +0000
+Received: from localhost (localhost [127.0.0.1])
+	by spamd3-us-west.apache.org (ASF Mail Server at spamd3-us-west.apache.org) with ESMTP id 680FF18FCE9
+	for <users@cloudstack.apache.org>; Mon, 17 Apr 2017 20:40:15 +0000 (UTC)
+X-Virus-Scanned: Debian amavisd-new at spamd3-us-west.apache.org
+X-Spam-Flag: NO
+X-Spam-Score: 2.953
+X-Spam-Level: **
+X-Spam-Status: No, score=2.953 tagged_above=-999 required=6.31
+	tests=[DKIM_SIGNED=0.1, DKIM_VALID=-0.1, HTML_MESSAGE=2,
+	HTML_OBFUSCATE_05_10=0.001, RCVD_IN_MSPIKE_H3=-0.01,
+	RCVD_IN_MSPIKE_WL=-0.01, SPF_SOFTFAIL=0.972] autolearn=disabled
+Authentication-Results: spamd3-us-west.apache.org (amavisd-new);
+	dkim=pass (2048-bit key) header.d=indiqus-com.20150623.gappssmtp.com
+Received: from mx1-lw-us.apache.org ([10.40.0.8])
+	by localhost (spamd3-us-west.apache.org [10.40.0.10]) (amavisd-new, port 10024)
+	with ESMTP id YK7xK-A5eqwa for <users@cloudstack.apache.org>;
+	Mon, 17 Apr 2017 20:40:13 +0000 (UTC)
+Received: from mail-oi0-f52.google.com (mail-oi0-f52.google.com [209.85.218.52])
+	by mx1-lw-us.apache.org (ASF Mail Server at mx1-lw-us.apache.org) with ESMTPS id 058A25F29C
+	for <users@cloudstack.apache.org>; Mon, 17 Apr 2017 20:40:12 +0000 (UTC)
+Received: by mail-oi0-f52.google.com with SMTP id x184so67146589oia.1
+        for <users@cloudstack.apache.org>; Mon, 17 Apr 2017 13:40:12 -0700 (PDT)
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=indiqus-com.20150623.gappssmtp.com; s=20150623;
+        h=mime-version:in-reply-to:references:from:date:message-id:subject:to;
+        bh=upWES0YvIT3eayqNrTPeAUNU3njcS5FC7OmJVdmt4+U=;
+        b=RcrDSfNsHQowy/A/ye1xd+A75ciGHsYGd84/vvQ14lzVfim5xmKe02iKLG2cXJ4YM/
+         PUX375Xr7nOoAjYWpm0rNlRnepl+tda8k2PowVJ9PMQVqIl0TZjHpYGDt2md1rffMoq/
+         AMgTeoq/TjiuMG+FicRbmQVdr1BwOieK6FF8U+Rso20/Hu26ThyL9Q48ycMmsYkl33ji
+         hSE8lsiMrITEbIFqgxTLgVXQa614ZGv1mcgOoXGg63zW7NgOZWeEL3X6O9RTQF0IFODl
+         IGuY+45XELk1b2gWsfBCLna7J5fSrw8d7YClI5TxdzZHrAnV68ONhivL31ttqHpRLnmm
+         avMw==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20161025;
+        h=x-gm-message-state:mime-version:in-reply-to:references:from:date
+         :message-id:subject:to;
+        bh=upWES0YvIT3eayqNrTPeAUNU3njcS5FC7OmJVdmt4+U=;
+        b=uALuUAwEOKMKRgNIseovVTGSkPZtkQIfoI2abz8Xl4yNrHm0sJ1jUnUmgo/5tejIzm
+         vgqlqlldeJdl9/Kv7DzNtbDPJQ9Fg1dJLuI8qKYqDnRbA2+Y006GhG8Fcj09knXuZAuA
+         IPv0LTDwkvENBMnfJRRNcvK5P36/XdtMbMWefZg0EqiEWf27YBWW8xJj+OWpZdMHRpOH
+         t7tjTuPIsY7uiiGtFvU/BkAQKUEsGwWsHB6mvap9wImpXu7sDU2PCg4OisqZs+HJO2Y8
+         wvVR1z31XtpzEzZgld2GdJKM7ZbcDNT8lvanUNvC27+VnGZ8Znb4CtcvgdWbSLFy3/3r
+         t98w==
+X-Gm-Message-State: AN3rC/6i3tIR9+5FRZ1FIwcfky0Dd3NGxgvPOAgbVtW9Dp49ogdoVb2t
+	8cDXSMq6KI8GTJf7jM/ljnr1cT31DBdB
+X-Received: by 10.157.49.43 with SMTP id e40mr6802503otc.164.1492461612185;
+ Mon, 17 Apr 2017 13:40:12 -0700 (PDT)
+MIME-Version: 1.0
+Received: by 10.157.29.6 with HTTP; Mon, 17 Apr 2017 13:40:10 -0700 (PDT)
+X-Originating-IP: [43.231.58.234]
+In-Reply-To: <CAPYP0QRha-fkr2aZCBXCvGyJoCyoODps7yNw1bFQJwN01aQTWA@mail.gmail.com>
+References: <1DE38545-C7CE-4F29-983F-AB73CF552C86@indiqus.com>
+ <BN6PR02MB33315D9F742CADFB4F49634FA9060@BN6PR02MB3331.namprd02.prod.outlook.com>
+ <9A284715-98AF-43A5-8B11-BAF63D8DF95F@indiqus.com> <BN6PR02MB333163F016AAEFD28E44F7C1A9060@BN6PR02MB3331.namprd02.prod.outlook.com>
+ <CAPYP0QRha-fkr2aZCBXCvGyJoCyoODps7yNw1bFQJwN01aQTWA@mail.gmail.com>
+From: Vivek Kumar <vivek.kumar@indiqus.com>
+Date: Tue, 18 Apr 2017 02:10:10 +0530
+Message-ID: <CAPYP0QRxmSpwGhSPERT7ie6oWQvCxq59DNFkoq9Oh99aEC59mA@mail.gmail.com>
+Subject: Re: Cloudstack VR does not resolve to DNS queries
+To: CloudStack Users Mailing list <users@cloudstack.apache.org>
+Content-Type: multipart/related; boundary=001a113e15a63cefe7054d62ccc9
+archived-at: Mon, 17 Apr 2017 20:40:19 -0000
+
+--001a113e15a63cefe7054d62ccc9
+Content-Type: multipart/alternative; boundary=001a113e15a63cefe4054d62ccc8
+
+--001a113e15a63cefe4054d62ccc8
+Content-Type: text/plain; charset=UTF-8
+
+Hello Simon,
+
+Thanks for the comment, i have tried to modify my cs_ip.py , but after
+reboot my router still  no luck, it stops working, i tried to paste these
+lines in my cs.ip.py. Correct me if there is another way to patch this
+because i never tried to patch these codes before.
+
+what i have replaced with original:
+https://github.com/myENA/cloudstack/blob/82a9aa0c18559026e20644ba32fa1aeb97f2b6a6/systemvm/patches/debian/config/opt/cloud/bin/cs_ip.py
+
+ any idea ?
+
+
+*Vivek Kumar*
+Virtualization and Cloud Consultant
+
+[image: http://www.indiqus.com/images/logo.jpg]  <http://www.indiqus.com/>
+*I*ndi*Q*us Technologies Pvt Ltd
+A-98, LGF, C.R.Park, New Delhi - 110019
+*O* +91 11 4055 1409 ( 24*7 Support HelpLine )| *M* +91 7503460090
+www.indiqus.com  <http://www.indiqus.com/>
+
+On Tue, Apr 18, 2017 at 1:00 AM, Vivek Kumar <vivek.kumar@indiqus.com>
+wrote:
+
+> Hello Simon,
+>
+> We are using ACS 4.7.1 with Xenserver 6.5 SP1.
+>
+> *Vivek Kumar*
+> Virtualization and Cloud Consultant
+>
+> [image: http://www.indiqus.com/images/logo.jpg]  <http://www.indiqus.com/>
+> *I*ndi*Q*us Technologies Pvt Ltd
+> A-98, LGF, C.R.Park, New Delhi - 110019
+> *O* +91 11 4055 1409 ( 24*7 Support HelpLine )| *M* +91 7503460090
+> www.indiqus.com  <http://www.indiqus.com/>
+>
+> On Tue, Apr 18, 2017 at 12:58 AM, Simon Weller <sweller@ena.com> wrote:
+>
+>> ok, we've run into this before. It's related to SNAT rules being put in
+>> out of order due to the wrong ip in the databag.  I believe it was patched
+>> fairly recently and may not be rolled into a release yet.
+>>
+>> What ACS release are you attempting to use?
+>>
+>>
+>> The fix is here I believe: https://github.com/my
+>> ENA/cloudstack/commit/82a9aa0c18559026e20644ba32fa1aeb97f2b6a6
+>>
+>>
+>> - Si
+>>
+>> ------------------------------
+>> *From:* Vivek Kumar <vivek.kumar@indiqus.com>
+>> *Sent:* Monday, April 17, 2017 8:48 AM
+>> *To:* users@cloudstack.apache.org
+>> *Subject:* Re: Cloudstack VR does not resolve to DNS queries
+>>
+>> Hello Simon,
+>>
+>> Yes we have checked that, actually this problem occurs when we configured
+>> a private gateway on this, earlier it was working fine, so the moment when
+>> we create a Private gateway and reboot our router, it stops working
+>> *Vivek Kumar*
+>> Virtualization and Cloud Consultant
+>>
+>>
+>>
+>> IndiQus Technologies Pvt Ltd
+>> A-98, LGF, C.R.Park, New Delhi - 110019
+>> 24x7 +91 11 4055 1409 | M +91 7503460090
+>> www.indiqus.com
+>> IndiQus - Cloud Computing Solutions & Consulting Service ...
+>> <http://www.indiqus.com/>
+>> www.indiqus.com
+>> IndiQus is India's foremost cloud computing one-stop shop which provides
+>> all the cloud solutions & cloud tools you need to run your business.
+>>
+>>
+>> On 17-Apr-2017, at 7:15 PM, Simon Weller <sweller@ena.com> wrote:
+>>
+>> Can you check the routing table on the VR? If you populated the internal
+>> dns box when you setup the zone, ACS will create a route pointing traffic
+>> to the inside interface. This will cause asymmetric routing and cause the
+>> firewall to drop packets.
+>>
+>> ------------------------------
+>> *From:* Vijay Sachdeva <vijay.sachdeva@indiqus.com>
+>> *Sent:* Sunday, April 16, 2017 11:23 PM
+>> *To:* users@cloudstack.apache.org
+>> *Subject:* Cloudstack VR does not resolve to DNS queries
+>>
+>> Dear Team,
+>>
+>> VR been created while creating a VPC, VR is not able to resolve any DNS
+>> queries made directly from VR itself. While I am able to reach 8.8.8.8 and
+>> 4.2.2.2 but while querying DNS services it says connection timed out.
+>>
+>> Any suggestions why?
+>>
+>>
+>> *Vijay Sachdeva Consultant - Cloud & Virtualisation*
+>>
+>>
+>> A-98, LGF, C.R.Park, New Delhi - 110019
+>> 24x7 011-40551409 | M +918826699409
+>> www.indiqus.com
+>> IndiQus - Cloud Computing Solutions & Consulting Service ...
+>> <http://www.indiqus.com/>
+>> www.indiqus.com
+>> IndiQus is India's foremost cloud computing one-stop shop which provides
+>> all the cloud solutions & cloud tools you need to run your business.
+>>
+>>
+>>
+>
+
+--001a113e15a63cefe4054d62ccc8
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+
+<div dir=3D"ltr">Hello Simon,<div><br></div><div>Thanks for the comment, i =
+have tried to modify my cs_ip.py , but after reboot my router still =C2=A0n=
+o luck, it stops working, i tried to paste these lines in my <a href=3D"htt=
+p://cs.ip.py">cs.ip.py</a>. Correct me if there is another way to patch thi=
+s because i never tried to patch these codes before.</div><div><br></div><d=
+iv>what i have replaced with original:=C2=A0<a href=3D"https://github.com/m=
+yENA/cloudstack/blob/82a9aa0c18559026e20644ba32fa1aeb97f2b6a6/systemvm/patc=
+hes/debian/config/opt/cloud/bin/cs_ip.py">https://github.com/myENA/cloudsta=
+ck/blob/82a9aa0c18559026e20644ba32fa1aeb97f2b6a6/systemvm/patches/debian/co=
+nfig/opt/cloud/bin/cs_ip.py</a></div><div><br></div><div>=C2=A0any idea ?</=
+div><div><br></div></div><div class=3D"gmail_extra"><br clear=3D"all"><div>=
+<div class=3D"gmail_signature" data-smartmail=3D"gmail_signature"><div dir=
+=3D"ltr"><div><div dir=3D"ltr"><p style=3D"font-size:12.8px"><b><span style=
+=3D"font-family:&#39;Trebuchet MS&#39;,sans-serif">Vivek Kumar</span></b><s=
+pan style=3D"font-family:Arial,sans-serif"><br></span><span style=3D"font-s=
+ize:10pt;font-family:&#39;Trebuchet MS&#39;,sans-serif;color:rgb(102,102,10=
+2)">Virtualization and Cloud Consultant</span><span style=3D"font-family:Ar=
+ial,sans-serif"><u></u><u></u></span></p><p style=3D"font-size:12.8px"><spa=
+n style=3D"font-size:6.5pt;font-family:Helvetica,sans-serif;color:black"><a=
+ href=3D"http://www.indiqus.com/" style=3D"color:rgb(17,85,204)" target=3D"=
+_blank"><span style=3D"text-decoration:none"><img border=3D"0" width=3D"120=
+" height=3D"30" src=3D"cid:image001.jpg@01D11715.475A5730" alt=3D"http://ww=
+w.indiqus.com/images/logo.jpg"></span>=C2=A0</a><br></span><b><span style=
+=3D"font-size:6.5pt;font-family:&#39;Trebuchet MS&#39;,sans-serif;color:rgb=
+(237,28,36)">I</span></b><span style=3D"font-size:10pt;font-family:&#39;Tre=
+buchet MS&#39;,sans-serif;color:rgb(102,102,102)">ndi</span><b><span style=
+=3D"font-size:6.5pt;font-family:&#39;Trebuchet MS&#39;,sans-serif;color:rgb=
+(237,28,36)">Q</span></b><span style=3D"font-size:10pt;font-family:&#39;Tre=
+buchet MS&#39;,sans-serif;color:rgb(102,102,102)">us Technologies Pvt Ltd</=
+span><span style=3D"font-size:6.5pt;font-family:Helvetica,sans-serif;color:=
+black">=C2=A0</span><span style=3D"font-size:6.5pt;font-family:Helvetica,sa=
+ns-serif;color:rgb(80,0,80)"><br></span><span style=3D"font-size:10pt;font-=
+family:&#39;Trebuchet MS&#39;,sans-serif;color:rgb(102,102,102)">A-98, LGF,=
+ C.R.Park, New Delhi - 110019</span><span style=3D"font-size:6.5pt;font-fam=
+ily:Helvetica,sans-serif;color:rgb(80,0,80)">=C2=A0<br></span><b><span styl=
+e=3D"font-size:10pt;font-family:&#39;Trebuchet MS&#39;,sans-serif;color:rgb=
+(237,28,36)">O</span></b><span style=3D"font-size:10pt;font-family:&#39;Tre=
+buchet MS&#39;,sans-serif;color:rgb(237,28,36)">=C2=A0</span><span style=3D=
+"font-size:10pt;font-family:&#39;Trebuchet MS&#39;,sans-serif;color:rgb(102=
+,102,102)">+91 11 4055 1409 ( 24*7 Support HelpLine )</span><span style=3D"=
+font-family:&#39;Trebuchet MS&#39;,sans-serif;color:rgb(204,204,204)">|</sp=
+an><span style=3D"font-size:6.5pt;font-family:Helvetica,sans-serif;color:bl=
+ack">=C2=A0</span><b><span style=3D"font-size:10pt;font-family:&#39;Trebuch=
+et MS&#39;,sans-serif;color:rgb(237,28,36)">M</span></b><span style=3D"font=
+-size:10pt;font-family:&#39;Trebuchet MS&#39;,sans-serif;color:rgb(237,28,3=
+6)">=C2=A0</span><span style=3D"font-size:10pt;font-family:&#39;Trebuchet M=
+S&#39;,sans-serif;color:rgb(102,102,102)">+91 7503460090</span><span style=
+=3D"font-size:6.5pt;font-family:Helvetica,sans-serif;color:black">=C2=A0</s=
+pan><span style=3D"font-size:6.5pt;font-family:Helvetica,sans-serif;color:r=
+gb(80,0,80)"><br><a href=3D"http://www.indiqus.com/" style=3D"color:rgb(17,=
+85,204)" target=3D"_blank"><span style=3D"font-size:10pt;font-family:&#39;T=
+rebuchet MS&#39;,sans-serif;color:rgb(102,102,102)">www.indiqus.com</span>=
+=C2=A0</a></span></p></div></div></div></div></div>
+<br><div class=3D"gmail_quote">On Tue, Apr 18, 2017 at 1:00 AM, Vivek Kumar=
+ <span dir=3D"ltr">&lt;<a href=3D"mailto:vivek.kumar@indiqus.com" target=3D=
+"_blank">vivek.kumar@indiqus.com</a>&gt;</span> wrote:<br><blockquote class=
+=3D"gmail_quote" style=3D"margin:0 0 0 .8ex;border-left:1px #ccc solid;padd=
+ing-left:1ex"><div dir=3D"ltr">Hello Simon,=C2=A0<div><br></div><div>We are=
+ using ACS 4.7.1 with Xenserver 6.5 SP1.</div></div><div class=3D"gmail_ext=
+ra"><br clear=3D"all"><div><div class=3D"m_2975673213184173069gmail_signatu=
+re" data-smartmail=3D"gmail_signature"><div dir=3D"ltr"><div><div dir=3D"lt=
+r"><span class=3D""><p style=3D"font-size:12.8px"><b><span style=3D"font-fa=
+mily:&#39;Trebuchet MS&#39;,sans-serif">Vivek Kumar</span></b><span style=
+=3D"font-family:Arial,sans-serif"><br></span><span style=3D"font-size:10pt;=
+font-family:&#39;Trebuchet MS&#39;,sans-serif;color:rgb(102,102,102)">Virtu=
+alization and Cloud Consultant</span><span style=3D"font-family:Arial,sans-=
+serif"><u></u><u></u></span></p></span><p style=3D"font-size:12.8px"><span =
+style=3D"font-size:6.5pt;font-family:Helvetica,sans-serif;color:black"><a h=
+ref=3D"http://www.indiqus.com/" style=3D"color:rgb(17,85,204)" target=3D"_b=
+lank"><span style=3D"text-decoration:none"><img border=3D"0" width=3D"120" =
+height=3D"30" src=3D"cid:image001.jpg@01D11715.475A5730" alt=3D"http://www.=
+indiqus.com/images/logo.jpg"></span>=C2=A0</a><br></span><span class=3D""><=
+b><span style=3D"font-size:6.5pt;font-family:&#39;Trebuchet MS&#39;,sans-se=
+rif;color:rgb(237,28,36)">I</span></b><span style=3D"font-size:10pt;font-fa=
+mily:&#39;Trebuchet MS&#39;,sans-serif;color:rgb(102,102,102)">ndi</span><b=
+><span style=3D"font-size:6.5pt;font-family:&#39;Trebuchet MS&#39;,sans-ser=
+if;color:rgb(237,28,36)">Q</span></b><span style=3D"font-size:10pt;font-fam=
+ily:&#39;Trebuchet MS&#39;,sans-serif;color:rgb(102,102,102)">us Technologi=
+es Pvt Ltd</span><span style=3D"font-size:6.5pt;font-family:Helvetica,sans-=
+serif;color:black">=C2=A0</span><span style=3D"font-size:6.5pt;font-family:=
+Helvetica,sans-serif;color:rgb(80,0,80)"><br></span><span style=3D"font-siz=
+e:10pt;font-family:&#39;Trebuchet MS&#39;,sans-serif;color:rgb(102,102,102)=
+">A-98, LGF, C.R.Park, New Delhi - 110019</span><span style=3D"font-size:6.=
+5pt;font-family:Helvetica,sans-serif;color:rgb(80,0,80)">=C2=A0<br></span><=
+/span><b><span style=3D"font-size:10pt;font-family:&#39;Trebuchet MS&#39;,s=
+ans-serif;color:rgb(237,28,36)">O</span></b><span style=3D"font-size:10pt;f=
+ont-family:&#39;Trebuchet MS&#39;,sans-serif;color:rgb(237,28,36)">=C2=A0</=
+span><span style=3D"font-size:10pt;font-family:&#39;Trebuchet MS&#39;,sans-=
+serif;color:rgb(102,102,102)">+91 11 4055 1409 ( 24*7 Support HelpLine )</s=
+pan><span style=3D"font-family:&#39;Trebuchet MS&#39;,sans-serif;color:rgb(=
+204,204,204)">|</span><span style=3D"font-size:6.5pt;font-family:Helvetica,=
+sans-serif;color:black">=C2=A0</span><b><span style=3D"font-size:10pt;font-=
+family:&#39;Trebuchet MS&#39;,sans-serif;color:rgb(237,28,36)">M</span></b>=
+<span style=3D"font-size:10pt;font-family:&#39;Trebuchet MS&#39;,sans-serif=
+;color:rgb(237,28,36)">=C2=A0</span><span style=3D"font-size:10pt;font-fami=
+ly:&#39;Trebuchet MS&#39;,sans-serif;color:rgb(102,102,102)">+91 7503460090=
+</span><span style=3D"font-size:6.5pt;font-family:Helvetica,sans-serif;colo=
+r:black">=C2=A0</span><span style=3D"font-size:6.5pt;font-family:Helvetica,=
+sans-serif;color:rgb(80,0,80)"><br><a href=3D"http://www.indiqus.com/" styl=
+e=3D"color:rgb(17,85,204)" target=3D"_blank"><span style=3D"font-size:10pt;=
+font-family:&#39;Trebuchet MS&#39;,sans-serif;color:rgb(102,102,102)">www.i=
+ndiqus.com</span>=C2=A0</a></span></p></div></div></div></div></div><div><d=
+iv class=3D"h5">
+<br><div class=3D"gmail_quote">On Tue, Apr 18, 2017 at 12:58 AM, Simon Well=
+er <span dir=3D"ltr">&lt;<a href=3D"mailto:sweller@ena.com" target=3D"_blan=
+k">sweller@ena.com</a>&gt;</span> wrote:<br><blockquote class=3D"gmail_quot=
+e" style=3D"margin:0 0 0 .8ex;border-left:1px #ccc solid;padding-left:1ex">
+
+
+
+
+<div dir=3D"ltr">
+<div id=3D"m_2975673213184173069m_-406005993559117826divtagdefaultwrapper" =
+style=3D"font-size:12pt;color:#000000;font-family:Calibri,Arial,Helvetica,s=
+ans-serif" dir=3D"ltr">
+<p><font face=3D"Calibri, Arial, Helvetica, sans-serif"><span style=3D"font=
+-size:12pt">ok, we&#39;ve run into this before. It&#39;s related to SNAT ru=
+les being put in out of order due to the wrong ip in the databag.=C2=A0 I b=
+elieve it was patched
+</span>fairly<span style=3D"font-size:12pt">=C2=A0recently and may not be r=
+olled into a release yet.=C2=A0</span></font><br>
+</p>
+<p><span style=3D"font-size:12pt;font-family:Calibri,Arial,Helvetica,sans-s=
+erif">What ACS=C2=A0</span><span style=3D"font-size:12pt;font-family:Calibr=
+i,Arial,Helvetica,sans-serif">r</span><span style=3D"font-size:12pt;font-fa=
+mily:Calibri,Arial,Helvetica,sans-serif">elease
+ are you attempting to use?</span><br>
+</p>
+<p><span style=3D"font-family:Calibri,Arial,Helvetica,sans-serif;font-size:=
+12pt"><br>
+</span></p>
+<p><span style=3D"font-family:Calibri,Arial,Helvetica,sans-serif;font-size:=
+12pt">The fix is here I believe</span><span style=3D"font-family:Calibri,Ar=
+ial,Helvetica,sans-serif;font-size:12pt">:=C2=A0</span><a href=3D"https://g=
+ithub.com/myENA/cloudstack/commit/82a9aa0c18559026e20644ba32fa1aeb97f2b6a6"=
+ class=3D"m_2975673213184173069m_-406005993559117826OWAAutoLink" id=3D"m_29=
+75673213184173069m_-406005993559117826LPlnk190060" style=3D"font-family:Cal=
+ibri,Arial,Helvetica,sans-serif;font-size:12pt" target=3D"_blank">https://g=
+ithub.com/my<wbr>ENA/cloudstack/commit/82a9aa0c<wbr>18559026e20644ba32fa1ae=
+b97f2b6<wbr>a6</a><br>
+</p>
+<p><br>
+</p>
+<p>- Si</p>
+<br>
+<div style=3D"color:rgb(0,0,0)">
+<hr style=3D"display:inline-block;width:98%">
+<div id=3D"m_2975673213184173069m_-406005993559117826divRplyFwdMsg" dir=3D"=
+ltr"><font face=3D"Calibri, sans-serif" color=3D"#000000" style=3D"font-siz=
+e:11pt"><b>From:</b> Vivek Kumar &lt;<a href=3D"mailto:vivek.kumar@indiqus.=
+com" target=3D"_blank">vivek.kumar@indiqus.com</a>&gt;<br>
+<b>Sent:</b> Monday, April 17, 2017 8:48 AM<br>
+<b>To:</b> <a href=3D"mailto:users@cloudstack.apache.org" target=3D"_blank"=
+>users@cloudstack.apache.org</a><br>
+<b>Subject:</b> Re: Cloudstack VR does not resolve to DNS queries</font>
+<div>=C2=A0</div>
+</div>
+<div>Hello Simon,
+<div><br>
+</div>
+<div><span>Yes we have checked that, actually this problem occurs when we c=
+onfigured a private gateway on this, earlier it was working fine, so the mo=
+ment when we create a Private gateway and reboot our router, it stops worki=
+ng=C2=A0<br>
+</span><div><span>
+<div style=3D"color:rgb(0,0,0);font-family:Helvetica;font-size:12px;font-st=
+yle:normal;font-weight:normal;letter-spacing:normal;text-align:start;text-i=
+ndent:0px;text-transform:none;white-space:normal;word-spacing:0px;word-wrap=
+:break-word">
+<div style=3D"color:rgb(0,0,0);letter-spacing:normal;text-align:start;text-=
+indent:0px;text-transform:none;white-space:normal;word-spacing:0px;word-wra=
+p:break-word">
+<div style=3D"word-wrap:break-word"><b>Vivek Kumar</b><br>
+Virtualization and Cloud Consultant<br>
+<br>
+</div>
+</div>
+</div>
+</span><span style=3D"color:rgb(0,0,0);font-family:Helvetica;font-size:12px=
+;font-style:normal;font-weight:normal;letter-spacing:normal;text-align:star=
+t;text-indent:0px;text-transform:none;white-space:normal;word-spacing:0px">=
+<span><br class=3D"m_2975673213184173069m_-406005993559117826Apple-intercha=
+nge-newline">
+<span><img height=3D"30" width=3D"120" id=3D"m_2975673213184173069m_-406005=
+9935591178265B7F89E4-E83D-445F-A79E-2A0847FA437E"></span><span style=3D"col=
+or:rgb(0,0,0);font-family:Helvetica;font-size:12px;font-style:normal;font-w=
+eight:normal;letter-spacing:normal;text-align:start;text-indent:0px;text-tr=
+ansform:none;white-space:normal;word-spacing:0px;float:none;display:inline!=
+important">=C2=A0</span><br style=3D"color:rgb(0,0,0);font-family:Helvetica=
+;font-size:12px;font-style:normal;font-weight:normal;letter-spacing:normal;=
+text-align:start;text-indent:0px;text-transform:none;white-space:normal;wor=
+d-spacing:0px">
+<span style=3D"color:rgb(0,0,0);font-family:Helvetica;font-size:12px;font-s=
+tyle:normal;font-weight:normal;letter-spacing:normal;text-align:start;text-=
+indent:0px;text-transform:none;white-space:normal;word-spacing:0px;float:no=
+ne;display:inline!important">I</span><span style=3D"color:rgb(0,0,0);font-f=
+amily:Helvetica;font-size:12px;font-style:normal;font-weight:normal;letter-=
+spacing:normal;text-align:start;text-indent:0px;text-transform:none;white-s=
+pace:normal;word-spacing:0px;float:none;display:inline!important">ndi</span=
+><span style=3D"color:rgb(0,0,0);font-family:Helvetica;font-size:12px;font-=
+style:normal;font-weight:normal;letter-spacing:normal;text-align:start;text=
+-indent:0px;text-transform:none;white-space:normal;word-spacing:0px;float:n=
+one;display:inline!important">Q</span><span style=3D"color:rgb(0,0,0);font-=
+family:Helvetica;font-size:12px;font-style:normal;font-weight:normal;letter=
+-spacing:normal;text-align:start;text-indent:0px;text-transform:none;white-=
+space:normal;word-spacing:0px;float:none;display:inline!important">us
+ Technologies Pvt Ltd</span><span style=3D"color:rgb(0,0,0);font-family:Hel=
+vetica;font-size:12px;font-style:normal;font-weight:normal;letter-spacing:n=
+ormal;text-align:start;text-indent:0px;text-transform:none;white-space:norm=
+al;word-spacing:0px;float:none;display:inline!important">=C2=A0</span><br s=
+tyle=3D"color:rgb(0,0,0);font-family:Helvetica;font-size:12px;font-style:no=
+rmal;font-weight:normal;letter-spacing:normal;text-align:start;text-indent:=
+0px;text-transform:none;white-space:normal;word-spacing:0px">
+<span style=3D"color:rgb(0,0,0);font-family:Helvetica;font-size:12px;font-s=
+tyle:normal;font-weight:normal;letter-spacing:normal;text-align:start;text-=
+indent:0px;text-transform:none;white-space:normal;word-spacing:0px;float:no=
+ne;display:inline!important">A-98,
+ LGF, C.R.Park, New Delhi - 110019</span><span style=3D"color:rgb(0,0,0);fo=
+nt-family:Helvetica;font-size:12px;font-style:normal;font-weight:normal;let=
+ter-spacing:normal;text-align:start;text-indent:0px;text-transform:none;whi=
+te-space:normal;word-spacing:0px;float:none;display:inline!important">=C2=
+=A0</span><br style=3D"color:rgb(0,0,0);font-family:Helvetica;font-size:12p=
+x;font-style:normal;font-weight:normal;letter-spacing:normal;text-align:sta=
+rt;text-indent:0px;text-transform:none;white-space:normal;word-spacing:0px"=
+>
+<span style=3D"color:rgb(0,0,0);font-family:Helvetica;font-size:12px;font-s=
+tyle:normal;font-weight:normal;letter-spacing:normal;text-align:start;text-=
+indent:0px;text-transform:none;white-space:normal;word-spacing:0px;float:no=
+ne;display:inline!important">24x7=C2=A0</span><span style=3D"color:rgb(0,0,=
+0);font-family:Helvetica;font-size:12px;font-style:normal;font-weight:norma=
+l;letter-spacing:normal;text-align:start;text-indent:0px;text-transform:non=
+e;white-space:normal;word-spacing:0px;float:none;display:inline!important">=
++91
+ 11 4055 1409<span class=3D"m_2975673213184173069m_-406005993559117826Apple=
+-converted-space">=C2=A0</span></span><span style=3D"color:rgb(0,0,0);font-=
+family:Helvetica;font-size:12px;font-style:normal;font-weight:normal;letter=
+-spacing:normal;text-align:start;text-indent:0px;text-transform:none;white-=
+space:normal;word-spacing:0px;float:none;display:inline!important">|</span>=
+<span style=3D"color:rgb(0,0,0);font-family:Helvetica;font-size:12px;font-s=
+tyle:normal;font-weight:normal;letter-spacing:normal;text-align:start;text-=
+indent:0px;text-transform:none;white-space:normal;word-spacing:0px;float:no=
+ne;display:inline!important">=C2=A0</span><span style=3D"color:rgb(0,0,0);f=
+ont-family:Helvetica;font-size:12px;font-style:normal;font-weight:normal;le=
+tter-spacing:normal;text-align:start;text-indent:0px;text-transform:none;wh=
+ite-space:normal;word-spacing:0px;float:none;display:inline!important">M</s=
+pan><span style=3D"color:rgb(0,0,0);font-family:Helvetica;font-size:12px;fo=
+nt-style:normal;font-weight:normal;letter-spacing:normal;text-align:start;t=
+ext-indent:0px;text-transform:none;white-space:normal;word-spacing:0px;floa=
+t:none;display:inline!important">=C2=A0</span><span style=3D"color:rgb(0,0,=
+0);font-family:Helvetica;font-size:12px;font-style:normal;font-weight:norma=
+l;letter-spacing:normal;text-align:start;text-indent:0px;text-transform:non=
+e;white-space:normal;word-spacing:0px;float:none;display:inline!important">=
++91
+ 7503460090</span><span style=3D"color:rgb(0,0,0);font-family:Helvetica;fon=
+t-size:12px;font-style:normal;font-weight:normal;letter-spacing:normal;text=
+-align:start;text-indent:0px;text-transform:none;white-space:normal;word-sp=
+acing:0px;float:none;display:inline!important">=C2=A0</span><br style=3D"co=
+lor:rgb(0,0,0);font-family:Helvetica;font-size:12px;font-style:normal;font-=
+weight:normal;letter-spacing:normal;text-align:start;text-indent:0px;text-t=
+ransform:none;white-space:normal;word-spacing:0px">
+<span style=3D"color:rgb(0,0,0);font-family:Helvetica;font-size:12px;font-s=
+tyle:normal;font-weight:normal;letter-spacing:normal;text-align:start;text-=
+indent:0px;text-transform:none;white-space:normal;word-spacing:0px;float:no=
+ne;display:inline!important"><a href=3D"http://www.indiqus.com" id=3D"m_297=
+5673213184173069m_-406005993559117826LPlnk165140" target=3D"_blank">www.ind=
+iqus.com</a></span>
+</span><span><div id=3D"m_2975673213184173069m_-406005993559117826LPBorder_=
+GT_14924561250970.7330436168993941" style=3D"margin-bottom:20px;overflow:au=
+to;width:100%;text-indent:0px">
+<table id=3D"m_2975673213184173069m_-406005993559117826LPContainer_14924561=
+250950.8318676567927199" cellspacing=3D"0" style=3D"width:90%;background-co=
+lor:rgb(255,255,255);overflow:auto;padding-top:20px;padding-bottom:20px;mar=
+gin-top:20px;border-top:1px dotted rgb(200,200,200);border-bottom:1px dotte=
+d rgb(200,200,200)">
+<tbody>
+<tr valign=3D"top" style=3D"border-spacing:0px">
+<td id=3D"m_2975673213184173069m_-406005993559117826TextCell_14924561250960=
+.6212869813668354" colspan=3D"2" style=3D"vertical-align:top;padding:0px;di=
+splay:table-cell">
+<div id=3D"m_2975673213184173069m_-406005993559117826LPRemovePreviewContain=
+er_14924561250960.6628552521277533"></div>
+<div id=3D"m_2975673213184173069m_-406005993559117826LPTitle_14924561250960=
+.05731618561571339" style=3D"color:rgb(0,120,215);font-weight:normal;font-s=
+ize:21px;font-family:wf_segoe-ui_light,&quot;Segoe UI Light&quot;,&quot;Seg=
+oe WP Light&quot;,&quot;Segoe UI&quot;,&quot;Segoe WP&quot;,Tahoma,Arial,sa=
+ns-serif;line-height:21px">
+<a id=3D"m_2975673213184173069m_-406005993559117826LPUrlAnchor_149245612509=
+60.6418531239162077" href=3D"http://www.indiqus.com/" style=3D"text-decorat=
+ion:none" target=3D"_blank">IndiQus - Cloud Computing Solutions &amp; Consu=
+lting Service ...</a></div>
+<div id=3D"m_2975673213184173069m_-406005993559117826LPMetadata_14924561250=
+970.13244338951246992" style=3D"margin:10px 0px 16px;color:rgb(102,102,102)=
+;font-weight:normal;font-family:wf_segoe-ui_normal,&quot;Segoe UI&quot;,&qu=
+ot;Segoe WP&quot;,Tahoma,Arial,sans-serif;font-size:14px;line-height:14px">
+<a href=3D"http://www.indiqus.com" target=3D"_blank">www.indiqus.com</a></d=
+iv>
+<div id=3D"m_2975673213184173069m_-406005993559117826LPDescription_14924561=
+250970.2976993262354004" style=3D"display:block;color:rgb(102,102,102);font=
+-weight:normal;font-family:wf_segoe-ui_normal,&quot;Segoe UI&quot;,&quot;Se=
+goe WP&quot;,Tahoma,Arial,sans-serif;font-size:14px;line-height:20px;max-he=
+ight:100px;overflow:hidden">
+IndiQus is India&#39;s foremost cloud computing one-stop shop which provide=
+s all the cloud solutions &amp; cloud tools you need to run your business.<=
+/div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<br>
+</span></span></div><span>
+<br>
+<div>
+<blockquote type=3D"cite">
+<div>On 17-Apr-2017, at 7:15 PM, Simon Weller &lt;<a href=3D"mailto:sweller=
+@ena.com" target=3D"_blank">sweller@ena.com</a>&gt; wrote:</div>
+<br class=3D"m_2975673213184173069m_-406005993559117826Apple-interchange-ne=
+wline">
+<div>
+<div id=3D"m_2975673213184173069m_-406005993559117826divtagdefaultwrapper" =
+dir=3D"ltr" style=3D"font-style:normal;font-weight:normal;letter-spacing:no=
+rmal;text-align:start;text-indent:0px;text-transform:none;white-space:norma=
+l;word-spacing:0px;font-size:12pt;font-family:Calibri,Arial,Helvetica,sans-=
+serif">
+<div style=3D"margin-top:0px;margin-bottom:0px">Can you check the routing t=
+able on the VR? If you populated the internal dns box when you setup the zo=
+ne, ACS will create a route pointing traffic to the inside interface. This =
+will cause asymmetric routing
+ and cause the firewall to drop packets.</div>
+<br>
+<div>
+<hr style=3D"display:inline-block;width:1194.609375px">
+<div id=3D"m_2975673213184173069m_-406005993559117826divRplyFwdMsg" dir=3D"=
+ltr"><font face=3D"Calibri, sans-serif" style=3D"font-size:11pt"><b>From:</=
+b><span class=3D"m_2975673213184173069m_-406005993559117826Apple-converted-=
+space">=C2=A0</span>Vijay Sachdeva &lt;<a href=3D"mailto:vijay.sachdeva@ind=
+iqus.com" target=3D"_blank">vijay.sachdeva@indiqus.com</a>&gt;<br>
+<b>Sent:</b><span class=3D"m_2975673213184173069m_-406005993559117826Apple-=
+converted-space">=C2=A0</span>Sunday, April 16, 2017 11:23 PM<br>
+<b>To:</b><span class=3D"m_2975673213184173069m_-406005993559117826Apple-co=
+nverted-space">=C2=A0</span><a href=3D"mailto:users@cloudstack.apache.org" =
+target=3D"_blank">users@cloudstack.apache.or<wbr>g</a><br>
+<b>Subject:</b><span class=3D"m_2975673213184173069m_-406005993559117826App=
+le-converted-space">=C2=A0</span>Cloudstack VR does not resolve to DNS quer=
+ies</font>
+<div>=C2=A0</div>
+</div>
+<div>Dear Team,
+<div><br>
+</div>
+<div>VR been created while creating a VPC, VR is not able to resolve any DN=
+S queries made directly from VR itself. While I am able to reach 8.8.8.8 an=
+d 4.2.2.2 but while querying DNS services it says connection timed out.</di=
+v>
+<div><br>
+</div>
+<div>Any suggestions why?<br>
+<div>
+<div style=3D"font-family:Helvetica;font-size:12px;font-style:normal;font-w=
+eight:normal;letter-spacing:normal;text-align:start;text-indent:0px;text-tr=
+ansform:none;white-space:normal;word-spacing:0px">
+<br class=3D"m_2975673213184173069m_-406005993559117826Apple-interchange-ne=
+wline">
+<b>Vijay Sachdeva<br>
+Consultant - Cloud &amp; Virtualisation</b></div>
+<br class=3D"m_2975673213184173069m_-406005993559117826Apple-interchange-ne=
+wline" style=3D"font-family:Helvetica;font-size:12px;font-style:normal;font=
+-weight:normal;letter-spacing:normal;text-align:start;text-indent:0px;text-=
+transform:none;white-space:normal;word-spacing:0px">
+<span style=3D"font-family:Helvetica;font-size:12px;font-style:normal;font-=
+weight:normal;letter-spacing:normal;text-align:start;text-indent:0px;text-t=
+ransform:none;white-space:normal;word-spacing:0px"><span><span><span></span=
+><br style=3D"font-family:Helvetica;font-size:12px;font-style:normal;font-w=
+eight:normal;letter-spacing:normal;text-align:start;text-indent:0px;text-tr=
+ansform:none;white-space:normal;word-spacing:0px">
+<span style=3D"font-family:Helvetica;font-size:12px;font-style:normal;font-=
+weight:normal;letter-spacing:normal;text-align:start;text-indent:0px;text-t=
+ransform:none;white-space:normal;word-spacing:0px;float:none;display:inline=
+!important">A-98,
+ LGF, C.R.Park, New Delhi -=C2=A0110019=C2=A0</span><br style=3D"font-famil=
+y:Helvetica;font-size:12px;font-style:normal;font-weight:normal;letter-spac=
+ing:normal;text-align:start;text-indent:0px;text-transform:none;white-space=
+:normal;word-spacing:0px">
+<span style=3D"font-family:Helvetica;font-size:12px;font-style:normal;font-=
+weight:normal;letter-spacing:normal;text-align:start;text-indent:0px;text-t=
+ransform:none;white-space:normal;word-spacing:0px;float:none;display:inline=
+!important">24x7
+ 011-40551409 | M +918826699409</span><br style=3D"font-family:Helvetica;fo=
+nt-size:12px;font-style:normal;font-weight:normal;letter-spacing:normal;tex=
+t-align:start;text-indent:0px;text-transform:none;white-space:normal;word-s=
+pacing:0px">
+<span style=3D"font-family:Helvetica;font-size:12px;font-style:normal;font-=
+weight:normal;letter-spacing:normal;text-align:start;text-indent:0px;text-t=
+ransform:none;white-space:normal;word-spacing:0px;float:none;display:inline=
+!important"><a href=3D"http://www.indiqus.com/" id=3D"m_2975673213184173069=
+m_-406005993559117826LPlnk612949" target=3D"_blank">www.indiqus.com</a>=C2=
+=A0</span>
+<div id=3D"m_2975673213184173069m_-406005993559117826LPBorder_GT_1492436690=
+9800.4916572379194095" style=3D"margin-bottom:20px;overflow:auto;width:1219=
+px;text-indent:0px">
+<table id=3D"m_2975673213184173069m_-406005993559117826LPContainer_14924366=
+909780.32157279835696406" cellspacing=3D"0" style=3D"width:1097.09375px;bac=
+kground-color:rgb(255,255,255);overflow:auto;padding-top:20px;padding-botto=
+m:20px;margin-top:20px;border-top-width:1px;border-top-style:dotted;border-=
+top-color:rgb(200,200,200);border-bottom-width:1px;border-bottom-style:dott=
+ed;border-bottom-color:rgb(200,200,200)">
+<tbody>
+<tr valign=3D"top" style=3D"border-spacing:0px">
+<td id=3D"m_2975673213184173069m_-406005993559117826TextCell_14924366909790=
+.00020001325342811072" colspan=3D"2" style=3D"vertical-align:top;padding:0p=
+x;display:table-cell">
+<div id=3D"m_2975673213184173069m_-406005993559117826LPRemovePreviewContain=
+er_14924366909790.24313645938183703"></div>
+<div id=3D"m_2975673213184173069m_-406005993559117826LPTitle_14924366909790=
+.6278836268844328" style=3D"color:rgb(0,120,215);font-weight:normal;font-si=
+ze:21px;font-family:wf_segoe-ui_light,&#39;Segoe UI Light&#39;,&#39;Segoe W=
+P Light&#39;,&#39;Segoe UI&#39;,&#39;Segoe WP&#39;,Tahoma,Arial,sans-serif;=
+line-height:21px">
+<a id=3D"m_2975673213184173069m_-406005993559117826LPUrlAnchor_149243669097=
+90.7909871736712593" href=3D"http://www.indiqus.com/" style=3D"text-decorat=
+ion:none" target=3D"_blank">IndiQus - Cloud Computing Solutions &amp; Consu=
+lting Service ...</a></div>
+<div id=3D"m_2975673213184173069m_-406005993559117826LPMetadata_14924366909=
+790.6152071271483761" style=3D"margin:10px 0px 16px;color:rgb(102,102,102);=
+font-weight:normal;font-family:wf_segoe-ui_normal,&#39;Segoe UI&#39;,&#39;S=
+egoe WP&#39;,Tahoma,Arial,sans-serif;font-size:14px;line-height:14px">
+<a href=3D"http://www.indiqus.com/" target=3D"_blank">www.indiqus.com</a></=
+div>
+<div id=3D"m_2975673213184173069m_-406005993559117826LPDescription_14924366=
+909800.31005662682306623" style=3D"display:block;color:rgb(102,102,102);fon=
+t-weight:normal;font-family:wf_segoe-ui_normal,&#39;Segoe UI&#39;,&#39;Sego=
+e WP&#39;,Tahoma,Arial,sans-serif;font-size:14px;line-height:20px;max-heigh=
+t:100px;overflow:hidden">
+IndiQus is India&#39;s foremost cloud computing one-stop shop which provide=
+s all the cloud solutions &amp; cloud tools you need to run your business.<=
+/div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</span></span></span></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</blockquote>
+</div>
+<br>
+</span></div>
+</div>
+</div>
+</div>
+</div>
+
+</blockquote></div><br></div></div></div>
+</blockquote></div><br></div>
+
+--001a113e15a63cefe4054d62ccc8--
+
+--001a113e15a63cefe7054d62ccc9--
+
+

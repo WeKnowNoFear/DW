@@ -1,0 +1,88 @@
+From: Velkai <noreply@velkai.io>
+To: customer@example.com
+Subject: Introducing Boards: plan your team's work in one view
+Date: Tue, 13 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>Introducing Boards</title>
+</head>
+<body style="margin:0;padding:0;background-color:#EEF2FF;">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;">Kanban, timeline and workload views now live in one place. Here is what is new in Velkai.</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#EEF2FF;">
+<tr>
+<td align="center" style="padding:24px 12px;">
+<table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:600px;background-color:#FFFFFF;border-radius:10px;">
+<tr>
+<td style="padding:28px 32px 16px 32px;font-family:Arial,Helvetica,sans-serif;font-size:18px;font-weight:bold;color:#3730A3;">Velkai</td>
+</tr>
+<tr>
+<td style="padding:0 32px;font-family:Arial,Helvetica,sans-serif;font-size:30px;line-height:36px;font-weight:bold;color:#111827;">Introducing Boards</td>
+</tr>
+<tr>
+<td style="padding:14px 32px 0 32px;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:24px;color:#4B5563;">
+Hi {{first_name}}, we have been listening to teams who juggle several views of the same work. Boards brings them together. See the status of every task, the timeline of every project and the load on every person without switching tabs.
+</td>
+</tr>
+<tr>
+<td style="padding:28px 32px 0 32px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+<tr>
+<td style="padding:16px;background-color:#F5F3FF;border-radius:8px;font-family:Arial,Helvetica,sans-serif;">
+<div style="font-size:16px;font-weight:bold;color:#3730A3;margin-bottom:6px;">Kanban that stays in sync</div>
+<div style="font-size:14px;line-height:21px;color:#4B5563;">Drag a card and the due date, owner and status update everywhere it appears.</div>
+</td>
+</tr>
+<tr><td style="height:12px;line-height:12px;font-size:12px;">&nbsp;</td></tr>
+<tr>
+<td style="padding:16px;background-color:#F5F3FF;border-radius:8px;font-family:Arial,Helvetica,sans-serif;">
+<div style="font-size:16px;font-weight:bold;color:#3730A3;margin-bottom:6px;">Workload at a glance</div>
+<div style="font-size:14px;line-height:21px;color:#4B5563;">See who is overloaded this week before a deadline slips.</div>
+</td>
+</tr>
+<tr><td style="height:12px;line-height:12px;font-size:12px;">&nbsp;</td></tr>
+<tr>
+<td style="padding:16px;background-color:#F5F3FF;border-radius:8px;font-family:Arial,Helvetica,sans-serif;">
+<div style="font-size:16px;font-weight:bold;color:#3730A3;margin-bottom:6px;">Shared timelines</div>
+<div style="font-size:14px;line-height:21px;color:#4B5563;">Share a read-only link with stakeholders who do not have a seat.</div>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td align="left" style="padding:28px 32px;">
+<table role="presentation" cellpadding="0" cellspacing="0" border="0">
+<tr>
+<td align="center" bgcolor="#4F46E5" style="border-radius:6px;">
+<a href="https://velkai.io/boards" target="_blank" style="display:inline-block;padding:13px 26px;font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:#FFFFFF;text-decoration:none;">Try Boards now</a>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td style="padding:0 32px 28px 32px;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:21px;color:#4B5563;">
+Boards is available on every plan. Read the <a href="https://velkai.io/blog/boards" style="color:#4F46E5;">full guide</a> or reply to this email with your questions.
+</td>
+</tr>
+<tr>
+<td style="padding:20px 32px;background-color:#F9FAFB;border-radius:0 0 10px 10px;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:18px;color:#6B7280;">
+You received this email because you have a Velkai account.<br>
+{{company_address}}<br>
+<a href="https://velkai.io/unsubscribe" style="color:#6B7280;">Unsubscribe</a> &middot; <a href="https://velkai.io/account/preferences" style="color:#6B7280;">Update preferences</a>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</body>
+</html>

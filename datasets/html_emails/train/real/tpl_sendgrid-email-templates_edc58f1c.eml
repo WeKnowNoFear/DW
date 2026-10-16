@@ -1,0 +1,360 @@
+From: newsletter@raw.githubusercontent.com
+Subject: Weekly Digest
+X-Source-URL: =?utf-8?q?https=3A//raw=2Egithubusercontent=2Ecom/sendgrid/ema?=
+ =?utf-8?q?il-templates/12f459a7848761c7dba024a5431c0ce468aca82d/merriweathe?=
+ =?utf-8?q?r-templates/digest=2Ehtml?=
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<!DOCTYPE html>
+<html>
+<head>
+
+  <meta charset=3D"utf-8">
+  <meta http-equiv=3D"x-ua-compatible" content=3D"ie=3Dedge">
+  <title>Weekly Digest</title>
+  <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1">
+  <style type=3D"text/css">
+  /**
+   * Google webfonts. Recommended to include the .woff version for cross-clie=
+nt compatibility.
+   */
+  @media screen {
+    @font-face {
+      font-family: 'Merriweather';
+      font-style: normal;
+      font-weight: 400;
+      src: local('Merriweather'), local('Merriweather'), url(http://fonts.gst=
+atic.com/s/merriweather/v8/ZvcMqxEwPfh2qDWBPxn6nmB7wJ9CoPCp9n30ZBThZ1I.woff) =
+format('woff');
+    }
+
+    @font-face {
+      font-family: 'Merriweather Bold';
+      font-style: normal;
+      font-weight: 700;
+      src: local('Merriweather Bold'), local('Merriweather-Bold'), url(http:/=
+/fonts.gstatic.com/s/merriweather/v8/ZvcMqxEwPfh2qDWBPxn6nhAPw1J91axKNXP_-QX9=
+CC8.woff) format('woff');
+    }
+  }
+
+  /**
+   * Avoid browser level font resizing.
+   * 1. Windows Mobile
+   * 2. iOS / OSX
+   */
+  body,
+  table,
+  td,
+  a {
+    -ms-text-size-adjust: 100%; /* 1 */
+    -webkit-text-size-adjust: 100%; /* 2 */
+  }
+
+  /**
+   * Remove extra space added to tables and cells in Outlook.
+   */
+  table,
+  td {
+    mso-table-rspace: 0pt;
+    mso-table-lspace: 0pt;
+  }
+
+  /**
+   * Better fluid images in Internet Explorer.
+   */
+  img {
+    -ms-interpolation-mode: bicubic;
+  }
+
+  /**
+   * Remove blue links for iOS devices.
+   */
+  a[x-apple-data-detectors] {
+    font-family: inherit !important;
+    font-size: inherit !important;
+    font-weight: inherit !important;
+    line-height: inherit !important;
+    color: inherit !important;
+    text-decoration: none !important;
+  }
+
+  /**
+   * Fix centering issues in Android 4.4.
+   */
+  div[style*=3D"margin: 16px 0;"] {
+    margin: 0 !important;
+  }
+
+  body {
+    width: 100% !important;
+    height: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  /**
+   * Collapse table borders to avoid space between cells.
+   */
+  table {
+    border-collapse: collapse !important;
+  }
+
+  a {
+    color: #CC7953;
+  }
+
+  img {
+    height: auto;
+    line-height: 100%;
+    text-decoration: none;
+    border: 0;
+    outline: none;
+  }
+  </style>
+
+</head>
+<body style=3D"background-color: #D2C7BA;">
+
+  <!-- start preheader -->
+  <div class=3D"preheader" style=3D"display: none; max-width: 0; max-height: =
+0; overflow: hidden; font-size: 1px; line-height: 1px; color: #fff; opacity: =
+0;">
+    A preheader is the short summary text that follows the subject line when =
+an email is viewed in the inbox.
+  </div>
+  <!-- end preheader -->
+
+  <!-- start body -->
+  <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%">
+
+    <!-- start logo -->
+    <tr>
+      <td align=3D"center" bgcolor=3D"#D2C7BA">
+        <!--[if (gte mso 9)|(IE)]>
+        <table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D=
+"0" width=3D"600">
+        <tr>
+        <td align=3D"center" valign=3D"top" width=3D"600">
+        <![endif]-->
+        <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%=
+" style=3D"max-width: 600px;">
+          <tr>
+            <td align=3D"center" valign=3D"top" style=3D"padding: 36px 24px;">
+              <a href=3D"https://sendgrid.com" target=3D"_blank" style=3D"dis=
+play: inline-block;">
+                <img src=3D"./img/paste-logo-light@2x.png" alt=3D"Logo" borde=
+r=3D"0" width=3D"48" style=3D"display: block; width: 48px; max-width: 48px; m=
+in-width: 48px;">
+              </a>
+            </td>
+          </tr>
+        </table>
+        <!--[if (gte mso 9)|(IE)]>
+        </td>
+        </tr>
+        </table>
+        <![endif]-->
+      </td>
+    </tr>
+    <!-- end logo -->
+
+    <!-- start hero -->
+    <tr>
+      <td align=3D"center" bgcolor=3D"#D2C7BA">
+        <!--[if (gte mso 9)|(IE)]>
+        <table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D=
+"0" width=3D"600">
+        <tr>
+        <td align=3D"center" valign=3D"top" width=3D"600">
+        <![endif]-->
+        <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%=
+" style=3D"max-width: 600px;">
+          <tr>
+            <td align=3D"left" bgcolor=3D"#ffffff" style=3D"padding: 36px 24p=
+x 0; font-family: 'Merriweather Bold', serif; border-top: 5px solid #69BCB1;">
+              <h1 style=3D"margin: 0; font-size: 32px; font-weight: 700; lett=
+er-spacing: -1px; line-height: 48px;">Weekly Digest</h1>
+            </td>
+          </tr>
+        </table>
+        <!--[if (gte mso 9)|(IE)]>
+        </td>
+        </tr>
+        </table>
+        <![endif]-->
+      </td>
+    </tr>
+    <!-- end hero -->
+
+    <!-- start copy block -->
+    <tr>
+      <td align=3D"center" bgcolor=3D"#D2C7BA">
+        <!--[if (gte mso 9)|(IE)]>
+        <table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D=
+"0" width=3D"600">
+        <tr>
+        <td align=3D"center" valign=3D"top" width=3D"600">
+        <![endif]-->
+        <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%=
+" style=3D"max-width: 600px;">
+
+          <!-- start copy -->
+          <tr>
+            <td align=3D"left" bgcolor=3D"#ffffff" style=3D"padding: 24px; fo=
+nt-family: 'Merriweather', serif; font-size: 16px; line-height: 24px; border-=
+radius: 0 0 2px 2px;">
+              <p style=3D"margin: 0;">Best practices transparent progress her=
+ body her rights effective altruism. Strategize policymaker green space desig=
+n thinking relief contextualize.</p>
+            </td>
+          </tr>
+          <!-- end copy -->
+
+          <!-- start list -->
+          <tr>
+            <td align=3D"left" bgcolor=3D"#ffffff" style=3D"padding: 24px; fo=
+nt-family: 'Merriweather', serif; font-size: 16px; line-height: 24px;">
+              <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%">
+                <tr>
+                  <td align=3D"left" bgcolor=3D"#ffffff" valign=3D"top">
+                    <img src=3D"http://via.placeholder.com/100x100" style=3D"=
+display: block; border-radius: 50%;">
+                  </td>
+                  <td align=3D"left" bgcolor=3D"#ffffff" valign=3D"top" style=
+=3D"padding-left: 12px;">
+                    <p style=3D"margin: 0;">Youth; save the world co-creation=
+ sustainable the. Problem-solvers save the world empower communities parse co=
+llaborative consumption storytelling.</p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <!-- end list -->
+
+          <!-- start list -->
+          <tr>
+            <td align=3D"left" bgcolor=3D"#ffffff" style=3D"padding: 24px; fo=
+nt-family: 'Merriweather', serif; font-size: 16px; line-height: 24px;">
+              <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%">
+                <tr>
+                  <td align=3D"left" bgcolor=3D"#ffffff" valign=3D"top">
+                    <img src=3D"http://via.placeholder.com/100x100" style=3D"=
+display: block; border-radius: 50%;">
+                  </td>
+                  <td align=3D"left" bgcolor=3D"#ffffff" valign=3D"top" style=
+=3D"padding-left: 12px;">
+                    <p style=3D"margin: 0;">Shared unit of analysis, compelli=
+ng state of play scalable because change-makers boots on the ground. Big data=
+ shared value framework.</p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <!-- end list -->
+
+          <!-- start button -->
+          <tr>
+            <td align=3D"left" bgcolor=3D"#ffffff">
+              <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%">
+                <tr>
+                  <td align=3D"center" bgcolor=3D"#ffffff" style=3D"padding: =
+12px;">
+                    <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0">
+                      <tr>
+                        <td align=3D"center" bgcolor=3D"#CC7953" style=3D"bor=
+der-radius: 6px;">
+                          <a href=3D"https://sendgrid.com" target=3D"_blank" =
+style=3D"display: inline-block; padding: 16px 36px; font-family: 'Merriweathe=
+r', serif; font-size: 16px; color: #ffffff; text-decoration: none; border-rad=
+ius: 6px;">Read More Awesomeness</a>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <!-- end button -->
+
+          <!-- start copy -->
+          <tr>
+            <td align=3D"left" bgcolor=3D"#ffffff" style=3D"padding: 24px; fo=
+nt-family: 'Merriweather', serif; font-size: 16px; line-height: 24px; border-=
+bottom: 5px solid #69BCB1">
+              <p style=3D"margin: 0;">Cheers,<br> Merriweather</p>
+            </td>
+          </tr>
+          <!-- end copy -->
+
+        </table>
+        <!--[if (gte mso 9)|(IE)]>
+        </td>
+        </tr>
+        </table>
+        <![endif]-->
+      </td>
+    </tr>
+    <!-- end copy block -->
+
+    <!-- start footer -->
+    <tr>
+      <td align=3D"center" bgcolor=3D"#D2C7BA" style=3D"padding: 24px;">
+        <!--[if (gte mso 9)|(IE)]>
+        <table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D=
+"0" width=3D"600">
+        <tr>
+        <td align=3D"center" valign=3D"top" width=3D"600">
+        <![endif]-->
+        <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%=
+" style=3D"max-width: 600px;">
+
+          <!-- start permission -->
+          <tr>
+            <td align=3D"center" bgcolor=3D"#D2C7BA" style=3D"padding: 12px 2=
+4px; font-family: 'Merriweather', serif; font-size: 14px; line-height: 20px; =
+color: #666;">
+              <p style=3D"margin: 0;">You received this email because we rece=
+ived a request for [type_of_action] for your account. If you didn't request [=
+type_of_action] you can safely delete this email.</p>
+            </td>
+          </tr>
+          <!-- end permission -->
+
+          <!-- start unsubscribe -->
+          <tr>
+            <td align=3D"center" bgcolor=3D"#D2C7BA" style=3D"padding: 12px 2=
+4px; font-family: 'Merriweather', serif; font-size: 14px; line-height: 20px; =
+color: #666;">
+              <p style=3D"margin: 0;">To stop receiving these emails, you can=
+ <a href=3D"https://sendgrid.com" target=3D"_blank">unsubscribe</a> at any ti=
+me.</p>
+              <p style=3D"margin: 0;">Merriweather 1234 S. Broadway St. City,=
+ State 12345</p>
+            </td>
+          </tr>
+          <!-- end unsubscribe -->
+
+        </table>
+        <!--[if (gte mso 9)|(IE)]>
+        </td>
+        </tr>
+        </table>
+        <![endif]-->
+      </td>
+    </tr>
+    <!-- end footer -->
+
+  </table>
+  <!-- end body -->
+
+</body>
+</html>

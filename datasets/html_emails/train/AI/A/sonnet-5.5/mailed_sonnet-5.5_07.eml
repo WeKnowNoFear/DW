@@ -1,0 +1,105 @@
+From: TrailForge <orders@trailforge.com>
+To: dana.brooks@example.com
+Subject: Your TrailForge order is on the way
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en">
+<head>
+<meta charset=3D"utf-8">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1">
+<title>Your order is on the way</title>
+<style>
+  body { margin:0; padding:0; background:#e9ebe6; font-family: Arial, Helveti=
+ca, sans-serif; color:#262b22; }
+  .wrap { max-width:600px; margin:0 auto; background:#ffffff; }
+  .header { background:#2d3a27; color:#fff; padding:22px 30px; font-size:22px=
+; font-weight:bold; letter-spacing:2px; text-transform:uppercase; }
+  .header span { color:#e0832b; }
+  .content { padding:32px 30px; }
+  h1 { font-size:26px; margin:0 0 10px; color:#2d3a27; }
+  p { font-size:15px; line-height:1.6; margin:0 0 16px; }
+  .track { background:#f4f5f1; border-left:5px solid #e0832b; padding:18px 20=
+px; margin:22px 0; }
+  .track td { font-size:14px; padding:4px 0; }
+  .track .k { color:#6d7466; width:130px; }
+  .progress td { height:6px; padding:0; }
+  .btn { display:inline-block; background:#e0832b; color:#fff !important; tex=
+t-decoration:none; padding:14px 32px; border-radius:4px; font-weight:bold; fo=
+nt-size:15px; }
+  .items { width:100%; border-top:1px solid #e2e4dd; margin-top:24px; }
+  .items td { padding:12px 0; border-bottom:1px solid #e2e4dd; font-size:14px=
+; }
+  .footer { background:#f4f5f1; padding:22px 30px; text-align:center; font-si=
+ze:12px; color:#6d7466; line-height:1.7; }
+  .footer a { color:#2d3a27; }
+</style>
+</head>
+<body>
+<div class=3D"wrap">
+  <div class=3D"header">Trail<span>Forge</span></div>
+  <div class=3D"content">
+    <h1>Your order is on the way</h1>
+    <p>Hi Dana, good news: your gear has left our warehouse and is headed you=
+r way.</p>
+
+    <table class=3D"progress" role=3D"presentation" width=3D"100%" cellspacin=
+g=3D"4">
+      <tr>
+        <td bgcolor=3D"#2d3a27"></td><td bgcolor=3D"#2d3a27"></td><td bgcolor=
+=3D"#e0832b"></td><td bgcolor=3D"#d8dbd2"></td>
+      </tr>
+      <tr style=3D"font-size:11px;color:#6d7466;text-align:center;">
+        <td>Ordered</td><td>Packed</td><td><strong>Shipped</strong></td><td>D=
+elivered</td>
+      </tr>
+    </table>
+
+    <div class=3D"track">
+      <table role=3D"presentation" width=3D"100%">
+        <tr><td class=3D"k">Carrier</td><td><strong>UPS</strong></td></tr>
+        <tr><td class=3D"k">Tracking number</td><td><strong>1Z999AA1012345678=
+4</strong></td></tr>
+        <tr><td class=3D"k">Estimated delivery</td><td><strong>Thursday</stro=
+ng></td></tr>
+      </table>
+    </div>
+
+    <p style=3D"text-align:center;"><a class=3D"btn" href=3D"https://click.ma=
+ilerlite.com/link/c/AMDLI74WvDYX0F52pxaHT__09GhGSdYvSkplSV2Rws6pyZsHbI398CzER=
+gt7XuXznHlDOey5OkMjwcijdX_-D1OwE6N71poQRK9yMbaojhTslv">Track your package</a>=
+</p>
+
+    <table class=3D"items" role=3D"presentation">
+      <tr><td><strong>Summit 2P Backpacking Tent</strong></td><td align=3D"ri=
+ght">Qty 1</td></tr>
+      <tr><td><strong>Ridgeline 40L Pack</strong></td><td align=3D"right">Qty=
+ 1</td></tr>
+    </table>
+
+    <p style=3D"margin-top:22px;font-size:13px;color:#6d7466;">Order <a href=
+=3D"https://click.mailerlite.com/link/c/Hc9209WmXWLTzFz6DApf4M4Zdylf846yVFE0H=
+kINlv9V9bw6rhzQuUjta6TRNZ_hbK8T6fmqc6eyJmpYz1jelbzgnVyRr5cfP0e0yKkXrNnHH4" st=
+yle=3D"color:#2d3a27;">#TF-70412</a>. Need to change your delivery? Contact U=
+PS with the tracking number above.</p>
+  </div>
+  <div class=3D"footer">
+    TrailForge &middot; 900 Basecamp Rd, Boulder, CO 80302<br>
+    <a href=3D"https://click.mailerlite.com/link/c/KXdU_vFvizP91SzDyPWqIoSk7Z=
+Emw7WU08X6z7UXeP03SspWBM8WIdpgQolKrWMpausgUEPP8cCSrWw5Fx4Yc36eYsUak8vZmmhP3hW=
+ExFry3-">Help</a> &middot; <a href=3D"https://click.mailerlite.com/link/c/EZR=
+Ggk9Bpilvcs7vwoYEi-LmCq5FCJcQYFOL3xFrX2rGt2WCc5JqX2AAkwsdbxC8h0czjKi6FFXouDBz=
+lGRJ4SkRuER4tScW6jCsrC5ccEnENY">Returns</a> &middot; <a href=3D"https://click=
+.mailerlite.com/link/c/NLDbkQDCQCyr2UfbpwjNCXMQhFghX7izK0fWdXSYiso_N8r0-xBMe3=
+4_t9Rz1X-h4AMqncAnYrz_VFMrdQ0Zc6CTvY5OXTwaVFeyYpbcI3cQna">Unsubscribe</a>
+  </div>
+</div>
+<img src=3D"https://click.mailerlite.com/link/o/cmRaf8vYI1s5n16SqbUFQHkV_uE_H=
+xG7KtPmO-N2PlL2VWBoYdAxH9Mn_q3CTrrbuBmNyetStfbqdLu1f9wOEHW_a4Qe3jXiFptp6l3xY2=
+Z8Ir" width=3D"1" height=3D"1" border=3D"0" alt=3D"" style=3D"height:1px !imp=
+ortant;width:1px !important;border-width:0 !important;margin:0 !important;pad=
+ding:0 !important"></body>
+</html>

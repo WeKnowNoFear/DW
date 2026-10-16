@@ -1,0 +1,909 @@
+From: newsletter@raw.githubusercontent.com
+Subject: Salted | A Responsive Email Template
+X-Source-URL: =?utf-8?q?https=3A//raw=2Egithubusercontent=2Ecom/rodriguezcom?=
+ =?utf-8?q?maj/salted/6a5fa56a184b2dd6fe37489268a2c3366f5c501e/salted-respon?=
+ =?utf-8?q?sive-email-template=2Ehtml?=
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en">
+<head>
+<title>Salted | A Responsive Email Template</title>
+<!--
+
+    SALTED | A RESPONSIVE EMAIL TEMPLATE
+    =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D
+
+    Based on code used and tested by Litmus (@litmusapp)
+    Originally developed by Kevin Mandeville (@KEVINgotbounce)
+    Cleaned up by Jason Rodriguez (@rodriguezcommaj)
+    Presented by A List Apart (@alistapart)
+
+    Email is surprisingly hard. While this has been thoroughly tested, your m=
+ileage may vary.
+    It's highly recommended that you test using a service like Litmus and you=
+r own devices.
+
+    Enjoy!
+
+ -->
+ <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8" />
+ <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1">
+ <meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge" />
+<style type=3D"text/css">
+    /* CLIENT-SPECIFIC STYLES */
+    #outlook a{padding:0;} /* Force Outlook to provide a "view in browser" me=
+ssage */
+    .ReadMsgBody{width:100%;} .ExternalClass{width:100%;} /* Force Hotmail to=
+ display emails at full width */
+    .ExternalClass, .ExternalClass p, .ExternalClass span, .ExternalClass fon=
+t, .ExternalClass td, .ExternalClass div {line-height: 100%;} /* Force Hotmai=
+l to display normal line spacing */
+    body, table, td, a{-webkit-text-size-adjust:100%; -ms-text-size-adjust:10=
+0%;} /* Prevent WebKit and Windows mobile changing default text sizes */
+    table, td{mso-table-lspace:0pt; mso-table-rspace:0pt;} /* Remove spacing =
+between tables in Outlook 2007 and up */
+    img{-ms-interpolation-mode:bicubic;} /* Allow smoother rendering of resiz=
+ed image in Internet Explorer */
+
+    /* RESET STYLES */
+    body{margin:0; padding:0;}
+    img{border:0; height:auto; line-height:100%; outline:none; text-decoratio=
+n:none;}
+    table{border-collapse:collapse !important;}
+    body{height:100% !important; margin:0; padding:0; width:100% !important;}
+
+    /* iOS BLUE LINKS */
+    .appleBody a {color:#68440a; text-decoration: none;}
+    .appleFooter a {color:#999999; text-decoration: none;}
+
+    /* MOBILE STYLES */
+    @media screen and (max-width: 525px) {
+
+        /* ALLOWS FOR FLUID TABLES */
+        table[class=3D"wrapper"]{
+          width:100% !important;
+        }
+
+        /* ADJUSTS LAYOUT OF LOGO IMAGE */
+        td[class=3D"logo"]{
+          text-align: left;
+          padding: 20px 0 20px 0 !important;
+        }
+
+        td[class=3D"logo"] img{
+          margin:0 auto!important;
+        }
+
+        /* USE THESE CLASSES TO HIDE CONTENT ON MOBILE */
+        td[class=3D"mobile-hide"]{
+          display:none;}
+
+        img[class=3D"mobile-hide"]{
+          display: none !important;
+        }
+
+        img[class=3D"img-max"]{
+          max-width: 100% !important;
+          height:auto !important;
+        }
+
+        /* FULL-WIDTH TABLES */
+        table[class=3D"responsive-table"]{
+          width:100%!important;
+        }
+
+        /* UTILITY CLASSES FOR ADJUSTING PADDING ON MOBILE */
+        td[class=3D"padding"]{
+          padding: 10px 5% 15px 5% !important;
+        }
+
+        td[class=3D"padding-copy"]{
+          padding: 10px 5% 10px 5% !important;
+          text-align: center;
+        }
+
+        td[class=3D"padding-meta"]{
+          padding: 30px 5% 0px 5% !important;
+          text-align: center;
+        }
+
+        td[class=3D"no-pad"]{
+          padding: 0 0 20px 0 !important;
+        }
+
+        td[class=3D"no-padding"]{
+          padding: 0 !important;
+        }
+
+        td[class=3D"section-padding"]{
+          padding: 50px 15px 50px 15px !important;
+        }
+
+        td[class=3D"section-padding-bottom-image"]{
+          padding: 50px 15px 0 15px !important;
+        }
+
+        /* ADJUST BUTTONS ON MOBILE */
+        td[class=3D"mobile-wrapper"]{
+            padding: 10px 5% 15px 5% !important;
+        }
+
+        table[class=3D"mobile-button-container"]{
+            margin:0 auto;
+            width:100% !important;
+        }
+
+        a[class=3D"mobile-button"]{
+            width:80% !important;
+            padding: 15px !important;
+            border: 0 !important;
+            font-size: 16px !important;
+        }
+
+    }
+</style>
+</head>
+<body style=3D"margin: 0; padding: 0;">
+
+<!-- Some preview text. -->
+<div style=3D"display: none; max-height: 0; overflow: hidden;">
+	=09
+</div>
+<!-- Get rid of unwanted preview text. -->
+<div style=3D"display: none; max-height: 0px; overflow: hidden;">
+    &nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=
+=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=
+=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=
+=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=
+=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=
+=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=
+=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=
+=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=
+=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=
+=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=
+=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=
+=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=
+=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=
+=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=
+=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=
+=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=
+=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=
+=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=
+=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=
+=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=
+=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=
+=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=
+=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=
+=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=
+=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=
+=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=
+=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=
+=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=
+=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=
+=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=
+=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=
+=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=
+=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=
+=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=
+=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=
+=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=
+=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=
+=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=
+=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=
+=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=
+=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=
+=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=
+=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=
+=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=
+=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=
+=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=
+=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=
+=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;=E2=80=8C&nbsp;
+</div>
+
+<!-- HEADER -->
+<table role=3D"presentation" border=3D"0" cellpadding=3D"0" cellspacing=3D"0"=
+ width=3D"100%">
+    <tr>
+        <td bgcolor=3D"#ffffff">
+            <div align=3D"center" style=3D"padding: 0px 15px 0px 15px;">
+                <table role=3D"presentation" border=3D"0" cellpadding=3D"0" c=
+ellspacing=3D"0" width=3D"500" class=3D"wrapper">
+                    <!-- LOGO/PREHEADER TEXT -->
+                    <tr>
+                        <td style=3D"padding: 20px 0px 30px 0px;" class=3D"lo=
+go">
+                            <table role=3D"presentation" border=3D"0" cellpad=
+ding=3D"0" cellspacing=3D"0" width=3D"100%">
+                                <tr>
+                                    <td bgcolor=3D"#ffffff" width=3D"100" ali=
+gn=3D"left"><a href=3D"https://click.mailerlite.com/link/c/rgqwC1gN4BRFuEh-Y7=
+0LJfgq3ZTBSfb5VYWNeea6_z0Ko39iG2h1up0h3mWK6Odko-SJDOcO3yGKFE7kLVZolTBJa6wSIva=
+jSzH32-q5xXw_4W" target=3D"_blank"><img alt=3D"Logo" src=3D"img/logo.png" wid=
+th=3D"52" height=3D"78" style=3D"display: block; font-family: Helvetica, Aria=
+l, sans-serif; color: #666666; font-size: 16px;" border=3D"0"></a></td>
+                                    <td bgcolor=3D"#ffffff" width=3D"400" ali=
+gn=3D"right" class=3D"mobile-hide">
+                                        <table role=3D"presentation" border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0">
+                                            <tr>
+                                                <td align=3D"right" style=3D"=
+padding: 0 0 5px 0; font-size: 14px; font-family: Arial, sans-serif; color: #=
+666666; text-decoration: none;"><span style=3D"color: #666666; text-decoratio=
+n: none;">Salted - a responsive email template.<br>Use preheader text, seriou=
+sly.</span></td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+        </td>
+    </tr>
+</table>
+
+<!-- ONE COLUMN SECTION -->
+<table role=3D"presentation" border=3D"0" cellpadding=3D"0" cellspacing=3D"0"=
+ width=3D"100%">
+    <tr>
+        <td bgcolor=3D"#ffffff" align=3D"center" style=3D"padding: 70px 15px =
+70px 15px;" class=3D"section-padding">
+            <table role=3D"presentation" border=3D"0" cellpadding=3D"0" cells=
+pacing=3D"0" width=3D"500" class=3D"responsive-table">
+                <tr>
+                    <td>
+                        <table role=3D"presentation" width=3D"100%" border=3D=
+"0" cellspacing=3D"0" cellpadding=3D"0">
+                            <tr>
+                                <td>
+                                    <!-- HERO IMAGE -->
+                                    <table role=3D"presentation" width=3D"100=
+%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0">
+                                        <tbody>
+                                             <tr>
+                                                  <td class=3D"padding-copy">
+                                                      <table role=3D"presenta=
+tion" width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0">
+                                                          <tr>
+                                                              <td>
+                                                                  <a href=3D"=
+https://click.mailerlite.com/link/c/ddpOaxPmy6-8_cPHE03eDOOlwJON97s4G7nKakA9J=
+9H_sQfw3QHuz2jwkwhJs7uF2LVn2KgzRquHi1vSWVuuFT6HGaYAr03naPD9qGrlQ5RU2_" target=
+=3D"_blank"><img src=3D"img/responsive-email.png" width=3D"500" height=3D"200=
+" border=3D"0" alt=3D"Can an email really be responsive?" style=3D"display: b=
+lock; padding: 0; color: #666666; text-decoration: none; font-family: Helveti=
+ca, arial, sans-serif; font-size: 16px; width: 500px; height: 200px;" class=
+=3D"img-max"></a>
+                                                              </td>
+                                                            </tr>
+                                                        </table>
+                                                  </td>
+                                              </tr>
+                                        </tbody>
+                                    </table>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <!-- COPY -->
+                                    <table role=3D"presentation" width=3D"100=
+%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0">
+                                        <tr>
+                                            <td align=3D"center" style=3D"fon=
+t-size: 25px; font-family: Helvetica, Arial, sans-serif; color: #333333; padd=
+ing-top: 30px;" class=3D"padding-copy">Yes. Email can be responsive, too.</td>
+                                        </tr>
+                                        <tr>
+                                            <td align=3D"center" style=3D"pad=
+ding: 20px 0 0 0; font-size: 16px; line-height: 25px; font-family: Helvetica,=
+ Arial, sans-serif; color: #666666;" class=3D"padding-copy">Using fluid struc=
+tures, fluid images, and media queries, we can make email (nearly) as respons=
+ive as modern websites.</td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <!-- BULLETPROOF BUTTON -->
+                                    <table role=3D"presentation" width=3D"100=
+%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" class=3D"mobile-button-co=
+ntainer">
+                                        <tr>
+                                            <td align=3D"center" style=3D"pad=
+ding: 25px 0 0 0;" class=3D"padding-copy">
+                                                <table role=3D"presentation" =
+border=3D"0" cellspacing=3D"0" cellpadding=3D"0" class=3D"responsive-table">
+                                                    <tr>
+                                                        <td align=3D"center">=
+<a href=3D"https://click.mailerlite.com/link/c/l1j6b5NgFSKpb5b2nxSriSPMKSoCvy=
+53aIt8TUaSYJV6xUXTHMWMHoP-z2zopdwjBz5l2e5u_iOjUfMAPODJgL8LfICEYeMHtVhFR5lQ361=
+2-y" target=3D"_blank" style=3D"font-size: 16px; font-family: Helvetica, Aria=
+l, sans-serif; font-weight: normal; color: #ffffff; text-decoration: none; ba=
+ckground-color: #5D9CEC; border-top: 15px solid #5D9CEC; border-bottom: 15px =
+solid #5D9CEC; border-left: 25px solid #5D9CEC; border-right: 25px solid #5D9=
+CEC; border-radius: 3px; -webkit-border-radius: 3px; -moz-border-radius: 3px;=
+ display: inline-block;" class=3D"mobile-button">Learn How &rarr;</a></td>
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+</table>
+
+<!-- ONE COLUMN W/ BOTTOM IMAGE SECTION -->
+<table role=3D"presentation" border=3D"0" cellpadding=3D"0" cellspacing=3D"0"=
+ width=3D"100%">
+    <tr>
+        <td bgcolor=3D"#f8f8f8" align=3D"center" style=3D"padding: 70px 15px =
+0 15px;" class=3D"section-padding-bottom-image">
+            <table role=3D"presentation" border=3D"0" cellpadding=3D"0" cells=
+pacing=3D"0" width=3D"500" class=3D"responsive-table">
+                <tr>
+                    <td>
+                        <table role=3D"presentation" width=3D"100%" border=3D=
+"0" cellspacing=3D"0" cellpadding=3D"0">
+                            <tr>
+                                <td>
+                                    <!-- COPY -->
+                                    <table role=3D"presentation" width=3D"100=
+%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0">
+                                        <tr>
+                                            <td align=3D"center" style=3D"fon=
+t-size: 25px; font-family: Helvetica, Arial, sans-serif; color: #333333;" cla=
+ss=3D"padding-copy">Mobile opens are at 48%</td>
+                                        </tr>
+                                        <tr>
+                                            <td align=3D"center" style=3D"pad=
+ding: 20px 0 0 0; font-size: 16px; line-height: 25px; font-family: Helvetica,=
+ Arial, sans-serif; color: #666666;" class=3D"padding-copy">With an increasin=
+gly mobile audience, can you really afford to keep sending emails designed fo=
+r desktop?</td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <!-- BULLETPROOF BUTTON -->
+                                    <table role=3D"presentation" width=3D"100=
+%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" class=3D"mobile-button-co=
+ntainer">
+                                        <tr>
+                                            <td align=3D"center" style=3D"pad=
+ding: 25px 0 0 0;" class=3D"padding-copy">
+                                                <table role=3D"presentation" =
+border=3D"0" cellspacing=3D"0" cellpadding=3D"0" class=3D"responsive-table">
+                                                    <tr>
+                                                        <td align=3D"center">=
+<a href=3D"https://click.mailerlite.com/link/c/GiL6prg94Rdd7C1RPmvANCTt_4r8vn=
+dpiMmNqJzcZF3zc_t72GJhA9hsVUBdyuOJXBprYREitdoi-zPJIwjKtUUOQ3PoZK0kn1HYjVOH_BW=
+O9B" target=3D"_blank" style=3D"font-size: 16px; font-family: Helvetica, Aria=
+l, sans-serif; font-weight: normal; color: #ffffff; text-decoration: none; ba=
+ckground-color: #48CFAD; border-top: 15px solid #48CFAD; border-bottom: 15px =
+solid #48CFAD; border-left: 25px solid #48CFAD; border-right: 25px solid #48C=
+FAD; border-radius: 3px; -webkit-border-radius: 3px; -moz-border-radius: 3px;=
+ display: inline-block;" class=3D"mobile-button">Hell No &rarr;</a></td>
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <!--  BOTTOM IMAGE -->
+                                    <table role=3D"presentation" width=3D"100=
+%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0">
+                                        <tr>
+                                            <td style=3D"padding: 50px 0 0 0;=
+" align=3D"center">
+                                                <a href=3D"https://click.mail=
+erlite.com/link/c/YBv3eutVm7bia4yitru_P0dAajdzC3LfpqXM93lve1CMcvNBphtRzBrDzCs=
+n7dZA5Jo8u7nez0CNW8NHqDPGDAY4bEDR1rZY7FTT1yx82fPVlK" target=3D"_blank"><img s=
+rc=3D"img/line-graph.png" width=3D"500" height=3D"180" border=3D"0" alt=3D"Mo=
+bile opens are on the rise" class=3D"img-max" style=3D"display: block; paddin=
+g: 0; font-family: Helvetica, Arial, sans-serif; color: #666666; width: 500px=
+; height: 180px;"></a>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+</table>
+
+<!-- TWO COLUMN SECTION -->
+<table role=3D"presentation" border=3D"0" cellpadding=3D"0" cellspacing=3D"0"=
+ width=3D"100%">
+    <tr>
+        <td bgcolor=3D"#ffffff" align=3D"center" style=3D"padding: 70px 15px =
+70px 15px;" class=3D"section-padding">
+            <table role=3D"presentation" border=3D"0" cellpadding=3D"0" cells=
+pacing=3D"0" width=3D"500" class=3D"responsive-table">
+                <tr>
+                    <td>
+                        <!-- TITLE SECTION AND COPY -->
+                        <table role=3D"presentation" width=3D"100%" border=3D=
+"0" cellspacing=3D"0" cellpadding=3D"0">
+                            <tr>
+                                <td align=3D"center" style=3D"font-size: 25px=
+; font-family: Helvetica, Arial, sans-serif; color: #333333;" class=3D"paddin=
+g-copy">How does it work?</td>
+                            </tr>
+                            <tr>
+                                <td align=3D"center" style=3D"padding: 20px 0=
+ 20px 0; font-size: 16px; line-height: 25px; font-family: Helvetica, Arial, s=
+ans-serif; color: #666666;" class=3D"padding-copy">Responsive email works on =
+the same principles as RWD:</td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <!-- TWO COLUMNS -->
+                        <table role=3D"presentation" cellspacing=3D"0" cellpa=
+dding=3D"0" border=3D"0" width=3D"100%">
+                            <tr>
+                                <td valign=3D"top" style=3D"padding: 0;" clas=
+s=3D"mobile-wrapper">
+                                    <!-- LEFT COLUMN -->
+                                    <table role=3D"presentation" cellpadding=
+=3D"0" cellspacing=3D"0" border=3D"0" width=3D"47%" align=3D"left" class=3D"r=
+esponsive-table">
+                                        <tr>
+                                            <td style=3D"padding: 20px 0 40px=
+ 0;">
+                                                <table role=3D"presentation" =
+cellpadding=3D"0" cellspacing=3D"0" border=3D"0" width=3D"100%">
+                                                    <tr>
+                                                        <td align=3D"center" =
+bgcolor=3D"#ffffff" valign=3D"middle"><a href=3D"https://click.mailerlite.com=
+/link/c/VTA8M_xITKnAcAWD2TloLAUjgkicIlnZAEqNE7LjnsOew3T9GkSMMqjVPZoImzFETqghA=
+joIbmZaKEB3w9-rmA2D1S_buTvlDLpXTARxhIO7Mp" target=3D"_blank"><img src=3D"img/=
+fluid-images.png" width=3D"240" height=3D"130" style=3D"display: block; color=
+: #666666; font-family: Helvetica, arial, sans-serif; font-size: 13px; width:=
+ 240px; height: 130px;" alt=3D"Fluid images" border=3D"0" class=3D"img-max"><=
+/a></td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td align=3D"center" =
+style=3D"padding: 15px 0 0 0; font-family: Arial, sans-serif; color: #333333;=
+ font-size: 20px;" bgcolor=3D"#ffffff">Fluid Images</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td align=3D"center" =
+style=3D"padding: 5px 0 0 0; font-family: Arial, sans-serif; color: #666666; =
+font-size: 14px; line-height: 20px;" bgcolor=3D"#ffffff"><span class=3D"apple=
+Body"><span style=3D"font-family:Lucida Console, monospace;">max-width:100%</=
+span> is your friend, just like on the web.</span></td>
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                    <!-- RIGHT COLUMN -->
+                                    <table role=3D"presentation" cellpadding=
+=3D"0" cellspacing=3D"0" border=3D"0" width=3D"47%" align=3D"right" class=3D"=
+responsive-table">
+                                        <tr>
+                                            <td style=3D"padding: 20px 0 40px=
+ 0;">
+                                                <table role=3D"presentation" =
+cellpadding=3D"0" cellspacing=3D"0" border=3D"0" width=3D"100%">
+                                                    <tr>
+                                                        <td align=3D"center" =
+bgcolor=3D"#ffffff" valign=3D"middle"><a href=3D"https://click.mailerlite.com=
+/link/c/aD_eW123UIIY0mybpRNiHckiM3MNMXXQEC2Ceyv7kk8Ge0ZsqTN5ANkvDqgiCgv5TgzBu=
+TifLbCJRpGq7W_VpLymVXWX7WLyMpLvAvaNiQRiQA" target=3D"_blank"><img src=3D"img/=
+fluid-structure.png" width=3D"240" height=3D"130" style=3D"display: block; co=
+lor: #666666; font-family: Helvetica, arial, sans-serif; font-size: 13px; wid=
+th: 240px; height: 130px;" alt=3D"Fluid structures" border=3D"0" class=3D"img=
+-max"></a></td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td align=3D"center" =
+style=3D"padding: 15px 0 0 0; font-family: Arial, sans-serif; color: #333333;=
+ font-size: 20px;" bgcolor=3D"#ffffff">Fluid Structure</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td align=3D"center" =
+style=3D"padding: 5px 0 0 0; font-family: Arial, sans-serif; color: #666666; =
+font-size: 14px; line-height: 20px;" bgcolor=3D"#ffffff"><span class=3D"apple=
+Body">You can use percentage-based tables, too. Don&rsquo;t touch <em>ems</em=
+>, though.</span></td>
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <!-- TWO COLUMNS -->
+                        <table role=3D"presentation" cellspacing=3D"0" cellpa=
+dding=3D"0" border=3D"0" width=3D"100%">
+                            <tr>
+                                <td valign=3D"top" style=3D"padding: 0;" clas=
+s=3D"mobile-wrapper">
+                                    <!-- LEFT COLUMN -->
+                                    <table role=3D"presentation" cellpadding=
+=3D"0" cellspacing=3D"0" border=3D"0" width=3D"47%" align=3D"left" class=3D"r=
+esponsive-table">
+                                        <tr>
+                                            <td style=3D"padding: 20px 0 40px=
+ 0;">
+                                                <table role=3D"presentation" =
+cellpadding=3D"0" cellspacing=3D"0" border=3D"0" width=3D"100%">
+                                                    <tr>
+                                                        <td align=3D"center" =
+bgcolor=3D"#ffffff" valign=3D"middle"><a href=3D"https://click.mailerlite.com=
+/link/c/Zidq3RsZQwDUlI8ItArHraFVmeqWijQWd3NmcV1DabIjHj3zsYWgc631hwBvn3SAfBxf4=
+EZRmmR3kYGnkq68LpVdAxPNlc2K9JSuJ4aKyZCzvg" target=3D"_blank"><img src=3D"img/=
+media-queries.png" width=3D"240" height=3D"130" style=3D"display: block; colo=
+r: #666666; font-family: Helvetica, arial, sans-serif; font-size: 13px; width=
+: 240px; height: 130px;" alt=3D"Media queries" border=3D"0" class=3D"img-max"=
+></a></td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td align=3D"center" =
+style=3D"padding: 15px 0 0 0; font-family: Arial, sans-serif; color: #333333;=
+ font-size: 20px;" bgcolor=3D"#ffffff">Media Queries</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td align=3D"center" =
+style=3D"padding: 5px 0 0 0; font-family: Arial, sans-serif; color: #666666; =
+font-size: 14px; line-height: 20px;" bgcolor=3D"#ffffff"><span class=3D"apple=
+Body">They don&rsquo;t work everywhere, but when they do&hellip;</span></td>
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                    <!-- RIGHT COLUMN -->
+                                    <table role=3D"presentation" cellpadding=
+=3D"0" cellspacing=3D"0" border=3D"0" width=3D"47%" align=3D"right" class=3D"=
+responsive-table">
+                                        <tr>
+                                            <td style=3D"padding: 20px 0 40px=
+ 0;">
+                                                <table role=3D"presentation" =
+cellpadding=3D"0" cellspacing=3D"0" border=3D"0" width=3D"100%">
+                                                    <tr>
+                                                        <td align=3D"center" =
+bgcolor=3D"#ffffff" valign=3D"middle"><a href=3D"https://click.mailerlite.com=
+/link/c/WTBV2hQbniUo2kpicnhiBxVyv_sJeQbQqB1S_X5RHKnfwJ9bzE7tE05Fpi787vXb-q5Sc=
+RwpH3mSOtCxkUoxd4UDPyJbaoKNuOFV6HF2khYEeo" target=3D"_blank"><img src=3D"img/=
+bulletproof-buttons.png" width=3D"240" height=3D"130" style=3D"display: block=
+; color: #666666; font-family: Helvetica, arial, sans-serif; font-size: 13px;=
+ width: 240px; height: 130px;" alt=3D"Bulletproof buttons" border=3D"0" class=
+=3D"img-max"></a></td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td align=3D"center" =
+style=3D"padding: 15px 0 0 0; font-family: Arial, sans-serif; color: #333333;=
+ font-size: 20px;" bgcolor=3D"#ffffff">Bulletproof Buttons</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td align=3D"center" =
+style=3D"padding: 5px 0 0 0; font-family: Arial, sans-serif; color: #666666; =
+font-size: 14px; line-height: 20px;" bgcolor=3D"#ffffff"><span class=3D"apple=
+Body">Don&rsquo;t use images for buttons. There&rsquo;s a better way.</span><=
+/td>
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+</table>
+
+
+<!-- COMPACT ARTICLE SECTION -->
+<table role=3D"presentation" border=3D"0" cellpadding=3D"0" cellspacing=3D"0"=
+ width=3D"100%">
+    <tr>
+        <td bgcolor=3D"#f8f8f8" align=3D"center" style=3D"padding: 70px 15px =
+70px 15px;" class=3D"section-padding">
+            <table role=3D"presentation" border=3D"0" cellpadding=3D"0" cells=
+pacing=3D"0" width=3D"500" style=3D"padding:0 0 20px 0;" class=3D"responsive-=
+table">
+                <!-- TITLE -->
+                <tr>
+                    <td align=3D"left" style=3D"padding: 0 0 10px 130px; font=
+-size: 25px; font-family: Helvetica, Arial, sans-serif; font-weight: normal; =
+color: #333333;" class=3D"padding-copy" colspan=3D"2">Resources for learning =
+more</td>
+                </tr>
+                <tr>
+                    <td valign=3D"top" style=3D"padding: 40px 0 0 0;" class=
+=3D"mobile-hide"><a href=3D"https://click.mailerlite.com/link/c/OMzpA6-s3ZsmN=
+tBpijfM9ynmCVA2ML83yQlsO9thKI85znGbq84jqXoW3G9Gq8__oCcN9x-uGE0TnGpoeSzyp8CjnR=
+Z7U9_6ejb_FaCH1VK8yK" target=3D"_blank"><img src=3D"img/litmus-logo.png" alt=
+=3D"Litmus" width=3D"105" height=3D"105" border=3D"0" style=3D"display: block=
+; font-family: Arial; color: #666666; font-size: 14px; width: 105px; height: =
+105px;"></a></td>
+                    <td style=3D"padding: 40px 0 0 0;" class=3D"no-padding">
+                        <!-- ARTICLE -->
+                        <table role=3D"presentation" border=3D"0" cellspacing=
+=3D"0" cellpadding=3D"0" width=3D"100%">
+                            <tr>
+                                <td align=3D"left" style=3D"padding: 0 0 5px =
+25px; font-size: 13px; font-family: Helvetica, Arial, sans-serif; font-weight=
+: normal; color: #aaaaaa;" class=3D"padding-meta">Litmus Community</td>
+                            </tr>
+                            <tr>
+                                <td align=3D"left" style=3D"padding: 0 0 5px =
+25px; font-size: 22px; font-family: Helvetica, Arial, sans-serif; font-weight=
+: normal; color: #333333;" class=3D"padding-copy">A growing community for ema=
+il professionals</td>
+                            </tr>
+                            <tr>
+                                 <td align=3D"left" style=3D"padding: 10px 0 =
+15px 25px; font-size: 16px; line-height: 24px; font-family: Helvetica, Arial,=
+ sans-serif; color: #666666;" class=3D"padding-copy">Share knowledge, ask cod=
+e questions, and learn from a growing library of articles on all things email=
+.</td>
+                            </tr>
+                            <tr>
+                                <td style=3D"padding:0 0 45px 25px;" align=3D=
+"left" class=3D"padding">
+                                    <table role=3D"presentation" border=3D"0"=
+ cellspacing=3D"0" cellpadding=3D"0" class=3D"mobile-button-container">
+                                        <tr>
+                                            <td align=3D"center">
+                                                <!-- BULLETPROOF BUTTON -->
+                                                <table role=3D"presentation" =
+width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" class=3D"mobi=
+le-button-container">
+                                                    <tr>
+                                                        <td align=3D"center" =
+style=3D"padding: 0;" class=3D"padding-copy">
+                                                            <table role=3D"pr=
+esentation" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" class=3D"respons=
+ive-table">
+                                                                <tr>
+                                                                    <td align=
+=3D"center"><a href=3D"https://click.mailerlite.com/link/c/5Tkb3EKzphUd65JYDd=
+DvMeFHVNSuF5t1wpgX8YuSXxnxKggoOtSssXneYTIWYci3vbl-XCi6xeEq4V7PAPz7PYhFrEFZ_RW=
+mttYkzdXg7d6aft" target=3D"_blank" style=3D"font-size: 15px; font-family: Hel=
+vetica, Arial, sans-serif; font-weight: normal; color: #ffffff; text-decorati=
+on: none; background-color: #F6BB42; border-top: 10px solid #F6BB42; border-b=
+ottom: 10px solid #F6BB42; border-left: 20px solid #F6BB42; border-right: 20p=
+x solid #F6BB42; border-radius: 3px; -webkit-border-radius: 3px; -moz-border-=
+radius: 3px; display: inline-block;" class=3D"mobile-button">Learn More &rarr=
+;</a></td>
+                                                                </tr>
+                                                            </table>
+                                                        </td>
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td valign=3D"top" style=3D"padding: 40px 0 0 0;" class=
+=3D"mobile-hide"><a href=3D"https://click.mailerlite.com/link/c/H6kDlQyfLcq40=
+QKwSpKwzpSvQDSk7nLOPIsMt1Sp06VapGhgyvZeMOyLd6-3hcBtUlgW6TR9Kr8l6s5cTh-LC0hBZ_=
+oyGtIayrZKKY6WolpN3O" target=3D"_blank"><img src=3D"img/mailchimp-logo.png" a=
+lt=3D"Freddie!" width=3D"105" height=3D"105" border=3D"0" style=3D"display: b=
+lock; font-family: Arial; color: #666666; font-size: 14px; width: 105px; heig=
+ht: 105px;"></a></td>
+                    <td style=3D"padding: 40px 0 0 0;" class=3D"no-padding">
+                        <!-- ARTICLE -->
+                        <table role=3D"presentation" border=3D"0" cellspacing=
+=3D"0" cellpadding=3D"0" width=3D"100%">
+                            <tr>
+                                <td align=3D"left" style=3D"padding: 0 0 5px =
+25px; font-size: 13px; font-family: Helvetica, Arial, sans-serif; font-weight=
+: normal; color: #aaaaaa;" class=3D"padding-meta">MailChimp Template Referenc=
+e</td>
+                            </tr>
+                            <tr>
+                                <td align=3D"left" style=3D"padding: 0 0 5px =
+25px; font-size: 22px; font-family: Helvetica, Arial, sans-serif; font-weight=
+: normal; color: #333333;" class=3D"padding-copy">A stunning introduction to =
+email design and coding</td>
+                            </tr>
+                            <tr>
+                                 <td align=3D"left" style=3D"padding: 10px 0 =
+15px 25px; font-size: 16px; line-height: 24px; font-family: Helvetica, Arial,=
+ sans-serif; color: #666666;" class=3D"padding-copy">MailChimp&rsquo;s Fabio =
+Carneiro unleashes an amazing resource for learning more about all aspects of=
+ email design.</td>
+                            </tr>
+                            <tr>
+                                <td style=3D"padding:0 0 45px 25px;" align=3D=
+"left" class=3D"padding">
+                                    <table role=3D"presentation" border=3D"0"=
+ cellspacing=3D"0" cellpadding=3D"0" class=3D"mobile-button-container">
+                                        <tr>
+                                            <td align=3D"center">
+                                                <!-- BULLETPROOF BUTTON -->
+                                                <table role=3D"presentation" =
+width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" class=3D"mobi=
+le-button-container">
+                                                    <tr>
+                                                        <td align=3D"center" =
+style=3D"padding: 0;" class=3D"padding-copy">
+                                                            <table role=3D"pr=
+esentation" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" class=3D"respons=
+ive-table">
+                                                                <tr>
+                                                                    <td align=
+=3D"center"><a href=3D"https://click.mailerlite.com/link/c/7Nfc2uhkkuTGYxAkpB=
+Bra_x4T7QN0hCiSZAQ8HaRlxPpmfQy4Mzai9GbN6LpJXv7Ykdog7B2w1UGM7m_Hmp29W5QVZF1_vw=
+1IAJWTvzueBH4AJ" target=3D"_blank" style=3D"font-size: 15px; font-family: Hel=
+vetica, Arial, sans-serif; font-weight: normal; color: #ffffff; text-decorati=
+on: none; background-color: #5D9CEC; border-top: 10px solid #5D9CEC; border-b=
+ottom: 10px solid #5D9CEC; border-left: 20px solid #5D9CEC; border-right: 20p=
+x solid #5D9CEC; border-radius: 3px; -webkit-border-radius: 3px; -moz-border-=
+radius: 3px; display: inline-block;" class=3D"mobile-button">Learn More &rarr=
+;</a></td>
+                                                                </tr>
+                                                            </table>
+                                                        </td>
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td valign=3D"top" style=3D"padding: 40px 0 0 0;" class=
+=3D"mobile-hide"><a href=3D"https://click.mailerlite.com/link/c/lJ5322eUYN1db=
+LhVwkzIQhnbVPbmzgT0WpzRCVHrVGoN_XHKEUCRTAWgbFhfe-qXjPDuyGn1UkFU8eAAKBrgaj2nRW=
+KuY6inde2dNRfaiI5WS6" target=3D"_blank"><img src=3D"img/campaign-monitor-logo=
+.png" alt=3D"Campaign Monitor" width=3D"105" height=3D"105" border=3D"0" styl=
+e=3D"display: block; font-family: Arial; color: #666666; font-size: 14px; wid=
+th: 105px; height: 105px;"></a></td>
+                    <td style=3D"padding: 40px 0 0 0;" class=3D"no-padding">
+                        <!-- ARTICLE -->
+                        <table role=3D"presentation" border=3D"0" cellspacing=
+=3D"0" cellpadding=3D"0" width=3D"100%">
+                            <tr>
+                                <td align=3D"left" style=3D"padding: 0 0 5px =
+25px; font-size: 13px; font-family: Helvetica, Arial, sans-serif; font-weight=
+: normal; color: #aaaaaa;" class=3D"padding-meta">Campaign Monitor Guides</td>
+                            </tr>
+                            <tr>
+                                <td align=3D"left" style=3D"padding: 0 0 5px =
+25px; font-size: 22px; font-family: Helvetica, Arial, sans-serif; font-weight=
+: normal; color: #333333;" class=3D"padding-copy">A fantastic library of info=
+rmation</td>
+                            </tr>
+                            <tr>
+                                 <td align=3D"left" style=3D"padding: 10px 0 =
+15px 25px; font-size: 16px; line-height: 24px; font-family: Helvetica, Arial,=
+ sans-serif; color: #666666;" class=3D"padding-copy">Campaign Monitor puts ou=
+t some amazing resources. These guides, as well as their Ultimate Guide to CS=
+S, are constant companions.</td>
+                            </tr>
+                            <tr>
+                                <td style=3D"padding:0 0 45px 25px;" align=3D=
+"left" class=3D"padding">
+                                    <table role=3D"presentation" border=3D"0"=
+ cellspacing=3D"0" cellpadding=3D"0" class=3D"mobile-button-container">
+                                        <tr>
+                                            <td align=3D"center">
+                                                <!-- BULLETPROOF BUTTON -->
+                                                <table role=3D"presentation" =
+width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" class=3D"mobi=
+le-button-container">
+                                                    <tr>
+                                                        <td align=3D"center" =
+style=3D"padding: 0;" class=3D"padding-copy">
+                                                            <table role=3D"pr=
+esentation" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" class=3D"respons=
+ive-table">
+                                                                <tr>
+                                                                    <td align=
+=3D"center"><a href=3D"https://click.mailerlite.com/link/c/oBIvrG-V3kjen-54sj=
+7Jwx05LIbupfxQXaZHJwS8qZPwI3cglWcpgp3MpR-0eiH8YdXxeH2Oi8-tAq6aJDQ5X4_emNOWw8x=
+KKPnxnm6s2RH9D4" target=3D"_blank" style=3D"font-size: 15px; font-family: Hel=
+vetica, Arial, sans-serif; font-weight: normal; color: #ffffff; text-decorati=
+on: none; background-color: #4FC1E9; border-top: 10px solid #4FC1E9; border-b=
+ottom: 10px solid #4FC1E9; border-left: 20px solid #4FC1E9; border-right: 20p=
+x solid #4FC1E9; border-radius: 3px; -webkit-border-radius: 3px; -moz-border-=
+radius: 3px; display: inline-block;" class=3D"mobile-button">Learn More &rarr=
+;</a></td>
+                                                                </tr>
+                                                            </table>
+                                                        </td>
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+</table>
+
+<!-- FOOTER -->
+<table role=3D"presentation" border=3D"0" cellpadding=3D"0" cellspacing=3D"0"=
+ width=3D"100%">
+    <tr>
+        <td bgcolor=3D"#ffffff" align=3D"center">
+            <table role=3D"presentation" width=3D"100%" border=3D"0" cellspac=
+ing=3D"0" cellpadding=3D"0" align=3D"center">
+                <tr>
+                    <td style=3D"padding: 20px 0px 20px 0px;">
+                        <!-- UNSUBSCRIBE COPY -->
+                        <table role=3D"presentation" width=3D"500" border=3D"=
+0" cellspacing=3D"0" cellpadding=3D"0" align=3D"center" class=3D"responsive-t=
+able">
+                            <tr>
+                                <td align=3D"center" valign=3D"middle" style=
+=3D"font-size: 12px; line-height: 18px; font-family: Helvetica, Arial, sans-s=
+erif; color:#666666;">
+                                    <span class=3D"appleFooter" style=3D"colo=
+r:#666666;">1234 Main Street, Anywhere, MA 01234, USA</span><br><a class=3D"o=
+riginal-only" style=3D"color: #666666; text-decoration: none;">Unsubscribe</a=
+><span class=3D"original-only" style=3D"font-family: Arial, sans-serif; font-=
+size: 12px; color: #444444;">&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;</span><a s=
+tyle=3D"color: #666666; text-decoration: none;">View this email in your brows=
+er</a>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+</table>
+
+<img src=3D"https://click.mailerlite.com/link/o/td-QKr3b1yUNJbhwelC6Yz5UFCkiv=
+c3mOvTZIZXfyqpe8hDamxpvtwLVzjv13FKhG5E8WDzQw3RAPE4813BRdVxxlqY83ig-YSq_n5PTT2=
+B5iv" width=3D"1" height=3D"1" border=3D"0" alt=3D"" style=3D"height:1px !imp=
+ortant;width:1px !important;border-width:0 !important;margin:0 !important;pad=
+ding:0 !important"></body>
+</html>

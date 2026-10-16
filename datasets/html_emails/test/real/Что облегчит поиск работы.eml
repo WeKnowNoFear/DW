@@ -1,0 +1,1484 @@
+Delivered-To: sasacuvahin269@gmail.com
+Received: by 2002:a05:7208:53d4:b0:10d:ced4:6daf with SMTP id u20csp5115637rbd;
+        Mon, 5 Oct 2026 22:17:31 -0700 (PDT)
+X-Received: by 2002:a2e:a987:0:b0:3a3:5a01:a794 with SMTP id 38308e7fff4ca-3a974e9db39mr26545281fa.1.1791263851265;
+        Mon, 05 Oct 2026 22:17:31 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1791263851; cv=none;
+        d=google.com; s=arc-20260327;
+        b=Qf3R3D+xNcTafKmWGwyRMiItzDu+5HS+Cw4CvaX8mjcZnzHB1gyPrdgKBsP2hnXBLy
+         QZHXBPw15F7msLjlwrOodjNiA2o8RxYjLQG7zV0peXf+7u8OHbh4W3wLVbQ10gAZV2sv
+         aHpSrjdPYVc8KdCMBNq8oGed/k82Z2+YxdkuHjc1xm0g09fNh3zFJkRhBB2yUTvfZWHm
+         FLInF2uayb2fm+e1SQkj6GH1+HwMCDaeudyPUCYRfPSaynVM0T1o2zKHIOlDtKZGzeLz
+         OHq0x6A8EDiKhSpgRWc1lWkStgX9iMDGYcCfVJNkOsmWNg/bOjvvH2io5H2/AeDfWgVf
+         UOAA==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=message-id:list-unsubscribe-post:list-unsubscribe
+         :content-transfer-encoding:mime-version:subject:to:from:date
+         :dkim-signature;
+        bh=3Y2CVWyt5TUc1Xc2XEgcMqdpgq3ojJBQUZtnnrWXfK8=;
+        fh=k3SBnMZCDoPBs2fhCJivUnDtXYNQlqNubOmv39Zqs9U=;
+        b=Xeip3id+CLqrOtIpd/ySRvRPNjj5vj5Wsw5ceHhBHbR/J2jBKYCl0VHNQRXhFOGl+s
+         ZpmaWwshZKbcIPRy3s13S62WcGAwgv1xQKa0iakL5JLBGaFULDq9s903utHDpgmW6jw1
+         CB/xZTNCl4m+OsJVWOIwQR3lpuavLZqfZIEP0+52adAnoCrd7e6NxFBFRdDVXjCHglCO
+         l/LoR3foirHDypk0mM+fwERyeXczhd1a+UAUWSuSfsISiMYb2icEreoN0E3nhvPWMzB9
+         UvuCBY80teJew5HKd8UvwnmwKiM2aciPxl9AVkEj1U4zTzMQc4d/EJSYmWtfNCRc1PrP
+         C49A==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@site.hh.ru header.s=mail header.b=OKOIUwpM;
+       spf=pass (google.com: domain of info@site.hh.ru designates 94.124.203.177 as permitted sender) smtp.mailfrom=info@site.hh.ru;
+       dmarc=pass (p=QUARANTINE sp=QUARANTINE dis=NONE) header.from=site.hh.ru
+Return-Path: <info@site.hh.ru>
+Received: from mrelay-bulk2.hh.ru (mrelay-bulk2.hh.ru. [94.124.203.177])
+        by mx.google.com with ESMTPS id 2adb3069b0e04-5bb7c74416dsi10555939e87.72.2026.10.05.22.17.31
+        for <sasacuvahin269@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
+        Mon, 05 Oct 2026 22:17:31 -0700 (PDT)
+Received-SPF: pass (google.com: domain of info@site.hh.ru designates 94.124.203.177 as permitted sender) client-ip=94.124.203.177;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@site.hh.ru header.s=mail header.b=OKOIUwpM;
+       spf=pass (google.com: domain of info@site.hh.ru designates 94.124.203.177 as permitted sender) smtp.mailfrom=info@site.hh.ru;
+       dmarc=pass (p=QUARANTINE sp=QUARANTINE dis=NONE) header.from=site.hh.ru
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=site.hh.ru; s=mail;
+	t=1791263850; bh=3Y2CVWyt5TUc1Xc2XEgcMqdpgq3ojJBQUZtnnrWXfK8=;
+	h=Date:From:To:Subject:List-Unsubscribe:From;
+	b=OKOIUwpMQaHROkBrSMZoetfuD2cF4jab+T/4TQTS5LllBwz6+8kS2Me+OvM0b5LFF
+	 3uG6FUKjkvp8H84sRkYh56TU4KmwegrtgCawyJqMel6YGnYT6AYlyW1WQpV8vVGwmo
+	 cydrKmHI7tC7Jkpgyfgu9op3V08OlY3vhrD3TQKw=
+Received: from mailer-docker244 (balancer2.prod [172.18.23.200])
+	by mrelay-bulk2.hh.ru (Postfix) with ESMTP id 4hzPdk4PJkz20bR
+	for <sasacuvahin269@gmail.com>; Tue,  6 Oct 2026 08:17:30 +0300 (MSK)
+Date: Tue, 6 Oct 2026 08:17:30 +0300 (MSK)
+From: "hh.ru" <info@site.hh.ru>
+To: =?UTF-8?B?0KHQsNGI0LA=?= <sasacuvahin269@gmail.com>
+Subject: =?UTF-8?B?0KfRgtC+INC+0LHQu9C10LPRh9C40YI=?=
+ =?UTF-8?B?INC/0L7QuNGB0Log0YDQsNCx0L7RgtGL?=
+MIME-Version: 1.0
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+X-HH-TEMPLATE-CODE: b2c_Weekly_Direct_Digest_White_061026_massWeekly
+List-Unsubscribe: <null/unsubscribe/2c900a1e-086e-4c26-91e1-043525ba3c39?date=2026-10-06&t=hhapplicant_digest&s=055a24f8044f6ec496ea15cbeb97007c024db9f6419f579857257111141bacc6&direct=true>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+X-HH-TAGS: [mailing_id=3679][utm_campaign=misc_app_b2c_Weekly_Direct_Digest_White_061026_massWeekly][sender=hh-pandora][mailing_type=scheduled_mailing][pandora_queue=pandora_scheduled_communications_queue][hhid=171541973][mailing_date=2026-10-06]
+X-Postmaster-Msgtype: scheduled_mailing
+Message-Id: <4hzPdk4PJkz20bR@mrelay-bulk2.hh.ru>
+
+<!doctype html>
+<html xmlns=3D"http://www.w3.org/1999/xhtml" xmlns:v=3D"urn:schemas-microso=
+ft-com:vml" xmlns:o=3D"urn:schemas-microsoft-com:office:office">
+  <head>
+    <title>=D0=9F=D0=B8=D1=81=D1=8C=D0=BC=D0=BE</title>
+    <!--[if !mso]><!-->
+    <meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge">
+    <!--<![endif]-->
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8=
+">
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=
+=3D1">
+    <style type=3D"text/css">
+      #outlook a { padding:0; }
+      body { margin:0;padding:0;-webkit-text-size-adjust:100%;-ms-text-size=
+-adjust:100%; }
+      table, td { border-collapse:collapse;mso-table-lspace:0pt;mso-table-r=
+space:0pt; }
+      img { border:0;height:auto;line-height:100%; outline:none;text-decora=
+tion:none;-ms-interpolation-mode:bicubic; }
+      p { display:block;margin:13px 0; }
+    </style>
+    <!--[if mso]>
+    <noscript>
+    <xml>
+    <o:OfficeDocumentSettings>
+      <o:AllowPNG/>
+      <o:PixelsPerInch>96</o:PixelsPerInch>
+    </o:OfficeDocumentSettings>
+    </xml>
+    </noscript>
+    <![endif]-->
+    <!--[if lte mso 11]>
+    <style type=3D"text/css">
+      .mj-outlook-group-fix { width:100% !important; }
+    </style>
+    <![endif]-->
+   =20
+   =20
+    <style type=3D"text/css">
+      @media only screen and (min-width:480px) {
+        .mj-column-per-100 { width:100% !important; max-width: 100%; }
+.mj-column-px-384 { width:384px !important; max-width: 384px; }
+.mj-column-px-90 { width:90px !important; max-width: 90px; }
+.mj-column-per-50 { width:50% !important; max-width: 50%; }
+.mj-column-px-168 { width:168px !important; max-width: 168px; }
+      }
+    </style>
+    <style media=3D"screen and (min-width:480px)">
+      .moz-text-html .mj-column-per-100 { width:100% !important; max-width:=
+ 100%; }
+.moz-text-html .mj-column-px-384 { width:384px !important; max-width: 384px=
+; }
+.moz-text-html .mj-column-px-90 { width:90px !important; max-width: 90px; }
+.moz-text-html .mj-column-per-50 { width:50% !important; max-width: 50%; }
+.moz-text-html .mj-column-px-168 { width:168px !important; max-width: 168px=
+; }
+    </style>
+   =20
+ =20
+    <style type=3D"text/css">
+   =20
+   =20
+
+    @media only screen and (max-width:479px) {
+      table.mj-full-width-mobile { width: 100% !important; }
+      td.mj-full-width-mobile { width: auto !important; }
+    }
+ =20
+    </style>
+    <style type=3D"text/css">
+    @media screen and (max-width: 479px) {
+  .footer-text > div {
+    width: 280px;
+    max-width: 280px;
+  }
+
+  .footer-social-button > table {
+    width: 100%;
+  }
+
+  .footer-social-button a {
+    padding-left: 40% !important;
+    padding-right: 40% !important;
+  }
+
+  .footer-qr td {
+    width: 100% !important;
+  }
+
+  .footer-app table {
+    width: 100% !important;
+  }
+
+  .footer-app td {
+    width: 100% !important;
+  }
+
+  .footer-help {
+    width: 100% !important;
+  }
+
+  .footer-socials {
+    width: 100% !important;
+  }
+
+  .talantix-footer-socials {
+    max-width: 100% !important;
+  }
+
+  .header-2 {
+    padding-top: 32px !important;
+  }
+
+  .icon-wrap {
+    width: 32px !important;
+    height: 32px !important;
+  }
+
+  .icon {
+    width: 16px !important;
+  }
+
+  .banner {
+    padding-bottom: 32px !important;
+  }
+
+  .zp-footer-apps {
+    width: 100% !important;
+  }
+
+  .paragraph-30 {
+    font-size: 26px !important;
+    line-height: 1.43 !important;
+  }
+
+  .paragraph-32 {
+    font-size: 28px !important;
+    line-height: 1.43 !important;
+  }
+
+  .paragraph-34 {
+    font-size: 30px !important;
+    line-height: 1.43 !important;
+  }
+
+  .paragraph-36 {
+    font-size: 32px !important;
+    line-height: 1.43 !important;
+  }
+
+  .paragraph-40 {
+    font-size: 36px !important;
+    line-height: 1.43 !important;
+  }
+
+  .hero-img-padding-40 {
+    padding-bottom: 30px !important;
+  }
+
+  .hero-img-padding-30 {
+    padding-bottom: 20px !important;
+  }
+
+  .hero-img-padding-20 {
+    padding-bottom: 10px !important;
+  }
+}
+@media screen and (max-width: 1023px) {
+  .adaptive-col {
+    float: none !important;
+    width: 99.9% !important;
+    width: 100% !important;
+  }
+
+  .adaptive-image {
+    width: 99.9% !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .image {
+    max-width: 100% !important;
+  }
+
+  .column-wrap {
+    padding-bottom: 0 !important;
+  }
+
+  .column-spacer {
+    padding: 0 !important;
+  }
+
+  .column {
+    width: 100% !important;
+  }
+
+  .adaptive-no-aflat-shift {
+    padding-right: 0 !important;
+    padding-left: 0 !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+
+  .adaptive-no-vert-shift {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+  }
+
+  .block-project-img {
+    max-width: 100% !important;
+  }
+
+  .card-img {
+    max-width: 100% !important;
+  }
+}
+@media screen and (min-width: 1024px) {
+  .card-img {
+    max-width: 270px;
+  }
+
+  .card-text {
+    width: 280px;
+  }
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: #000 !important;
+}
+
+h1 a,
+h2 a,
+h3 a,
+h4 a,
+h5 a,
+h6 a {
+  color: #0070ff !important;
+}
+
+h1 a:hover,
+h2 a:hover,
+h3 a:hover,
+h4 a:hover,
+h5 a:hover,
+h6 a:hover {
+  text-decoration: underline;
+}
+
+h1 a:active,
+h2 a:active,
+h3 a:active,
+h4 a:active,
+h5 a:active,
+h6 a:active {
+  color: #0070ff !important;
+}
+
+h1 a:visited,
+h2 a:visited,
+h3 a:visited,
+h4 a:visited,
+h5 a:visited,
+h6 a:visited {
+  color: #0070ff !important;
+}
+
+a {
+  color: #0070ff;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: none !important;
+}
+    </style>
+   =20
+  </head>
+  <body style=3D"word-spacing:normal;background-color:#f8f8f8;">
+   =20
+   =20
+      <div style=3D"background-color:#f8f8f8;">
+       =20
+     =20
+      <!--[if mso | IE]><table align=3D"center" border=3D"0" cellpadding=3D=
+"0" cellspacing=3D"0" class=3D"" role=3D"presentation" style=3D"width:600px=
+;" width=3D"600" bgcolor=3D"#ffffff" ><tr><td style=3D"line-height:0px;font=
+-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+   =20
+     =20
+      <div style=3D"background:#ffffff;background-color:#ffffff;margin:0px =
+auto;max-width:600px;">
+       =20
+        <table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" role=3D"presentation" style=3D"background:#ffffff;background-color:#=
+ffffff;width:100%;">
+          <tbody>
+            <tr>
+              <td style=3D"direction:ltr;font-size:0px;padding:0;text-align=
+:center;">
+                <!--[if mso | IE]><table role=3D"presentation" border=3D"0"=
+ cellpadding=3D"0" cellspacing=3D"0"><![endif]-->
+                 =20
+          <!--[if mso | IE]><tr><td class=3D"pandora-header-image-outlook" =
+width=3D"600px" ><table align=3D"center" border=3D"0" cellpadding=3D"0" cel=
+lspacing=3D"0" class=3D"pandora-header-image-outlook" role=3D"presentation"=
+ style=3D"width:600px;" width=3D"600" ><tr><td style=3D"line-height:0px;fon=
+t-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+   =20
+     =20
+      <div class=3D"pandora-header-image" style=3D"margin:0px auto;max-widt=
+h:600px;">
+       =20
+        <table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" role=3D"presentation" style=3D"width:100%;">
+          <tbody>
+            <tr>
+              <td style=3D"direction:ltr;font-size:0px;padding:0;text-align=
+:center;">
+                <!--[if mso | IE]><table role=3D"presentation" border=3D"0"=
+ cellpadding=3D"0" cellspacing=3D"0"><tr><td class=3D"" style=3D"vertical-a=
+lign:top;width:600px;" ><![endif]-->
+           =20
+      <div class=3D"mj-column-per-100 mj-outlook-group-fix" style=3D"font-s=
+ize:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:t=
+op;width:100%;">
+       =20
+      <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"prese=
+ntation" width=3D"100%">
+        <tbody>
+          <tr>
+            <td style=3D"vertical-align:top;padding:0;">
+             =20
+      <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"prese=
+ntation" style width=3D"100%">
+        <tbody>
+              <tr>
+                <td align=3D"center" class=3D"" style=3D"font-size:0px;padd=
+ing:0;padding-bottom:40px;word-break:break-word;">
+                 =20
+      <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"prese=
+ntation" style=3D"border-collapse:collapse;border-spacing:0px;">
+        <tbody>
+          <tr>
+            <td style=3D"width:600px;">
+             =20
+      <img src=3D"https://i.hh.ru/images/mail/hh.ru/header-default-1.png" s=
+tyle=3D"border:0;display:block;outline:none;text-decoration:none;height:aut=
+o;width:100%;font-size:13px;" width=3D"600" height=3D"auto">
+   =20
+            </td>
+          </tr>
+        </tbody>
+      </table>
+   =20
+                </td>
+              </tr>
+        </tbody>
+      </table>
+   =20
+            </td>
+          </tr>
+        </tbody>
+      </table>
+   =20
+      </div>
+   =20
+          <!--[if mso | IE]></td></tr></table><![endif]-->
+              </td>
+            </tr>
+          </tbody>
+        </table>
+       =20
+      </div>
+   =20
+     =20
+      <!--[if mso | IE]></td></tr></table></td></tr><![endif]-->
+   =20
+                <!--[if mso | IE]></table><![endif]-->
+              </td>
+            </tr>
+          </tbody>
+        </table>
+       =20
+      </div>
+   =20
+     =20
+      <!--[if mso | IE]></td></tr></table><table align=3D"center" border=3D=
+"0" cellpadding=3D"0" cellspacing=3D"0" class=3D"" role=3D"presentation" st=
+yle=3D"width:600px;" width=3D"600" ><tr><td style=3D"line-height:0px;font-s=
+ize:0px;mso-line-height-rule:exactly;"><![endif]-->
+   =20
+     =20
+      <div style=3D"margin:0px auto;max-width:600px;">
+       =20
+        <table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" role=3D"presentation" style=3D"width:100%;">
+          <tbody>
+            <tr>
+              <td style=3D"direction:ltr;font-size:0px;padding:20px 0;paddi=
+ng-bottom:0px;padding-top:0px;text-align:center;">
+                <!--[if mso | IE]><table role=3D"presentation" border=3D"0"=
+ cellpadding=3D"0" cellspacing=3D"0"><tr><td class=3D"pandora-mail-content-=
+outlook" style=3D"vertical-align:top;width:600px;" ><![endif]-->
+           =20
+      <div class=3D"mj-column-per-100 mj-outlook-group-fix pandora-mail-con=
+tent" style=3D"font-size:0px;text-align:left;direction:ltr;display:inline-b=
+lock;vertical-align:top;width:100%;">
+       =20
+      <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"prese=
+ntation" width=3D"100%">
+        <tbody>
+          <tr>
+            <td style=3D"background-color:#ffffff;vertical-align:top;paddin=
+g:0 24px 40px;">
+             =20
+      <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"prese=
+ntation" style width=3D"100%">
+        <tbody>
+          <tr class=3D"preheader" style=3D"font-size:0px;color:transparent;=
+display:none;max-height:0px"><td>=D0=A0=D0=B0=D1=81=D1=81=D0=BA=D0=B0=D0=B7=
+=D0=B0=D0=BB=D0=B8 =D0=B2 =D0=BF=D0=B8=D1=81=D1=8C=D0=BC=D0=B5</td></tr><tr=
+ style=3D"font-size:0px;color:transparent;display:none;max-height:0px;overf=
+low:hidden"><td>=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=
+=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=
+=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=
+=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=
+=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=
+=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=
+=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=
+=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=
+=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=
+=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=
+=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=
+=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=
+=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=
+=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=
+=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=
+=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=
+=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=
+=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=
+=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=
+=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=
+=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=
+=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=
+=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=
+=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=
+=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=
+=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=
+=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=
+=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=
+=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=E2=A0=80=E2=
+=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=
+=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=
+=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=
+=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=
+=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=
+=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=
+=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=
+=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=
+=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=
+=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=
+=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=
+=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=
+=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=
+=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=
+=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=
+=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=
+=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=
+=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=
+=A0=80=E2=A0=80=E2=A0=80=E2=A0=80=E2=A0=80</td></tr><tr><td style=3D"paddin=
+g:0px 0px 40px 0px"><table><tr><td class=3D"" style=3D"vertical-align:top;c=
+olor:#000000;font:normal 14px/20px Arial,sans-serif"><p class=3D"paragraph"=
+ style=3D"margin-top:0;margin-bottom:0" data-qa=3D"mail__text">=D0=9F=D0=BE=
+=D0=B8=D1=81=D0=BA =D0=BF=D0=BE=D0=B4=D1=85=D0=BE=D0=B4=D1=8F=D1=89=D0=B5=
+=D0=B9 =D1=80=D0=B0=D0=B1=D0=BE=D1=82=D1=8B=C2=A0=E2=80=94 =D1=8D=D1=82=D0=
+=BE =D0=B5=D1=89=D1=91 =D0=BE=D0=B4=D0=BD=D0=B0 =D1=80=D0=B0=D0=B1=D0=BE=D1=
+=82=D0=B0. =D0=9D=D1=83=D0=B6=D0=BD=D0=BE =D0=B2=D0=B4=D1=83=D0=BC=D1=87=D0=
+=B8=D0=B2=D0=BE =D0=B2=D1=8B=D0=B1=D0=B8=D1=80=D0=B0=D1=82=D1=8C =D0=BA=D0=
+=BE=D0=BC=D0=BF=D0=B0=D0=BD=D0=B8=D0=B8, =D0=B8=D1=81=D0=BA=D0=B0=D1=82=D1=
+=8C =D0=BF=D0=BE=D0=B4=D1=85=D0=BE=D0=B4=D1=8F=D1=89=D0=B8=D0=B5 =D0=B2=D0=
+=B0=D0=BA=D0=B0=D0=BD=D1=81=D0=B8=D0=B8 =D0=B8=C2=A0=D0=B5=D1=89=D1=91 =D0=
+=BA=D0=B0=D0=BA-=D1=82=D0=BE =D1=81=D0=BE=D1=85=D1=80=D0=B0=D0=BD=D1=8F=D1=
+=82=D1=8C =D1=81=D0=BF=D0=BE=D0=BA=D0=BE=D0=B9=D1=81=D1=82=D0=B2=D0=B8=D0=
+=B5. =D0=92=C2=A0=D0=BF=D0=B8=D1=81=D1=8C=D0=BC=D0=B5 =D1=81=D0=BE=D0=B1=D1=
+=80=D0=B0=D0=BB=D0=B8 =D1=82=D0=BE, =D1=87=D1=82=D0=BE =D0=BF=D0=BE=D0=BC=
+=D0=BE=D0=B6=D0=B5=D1=82 =D1=81=D0=BF=D1=80=D0=B0=D0=B2=D0=B8=D1=82=D1=8C=
+=D1=81=D1=8F.</p></td></tr></table></td></tr><tr><td style=3D"font-size:0px=
+;padding-bottom:20px;padding-top:0px;padding-left:0px"><table border=3D"0" =
+cellPadding=3D"0" cellSpacing=3D"0" role=3D"presentation" style=3D"border-c=
+ollapse:separate;line-height:100%"><tbody><tr><td align=3D"center" bgcolor=
+=3D"#f7f4ff" role=3D"presentation" style=3D"mso-padding-alt:6px 10px;border=
+:none;cursor:auto;border-radius:18px;padding:6px 10px;background:#f7f4ff" v=
+align=3D"middle"><table style=3D"background-color:#f7f4ff"><tr><td style=3D=
+"vertical-align:middle;color:#9054ea;font:normal 16px/22px Arial,sans-serif=
+"><p style=3D"display:inline-block;background:#f7f4ff;color:#9054ea;font:no=
+rmal 16px/22px Arial,sans-serif;margin:0;text-decoration:none;text-transfor=
+m:none;mso-padding-alt:0px">=D0=9F=D0=BE=D0=B8=D1=81=D0=BA =D1=80=D0=B0=D0=
+=B1=D0=BE=D1=82=D1=8B</p></td></tr></table></td></tr></tbody></table></td><=
+/tr><tr><td style=3D"padding-top:0px;padding-bottom:20px;border-collapse:se=
+parate"><table class=3D"fullwidth" style=3D"border-collapse:separate;width:=
+100%" width=3D"100%" border=3D"0" cellPadding=3D"0" cellSpacing=3D"0"><tr><=
+td class=3D"card-without-img" style=3D"background-color:#ffffff;border:1px =
+solid #dce3eb;border-collapse:separate;border-radius:24px;overflow:hidden;p=
+adding:12px;vertical-align:top"><table class=3D"fullwidth" width=3D"100%" b=
+order=3D"0" cellPadding=3D"0" cellSpacing=3D"0" style=3D"width:100%"><tr><t=
+d class=3D"header-3" style=3D"color:#000000;padding:12px 12px 10px 12px;fon=
+t:bold 18px/26px Arial, sans-serif">=D0=98=D1=89=D0=B8=D1=82=D0=B5 =D1=80=
+=D0=B0=D0=B1=D0=BE=D1=82=D1=83 =D0=B1=D0=B5=D0=B7=C2=A0=D0=BB=D0=B8=D1=88=
+=D0=BD=D0=B5=D0=B9 =D1=82=D1=80=D0=B5=D0=B2=D0=BE=D0=B3=D0=B8</td></tr><tr>=
+<td style=3D"padding:0px 12px 20px 12px"><table><tr><td class=3D"" style=3D=
+"vertical-align:top;color:#000000;font:normal 14px/20px Arial,sans-serif"><=
+p class=3D"paragraph" style=3D"margin-top:0;margin-bottom:0" data-qa=3D"mai=
+l__text">=D0=9F=D0=BE=D0=B8=D1=81=D0=BA =D1=80=D0=B0=D0=B1=D0=BE=D1=82=D1=
+=8B =D0=BC=D0=BE=D0=B6=D0=B5=D1=82 =D0=B2=D1=8B=D0=B7=D1=8B=D0=B2=D0=B0=D1=
+=82=D1=8C =D0=BD=D0=B5=D0=BC=D0=B0=D0=BB=D0=BE =D1=82=D1=80=D0=B5=D0=B2=D0=
+=BE=D0=B3. =D0=92=C2=A0=D1=81=D1=82=D0=B0=D1=82=D1=8C=D0=B5 =D1=80=D0=B0=D0=
+=B7=D0=BE=D0=B1=D1=80=D0=B0=D0=BB=D0=B8 =D1=87=D0=B0=D1=81=D1=82=D1=8B=D0=
+=B5 =D1=81=D0=BE=D0=BC=D0=BD=D0=B5=D0=BD=D0=B8=D1=8F =D0=B8=C2=A0=D0=B2=D0=
+=BE=D0=BF=D1=80=D0=BE=D1=81=D1=8B=C2=A0=E2=80=94 =D0=B8=C2=A0=D0=BF=D0=BE=
+=D0=B4=D1=81=D0=BA=D0=B0=D0=B7=D0=B0=D0=BB=D0=B8, =D1=87=D1=82=D0=BE =D0=BF=
+=D0=BE=D0=BC=D0=BE=D0=B6=D0=B5=D1=82 =D1=87=D1=83=D0=B2=D1=81=D1=82=D0=B2=
+=D0=BE=D0=B2=D0=B0=D1=82=D1=8C =D1=81=D0=B5=D0=B1=D1=8F =D1=81=D0=BF=D0=BE=
+=D0=BA=D0=BE=D0=B9=D0=BD=D0=B5=D0=B5 =D0=B8=C2=A0=D1=83=D0=B2=D0=B5=D1=80=
+=D0=B5=D0=BD=D0=BD=D0=B5=D0=B5.</p></td></tr></table></td></tr><tr><td vert=
+ical-align=3D"middle" style=3D"font-size:0px;word-break:break-word;padding-=
+top:0px;padding-bottom:0px"><table border=3D"0" cellPadding=3D"0" cellSpaci=
+ng=3D"0" role=3D"presentation" style=3D"border-collapse:separate;line-heigh=
+t:100%;width:100%"><tr><td class=3D"button-box" align=3D"center" bgcolor=3D=
+"#F1F4F9" role=3D"presentation" style=3D"border-radius:12px;cursor:auto;mso=
+-padding-alt:12px 0px;background:#F1F4F9;width:100%" valign=3D"middle"><a h=
+ref=3D"https://my.hh.ru/e/1qy53va?sent_date=3D2026_10_06&email_hash=3D1444b=
+d39af2b8ad81281316e70a9e760&id=3D171541973&scid=3D3679" class=3D"button-lab=
+el" style=3D"display:inline-block;background:#F1F4F9;color:#000000;font-fam=
+ily:Arial, sans-serif;font-size:14px;font-weight:normal;line-height:120%;ma=
+rgin:0;text-decoration:none;text-transform:none;padding:12px 0px;mso-paddin=
+g-alt:0px;border-radius:12px;width:100%" target=3D"_blank">=D0=A7=D0=B8=D1=
+=82=D0=B0=D1=82=D1=8C</a></td></tr></table></td></tr></table></td></tr></ta=
+ble></td></tr><tr><td style=3D"padding-top:0px;padding-bottom:40px;border-c=
+ollapse:separate"><table class=3D"fullwidth" style=3D"border-collapse:separ=
+ate;width:100%" width=3D"100%" border=3D"0" cellPadding=3D"0" cellSpacing=
+=3D"0"><tr><td class=3D"card-without-img" style=3D"background-color:#ffffff=
+;border:1px solid #dce3eb;border-collapse:separate;border-radius:24px;overf=
+low:hidden;padding:12px;vertical-align:top"><table class=3D"fullwidth" widt=
+h=3D"100%" border=3D"0" cellPadding=3D"0" cellSpacing=3D"0" style=3D"width:=
+100%"><tr><td class=3D"header-3" style=3D"color:#000000;padding:12px 12px 1=
+0px 12px;font:bold 18px/26px Arial, sans-serif">=D0=9D=D0=B0=D1=85=D0=BE=D0=
+=B4=D0=B8=D1=82=D0=B5 =D0=B8=D0=BD=D1=82=D0=B5=D1=80=D0=B5=D1=81=D0=BD=D1=
+=8B=D0=B5 =D0=B2=D0=B0=D0=BA=D0=B0=D0=BD=D1=81=D0=B8=D0=B8 =D0=B1=D1=8B=D1=
+=81=D1=82=D1=80=D0=B5=D0=B5</td></tr><tr><td style=3D"padding:0px 12px 20px=
+ 12px"><table><tr><td class=3D"" style=3D"vertical-align:top;color:#000000;=
+font:normal 14px/20px Arial,sans-serif"><p class=3D"paragraph" style=3D"mar=
+gin-top:0;margin-bottom:0" data-qa=3D"mail__text">=D0=A7=D0=B5=D0=BC =D1=82=
+=D0=BE=D1=87=D0=BD=D0=B5=D0=B5 =D0=BD=D0=B0=D1=81=D1=82=D1=80=D0=BE=D0=B5=
+=D0=BD =D0=BF=D0=BE=D0=B8=D1=81=D0=BA, =D1=82=D0=B5=D0=BC =D0=BF=D1=80=D0=
+=BE=D1=89=D0=B5 =D0=BD=D0=B0=D1=85=D0=BE=D0=B4=D0=B8=D1=82=D1=8C =D0=BF=D0=
+=BE=D0=B4=D1=85=D0=BE=D0=B4=D1=8F=D1=89=D0=B8=D0=B5 =D0=BF=D1=80=D0=B5=D0=
+=B4=D0=BB=D0=BE=D0=B6=D0=B5=D0=BD=D0=B8=D1=8F. =D0=A0=D0=B0=D1=81=D1=81=D0=
+=BA=D0=B0=D0=B7=D1=8B=D0=B2=D0=B0=D0=B5=D0=BC, =D1=87=D1=82=D0=BE =D1=82=D0=
+=B0=D0=BA=D0=BE=D0=B5 =D1=8F=D0=B7=D1=8B=D0=BA =D0=BF=D0=BE=D0=B8=D1=81=D0=
+=BA=D0=BE=D0=B2=D1=8B=D1=85 =D0=B7=D0=B0=D0=BF=D1=80=D0=BE=D1=81=D0=BE=D0=
+=B2 =D0=B8=C2=A0=D0=BA=D0=B0=D0=BA=C2=A0=D1=81=C2=A0=D0=BD=D0=B8=D0=BC =D1=
+=80=D0=B0=D0=B1=D0=BE=D1=82=D0=B0=D1=82=D1=8C.</p></td></tr></table></td></=
+tr><tr><td vertical-align=3D"middle" style=3D"font-size:0px;word-break:brea=
+k-word;padding-top:0px;padding-bottom:0px"><table border=3D"0" cellPadding=
+=3D"0" cellSpacing=3D"0" role=3D"presentation" style=3D"border-collapse:sep=
+arate;line-height:100%;width:100%"><tr><td class=3D"button-box" align=3D"ce=
+nter" bgcolor=3D"#F1F4F9" role=3D"presentation" style=3D"border-radius:12px=
+;cursor:auto;mso-padding-alt:12px 0px;background:#F1F4F9;width:100%" valign=
+=3D"middle"><a href=3D"https://my.hh.ru/e/1qy53vb?sent_date=3D2026_10_06&em=
+ail_hash=3D1444bd39af2b8ad81281316e70a9e760&id=3D171541973&scid=3D3679" cla=
+ss=3D"button-label" style=3D"display:inline-block;background:#F1F4F9;color:=
+#000000;font-family:Arial, sans-serif;font-size:14px;font-weight:normal;lin=
+e-height:120%;margin:0;text-decoration:none;text-transform:none;padding:12p=
+x 0px;mso-padding-alt:0px;border-radius:12px;width:100%" target=3D"_blank">=
+=D0=A3=D0=B7=D0=BD=D0=B0=D1=82=D1=8C</a></td></tr></table></td></tr></table=
+></td></tr></table></td></tr><tr><td style=3D"font-size:0px;padding-bottom:=
+20px;padding-top:0px;padding-left:0px"><table border=3D"0" cellPadding=3D"0=
+" cellSpacing=3D"0" role=3D"presentation" style=3D"border-collapse:separate=
+;line-height:100%"><tbody><tr><td align=3D"center" bgcolor=3D"#fff1f3" role=
+=3D"presentation" style=3D"mso-padding-alt:6px 10px;border:none;cursor:auto=
+;border-radius:18px;padding:6px 10px;background:#fff1f3" valign=3D"middle">=
+<table style=3D"background-color:#fff1f3"><tr><td style=3D"vertical-align:m=
+iddle;color:#ff3c77;font:normal 16px/22px Arial,sans-serif"><p style=3D"dis=
+play:inline-block;background:#fff1f3;color:#ff3c77;font:normal 16px/22px Ar=
+ial,sans-serif;margin:0;text-decoration:none;text-transform:none;mso-paddin=
+g-alt:0px">=D0=A0=D0=B5=D0=B9=D1=82=D0=B8=D0=BD=D0=B3 =D1=80=D0=B0=D0=B1=D0=
+=BE=D1=82=D0=BE=D0=B4=D0=B0=D1=82=D0=B5=D0=BB=D0=B5=D0=B9</p></td></tr></ta=
+ble></td></tr></tbody></table></td></tr><tr><td class=3D"banner" style=3D"p=
+adding-top:0px;padding-bottom:20px"><table class=3D"fullwidth" width=3D"100=
+%" border=3D"0" cellPadding=3D"0" cellSpacing=3D"0" style=3D"width:100%"><t=
+r><td style=3D"vertical-align:top;border-radius:24px;padding:0;background-c=
+olor:#EDF6FF"><table class=3D"fullwidth" width=3D"100%" border=3D"0" cellPa=
+dding=3D"0" cellSpacing=3D"0" style=3D"width:100%"><tr><td style=3D"padding=
+:0;width:100%;border-radius:24px 24px 0 0"><div style=3D"background:url(htt=
+ps://hhcdn.ru/file/18479269.png) no-repeat center center;border-radius:24px=
+ 24px 0 0;background-size:cover;height:206px"></div></td></tr><tr><td style=
+=3D"padding:12px"><table class=3D"fullwidth" width=3D"100%" border=3D"0" ce=
+llPadding=3D"0" cellSpacing=3D"0" style=3D"width:100%"><tr><td class=3D"hea=
+der-3" style=3D"color:#000000;padding:12px 12px 10px 12px;font:bold 18px/26=
+px Arial, sans-serif">=D0=93=D0=BE=D0=BB=D0=BE=D1=81=D1=83=D0=B9=D1=82=D0=
+=B5 =D0=B7=D0=B0=C2=A0=D0=BF=D1=80=D0=B8=D0=B2=D0=BB=D0=B5=D0=BA=D0=B0=D1=
+=82=D0=B5=D0=BB=D1=8C=D0=BD=D1=8B=D1=85 =D1=80=D0=B0=D0=B1=D0=BE=D1=82=D0=
+=BE=D0=B4=D0=B0=D1=82=D0=B5=D0=BB=D0=B5=D0=B9</td></tr><tr><td style=3D"pad=
+ding:0px 12px 12px 12px"><table><tr><td class=3D"" style=3D"vertical-align:=
+top;color:#000000;font:normal 14px/20px Arial,sans-serif"><p class=3D"parag=
+raph" style=3D"margin-top:0;margin-bottom:0" data-qa=3D"mail__text">=D0=92=
+=C2=A0=D0=A0=D0=B5=D0=B9=D1=82=D0=B8=D0=BD=D0=B3=D0=B5 =D1=80=D0=B0=D0=B1=
+=D0=BE=D1=82=D0=BE=D0=B4=D0=B0=D1=82=D0=B5=D0=BB=D0=B5=D0=B9 2026 =D0=BD=D0=
+=B0=D1=87=D0=B0=D0=BB=D0=BE=D1=81=D1=8C =D0=B3=D0=BE=D0=BB=D0=BE=D1=81=D0=
+=BE=D0=B2=D0=B0=D0=BD=D0=B8=D0=B5. =D0=92=D1=8B=D0=B1=D0=B8=D1=80=D0=B0=D0=
+=B9=D1=82=D0=B5 =D0=BA=D0=BE=D0=BC=D0=BF=D0=B0=D0=BD=D0=B8=D0=B8, =D0=B2=C2=
+=A0=D0=BA=D0=BE=D1=82=D0=BE=D1=80=D1=8B=D1=85 =D1=85=D0=BE=D1=82=D0=B5=D0=
+=BB=D0=B8=C2=A0=D0=B1=D1=8B =D1=80=D0=B0=D0=B1=D0=BE=D1=82=D0=B0=D1=82=D1=
+=8C,=C2=A0=E2=80=94 =D0=B2=D0=B0=D1=88 =D0=B3=D0=BE=D0=BB=D0=BE=D1=81 =D0=
+=BF=D0=BE=D0=B2=D0=BB=D0=B8=D1=8F=D0=B5=D1=82 =D0=BD=D0=B0=C2=A0=D0=B8=D1=
+=82=D0=BE=D0=B3=D0=BE=D0=B2=D1=8B=D0=B5 =D0=BC=D0=B5=D1=81=D1=82=D0=B0.</p>=
+</td></tr></table></td></tr></table></td></tr></table></td></tr></table></t=
+d></tr><tr><td vertical-align=3D"middle" style=3D"font-size:0px;word-break:=
+break-word;padding-top:0px;padding-bottom:40px"><table border=3D"0" cellPad=
+ding=3D"0" cellSpacing=3D"0" role=3D"presentation" style=3D"border-collapse=
+:separate;line-height:100%;width:100%"><tr><td class=3D"button-box" align=
+=3D"center" bgcolor=3D"#0070FF" role=3D"presentation" style=3D"border-radiu=
+s:12px;cursor:auto;mso-padding-alt:12px 0px;background:#0070FF;width:100%" =
+valign=3D"middle"><a href=3D"https://my.hh.ru/e/1qy53vc?sent_date=3D2026_10=
+_06&email_hash=3D1444bd39af2b8ad81281316e70a9e760&id=3D171541973&scid=3D367=
+9" class=3D"button-label" style=3D"display:inline-block;background:#0070FF;=
+color:#ffffff;font-family:Arial, sans-serif;font-size:14px;font-weight:norm=
+al;line-height:120%;margin:0;text-decoration:none;text-transform:none;paddi=
+ng:12px 0px;mso-padding-alt:0px;border-radius:12px;width:100%" target=3D"_b=
+lank">=D0=93=D0=BE=D0=BB=D0=BE=D1=81=D0=BE=D0=B2=D0=B0=D1=82=D1=8C</a></td>=
+</tr></table></td></tr><tr><td style=3D"font-size:0px;padding-bottom:20px;p=
+adding-top:0px;padding-left:0px"><table border=3D"0" cellPadding=3D"0" cell=
+Spacing=3D"0" role=3D"presentation" style=3D"border-collapse:separate;line-=
+height:100%"><tbody><tr><td align=3D"center" bgcolor=3D"#f1f4f9" role=3D"pr=
+esentation" style=3D"mso-padding-alt:6px 10px;border:none;cursor:auto;borde=
+r-radius:18px;padding:6px 10px;background:#f1f4f9" valign=3D"middle"><table=
+ style=3D"background-color:#f1f4f9"><tr><td style=3D"vertical-align:middle;=
+color:#5e6c77;font:normal 16px/22px Arial,sans-serif"><p style=3D"display:i=
+nline-block;background:#f1f4f9;color:#5e6c77;font:normal 16px/22px Arial,sa=
+ns-serif;margin:0;text-decoration:none;text-transform:none;mso-padding-alt:=
+0px">=D0=A0=D0=B5=D0=BA=D0=BB=D0=B0=D0=BC=D0=B0</p></td></tr></table></td><=
+/tr></tbody></table></td></tr><tr><td style=3D"padding-top:0px;padding-bott=
+om:40px;border-collapse:separate"><table class=3D"fullwidth" style=3D"borde=
+r-collapse:separate;width:100%" width=3D"100%" border=3D"0" cellPadding=3D"=
+0" cellSpacing=3D"0"><tr><td class=3D"card-without-img" style=3D"background=
+-color:#ffffff;border:1px solid #dce3eb;border-collapse:separate;border-rad=
+ius:24px;overflow:hidden;padding:12px;vertical-align:top"><table class=3D"f=
+ullwidth" width=3D"100%" border=3D"0" cellPadding=3D"0" cellSpacing=3D"0" s=
+tyle=3D"width:100%"><tr><td class=3D"header-3" style=3D"color:#000000;paddi=
+ng:12px 12px 10px 12px;font:bold 18px/26px Arial, sans-serif">=D0=A7=D0=B5=
+=D0=BB=D0=BE=D0=B2=D0=B5=D0=BA=D1=83 =D0=BD=D1=83=D0=B6=D0=B5=D0=BD =D1=87=
+=D0=B5=D0=BB=D0=BE=D0=B2=D0=B5=D0=BA</td></tr><tr><td style=3D"padding:0px =
+12px 10px 12px"><table><tr><td class=3D"" style=3D"vertical-align:top;color=
+:#000000;font:normal 14px/20px Arial,sans-serif"><p class=3D"paragraph" sty=
+le=3D"margin-top:0;margin-bottom:0" data-qa=3D"mail__text">=D0=98=D0=BD=D0=
+=BE=D0=B3=D0=B4=D0=B0 =D0=B8=D0=B7 =D1=82=D1=83=D0=BF=D0=B8=D0=BA=D0=B0 =D0=
+=BF=D0=BE=D0=BC=D0=BE=D0=B3=D0=B0=D0=B5=D1=82 =D0=B2=D1=8B=D0=B9=D1=82=D0=
+=B8 =D0=BD=D0=B5 =D1=8D=D0=BA=D1=81=D0=BF=D0=B5=D1=80=D1=82, =D0=B0 =D0=B4=
+=D1=80=D1=83=D0=B6=D0=B5=D1=81=D0=BA=D0=B8=D0=B9 =D1=81=D0=BE=D0=B2=D0=B5=
+=D1=82. =D0=9F=D0=BE=D0=B4=D0=B5=D0=BB=D0=B8=D1=82=D0=B5=D1=81=D1=8C =D0=BE=
+=D0=BF=D1=8B=D1=82=D0=BE=D0=BC =D0=BF=D0=BE=D0=B8=D1=81=D0=BA=D0=B0 =D1=80=
+=D0=B0=D0=B1=D0=BE=D1=82=D1=8B =D0=B8 =D0=BF=D0=BE=D0=BB=D1=83=D1=87=D0=B8=
+=D1=82=D0=B5 =D0=BF=D0=BE=D0=B4=D0=B4=D0=B5=D1=80=D0=B6=D0=BA=D1=83 =D0=A1=
+=D0=98=D0=91=D0=A3=D0=A0=D0=B0 =D0=B1=D0=B5=D0=B7 HR-=D0=BA=D0=BB=D0=B8=D1=
+=88=D0=B5! 0+</p></td></tr></table></td></tr><tr><td style=3D"padding:0px 1=
+2px 20px 12px"><table><tr><td class=3D"" style=3D"vertical-align:top;color:=
+#000000;font:normal 12px/17px Arial,sans-serif"><p class=3D"paragraph" styl=
+e=3D"margin-top:0;margin-bottom:0" data-qa=3D"mail__text">=D0=9E=D0=9E=D0=
+=9E=C2=A0=C2=AB=D0=A1=D0=98=D0=91=D0=A3=D0=A0=C2=BB</p></td></tr></table></=
+td></tr><tr><td vertical-align=3D"middle" style=3D"font-size:0px;word-break=
+:break-word;padding-top:0px;padding-bottom:0px"><table border=3D"0" cellPad=
+ding=3D"0" cellSpacing=3D"0" role=3D"presentation" style=3D"border-collapse=
+:separate;line-height:100%;width:100%"><tr><td class=3D"button-box" align=
+=3D"center" bgcolor=3D"#F1F4F9" role=3D"presentation" style=3D"border-radiu=
+s:12px;cursor:auto;mso-padding-alt:12px 0px;background:#F1F4F9;width:100%" =
+valign=3D"middle"><a href=3D"https://my.hh.ru/e/1qy53vg?sent_date=3D2026_10=
+_06&email_hash=3D1444bd39af2b8ad81281316e70a9e760&id=3D171541973&scid=3D367=
+9" class=3D"button-label" style=3D"display:inline-block;background:#F1F4F9;=
+color:#000000;font-family:Arial, sans-serif;font-size:14px;font-weight:norm=
+al;line-height:120%;margin:0;text-decoration:none;text-transform:none;paddi=
+ng:12px 0px;mso-padding-alt:0px;border-radius:12px;width:100%" target=3D"_b=
+lank">=D0=9F=D0=BE=D0=BB=D1=83=D1=87=D0=B8=D1=82=D1=8C =D1=81=D0=BE=D0=B2=
+=D0=B5=D1=82</a></td></tr></table></td></tr></table></td></tr></table></td>=
+</tr><tr><td style=3D"font-size:0px;padding-bottom:20px;padding-top:0px;pad=
+ding-left:0px"><table border=3D"0" cellPadding=3D"0" cellSpacing=3D"0" role=
+=3D"presentation" style=3D"border-collapse:separate;line-height:100%"><tbod=
+y><tr><td align=3D"center" bgcolor=3D"#e8f9ec" role=3D"presentation" style=
+=3D"mso-padding-alt:6px 10px;border:none;cursor:auto;border-radius:18px;pad=
+ding:6px 10px;background:#e8f9ec" valign=3D"middle"><table style=3D"backgro=
+und-color:#e8f9ec"><tr><td style=3D"vertical-align:middle;color:#0dc267;fon=
+t:normal 16px/22px Arial,sans-serif"><p style=3D"display:inline-block;backg=
+round:#e8f9ec;color:#0dc267;font:normal 16px/22px Arial,sans-serif;margin:0=
+;text-decoration:none;text-transform:none;mso-padding-alt:0px">=D0=96=D0=B8=
+=D0=B7=D0=BD=D1=8C =D0=B2 =D0=BA=D0=BE=D0=BC=D0=BF=D0=B0=D0=BD=D0=B8=D0=B8<=
+/p></td></tr></table></td></tr></tbody></table></td></tr><tr><td style=3D"p=
+adding-top:0px;padding-bottom:20px;border-collapse:separate"><table class=
+=3D"fullwidth" style=3D"border-collapse:separate;width:100%" width=3D"100%"=
+ border=3D"0" cellPadding=3D"0" cellSpacing=3D"0"><tr><td class=3D"card-wit=
+hout-img" style=3D"background-color:#ffffff;border:1px solid #dce3eb;border=
+-collapse:separate;border-radius:24px;overflow:hidden;padding:12px;vertical=
+-align:top"><table class=3D"fullwidth" width=3D"100%" border=3D"0" cellPadd=
+ing=3D"0" cellSpacing=3D"0" style=3D"width:100%"><tr><td class=3D"header-3"=
+ style=3D"color:#000000;padding:12px 12px 10px 12px;font:bold 18px/26px Ari=
+al, sans-serif">=D0=9A=D0=B0=D0=BA=C2=A0=D1=80=D0=B0=D0=B1=D0=BE=D1=82=D0=
+=B0=D1=8E=D1=82 =D1=81=C2=A0=D0=BF=D1=80=D0=B5=D0=B4=D0=BF=D1=80=D0=B8=D0=
+=BD=D0=B8=D0=BC=D0=B0=D1=82=D0=B5=D0=BB=D1=8F=D0=BC=D0=B8 =D0=B2=C2=A0=D0=
+=90=D0=BB=D1=8C=D1=84=D0=B0-=D0=91=D0=B0=D0=BD=D0=BA=D0=B5</td></tr><tr><td=
+ style=3D"padding:0px 12px 20px 12px"><table><tr><td class=3D"" style=3D"ve=
+rtical-align:top;color:#000000;font:normal 14px/20px Arial,sans-serif"><p c=
+lass=3D"paragraph" style=3D"margin-top:0;margin-bottom:0" data-qa=3D"mail__=
+text">=D0=9C=D0=B5=D0=BD=D0=B5=D0=B4=D0=B6=D0=B5=D1=80=D1=8B =D0=B8=C2=A0=
+=D0=B1=D0=B8=D0=B7=D0=BD=D0=B5=D1=81-=D1=81=D0=BE=D0=B2=D0=B5=D1=82=D0=BD=
+=D0=B8=D0=BA=D0=B8 =D0=BC=D0=B0=D0=BB=D0=BE=D0=B3=D0=BE =D0=B8=C2=A0=D0=BC=
+=D0=B8=D0=BA=D1=80=D0=BE=D0=B1=D0=B8=D0=B7=D0=BD=D0=B5=D1=81=D0=B0 =D0=BF=
+=D0=BB=D0=BE=D1=82=D0=BD=D0=BE =D0=B2=D0=B7=D0=B0=D0=B8=D0=BC=D0=BE=D0=B4=
+=D0=B5=D0=B9=D1=81=D1=82=D0=B2=D1=83=D1=8E=D1=82 =D1=81=C2=A0=D0=BF=D1=80=
+=D0=B5=D0=B4=D0=BF=D1=80=D0=B8=D0=BD=D0=B8=D0=BC=D0=B0=D1=82=D0=B5=D0=BB=D1=
+=8F=D0=BC=D0=B8. =D0=A0=D0=B0=D1=81=D1=81=D0=BA=D0=B0=D0=B7=D1=8B=D0=B2=D0=
+=B0=D0=B5=D0=BC, =D0=B2=C2=A0=D1=87=D1=91=D0=BC =D0=B7=D0=B0=D0=BA=D0=BB=D1=
+=8E=D1=87=D0=B0=D0=B5=D1=82=D1=81=D1=8F =D0=B8=D1=85=C2=A0=D1=80=D0=B0=D0=
+=B1=D0=BE=D1=82=D0=B0, =D0=BE=D1=82=C2=A0=D1=87=D0=B5=D0=B3=D0=BE =D0=B7=D0=
+=B0=D0=B2=D0=B8=D1=81=D0=B8=D1=82 =D0=B4=D0=BE=D1=85=D0=BE=D0=B4 =D0=B8=C2=
+=A0=D0=BA=D0=B0=D0=BA=D0=B8=D0=B5 =D0=B2=D0=BE=D0=B7=D0=BC=D0=BE=D0=B6=D0=
+=BD=D0=BE=D1=81=D1=82=D0=B8 =D0=BE=D1=82=D0=BA=D1=80=D1=8B=D0=B2=D0=B0=D1=
+=8E=D1=82=D1=81=D1=8F =D0=B4=D0=B0=D0=BB=D1=8C=D1=88=D0=B5.</p></td></tr></=
+table></td></tr><tr><td vertical-align=3D"middle" style=3D"font-size:0px;wo=
+rd-break:break-word;padding-top:0px;padding-bottom:0px"><table border=3D"0"=
+ cellPadding=3D"0" cellSpacing=3D"0" role=3D"presentation" style=3D"border-=
+collapse:separate;line-height:100%;width:100%"><tr><td class=3D"button-box"=
+ align=3D"center" bgcolor=3D"#F1F4F9" role=3D"presentation" style=3D"border=
+-radius:12px;cursor:auto;mso-padding-alt:12px 0px;background:#F1F4F9;width:=
+100%" valign=3D"middle"><a href=3D"https://my.hh.ru/e/1qy53vh?sent_date=3D2=
+026_10_06&email_hash=3D1444bd39af2b8ad81281316e70a9e760&id=3D171541973&scid=
+=3D3679" class=3D"button-label" style=3D"display:inline-block;background:#F=
+1F4F9;color:#000000;font-family:Arial, sans-serif;font-size:14px;font-weigh=
+t:normal;line-height:120%;margin:0;text-decoration:none;text-transform:none=
+;padding:12px 0px;mso-padding-alt:0px;border-radius:12px;width:100%" target=
+=3D"_blank">=D0=A7=D0=B8=D1=82=D0=B0=D1=82=D1=8C</a></td></tr></table></td>=
+</tr></table></td></tr></table></td></tr><tr><td style=3D"padding-top:0px;p=
+adding-bottom:20px;border-collapse:separate"><table class=3D"fullwidth" sty=
+le=3D"border-collapse:separate;width:100%" width=3D"100%" border=3D"0" cell=
+Padding=3D"0" cellSpacing=3D"0"><tr><td class=3D"card-without-img" style=3D=
+"background-color:#ffffff;border:1px solid #dce3eb;border-collapse:separate=
+;border-radius:24px;overflow:hidden;padding:12px;vertical-align:top"><table=
+ class=3D"fullwidth" width=3D"100%" border=3D"0" cellPadding=3D"0" cellSpac=
+ing=3D"0" style=3D"width:100%"><tr><td class=3D"header-3" style=3D"color:#0=
+00000;padding:12px 12px 10px 12px;font:bold 18px/26px Arial, sans-serif">=
+=D0=9A=D0=B0=D0=BA=C2=A0=D0=BD=D0=B0=D1=87=D0=B0=D1=82=D1=8C =D0=BA=D0=B0=
+=D1=80=D1=8C=D0=B5=D1=80=D1=83 =D0=B2=C2=A0=C2=AB=D0=9B=D0=B0=D0=B1=D0=BE=
+=D1=80=D0=B0=D1=82=D0=BE=D1=80=D0=B8=D0=B8 =D0=9A=D0=B0=D1=81=D0=BF=D0=B5=
+=D1=80=D1=81=D0=BA=D0=BE=D0=B3=D0=BE=C2=BB</td></tr><tr><td style=3D"paddin=
+g:0px 12px 20px 12px"><table><tr><td class=3D"" style=3D"vertical-align:top=
+;color:#000000;font:normal 14px/20px Arial,sans-serif"><p class=3D"paragrap=
+h" style=3D"margin-top:0;margin-bottom:0" data-qa=3D"mail__text">=D0=9D=D0=
+=B0=C2=A0=D0=BF=D1=80=D0=B8=D0=BC=D0=B5=D1=80=D0=B5 =D1=81=D0=BE=D1=82=D1=
+=80=D1=83=D0=B4=D0=BD=D0=B8=D1=86=D1=8B, =D0=BA=D0=BE=D1=82=D0=BE=D1=80=D0=
+=B0=D1=8F =D0=B2=D1=8B=D1=80=D0=BE=D1=81=D0=BB=D0=B0 =D0=BE=D1=82=C2=A0=D1=
+=81=D1=82=D0=B0=D0=B6=D1=91=D1=80=D0=B0 =D0=B4=D0=BE=C2=A0=D1=80=D1=83=D0=
+=BA=D0=BE=D0=B2=D0=BE=D0=B4=D0=B8=D1=82=D0=B5=D0=BB=D1=8F, =D0=BF=D0=BE=D0=
+=BA=D0=B0=D0=B7=D1=8B=D0=B2=D0=B0=D0=B5=D0=BC, =D0=BA=D0=B0=D0=BA=C2=A0=D1=
+=83=D1=81=D1=82=D1=80=D0=BE=D0=B5=D0=BD =D0=BA=D0=B0=D1=80=D1=8C=D0=B5=D1=
+=80=D0=BD=D1=8B=D0=B9 =D0=BF=D1=83=D1=82=D1=8C =D0=B2=C2=A0=D0=BA=D0=BE=D0=
+=BC=D0=BF=D0=B0=D0=BD=D0=B8=D0=B8. =D0=A3=D0=B7=D0=BD=D0=B0=D0=B9=D1=82=D0=
+=B5, =D0=BA=D0=B0=D0=BA=C2=A0=D0=BE=D1=82=D0=B1=D0=B8=D1=80=D0=B0=D1=8E=D1=
+=82 =D1=81=D1=82=D0=B0=D0=B6=D1=91=D1=80=D0=BE=D0=B2, =D0=BA=D0=B0=D0=BA=D0=
+=B8=D0=B5 =D0=B7=D0=B0=D0=B4=D0=B0=D1=87=D0=B8 =D0=BE=D0=BD=D0=B8 =D0=B2=D1=
+=8B=D0=BF=D0=BE=D0=BB=D0=BD=D1=8F=D1=8E=D1=82 =D0=B8=C2=A0=D1=87=D1=82=D0=
+=BE =D0=BF=D0=BE=D0=BC=D0=BE=D0=B3=D0=B0=D0=B5=D1=82 =D1=80=D0=B0=D1=81=D1=
+=82=D0=B8 =D0=B4=D0=B0=D0=BB=D1=8C=D1=88=D0=B5.</p></td></tr></table></td><=
+/tr><tr><td vertical-align=3D"middle" style=3D"font-size:0px;word-break:bre=
+ak-word;padding-top:0px;padding-bottom:0px"><table border=3D"0" cellPadding=
+=3D"0" cellSpacing=3D"0" role=3D"presentation" style=3D"border-collapse:sep=
+arate;line-height:100%;width:100%"><tr><td class=3D"button-box" align=3D"ce=
+nter" bgcolor=3D"#F1F4F9" role=3D"presentation" style=3D"border-radius:12px=
+;cursor:auto;mso-padding-alt:12px 0px;background:#F1F4F9;width:100%" valign=
+=3D"middle"><a href=3D"https://my.hh.ru/e/1qy53vi?sent_date=3D2026_10_06&em=
+ail_hash=3D1444bd39af2b8ad81281316e70a9e760&id=3D171541973&scid=3D3679" cla=
+ss=3D"button-label" style=3D"display:inline-block;background:#F1F4F9;color:=
+#000000;font-family:Arial, sans-serif;font-size:14px;font-weight:normal;lin=
+e-height:120%;margin:0;text-decoration:none;text-transform:none;padding:12p=
+x 0px;mso-padding-alt:0px;border-radius:12px;width:100%" target=3D"_blank">=
+=D0=A7=D0=B8=D1=82=D0=B0=D1=82=D1=8C</a></td></tr></table></td></tr></table=
+></td></tr></table></td></tr><tr><td style=3D"padding-top:0px;padding-botto=
+m:0px;border-collapse:separate"><table class=3D"fullwidth" style=3D"border-=
+collapse:separate;width:100%" width=3D"100%" border=3D"0" cellPadding=3D"0"=
+ cellSpacing=3D"0"><tr><td class=3D"card-without-img" style=3D"background-c=
+olor:#ffffff;border:1px solid #dce3eb;border-collapse:separate;border-radiu=
+s:24px;overflow:hidden;padding:12px;vertical-align:top"><table class=3D"ful=
+lwidth" width=3D"100%" border=3D"0" cellPadding=3D"0" cellSpacing=3D"0" sty=
+le=3D"width:100%"><tr><td class=3D"header-3" style=3D"color:#000000;padding=
+:12px 12px 10px 12px;font:bold 18px/26px Arial, sans-serif">=C2=AB=D0=9A=D0=
+=B0=D1=80=D0=B3=D0=B8=D0=BB=D0=BB=C2=BB =D0=B2=C2=A0=D0=A0=D0=BE=D1=81=D1=
+=81=D0=B8=D0=B8: =D0=BF=D0=BE=D1=87=D0=B2=D0=B0 =D0=B4=D0=BB=D1=8F=C2=A0=D1=
+=80=D0=BE=D1=81=D1=82=D0=B0</td></tr><tr><td style=3D"padding:0px 12px 20px=
+ 12px"><table><tr><td class=3D"" style=3D"vertical-align:top;color:#000000;=
+font:normal 14px/20px Arial,sans-serif"><p class=3D"paragraph" style=3D"mar=
+gin-top:0;margin-bottom:0" data-qa=3D"mail__text">=D0=92=C2=A0=D0=BA=D0=BE=
+=D0=BC=D0=BF=D0=B0=D0=BD=D0=B8=D0=B8 =C2=AB=D0=9A=D0=B0=D1=80=D0=B3=D0=B8=
+=D0=BB=D0=BB=C2=BB =D0=BF=D1=80=D0=BE=D0=B8=D0=B7=D0=B2=D0=BE=D0=B4=D1=8F=
+=D1=82 =D0=BF=D1=80=D0=BE=D0=B4=D1=83=D0=BA=D1=82=D1=8B =D0=B8=C2=A0=D1=81=
+=D1=8B=D1=80=D1=8C=D1=91 =D0=B4=D0=BB=D1=8F=C2=A0=D1=81=D0=B5=D0=BB=D1=8C=
+=D1=81=D0=BA=D0=BE=D0=B3=D0=BE =D1=85=D0=BE=D0=B7=D1=8F=D0=B9=D1=81=D1=82=
+=D0=B2=D0=B0 =D0=B8=C2=A0=D0=BF=D0=B8=D1=89=D0=B5=D0=B2=D0=BE=D0=B9 =D0=BF=
+=D1=80=D0=BE=D0=BC=D1=8B=D1=88=D0=BB=D0=B5=D0=BD=D0=BD=D0=BE=D1=81=D1=82=D0=
+=B8. =D0=A7=D0=B8=D1=82=D0=B0=D0=B9=D1=82=D0=B5, =D0=BA=D0=B0=D0=BA=D0=B8=
+=D0=B5 =D1=81=D0=BF=D0=B5=D1=86=D0=B8=D0=B0=D0=BB=D0=B8=D1=81=D1=82=D1=8B =
+=D0=B7=D0=B4=D0=B5=D1=81=D1=8C =D0=BD=D1=83=D0=B6=D0=BD=D1=8B, =D1=87=D0=B5=
+=D0=BC =D0=BE=D0=BD=D0=B8 =D0=B7=D0=B0=D0=BD=D0=B8=D0=BC=D0=B0=D1=8E=D1=82=
+=D1=81=D1=8F =D0=B8=C2=A0=D0=BA=D0=B0=D0=BA=C2=A0=D1=81=D1=82=D1=80=D0=BE=
+=D1=8F=D1=82 =D0=BA=D0=B0=D1=80=D1=8C=D0=B5=D1=80=D1=83.</p></td></tr></tab=
+le></td></tr><tr><td vertical-align=3D"middle" style=3D"font-size:0px;word-=
+break:break-word;padding-top:0px;padding-bottom:0px"><table border=3D"0" ce=
+llPadding=3D"0" cellSpacing=3D"0" role=3D"presentation" style=3D"border-col=
+lapse:separate;line-height:100%;width:100%"><tr><td class=3D"button-box" al=
+ign=3D"center" bgcolor=3D"#F1F4F9" role=3D"presentation" style=3D"border-ra=
+dius:12px;cursor:auto;mso-padding-alt:12px 0px;background:#F1F4F9;width:100=
+%" valign=3D"middle"><a href=3D"https://my.hh.ru/e/1qy53vj?sent_date=3D2026=
+_10_06&email_hash=3D1444bd39af2b8ad81281316e70a9e760&id=3D171541973&scid=3D=
+3679" class=3D"button-label" style=3D"display:inline-block;background:#F1F4=
+F9;color:#000000;font-family:Arial, sans-serif;font-size:14px;font-weight:n=
+ormal;line-height:120%;margin:0;text-decoration:none;text-transform:none;pa=
+dding:12px 0px;mso-padding-alt:0px;border-radius:12px;width:100%" target=3D=
+"_blank">=D0=A7=D0=B8=D1=82=D0=B0=D1=82=D1=8C</a></td></tr></table></td></t=
+r></table></td></tr></table></td></tr>
+        </tbody>
+      </table>
+   =20
+            </td>
+          </tr>
+        </tbody>
+      </table>
+   =20
+      </div>
+   =20
+          <!--[if mso | IE]></td></tr></table><![endif]-->
+              </td>
+            </tr>
+          </tbody>
+        </table>
+       =20
+      </div>
+   =20
+     =20
+      <!--[if mso | IE]></td></tr></table><table align=3D"center" border=3D=
+"0" cellpadding=3D"0" cellspacing=3D"0" class=3D"footer-outlook" role=3D"pr=
+esentation" style=3D"width:600px;" width=3D"600" bgcolor=3D"#ffffff" ><tr><=
+td style=3D"line-height:0px;font-size:0px;mso-line-height-rule:exactly;"><!=
+[endif]-->
+   =20
+     =20
+      <div class=3D"footer" style=3D"background:#ffffff;background-color:#f=
+fffff;margin:0px auto;max-width:600px;">
+       =20
+        <table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" role=3D"presentation" style=3D"background:#ffffff;background-color:#=
+ffffff;width:100%;">
+          <tbody>
+            <tr>
+              <td style=3D"border-top: 1px solid #DCE3EB; direction: ltr; f=
+ont-size: 0px; padding: 24px; padding-bottom: 0px; text-align: left;" align=
+=3D"left">
+                <!--[if mso | IE]><table role=3D"presentation" border=3D"0"=
+ cellpadding=3D"0" cellspacing=3D"0"><tr><td class=3D"footer-help-outlook" =
+style=3D"vertical-align:top;width:384px;" ><![endif]-->
+           =20
+      <div class=3D"mj-column-px-384 mj-outlook-group-fix footer-help" styl=
+e=3D"font-size: 0px; text-align: left; direction: ltr; display: inline-bloc=
+k; vertical-align: top; width: 100%; max-width: 384px;">
+       =20
+      <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"prese=
+ntation" width=3D"100%">
+        <tbody>
+          <tr>
+            <td style=3D"vertical-align: top; padding: 0px; padding-bottom:=
+ 24px; text-align: left;" valign=3D"top" align=3D"left">
+             =20
+      <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"prese=
+ntation" style width=3D"100%">
+        <tbody>
+         =20
+              <tr>
+                <td align=3D"left" class=3D"footer-text" style=3D"font-size=
+: 0px; padding: 0px; padding-bottom: 4px; word-break: break-word; text-alig=
+n: left;">
+                 =20
+      <div style=3D"font-family:Arial;font-size:14px;line-height:20px;text-=
+align:left;color:#000000;">=D0=95=D1=81=D0=BB=D0=B8 =D0=BD=D1=83=D0=B6=D0=
+=BD=D0=B0 =D0=BF=D0=BE=D0=BC=D0=BE=D1=89=D1=8C</div>
+   =20
+                </td>
+              </tr>
+           =20
+              <tr>
+                <td align=3D"left" class=3D"footer-text" style=3D"font-size=
+: 0px; padding: 0px; padding-bottom: 4px; word-break: break-word; text-alig=
+n: left;">
+                 =20
+      <div style=3D"font-family:Arial;font-size:14px;line-height:20px;text-=
+align:left;color:#768694;"><a class=3D"link-nostyle" href=3D"https://feedba=
+ck.hh.ru/ticket/add" style=3D"color: inherit; text-decoration: none;">=D0=
+=9D=D0=B0=D0=BF=D0=B8=D1=81=D0=B0=D1=82=D1=8C =D0=B2 =D0=BF=D0=BE=D0=B4=D0=
+=B4=D0=B5=D1=80=D0=B6=D0=BA=D1=83</a></div>
+   =20
+                </td>
+              </tr>
+           =20
+              <tr>
+                <td align=3D"left" class=3D"footer-text" style=3D"font-size=
+: 0px; padding: 0px; word-break: break-word; text-align: left;">
+                 =20
+      <div style=3D"font-family:Arial;font-size:14px;line-height:20px;text-=
+align:left;color:#768694;"><a class=3D"link-nostyle" href=3D"https://hh.ru/=
+unsubscribe/2c900a1e-086e-4c26-91e1-043525ba3c39?date=3D2026-10-06&t=3Dhhap=
+plicant_digest&s=3D055a24f8044f6ec496ea15cbeb97007c024db9f6419f579857257111=
+141bacc6&amp;utm_source=3Demail&amp;utm_medium=3Demail&amp;utm_campaign=3Dm=
+isc_app_b2c_Weekly_Direct_Digest_White_061026_massWeekly&amp;sent_date=3D20=
+26_10_06&amp;utm_content=3Dunsubscribe&amp;email_hash=3D1444bd39af2b8ad8128=
+1316e70a9e760" style=3D"color: inherit; text-decoration: none;">=D0=A3=D0=
+=BF=D1=80=D0=B0=D0=B2=D0=BB=D1=8F=D1=82=D1=8C =D1=80=D0=B0=D1=81=D1=81=D1=
+=8B=D0=BB=D0=BA=D0=BE=D0=B9</a></div>
+   =20
+                </td>
+              </tr>
+           =20
+              <tr>
+                <td align=3D"left" class=3D"footer-text" style=3D"font-size=
+: 0px; padding: 0px; padding-top: 20px; padding-bottom: 8px; word-break: br=
+eak-word; text-align: left;">
+                 =20
+      <div style=3D"font-family:Arial;font-size:14px;line-height:20px;text-=
+align:left;color:#000000;">=D0=9E=D1=81=D1=82=D0=B0=D0=B2=D0=B0=D0=B9=D1=82=
+=D0=B5=D1=81=D1=8C =D0=BD=D0=B0 =D1=81=D0=B2=D1=8F=D0=B7=D0=B8</div>
+   =20
+                </td>
+              </tr>
+           =20
+              <tr>
+                <td class=3D"footer-socials" style=3D"font-size: 0px; word-=
+break: break-word; width: 90px; text-align: left;" width=3D"90" align=3D"le=
+ft">
+                 =20
+      <div class=3D"mj-column-px-90 mj-outlook-group-fix footer-socials" st=
+yle=3D"font-size: 0; line-height: 0; text-align: left; display: inline-bloc=
+k; direction: ltr; width: 90px;">
+        <!--[if mso | IE]><table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" role=3D"presentation" ><tr><td style=3D"vertical-align:top;width:45p=
+x;" ><![endif]-->
+               =20
+      <div class=3D"mj-column-per-50 mj-outlook-group-fix" style=3D"font-si=
+ze:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:to=
+p;width:50%;">
+       =20
+      <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"prese=
+ntation" width=3D"100%">
+        <tbody>
+          <tr>
+            <td style=3D"vertical-align: top; padding: 0px; text-align: lef=
+t;" valign=3D"top" align=3D"left">
+             =20
+      <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"prese=
+ntation" style width=3D"100%">
+        <tbody>
+         =20
+              <tr>
+                <td align=3D"left" vertical-align=3D"middle" class=3D"foote=
+r-social-button" style=3D"font-size: 0px; padding: 0px; padding-right: 4px;=
+ word-break: break-word; text-align: left;">
+                 =20
+      <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"prese=
+ntation" style=3D"border-collapse:separate;line-height:100%;">
+        <tbody>
+          <tr>
+            <td align=3D"left" bgcolor=3D"#F1F4F9" role=3D"presentation" st=
+yle=3D"border: none; border-radius: 12px; cursor: auto; mso-padding-alt: 12=
+px; background: #F1F4F9; text-align: left;" valign=3D"middle">
+              <a href=3D"https://t.me/hh_ru_official" style=3D"display:inli=
+ne-block;background:#F1F4F9;color:#ffffff;font-family:Arial;font-size:13px;=
+font-weight:normal;line-height:unset;margin:0;text-decoration:none;text-tra=
+nsform:none;padding:12px;mso-padding-alt:0px;border-radius:12px;" target=3D=
+"_blank">
+                <img src=3D"https://letter-design.hh.ru/images/mail/hh.ru/t=
+g.png" width=3D"16">
+              </a>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+   =20
+                </td>
+              </tr>
+           =20
+        </tbody>
+      </table>
+   =20
+            </td>
+          </tr>
+        </tbody>
+      </table>
+   =20
+      </div>
+   =20
+              <!--[if mso | IE]></td><td style=3D"vertical-align:top;width:=
+45px;" ><![endif]-->
+               =20
+      <div class=3D"mj-column-per-50 mj-outlook-group-fix" style=3D"font-si=
+ze:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:to=
+p;width:50%;">
+       =20
+      <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"prese=
+ntation" width=3D"100%">
+        <tbody>
+          <tr>
+            <td style=3D"vertical-align: top; padding: 0px; text-align: lef=
+t;" valign=3D"top" align=3D"left">
+             =20
+      <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"prese=
+ntation" style width=3D"100%">
+        <tbody>
+         =20
+              <tr>
+                <td align=3D"left" vertical-align=3D"middle" class=3D"foote=
+r-social-button" style=3D"font-size: 0px; padding: 0px; padding-left: 4px; =
+word-break: break-word; text-align: left;">
+                 =20
+      <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"prese=
+ntation" style=3D"border-collapse:separate;line-height:100%;">
+        <tbody>
+          <tr>
+            <td align=3D"left" bgcolor=3D"#F1F4F9" role=3D"presentation" st=
+yle=3D"border: none; border-radius: 12px; cursor: auto; mso-padding-alt: 12=
+px; background: #F1F4F9; text-align: left;" valign=3D"middle">
+              <a href=3D"https://vk.com/headhunter" style=3D"display:inline=
+-block;background:#F1F4F9;color:#ffffff;font-family:Arial;font-size:13px;fo=
+nt-weight:normal;line-height:unset;margin:0;text-decoration:none;text-trans=
+form:none;padding:12px;mso-padding-alt:0px;border-radius:12px;" target=3D"_=
+blank">
+                <img src=3D"https://letter-design.hh.ru/images/mail/hh.ru/v=
+k.png" width=3D"16">
+              </a>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+   =20
+                </td>
+              </tr>
+           =20
+        </tbody>
+      </table>
+   =20
+            </td>
+          </tr>
+        </tbody>
+      </table>
+   =20
+      </div>
+   =20
+              <!--[if mso | IE]></td></tr></table><![endif]-->
+      </div>
+   =20
+                </td>
+              </tr>
+           =20
+        </tbody>
+      </table>
+   =20
+            </td>
+          </tr>
+        </tbody>
+      </table>
+   =20
+      </div>
+   =20
+          <!--[if mso | IE]></td><td class=3D"footer-apps-outlook" style=3D=
+"vertical-align:top;width:168px;" ><![endif]-->
+           =20
+      <div class=3D"mj-column-px-168 mj-outlook-group-fix footer-apps" styl=
+e=3D"font-size: 0px; text-align: left; direction: ltr; display: inline-bloc=
+k; vertical-align: top; width: 168px;">
+       =20
+      <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"prese=
+ntation" width=3D"100%">
+        <tbody>
+          <tr>
+            <td style=3D"vertical-align: top; padding: 0px; padding-bottom:=
+ 40px; text-align: left;" valign=3D"top" align=3D"left">
+             =20
+      <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"prese=
+ntation" style width=3D"100%">
+        <tbody>
+         =20
+              <tr>
+                <td align=3D"left" class=3D"footer-text" style=3D"font-size=
+: 0px; padding: 0px; padding-bottom: 9px; word-break: break-word; text-alig=
+n: left;">
+                 =20
+      <div style=3D"font-family:Arial;font-size:14px;line-height:20px;text-=
+align:left;color:#000000;">=D0=9C=D0=BE=D0=B1=D0=B8=D0=BB=D1=8C=D0=BD=D0=BE=
+=D0=B5 =D0=BF=D1=80=D0=B8=D0=BB=D0=BE=D0=B6=D0=B5=D0=BD=D0=B8=D0=B5</div>
+   =20
+                </td>
+              </tr>
+           =20
+              <tr>
+                <td style=3D"font-size: 0px; word-break: break-word; text-a=
+lign: left;" align=3D"left">
+                 =20
+      <div class=3D"mj-column-px-168 mj-outlook-group-fix" style=3D"font-si=
+ze:0;line-height:0;text-align:left;display:inline-block;width:100%;directio=
+n:ltr;">
+        <!--[if mso | IE]><table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" role=3D"presentation" ><tr><td style=3D"vertical-align:top;width:84p=
+x;" ><![endif]-->
+               =20
+      <div class=3D"mj-column-per-50 mj-outlook-group-fix" style=3D"font-si=
+ze:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:to=
+p;width:50%;">
+       =20
+      <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"prese=
+ntation" width=3D"100%">
+        <tbody>
+          <tr>
+            <td style=3D"vertical-align: top; padding: 0px; text-align: lef=
+t;" valign=3D"top" align=3D"left">
+             =20
+      <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"prese=
+ntation" style width=3D"100%">
+        <tbody>
+         =20
+              <tr>
+                <td align=3D"left" class=3D"footer-qr" style=3D"font-size: =
+0px; padding: 0px; padding-right: 4px; word-break: break-word; text-align: =
+left;">
+                 =20
+      <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"prese=
+ntation" style=3D"border-collapse:collapse;border-spacing:0px;">
+        <tbody>
+          <tr>
+            <td style=3D"width: 74px; text-align: left;" width=3D"74" align=
+=3D"left">
+             =20
+      <img src=3D"https://letter-design.hh.ru/images/mail/hh.ru/qr_b2c.png"=
+ style=3D"border:0;display:block;outline:none;text-decoration:none;height:a=
+uto;width:100%;font-size:13px;" width=3D"74" height=3D"auto">
+   =20
+            </td>
+          </tr>
+        </tbody>
+      </table>
+   =20
+                </td>
+              </tr>
+           =20
+        </tbody>
+      </table>
+   =20
+            </td>
+          </tr>
+        </tbody>
+      </table>
+   =20
+      </div>
+   =20
+              <!--[if mso | IE]></td><td style=3D"vertical-align:top;width:=
+84px;" ><![endif]-->
+               =20
+      <div class=3D"mj-column-per-50 mj-outlook-group-fix" style=3D"font-si=
+ze:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:to=
+p;width:50%;">
+       =20
+      <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"prese=
+ntation" width=3D"100%">
+        <tbody>
+          <tr>
+            <td style=3D"vertical-align: top; padding: 0px; text-align: lef=
+t;" valign=3D"top" align=3D"left">
+             =20
+      <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"prese=
+ntation" style width=3D"100%">
+        <tbody>
+         =20
+              <tr>
+                <td align=3D"left" class=3D"footer-app" style=3D"font-size:=
+ 0px; padding: 0px; padding-bottom: 5px; padding-left: 4px; word-break: bre=
+ak-word; text-align: left;">
+                 =20
+      <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"prese=
+ntation" style=3D"border-collapse:collapse;border-spacing:0px;">
+        <tbody>
+          <tr>
+            <td style=3D"width: 80px; text-align: left;" width=3D"80" align=
+=3D"left">
+             =20
+        <a href=3D"https://hh.ru/mobile?from=3Dmassmailing" target=3D"_blan=
+k">
+         =20
+      <img src=3D"https://letter-design.hh.ru/images/mail/hh.ru/appstore.pn=
+g" style=3D"border:0;display:block;outline:none;text-decoration:none;height=
+:auto;width:100%;font-size:13px;" width=3D"80" height=3D"auto">
+   =20
+        </a>
+     =20
+            </td>
+          </tr>
+        </tbody>
+      </table>
+   =20
+                </td>
+              </tr>
+           =20
+              <tr>
+                <td align=3D"left" class=3D"footer-app" style=3D"font-size:=
+ 0px; padding: 0px; padding-bottom: 5px; padding-left: 4px; word-break: bre=
+ak-word; text-align: left;">
+                 =20
+      <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"prese=
+ntation" style=3D"border-collapse:collapse;border-spacing:0px;">
+        <tbody>
+          <tr>
+            <td style=3D"width: 80px; text-align: left;" width=3D"80" align=
+=3D"left">
+             =20
+        <a href=3D"https://hh.ru/mobile?from=3Dmassmailing" target=3D"_blan=
+k">
+         =20
+      <img src=3D"https://letter-design.hh.ru/images/mail/hh.ru/google-play=
+.png" style=3D"border:0;display:block;outline:none;text-decoration:none;hei=
+ght:auto;width:100%;font-size:13px;" width=3D"80" height=3D"auto">
+   =20
+        </a>
+     =20
+            </td>
+          </tr>
+        </tbody>
+      </table>
+   =20
+                </td>
+              </tr>
+           =20
+              <tr>
+                <td align=3D"left" class=3D"footer-app" style=3D"font-size:=
+ 0px; padding: 0px; padding-left: 4px; word-break: break-word; text-align: =
+left;">
+                 =20
+      <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"prese=
+ntation" style=3D"border-collapse:collapse;border-spacing:0px;">
+        <tbody>
+          <tr>
+            <td style=3D"width: 80px; text-align: left;" width=3D"80" align=
+=3D"left">
+             =20
+        <a href=3D"https://hh.ru/mobile?from=3Dmassmailing" target=3D"_blan=
+k">
+         =20
+      <img src=3D"https://letter-design.hh.ru/images/mail/hh.ru/app-gallery=
+.png" style=3D"border:0;display:block;outline:none;text-decoration:none;hei=
+ght:auto;width:100%;font-size:13px;" width=3D"80" height=3D"auto">
+   =20
+        </a>
+     =20
+            </td>
+          </tr>
+        </tbody>
+      </table>
+   =20
+                </td>
+              </tr>
+           =20
+        </tbody>
+      </table>
+   =20
+            </td>
+          </tr>
+        </tbody>
+      </table>
+   =20
+      </div>
+   =20
+              <!--[if mso | IE]></td></tr></table><![endif]-->
+      </div>
+   =20
+                </td>
+              </tr>
+           =20
+        </tbody>
+      </table>
+   =20
+            </td>
+          </tr>
+        </tbody>
+      </table>
+   =20
+      </div>
+   =20
+          <!--[if mso | IE]></td></tr></table><![endif]-->
+              </td>
+            </tr>
+          </tbody>
+        </table>
+       =20
+      </div>
+   =20
+     =20
+      <!--[if mso | IE]></td></tr></table><table align=3D"center" border=3D=
+"0" cellpadding=3D"0" cellspacing=3D"0" class=3D"" role=3D"presentation" st=
+yle=3D"width:600px;" width=3D"600" bgcolor=3D"#ffffff" ><tr><td style=3D"li=
+ne-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+   =20
+     =20
+      <div style=3D"background:#ffffff;background-color:#ffffff;margin:0px =
+auto;max-width:600px;">
+       =20
+        <table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" role=3D"presentation" style=3D"background:#ffffff;background-color:#=
+ffffff;width:100%;">
+          <tbody>
+            <tr>
+              <td style=3D"direction:ltr;font-size:0px;padding:24px;padding=
+-bottom:32px;padding-top:0px;text-align:center;">
+                <!--[if mso | IE]><table role=3D"presentation" border=3D"0"=
+ cellpadding=3D"0" cellspacing=3D"0"><tr><td class=3D"" style=3D"vertical-a=
+lign:top;width:552px;" ><![endif]-->
+           =20
+      <div class=3D"mj-column-per-100 mj-outlook-group-fix" style=3D"font-s=
+ize:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:t=
+op;width:100%;">
+       =20
+      <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"prese=
+ntation" width=3D"100%">
+        <tbody>
+          <tr>
+            <td style=3D"vertical-align:top;padding:0px;">
+             =20
+      <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"prese=
+ntation" style width=3D"100%">
+        <tbody>
+         =20
+              <tr>
+                <td align=3D"left" class=3D"footer-text" style=3D"font-size=
+:0px;padding:0px;padding-bottom:8px;word-break:break-word;">
+                 =20
+      <div style=3D"font-family:Arial;font-size:10px;line-height:14px;text-=
+align:left;color:#768694;">=D0=92=D1=8B =D0=BF=D0=BE=D0=BB=D1=83=D1=87=D0=
+=B8=D0=BB=D0=B8 =D1=8D=D1=82=D0=BE =D0=BF=D0=B8=D1=81=D1=8C=D0=BC=D0=BE, =
+=D0=BF=D0=BE=D1=81=D0=BA=D0=BE=D0=BB=D1=8C=D0=BA=D1=83 =D0=B7=D0=B0=D1=80=
+=D0=B5=D0=B3=D0=B8=D1=81=D1=82=D1=80=D0=B8=D1=80=D0=BE=D0=B2=D0=B0=D0=BD=D1=
+=8B =D0=BD=D0=B0=C2=A0<a class=3D"link-nostyle" href=3D"https://hh.ru" styl=
+e=3D"color: inherit; text-decoration: none;">hh.ru</a></div>
+   =20
+                </td>
+              </tr>
+           =20
+              <tr>
+                <td align=3D"left" class=3D"footer-text" style=3D"font-size=
+:0px;padding:0px;padding-bottom:8px;word-break:break-word;">
+                 =20
+      <div style=3D"font-family:Arial;font-size:10px;line-height:14px;text-=
+align:left;color:#768694;">=D0=9E=D0=9E=D0=9E &quot;=D0=A5=D1=8D=D0=B4=D1=
+=85=D0=B0=D0=BD=D1=82=D0=B5=D1=80&quot;, =D1=8E=D1=80=D0=B8=D0=B4=D0=B8=D1=
+=87=D0=B5=D1=81=D0=BA=D0=B8=D0=B9 =D0=B0=D0=B4=D1=80=D0=B5=D1=81 125047, =
+=D0=B3.=C2=A0=D0=9C=D0=BE=D1=81=D0=BA=D0=B2=D0=B0, =D1=83=D0=BB.=C2=A02-=D1=
+=8F =D0=91=D1=80=D0=B5=D1=81=D1=82=D1=81=D0=BA=D0=B0=D1=8F, =D0=B4. 48, =D0=
+=BF=D0=BE=D0=BC=D0=B5=D1=89. 25, =D0=9E=D0=93=D0=A0=D0=9D=C2=A0106776190680=
+5</div>
+   =20
+                </td>
+              </tr>
+           =20
+              <tr>
+                <td align=3D"left" class=3D"footer-text" style=3D"font-size=
+:0px;padding:0px;word-break:break-word;">
+                 =20
+      <div style=3D"font-family:Arial;font-size:10px;line-height:14px;text-=
+align:left;color:#768694;">=C2=A9 =D0=93=D1=80=D1=83=D0=BF=D0=BF=D0=B0 =D0=
+=BA=D0=BE=D0=BC=D0=BF=D0=B0=D0=BD=D0=B8=D0=B9 HeadHunter, 2000=E2=80=932026=
+</div>
+   =20
+                </td>
+              </tr>
+           =20
+        </tbody>
+      </table>
+   =20
+            </td>
+          </tr>
+        </tbody>
+      </table>
+   =20
+      </div>
+   =20
+          <!--[if mso | IE]></td></tr></table><![endif]-->
+              </td>
+            </tr>
+          </tbody>
+        </table>
+       =20
+      </div>
+   =20
+     =20
+      <!--[if mso | IE]></td></tr></table><![endif]-->
+   =20
+    <img src=3D"https://letter-design.hh.ru/mailing/hh.ru/mass/pixel.png?h=
+=3D1444bd39af2b8ad81281316e70a9e760&amp;i=3D171541973&amp;e=3Dsasacuvahin26=
+9@gmail.com&amp;utm_source=3Demail&amp;utm_medium=3Demail&amp;utm_campaign=
+=3Dmisc_app_b2c_Weekly_Direct_Digest_White_061026_massWeekly&amp;sent_date=
+=3D2026_10_06&amp;utm_content=3Dpixel-footer" style=3D"display: table; heig=
+ht: 1px!important; width: 1px!important; border: 0!important; margin: 0!imp=
+ortant; padding: 0!important" width=3D"1" height=3D"1" border=3D"0">
+      </div>
+   =20
+  </body>
+</html>

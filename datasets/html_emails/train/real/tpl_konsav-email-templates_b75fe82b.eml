@@ -1,0 +1,474 @@
+From: newsletter@raw.githubusercontent.com
+Subject: Get this responsive email template
+X-Source-URL: =?utf-8?q?https=3A//raw=2Egithubusercontent=2Ecom/konsav/email?=
+ =?utf-8?q?-templates/f0a29dae21533af2c4737ffcb01863fc8c038046/general=2Ehtm?=
+ =?utf-8?q?l?=
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html xmlns=3D"http://www.w3.org/1999/xhtml">
+<head>
+	<meta http-equiv=3D"content-type" content=3D"text/html; charset=3Dutf-8">
+  	<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1=
+.0;">
+ 	<meta name=3D"format-detection" content=3D"telephone=3Dno"/>
+
+	<!-- Responsive Mobile-First Email Template by Konstantin Savchenko, 2015.
+	https://github.com/konsav/email-templates/  -->
+
+	<style>
+/* Reset styles */=20
+body { margin: 0; padding: 0; min-width: 100%; width: 100% !important; height=
+: 100% !important;}
+body, table, td, div, p, a { -webkit-font-smoothing: antialiased; text-size-a=
+djust: 100%; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; line=
+-height: 100%; }
+table, td { mso-table-lspace: 0pt; mso-table-rspace: 0pt; border-collapse: co=
+llapse !important; border-spacing: 0; }
+img { border: 0; line-height: 100%; outline: none; text-decoration: none; -ms=
+-interpolation-mode: bicubic; }
+#outlook a { padding: 0; }
+.ReadMsgBody { width: 100%; } .ExternalClass { width: 100%; }
+.ExternalClass, .ExternalClass p, .ExternalClass span, .ExternalClass font, .=
+ExternalClass td, .ExternalClass div { line-height: 100%; }
+
+/* Rounded corners for advanced mail clients only */=20
+@media all and (min-width: 560px) {
+	.container { border-radius: 8px; -webkit-border-radius: 8px; -moz-border-rad=
+ius: 8px; -khtml-border-radius: 8px;}
+}
+
+/* Set color for auto links (addresses, dates, etc.) */=20
+a, a:hover {
+	color: #127DB3;
+}
+.footer a, .footer a:hover {
+	color: #999999;
+}
+
+ 	</style>
+
+	<!-- MESSAGE SUBJECT -->
+	<title>Get this responsive email template</title>
+
+</head>
+
+<!-- BODY -->
+<!-- Set message background color (twice) and text color (twice) -->
+<body topmargin=3D"0" rightmargin=3D"0" bottommargin=3D"0" leftmargin=3D"0" m=
+arginwidth=3D"0" marginheight=3D"0" width=3D"100%" style=3D"border-collapse: =
+collapse; border-spacing: 0; margin: 0; padding: 0; width: 100%; height: 100%=
+; -webkit-font-smoothing: antialiased; text-size-adjust: 100%; -ms-text-size-=
+adjust: 100%; -webkit-text-size-adjust: 100%; line-height: 100%;
+	background-color: #F0F0F0;
+	color: #000000;"
+	bgcolor=3D"#F0F0F0"
+	text=3D"#000000">
+
+<!-- SECTION / BACKGROUND -->
+<!-- Set message background color one again -->
+<table width=3D"100%" align=3D"center" border=3D"0" cellpadding=3D"0" cellspa=
+cing=3D"0" style=3D"border-collapse: collapse; border-spacing: 0; margin: 0; =
+padding: 0; width: 100%;" class=3D"background"><tr><td align=3D"center" valig=
+n=3D"top" style=3D"border-collapse: collapse; border-spacing: 0; margin: 0; p=
+adding: 0;"
+	bgcolor=3D"#F0F0F0">
+
+<!-- WRAPPER -->
+<!-- Set wrapper width (twice) -->
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" align=3D"center"
+	width=3D"560" style=3D"border-collapse: collapse; border-spacing: 0; padding=
+: 0; width: inherit;
+	max-width: 560px;" class=3D"wrapper">
+
+	<tr>
+		<td align=3D"center" valign=3D"top" style=3D"border-collapse: collapse; bor=
+der-spacing: 0; margin: 0; padding: 0; padding-left: 6.25%; padding-right: 6.=
+25%; width: 87.5%;
+			padding-top: 20px;
+			padding-bottom: 20px;">
+
+			<!-- PREHEADER -->
+			<!-- Set text color to background color -->
+			<div style=3D"display: none; visibility: hidden; overflow: hidden; opacity=
+: 0; font-size: 1px; line-height: 1px; height: 0; max-height: 0; max-width: 0;
+			color: #F0F0F0;" class=3D"preheader">
+				Available on&nbsp;GitHub and&nbsp;CodePen. Highly compatible. Designer fr=
+iendly. More than 50%&nbsp;of&nbsp;total email opens occurred on&nbsp;a&nbsp;=
+mobile device&nbsp;=E2=80=94 a&nbsp;mobile-friendly design is&nbsp;a&nbsp;mus=
+t for&nbsp;email campaigns.</div>
+
+			<!-- LOGO -->
+			<!-- Image text color should be opposite to background color. Set your url=
+, image src, alt and title. Alt text should fit the image size. Real image si=
+ze should be x2. URL format: http://domain.com/?utm_source=3DAlex&utm_medium=
+=3Demail&utm_content=3Dlogo&utm_campaign=3DAlex -->
+			<a target=3D"_blank" style=3D"text-decoration: none;"
+				href=3D"https://github.com/konsav/email-templates/"><img border=3D"0" vsp=
+ace=3D"0" hspace=3D"0"
+				src=3D"https://raw.githubusercontent.com/konsav/email-templates/master/im=
+ages/logo-black.png"
+				width=3D"100" height=3D"30"
+				alt=3D"Logo" title=3D"Logo" style=3D"
+				color: #000000;
+				font-size: 10px; margin: 0; padding: 0; outline: none; text-decoration: n=
+one; -ms-interpolation-mode: bicubic; border: none; display: block;" /></a>
+
+		</td>
+	</tr>
+
+<!-- End of WRAPPER -->
+</table>
+
+<!-- WRAPPER / CONTEINER -->
+<!-- Set conteiner background color -->
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" align=3D"center"
+	bgcolor=3D"#FFFFFF"
+	width=3D"560" style=3D"border-collapse: collapse; border-spacing: 0; padding=
+: 0; width: inherit;
+	max-width: 560px;" class=3D"container">
+
+	<!-- HEADER -->
+	<!-- Set text color and font family ("sans-serif" or "Georgia, serif") -->
+	<tr>
+		<td align=3D"center" valign=3D"top" style=3D"border-collapse: collapse; bor=
+der-spacing: 0; margin: 0; padding: 0; padding-left: 6.25%; padding-right: 6.=
+25%; width: 87.5%; font-size: 24px; font-weight: bold; line-height: 130%;
+			padding-top: 25px;
+			color: #000000;
+			font-family: sans-serif;" class=3D"header">
+				Get this responsive email template
+		</td>
+	</tr>
+=09
+	<!-- SUBHEADER -->
+	<!-- Set text color and font family ("sans-serif" or "Georgia, serif") -->
+	<tr>
+		<td align=3D"center" valign=3D"top" style=3D"border-collapse: collapse; bor=
+der-spacing: 0; margin: 0; padding: 0; padding-bottom: 3px; padding-left: 6.2=
+5%; padding-right: 6.25%; width: 87.5%; font-size: 18px; font-weight: 300; li=
+ne-height: 150%;
+			padding-top: 5px;
+			color: #000000;
+			font-family: sans-serif;" class=3D"subheader">
+				Available on&nbsp;GitHub and&nbsp;CodePen
+		</td>
+	</tr>
+
+	<!-- HERO IMAGE -->
+	<!-- Image text color should be opposite to background color. Set your url, =
+image src, alt and title. Alt text should fit the image size. Real image size=
+ should be x2 (wrapper x2). Do not set height for flexible images (including =
+"auto"). URL format: http://domain.com/?utm_source=3DAlex&utm_medium=3Demail&=
+utm_content=3DAlex&utm_campaign=3DAlex -->
+	<tr>
+		<td align=3D"center" valign=3D"top" style=3D"border-collapse: collapse; bor=
+der-spacing: 0; margin: 0; padding: 0;
+			padding-top: 20px;" class=3D"hero"><a target=3D"_blank" style=3D"text-deco=
+ration: none;"
+			href=3D"https://github.com/konsav/email-templates/"><img border=3D"0" vspa=
+ce=3D"0" hspace=3D"0"
+			src=3D"https://raw.githubusercontent.com/konsav/email-templates/master/ima=
+ges/hero-wide.png"
+			alt=3D"Please enable images to view this content" title=3D"Hero Image"
+			width=3D"560" style=3D"
+			width: 100%;
+			max-width: 560px;
+			color: #000000; font-size: 13px; margin: 0; padding: 0; outline: none; tex=
+t-decoration: none; -ms-interpolation-mode: bicubic; border: none; display: b=
+lock;"/></a></td>
+	</tr>
+
+	<!-- PARAGRAPH -->
+	<!-- Set text color and font family ("sans-serif" or "Georgia, serif"). Dupl=
+icate all text styles in links, including line-height -->
+	<tr>
+		<td align=3D"center" valign=3D"top" style=3D"border-collapse: collapse; bor=
+der-spacing: 0; margin: 0; padding: 0; padding-left: 6.25%; padding-right: 6.=
+25%; width: 87.5%; font-size: 17px; font-weight: 400; line-height: 160%;
+			padding-top: 25px;=20
+			color: #000000;
+			font-family: sans-serif;" class=3D"paragraph">
+				More than 50%&nbsp;of&nbsp;total email opens occurred on&nbsp;a&nbsp;mobi=
+le device&nbsp;=E2=80=94 a&nbsp;mobile-friendly design is&nbsp;a&nbsp;must fo=
+r&nbsp;email campaigns.
+		</td>
+	</tr>
+
+	<!-- BUTTON -->
+	<!-- Set button background color at TD, link/text color at A and TD, font fa=
+mily ("sans-serif" or "Georgia, serif") at TD. For verification codes add "le=
+tter-spacing: 5px;". Link format: http://domain.com/?utm_source=3DAlex&utm_me=
+dium=3Demail&utm_content=3DAlex&utm_campaign=3DAlex -->
+	<tr>
+		<td align=3D"center" valign=3D"top" style=3D"border-collapse: collapse; bor=
+der-spacing: 0; margin: 0; padding: 0; padding-left: 6.25%; padding-right: 6.=
+25%; width: 87.5%;
+			padding-top: 25px;
+			padding-bottom: 5px;" class=3D"button"><a
+			href=3D"https://github.com/konsav/email-templates/" target=3D"_blank" styl=
+e=3D"text-decoration: underline;">
+				<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" align=3D"center" =
+style=3D"max-width: 240px; min-width: 120px; border-collapse: collapse; borde=
+r-spacing: 0; padding: 0;"><tr><td align=3D"center" valign=3D"middle" style=
+=3D"padding: 12px 24px; margin: 0; text-decoration: underline; border-collaps=
+e: collapse; border-spacing: 0; border-radius: 4px; -webkit-border-radius: 4p=
+x; -moz-border-radius: 4px; -khtml-border-radius: 4px;"
+					bgcolor=3D"#E9703E"><a target=3D"_blank" style=3D"text-decoration: under=
+line;
+					color: #FFFFFF; font-family: sans-serif; font-size: 17px; font-weight: 4=
+00; line-height: 120%;"
+					href=3D"https://github.com/konsav/email-templates/">
+						Get the template
+					</a>
+			</td></tr></table></a>
+		</td>
+	</tr>
+
+	<!-- LINE -->
+	<!-- Set line color -->
+	<tr>=09
+		<td align=3D"center" valign=3D"top" style=3D"border-collapse: collapse; bor=
+der-spacing: 0; margin: 0; padding: 0; padding-left: 6.25%; padding-right: 6.=
+25%; width: 87.5%;
+			padding-top: 25px;" class=3D"line"><hr
+			color=3D"#E0E0E0" align=3D"center" width=3D"100%" size=3D"1" noshade style=
+=3D"margin: 0; padding: 0;" />
+		</td>
+	</tr>
+
+	<!-- LIST -->
+	<tr>
+		<td align=3D"center" valign=3D"top" style=3D"border-collapse: collapse; bor=
+der-spacing: 0; margin: 0; padding: 0; padding-left: 6.25%; padding-right: 6.=
+25%;" class=3D"list-item"><table align=3D"center" border=3D"0" cellspacing=3D=
+"0" cellpadding=3D"0" style=3D"width: inherit; margin: 0; padding: 0; border-=
+collapse: collapse; border-spacing: 0;">
+		=09
+			<!-- LIST ITEM -->
+			<tr>
+
+				<!-- LIST ITEM IMAGE -->
+				<!-- Image text color should be opposite to background color. Set your ur=
+l, image src, alt and title. Alt text should fit the image size. Real image s=
+ize should be x2 -->
+				<td align=3D"left" valign=3D"top" style=3D"border-collapse: collapse; bor=
+der-spacing: 0;
+					padding-top: 30px;
+					padding-right: 20px;"><img
+				border=3D"0" vspace=3D"0" hspace=3D"0" style=3D"padding: 0; margin: 0; ou=
+tline: none; text-decoration: none; -ms-interpolation-mode: bicubic; border: =
+none; display: block;
+					color: #000000;"
+					src=3D"https://raw.githubusercontent.com/konsav/email-templates/master/i=
+mages/list-item.png"
+					alt=3D"H" title=3D"Highly compatible"
+					width=3D"50" height=3D"50"></td>
+
+				<!-- LIST ITEM TEXT -->
+				<!-- Set text color and font family ("sans-serif" or "Georgia, serif"). D=
+uplicate all text styles in links, including line-height -->
+				<td align=3D"left" valign=3D"top" style=3D"font-size: 17px; font-weight: =
+400; line-height: 160%; border-collapse: collapse; border-spacing: 0; margin:=
+ 0; padding: 0;
+					padding-top: 25px;
+					color: #000000;
+					font-family: sans-serif;" class=3D"paragraph">
+						<b style=3D"color: #333333;">Highly compatible</b><br/>
+						Tested on the most popular email clients for web, desktop and mobile. C=
+hecklist included.
+				</td>
+
+			</tr>
+
+			<!-- LIST ITEM -->
+			<tr>
+
+				<!-- LIST ITEM IMAGE -->
+				<!-- Image text color should be opposite to background color. Set your ur=
+l, image src, alt and title. Alt text should fit the image size. Real image s=
+ize should be x2 -->
+				<td align=3D"left" valign=3D"top" style=3D"border-collapse: collapse; bor=
+der-spacing: 0;
+					padding-top: 30px;
+					padding-right: 20px;"><img
+				border=3D"0" vspace=3D"0" hspace=3D"0" style=3D"padding: 0; margin: 0; ou=
+tline: none; text-decoration: none; -ms-interpolation-mode: bicubic; border: =
+none; display: block;
+					color: #000000;"
+					src=3D"https://raw.githubusercontent.com/konsav/email-templates/master/i=
+mages/list-item.png"
+					alt=3D"D" title=3D"Designer friendly"
+					width=3D"50" height=3D"50"></td>
+
+				<!-- LIST ITEM TEXT -->
+				<!-- Set text color and font family ("sans-serif" or "Georgia, serif"). D=
+uplicate all text styles in links, including line-height -->
+				<td align=3D"left" valign=3D"top" style=3D"font-size: 17px; font-weight: =
+400; line-height: 160%; border-collapse: collapse; border-spacing: 0; margin:=
+ 0; padding: 0;
+					padding-top: 25px;
+					color: #000000;
+					font-family: sans-serif;" class=3D"paragraph">
+						<b style=3D"color: #333333;">Designer friendly</b><br/>
+						Sketch app resource file and a&nbsp;bunch of&nbsp;social media icons ar=
+e&nbsp;also included in&nbsp;GitHub repository.
+				</td>
+
+			</tr>
+
+		</table></td>
+	</tr>
+
+	<!-- LINE -->
+	<!-- Set line color -->
+	<tr>
+		<td align=3D"center" valign=3D"top" style=3D"border-collapse: collapse; bor=
+der-spacing: 0; margin: 0; padding: 0; padding-left: 6.25%; padding-right: 6.=
+25%; width: 87.5%;
+			padding-top: 25px;" class=3D"line"><hr
+			color=3D"#E0E0E0" align=3D"center" width=3D"100%" size=3D"1" noshade style=
+=3D"margin: 0; padding: 0;" />
+		</td>
+	</tr>
+
+	<!-- PARAGRAPH -->
+	<!-- Set text color and font family ("sans-serif" or "Georgia, serif"). Dupl=
+icate all text styles in links, including line-height -->
+	<tr>
+		<td align=3D"center" valign=3D"top" style=3D"border-collapse: collapse; bor=
+der-spacing: 0; margin: 0; padding: 0; padding-left: 6.25%; padding-right: 6.=
+25%; width: 87.5%; font-size: 17px; font-weight: 400; line-height: 160%;
+			padding-top: 20px;
+			padding-bottom: 25px;
+			color: #000000;
+			font-family: sans-serif;" class=3D"paragraph">
+				Have a&nbsp;question? <a href=3D"mailto:support@ourteam.com" target=3D"_b=
+lank" style=3D"color: #127DB3; font-family: sans-serif; font-size: 17px; font=
+-weight: 400; line-height: 160%;">support@ourteam.com</a>
+		</td>
+	</tr>
+
+<!-- End of WRAPPER -->
+</table>
+
+<!-- WRAPPER -->
+<!-- Set wrapper width (twice) -->
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" align=3D"center"
+	width=3D"560" style=3D"border-collapse: collapse; border-spacing: 0; padding=
+: 0; width: inherit;
+	max-width: 560px;" class=3D"wrapper">
+
+	<!-- SOCIAL NETWORKS -->
+	<!-- Image text color should be opposite to background color. Set your url, =
+image src, alt and title. Alt text should fit the image size. Real image size=
+ should be x2 -->
+	<tr>
+		<td align=3D"center" valign=3D"top" style=3D"border-collapse: collapse; bor=
+der-spacing: 0; margin: 0; padding: 0; padding-left: 6.25%; padding-right: 6.=
+25%; width: 87.5%;
+			padding-top: 25px;" class=3D"social-icons"><table
+			width=3D"256" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" align=3D"ce=
+nter" style=3D"border-collapse: collapse; border-spacing: 0; padding: 0;">
+			<tr>
+
+				<!-- ICON 1 -->
+				<td align=3D"center" valign=3D"middle" style=3D"margin: 0; padding: 0; pa=
+dding-left: 10px; padding-right: 10px; border-collapse: collapse; border-spac=
+ing: 0;"><a target=3D"_blank"
+					href=3D"https://raw.githubusercontent.com/konsav/email-templates/"
+				style=3D"text-decoration: none;"><img border=3D"0" vspace=3D"0" hspace=3D=
+"0" style=3D"padding: 0; margin: 0; outline: none; text-decoration: none; -ms=
+-interpolation-mode: bicubic; border: none; display: inline-block;
+					color: #000000;"
+					alt=3D"F" title=3D"Facebook"
+					width=3D"44" height=3D"44"
+					src=3D"https://raw.githubusercontent.com/konsav/email-templates/master/i=
+mages/social-icons/facebook.png"></a></td>
+
+				<!-- ICON 2 -->
+				<td align=3D"center" valign=3D"middle" style=3D"margin: 0; padding: 0; pa=
+dding-left: 10px; padding-right: 10px; border-collapse: collapse; border-spac=
+ing: 0;"><a target=3D"_blank"
+					href=3D"https://raw.githubusercontent.com/konsav/email-templates/"
+				style=3D"text-decoration: none;"><img border=3D"0" vspace=3D"0" hspace=3D=
+"0" style=3D"padding: 0; margin: 0; outline: none; text-decoration: none; -ms=
+-interpolation-mode: bicubic; border: none; display: inline-block;
+					color: #000000;"
+					alt=3D"T" title=3D"Twitter"
+					width=3D"44" height=3D"44"
+					src=3D"https://raw.githubusercontent.com/konsav/email-templates/master/i=
+mages/social-icons/twitter.png"></a></td>			=09
+
+				<!-- ICON 3 -->
+				<td align=3D"center" valign=3D"middle" style=3D"margin: 0; padding: 0; pa=
+dding-left: 10px; padding-right: 10px; border-collapse: collapse; border-spac=
+ing: 0;"><a target=3D"_blank"
+					href=3D"https://raw.githubusercontent.com/konsav/email-templates/"
+				style=3D"text-decoration: none;"><img border=3D"0" vspace=3D"0" hspace=3D=
+"0" style=3D"padding: 0; margin: 0; outline: none; text-decoration: none; -ms=
+-interpolation-mode: bicubic; border: none; display: inline-block;
+					color: #000000;"
+					alt=3D"G" title=3D"Google Plus"
+					width=3D"44" height=3D"44"
+					src=3D"https://raw.githubusercontent.com/konsav/email-templates/master/i=
+mages/social-icons/googleplus.png"></a></td>	=09
+
+				<!-- ICON 4 -->
+				<td align=3D"center" valign=3D"middle" style=3D"margin: 0; padding: 0; pa=
+dding-left: 10px; padding-right: 10px; border-collapse: collapse; border-spac=
+ing: 0;"><a target=3D"_blank"
+					href=3D"https://raw.githubusercontent.com/konsav/email-templates/"
+				style=3D"text-decoration: none;"><img border=3D"0" vspace=3D"0" hspace=3D=
+"0" style=3D"padding: 0; margin: 0; outline: none; text-decoration: none; -ms=
+-interpolation-mode: bicubic; border: none; display: inline-block;
+					color: #000000;"
+					alt=3D"I" title=3D"Instagram"
+					width=3D"44" height=3D"44"
+					src=3D"https://raw.githubusercontent.com/konsav/email-templates/master/i=
+mages/social-icons/instagram.png"></a></td>
+
+			</tr>
+			</table>
+		</td>
+	</tr>
+
+	<!-- FOOTER -->
+	<!-- Set text color and font family ("sans-serif" or "Georgia, serif"). Dupl=
+icate all text styles in links, including line-height -->
+	<tr>
+		<td align=3D"center" valign=3D"top" style=3D"border-collapse: collapse; bor=
+der-spacing: 0; margin: 0; padding: 0; padding-left: 6.25%; padding-right: 6.=
+25%; width: 87.5%; font-size: 13px; font-weight: 400; line-height: 150%;
+			padding-top: 20px;
+			padding-bottom: 20px;
+			color: #999999;
+			font-family: sans-serif;" class=3D"footer">
+
+				This email template was sent to&nbsp;you becouse we&nbsp;want to&nbsp;mak=
+e the&nbsp;world a&nbsp;better place. You&nbsp;could change your <a href=3D"h=
+ttps://github.com/konsav/email-templates/" target=3D"_blank" style=3D"text-de=
+coration: underline; color: #999999; font-family: sans-serif; font-size: 13px=
+; font-weight: 400; line-height: 150%;">subscription settings</a> anytime.
+
+				<!-- ANALYTICS -->
+				<!-- http://www.google-analytics.com/collect?v=3D1&tid=3DAlex&cid=3DAlex&=
+t=3Devent&ec=3Demail&ea=3Dopen&cs=3DAlex&cm=3Demail&cn=3DAlex -->
+				<img width=3D"1" height=3D"1" border=3D"0" vspace=3D"0" hspace=3D"0" styl=
+e=3D"margin: 0; padding: 0; outline: none; text-decoration: none; -ms-interpo=
+lation-mode: bicubic; border: none; display: block;"
+				src=3D"https://raw.githubusercontent.com/konsav/email-templates/master/im=
+ages/tracker.png" />
+
+		</td>
+	</tr>
+
+<!-- End of WRAPPER -->
+</table>
+
+<!-- End of SECTION / BACKGROUND -->
+</td></tr></table>
+
+</body>
+</html>

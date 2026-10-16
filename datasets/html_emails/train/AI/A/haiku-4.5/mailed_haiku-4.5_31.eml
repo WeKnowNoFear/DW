@@ -1,0 +1,147 @@
+From: EcoNest Newsletter <hello@econest.store>
+To: customer@example.com
+Subject: Discover Our New Composting Collection - 15% Off Inside
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en">
+<head>
+    <meta charset=3D"UTF-8">
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D=
+1.0">
+    <title>EcoNest Newsletter</title>
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; margin: 0; padding=
+: 0; background: #f5f5f5; }
+        .container { max-width: 600px; margin: 0 auto; background: #ffffff; }
+        .header { background: linear-gradient(135deg, #2F5D50 0%, #1a3a34 100=
+%); color: #f5f5dc; padding: 40px 20px; text-align: center; }
+        .header h1 { margin: 0; font-size: 32px; }
+        .hero { background: #f5f5dc; padding: 30px 20px; text-align: center; }
+        .hero-text { font-size: 18px; color: #2F5D50; margin: 10px 0; }
+        .products { padding: 20px; display: flex; flex-wrap: wrap; gap: 15px;=
+ justify-content: space-around; }
+        .product-card { background: #f9f9f9; border-left: 4px solid #2F5D50; =
+padding: 20px; width: 140px; text-align: center; }
+        .product-card h3 { margin: 10px 0 5px 0; font-size: 16px; color: #2F5=
+D50; }
+        .product-card p { margin: 5px 0; font-size: 12px; color: #666; }
+        .price { font-size: 18px; font-weight: bold; color: #2F5D50; margin: =
+10px 0; }
+        .blog-section { background: #f5f5dc; padding: 30px 20px; margin-top: =
+20px; }
+        .blog-section h2 { color: #2F5D50; margin: 0 0 10px 0; }
+        .blog-section p { margin: 0 0 15px 0; font-size: 14px; color: #555; }
+        .cta-button { background: #2F5D50; color: #f5f5dc; padding: 12px 30px=
+; text-decoration: none; display: inline-block; border-radius: 3px; font-weig=
+ht: bold; }
+        .testimonial { background: #f9f9f9; padding: 20px; margin: 20px; bord=
+er-left: 3px solid #2F5D50; }
+        .testimonial-text { font-style: italic; color: #555; margin: 0 0 10px=
+ 0; }
+        .testimonial-author { color: #2F5D50; font-weight: bold; font-size: 1=
+2px; }
+        .footer { background: #2F5D50; color: #f5f5dc; padding: 20px; text-al=
+ign: center; font-size: 12px; }
+        .social { margin: 15px 0; }
+        .social a { color: #f5f5dc; margin: 0 10px; text-decoration: none; }
+        .unsubscribe { margin-top: 15px; font-size: 11px; }
+    </style>
+</head>
+<body>
+    <div class=3D"container">
+        <div class=3D"header">
+            <h1>EcoNest</h1>
+            <p style=3D"margin: 5px 0; font-size: 14px;">Zero-Waste Living St=
+arts Here</p>
+        </div>
+
+        <div class=3D"hero">
+            <h2 style=3D"color: #2F5D50; margin: 0 0 15px 0;">Introducing Our=
+ Composting Collection</h2>
+            <p class=3D"hero-text">Join the sustainable revolution. Get 15% o=
+ff with code ECOGREEN</p>
+        </div>
+
+        <div class=3D"products">
+            <div class=3D"product-card">
+                <h3>Bamboo Composter</h3>
+                <p>Weather-resistant lid</p>
+                <div class=3D"price">$79.99</div>
+                <a href=3D"https://click.mailerlite.com/link/c/lHnRq6BPYYXSou=
+noIn3PcB-b7wVQLrunibribysVlyQ23HJlZWLdQYIemVs5K8-9_xsP0Xfsr1Pxjd9QaHxnYhY144T=
+cn0ZMkAVlJ6AqFm1rlS" class=3D"cta-button" style=3D"font-size: 12px; padding: =
+8px 15px;">Shop</a>
+            </div>
+            <div class=3D"product-card">
+                <h3>Kitchen Scrap Bin</h3>
+                <p>Charcoal filters included</p>
+                <div class=3D"price">$34.99</div>
+                <a href=3D"https://click.mailerlite.com/link/c/nFJN4Wh7eqOlmW=
+NS_eW2i51CHxNKQVV8nf-xNgi7P9YbiuDPamtz_E7jNzheJTqcs3riI-xfzNR5vY4av5ML7OCIRh-=
+Ku8q8Y3XDyBLxi_xVkw" class=3D"cta-button" style=3D"font-size: 12px; padding: =
+8px 15px;">Shop</a>
+            </div>
+            <div class=3D"product-card">
+                <h3>Compost Starter Kit</h3>
+                <p>Everything to begin</p>
+                <div class=3D"price">$119.99</div>
+                <a href=3D"https://click.mailerlite.com/link/c/xQKy38JAYQZS5K=
+N4oEzRH7titF1zemx7dcYGuA5nskbbbrZryXlTwvXgNrCwuCuodYuA3jTAaR0nQ_VcFU7UiD2LnHa=
+yT_OkMpk34oqXfsOVMj" class=3D"cta-button" style=3D"font-size: 12px; padding: =
+8px 15px;">Shop</a>
+            </div>
+        </div>
+
+        <div class=3D"blog-section">
+            <h2>Blog: How to Start Composting</h2>
+            <p>Composting reduces landfill waste and enriches soil naturally.=
+ Our guide covers everything from choosing the right container to managing mo=
+isture levels. Whether you have a yard or an apartment, there's a composting =
+method for you.</p>
+            <a href=3D"https://click.mailerlite.com/link/c/xoUOoTSaeWG1teLq75=
+aqmE-At6O0VrAdaNlMOtI-IaUTbPmzgxNsja8lTAIad5lbpBoOHLjAW5OW335mgwrM8N6TRgx65uc=
+F4v-TYF37BUqQNB" class=3D"cta-button">Read the Full Guide</a>
+        </div>
+
+        <div class=3D"testimonial">
+            <p class=3D"testimonial-text">"Since switching to EcoNest product=
+s, my household waste has dropped by 80%. The quality is exceptional and I fe=
+el good about my environmental impact."</p>
+            <p class=3D"testimonial-author">=E2=80=94 Maria Chen, Vancouver B=
+C</p>
+        </div>
+
+        <div class=3D"footer">
+            <p style=3D"margin: 0 0 10px 0;">EcoNest | Zero-Waste Home Goods<=
+/p>
+            <div class=3D"social">
+                <a href=3D"https://click.mailerlite.com/link/c/R79YEj8VQMjGVb=
+FQ6QPTJN66zSTzHH7dWpNZnVWRuIIt6qNOEfJVI6OHhYKoJ6FDH1Nu4e8eNIyViQefazP6ikmqLx8=
+BHiQm8nQNWIxE9cBwHP">Instagram</a>
+                <a href=3D"https://click.mailerlite.com/link/c/Tcw714HElult6V=
+-lwd-5x7vgnShJHMiGeHExkD8W95inUUEiwWFv4DUl8252vlXmyAJfvC2j3hVfxDFRnNpCrur3ujG=
+Rf-b_myVp3ShX8T7QKl">Facebook</a>
+                <a href=3D"https://click.mailerlite.com/link/c/kJY1Uc0p6h0dV1=
+W_pOP2GCcAm04ByI5esloq9dGQeAyNbxFV01AWUyNQ3Ay-GK0h3PHc5hLgA4Z_D6B9kLjyEtQ8MDb=
+vwa1bndNxGxluNEWm1o">Twitter</a>
+            </div>
+            <p style=3D"margin: 15px 0;">EcoNest Store<br>Vancouver, BC V6B 2=
+K1<br>contact@econest.store</p>
+            <div class=3D"unsubscribe">
+                <a href=3D"https://click.mailerlite.com/link/c/rbvPWTMT7uzycE=
+x_1rBz5i0xcEW7NrWn1VHJu2qAyJyh1uqaOtU42Y4onZGEHPcDEKJFmxvYCePgdCUHSkprxy-UUhr=
+2Od5snSLTvJsHmPnCfz" style=3D"color: #f5f5dc;">Unsubscribe</a> from our maili=
+ng list
+            </div>
+        </div>
+    </div>
+<img src=3D"https://click.mailerlite.com/link/o/v6TJF0kCdeC-dzZZxWxjZ7uthOdgi=
+e3IKuQLPchDDVFZucM6hk0qEzlG6QTJNS8mGmTp7YB1Gw8wJvGgky0JUAdcUo3FS78VaWlC8bjoMs=
+dWAL" width=3D"1" height=3D"1" border=3D"0" alt=3D"" style=3D"height:1px !imp=
+ortant;width:1px !important;border-width:0 !important;margin:0 !important;pad=
+ding:0 !important"></body>
+</html>

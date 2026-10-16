@@ -1,0 +1,116 @@
+From: Quantra Recruiting <recruiting@quantra.ai>
+To: customer@example.com
+Subject: Next step: your technical interview with Quantra
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Technical Interview Invitation - Quantra</title>
+<style>
+  body { margin: 0; padding: 0; background-color: #f2f4f8; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #1c2333; }
+  table { border-collapse: collapse; }
+  .container { width: 600px; max-width: 100%; background-color: #ffffff; border: 1px solid #e1e5ee; border-radius: 8px; }
+  .header { padding: 28px 40px; border-bottom: 1px solid #e1e5ee; }
+  .logo { font-size: 22px; font-weight: 700; color: #1c2333; text-decoration: none; letter-spacing: -0.5px; }
+  .logo span { color: #5b4cf5; }
+  .body { padding: 36px 40px 16px; }
+  h1 { font-size: 24px; line-height: 1.3; margin: 0 0 18px; color: #1c2333; }
+  h2 { font-size: 15px; text-transform: uppercase; letter-spacing: 1.5px; color: #5b4cf5; margin: 28px 0 12px; }
+  p { font-size: 15px; line-height: 1.65; color: #3d4659; margin: 0 0 16px; }
+  .slots td { padding: 12px 16px; font-size: 14px; border: 1px solid #e1e5ee; color: #1c2333; }
+  .slots .day { font-weight: 700; width: 45%; background-color: #f7f6ff; }
+  .person td { padding: 10px 0; vertical-align: middle; }
+  .avatar { width: 44px; height: 44px; border-radius: 50%; background-color: #5b4cf5; color: #ffffff; font-weight: 700; font-size: 15px; text-align: center; line-height: 44px; }
+  .name { font-size: 15px; font-weight: 700; color: #1c2333; }
+  .role { font-size: 13px; color: #6b7489; }
+  .cta { text-align: center; padding: 12px 40px 32px; }
+  .button { display: inline-block; background-color: #5b4cf5; color: #ffffff !important; text-decoration: none; font-size: 16px; font-weight: 700; padding: 14px 36px; border-radius: 6px; }
+  .note { background-color: #f7f8fb; border-left: 4px solid #5b4cf5; padding: 16px 20px; font-size: 14px; color: #3d4659; line-height: 1.6; }
+  .footer { padding: 24px 40px; font-size: 12px; color: #8a92a6; line-height: 1.6; text-align: center; }
+  .footer a { color: #5b4cf5; }
+  @media only screen and (max-width: 620px) {
+    .header, .body, .cta, .footer { padding-left: 20px !important; padding-right: 20px !important; }
+  }
+</style>
+</head>
+<body>
+<div style="display:none;max-height:0;overflow:hidden;">Pick a time for your 90-minute technical interview with our engineering team.</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#f2f4f8;padding:32px 0;">
+  <tr>
+    <td align="center">
+      <table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0">
+        <tr>
+          <td class="header">
+            <a href="https://quantra.ai" class="logo">quantra<span>.ai</span></a>
+          </td>
+        </tr>
+        <tr>
+          <td class="body">
+            <h1>We'd love to move you forward to the technical interview</h1>
+            <p>Hi there,</p>
+            <p>Thank you for taking the time to speak with us about the <strong>Senior Machine Learning Engineer</strong> role. The team enjoyed the conversation, and we're excited to invite you to the next stage: a technical interview with members of our ML Platform team.</p>
+
+            <h2>What to expect</h2>
+            <p>The interview runs <strong>90 minutes</strong> over video call (Google Meet) and has two parts:</p>
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:16px;">
+              <tr><td style="padding:4px 0;font-size:15px;color:#3d4659;">&#9679;&nbsp; <strong>45 min</strong> &ndash; Live coding in Python (data structures and practical problem solving)</td></tr>
+              <tr><td style="padding:4px 0;font-size:15px;color:#3d4659;">&#9679;&nbsp; <strong>45 min</strong> &ndash; System design discussion: serving ML models at scale</td></tr>
+            </table>
+
+            <h2>Available time slots</h2>
+            <p>All times are shown in Central European Time (CET). Please choose whichever works best for you:</p>
+            <table role="presentation" class="slots" width="100%" cellpadding="0" cellspacing="0">
+              <tr><td class="day">Tuesday, October 6</td><td>10:00 &ndash; 11:30 &nbsp;or&nbsp; 14:00 &ndash; 15:30</td></tr>
+              <tr><td class="day">Wednesday, October 7</td><td>11:00 &ndash; 12:30</td></tr>
+              <tr><td class="day">Thursday, October 8</td><td>09:30 &ndash; 11:00 &nbsp;or&nbsp; 15:00 &ndash; 16:30</td></tr>
+              <tr><td class="day">Friday, October 9</td><td>13:00 &ndash; 14:30</td></tr>
+            </table>
+
+            <h2>Your interviewers</h2>
+            <table role="presentation" class="person" width="100%" cellpadding="0" cellspacing="0">
+              <tr>
+                <td width="60"><div class="avatar">EL</div></td>
+                <td><div class="name">Elena Lindqvist</div><div class="role">Staff Software Engineer, ML Platform</div></td>
+              </tr>
+              <tr>
+                <td width="60"><div class="avatar" style="background-color:#18a689;">MO</div></td>
+                <td><div class="name">Marcus Okafor</div><div class="role">Engineering Manager, Model Serving</div></td>
+              </tr>
+            </table>
+
+            <p style="margin-top:20px;">None of these times work? Just reply to this email and we'll find an alternative.</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="cta">
+            <a href="https://quantra.ai/careers/schedule?stage=technical" class="button">Schedule my interview</a>
+            <p style="font-size:13px;color:#6b7489;margin-top:14px;">Please book a slot by <strong>Monday, October 5</strong>.</p>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding:0 40px 32px;">
+            <div class="note">
+              <strong>Tips for the day:</strong> You can use your own editor or our shared coding pad. We care more about how you think than about a perfect solution, so talk us through your reasoning. If you need any accommodations, let us know and we'll be glad to arrange them.
+            </div>
+            <p style="margin-top:24px;">Best of luck, and talk soon!</p>
+            <p style="margin:0;"><strong>Sofia Brandt</strong><br><span style="font-size:14px;color:#6b7489;">Technical Recruiter, Quantra</span></p>
+          </td>
+        </tr>
+        <tr>
+          <td class="footer" style="border-top:1px solid #e1e5ee;">
+            Quantra AI &middot; Torstraße 118, 10119 Berlin, Germany<br>
+            <a href="https://quantra.ai/careers">Careers</a> &middot; <a href="https://quantra.ai/careers/candidate-privacy">Candidate privacy notice</a>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+</body>
+</html>

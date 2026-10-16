@@ -1,0 +1,138 @@
+From: City of Riverton <communications@riverton.gov>
+To: resident@example.com
+Subject: October Community Update - Road Work & Farmers Market
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>City of Riverton Community Update</title>
+</head>
+<body style="font-family: 'Segoe UI', Arial, sans-serif; margin: 0; padding: 20px; background-color: #f0f4f8;">
+    <table style="max-width: 600px; margin: 0 auto; background-color: white; border-radius: 6px; overflow: hidden; box-shadow: 0 2px 12px rgba(0,0,0,0.1);">
+        <tr>
+            <td style="padding: 40px 30px; background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%); text-align: center;">
+                <h1 style="color: white; margin: 0; font-size: 32px; font-weight: bold;">City of Riverton</h1>
+                <p style="color: #cce7ff; margin: 8px 0 0 0; font-size: 14px;">October 2026 Community Update</p>
+            </td>
+        </tr>
+        <tr>
+            <td style="padding: 30px;">
+                <p style="color: #333; margin: 0 0 25px 0; line-height: 1.6; font-size: 16px;">Hello Riverton residents! Here's what's happening in our community this October.</p>
+
+                <h2 style="color: #1e3c72; font-size: 22px; margin: 0 0 15px 0;">🚧 Road Construction Updates</h2>
+
+                <div style="background-color: #fff3cd; border-left: 4px solid #ffc107; padding: 20px; border-radius: 4px; margin-bottom: 25px;">
+                    <h3 style="color: #856404; margin-top: 0; margin-bottom: 12px; font-size: 16px;">Main Street Reconstruction</h3>
+                    <table style="width: 100%; color: #333; font-size: 14px; line-height: 1.8;">
+                        <tr>
+                            <td style="padding: 6px 0; font-weight: bold;">Location:</td>
+                            <td style="padding: 6px 0; text-align: right;">Main St. from Oak Ave. to River Rd.</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 6px 0; font-weight: bold;">Duration:</td>
+                            <td style="padding: 6px 0; text-align: right;">October 1 - November 30, 2026</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 6px 0; font-weight: bold;">What to Expect:</td>
+                            <td style="padding: 6px 0; text-align: right;">Lane closures, possible delays</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 6px 0; font-weight: bold;">Detour Route:</td>
+                            <td style="padding: 6px 0; text-align: right;">Use Riverside Drive or Elm Avenue</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div style="background-color: #e8f4f8; border-left: 4px solid #0288d1; padding: 20px; border-radius: 4px; margin-bottom: 25px;">
+                    <h3 style="color: #01579b; margin-top: 0; margin-bottom: 12px; font-size: 16px;">Maple Drive Resurfacing</h3>
+                    <p style="color: #333; margin: 0 0 10px 0; line-height: 1.6;">
+                        The City will resurface Maple Drive between Jefferson St. and Madison Ave. starting October 15th.
+                    </p>
+                    <p style="color: #333; margin: 0; font-size: 13px;">
+                        <strong>Notification:</strong> Residents in the affected area will receive door hangers with detailed timing information.
+                    </p>
+                </div>
+
+                <h2 style="color: #1e3c72; font-size: 22px; margin: 25px 0 15px 0;">🌾 Riverton Farmers Market - October Schedule</h2>
+
+                <div style="background-color: #f0f8f0; border-left: 4px solid #4caf50; padding: 20px; border-radius: 4px; margin-bottom: 25px;">
+                    <p style="color: #333; margin: 0 0 15px 0; line-height: 1.6;">
+                        Join us every Saturday morning at Riverton Central Park. Fresh produce, local crafts, live music, and more!
+                    </p>
+                    <table style="width: 100%; border-collapse: collapse; background-color: white; border: 1px solid #c8e6c9;">
+                        <tr style="background-color: #4caf50; color: white;">
+                            <th style="padding: 10px; text-align: left; font-weight: bold;">Date</th>
+                            <th style="padding: 10px; text-align: left; font-weight: bold;">Time</th>
+                            <th style="padding: 10px; text-align: left; font-weight: bold;">Highlights</th>
+                        </tr>
+                        <tr style="border-bottom: 1px solid #c8e6c9;">
+                            <td style="padding: 10px;">October 4</td>
+                            <td style="padding: 10px;">8 AM - 1 PM</td>
+                            <td style="padding: 10px; font-size: 13px;">Fall harvest, apples, pumpkins</td>
+                        </tr>
+                        <tr style="background-color: #f9f9f9; border-bottom: 1px solid #c8e6c9;">
+                            <td style="padding: 10px;">October 11</td>
+                            <td style="padding: 10px;">8 AM - 1 PM</td>
+                            <td style="padding: 10px; font-size: 13px;">Local artisans, honey, preserves</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid #c8e6c9;">
+                            <td style="padding: 10px;">October 18</td>
+                            <td style="padding: 10px;">8 AM - 1 PM</td>
+                            <td style="padding: 10px; font-size: 13px;">Live music from The Harvest Band</td>
+                        </tr>
+                        <tr style="background-color: #f9f9f9;">
+                            <td style="padding: 10px;">October 25</td>
+                            <td style="padding: 10px;">8 AM - 1 PM</td>
+                            <td style="padding: 10px; font-size: 13px;">Fall festival activities for kids</td>
+                        </tr>
+                    </table>
+                    <p style="color: #2e7d32; margin: 15px 0 0 0; font-size: 12px; font-weight: bold;">💚 FREE ADMISSION - Parking available at City Hall lot</p>
+                </div>
+
+                <h2 style="color: #1e3c72; font-size: 22px; margin: 25px 0 15px 0;">📋 Public Budget Meeting</h2>
+
+                <div style="background-color: #f3e5f5; border-left: 4px solid #9c27b0; padding: 20px; border-radius: 4px; margin-bottom: 25px;">
+                    <h3 style="color: #6a1b9a; margin-top: 0; margin-bottom: 12px; font-size: 16px;">2027 Budget Review & Public Comment</h3>
+                    <p style="color: #333; margin: 0 0 15px 0; line-height: 1.6;">
+                        All residents are invited to review and discuss the proposed 2027 city budget. Your input matters!
+                    </p>
+                    <table style="width: 100%; color: #333; font-size: 14px; line-height: 1.8;">
+                        <tr>
+                            <td style="padding: 6px 0; font-weight: bold;">📅 Date:</td>
+                            <td style="padding: 6px 0;">October 22, 2026</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 6px 0; font-weight: bold;">⏰ Time:</td>
+                            <td style="padding: 6px 0;">6:30 PM - 8:30 PM</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 6px 0; font-weight: bold;">📍 Location:</td>
+                            <td style="padding: 6px 0;">Riverton City Council Chambers</td>
+                        </tr>
+                    </table>
+                    <center style="margin-top: 15px;">
+                        <a href="https://riverton.gov/budget-meeting-2026" style="display: inline-block; padding: 12px 28px; background-color: #9c27b0; color: white; text-decoration: none; border-radius: 4px; font-weight: bold; font-size: 13px;">View Meeting Details & RSVP</a>
+                    </center>
+                </div>
+
+                <div style="background-color: #f9f9f9; padding: 20px; border-radius: 4px; margin-bottom: 20px;">
+                    <p style="color: #666; margin: 0; font-size: 13px; line-height: 1.8;">
+                        <strong>Questions?</strong> Contact Riverton Community Services at <strong>(555) 234-5678</strong> or <strong>info@riverton.gov</strong>
+                    </p>
+                </div>
+
+                <p style="color: #999; font-size: 11px; text-align: center; margin-top: 25px; border-top: 1px solid #ddd; padding-top: 15px;">
+                    © 2026 City of Riverton | riverton.gov<br>
+                    This is an official city communication
+                </p>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>

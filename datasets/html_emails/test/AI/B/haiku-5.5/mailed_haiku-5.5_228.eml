@@ -1,0 +1,87 @@
+From: Tinderline Dev Team <noreply@tinderline.dev>
+To: customer@example.com
+Subject: October wrap-up and what's next
+Date: Fri, 09 Oct 2026 16:42:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8">
+<meta name=3D"Generator" content=3D"Tinderline Mailer">
+<title>October wrap-up and what's next</title>
+<style>
+p.MsoNormal, li.MsoNormal, div.MsoNormal { margin: 0in; margin-bottom: .0001p=
+t; font-size: 11.0pt; font-family: "Calibri", sans-serif; }
+a:link, span.MsoHyperlink { color: #1F5FA8; text-decoration: underline; }
+</style>
+</head>
+<body lang=3D"EN-US" link=3D"#1F5FA8" vlink=3D"#6B3FA0" style=3D"margin: 0; p=
+adding: 0;">
+<div style=3D"max-width: 680px; margin: 0 auto; padding: 24px 20px;">
+
+<p class=3D"MsoNormal" style=3D"font-size: 12pt; font-family: Calibri, sans-s=
+erif; color: #333333;">Hi everyone,</p>
+<p class=3D"MsoNormal">&nbsp;</p>
+<p class=3D"MsoNormal" style=3D"font-size: 12pt; font-family: Calibri, sans-s=
+erif; color: #333333;">Here is a short recap of what we shipped in October an=
+d what is planned for the next month.</p>
+<p class=3D"MsoNormal">&nbsp;</p>
+
+<p class=3D"MsoNormal" style=3D"font-size: 12pt; font-family: Calibri, sans-s=
+erif;"><b>What we shipped</b></p>
+<p class=3D"MsoNormal" style=3D"font-size: 11pt; font-family: Calibri, sans-s=
+erif; color: #333333;">&bull; Incremental indexing for large workspaces: cold=
+ start is now about 40% faster.<br>
+&bull; A new query planner that handles nested filters without falling back t=
+o a full scan.<br>
+&bull; Fixed a long-standing bug where empty configuration files were silentl=
+y ignored.</p>
+<p class=3D"MsoNormal">&nbsp;</p>
+
+<p class=3D"MsoNormal" style=3D"font-size: 12pt; font-family: Calibri, sans-s=
+erif;"><b>Plans for November</b></p>
+<p class=3D"MsoNormal" style=3D"font-size: 11pt; font-family: Calibri, sans-s=
+erif; color: #333333;">&bull; Beta of the plugin API, with documentation and =
+two example plugins.<br>
+&bull; Migration guide for teams moving from the 3.x release line.<br>
+&bull; A community call on the roadmap; date and agenda will follow this week=
+.</p>
+<p class=3D"MsoNormal">&nbsp;</p>
+
+<p class=3D"MsoNormal" style=3D"font-size: 11pt; font-family: Calibri, sans-s=
+erif; color: #333333;">Thanks to everyone who filed issues and sent patches t=
+his month. Your reports drove most of the fixes above.</p>
+<p class=3D"MsoNormal">&nbsp;</p>
+<p class=3D"MsoNormal" style=3D"font-size: 11pt; font-family: Calibri, sans-s=
+erif; color: #333333;">Full changelog: <a href=3D"https://tinderline.us21.lis=
+t-manage.com/track/click?u=3D95a1298e1766c089215e28fc9&amp;id=3D8e8b50b302&am=
+p;e=3D66fd99a6fd" target=3D"_blank">tinderline.dev/changelog/october-2026</a>=
+</p>
+<p class=3D"MsoNormal">&nbsp;</p>
+<p class=3D"MsoNormal" style=3D"font-size: 11pt; font-family: Calibri, sans-s=
+erif; color: #333333;">Best,<br>
+Maya Lindqvist<br>
+Community Lead, Tinderline</p>
+<p class=3D"MsoNormal">&nbsp;</p>
+
+<div style=3D"border: none; border-top: solid #B5C4DF 1.0pt; padding: 3.0pt 0=
+in 0in 0in;">
+<p class=3D"MsoNormal" style=3D"font-size: 9pt; font-family: Calibri, sans-se=
+rif; color: #7A7A7A;">You are receiving this because you subscribed to the Ti=
+nderline announcements list.<br>
+Tinderline Ltd., 14 Foundry Row, Leeds LS1 4AP, United Kingdom.<br>
+<a href=3D"https://tinderline.us21.list-manage.com/track/click?u=3D95a1298e17=
+66c089215e28fc9&amp;id=3D9871ad1aae&amp;e=3D66fd99a6fd" target=3D"_blank" sty=
+le=3D"color: #7A7A7A;">Unsubscribe</a></p>
+</div>
+
+</div>
+<img src=3D"https://tinderline.us21.list-manage.com/track/open.php?u=3D95a129=
+8e1766c089215e28fc9&amp;id=3D5c6477a75b&amp;e=3D66fd99a6fd" width=3D"1" heigh=
+t=3D"1" border=3D"0" alt=3D"" style=3D"height:1px !important;width:1px !impor=
+tant;border-width:0 !important;margin:0 !important;padding:0 !important"></bo=
+dy>
+</html>

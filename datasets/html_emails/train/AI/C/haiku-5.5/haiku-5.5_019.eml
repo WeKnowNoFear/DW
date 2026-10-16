@@ -1,0 +1,84 @@
+From: Zensolgo <noreply@zensolgo.com>
+To: customer@example.com
+Subject: Your Zensolgo subscription ends in 3 days
+Date: Sat, 10 Oct 2026 09:15:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="x-apple-disable-message-reformatting">
+<title>Your Zensolgo subscription ends in 3 days</title>
+<style type="text/css">
+body { margin: 0; padding: 0; background-color: #f5f3ee; }
+table { border-collapse: collapse; }
+img { border: 0; display: block; }
+a { color: #5b7a5e; }
+@media only screen and (max-width: 600px) {
+  .container { width: 100% !important; }
+  .px { padding-left: 20px !important; padding-right: 20px !important; }
+  .h1 { font-size: 24px !important; line-height: 30px !important; }
+}
+</style>
+</head>
+<body style="margin: 0; padding: 0; background-color: #f5f3ee; font-family: Georgia, 'Times New Roman', serif; color: #2f3a2f;">
+<div style="display: none; max-height: 0; overflow: hidden; opacity: 0;">Your Zensolgo membership ends in 3 days. Renew now to keep your practice going.</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color: #f5f3ee;">
+  <tr>
+    <td align="center" style="padding: 24px 12px;">
+      <table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" style="width: 600px; max-width: 600px; background-color: #ffffff; border-radius: 8px;">
+        <tr>
+          <td class="px" style="padding: 28px 40px; text-align: center; border-bottom: 1px solid #ece8df;">
+            <a href="https://zensolgo.com" target="_blank" style="font-size: 22px; letter-spacing: 3px; text-decoration: none; color: #2f3a2f;">ZENSOLGO</a>
+          </td>
+        </tr>
+        <tr>
+          <td class="px" style="padding: 40px 40px 8px 40px;">
+            <p style="margin: 0 0 8px 0; font-family: Helvetica, Arial, sans-serif; font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: #5b7a5e;">Membership reminder</p>
+            <h1 class="h1" style="margin: 0 0 16px 0; font-size: 28px; line-height: 36px; font-weight: normal; color: #2f3a2f;">Your membership ends in 3 days</h1>
+            <p style="margin: 0 0 16px 0; font-family: Helvetica, Arial, sans-serif; font-size: 16px; line-height: 24px; color: #4a5548;">Hi {{first_name}},</p>
+            <p style="margin: 0 0 16px 0; font-family: Helvetica, Arial, sans-serif; font-size: 16px; line-height: 24px; color: #4a5548;">Your Zensolgo subscription will end on <strong>{{end_date}}</strong>. We would love to keep you on the mat. Renew before then and your classes, sessions and schedule will continue without any interruption.</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="px" style="padding: 8px 40px 8px 40px;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color: #f5f3ee; border-radius: 6px;">
+              <tr>
+                <td style="padding: 16px 20px; font-family: Helvetica, Arial, sans-serif; font-size: 15px; line-height: 22px; color: #4a5548;">
+                  <strong>Plan:</strong> {{plan_name}}<br>
+                  <strong>Ends on:</strong> {{end_date}}<br>
+                  <strong>Renewal price:</strong> {{renewal_price}}
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td align="left" class="px" style="padding: 24px 40px 40px 40px;">
+            <table role="presentation" cellpadding="0" cellspacing="0">
+              <tr>
+                <td align="center" bgcolor="#5b7a5e" style="border-radius: 6px;">
+                  <a href="https://zensolgo.com/renew" target="_blank" style="display: inline-block; padding: 14px 28px; font-family: Helvetica, Arial, sans-serif; font-size: 16px; font-weight: bold; color: #ffffff; text-decoration: none;">Renew my membership</a>
+                </td>
+              </tr>
+            </table>
+            <p style="margin: 24px 0 0 0; font-family: Helvetica, Arial, sans-serif; font-size: 14px; line-height: 20px; color: #7a8576;">Changed your mind or have a question about your plan? Reply to this email and we will sort it out with you.</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="px" style="padding: 24px 40px; background-color: #faf9f6; border-radius: 0 0 8px 8px; text-align: center;">
+            <p style="margin: 0 0 8px 0; font-family: Helvetica, Arial, sans-serif; font-size: 13px; line-height: 18px; color: #7a8576;">You are receiving this email because you have an active Zensolgo subscription.</p>
+            <p style="margin: 0; font-family: Helvetica, Arial, sans-serif; font-size: 13px; line-height: 18px; color: #7a8576;"><a href="https://zensolgo.com/account" style="color: #7a8576;">Manage subscription</a> &nbsp;|&nbsp; <a href="https://zensolgo.com/unsubscribe" style="color: #7a8576;">Unsubscribe</a></p>
+            <p style="margin: 12px 0 0 0; font-family: Helvetica, Arial, sans-serif; font-size: 13px; line-height: 18px; color: #7a8576;">&copy; 2026 Zensolgo. All rights reserved.</p>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+</body>
+</html>

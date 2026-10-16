@@ -1,0 +1,137 @@
+From: LearnLoop <hello@learnloop.com>
+To: customer@example.com
+Subject: New course: Intro to Machine Learning starts Monday
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en">
+<head>
+<meta charset=3D"utf-8">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1">
+<title>Intro to Machine Learning - starts Monday</title>
+<style>
+  body { margin:0; padding:0; background:#f2f1fb; font-family:'Segoe UI',Helv=
+etica,Arial,sans-serif; color:#25233a; }
+  .container { width:600px; max-width:100%; background:#ffffff; }
+  h1 { margin:0 0 12px; font-size:30px; line-height:1.2; color:#ffffff; }
+  h2 { margin:0 0 14px; font-size:20px; color:#25233a; }
+  p { margin:0 0 14px; font-size:15px; line-height:1.6; color:#4a4863; }
+  .btn { display:inline-block; padding:15px 34px; background:#ff7a45; color:#=
+ffffff !important; text-decoration:none; font-weight:700; font-size:16px; bor=
+der-radius:30px; }
+  .mod td { padding:12px 0; border-bottom:1px solid #ebe9f7; font-size:14px; =
+line-height:1.5; color:#4a4863; }
+  .mod .n { width:36px; font-weight:700; color:#6a4cff; font-size:16px; }
+  .mod strong { color:#25233a; }
+  @media (max-width:620px) { .pad { padding:24px 20px !important; } h1 { font=
+-size:25px !important; } .stack { display:block !important; width:100% !impor=
+tant; } }
+</style>
+</head>
+<body>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" border=3D"0" style=3D"background:#f2f1fb;">
+<tr><td align=3D"center" style=3D"padding:20px 10px;">
+<table class=3D"container" role=3D"presentation" width=3D"600" cellpadding=3D=
+"0" cellspacing=3D"0" border=3D"0">
+
+  <tr><td style=3D"padding:20px 36px;">
+    <a href=3D"https://u36186091.ct.sendgrid.net/ls/click?upn=3DLuQpz3p4OO1Pi=
+6AHvZte2nLCHVvdTH6aRKjqKI-KBgcRc7yPyPywGNGtR86XorZahBGrvvVXqJZ_8PjYY0DaFj_tom=
+2uMJvi1Wi43faaMhyy3Y0XYrYeRQz8pfAQQITA__9EKp7NbG_kSrorpFS_dGAsecH1hg3P39zzIVG=
+f9n7PvL52DQct" style=3D"text-decoration:none;font-size:22px;font-weight:800;c=
+olor:#6a4cff;">Learn<span style=3D"color:#ff7a45;">Loop</span></a>
+  </td></tr>
+
+  <tr><td class=3D"pad" style=3D"background:#6a4cff;padding:40px 36px;">
+    <div style=3D"font-size:12px;letter-spacing:2px;text-transform:uppercase;=
+color:#d5ccff;margin-bottom:10px;font-weight:700;">New course &middot; Starts=
+ Monday, Oct 6</div>
+    <h1>Intro to Machine Learning</h1>
+    <p style=3D"color:#e8e3ff;font-size:16px;margin-bottom:24px;">Go from cur=
+ious to confident in 6 weeks. Build real models in Python, no advanced math r=
+equired.</p>
+    <a class=3D"btn" href=3D"https://u36186091.ct.sendgrid.net/ls/click?upn=
+=3DabPxRYJuYuLR3oyJ6WjOLaanxalLEMpwKTyaZ79tuMzDbYONuvCmclwOiqCC8c4heAhuwJv7Bm=
+YYEsJkclJ9NiTrETtazjqGA8hk5YAoKdt7GksyB9v5MTDSSc3sMqeI-0ADbljvdOpJHJq7_V4jdpq=
+5B90HQpZ-VcVoa4gkCkVde2u5v8Mj">Enroll now</a>
+  </td></tr>
+
+  <tr><td class=3D"pad" style=3D"padding:32px 36px 8px;">
+    <h2>What you will learn</h2>
+    <table class=3D"mod" role=3D"presentation" width=3D"100%" cellpadding=3D"=
+0" cellspacing=3D"0" border=3D"0">
+      <tr><td class=3D"n">1</td><td><strong>Foundations of ML</strong><br>Sup=
+ervised vs. unsupervised learning, data and features.</td></tr>
+      <tr><td class=3D"n">2</td><td><strong>Regression and classification</st=
+rong><br>Linear models, logistic regression, evaluating results.</td></tr>
+      <tr><td class=3D"n">3</td><td><strong>Trees and ensembles</strong><br>D=
+ecision trees, random forests and gradient boosting.</td></tr>
+      <tr><td class=3D"n">4</td><td><strong>Neural networks basics</strong><b=
+r>Layers, activation functions and training with backpropagation.</td></tr>
+      <tr><td class=3D"n">5</td><td><strong>Model evaluation and tuning</stro=
+ng><br>Cross-validation, overfitting and hyperparameters.</td></tr>
+      <tr><td class=3D"n">6</td><td><strong>Capstone project</strong><br>Buil=
+d and present your own end-to-end model.</td></tr>
+    </table>
+  </td></tr>
+
+  <tr><td class=3D"pad" style=3D"padding:24px 36px;">
+    <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=
+=3D"0" border=3D"0" style=3D"background:#f7f6ff;border-radius:10px;">
+      <tr>
+        <td class=3D"stack" width=3D"110" align=3D"center" style=3D"padding:2=
+0px 10px 20px 20px;">
+          <img src=3D"https://learnloop.com/images/instructors/dr-amara-okafo=
+r.jpg" width=3D"90" height=3D"90" alt=3D"Dr. Amara Okafor" style=3D"display:b=
+lock;border-radius:50%;border:0;">
+        </td>
+        <td class=3D"stack" style=3D"padding:20px 20px 20px 10px;">
+          <div style=3D"font-size:11px;letter-spacing:1.5px;text-transform:up=
+percase;color:#6a4cff;font-weight:700;">Your instructor</div>
+          <div style=3D"font-size:18px;font-weight:700;margin:2px 0 6px;">Dr.=
+ Amara Okafor</div>
+          <div style=3D"font-size:14px;line-height:1.55;color:#4a4863;">Forme=
+r research scientist and ML lead with 12 years of experience. She has taught =
+more than 40,000 learners on LearnLoop.</div>
+        </td>
+      </tr>
+    </table>
+  </td></tr>
+
+  <tr><td align=3D"center" class=3D"pad" style=3D"padding:8px 36px 36px;">
+    <p>Live Q&amp;A sessions every Thursday. Learn at your own pace with life=
+time access.</p>
+    <a class=3D"btn" href=3D"https://u36186091.ct.sendgrid.net/ls/click?upn=
+=3Du9txvyKxDvsAe6hlxXrnEzIqy5GC1srzx9hcX2sJy9vHrx4yL2uf8Rtv49R5pKDYRFzH78gzqL=
+gIL3U3RNEX9qhLTZntpc8Q9it22p8hlC1ESCdaH3Tuu5wc7ODTIv_jWqiDDTmW3zoHDKpyMV9gn_8=
+OBLAC8K8JOUCdVs81nEahV0EH5JEt">Enroll now - $79</a>
+    <p style=3D"font-size:13px;color:#8a88a3;margin:14px 0 0;">30-day money-b=
+ack guarantee</p>
+  </td></tr>
+
+  <tr><td align=3D"center" style=3D"padding:22px 30px;background:#25233a;font=
+-size:12px;line-height:1.7;color:#a9a7c4;">
+    LearnLoop Inc., 55 Campus Way, Boston, MA 02115<br>
+    <a href=3D"https://u36186091.ct.sendgrid.net/ls/click?upn=3DrQ8UMTSOcNnO-=
+dJgWfZ7wJHDqylraQgMYLfLaHzH_I---t12tLPyjLeo4oI9w4eEzUIFPzD0rt3-7Pg3z9BwRVHfGo=
+NUZuzjzX_4NFGnIW4j_bi3MPv9ASsbiCALDXMXKSKGUgaMdn5516VreaDNHioOquZLNgGmcW8tKdB=
+cQG2U_4L43OkE" style=3D"color:#a9a7c4;">Email preferences</a> &middot;
+    <a href=3D"https://u36186091.ct.sendgrid.net/ls/click?upn=3Ds3yx6BjouuEaJ=
+o0A604a3DvTY_QICp-KFXt_mGp-wstEcM16sQA9FnMZwELbujWG125mFJt1qMqxxGCqu7njOqAS-j=
+KohxeVKbQq_iJbHo0hSZEcLdcNUUxVt0OJXhZ-w0DFLVb30EaOZ8UPgz4ZM-oDDba9M3uZnphQa1B=
+U9_XYyn3j3GgV" style=3D"color:#a9a7c4;">Unsubscribe</a>
+  </td></tr>
+</table>
+</td></tr>
+</table>
+<img src=3D"https://u36186091.ct.sendgrid.net/wf/open?upn=3DF-14eGkOobZlwQshZ=
+hO5CIpwiLOlIR-PZfS1e9E74kpxGudOpxVEurbZoGn5D8nKGxoKcufvihqFH1yVO4_OHy6wOLivPw=
+mkpY4yYZVIaefJzYQx0Kk3dOzffaUJlF0S1O0R0YYEzfbuQGB7AnY517OpNYHYcYxOjeIwgj6KSM3=
+ZZw2L9zanxAiUYXuY8RTAXc0JYrp93SZdovSpkBD_8w_gHiWN" width=3D"1" height=3D"1" b=
+order=3D"0" alt=3D"" style=3D"height:1px !important;width:1px !important;bord=
+er-width:0 !important;margin:0 !important;padding:0 !important"></body>
+</html>

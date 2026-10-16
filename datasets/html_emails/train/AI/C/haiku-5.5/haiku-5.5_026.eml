@@ -1,0 +1,81 @@
+From: Sterta <noreply@sterta.app>
+To: customer@example.com
+Subject: New sign-in to your Sterta account
+Date: Sat, 10 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="x-apple-disable-message-reformatting">
+  <title>New sign-in to your Sterta account</title>
+  <style>
+    @media only screen and (max-width: 600px) {
+      .container { width: 100% !important; }
+      .px { padding-left: 20px !important; padding-right: 20px !important; }
+      .btn { width: 100% !important; box-sizing: border-box; }
+    }
+  </style>
+</head>
+<body style="margin:0; padding:0; background-color:#f4f5f7; font-family:Arial, Helvetica, sans-serif;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#f4f5f7;">
+    <tr>
+      <td align="center" style="padding:24px 12px;">
+        <table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" style="width:600px; max-width:600px; background-color:#ffffff; border-radius:8px;">
+          <tr>
+            <td class="px" style="padding:28px 40px 0 40px; font-size:20px; font-weight:bold; color:#1f2d3d;">Sterta</td>
+          </tr>
+          <tr>
+            <td class="px" style="padding:20px 40px 0 40px;">
+              <h1 style="margin:0 0 12px 0; font-size:22px; line-height:30px; color:#1f2d3d;">New sign-in to your account</h1>
+              <p style="margin:0 0 16px 0; font-size:16px; line-height:24px; color:#4a5568;">We noticed a new sign-in to your Sterta account. If this was you, you can safely ignore this email.</p>
+            </td>
+          </tr>
+          <tr>
+            <td class="px" style="padding:0 40px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#f7f9fb; border:1px solid #e2e8f0; border-radius:6px;">
+                <tr>
+                  <td style="padding:16px 20px; font-size:15px; line-height:22px; color:#4a5568;">
+                    <strong style="color:#1f2d3d;">Date:</strong> October 10, 2026 at 10:00 UTC<br>
+                    <strong style="color:#1f2d3d;">Device:</strong> Chrome on Windows<br>
+                    <strong style="color:#1f2d3d;">Location:</strong> Moscow, Russia<br>
+                    <strong style="color:#1f2d3d;">IP address:</strong> 203.0.113.42
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td class="px" style="padding:24px 40px 8px 40px;">
+              <p style="margin:0 0 16px 0; font-size:16px; line-height:24px; color:#4a5568;">If you don't recognize this activity, secure your account right away by changing your password and reviewing your active sessions.</p>
+            </td>
+          </tr>
+          <tr>
+            <td class="px" align="left" style="padding:8px 40px 32px 40px;">
+              <table role="presentation" cellpadding="0" cellspacing="0">
+                <tr>
+                  <td align="center" style="border-radius:6px; background-color:#2563eb;">
+                    <a class="btn" href="https://sterta.app/security" target="_blank" style="display:inline-block; padding:12px 28px; font-size:16px; font-weight:bold; color:#ffffff; text-decoration:none; border-radius:6px;">Review account activity</a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td class="px" style="padding:20px 40px 28px 40px; border-top:1px solid #e2e8f0;">
+              <p style="margin:0 0 8px 0; font-size:13px; line-height:20px; color:#718096;">If the button doesn't work, copy and paste this link into your browser:<br>
+                <a href="https://sterta.app/security" style="color:#2563eb; word-break:break-all;">https://sterta.app/security</a></p>
+              <p style="margin:0; font-size:12px; line-height:18px; color:#a0aec0;">Sterta, 1 Example Street, Suite 100, San Francisco, CA 94105<br>
+                <a href="https://sterta.app/settings/notifications" style="color:#a0aec0;">Manage notification settings</a></p>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

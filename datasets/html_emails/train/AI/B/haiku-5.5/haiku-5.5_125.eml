@@ -1,0 +1,83 @@
+From: Гимназия «Вектор» <noreply@vektor-school.ru>
+To: customer@example.com
+Subject: Восстановление доступа к аккаунту: ссылка, чтобы задать новый пароль
+Date: Wed, 14 Oct 2026 11:05:00 +0300
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="ru" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>Гимназия «Вектор»: восстановление доступа</title>
+  <style type="text/css">
+    body { margin: 0; padding: 0; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
+    table, td { border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
+    img { border: 0; height: auto; line-height: 100%; outline: none; text-decoration: none; display: block; }
+    @media only screen and (max-width: 480px) {
+      .shell { width: 100% !important; }
+      .px { padding-left: 20px !important; padding-right: 20px !important; }
+    }
+  </style>
+</head>
+<body style="background-color:#666666; margin:0; padding:0;">
+  <div style="display:none;font-size:1px;color:#666666;line-height:1px;max-height:0px;max-width:0px;opacity:0;overflow:hidden;">Ссылка для нового пароля действует 1 час. Если вы не запрашивали восстановление, просто проигнорируйте письмо.</div>
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#666666;">
+    <tr>
+      <td align="center" style="padding:15px 10px;">
+        <table role="presentation" class="shell" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:600px;background-color:#ffc043;border-radius:15px;">
+          <tr>
+            <td class="px" align="center" style="padding:24px 40px 8px 40px;font-family:'Libre Baskerville',Georgia,serif;">
+              <span style="font-size:20px;font-weight:bold;color:#1b2a4a;">Гимназия «Вектор»</span>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:0;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#ffffff;">
+                <tr>
+                  <td class="px" align="left" style="padding:32px 40px 8px 40px;font-family:'Libre Baskerville',Georgia,serif;">
+                    <h1 style="margin:0 0 16px 0;font-size:24px;line-height:30px;font-weight:bold;color:#3e3e3e;font-family:'Libre Baskerville',Georgia,serif;">Восстановление доступа</h1>
+                    <p style="margin:0 0 16px 0;font-size:15px;line-height:22px;color:#282828;font-family:'Libre Baskerville',Georgia,serif;">Вы запросили восстановление доступа к личному кабинету электронного дневника. Чтобы задать новый пароль, нажмите на кнопку ниже.</p>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="px" align="center" style="padding:12px 40px 20px 40px;">
+                    <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="border-collapse:separate;line-height:100%;">
+                      <tr>
+                        <td align="center" bgcolor="#315fc3" style="border-radius:4px;background:#315fc3;">
+                          <a href="https://vektor-school.ru/auth/reset?token=7f3c1a9e" target="_blank" style="display:inline-block;padding:12px 28px;font-family:'Libre Baskerville',Georgia,serif;font-size:15px;font-weight:bold;line-height:20px;color:#ffffff;text-decoration:none;border-radius:4px;">Задать новый пароль</a>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="px" align="left" style="padding:0 40px 8px 40px;font-family:'Libre Baskerville',Georgia,serif;">
+                    <p style="margin:0 0 12px 0;font-size:14px;line-height:20px;color:#282828;">Ссылка действительна в течение <strong>1 часа</strong> с момента отправки письма. После перехода по ссылке пароль можно будет сменить только один раз.</p>
+                    <p style="margin:0 0 20px 0;font-size:14px;line-height:20px;color:#282828;">Если кнопка не работает, скопируйте адрес в браузер:<br><span style="font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#315fc3;word-break:break-all;">https://vektor-school.ru/auth/reset?token=7f3c1a9e</span></p>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="px" align="left" style="padding:0 40px 32px 40px;font-family:'Libre Baskerville',Georgia,serif;">
+                    <p style="margin:0;font-size:14px;line-height:20px;color:#282828;">Если вы не запрашивали восстановление, ничего делать не нужно: пароль останется прежним. По вопросам обращайтесь в службу поддержки, ответив на это письмо.</p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td class="px" align="center" style="padding:20px 40px 24px 40px;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:18px;color:#1b2a4a;">
+              г. Ярославль, ул. Свободы, 27<br>
+              © 2026 Гимназия «Вектор»<br>
+              <a href="https://vektor-school.ru/settings/notifications" style="color:#1b2a4a;text-decoration:underline;">Настройки уведомлений</a> &middot; <a href="https://vektor-school.ru/unsubscribe" style="color:#1b2a4a;text-decoration:underline;">Отписаться</a>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

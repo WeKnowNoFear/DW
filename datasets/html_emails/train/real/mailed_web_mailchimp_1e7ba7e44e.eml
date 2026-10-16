@@ -1,0 +1,1005 @@
+From: newsletter@mailchi.mp
+Subject: The Collective #840
+X-Source-URL: https://mailchi.mp/codrops/collective840-hgav-1623055
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html xmlns:fb=3D"http://www.facebook.com/2008/fbml" xmlns:og=3D"http://openg=
+raph.org/schema/"> <head>
+       =20
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1, m=
+aximum-scale=3D1">
+<meta name=3D"referrer" content=3D"origin">       =20
+<!--[if gte mso 15]>
+<xml>
+<o:OfficeDocumentSettings>
+<o:AllowPNG/>
+<o:PixelsPerInch>96</o:PixelsPerInch>
+</o:OfficeDocumentSettings>
+</xml>
+<![endif]-->
+<meta charset=3D"UTF-8">
+<meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1">
+<title>The Collective #840</title>
+<link rel=3D"stylesheet" href=3D"https://fonts.googleapis.com/css?family=3DRo=
+boto:400,400i,700,700i,900,900i"><style>          img{-ms-interpolation-mode:=
+bicubic;}=20
+          table, td{mso-table-lspace:0pt; mso-table-rspace:0pt;}=20
+          .mceStandardButton, .mceStandardButton td, .mceStandardButton td a{=
+mso-hide:all !important;}=20
+          p, a, li, td, blockquote{mso-line-height-rule:exactly;}=20
+          p, a, li, td, body, table, blockquote{-ms-text-size-adjust:100%; -w=
+ebkit-text-size-adjust:100%;}=20
+          @media only screen and (max-width: 480px){
+            body, table, td, p, a, li, blockquote{-webkit-text-size-adjust:no=
+ne !important;}=20
+          }
+          .mcnPreviewText{display: none !important;}=20
+          .bodyCell{margin:0 auto; padding:0; width:100%;}
+          .ExternalClass, .ExternalClass p, .ExternalClass td, .ExternalClass=
+ div, .ExternalClass span, .ExternalClass font{line-height:100%;}=20
+          .ReadMsgBody{width:100%;} .ExternalClass{width:100%;}=20
+          a[x-apple-data-detectors]{color:inherit !important; text-decoration=
+:none !important; font-size:inherit !important; font-family:inherit !importan=
+t; font-weight:inherit !important; line-height:inherit !important;}=20
+            body{height:100%; margin:0; padding:0; width:100%; background: #f=
+fffff;}
+            p{margin:0; padding:0;}=20
+            table{border-collapse:collapse;}=20
+            td, p, a{word-break:break-word;}=20
+            h1, h2, h3, h4, h5, h6{display:block; margin:0; padding:0;}=20
+            img, a img{border:0; height:auto; outline:none; text-decoration:n=
+one;}=20
+            a[href^=3D"tel"], a[href^=3D"sms"]{color:inherit; cursor:default;=
+ text-decoration:none;}=20
+            li p {margin: 0 !important;}
+            .ProseMirror a {
+                pointer-events: none;
+            }
+            @media only screen and (max-width: 640px){
+                .mceClusterLayout td{padding: 4px !important;}=20
+            }
+            @media only screen and (max-width: 480px){
+                body{width:100% !important; min-width:100% !important; }=20
+                body.mobile-native {
+                    -webkit-user-select: none; user-select: none; transition:=
+ transform 0.2s ease-in; transform-origin: top center;
+                }
+                body.mobile-native.selection-allowed a, body.mobile-native.se=
+lection-allowed .ProseMirror {
+                    user-select: auto;
+                    -webkit-user-select: auto;
+                }
+                colgroup{display: none;}
+                img{height: auto !important;}
+                .mceWidthContainer{max-width: 660px !important;}
+                .mceColumn{display: block !important; width: 100% !important;}
+                .mceColumn-forceSpan{display: table-cell !important; width: a=
+uto !important;}
+                .mceColumn-forceSpan .mceButton a{min-width:0 !important;}
+                .mceBlockContainer{padding-right:16px !important; padding-lef=
+t:16px !important;}=20
+                .mceTextBlockContainer{padding-right:16px !important; padding=
+-left:16px !important;}=20
+                .mceBlockContainerE2E{padding-right:0px; padding-left:0px;}=20
+                .mceSpacing-24{padding-right:16px !important; padding-left:16=
+px !important;}
+                .mceImage, .mceLogo{width: 100% !important; height: auto !imp=
+ortant;}=20
+                .mceFooterSection .mceText, .mceFooterSection .mceText p{font=
+-size: 16px !important; line-height: 140% !important;}
+            }
+            div[contenteditable=3D"true"] {outline: 0;}
+            .ProseMirror .empty-node, .ProseMirror:empty {position: relative;}
+            .ProseMirror .empty-node::before, .ProseMirror:empty::before {
+                position: absolute;
+                left: 0;
+                right: 0;
+                color: rgba(0,0,0,0.2);
+                cursor: text;
+            }
+            .ProseMirror .empty-node:hover::before, .ProseMirror:empty:hover:=
+:before {
+                color: rgba(0,0,0,0.3);
+            }
+            .ProseMirror h1.empty-node:only-child::before,
+            .ProseMirror h2.empty-node:only-child::before,
+            .ProseMirror h3.empty-node:only-child::before,
+            .ProseMirror h4.empty-node:only-child::before {
+                content: 'Heading';
+            }
+            .ProseMirror p.empty-node:only-child::before, .ProseMirror:empty:=
+:before {
+                content: 'Start typing...';
+            }
+            a .ProseMirror p.empty-node::before, a .ProseMirror:empty::before=
+ {
+                content: '';
+            }
+            .mceText, .ProseMirror {
+                white-space: pre-wrap;
+            }
+            .mceImageBorder {display: inline-block;}
+            .mceImageBorder img {border: 0 !important;}
+body, #bodyTable { background-color: rgb(255, 255, 255); }.mceText, .mceLabel=
+ { font-family: Roboto, "Helvetica Neue", Helvetica, Arial, sans-serif; }.mce=
+Text, .mceLabel { color: rgb(0, 0, 0); }.mceText h3 { margin-bottom: 0px; }.m=
+ceText h4 { margin-bottom: 0px; }.mceText p { margin-bottom: 0px; }.mceText l=
+abel { margin-bottom: 0px; }.mceText input { margin-bottom: 0px; }.mceSpacing=
+-12 .mceInput + .mceErrorMessage { margin-top: -6px; }.mceText h3 { margin-bo=
+ttom: 0px; }.mceText h4 { margin-bottom: 0px; }.mceText p { margin-bottom: 0p=
+x; }.mceText label { margin-bottom: 0px; }.mceText input { margin-bottom: 0px=
+; }.mceSpacing-24 .mceInput + .mceErrorMessage { margin-top: -12px; }.mceInpu=
+t { background-color: transparent; border: 2px solid rgb(208, 208, 208); widt=
+h: 60%; color: rgb(77, 77, 77); display: block; }.mceInput[type=3D"radio"], .=
+mceInput[type=3D"checkbox"] { float: left; margin-right: 12px; display: inlin=
+e; width: auto !important; }.mceLabel > .mceInput { margin-bottom: 0px; margi=
+n-top: 2px; }.mceLabel { display: block; }.mceText p { color: rgb(0, 0, 0); f=
+ont-family: Roboto, "Helvetica Neue", Helvetica, Arial, sans-serif; font-size=
+: 16px; font-weight: normal; line-height: 1.5; text-align: left; direction: l=
+tr; }.mceText h3 { color: rgb(0, 0, 0); font-family: Roboto, "Helvetica Neue"=
+, Helvetica, Arial, sans-serif; font-size: 18px; font-weight: bold; line-heig=
+ht: 1.5; text-align: left; direction: ltr; }.mceText h4 { color: rgb(10, 8, 8=
+); font-family: Roboto, "Helvetica Neue", Helvetica, Arial, sans-serif; font-=
+size: 18px; font-weight: bold; line-height: 1.5; text-align: left; direction:=
+ ltr; }.mceText a { color: rgb(0, 0, 0); font-style: normal; font-weight: bol=
+d; text-decoration: underline; direction: ltr; }
+@media only screen and (max-width: 480px) {
+            .mceText p { font-size: 16px !important; line-height: 1.5 !import=
+ant; }
+          }
+@media only screen and (max-width: 480px) {
+            .mceText h3 { font-size: 16px !important; line-height: 1.5 !impor=
+tant; }
+          }
+@media only screen and (max-width: 480px) {
+            .mceText h4 { font-size: 16px !important; line-height: 1.5 !impor=
+tant; }
+          }
+@media only screen and (max-width: 480px) {
+            .mceBlockContainer { padding-left: 16px !important; padding-right=
+: 16px !important; }
+          }
+#dataBlockId-9 p, #dataBlockId-9 h1, #dataBlockId-9 h2, #dataBlockId-9 h3, #d=
+ataBlockId-9 h4, #dataBlockId-9 ul { text-align: center; }
+@media only screen and (max-width: 640px) {
+            #pad-mobile { display: block !important; }#pad-desktop { display:=
+ none !important; }
+          }
+</style>                <style type=3D"text/css">
+            /* Facebook/Google+ Modals */
+            #social-proxy { background:#fff; -webkit-box-shadow: 4px 4px 8px =
+2px rgba(0,0,0,.2); box-shadow: 4px 4px 8px 2px rgba(0,0,0,.2); padding-botto=
+m:35px; z-index:1000; }
+            #social-proxy_close { display:block; position:absolute; top:0; ri=
+ght:0; height:30px; width:32px; background:transparent url(//cdn-images.mailc=
+himp.com/awesomebar-sprite.png) 0 -200px; text-indent:-9999px; outline:none; =
+font-size:1px; }
+            #social-proxy_close:hover { background-position:0 -240px; }
+            body { padding-bottom:50px !important; }
+        </style> </head>
+   =20
+    <body>
+<!---->
+<!--[if !gte mso 9]><!----><span class=3D"mcnPreviewText" style=3D"display:no=
+ne; font-size:0px; line-height:0px; max-height:0px; max-width:0px; opacity:0;=
+ overflow:hidden; visibility:hidden; mso-hide:all;">Introducing the CSS ancho=
+r positioning API * Superior Range Syntax * Best intention barriers (ARIA edi=
+tion)</span><!--<![endif]-->
+<!---->
+<center>
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" height=3D"100%" width=
+=3D"100%" id=3D"bodyTable" style=3D"background-color: rgb(255, 255, 255);">
+<tbody><tr>
+<td class=3D"bodyCell" align=3D"center" valign=3D"top">
+<table id=3D"root" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"=
+100%"><tbody data-block-id=3D"39" class=3D"mceWrapper"><tr><td align=3D"cente=
+r" valign=3D"top" class=3D"mceWrapperOuter"><!--[if (gte mso 9)|(IE)]><table =
+align=3D"center" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"66=
+0" style=3D"width:660px;"><tr><td><![endif]--><table border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"max-width:660px" role=3D"pre=
+sentation"><tbody><tr><td style=3D"background-color:#ffffff;background-positi=
+on:center;background-repeat:no-repeat;background-size:cover" class=3D"mceWrap=
+perInner" valign=3D"top"><table align=3D"center" border=3D"0" cellpadding=3D"=
+0" cellspacing=3D"0" width=3D"100%" role=3D"presentation" data-block-id=3D"12=
+"><tbody><tr class=3D"mceRow"><td style=3D"background-position:center;backgro=
+und-repeat:no-repeat;background-size:cover" valign=3D"top"><table border=3D"0=
+" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation"><t=
+body><tr><td style=3D"padding-top:0;padding-bottom:0" class=3D"mceColumn" dat=
+a-block-id=3D"-20" valign=3D"top" colspan=3D"12" width=3D"100%"><table border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentatio=
+n"><tbody><tr><td style=3D"padding-top:0;padding-bottom:0;padding-right:0;pad=
+ding-left:0" valign=3D"top"><table width=3D"100%" style=3D"border:0;border-co=
+llapse:separate"><tbody><tr><td style=3D"padding-left:24px;padding-right:24px=
+;padding-top:20px;padding-bottom:0" class=3D"mceTextBlockContainer"><div data=
+-block-id=3D"425" class=3D"mceText" id=3D"dataBlockId-425" style=3D"width:100=
+%"><p style=3D"text-align: center;" class=3D"last-child"><span style=3D"font-=
+size: 13px">No. 840, =C2=A0Monday, May 13, 2024=C2=A0=C2=A0=C2=A0</span><a hr=
+ef=3D"https://8397601265.r.eu-west-1.d.sendibm14.com/mk/cl/f/aE8dSUzW87wfjyjl=
+kwlvCf7NmonS7ok6hLREUPrLC4y8YC9GmhHxTN2u5YIwRfnJ2bVMLd8EdZjCW5e1ZNBbuYMK7VbL6=
+0tzTOpBi1Mo6UNYYLqYPLCR5mfWhk0f4OBQJ8WXc_yhnWrI" target=3D"_blank" style=3D"c=
+olor: #000000;"><span style=3D"color:#000000;"><span style=3D"font-size: 13px=
+">View in browser</span></span></a></p></div></td></tr></tbody></table></td><=
+/tr><tr><td style=3D"padding-top:5px;padding-bottom:5px;padding-right:24px;pa=
+dding-left:24px" class=3D"mceBlockContainer" align=3D"full" valign=3D"top"><a=
+ href=3D"https://8397601265.r.eu-west-1.d.sendibm14.com/mk/cl/f/PlMOaR0B6qLVP=
+4m6GTplheA4DPGeunLAxSN502yo-gJ4fnuAVW2GHMUgxpbYyD5u8B_W8pEnp-PdK4jz99hVYfkkPL=
+TgXuM2buA6NHofIWLUvF6qE-EneqCX-t3k2-73P6vQISQTWn2_" style=3D"display:block" t=
+arget=3D"_blank" data-block-id=3D"41"><span class=3D"mceImageBorder" style=3D=
+"border:0;border-radius:10px;vertical-align:top;margin:0"><img width=3D"612" =
+height=3D"auto" style=3D"width:612px;height:auto;max-width:1200px !important;=
+border-radius:10px;display:block" alt=3D"Collective Cover" src=3D"https://mcu=
+sercontent.com/10ffec652b0f54fe5d8682ac0/images/e630435c-8657-51ca-c11b-ef328=
+6a2206c.jpg" class=3D"mceImage"></span></a></td></tr><tr><td style=3D"padding=
+-top:0;padding-bottom:0;padding-right:0;padding-left:0" valign=3D"top"><table=
+ width=3D"100%" style=3D"border:0;border-collapse:separate"><tbody><tr><td st=
+yle=3D"padding-left:24px;padding-right:24px;padding-top:50px;padding-bottom:1=
+2px" class=3D"mceTextBlockContainer"><div data-block-id=3D"292" class=3D"mceT=
+ext" id=3D"dataBlockId-292" style=3D"width:100%"><h3 class=3D"last-child"><st=
+rong>Ol=C3=A1, frontend friends! =F0=9F=91=8B</strong></h3></div></td></tr></=
+tbody></table></td></tr><tr><td style=3D"padding-top:0;padding-bottom:0;paddi=
+ng-right:0;padding-left:0" valign=3D"top"><table width=3D"100%" style=3D"bord=
+er:0;border-collapse:separate"><tbody><tr><td style=3D"padding-left:24px;padd=
+ing-right:24px;padding-top:12px;padding-bottom:12px" class=3D"mceTextBlockCon=
+tainer"><div data-block-id=3D"1071" class=3D"mceText" id=3D"dataBlockId-1071"=
+ style=3D"width:100%"><p>Today we've got lots of frontend goodness for you! <=
+/p><p><br></p><p>Josh Comeau's got the scoop on snappy UI optimization with R=
+eact's useDeferredValue and Andy Bell is pondering tabbing behavior in CSS ma=
+sonry layouts, while Una Kravets introduces the CSS Anchor Positioning API fo=
+r slick layout designs. </p><p><br></p><p class=3D"last-child">Plus, Ollie Wi=
+lliams dishes out new alternatives to innerHTML for safer coding practices, M=
+arcus Herrmann's diving into ARIA's best intentions and potential pitfalls, a=
+nd Matthias Z=C3=B6chling celebrates the superior range syntax for responsive=
+ design.</p></div></td></tr></tbody></table></td></tr><tr><td style=3D"paddin=
+g-top:0;padding-bottom:0;padding-right:0;padding-left:0" valign=3D"top"><tabl=
+e width=3D"100%" style=3D"border:0;border-collapse:separate"><tbody><tr><td s=
+tyle=3D"padding-left:24px;padding-right:24px;padding-top:12px;padding-bottom:=
+0" class=3D"mceTextBlockContainer"><div data-block-id=3D"974" class=3D"mceTex=
+t" id=3D"dataBlockId-974" style=3D"width:100%"><p class=3D"last-child"><stron=
+g>Happy exploring!</strong></p></div></td></tr></tbody></table></td></tr><tr>=
+<td style=3D"background-color:transparent;padding-top:30px;padding-bottom:30p=
+x;padding-right:24px;padding-left:24px" class=3D"mceBlockContainer" valign=3D=
+"top"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" =
+style=3D"background-color:transparent" role=3D"presentation" class=3D"mceDivi=
+derContainer" data-block-id=3D"973"><tbody><tr><td style=3D"min-width:100%;bo=
+rder-top:1px solid #f0f0f0" class=3D"mceDividerBlock" valign=3D"top"></td></t=
+r></tbody></table></td></tr><tr><td style=3D"padding-top:0;padding-bottom:0;p=
+adding-right:0;padding-left:0" class=3D"mceLayoutContainer" valign=3D"top"><t=
+able align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%" role=3D"presentation" data-block-id=3D"1284" id=3D"section_7c07798a=
+58a1e2ba5390a28d4f98fda5" class=3D"mceLayout"><tbody><tr class=3D"mceRow"><td=
+ style=3D"background-position:center;background-repeat:no-repeat;background-s=
+ize:cover" valign=3D"top"><table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" width=3D"100%" role=3D"presentation"><tbody><tr><td class=3D"mceColumn=
+" data-block-id=3D"-28" valign=3D"top" colspan=3D"12" width=3D"100%"><table b=
+order=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presen=
+tation"><tbody><tr><td align=3D"center" valign=3D"top"><table align=3D"center=
+" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"pre=
+sentation" data-block-id=3D"-19"><tbody><tr class=3D"mceRow"><td style=3D"bac=
+kground-position:center;background-repeat:no-repeat;background-size:cover" va=
+lign=3D"top"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D=
+"100%" role=3D"presentation"><tbody><tr><td class=3D"mceColumn" data-block-id=
+=3D"-36" valign=3D"top" colspan=3D"12" width=3D"100%"><table border=3D"0" cel=
+lpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation"><tbody>=
+<tr><td valign=3D"top"><table align=3D"center" border=3D"0" cellpadding=3D"0"=
+ cellspacing=3D"0" width=3D"100%" role=3D"presentation" data-block-id=3D"1287=
+"><tbody><tr class=3D"mceRow"><td style=3D"background-position:center;backgro=
+und-repeat:no-repeat;background-size:cover" valign=3D"top"><table border=3D"0=
+" cellpadding=3D"0" cellspacing=3D"24" width=3D"100%" role=3D"presentation"><=
+tbody><tr><td style=3D"padding-top:0;padding-bottom:0;margin-bottom:24px" cla=
+ss=3D"mceColumn" data-block-id=3D"1286" valign=3D"top" colspan=3D"12" width=
+=3D"100%"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"10=
+0%" role=3D"presentation"><tbody><tr><td style=3D"padding-top:0;padding-botto=
+m:0;padding-right:24px;padding-left:24px" class=3D"mceBlockContainer" align=
+=3D"full" valign=3D"top"><a href=3D"https://8397601265.r.eu-west-1.d.sendibm1=
+4.com/mk/cl/f/yIxtxsOOrv3_7T080LvvaPSYZJIiUl1G54nb6OoZ5pPh-m9i2-X34y97GWcdmD2=
+6jJxYRAPM2mvCFKCI-R56qtzhFnOls0JRDNGGT_QnuIyh1oW1dx4OouRFP-npVP4NoI8LmaWm9Qc1=
+" style=3D"display:block" target=3D"_blank" data-block-id=3D"1288"><span clas=
+s=3D"mceImageBorder" style=3D"border:0;border-radius:10px;vertical-align:top;=
+margin:0"><img width=3D"612" height=3D"auto" style=3D"width:612px;height:auto=
+;max-width:800px !important;border-radius:10px;display:block" alt=3D"" src=3D=
+"https://mcusercontent.com/10ffec652b0f54fe5d8682ac0/images/1bd2b36a-426e-e6d=
+5-880c-abff96e601dd.png" role=3D"presentation" class=3D"imageDropZone mceImag=
+e"></span></a></td></tr><tr><td style=3D"padding-top:0;padding-bottom:0;paddi=
+ng-right:0;padding-left:0" valign=3D"top"><table width=3D"100%" style=3D"bord=
+er:0;border-collapse:separate"><tbody><tr><td style=3D"padding-left:24px;padd=
+ing-right:24px;padding-top:20px;padding-bottom:12px" class=3D"mceTextBlockCon=
+tainer"><div data-block-id=3D"1240" class=3D"mceText" id=3D"dataBlockId-1240"=
+ style=3D"width:100%"><h3 class=3D"last-child"><a href=3D"https://8397601265.=
+r.eu-west-1.d.sendibm14.com/mk/cl/f/Gtec4LXqng5RofFEHIfZB8gQqRUFjlSFPknMkqV0E=
+K-K3fh_oxAUqVCVGq8nM3E_Tl3qy3iiN8gW6rp7Okt8-YvsPsUtUq_wtWIrrWQsQii6MU7dD0qMSn=
+2KgbcdHhvRyEhTDxQKLyfO" target=3D"_blank">Import, animate and export unlimite=
+d Lottie animations</a></h3></div></td></tr></tbody></table></td></tr><tr><td=
+ style=3D"padding-top:0;padding-bottom:0;padding-right:0;padding-left:0" vali=
+gn=3D"top"><table width=3D"100%" style=3D"border:0;border-collapse:separate">=
+<tbody><tr><td style=3D"padding-left:24px;padding-right:24px;padding-top:12px=
+;padding-bottom:0" class=3D"mceTextBlockContainer"><div data-block-id=3D"1241=
+" class=3D"mceText" id=3D"dataBlockId-1241" style=3D"width:100%"><p>SVGator, =
+the full-featured online animation tool, introduces Lottie support, enabling =
+users to create performance-optimized animated graphics with ease. Now, you c=
+an import, edit and export unlimited Lottie animations in just one step, comp=
+letely free.</p><p><br></p><p class=3D"last-child"><a href=3D"https://8397601=
+265.r.eu-west-1.d.sendibm14.com/mk/cl/f/JjHlLhM7JbhjalcW4gZrHeNPGJuToU99GyRDy=
+_vXwriRHyic5wt6nRwtR_fKWDlqjaeMJZipovYB12xUCJ3wQ7su4uPZ84OpQGnIkWhX1ZmumhJbk0=
+662Aottdhwure729HIGxWqPpwR" target=3D"_blank">Start Animating Lottie</a> =F0=
+=9F=91=89</p></div></td></tr></tbody></table></td></tr><tr><td style=3D"paddi=
+ng-top:0;padding-bottom:0;padding-right:0;padding-left:0" valign=3D"top"><tab=
+le width=3D"100%" style=3D"border:0;border-collapse:separate"><tbody><tr><td =
+style=3D"padding-left:24px;padding-right:24px;padding-top:0;padding-bottom:12=
+px" class=3D"mceTextBlockContainer"><div data-block-id=3D"1242" class=3D"mceT=
+ext" id=3D"dataBlockId-1242" style=3D"width:100%"><p style=3D"text-align: rig=
+ht;" class=3D"last-child"><span style=3D"color:#8f8d8d;"><span style=3D"font-=
+size: 13px">sponsored</span></span></p></div></td></tr></tbody></table></td><=
+/tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table></td>=
+</tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table></td=
+></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table></t=
+d></tr><tr><td style=3D"background-color:transparent;padding-top:10px;padding=
+-bottom:20px;padding-right:24px;padding-left:24px" class=3D"mceBlockContainer=
+" valign=3D"top"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" widt=
+h=3D"100%" style=3D"background-color:transparent" role=3D"presentation" class=
+=3D"mceDividerContainer" data-block-id=3D"1177"><tbody><tr><td style=3D"min-w=
+idth:100%;border-top:1px solid #f0f0f0" class=3D"mceDividerBlock" valign=3D"t=
+op"></td></tr></tbody></table></td></tr><tr><td style=3D"padding-top:0;paddin=
+g-bottom:0;padding-right:0;padding-left:0" class=3D"mceLayoutContainer" valig=
+n=3D"top"><table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" width=3D"100%" role=3D"presentation" data-block-id=3D"1204" id=3D"sect=
+ion_8d60a3fc473abab51ce268e38f0d4f8b" class=3D"mceLayout"><tbody><tr class=3D=
+"mceRow"><td style=3D"background-position:center;background-repeat:no-repeat;=
+background-size:cover" valign=3D"top"><table border=3D"0" cellpadding=3D"0" c=
+ellspacing=3D"0" width=3D"100%" role=3D"presentation"><tbody><tr><td class=3D=
+"mceColumn" data-block-id=3D"-25" valign=3D"top" colspan=3D"12" width=3D"100%=
+"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=
+=3D"presentation"><tbody><tr><td align=3D"center" valign=3D"top"><table align=
+=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" r=
+ole=3D"presentation" data-block-id=3D"-13"><tbody><tr class=3D"mceRow"><td st=
+yle=3D"background-position:center;background-repeat:no-repeat;background-size=
+:cover" valign=3D"top"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0=
+" width=3D"100%" role=3D"presentation"><tbody><tr><td class=3D"mceColumn" dat=
+a-block-id=3D"-33" valign=3D"top" colspan=3D"12" width=3D"100%"><table border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentatio=
+n"><tbody><tr><td valign=3D"top"><table align=3D"center" border=3D"0" cellpad=
+ding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation" data-block-=
+id=3D"1207"><tbody><tr class=3D"mceRow"><td style=3D"background-position:cent=
+er;background-repeat:no-repeat;background-size:cover" valign=3D"top"><table b=
+order=3D"0" cellpadding=3D"0" cellspacing=3D"24" width=3D"100%" role=3D"prese=
+ntation"><tbody><tr><td style=3D"padding-top:0;padding-bottom:0;margin-bottom=
+:24px" class=3D"mceColumn" data-block-id=3D"1206" valign=3D"top" colspan=3D"1=
+2" width=3D"100%"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" wid=
+th=3D"100%" role=3D"presentation"><tbody><tr><td style=3D"padding-top:0;paddi=
+ng-bottom:0;padding-right:0;padding-left:0" valign=3D"top"><table width=3D"10=
+0%" style=3D"border:0;border-collapse:separate"><tbody><tr><td style=3D"paddi=
+ng-left:24px;padding-right:24px;padding-top:12px;padding-bottom:12px" class=
+=3D"mceTextBlockContainer"><div data-block-id=3D"1293" class=3D"mceText" id=
+=3D"dataBlockId-1293" style=3D"width:100%"><h3>=F0=9F=9A=80 <a href=3D"https:=
+//8397601265.r.eu-west-1.d.sendibm14.com/mk/cl/f/wd4NtKcOUixzj6KIyuhRJhG8i2dW=
+HfjZGF2V1D3KR_s5NNHViIE8hFTPRC65dlhq0Ekx8ZF2YiIeXUJgriG_pl990OjJwUj_q7sjWjvBg=
+5KCuwVR1N_E3r1fJstVj6cFyFgjPnlnWNyN">Snappy UI Optimization with useDeferredV=
+alue</a></h3><p>Explore the power of React's useDeferredValue to optimize UI =
+performance by prioritizing rendering based on user interactions and the impo=
+rtance of content.</p><p><br></p><h3>=F0=9F=9B=A0=EF=B8=8F <a href=3D"https:/=
+/8397601265.r.eu-west-1.d.sendibm14.com/mk/cl/f/Jd5XyvuEwoJpoBSLQ8YvkjRzuNaRw=
+MmNnMBEvqvQb2VvbLaiYi0oejcekrfKPhSypDQXSsknyerwK-qx-yHMvoo7RnlVpMLwKdNhRlj_8L=
+Izp2Ho8dmPwDMS0GmxOWYuLRP3YgOxthZc">I=E2=80=99m worried about the tabbing beh=
+aviour, rather than the syntax and name of CSS masonry</a></h3><p>Andy Bell's=
+ article focuses on tabbing behavior concerns with CSS masonry, showcasing a =
+flexible .grid class enhanced with masonry and highlighting tabbing issues in=
+ Firefox and Safari Technology Preview.</p><p><br></p><h3>=F0=9F=8E=A8 <a hre=
+f=3D"https://8397601265.r.eu-west-1.d.sendibm14.com/mk/cl/f/gEX0MAls3d_ZP5Ycp=
+S0Kc6AowfhzaowoUiuiO1ygSeuZNb_HGTvd4awdrEMxPOQ3iArtn0AWjBq68NpwuRS8LuyKNaPeEU=
+nu1cu4fE0LdP6sTJl9jTRJucvrR8lAbu4WtE9aJZmR412W">Introducing the CSS anchor po=
+sitioning API</a></h3><p>Una Kravets introduces the CSS Anchor Positioning AP=
+I on developer.chrome.com, a native feature allowing elements to be positione=
+d relative to designated anchors, streamlining complex layouts without third-=
+party libraries and enhancing creative interface design.</p><p><br></p><h3>=
+=F0=9F=94=92 <a href=3D"https://8397601265.r.eu-west-1.d.sendibm14.com/mk/cl/=
+f/Fvxz2nc5P_oC3-AFP_3aQQtqsN9oX1Rlq-YfAi2WjTXJk4eHf3WQsYfIdJfQJRbKFX7XaGW_QXV=
+LtfZCTgcAxEdujOgDjW5Gh-5uUvAJSxxqiwwu3erH__-6DozFYrXW3pK49XBOwCE1">New altern=
+atives to innerHTML</a></h3><p>Ollie Williams writes about new browser method=
+s including setHTMLUnsafe, which operates like innerHTML without sanitization=
+, alongside safer alternatives setHTML and getHTML to bolster defenses agains=
+t XSS attacks.</p><p><br></p><h3>=E2=99=BF <a href=3D"https://8397601265.r.eu=
+-west-1.d.sendibm14.com/mk/cl/f/CDCmgbiREB8BrLyQBp5k49HcyFdHLz8POPiRjILifKaOT=
+A6sdGVfSYmx68QIf1KL20xJw5p6vnCZddB0kDHlR8B3QyK2jEErpcfNjsfFyMII40DSzOWr8Se_OQ=
+VwANlXedu_ooXirqP6">Best intention barriers (ARIA edition)</a></h3><p>Marcus =
+Herrmann discusses how well-intentioned uses of WAI-ARIA can inadvertently cr=
+eate accessibility barriers, emphasizing the importance of proper implementat=
+ion and suggesting native HTML solutions over ARIA attributes when possible t=
+o enhance web inclusivity.</p><p><br></p><h3>=F0=9F=91=81=EF=B8=8F <a href=3D=
+"https://8397601265.r.eu-west-1.d.sendibm14.com/mk/cl/f/nLBSiLjNhlGWYL9gyxwDu=
+1yr_VAj7RvZy3BHCZ7S_q6wYFvKf6kqTzZzTyT9VLUbobEdU3pNyo30kDjlsABfL1Sr-DMOnfgLOK=
+bkDUKdaLDTbdzXdsYk4wJ1DkmIZMls5BHXd2YT6-mM">Superior Range Syntax</a></h3><p>=
+Matthias Z=C3=B6chling celebrates the media query range syntax, a concise too=
+l for responsive web design that avoids fractional scaling issues and simplif=
+ies code by querying viewport sizes with improved precision and readability.<=
+/p><p><br></p><h3>=F0=9F=8C=91 <a href=3D"https://8397601265.r.eu-west-1.d.se=
+ndibm14.com/mk/cl/f/JRfa1TRSY5ELF39yy22G9GKkZsqKGXIfHrFMnLyJqTbiZIwXr26c0HYxE=
+eS-NyxICWo4XLOx2fsQn3UwgCxBQP7OWQ7X6zB70U5uh9ad1qtJXHvQpq4Y7KJVO0_Oq7KroU012i=
+o6mPZO">Shades of Grey with color-mix()</a></h3><p>Michelle Barker explores t=
+he versatility of the CSS color-mix() function, detailing how to create a dyn=
+amic range of grey shades from light to dark and incorporating colors for coo=
+ler or warmer tones.</p><p><br></p><h3>=E2=9C=88=EF=B8=8F <a href=3D"https://=
+8397601265.r.eu-west-1.d.sendibm14.com/mk/cl/f/PnGF2-EAV8trL02dtn_ZkXxBWodedu=
+Ft2-9UMBGWu0gdtTltRT9KChB919EmMGdjVv2Kb2P94aTgafVCrQd_RDUvMLjPzYxX8-S5TMjfJCV=
+kgurWkMm4gPGBJ2mJZwI2ZwVnqFq3oPIN">Flying planes with JavaScript</a></h3><p>A=
+n excellent read from last year: A tutorial on how to code a web page that ca=
+n control an autopilot running in JS that, in turn, controls a little virtual=
+ aeroplane.</p><p><br></p><h3>=F0=9F=94=8D <a href=3D"https://8397601265.r.eu=
+-west-1.d.sendibm14.com/mk/cl/f/F3ljtdL0g7Y9N-RriPPBxjcXkxHwIAbgbpTZEkB3mt48F=
+-5wX6svyZe3jRP-Gx2WOYQgecEEITzjxV-6Y9grG9WwJTR6XRNUlyQ-I6Y3z3KgcshX3T5TC-iEdF=
+weaxWEAjtUBpEMuwKM">Media query checker</a></h3><p>The Media query checker is=
+ a tool designed to facilitate testing, particularly in scenarios where issue=
+s with media queries, such as the malfunction of @media (hover: none) in mobi=
+le Chrome, arise. Developed by Stefan R=C3=BCschenberg.</p><p><br></p><h3>=F0=
+=9F=92=A1 <a href=3D"https://8397601265.r.eu-west-1.d.sendibm14.com/mk/cl/f/C=
+d6szxw7hkGNknJ65Ci-rB7EPKHSUT_XlZ9k-mIVYPciS86eFNlOjORg3UYV0qJ8t9NZiTPwxEbfiV=
+pVGH8_fsJdnsryHaXp3M1ozcxZS-Cb2MfmLn87y6AoEdpqnSMms4M8XUT0XuGL">Write better =
+code with this trick</a></h3><p>Just for fun: Alan Zucconi found a way implic=
+itly train developers to write better code.</p><p><br></p><h3>=F0=9F=93=85 <a=
+ href=3D"https://8397601265.r.eu-west-1.d.sendibm14.com/mk/cl/f/0D-0ZD2ViO788=
+jP7WmjyrqG2Zxjl1hK3iBrrJqA92kK-FT3zbXwfcEdCeQnqDdegTHgmmw19hiTtnYDOrWrE0eNsYk=
+ORtJuII2iemaDgBr08SM2f2BZDObMZvbLTgtgwLqK3Ldp_4tjI">Cally</a></h3><p>Small, f=
+eature-rich calendar components made by Nick Williams, now with component for=
+ multi date selection.</p><p><br></p><h3>=F0=9F=94=8E <a href=3D"https://8397=
+601265.r.eu-west-1.d.sendibm14.com/mk/cl/f/gO4VuUMZCfRL_PKsf-JQdwz0DrVZi1T54o=
+SlVHkmtg0riNLZnwuPCCuDpJI4b7wSvb-owl4FORQ9ZC6nWRuR6Iphpi_hyp9OlAXwKA_Ge-cZdPk=
+k1amOg80DQ-V3jpJli1fdxxLdD9fb">SVGViewer</a></h3><p>A very handy web-based SV=
+G tool for viewing, editing nad optimizing SVG files.</p><p><br></p><h3>=F0=
+=9F=94=A4 <a href=3D"https://8397601265.r.eu-west-1.d.sendibm14.com/mk/cl/f/I=
+SU0B1FEwuQREUgQVcBOh8pq0xn3SvNKE7rEDUdfd--eaKIjdvC2dW5kjbUI27Z7Yf8VqFUUOPsUuq=
+TY90Z9jr-BpHL1IICMD_TcNxz1vnW7ZaDPIzaGMYHK9lpzTOkH-b53NBFHeAtM">A Selection o=
+f Fonts That Future-Proof Your Web Design</a><em><span style=3D"font-size: 14=
+px"><span style=3D"font-weight:normal;"> (from our blog)</span></span></em></=
+h3><p>A small selection of fonts ideal for keeping your web design timeless a=
+nd forward-looking.</p><p><br></p><h3>=F0=9F=96=BC=EF=B8=8F <a href=3D"https:=
+//8397601265.r.eu-west-1.d.sendibm14.com/mk/cl/f/gShyH8oop9CbgT4QHTWFs4eoxmRE=
+YO58opTOh_9lf3MU6VcP4MxEvvQIS21wfD8JrTk8QahageiEpjRRomhe0olsptytqeDLKRUQLJjVW=
+9WMij84SAsI7hM2E0DeRxHpKtgLVOn4uU7Z">Design Finds: Creative Slideshows</a><em=
+><span style=3D"font-size: 14px"><span style=3D"font-weight:normal;"> (from o=
+ur blog)</span></span></em></h3><p class=3D"last-child">A small collection of=
+ creative slideshow designs and animations.</p></div></td></tr></tbody></tabl=
+e></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></tab=
+le></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></ta=
+ble></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></t=
+able></td></tr><tr><td style=3D"background-color:transparent;padding-top:20px=
+;padding-bottom:30px;padding-right:24px;padding-left:24px" class=3D"mceBlockC=
+ontainer" valign=3D"top"><table border=3D"0" cellpadding=3D"0" cellspacing=3D=
+"0" width=3D"100%" style=3D"background-color:transparent" role=3D"presentatio=
+n" class=3D"mceDividerContainer" data-block-id=3D"799"><tbody><tr><td style=
+=3D"min-width:100%;border-top:1px solid #f0f0f0" class=3D"mceDividerBlock" va=
+lign=3D"top"></td></tr></tbody></table></td></tr><tr><td style=3D"padding-top=
+:0;padding-bottom:0;padding-right:0;padding-left:0" class=3D"mceLayoutContain=
+er" valign=3D"top"><table align=3D"center" border=3D"0" cellpadding=3D"0" cel=
+lspacing=3D"0" width=3D"100%" role=3D"presentation" data-block-id=3D"386" id=
+=3D"section_55fa3a4113e94634cae6666841d9b8ab" class=3D"mceLayout"><tbody><tr =
+class=3D"mceRow"><td style=3D"background-position:center;background-repeat:no=
+-repeat;background-size:cover" valign=3D"top"><table border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation"><tbody><tr><td =
+class=3D"mceColumn" data-block-id=3D"-21" valign=3D"top" colspan=3D"12" width=
+=3D"100%"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"10=
+0%" role=3D"presentation"><tbody><tr><td align=3D"center" valign=3D"top"><tab=
+le align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D=
+"100%" role=3D"presentation" data-block-id=3D"-5"><tbody><tr class=3D"mceRow"=
+><td style=3D"background-position:center;background-repeat:no-repeat;backgrou=
+nd-size:cover" valign=3D"top"><table border=3D"0" cellpadding=3D"0" cellspaci=
+ng=3D"0" width=3D"100%" role=3D"presentation"><tbody><tr><td class=3D"mceColu=
+mn" data-block-id=3D"-29" valign=3D"top" colspan=3D"12" width=3D"100%"><table=
+ border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"pres=
+entation"><tbody><tr><td valign=3D"top"><table align=3D"center" border=3D"0" =
+cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation" data=
+-block-id=3D"390"><tbody><tr class=3D"mceRow"><td style=3D"background-positio=
+n:center;background-repeat:no-repeat;background-size:cover" valign=3D"top"><t=
+able border=3D"0" cellpadding=3D"0" cellspacing=3D"24" width=3D"100%" role=3D=
+"presentation"><tbody><tr><td style=3D"padding-top:0;padding-bottom:0;margin-=
+bottom:24px" class=3D"mceColumn" data-block-id=3D"389" valign=3D"top" colspan=
+=3D"12" width=3D"100%"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0=
+" width=3D"100%" role=3D"presentation"><tbody><tr><td style=3D"padding-top:0;=
+padding-bottom:0;padding-right:0;padding-left:0" valign=3D"top"><table width=
+=3D"100%" style=3D"border:0;border-collapse:separate"><tbody><tr><td style=3D=
+"padding-left:24px;padding-right:24px;padding-top:0;padding-bottom:2px" class=
+=3D"mceTextBlockContainer"><div data-block-id=3D"387" class=3D"mceText" id=3D=
+"dataBlockId-387" style=3D"width:100%"><h3 class=3D"last-child">=F0=9F=93=A3 =
+Get in front of thousands of frontend devs &amp; designers</h3></div></td></t=
+r></tbody></table></td></tr><tr><td style=3D"padding-top:0;padding-bottom:0;p=
+adding-right:0;padding-left:0" valign=3D"top"><table width=3D"100%" style=3D"=
+border:0;border-collapse:separate"><tbody><tr><td style=3D"padding-left:24px;=
+padding-right:24px;padding-top:0;padding-bottom:20px" class=3D"mceTextBlockCo=
+ntainer"><div data-block-id=3D"388" class=3D"mceText" id=3D"dataBlockId-388" =
+style=3D"width:100%"><p class=3D"last-child">Looking for ways to promote your=
+ startup or business to a great audience of web professionals? Sponsor our ne=
+xt edition. <a href=3D"mailto:contact@codrops.com?subject=3DSponsoring%20the%=
+20Collective&body=3D" target=3D"_blank">Get in touch.</a></p></div></td></tr>=
+</tbody></table></td></tr></tbody></table></td></tr></tbody></table></td></tr=
+></tbody></table></td></tr></tbody></table></td></tr></tbody></table></td></t=
+r></tbody></table></td></tr></tbody></table></td></tr></tbody></table></td></=
+tr></tbody></table></td></tr><tr><td style=3D"background-color:transparent;pa=
+dding-top:12px;padding-bottom:12px;padding-right:24px;padding-left:24px" clas=
+s=3D"mceBlockContainer" valign=3D"top"><table border=3D"0" cellpadding=3D"0" =
+cellspacing=3D"0" width=3D"100%" style=3D"background-color:transparent" role=
+=3D"presentation" class=3D"mceDividerContainer" data-block-id=3D"958"><tbody>=
+<tr><td style=3D"min-width:100%;border-top:1px solid #f0f0f0" class=3D"mceDiv=
+iderBlock" valign=3D"top"></td></tr></tbody></table></td></tr><tr><td style=
+=3D"padding-top:0;padding-bottom:0;padding-right:0;padding-left:0" valign=3D"=
+top"><table width=3D"100%" style=3D"border:0;border-collapse:separate"><tbody=
+><tr><td style=3D"padding-left:24px;padding-right:24px;padding-top:12px;paddi=
+ng-bottom:12px" class=3D"mceTextBlockContainer"><div data-block-id=3D"959" cl=
+ass=3D"mceText" id=3D"dataBlockId-959" style=3D"width:100%"><h4 class=3D"last=
+-child">Video Vault</h4></div></td></tr></tbody></table></td></tr><tr><td sty=
+le=3D"padding-top:12px;padding-bottom:12px;padding-right:0;padding-left:0" cl=
+ass=3D"mceLayoutContainer" valign=3D"top"><table align=3D"center" border=3D"0=
+" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation" da=
+ta-block-id=3D"813" id=3D"section_01806019a8fe02fd3bcedda1c32b0fff" class=3D"=
+mceLayout"><tbody><tr class=3D"mceRow"><td style=3D"background-position:cente=
+r;background-repeat:no-repeat;background-size:cover" valign=3D"top"><table bo=
+rder=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"present=
+ation"><tbody><tr><td class=3D"mceColumn" data-block-id=3D"-23" valign=3D"top=
+" colspan=3D"12" width=3D"100%"><table border=3D"0" cellpadding=3D"0" cellspa=
+cing=3D"0" width=3D"100%" role=3D"presentation"><tbody><tr><td align=3D"cente=
+r" valign=3D"top"><table align=3D"center" border=3D"0" cellpadding=3D"0" cell=
+spacing=3D"0" width=3D"100%" role=3D"presentation" data-block-id=3D"-9"><tbod=
+y><tr class=3D"mceRow"><td style=3D"background-position:center;background-rep=
+eat:no-repeat;background-size:cover" valign=3D"top"><table border=3D"0" cellp=
+adding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation"><tbody><t=
+r><td class=3D"mceColumn" data-block-id=3D"-31" valign=3D"top" colspan=3D"12"=
+ width=3D"100%"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%" role=3D"presentation"><tbody><tr><td valign=3D"top"><table align=3D=
+"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=
+=3D"presentation" data-block-id=3D"818"><tbody><tr class=3D"mceRow"><td style=
+=3D"background-position:center;background-repeat:no-repeat;background-size:co=
+ver;padding-top:0px;padding-bottom:0px" valign=3D"top"><table border=3D"0" ce=
+llpadding=3D"0" cellspacing=3D"24" width=3D"100%" style=3D"table-layout:fixed=
+" role=3D"presentation"><colgroup><col span=3D"1" width=3D"8.333333333333332%=
+"><col span=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=3D"8.333=
+333333333332%"><col span=3D"1" width=3D"8.333333333333332%"><col span=3D"1" w=
+idth=3D"8.333333333333332%"><col span=3D"1" width=3D"8.333333333333332%"><col=
+ span=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=3D"8.333333333=
+333332%"><col span=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=
+=3D"8.333333333333332%"><col span=3D"1" width=3D"8.333333333333332%"><col spa=
+n=3D"1" width=3D"8.333333333333332%"></colgroup><tbody><tr><td style=3D"paddi=
+ng-top:0;padding-bottom:0" class=3D"mceColumn" data-block-id=3D"815" valign=
+=3D"top" colspan=3D"6" width=3D"50%"><table border=3D"0" cellpadding=3D"0" ce=
+llspacing=3D"0" width=3D"100%" role=3D"presentation"><tbody><tr><td style=3D"=
+padding-top:0;padding-bottom:12px;padding-right:24px;padding-left:24px" class=
+=3D"mceBlockContainer" align=3D"center" valign=3D"top"><a href=3D"https://839=
+7601265.r.eu-west-1.d.sendibm14.com/mk/cl/f/WUtbrQNhoMPJTKshGcgtwB56-08NhD54w=
+n7J4i56n09EFlLHh66vEWYuXGZTklK9Jp5yuOalukY16HPznqprwl8dM85fZCe2pS75gxiyMitu_E=
+-XTttGUyh1FgIDh30q9XEPs-hKzIEZ" style=3D"display:block" target=3D"_blank" dat=
+a-block-id=3D"814"><span class=3D"mceImageBorder" style=3D"border:0;vertical-=
+align:top;margin:0"><img width=3D"282" height=3D"auto" style=3D"width:282px;h=
+eight:auto;max-width:640px !important;display:block" alt=3D"" src=3D"https://=
+mcusercontent.com/10ffec652b0f54fe5d8682ac0/video_thumbnails_new/80e12351e215=
+fae613e4be7390e5f160.png" role=3D"presentation" class=3D"imageDropZone mceIma=
+ge"></span></a></td></tr></tbody></table></td><td style=3D"padding-top:0;padd=
+ing-bottom:0;margin-bottom:24px" class=3D"mceColumn" data-block-id=3D"817" va=
+lign=3D"top" colspan=3D"6" width=3D"50%"><table border=3D"0" cellpadding=3D"0=
+" cellspacing=3D"0" width=3D"100%" role=3D"presentation"><tbody><tr><td style=
+=3D"padding-top:0;padding-bottom:0;padding-right:0;padding-left:0" valign=3D"=
+top"><table width=3D"100%" style=3D"border:0;border-collapse:separate"><tbody=
+><tr><td style=3D"padding-left:0;padding-right:24px;padding-top:12px;padding-=
+bottom:12px" class=3D"mceTextBlockContainer"><div data-block-id=3D"816" class=
+=3D"mceText" id=3D"dataBlockId-816" style=3D"width:100%"><h3 class=3D"last-ch=
+ild"><a href=3D"https://8397601265.r.eu-west-1.d.sendibm14.com/mk/cl/f/YisBN2=
+QBl2_YX_HALBlRhwa-D9VuCB5liTcMx06ZUPjcccA9FbvQSCaHzzuYT0n1Ygjv6tpS3alkum-jSQy=
+KGXK2yOH6kjOvQNfDSl2K_xeBTgOSrSdat_pOIHblU8rLSNlbO1WTk9yX" target=3D"_blank">=
+My *actual* web design process for clients [STEP-BY-STEP GUIDE]</a></h3></div=
+></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></tabl=
+e></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></tab=
+le></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></ta=
+ble></td></tr></tbody></table></td></tr><tr><td style=3D"padding-top:12px;pad=
+ding-bottom:12px;padding-right:0;padding-left:0" class=3D"mceLayoutContainer"=
+ valign=3D"top"><table align=3D"center" border=3D"0" cellpadding=3D"0" cellsp=
+acing=3D"0" width=3D"100%" role=3D"presentation" data-block-id=3D"800" id=3D"=
+section_8968bf323308c5ec4c77f2c79197667c" class=3D"mceLayout"><tbody><tr clas=
+s=3D"mceRow"><td style=3D"background-position:center;background-repeat:no-rep=
+eat;background-size:cover" valign=3D"top"><table border=3D"0" cellpadding=3D"=
+0" cellspacing=3D"0" width=3D"100%" role=3D"presentation"><tbody><tr><td clas=
+s=3D"mceColumn" data-block-id=3D"-22" valign=3D"top" colspan=3D"12" width=3D"=
+100%"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" =
+role=3D"presentation"><tbody><tr><td align=3D"center" valign=3D"top"><table a=
+lign=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100=
+%" role=3D"presentation" data-block-id=3D"-7"><tbody><tr class=3D"mceRow"><td=
+ style=3D"background-position:center;background-repeat:no-repeat;background-s=
+ize:cover" valign=3D"top"><table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" width=3D"100%" role=3D"presentation"><tbody><tr><td class=3D"mceColumn=
+" data-block-id=3D"-30" valign=3D"top" colspan=3D"12" width=3D"100%"><table b=
+order=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presen=
+tation"><tbody><tr><td valign=3D"top"><table align=3D"center" border=3D"0" ce=
+llpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation" data-b=
+lock-id=3D"805"><tbody><tr class=3D"mceRow"><td style=3D"background-position:=
+center;background-repeat:no-repeat;background-size:cover;padding-top:0px;padd=
+ing-bottom:0px" valign=3D"top"><table border=3D"0" cellpadding=3D"0" cellspac=
+ing=3D"24" width=3D"100%" style=3D"table-layout:fixed" role=3D"presentation">=
+<colgroup><col span=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=
+=3D"8.333333333333332%"><col span=3D"1" width=3D"8.333333333333332%"><col spa=
+n=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=3D"8.3333333333333=
+32%"><col span=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=3D"8.=
+333333333333332%"><col span=3D"1" width=3D"8.333333333333332%"><col span=3D"1=
+" width=3D"8.333333333333332%"><col span=3D"1" width=3D"8.333333333333332%"><=
+col span=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=3D"8.333333=
+333333332%"></colgroup><tbody><tr><td style=3D"padding-top:0;padding-bottom:0=
+" class=3D"mceColumn" data-block-id=3D"802" valign=3D"top" colspan=3D"6" widt=
+h=3D"50%"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"10=
+0%" role=3D"presentation"><tbody><tr><td style=3D"padding-top:0;padding-botto=
+m:12px;padding-right:24px;padding-left:24px" class=3D"mceBlockContainer" alig=
+n=3D"center" valign=3D"top"><a href=3D"https://8397601265.r.eu-west-1.d.sendi=
+bm14.com/mk/cl/f/5aWZxJHU2_k76s0G8CvsuGKVHUsISucGDZ_nrBo36vybZnse5dVbpBC8HJL0=
+80NfOwHf8UBQKaFT5ixtSmBIDS6BvGE-XUxHVDdQ9o5jagBEgAY9AjhHdwFRwRZjJ63DQ78P-xihp=
+9JI" style=3D"display:block" target=3D"_blank" data-block-id=3D"719"><span cl=
+ass=3D"mceImageBorder" style=3D"border:0;vertical-align:top;margin:0"><img wi=
+dth=3D"282" height=3D"auto" style=3D"width:282px;height:auto;max-width:640px =
+!important;display:block" alt=3D"" src=3D"https://mcusercontent.com/10ffec652=
+b0f54fe5d8682ac0/video_thumbnails_new/4daa129fcc5d19382e65288f4098bce9.png" r=
+ole=3D"presentation" class=3D"imageDropZone mceImage"></span></a></td></tr></=
+tbody></table></td><td style=3D"padding-top:0;padding-bottom:0;margin-bottom:=
+24px" class=3D"mceColumn" data-block-id=3D"804" valign=3D"top" colspan=3D"6" =
+width=3D"50%"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%" role=3D"presentation"><tbody><tr><td style=3D"padding-top:0;padding=
+-bottom:0;padding-right:0;padding-left:0" valign=3D"top"><table width=3D"100%=
+" style=3D"border:0;border-collapse:separate"><tbody><tr><td style=3D"padding=
+-left:0;padding-right:24px;padding-top:12px;padding-bottom:12px" class=3D"mce=
+TextBlockContainer"><div data-block-id=3D"193" class=3D"mceText" id=3D"dataBl=
+ockId-193" style=3D"width:100%"><h3 class=3D"last-child"><a href=3D"https://8=
+397601265.r.eu-west-1.d.sendibm14.com/mk/cl/f/vIGzhqtbTUhc5D0u4FXHtACNDhifZWJ=
+pGhMzgeIEbCFfhsWzZilfBuPlpQi-y2kdrs6_vUmnrC5NT1WFb64VBSZxRk2ngVL4HKUD7g52yV6D=
+nUReaOjD4yYuawwQKKe-O_qiEoFgew1q" target=3D"_blank">The MOST IMPORTANT princi=
+ple to master in web design (2024)</a></h3></div></td></tr></tbody></table></=
+td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table><=
+/td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table>=
+</td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table=
+></td></tr><tr><td style=3D"padding-top:12px;padding-bottom:12px;padding-righ=
+t:0;padding-left:0" class=3D"mceLayoutContainer" valign=3D"top"><table align=
+=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" r=
+ole=3D"presentation" data-block-id=3D"1272" id=3D"section_3086b905baf63c9b907=
+e74f256baed47" class=3D"mceLayout"><tbody><tr class=3D"mceRow"><td style=3D"b=
+ackground-position:center;background-repeat:no-repeat;background-size:cover" =
+valign=3D"top"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%" role=3D"presentation"><tbody><tr><td class=3D"mceColumn" data-block=
+-id=3D"-27" valign=3D"top" colspan=3D"12" width=3D"100%"><table border=3D"0" =
+cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation"><tbo=
+dy><tr><td align=3D"center" valign=3D"top"><table align=3D"center" border=3D"=
+0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation" d=
+ata-block-id=3D"-17"><tbody><tr class=3D"mceRow"><td style=3D"background-posi=
+tion:center;background-repeat:no-repeat;background-size:cover" valign=3D"top"=
+><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=
+=3D"presentation"><tbody><tr><td class=3D"mceColumn" data-block-id=3D"-35" va=
+lign=3D"top" colspan=3D"12" width=3D"100%"><table border=3D"0" cellpadding=3D=
+"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation"><tbody><tr><td val=
+ign=3D"top"><table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacin=
+g=3D"0" width=3D"100%" role=3D"presentation" data-block-id=3D"1277"><tbody><t=
+r class=3D"mceRow"><td style=3D"background-position:center;background-repeat:=
+no-repeat;background-size:cover;padding-top:0px;padding-bottom:0px" valign=3D=
+"top"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"24" width=3D"100%"=
+ style=3D"table-layout:fixed" role=3D"presentation"><colgroup><col span=3D"1"=
+ width=3D"8.333333333333332%"><col span=3D"1" width=3D"8.333333333333332%"><c=
+ol span=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=3D"8.3333333=
+33333332%"><col span=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=
+=3D"8.333333333333332%"><col span=3D"1" width=3D"8.333333333333332%"><col spa=
+n=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=3D"8.3333333333333=
+32%"><col span=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=3D"8.=
+333333333333332%"><col span=3D"1" width=3D"8.333333333333332%"></colgroup><tb=
+ody><tr><td style=3D"padding-top:0;padding-bottom:0" class=3D"mceColumn" data=
+-block-id=3D"1274" valign=3D"top" colspan=3D"6" width=3D"50%"><table border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentatio=
+n"><tbody><tr><td style=3D"padding-top:0;padding-bottom:12px;padding-right:24=
+px;padding-left:24px" class=3D"mceBlockContainer" align=3D"center" valign=3D"=
+top"><a href=3D"https://8397601265.r.eu-west-1.d.sendibm14.com/mk/cl/f/1lPxk9=
+3TV-T76ruGBfXqbbL7sw3aBvhLtTzbMbZTLmEN75PhpXveOku3R4XoFhSe4qqcB4-SfoBNLLSS2TX=
+fH20qnG99VDxDWW1hIw1SL0p-wreYUyvZTNVNbLuVgFhF3E35fvyG0TdH" style=3D"display:b=
+lock" target=3D"_blank" data-block-id=3D"1273"><span class=3D"mceImageBorder"=
+ style=3D"border:0;vertical-align:top;margin:0"><img width=3D"282" height=3D"=
+auto" style=3D"width:282px;height:auto;max-width:640px !important;display:blo=
+ck" alt=3D"" src=3D"https://mcusercontent.com/10ffec652b0f54fe5d8682ac0/video=
+_thumbnails_new/0e05486ac961f0ea347fb89702cbb5cb.png" role=3D"presentation" c=
+lass=3D"imageDropZone mceImage"></span></a></td></tr></tbody></table></td><td=
+ style=3D"padding-top:0;padding-bottom:0;margin-bottom:24px" class=3D"mceColu=
+mn" data-block-id=3D"1276" valign=3D"top" colspan=3D"6" width=3D"50%"><table =
+border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"prese=
+ntation"><tbody><tr><td style=3D"padding-top:0;padding-bottom:0;padding-right=
+:0;padding-left:0" valign=3D"top"><table width=3D"100%" style=3D"border:0;bor=
+der-collapse:separate"><tbody><tr><td style=3D"padding-left:0;padding-right:2=
+4px;padding-top:12px;padding-bottom:12px" class=3D"mceTextBlockContainer"><di=
+v data-block-id=3D"1275" class=3D"mceText" id=3D"dataBlockId-1275" style=3D"w=
+idth:100%"><h3 class=3D"last-child"><a href=3D"https://8397601265.r.eu-west-1=
+.d.sendibm14.com/mk/cl/f/cLbBFje9dwD3jh3u6asgl0MRnaJ-0_xGKGKGYbZ7haAJ6-Sojq_F=
+yTdO7JIExGcESDF-mRET7FhNGJo3QNJZbVo2D24TK36e3W0-64ztOwoRQkh7jly-kgTMXxxtbnAFX=
+B636ET0b27L" target=3D"_blank">JavaScript and Python - Build and Deploy a Ful=
+l Stack Web App</a></h3></div></td></tr></tbody></table></td></tr></tbody></t=
+able></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></=
+table></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody><=
+/table></td></tr></tbody></table></td></tr></tbody></table></td></tr><tr><td =
+style=3D"background-color:transparent;padding-top:12px;padding-bottom:12px;pa=
+dding-right:24px;padding-left:24px" class=3D"mceBlockContainer" valign=3D"top=
+"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" styl=
+e=3D"background-color:transparent" role=3D"presentation" class=3D"mceDividerC=
+ontainer" data-block-id=3D"294"><tbody><tr><td style=3D"min-width:100%;border=
+-top:1px solid #f0f0f0" class=3D"mceDividerBlock" valign=3D"top"></td></tr></=
+tbody></table></td></tr><tr><td style=3D"padding-top:0;padding-bottom:0;paddi=
+ng-right:0;padding-left:0" valign=3D"top"><table width=3D"100%" style=3D"bord=
+er:0;background-color:transparent;border-collapse:separate"><tbody><tr><td st=
+yle=3D"padding-left:24px;padding-right:24px;padding-top:12px;padding-bottom:1=
+2px" class=3D"mceTextBlockContainer"><div data-block-id=3D"176" class=3D"mceT=
+ext" id=3D"dataBlockId-176" style=3D"width:100%"><h4 class=3D"last-child">Ani=
+mation Spotlight</h4></div></td></tr></tbody></table></td></tr><tr><td style=
+=3D"padding-top:12px;padding-bottom:12px;padding-right:24px;padding-left:24px=
+" class=3D"mceBlockContainer" align=3D"full" valign=3D"top"><a href=3D"https:=
+//8397601265.r.eu-west-1.d.sendibm14.com/mk/cl/f/QLTvGeGNG4khWN8A5aB0hRTuBqCo=
+oFMzSaXcEIgsiVBw7rzZfl346n9DuIx5sMYk702Zh9_-HzXfjT7NEdmmvfIk--w7vufWbL4Iv2vA8=
+1Q7M9gVR2jSyEpdS3C4h5_u9BiR7dr69Pr5" style=3D"display:block" target=3D"_blank=
+" data-block-id=3D"1173"><span class=3D"mceImageBorder" style=3D"border:0;bor=
+der-radius:10px;vertical-align:top;margin:0"><img width=3D"611.9999999999999"=
+ height=3D"auto" style=3D"width:611.9999999999999px;height:auto;max-width:660=
+px !important;border-radius:10px;display:block" alt=3D"" src=3D"https://mcuse=
+rcontent.com/10ffec652b0f54fe5d8682ac0/images/5ead5116-5b8d-814a-0b26-f5a00f2=
+18c5c.gif" role=3D"presentation" class=3D"imageDropZone mceImage"></span></a>=
+</td></tr><tr><td style=3D"padding-top:0;padding-bottom:0;padding-right:0;pad=
+ding-left:0" valign=3D"top"><table width=3D"100%" style=3D"border:0;border-co=
+llapse:separate"><tbody><tr><td style=3D"padding-left:24px;padding-right:24px=
+;padding-top:12px;padding-bottom:12px" class=3D"mceTextBlockContainer"><div d=
+ata-block-id=3D"1174" class=3D"mceText" id=3D"dataBlockId-1174" style=3D"widt=
+h:100%"><h3 class=3D"last-child"><a href=3D"https://8397601265.r.eu-west-1.d.=
+sendibm14.com/mk/cl/f/RFs93dbRkx9XO7lSjq3ODopPSADqWPi1rUViU7LR15Mto3htEwx4Ewy=
+9HFkEU6uXqp93wRQZHXAITiH1nPldBRs_eSLPIqXEypMRNaG_1_VLMiumOrxhQO66M34jNjFF23xI=
+m9Ih822a" target=3D"_blank">Serene Studio (Animation)</a> by Alex Tkachev</h3=
+></div></td></tr></tbody></table></td></tr><tr><td style=3D"background-color:=
+transparent;padding-top:20px;padding-bottom:20px;padding-right:24px;padding-l=
+eft:24px" class=3D"mceBlockContainer" valign=3D"top"><table border=3D"0" cell=
+padding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"background-color:tran=
+sparent" role=3D"presentation" class=3D"mceDividerContainer" data-block-id=3D=
+"1175"><tbody><tr><td style=3D"min-width:100%;border-top:1px solid #f0f0f0" c=
+lass=3D"mceDividerBlock" valign=3D"top"></td></tr></tbody></table></td></tr><=
+tr><td style=3D"padding-top:0;padding-bottom:0;padding-right:0;padding-left:0=
+" valign=3D"top"><table width=3D"100%" style=3D"border:0;background-color:tra=
+nsparent;border-collapse:separate"><tbody><tr><td style=3D"padding-left:24px;=
+padding-right:24px;padding-top:12px;padding-bottom:12px" class=3D"mceTextBloc=
+kContainer"><div data-block-id=3D"1172" class=3D"mceText" id=3D"dataBlockId-1=
+172" style=3D"width:100%"><h4 class=3D"last-child">Demo Corner</h4></div></td=
+></tr></tbody></table></td></tr><tr><td style=3D"padding-top:12px;padding-bot=
+tom:12px;padding-right:0;padding-left:0" class=3D"mceLayoutContainer" valign=
+=3D"top"><table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" width=3D"100%" role=3D"presentation" data-block-id=3D"1084" id=3D"sect=
+ion_a5d8c2de5fc42200710e2236dd4280e0" class=3D"mceLayout"><tbody><tr class=3D=
+"mceRow"><td style=3D"background-position:center;background-repeat:no-repeat;=
+background-size:cover" valign=3D"top"><table border=3D"0" cellpadding=3D"0" c=
+ellspacing=3D"0" width=3D"100%" role=3D"presentation"><tbody><tr><td class=3D=
+"mceColumn" data-block-id=3D"-24" valign=3D"top" colspan=3D"12" width=3D"100%=
+"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=
+=3D"presentation"><tbody><tr><td align=3D"center" valign=3D"top"><table align=
+=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" r=
+ole=3D"presentation" data-block-id=3D"-11"><tbody><tr class=3D"mceRow"><td st=
+yle=3D"background-position:center;background-repeat:no-repeat;background-size=
+:cover" valign=3D"top"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0=
+" width=3D"100%" role=3D"presentation"><tbody><tr><td class=3D"mceColumn" dat=
+a-block-id=3D"-32" valign=3D"top" colspan=3D"12" width=3D"100%"><table border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentatio=
+n"><tbody><tr><td valign=3D"top"><table align=3D"center" border=3D"0" cellpad=
+ding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation" data-block-=
+id=3D"1090"><tbody><tr class=3D"mceRow"><td style=3D"background-position:cent=
+er;background-repeat:no-repeat;background-size:cover;padding-top:0px;padding-=
+bottom:0px" valign=3D"top"><table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"24" width=3D"100%" style=3D"table-layout:fixed" role=3D"presentation"><co=
+lgroup><col span=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=3D"=
+8.333333333333332%"><col span=3D"1" width=3D"8.333333333333332%"><col span=3D=
+"1" width=3D"8.333333333333332%"><col span=3D"1" width=3D"8.333333333333332%"=
+><col span=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=3D"8.3333=
+33333333332%"><col span=3D"1" width=3D"8.333333333333332%"><col span=3D"1" wi=
+dth=3D"8.333333333333332%"><col span=3D"1" width=3D"8.333333333333332%"><col =
+span=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=3D"8.3333333333=
+33332%"></colgroup><tbody><tr><td style=3D"padding-top:0;padding-bottom:0" cl=
+ass=3D"mceColumn" data-block-id=3D"1086" valign=3D"top" colspan=3D"6" width=
+=3D"50%"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100=
+%" role=3D"presentation"><tbody><tr><td style=3D"padding-top:0;padding-bottom=
+:12px;padding-right:24px;padding-left:24px" class=3D"mceBlockContainer" align=
+=3D"full" valign=3D"top"><a href=3D"https://8397601265.r.eu-west-1.d.sendibm1=
+4.com/mk/cl/f/kgHZK6GQ3y4ShL8Nc6ks2KIN-6onZFgYvR4aU6ciBZPCvas8-w5ysWEEqOJs1BO=
+-GH2tKcCD6soRQPFm0NBceRxlHVWHgOjXmGKPcc4X8AaJRfN3rzMC_-YEPxa9UGFiZuxCH8DGyhlU=
+" style=3D"display:block" target=3D"_blank" data-block-id=3D"1085"><span clas=
+s=3D"mceImageBorder" style=3D"border:0;border-radius:8px;vertical-align:top;m=
+argin:0"><img width=3D"282" height=3D"auto" style=3D"width:282px;height:auto;=
+max-width:435px !important;border-radius:8px;display:block" alt=3D"" src=3D"h=
+ttps://mcusercontent.com/10ffec652b0f54fe5d8682ac0/images/8f83b8e8-5014-bf99-=
+3051-a2ee944a2077.png" role=3D"presentation" class=3D"imageDropZone mceImage"=
+></span></a></td></tr></tbody></table></td><td style=3D"padding-top:0;padding=
+-bottom:0;margin-bottom:24px" class=3D"mceColumn" data-block-id=3D"1089" vali=
+gn=3D"top" colspan=3D"6" width=3D"50%"><table border=3D"0" cellpadding=3D"0" =
+cellspacing=3D"0" width=3D"100%" role=3D"presentation"><tbody><tr><td style=
+=3D"padding-top:0;padding-bottom:0;padding-right:0;padding-left:0" valign=3D"=
+top"><table width=3D"100%" style=3D"border:0;border-collapse:separate"><tbody=
+><tr><td style=3D"padding-left:0;padding-right:24px;padding-top:12px;padding-=
+bottom:12px" class=3D"mceTextBlockContainer"><div data-block-id=3D"1087" clas=
+s=3D"mceText" id=3D"dataBlockId-1087" style=3D"width:100%"><h3 class=3D"last-=
+child"><a href=3D"https://8397601265.r.eu-west-1.d.sendibm14.com/mk/cl/f/CXVX=
+aj8_S8AXxnvWSM86YKvxiU1g_AgngLeMDe5GCcNr1bqXjtwtY9HqppE7uhslEdm3zstTMsVPMoV2h=
+Gs_Mi6cV_Ek74COupHPyRyRUIE0LhzSqAi2YCiCA7OGXWC3nqjyoT-aObOB" target=3D"_blank=
+">Toon pendulum toy</a> by Shoya Kajita</h3></div></td></tr></tbody></table><=
+/td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table>=
+</td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table=
+></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></tabl=
+e></td></tr><tr><td style=3D"padding-top:12px;padding-bottom:12px;padding-rig=
+ht:0;padding-left:0" class=3D"mceLayoutContainer" valign=3D"top"><table align=
+=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" r=
+ole=3D"presentation" data-block-id=3D"1249" id=3D"section_5fcc5983a78cf876fcc=
+9109242ecacb6" class=3D"mceLayout"><tbody><tr class=3D"mceRow"><td style=3D"b=
+ackground-position:center;background-repeat:no-repeat;background-size:cover" =
+valign=3D"top"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%" role=3D"presentation"><tbody><tr><td class=3D"mceColumn" data-block=
+-id=3D"-26" valign=3D"top" colspan=3D"12" width=3D"100%"><table border=3D"0" =
+cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation"><tbo=
+dy><tr><td align=3D"center" valign=3D"top"><table align=3D"center" border=3D"=
+0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation" d=
+ata-block-id=3D"-15"><tbody><tr class=3D"mceRow"><td style=3D"background-posi=
+tion:center;background-repeat:no-repeat;background-size:cover" valign=3D"top"=
+><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=
+=3D"presentation"><tbody><tr><td class=3D"mceColumn" data-block-id=3D"-34" va=
+lign=3D"top" colspan=3D"12" width=3D"100%"><table border=3D"0" cellpadding=3D=
+"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation"><tbody><tr><td val=
+ign=3D"top"><table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacin=
+g=3D"0" width=3D"100%" role=3D"presentation" data-block-id=3D"1254"><tbody><t=
+r class=3D"mceRow"><td style=3D"background-position:center;background-repeat:=
+no-repeat;background-size:cover;padding-top:0px;padding-bottom:0px" valign=3D=
+"top"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"24" width=3D"100%"=
+ style=3D"table-layout:fixed" role=3D"presentation"><colgroup><col span=3D"1"=
+ width=3D"8.333333333333332%"><col span=3D"1" width=3D"8.333333333333332%"><c=
+ol span=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=3D"8.3333333=
+33333332%"><col span=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=
+=3D"8.333333333333332%"><col span=3D"1" width=3D"8.333333333333332%"><col spa=
+n=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=3D"8.3333333333333=
+32%"><col span=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=3D"8.=
+333333333333332%"><col span=3D"1" width=3D"8.333333333333332%"></colgroup><tb=
+ody><tr><td style=3D"padding-top:0;padding-bottom:0" class=3D"mceColumn" data=
+-block-id=3D"1251" valign=3D"top" colspan=3D"6" width=3D"50%"><table border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentatio=
+n"><tbody><tr><td style=3D"padding-top:0;padding-bottom:12px;padding-right:24=
+px;padding-left:24px" class=3D"mceBlockContainer" align=3D"full" valign=3D"to=
+p"><a href=3D"https://8397601265.r.eu-west-1.d.sendibm14.com/mk/cl/f/72SUXjwz=
+ET8MCLcjoJvOfyj1KM0WLYeA2jEdBERdqzaLdWLWNIJyE5yiGMe_3OJ75nJVOQUA0-Li3MvbXg9sc=
+kVDIxpCEB8kGybXPTSMyWP_c5rfnT5M2xoph5A4T1iaSjmqRCX6r9fr" style=3D"display:blo=
+ck" target=3D"_blank" data-block-id=3D"1250"><span class=3D"mceImageBorder" s=
+tyle=3D"border:0;border-radius:8px;vertical-align:top;margin:0"><img width=3D=
+"282" height=3D"auto" style=3D"width:282px;height:auto;max-width:778px !impor=
+tant;border-radius:8px;display:block" alt=3D"" src=3D"https://mcusercontent.c=
+om/10ffec652b0f54fe5d8682ac0/images/0078894c-b088-99e7-e42c-8313afb77522.png"=
+ role=3D"presentation" class=3D"imageDropZone mceImage"></span></a></td></tr>=
+</tbody></table></td><td style=3D"padding-top:0;padding-bottom:0;margin-botto=
+m:24px" class=3D"mceColumn" data-block-id=3D"1253" valign=3D"top" colspan=3D"=
+6" width=3D"50%"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" widt=
+h=3D"100%" role=3D"presentation"><tbody><tr><td style=3D"padding-top:0;paddin=
+g-bottom:0;padding-right:0;padding-left:0" valign=3D"top"><table width=3D"100=
+%" style=3D"border:0;border-collapse:separate"><tbody><tr><td style=3D"paddin=
+g-left:0;padding-right:24px;padding-top:12px;padding-bottom:12px" class=3D"mc=
+eTextBlockContainer"><div data-block-id=3D"1252" class=3D"mceText" id=3D"data=
+BlockId-1252" style=3D"width:100%"><h3 class=3D"last-child"><a href=3D"https:=
+//8397601265.r.eu-west-1.d.sendibm14.com/mk/cl/f/4TZoXUQcBuVG4yOHxqHXQaUC-hLp=
+LZzrutQHZ1fkTWfyIqqiAnaebxwCzkG8RMP5dU-59MkmS-uHbeuR9G8WKf5AVPZf3HDfFIHayOptC=
+bu1XuOWlfH87esp2dQ7Qpp5bK59rvi_WP1w" target=3D"_blank">Strange Sand in one CP=
+U thread &amp; pure canvas API</a> by N8 Programs</h3></div></td></tr></tbody=
+></table></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbod=
+y></table></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbo=
+dy></table></td></tr></tbody></table></td></tr></tbody></table></td></tr></tb=
+ody></table></td></tr><tr><td style=3D"background-color:transparent;padding-t=
+op:12px;padding-bottom:12px;padding-right:24px;padding-left:24px" class=3D"mc=
+eBlockContainer" valign=3D"top"><table border=3D"0" cellpadding=3D"0" cellspa=
+cing=3D"0" width=3D"100%" style=3D"background-color:transparent" role=3D"pres=
+entation" class=3D"mceDividerContainer" data-block-id=3D"245"><tbody><tr><td =
+style=3D"min-width:100%;border-top:1px solid #f0f0f0" class=3D"mceDividerBloc=
+k" valign=3D"top"></td></tr></tbody></table></td></tr><tr><td valign=3D"top">=
+<div data-block-id=3D"990" class=3D"mceCode">
+<table style=3D"width:100%;border-collapse: collapse;">
+<tbody style=3D"padding:0;margin:0">
+<tr style=3D"padding:0;margin:0">
+<td align=3D"center" style=3D"padding:0;margin:0">
+<a href=3D"https://8397601265.r.eu-west-1.d.sendibm14.com/mk/cl/f/g68wjrTCI6t=
+GojMcaUJw2A6sriX91jVynzRYE6uSR2KT5XnoOqhotp9QTGJOe3C5rxLZPOM39Y7SXWNv4dFXynLG=
+e3RsaN7QXxBngu6xvtJctQoDU6g5vvSadneFqBx3wd7nYyYqu4gr" id=3D"pad-desktop" styl=
+e=3D"display: block">
+<img src=3D"https://pa-cdn1.pvd.to/s/ax0ayq?email=3D&lt;&lt;Your Email&gt;&gt=
+;&device=3Ddesktop&v=3D0.14&campaign_id=3D51f3156d52" width=3D"680" style=3D"=
+width:100%;max-width:680px">
+</a>
+<a href=3D"https://8397601265.r.eu-west-1.d.sendibm14.com/mk/cl/f/lcr3o1F2K4r=
+cKrIfRXXFE61m3q8sVucy_1MMSu_9nMQ81MzDtVNFs3bYqTuIoLqWaS3WRnWRdv9u94evVMWDej2f=
+fUuxXF1fmkluzlMNWVRdxt5Lp7PYN_Sa_tm_n17BwzY4BeYRo_C0" id=3D"pad-mobile" style=
+=3D"display:none">
+<img src=3D"https://pa-cdn2.pvd.to/s/ax0ayq?email=3D&lt;&lt;Your Email&gt;&gt=
+;&device=3Dmobile&v=3D0.14&campaign_id=3D51f3156d52" width=3D"400" style=3D"w=
+idth:100%;max-width:400px">
+</a>
+</td>
+</tr>
+</tbody>
+</table></div></td></tr><tr><td style=3D"background-color:transparent;padding=
+-top:12px;padding-bottom:12px;padding-right:24px;padding-left:24px" class=3D"=
+mceBlockContainer" valign=3D"top"><table border=3D"0" cellpadding=3D"0" cells=
+pacing=3D"0" width=3D"100%" style=3D"background-color:transparent" role=3D"pr=
+esentation" class=3D"mceDividerContainer" data-block-id=3D"1238"><tbody><tr><=
+td style=3D"min-width:100%;border-top:1px solid #f0f0f0" class=3D"mceDividerB=
+lock" valign=3D"top"></td></tr></tbody></table></td></tr><tr><td style=3D"pad=
+ding-top:0;padding-bottom:0;padding-right:0;padding-left:0" valign=3D"top"><t=
+able width=3D"100%" style=3D"border:0;border-collapse:separate"><tbody><tr><t=
+d style=3D"padding-left:24px;padding-right:24px;padding-top:12px;padding-bott=
+om:12px" class=3D"mceTextBlockContainer"><div data-block-id=3D"338" class=3D"=
+mceText" id=3D"dataBlockId-338" style=3D"width:100%"><h3 class=3D"last-child"=
+>=E2=9D=93Did you know that=E2=80=A6</h3></div></td></tr></tbody></table></td=
+></tr><tr><td style=3D"padding-top:0;padding-bottom:0;padding-right:0;padding=
+-left:0" valign=3D"top"><table width=3D"100%" style=3D"border:0;border-collap=
+se:separate"><tbody><tr><td style=3D"padding-left:24px;padding-right:24px;pad=
+ding-top:12px;padding-bottom:12px" class=3D"mceTextBlockContainer"><div data-=
+block-id=3D"336" class=3D"mceText" id=3D"dataBlockId-336" style=3D"width:100%=
+"><p class=3D"last-child">=E2=80=A6the roots of version control systems trace=
+ back to the early 1960s? IBM's OS/360 IEBUPDTE software update tool, dating =
+back to 1962, is considered a precursor to modern version control system tool=
+s. Source Code Control System (SCCS), introduced in 1972 for IBM's OS/360, is=
+ historically recognized as one of the earliest deliberate revision control s=
+ystems, with its publication on December 4, 1975. Subsequent advancements led=
+ to the development of RCS and Concurrent Versions System (CVS), paving the w=
+ay for modern distributed revision control tools like Git.</p></div></td></tr=
+></tbody></table></td></tr><tr><td valign=3D"top"><div data-block-id=3D"52" c=
+lass=3D"mceCode"></div></td></tr><tr><td valign=3D"top"><div data-block-id=3D=
+"51" class=3D"mceCode"></div></td></tr><tr><td valign=3D"top"><div data-block=
+-id=3D"44" class=3D"mceCode"></div></td></tr><tr><td valign=3D"top"><div data=
+-block-id=3D"40" class=3D"mceCode"></div></td></tr><tr><td style=3D"padding-t=
+op:0;padding-bottom:0;padding-right:0;padding-left:0" valign=3D"top"><table w=
+idth=3D"100%" style=3D"border:0;border-collapse:separate"><tbody><tr><td styl=
+e=3D"padding-left:24px;padding-right:24px;padding-top:30px;padding-bottom:12p=
+x" class=3D"mceTextBlockContainer"><div data-block-id=3D"63" class=3D"mceText=
+" id=3D"dataBlockId-63" style=3D"width:100%"><p style=3D"background: rgb(51, =
+75, 247, 0.1); padding: 25px 30px; border-radius: 8px;" class=3D"last-child">=
+Codrops is proudly sponsored by <a href=3D"https://8397601265.r.eu-west-1.d.s=
+endibm14.com/mk/cl/f/DDZPft5m-jULWODEhB_pKf13_OPVKyPQo9JnQRjkUIS44Ij9h5IkGUPT=
+yjM4GsvX4US3GsorJ70c0UPc4OtIVpaIu5uOWu-WSgmxsBOv2D_DAVEKUaRZlVwze7xfmc62VnI7l=
+XQsBf0L" target=3D"_blank"><strong>KeyCDN</strong></a><strong>, the high perf=
+ormance=C2=A0content delivery network=C2=A0that has been built for the future=
+.</strong></p></div></td></tr></tbody></table></td></tr><tr><td style=3D"padd=
+ing-top:8px;padding-bottom:8px;padding-right:8px;padding-left:8px" class=3D"m=
+ceLayoutContainer" valign=3D"top"><table align=3D"center" border=3D"0" cellpa=
+dding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation" data-block=
+-id=3D"11" id=3D"section_e4cb36a61169a4bdf35c0ab4bb014d38" class=3D"mceFooter=
+Section"><tbody><tr class=3D"mceRow"><td style=3D"background-position:center;=
+background-repeat:no-repeat;background-size:cover" valign=3D"top"><table bord=
+er=3D"0" cellpadding=3D"0" cellspacing=3D"12" width=3D"100%" role=3D"presenta=
+tion"><tbody><tr><td style=3D"padding-top:0;padding-bottom:0;margin-bottom:12=
+px" class=3D"mceColumn" data-block-id=3D"-3" valign=3D"top" colspan=3D"12" wi=
+dth=3D"100%"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D=
+"100%" role=3D"presentation"><tbody><tr><td style=3D"padding-top:0;padding-bo=
+ttom:0;padding-right:0;padding-left:0" align=3D"center" valign=3D"top"><table=
+ width=3D"100%" style=3D"border:0;border-collapse:separate"><tbody><tr><td st=
+yle=3D"padding-left:24px;padding-right:24px;padding-top:12px;padding-bottom:1=
+2px" class=3D"mceTextBlockContainer"><div data-block-id=3D"9" class=3D"mceTex=
+t" id=3D"dataBlockId-9" style=3D"display:inline-block;width:100%"><p style=3D=
+"line-height: 1.5;"><span style=3D"color:#8f8d8d;"><span style=3D"font-size: =
+14px">Want to change how you receive these emails?<br>You can </span></span><=
+a href=3D"https://8397601265.r.eu-west-1.d.sendibm14.com/mk/cl/f/KbWRCfjJPFm8=
+l0vHRYlb_fH5YCRSzVXzv68vkp1CnU8MLChwvWw5PpN2qo6s2NQJhep-WCoL0DxxmBY74_oTPLtKv=
+gqOTL4WSV1MWuDOHcwClIb4K-9Dldi9KRqtS9-58DwvTSCqKwRe" style=3D"color: #8f8d8d;=
+"><span style=3D"font-size: 14px">update your preferences</span></a><span sty=
+le=3D"color:#8f8d8d;"><span style=3D"font-size: 14px"> or </span></span><a hr=
+ef=3D"https://8397601265.r.eu-west-1.d.sendibm14.com/mk/cl/f/d3AXYwNvP2lo4zHr=
+usUkqiyo5dpj89gdtgZbEzwI8SnQVqAEMf2YUakMTf7VPfiAz_vj5m4JXaR5D7MiGZ3MZnPnKetrI=
+bQ1SLaizBJ2WiNBVLHx13C1I4DRCq0ZdxhGb39QdnTNAC8A" style=3D"color: #8f8d8d;"><s=
+pan style=3D"font-size: 14px">unsubscribe</span></a><span style=3D"color:#8f8=
+d8d;"><span style=3D"font-size: 14px"><br><br>Our mailing address: </span></s=
+pan></p><p style=3D"line-height: 1.5;" class=3D"last-child"><span style=3D"co=
+lor:#8f8d8d;"><span style=3D"font-size: 14px">Floating Imagination, Rua Giaco=
+mino Ferrari Lote 64, B104, Portim=C3=A3o 8500-782, Portugal</span></span></p=
+></div></td></tr></tbody></table></td></tr><tr><td class=3D"mceLayoutContaine=
+r" align=3D"center" valign=3D"top"><table align=3D"center" border=3D"0" cellp=
+adding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation" data-bloc=
+k-id=3D"-2"><tbody><tr class=3D"mceRow"><td style=3D"background-position:cent=
+er;background-repeat:no-repeat;background-size:cover;padding-top:0px;padding-=
+bottom:0px" valign=3D"top"><table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"24" width=3D"100%" role=3D"presentation"><tbody></tbody></table></td></tr=
+></tbody></table></td></tr></tbody></table></td></tr></tbody></table></td></t=
+r></tbody></table></td></tr></tbody></table></td></tr></tbody></table></td></=
+tr></tbody></table></td></tr></tbody></table><!--[if (gte mso 9)|(IE)]></td><=
+/tr></table><![endif]--></td></tr></tbody></table>
+</td>
+</tr>
+</tbody></table>
+</center>
+<img src=3D"https://8397601265.r.eu-west-1.d.sendibm14.com/mk/op/ctqqFk1krBoE=
+RylkYXiDnZHBGh8L5E0jLC5WKaIaEwyHwlOQ_fy_6bDq9gKYXyCfGTYk4rHColS7RhcMcmQirpNdq=
+kPiPhN7Y5Yzif7PpmWf1z" width=3D"1" height=3D"1" border=3D"0" alt=3D"" style=
+=3D"height:1px !important;width:1px !important;border-width:0 !important;marg=
+in:0 !important;padding:0 !important"></body>   =20
+</html>

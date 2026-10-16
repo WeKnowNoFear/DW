@@ -1,0 +1,158 @@
+From: VoltBay <deals@voltbay.com>
+To: chris.walker@example.com
+Subject: Black Friday is here: up to 40% off headphones, laptops & watches
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en">
+<head>
+<meta charset=3D"utf-8">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1">
+<title>VoltBay Black Friday</title>
+<style>
+  body { margin:0; padding:0; background:#0b0f1a; font-family: Arial, Helveti=
+ca, sans-serif; color:#ffffff; }
+  .wrap { max-width:640px; margin:0 auto; background:#111827; }
+  .top { background:#facc15; color:#111827; text-align:center; padding:10px; =
+font-size:13px; font-weight:bold; letter-spacing:1px; text-transform:uppercas=
+e; }
+  .header { padding:22px 30px; font-size:26px; font-weight:bold; color:#38bdf=
+8; }
+  .hero { text-align:center; padding:30px 30px 20px; background:linear-gradie=
+nt(180deg,#1e293b,#111827); }
+  .hero .tag { color:#facc15; font-weight:bold; letter-spacing:3px; font-size=
+:14px; }
+  .hero h1 { font-size:54px; line-height:1.05; margin:10px 0; }
+  .hero h1 span { color:#facc15; }
+  .hero p { color:#cbd5e1; font-size:16px; line-height:1.5; margin:0 0 22px; }
+  .countdown { margin:0 auto 24px; }
+  .countdown td { background:#0b0f1a; border:1px solid #334155; border-radius=
+:6px; padding:12px 14px; text-align:center; min-width:56px; }
+  .countdown .n { font-size:28px; font-weight:bold; color:#facc15; display:bl=
+ock; }
+  .countdown .l { font-size:11px; color:#94a3b8; text-transform:uppercase; }
+  .cta { display:inline-block; background:#facc15; color:#111827 !important; =
+text-decoration:none; font-weight:bold; font-size:20px; padding:18px 48px; bo=
+rder-radius:8px; }
+  .cats { padding:10px 30px 0; text-align:center; font-size:14px; color:#94a3=
+b8; }
+  .grid { padding:20px 20px 10px; }
+  .item { background:#1e293b; border-radius:10px; padding:16px; text-align:ce=
+nter; }
+  .item .img { background:#0b0f1a; border-radius:8px; height:110px; line-heig=
+ht:110px; font-size:52px; }
+  .item h3 { font-size:15px; margin:12px 0 4px; }
+  .item .old { color:#94a3b8; text-decoration:line-through; font-size:13px; }
+  .item .new { color:#facc15; font-size:20px; font-weight:bold; }
+  .item a { display:inline-block; margin-top:8px; color:#38bdf8; font-size:13=
+px; text-decoration:none; font-weight:bold; }
+  .badge { display:inline-block; background:#ef4444; color:#fff; font-size:11=
+px; font-weight:bold; padding:3px 8px; border-radius:20px; }
+  .urgent { text-align:center; padding:24px 30px; color:#fca5a5; font-size:15=
+px; font-weight:bold; }
+  .footer { background:#0b0f1a; text-align:center; padding:24px; font-size:12=
+px; color:#64748b; line-height:1.7; }
+  .footer a { color:#94a3b8; }
+</style>
+</head>
+<body>
+<div class=3D"wrap">
+  <div class=3D"top">Free shipping on orders over $50</div>
+  <div class=3D"header">&#9889; VoltBay</div>
+
+  <div class=3D"hero">
+    <div class=3D"tag">BLACK FRIDAY</div>
+    <h1>UP TO <span>40% OFF</span></h1>
+    <p>Headphones, laptops and smart watches at the lowest prices of the year=
+. When they're gone, they're gone.</p>
+    <table class=3D"countdown" role=3D"presentation" cellspacing=3D"6">
+      <tr>
+        <td><span class=3D"n">02</span><span class=3D"l">Days</span></td>
+        <td><span class=3D"n">14</span><span class=3D"l">Hours</span></td>
+        <td><span class=3D"n">36</span><span class=3D"l">Mins</span></td>
+        <td><span class=3D"n">09</span><span class=3D"l">Secs</span></td>
+      </tr>
+    </table>
+    <a class=3D"cta" href=3D"https://voltbay.us5.list-manage.com/track/click?=
+u=3D8721dcdf46bc8dfd88e621166&amp;id=3Dd44a3688f5&amp;e=3Dcae22e0d14">SHOP TH=
+E SALE</a>
+  </div>
+
+  <div class=3D"cats">Headphones &middot; Laptops &middot; Smart watches</div>
+
+  <div class=3D"grid">
+    <table role=3D"presentation" width=3D"100%" cellspacing=3D"10">
+      <tr>
+        <td width=3D"50%" valign=3D"top">
+          <div class=3D"item">
+            <span class=3D"badge">-40%</span>
+            <div class=3D"img">&#127911;</div>
+            <h3>AeroPods Pro ANC Headphones</h3>
+            <div class=3D"old">$249.00</div><div class=3D"new">$149.00</div>
+            <a href=3D"https://voltbay.us5.list-manage.com/track/click?u=3D87=
+21dcdf46bc8dfd88e621166&amp;id=3Db2a7fdebbe&amp;e=3Dcae22e0d14">View deal &ra=
+rr;</a>
+          </div>
+        </td>
+        <td width=3D"50%" valign=3D"top">
+          <div class=3D"item">
+            <span class=3D"badge">-30%</span>
+            <div class=3D"img">&#128187;</div>
+            <h3>SlateBook 14" Laptop, 16GB</h3>
+            <div class=3D"old">$999.00</div><div class=3D"new">$699.00</div>
+            <a href=3D"https://voltbay.us5.list-manage.com/track/click?u=3D87=
+21dcdf46bc8dfd88e621166&amp;id=3D4560799a48&amp;e=3Dcae22e0d14">View deal &ra=
+rr;</a>
+          </div>
+        </td>
+      </tr>
+      <tr>
+        <td width=3D"50%" valign=3D"top">
+          <div class=3D"item">
+            <span class=3D"badge">-35%</span>
+            <div class=3D"img">&#8986;</div>
+            <h3>PulseWatch S3 Smart Watch</h3>
+            <div class=3D"old">$199.00</div><div class=3D"new">$129.00</div>
+            <a href=3D"https://voltbay.us5.list-manage.com/track/click?u=3D87=
+21dcdf46bc8dfd88e621166&amp;id=3D675deaf168&amp;e=3Dcae22e0d14">View deal &ra=
+rr;</a>
+          </div>
+        </td>
+        <td width=3D"50%" valign=3D"top">
+          <div class=3D"item">
+            <span class=3D"badge">-25%</span>
+            <div class=3D"img">&#127925;</div>
+            <h3>BassCore Wireless Earbuds</h3>
+            <div class=3D"old">$119.00</div><div class=3D"new">$89.00</div>
+            <a href=3D"https://voltbay.us5.list-manage.com/track/click?u=3D87=
+21dcdf46bc8dfd88e621166&amp;id=3D0d2c3e4b15&amp;e=3Dcae22e0d14">View deal &ra=
+rr;</a>
+          </div>
+        </td>
+      </tr>
+    </table>
+  </div>
+
+  <div class=3D"urgent">Hurry: doorbusters sell out fast. Sale ends Monday at=
+ midnight.</div>
+  <div style=3D"text-align:center;padding-bottom:30px;"><a class=3D"cta" href=
+=3D"https://voltbay.us5.list-manage.com/track/click?u=3D8721dcdf46bc8dfd88e62=
+1166&amp;id=3D99bde95922&amp;e=3Dcae22e0d14">GET THE DEALS</a></div>
+
+  <div class=3D"footer">
+    VoltBay, Inc. &middot; 1200 Circuit Ave, Seattle, WA 98101<br>
+    <a href=3D"https://voltbay.us5.list-manage.com/track/click?u=3D8721dcdf46=
+bc8dfd88e621166&amp;id=3De9c4c03030&amp;e=3Dcae22e0d14">Manage preferences</a=
+> &middot;
+    <a href=3D"https://voltbay.us5.list-manage.com/track/click?u=3D8721dcdf46=
+bc8dfd88e621166&amp;id=3D23ef0edbe2&amp;e=3Dcae22e0d14">Unsubscribe</a>
+  </div>
+</div>
+<img src=3D"https://voltbay.us5.list-manage.com/track/open.php?u=3D8721dcdf46=
+bc8dfd88e621166&amp;id=3D6604f6b08c&amp;e=3Dcae22e0d14" width=3D"1" height=3D=
+"1" border=3D"0" alt=3D"" style=3D"height:1px !important;width:1px !important=
+;border-width:0 !important;margin:0 !important;padding:0 !important"></body>
+</html>

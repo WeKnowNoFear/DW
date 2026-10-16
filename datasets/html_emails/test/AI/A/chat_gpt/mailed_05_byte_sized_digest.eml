@@ -1,0 +1,64 @@
+From: Byte Sized <hello@bytesized.dev>
+To: customer@example.com
+Subject: Byte Sized =?unknown-8bit?b?4oCU?= Weekly Digest #42
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html><html lang=3D"en"><head><meta charset=3D"utf-8"><meta name=3D"=
+viewport" content=3D"width=3Ddevice-width,initial-scale=3D1.0"><title>Byte Si=
+zed Weekly Digest</title></head><body style=3D"margin:0;background:#eef1f5;fo=
+nt-family:Arial,Helvetica,sans-serif;color:#20252b;"><table role=3D"presentat=
+ion" width=3D"100%" cellspacing=3D"0" cellpadding=3D"0"><tr><td align=3D"cent=
+er" style=3D"padding:25px 12px;"><table role=3D"presentation" width=3D"100%" =
+style=3D"max-width:640px;background:#fff;" cellspacing=3D"0" cellpadding=3D"0=
+" border=3D"0"><tr><td style=3D"padding:28px 30px;background:#172033;color:#f=
+ff;"><div style=3D"font-size:28px;font-weight:bold;">Byte Sized</div><div sty=
+le=3D"font-size:14px;color:#b9c5d8;margin-top:5px;">A weekly dose of develope=
+r knowledge.</div></td></tr><tr><td style=3D"padding:32px 30px;"><div style=
+=3D"font-size:24px;font-weight:bold;">This week's picks</div><div style=3D"pa=
+dding:20px 0;border-bottom:1px solid #e3e6eb;"><a href=3D"https://click.maile=
+rlite.com/link/c/FLgKcDD1nEY-P6X7F2VI39kxjCzbvIAzzOEv89UfD-h9NMQRi32oFQgWsSn-=
+o9vh4MsKGlaSOZaltgvDCymgRZvQivwT_EEEqcSo9hI4XL7J0r" style=3D"font-size:18px;f=
+ont-weight:bold;color:#2864d7;text-decoration:none;">1. Understanding databas=
+e indexes</a><div style=3D"margin-top:7px;color:#69717c;line-height:22px;">A =
+practical explanation of how indexes speed up queries and when they can hurt =
+performance.</div></div><div style=3D"padding:20px 0;border-bottom:1px solid =
+#e3e6eb;"><a href=3D"https://click.mailerlite.com/link/c/W6vcWxFHtTzYujsA82xT=
+CrmdCS33lX1PJ9thfd9v3qb1isg0JL2mcDVUsHf_TCBTuW7r8kJaZysF-Pzw3sAs4TDUveD8vAld4=
+wO5M9desoKgNz" style=3D"font-size:18px;font-weight:bold;color:#2864d7;text-de=
+coration:none;">2. Better error messages</a><div style=3D"margin-top:7px;colo=
+r:#69717c;line-height:22px;">Simple techniques for making application errors =
+easier to understand and debug.</div></div><div style=3D"padding:20px 0;borde=
+r-bottom:1px solid #e3e6eb;"><a href=3D"https://click.mailerlite.com/link/c/M=
+5fxtJM_A1vBwQfexQBFiyyn3mg87shNpZhRcKs6PZsO5Tury3OXF2HFzCd5w1wqwXO_pVqea97k74=
+ywvaedCX5RHoCDsnyhlxmB9CJTJrOnpA" style=3D"font-size:18px;font-weight:bold;co=
+lor:#2864d7;text-decoration:none;">3. HTTP caching in practice</a><div style=
+=3D"margin-top:7px;color:#69717c;line-height:22px;">A concise guide to cache =
+headers, freshness, and common browser caching mistakes.</div></div><div styl=
+e=3D"padding:20px 0;border-bottom:1px solid #e3e6eb;"><a href=3D"https://clic=
+k.mailerlite.com/link/c/HJkh9Xt2SY-EzugSnsr5JzqIhTdRXapz6esM9jftU_HuybxLP-s92=
+fr4zGwuOI2bIGrnTktAaWiqrwulQIe5blLhpmpLsx1otKu8eW2jIA3c-M" style=3D"font-size=
+:18px;font-weight:bold;color:#2864d7;text-decoration:none;">4. Testing async =
+code</a><div style=3D"margin-top:7px;color:#69717c;line-height:22px;">Pattern=
+s for writing reliable tests around asynchronous operations and external serv=
+ices.</div></div><div style=3D"padding:20px 0;"><a href=3D"https://click.mail=
+erlite.com/link/c/jZoGj_9TVX_mLOp30BlaRIxpORWxMtY-MW2Mj3aBokK_EMJSkPuTk4jSsYE=
+ALIu40jXmOhkImUmQwCUc5c7fI8CjuQaBKytk_a_UfSiZyAYDOU" style=3D"font-size:18px;=
+font-weight:bold;color:#2864d7;text-decoration:none;">5. A small guide to pro=
+filing</a><div style=3D"margin-top:7px;color:#69717c;line-height:22px;">Learn=
+ where your program actually spends its time before reaching for an optimizat=
+ion.</div></div><div style=3D"margin-top:20px;padding:22px;background:#f1f5ff=
+;"><div style=3D"font-weight:bold;">Sponsored</div><div style=3D"margin-top:7=
+px;line-height:22px;">Ship your next project faster with CloudForge. Get your=
+ first month free.</div></div></td></tr><tr><td align=3D"center" style=3D"pad=
+ding:22px;background:#f5f6f8;color:#7a818b;font-size:12px;"><a href=3D"https:=
+//click.mailerlite.com/link/c/ffJ7kMbdQXMMOpZcB6_qsXyl1aIRnnUfLrcg-h2rIJvNuj8=
+CznTbGXC3JPT7WsAUk82qcK28wWmc5vslAwtQOc3g3McGVHM3olNG6dgu2Vrxvi" style=3D"col=
+or:#65748a;">Unsubscribe</a> =C2=B7 Byte Sized =C2=B7 bytesized.dev</td></tr>=
+</table></td></tr></table><img src=3D"https://click.mailerlite.com/link/o/1vz=
+KZwKRZ4TX1sysdT5ts5qr3z5Yw17glgqjClgvVdGbxtVSEzZ2PyBX9uSPl_5r_-t5noYdO-rOOJrS=
+5EGHnmthBnNqqk7DrwNPhDuXRm3eIF" width=3D"1" height=3D"1" border=3D"0" alt=3D"=
+" style=3D"height:1px !important;width:1px !important;border-width:0 !importa=
+nt;margin:0 !important;padding:0 !important"></body></html>

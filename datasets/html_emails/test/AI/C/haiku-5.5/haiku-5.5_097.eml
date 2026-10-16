@@ -1,0 +1,74 @@
+From: Berdar <noreply@berdar.co>
+To: customer@example.com
+Subject: Your one-time login code
+Date: Sat, 10 Oct 2026 09:05:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>Your one-time login code</title>
+<style>
+  body, table, td, p, a { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
+  table, td { mso-table-lspace: 0pt; mso-table-rspace: 0pt; border-collapse: collapse; }
+  img { border: 0; display: block; outline: none; text-decoration: none; }
+  body { margin: 0; padding: 0; width: 100% !important; background-color: #f3f5f9; }
+  @media only screen and (max-width: 620px) {
+    .container { width: 100% !important; }
+    .px { padding-left: 20px !important; padding-right: 20px !important; }
+    .code { font-size: 30px !important; letter-spacing: 6px !important; }
+  }
+</style>
+</head>
+<body style="margin:0; padding:0; background-color:#f3f5f9;">
+<div style="display:none; max-height:0; overflow:hidden; opacity:0;">Use this code to sign in to Berdar. It expires in 10 minutes.</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f3f5f9;">
+  <tr>
+    <td align="center" style="padding:24px 12px;">
+      <table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px; max-width:600px; background-color:#ffffff; border-radius:8px;">
+        <tr>
+          <td class="px" style="padding:32px 40px 0 40px; font-family:Arial, Helvetica, sans-serif; font-size:20px; font-weight:bold; color:#0069ff;">
+            Berdar
+          </td>
+        </tr>
+        <tr>
+          <td class="px" style="padding:24px 40px 8px 40px; font-family:Arial, Helvetica, sans-serif;">
+            <h1 style="margin:0 0 12px 0; font-size:24px; line-height:30px; color:#010e28;">Your sign-in code</h1>
+            <p style="margin:0; font-size:15px; line-height:22px; color:#5b6987;">
+              Enter this code on the Berdar sign-in page to finish logging in. If you did not try to sign in, you can ignore this email.
+            </p>
+          </td>
+        </tr>
+        <tr>
+          <td class="px" align="center" style="padding:24px 40px;">
+            <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="background-color:#f3f5f9; border-radius:8px;">
+              <tr>
+                <td class="code" align="center" style="padding:18px 36px; font-family:Arial, Helvetica, sans-serif; font-size:36px; line-height:40px; font-weight:bold; letter-spacing:8px; color:#010e28;">
+                  482913
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td class="px" style="padding:0 40px 32px 40px; font-family:Arial, Helvetica, sans-serif; font-size:14px; line-height:20px; color:#5b6987;">
+            <strong style="color:#010e28;">This code expires in 10 minutes.</strong> Do not share it with anyone, including Berdar support.
+          </td>
+        </tr>
+        <tr>
+          <td class="px" style="background-color:#f3f5f9; padding:20px 40px; font-family:Arial, Helvetica, sans-serif; font-size:12px; line-height:18px; color:#99a1b3; text-align:center; border-radius:0 0 8px 8px;">
+            Berdar · berdar.co<br>
+            Questions? Reply to this email or visit <a href="https://berdar.co/help" style="color:#0069ff; text-decoration:none;">our help center</a>.
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+</body>
+</html>

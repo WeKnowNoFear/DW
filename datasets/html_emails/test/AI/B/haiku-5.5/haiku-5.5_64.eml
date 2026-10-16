@@ -1,0 +1,107 @@
+From: Kyuland <noreply@kyuland.com>
+To: customer@example.com
+Subject: You're invited: Kyuland Live Kata Night, 24 October
+Date: Wed, 07 Oct 2026 14:30:02 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<html xmlns="http://www.w3.org/1999/xhtml"><head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kyuland</title>
+    <style type="text/css">
+        body{margin:0;padding:0;font-family: Helvetica, arial;}
+        a{word-wrap:break-word !important;}
+        a.btn {padding: 6px 12px;border-radius: 2px;background-color: #2B6CB0;color: #fff;text-decoration: none;font-size: 0.9em;}
+        a.btn:hover {background-color: #3B7CC0;}
+        img{border:0;height:auto !important;line-height:100%;outline:none;text-decoration:none;}
+        table,td{border-collapse:collapse;mso-table-lspace:0pt;mso-table-rspace:0pt;}
+        #bodyTable,#bodyCell{height:100% !important;margin:0;padding:0;width:100% !important;}
+        #bodyCell{padding:20px;border-top:0;}
+        body,#bodyTable{background-color:#F5F7F4;}
+        #templateContainer{border:0;}
+        h1{color:#303030 !important;display:block;font-family:Helvetica;font-size:36px;font-style:normal;font-weight:bold;line-height:125%;letter-spacing:-1px;margin:0;text-align:left;}
+        h2{color:#404040 !important;display:block;font-family:Helvetica;font-size:22px;font-style:normal;font-weight:bold;line-height:125%;letter-spacing:-.75px;margin:0;text-align:left;}
+        #templateHeader{background-color:#FFFFFF;border-top:0;border-bottom:2px solid #E6E9E4;}
+        .headerContainer .mcnTextContent,.headerContainer .mcnTextContent p{color:#606060;font-family:Helvetica;font-size:15px;line-height:150%;text-align:left;}
+        #templateBody{background-color:#FFFFFF;border-top:0;border-bottom:2px solid #E6E9E4;}
+        .bodyContainer .mcnTextContent,.bodyContainer .mcnTextContent p{color:#606060;font-family:Helvetica;font-size:15px;line-height:150%;text-align:left;}
+        .bodyContainer .mcnTextContent a{color:#2B6CB0;font-weight:normal;text-decoration:underline;}
+        #templateFooter{background-color:#FFFFFF;border-top:0;border-bottom:0;}
+        .footerContainer .mcnTextContent,.footerContainer .mcnTextContent p{color:#999999;font-family:Helvetica;font-size:11px;line-height:125%;text-align:left;}
+        .footerContainer .mcnTextContent a{color:#606060;font-weight:normal;text-decoration:underline;}
+        @media only screen and (max-width: 480px){
+            body{width:100% !important;min-width:100% !important;}
+            table[id=templateContainer],table[id=templateHeader],table[id=templateBody],table[id=templateFooter]{max-width:600px !important;width:100% !important;}
+            h1{font-size:24px !important;line-height:125% !important;}
+            h2{font-size:20px !important;line-height:125% !important;}
+        }
+    </style>
+</head>
+<body leftmargin="0" marginwidth="0" topmargin="0" marginheight="0" offset="0" style="margin: 0;padding: 0;background-color: #F5F7F4;">
+<center>
+<table align="center" border="0" cellpadding="0" cellspacing="0" height="100%" width="100%" id="bodyTable" style="border-collapse: collapse;margin: 0;padding: 0;background-color: #F5F7F4;height: 100% !important;width: 100% !important;">
+<tbody><tr>
+<td align="center" valign="top" id="bodyCell" style="margin: 0;padding: 20px;border-top: 0;height: 100% !important;width: 100% !important;">
+    <table border="0" cellpadding="0" cellspacing="0" width="600" id="templateContainer" style="width:600px;max-width:600px;">
+        <tr>
+            <td align="center" valign="top">
+                <table border="0" cellpadding="0" cellspacing="0" width="100%" id="templateHeader">
+                    <tr>
+                        <td class="headerContainer" style="padding:18px 18px 14px;">
+                            <table width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+                                <td align="left" style="font-family:Helvetica;font-size:20px;font-weight:bold;color:#2B6CB0;letter-spacing:-.5px;">
+                                    <a href="https://kyuland.com/?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=kata_night" style="color:#2B6CB0;text-decoration:none;">Kyuland</a>
+                                </td>
+                                <td align="right" class="mcnTextContent" style="font-family:Helvetica;font-size:12px;color:#999999;">
+                                    <a href="https://kyuland.com/newsletter/archive/7748?t=3kPw9Ts1nQe" style="color:#999999;text-decoration:underline;">View in browser</a>
+                                </td>
+                            </tr></table>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+        <tr>
+            <td align="center" valign="top">
+                <table border="0" cellpadding="0" cellspacing="0" width="100%" id="templateBody">
+                    <tr>
+                        <td class="bodyContainer" valign="top" style="padding:30px 30px 10px;">
+                            <h1 style="margin-bottom:16px;">Live Kata Night</h1>
+                            <div class="mcnTextContent">
+                                <p>Hello kyu_coder_4017,</p>
+                                <p>You are invited to Kyuland Live Kata Night on Friday, 24 October, 19:00 UTC. Three katas, one live stream, and a chance to watch top solvers talk through their approaches in real time.</p>
+                                <p>The event is free and open to everyone. Seats in the chat are limited, so reserve yours early.</p>
+                                <p>
+                                    <a class="btn" href="https://kyuland.com/events/kata-night-2026?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=kata_night">Reserve a seat</a>
+                                </p>
+                                <p>See you there,<br>The Kyuland team</p>
+                            </div>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+        <tr>
+            <td align="center" valign="top">
+                <table border="0" cellpadding="0" cellspacing="0" width="100%" id="templateFooter">
+                    <tr>
+                        <td class="footerContainer" valign="top" style="padding:20px 30px 30px;">
+                            <div class="mcnTextContent">
+                                <p>You are receiving this email because you have an account on Kyuland.<br>
+                                <a href="https://kyuland.com/users/email_preferences?t=3kPw9Ts1nQe">Manage email preferences</a> &middot;
+                                <a href="https://kyuland.com/users/unsubscribe?t=3kPw9Ts1nQe">Unsubscribe</a></p>
+                                <p>Kyuland Ltd., 12 Dojo Lane, London EC2A 4NE, United Kingdom</p>
+                            </div>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+</td>
+</tr>
+</tbody></table>
+</center>
+</body></html>

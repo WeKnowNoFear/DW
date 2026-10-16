@@ -1,0 +1,190 @@
+From: Ridgeline Reads <billing@ridgelinereads.com>
+To: customer@example.com
+Subject: Payment received: your October receipt
+Date: Fri, 09 Oct 2026 07:30:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3=
+.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns=3D"http://www.w3.org/1999/xhtml">
+<head>
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8" =
+/>
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D=
+1.0" />
+    <title>Ridgeline Reads receipt</title>
+    <style type=3D"text/css">
+        body, table, td, p, a { -webkit-text-size-adjust:100%; -ms-text-size-=
+adjust:100%; }
+        table, td { mso-table-lspace:0pt; mso-table-rspace:0pt; }
+        img { -ms-interpolation-mode:bicubic; border:0; outline:none; text-de=
+coration:none; }
+        table { border-collapse:collapse !important; }
+        body { margin:0; padding:0; width:100% !important; background-color:#=
+EEF2EE; }
+        .wrap { width:600px; background-color:#FFFFFF; }
+        .pad { padding:24px 32px; }
+        .cell-label { color:#5E6B60; font-family:Helvetica, Arial, sans-serif=
+; font-size:14px; padding:8px 0; }
+        .cell-value { color:#1E2A20; font-family:Helvetica, Arial, sans-serif=
+; font-size:14px; padding:8px 0; text-align:right; }
+        @media only screen and (max-width: 480px) {
+            .wrap { width:100% !important; }
+            .pad { padding:20px !important; }
+            .cell-label, .cell-value { font-size:13px !important; }
+        }
+    </style>
+</head>
+<body leftmargin=3D"0" topmargin=3D"0" marginwidth=3D"0" marginheight=3D"0">
+<table width=3D"100%" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" bgcolo=
+r=3D"#EEF2EE">
+    <tr>
+        <td align=3D"center" valign=3D"top" style=3D"padding:20px 10px;">
+            <table class=3D"wrap" width=3D"600" border=3D"0" cellpadding=3D"0=
+" cellspacing=3D"0" style=3D"border:1px solid #D5DDD5;">
+                <tr>
+                    <td align=3D"left" valign=3D"middle" style=3D"background-=
+color:#2D5A43; padding:22px 32px;">
+                        <img src=3D"https://cdn.ridgelinereads.com/email/word=
+mark-white-180.png" width=3D"180" alt=3D"Ridgeline Reads" style=3D"display:bl=
+ock; width:180px; height:auto;" />
+                    </td>
+                </tr>
+                <tr>
+                    <td class=3D"pad" align=3D"left" valign=3D"top" style=3D"=
+padding:28px 32px 10px 32px; font-family:Helvetica, Arial, sans-serif; color:=
+#1E2A20;">
+                        <div style=3D"font-size:13px; color:#5E6B60; margin-b=
+ottom:6px;">Receipt for October 2026</div>
+                        <h1 style=3D"margin:0 0 14px 0; font-family:Georgia, =
+'Times New Roman', serif; font-size:26px; line-height:120%; color:#1E2A20;">T=
+hanks, your payment went through</h1>
+                        <p style=3D"margin:0; font-size:15px; line-height:150=
+%; color:#3A463C;">Your Reader plan has renewed for another month. Here is a =
+summary of today's charge.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td class=3D"pad" align=3D"left" valign=3D"top" style=3D"=
+padding:16px 32px 8px 32px;">
+                        <table border=3D"0" cellpadding=3D"0" cellspacing=3D"=
+0" width=3D"100%" style=3D"background-color:#F6F8F6; border:1px solid #E1E8E1=
+;">
+                            <tr>
+                                <td style=3D"padding:14px 18px;">
+                                    <table border=3D"0" cellpadding=3D"0" cel=
+lspacing=3D"0" width=3D"100%">
+                                        <tr>
+                                            <td class=3D"cell-label">Plan</td>
+                                            <td class=3D"cell-value">Reader P=
+lus (monthly)</td>
+                                        </tr>
+                                        <tr>
+                                            <td class=3D"cell-label">Billing =
+period</td>
+                                            <td class=3D"cell-value">10 Oct 2=
+026 &ndash; 9 Nov 2026</td>
+                                        </tr>
+                                        <tr>
+                                            <td class=3D"cell-label">Payment =
+method</td>
+                                            <td class=3D"cell-value">Visa end=
+ing in 4417</td>
+                                        </tr>
+                                        <tr>
+                                            <td class=3D"cell-label">Receipt =
+no.</td>
+                                            <td class=3D"cell-value">RR-2026-=
+100842</td>
+                                        </tr>
+                                        <tr>
+                                            <td colspan=3D"2" style=3D"border=
+-top:1px solid #D5DDD5; padding:0; height:6px;"></td>
+                                        </tr>
+                                        <tr>
+                                            <td class=3D"cell-label" style=3D=
+"font-weight:bold; color:#1E2A20;">Total charged</td>
+                                            <td class=3D"cell-value" style=3D=
+"font-weight:bold; font-size:16px;">$9.99 USD</td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class=3D"pad" align=3D"left" valign=3D"top" style=3D"=
+padding:14px 32px 24px 32px; font-family:Helvetica, Arial, sans-serif; font-s=
+ize:14px; line-height:150%; color:#3A463C;">
+                        This month you can read unlimited titles, listen to o=
+ur audio shelf, and save up to 10 books offline. Your reading list and bookma=
+rks are kept in sync across devices.
+                        <br /><br />
+                        Need to change your plan or update your card? You can=
+ do it any time from your account page. If you think this charge is wrong, re=
+ply to this email within 14 days.
+                    </td>
+                </tr>
+                <tr>
+                    <td align=3D"center" valign=3D"top" style=3D"padding:0 32=
+px 30px 32px;">
+                        <table border=3D"0" cellpadding=3D"0" cellspacing=3D"=
+0">
+                            <tr>
+                                <td align=3D"center" bgcolor=3D"#2D5A43" styl=
+e=3D"border-radius:4px;">
+                                    <a href=3D"https://c25b123446.r.eu-west-1=
+.d.sendibm18.com/mk/cl/f/nom0sI6UtKAhJybChcSixpZBRDCJw_nX_iEi2pUerCPKjoHAZc-z=
+BebS1g2Zw8jXcScqqes5CLfd7eC_jF03_gpCpWYGZfNwA1ikq_NloWYIJMzGgMoBLc4Ggu0BKgYEv=
+DAOkG_LZKxp" target=3D"_blank" style=3D"display:inline-block; padding:12px 26=
+px; font-family:Helvetica, Arial, sans-serif; font-size:15px; font-weight:bol=
+d; color:#FFFFFF; text-decoration:none;">View receipt and billing</a>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td align=3D"left" valign=3D"top" class=3D"pad" style=3D"=
+background-color:#F6F8F6; border-top:1px solid #D5DDD5; padding:18px 32px; co=
+lor:#7A857B; font-family:Helvetica, Arial, sans-serif; font-size:12px; line-h=
+eight:150%;">
+                        Ridgeline Reads LLC, 740 Pine Hollow Way, Boulder, CO=
+ 80302<br />
+                        <a href=3D"https://c25b123446.r.eu-west-1.d.sendibm18=
+.com/mk/cl/f/xG6svvFKE-PPFJyB0dgDqFxtyIFUuKe2N3NY_kGYONuV6i5U9sXdhR0Fe-cZfxwK=
+aUnvaP4XasjuCSpyBMF7M5h3rKsqzclQyXIcfIHbtlCNenqKYR_J4mkbsRSXu0JKccDCmohPtMRJ"=
+ style=3D"color:#5E6B60;">Help</a> &nbsp;|&nbsp; <a href=3D"https://c25b12344=
+6.r.eu-west-1.d.sendibm18.com/mk/cl/f/X6oNAMj4MYB9s_pSGA-VFCOZo0y-GEKjIxHMyuT=
+0BJ-rYVr8nY7Ae0XOehHYWZghIIUzYvy6a_Ico16TUQBbyEdId94xaP1ypE5DORPW3IATLBfbJcD-=
+hWmVn8oUEL3-Hq9C3usv_eh9" style=3D"color:#5E6B60;">Terms</a> &nbsp;|&nbsp; <a=
+ href=3D"https://c25b123446.r.eu-west-1.d.sendibm18.com/mk/cl/f/8BmYmQPt4hDRu=
+QJ7nqkpu4wYlxdZxkwhdvJW7o3zgzr91g39JAxXjLQrlo7FYgEDZB_3Q2tCEeKHbeIIGGHynqjONw=
+C1ZjZ-OHs5l9lFFNWSO5OuJu-R1zNEPe-OZ23xzEyPuQQ8Umxm" style=3D"color:#5E6B60;">=
+Privacy</a>
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+</table>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" border=3D"0"><tr><td align=3D"center" style=3D"padding:20px;font-family:Ar=
+ial,sans-serif;font-size:11px;line-height:150%;color:#8a8a8a">You received th=
+is email because you subscribed to ridgelinereads.<br><a href=3D"https://c25b=
+123446.r.eu-west-1.d.sendibm18.com/mk/cl/f/9wHePWdue19HddoV_QbLtxJJ-RKRu4K17K=
+ddGvLjMw56gvHnpO0DrJdSlchK6iU38CuqYNAH2gvjKDNWd_U9uOdzhReARyIiMneH50pfrTA7HpO=
+LKPxcZOeduofsGPa4ZvwEO8Hy2oOQ" style=3D"color:#8a8a8a">Unsubscribe</a> | <a h=
+ref=3D"https://c25b123446.r.eu-west-1.d.sendibm18.com/mk/cl/f/nKxuTkATqMXcSO8=
+soYjj882u2sW7Gk3_iM2xUxwH5xIvad1kdDKQ6-WssPYRWc0eKeAYmcQnxY5uC9odzh1P8BA5pFOb=
+QtI4YGCkEa0Xa6RbOH5dZnRvG8Qt_ahhcVszw9XzpL0MqZUj" style=3D"color:#8a8a8a">Man=
+age preferences</a></td></tr></table><img src=3D"https://c25b123446.r.eu-west=
+-1.d.sendibm18.com/mk/op/Kvxac7E6_1K8_WlggeEc8orS0JcAvmxmzSwoVFMYJ02AgmMoBNbI=
+8LgHOMXOb5XplT7n-uCDZWmHBj7Q5TgoOjMbs2gs_VUI5AU9ZmExiTeI7y" width=3D"1" heigh=
+t=3D"1" border=3D"0" alt=3D"" style=3D"height:1px !important;width:1px !impor=
+tant;border-width:0 !important;margin:0 !important;padding:0 !important"></bo=
+dy>
+</html>

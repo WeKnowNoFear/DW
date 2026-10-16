@@ -1,0 +1,65 @@
+From: Finlo <no-reply@finlo.app>
+To: leo.fischer@example.com
+Subject: Your Finlo verification code: 482913
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en">
+<head>
+<meta charset=3D"utf-8">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1">
+<title>Your verification code</title>
+<style>
+  body { margin:0; padding:0; background:#f5f7f6; font-family: -apple-system,=
+ 'Segoe UI', Arial, sans-serif; color:#1c2420; }
+  .wrap { max-width:440px; margin:0 auto; padding:40px 20px; text-align:cente=
+r; }
+  .logo { font-size:22px; font-weight:700; color:#12a37f; margin-bottom:24px;=
+ }
+  .card { background:#ffffff; border:1px solid #e1e8e5; border-radius:10px; p=
+adding:32px 24px; }
+  p { font-size:15px; line-height:1.6; margin:0 0 16px; color:#3c4a44; }
+  .code { font-family:'Courier New', monospace; font-size:36px; font-weight:b=
+old; letter-spacing:8px; color:#1c2420; background:#f0f6f3; border-radius:8px=
+; padding:16px 10px; margin:20px 0; }
+  .small { font-size:13px; color:#7b8a83; }
+  .footer { font-size:12px; color:#9aa6a0; margin-top:20px; }
+  .footer a { color:#9aa6a0; }
+</style>
+</head>
+<body>
+<div class=3D"wrap">
+  <div class=3D"logo">Finlo</div>
+  <div class=3D"card">
+    <p>Use this code to log in to your Finlo account:</p>
+    <div class=3D"code">482913</div>
+    <p class=3D"small">This code is valid for 10 minutes. Never share it with=
+ anyone.</p>
+    <p class=3D"small" style=3D"margin-bottom:0;">If you didn't try to log in=
+, you can ignore this email.</p>
+  </div>
+  <div class=3D"footer">Finlo &middot; <a href=3D"https://click.mailerlite.co=
+m/link/c/HvdpdPRGHG9m6mI4GtYUYgcglE9vS0JkD180ewVM3cJlenx4_49xYD5kXqW4wL7zQmMb=
+58q19ojIXgV_2AO-Jak0u33UYovBJFcm8tjJM13eD7">Help</a> &middot; <a href=3D"http=
+s://click.mailerlite.com/link/c/fIFeMkVnXdK1x0ppf413FBgiXliMN3pKVXl_swmWibnF2=
+3L76C2bdkwvwlubE8S6kWdBowC0DnBILHoDwIAv5kvRZ2pKfcW62oOEsKzcOiJ4s5">Privacy</a=
+></div>
+</div>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" border=3D"0"><tr><td align=3D"center" style=3D"padding:20px;font-family:Ar=
+ial,sans-serif;font-size:11px;line-height:150%;color:#8a8a8a">You received th=
+is email because you subscribed to finlo.<br><a href=3D"https://click.mailerl=
+ite.com/link/c/ZFfuPF_ZPM5Mw1qGednY8W7JRPxR8ppRu4vB9sKwNqgJbRA5YiET5wRGwzNs52=
+xqYTcSy2OfkVDo9hpHoLykeP3sFlpf_ITwpU63TCe7W48RPA" style=3D"color:#8a8a8a">Uns=
+ubscribe</a> | <a href=3D"https://click.mailerlite.com/link/c/AwrXt-DZPTmF64Z=
+8SbwHjPltaw1faVAx3P8NTmZKOJo2xDHFqp-9JtXQVRW-IXaBNThGQ-zDW542YyzKPxa_s2dnR9tD=
+EcpDJdjjVnuhj0MXlz" style=3D"color:#8a8a8a">Manage preferences</a></td></tr><=
+/table><img src=3D"https://click.mailerlite.com/link/o/GN6_mVg0Jf5JnRNSK8StRj=
+di5ncntxOsJkC1hiGU3w60Igf2AIaOdU8Zjd1SySa42fEW7DdzFA1LvHVvyDUg0fNETvyLK47LhAp=
+8UVwz0qmKdR" width=3D"1" height=3D"1" border=3D"0" alt=3D"" style=3D"height:1=
+px !important;width:1px !important;border-width:0 !important;margin:0 !import=
+ant;padding:0 !important"></body>
+</html>

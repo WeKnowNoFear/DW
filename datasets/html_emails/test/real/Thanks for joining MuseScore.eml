@@ -1,0 +1,691 @@
+Delivered-To: sasacuvahin@gmail.com
+Received: by 2002:a05:6020:11d9:b0:294:3f39:7850 with SMTP id k25csp1426492wde;
+        Tue, 1 Aug 2023 02:41:47 -0700 (PDT)
+X-Google-Smtp-Source: APBJJlHixTey1TuoB+ZKGwMjn9T9bA8rZCGMhAlYzmd4KKTPERo7ElLmC6D27NYzLf21lXQQBB6e
+X-Received: by 2002:a05:620a:47b0:b0:76c:9427:5c54 with SMTP id dt48-20020a05620a47b000b0076c94275c54mr3843445qkb.27.1690882906903;
+        Tue, 01 Aug 2023 02:41:46 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1690882906; cv=none;
+        d=google.com; s=arc-20160816;
+        b=BI36yhXeW4vW8h6FziRBWXEDw1TC9Ye92Z0HFN0VojSIpoVs3ViPtrPAF5fsJmA2Uh
+         zOeIGUWpRLMDV4d4O+cf4m9fTWAcF3R5vqomtyU29zh8G9zPg2S0XwI0UlZ1fPHIGPZ6
+         uBz/1Kgk0ny9MZN6MWoOAuJrlK7XWqyqUhlgXMITdTxtmvcAm6kQELuTgx+nzaPsqfBq
+         lbGXqMXy2WrAL/xxWneAGVYfL+T7sXCQZgq+n2xoXpvW9do7cfAne+nsaQKXBZW78YS+
+         S8s/KwdINDuZYR4h+B/JyrArUZAxVX4s7wll9ybIZ2ACGpeRhgBSJdDlY4L6FwTRxQDC
+         LPAQ==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20160816;
+        h=feedback-id:mucom-message-id:mucom-message-tpl:mime-version:to:from
+         :subject:date:message-id:dkim-signature:dkim-signature;
+        bh=VjG6EZNLORVgA5CW5NeXht9Ghwwd0TdsPGqr06mIPd0=;
+        fh=IHp0UpdqHw481gTBPeGfPaJ7CZ1DEQ7vyQkVVoaqzDY=;
+        b=U7+LGHo3vIoSjGn9OMwHJVHP2q9SNDsqWd4EzCsbMFl1qsXM3mTe44Ndh658p9zJa0
+         pywY5eD8k70ntjG0pKgVvjTDe+oQ2J7QOd1W1WKNtNvEKurujEsnPF5r4vcsWrBBfsBy
+         wl70rZHgC/G7cVzn4QknbbUwHvs7uG+glfvZb4NN76VRFFLAxGRQ5Ernu3zbgqjCuKMS
+         UUhi5n+Zi1qXCu0RxAXRBTGTYs7edo0DlpB9EsULGuAEEd92mfo66ohMW6chx041lMiu
+         4gsej3EC7gW9gQKBrQ8KIl+xnQW1UHCu7G7sA0mge0OoQSOcTVp09dL127lmNluzNbL7
+         YebA==
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@musescore.com header.s=oogijkwgvxzj2wviumznncmz6id5lutw header.b=b3LrLV9h;
+       dkim=pass header.i=@amazonses.com header.s=224i4yxa5dv7c2xz3womw6peuasteono header.b=TGAI+O4q;
+       spf=pass (google.com: domain of 01000189b0799908-b7438004-2283-461d-93de-04bd2f4a51a7-000000@amazonses.com designates 54.240.11.45 as permitted sender) smtp.mailfrom=01000189b0799908-b7438004-2283-461d-93de-04bd2f4a51a7-000000@amazonses.com;
+       dmarc=pass (p=QUARANTINE sp=QUARANTINE dis=NONE) header.from=musescore.com
+Return-Path: <01000189b0799908-b7438004-2283-461d-93de-04bd2f4a51a7-000000@amazonses.com>
+Received: from a11-45.smtp-out.amazonses.com (a11-45.smtp-out.amazonses.com. [54.240.11.45])
+        by mx.google.com with ESMTPS id v10-20020a05620a440a00b007673e688d91si7173912qkp.237.2023.08.01.02.41.46
+        for <sasacuvahin@gmail.com>
+        (version=TLS1_2 cipher=ECDHE-ECDSA-AES128-GCM-SHA256 bits=128/128);
+        Tue, 01 Aug 2023 02:41:46 -0700 (PDT)
+Received-SPF: pass (google.com: domain of 01000189b0799908-b7438004-2283-461d-93de-04bd2f4a51a7-000000@amazonses.com designates 54.240.11.45 as permitted sender) client-ip=54.240.11.45;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@musescore.com header.s=oogijkwgvxzj2wviumznncmz6id5lutw header.b=b3LrLV9h;
+       dkim=pass header.i=@amazonses.com header.s=224i4yxa5dv7c2xz3womw6peuasteono header.b=TGAI+O4q;
+       spf=pass (google.com: domain of 01000189b0799908-b7438004-2283-461d-93de-04bd2f4a51a7-000000@amazonses.com designates 54.240.11.45 as permitted sender) smtp.mailfrom=01000189b0799908-b7438004-2283-461d-93de-04bd2f4a51a7-000000@amazonses.com;
+       dmarc=pass (p=QUARANTINE sp=QUARANTINE dis=NONE) header.from=musescore.com
+DKIM-Signature: v=1; a=rsa-sha256; q=dns/txt; c=relaxed/simple;
+	s=oogijkwgvxzj2wviumznncmz6id5lutw; d=musescore.com; t=1690882906;
+	h=Message-ID:Date:Subject:From:To:MIME-Version:Content-Type;
+	bh=zRpXWlE9a0K2jeBz2i9XP/JPuo0OOvzXm+E2g9jhVdw=;
+	b=b3LrLV9h/OhCV/SHqBt4GjlxlN2TzCPZH6wD9eWoQcJWvlihIuIMICn9jBkY0FnQ
+	q5Tu3UEN0ou38x06WkR4/1aSCv7kvPzcCST+2tUo2xMKL9mBChHphJ5gj6yJ03fT7++
+	/N+XIW/IvIAdCYO0uMWkttS3wVs/aCYvBdYgvw4w=
+DKIM-Signature: v=1; a=rsa-sha256; q=dns/txt; c=relaxed/simple;
+	s=224i4yxa5dv7c2xz3womw6peuasteono; d=amazonses.com; t=1690882906;
+	h=Message-ID:Date:Subject:From:To:MIME-Version:Content-Type:Feedback-ID;
+	bh=zRpXWlE9a0K2jeBz2i9XP/JPuo0OOvzXm+E2g9jhVdw=;
+	b=TGAI+O4qP7siaZxpBqwpFNiMGmv0U+e1Zd9xI4l4heWpj6uk3UgazpWDZ6Xhgjwr
+	PQ1P3dpo2DMka+ZpBhFkO7po8pe6pEAKFEte1ezWQU+8b19WHtDyTPkx7b7Z7geg98A
+	ATi30nU5Uj7yvFd4qRFbnp8kPPLXDi/1UUSuaXSc=
+Message-ID: <01000189b0799908-b7438004-2283-461d-93de-04bd2f4a51a7-000000@email.amazonses.com>
+Date: Tue, 1 Aug 2023 09:41:46 +0000
+Subject: Thanks for joining MuseScore
+From: Musescore <no-reply@musescore.com>
+To: sasacuvahin@gmail.com
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="_=_swift_1690882904_b42ecf607eb31e022f7f7a8a64691194_=_"
+MUcom-Message-Tpl: user/registration
+MUcom-Message-Id: mucom_a647eae4c0c453caf3ffb9b9b0d0dde44f51672d
+Feedback-ID: 1.us-east-1.TT3knbrdApju14XkvlFc75/arsXfHRidtB04A44blck=:AmazonSES
+X-SES-Outgoing: 2023.08.01-54.240.11.45
+
+
+--_=_swift_1690882904_b42ecf607eb31e022f7f7a8a64691194_=_
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+Thanks for joining MuseScore.
+
+Hi oleg66654,
+Thank you for choosing t=
+he MuseScore!
+Please confirm your email address to activate your account.=
+
+
+Confirm email           =20
+
+Use the link below to fill out payment=
+ details, if you were not able to complete the form.
+
+https://musescore=
+.com/checkout?feature=3Demail-registration
+
+Sincerely Yours, MuseScore =
+Team =F0=9F=8E=B6=20
+
+Stay tuned=20
+
+Copyright =C2=A9 2023 MuseScore, A=
+ll rights reserved.
+
+Community Guidelines | Terms of use | Privacy
+=
+
+MuseScore Ltd Spyrou Kyprianou 84 4004 Limassol Cyprus
+
+--_=_swift_1690882904_b42ecf607eb31e022f7f7a8a64691194_=_
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<!doctype html>
+<html xmlns=3D"http://www.w3.org/1999/xhtml" xmlns:v=3D"u=
+rn:schemas-microsoft-com:vml" xmlns:o=3D"urn:schemas-microsoft-com:office:o=
+ffice">
+<head>
+    <title>
+    </title>
+    <!--[if !mso]><!-- -->=
+
+    <meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge">
+    <!=
+--<![endif]-->
+    <meta http-equiv=3D"Content-Type" content=3D"text/html=
+; charset=3DUTF-8">
+    <meta name=3D"viewport" content=3D"width=3Ddevice=
+-width, initial-scale=3D1">
+    <style type=3D"text/css">
+        #outl=
+ook a { padding:0; }
+        .ReadMsgBody { width:100%; }
+        .Exte=
+rnalClass { width:100%; }
+        .ExternalClass * { line-height:100%; }=
+
+        body { margin:0;padding:0;-webkit-text-size-adjust:100%;-ms-text=
+-size-adjust:100%; }
+        table, td { border-collapse:collapse;mso-tab=
+le-lspace:0pt;mso-table-rspace:0pt; }
+        img { border:0;height:auto;=
+line-height:100%; outline:none;text-decoration:none;-ms-interpolation-mode:=
+bicubic; }
+        p { display:block;margin:13px 0; }
+    </style>
+  =
+  <!--[if !mso]><!-->
+    <style type=3D"text/css">
+        @media only=
+ screen and (max-width:480px) {
+            @-ms-viewport { width:320px; =
+}
+            @viewport { width:320px; }
+        }
+    </style>
+   =
+ <!--<![endif]-->
+    <!--[if mso]>
+    <xml>
+        <o:OfficeDocume=
+ntSettings>
+            <o:AllowPNG/>
+            <o:PixelsPerInch>96</=
+o:PixelsPerInch>
+        </o:OfficeDocumentSettings>
+    </xml>
+    <=
+![endif]-->
+    <!--[if lte mso 11]>
+    <style type=3D"text/css">
+  =
+      .outlook-group-fix { width:100% !important; }
+    </style>
+    <!=
+[endif]-->
+    <!--[if !mso]><!-->
+    <link href=3D"https://fonts.goog=
+leapis.com/css?family=3DUbuntu:300,400,500,700" rel=3D"stylesheet" type=3D"=
+text/css">
+    <link href=3D"" rel=3D"stylesheet" type=3D"text/css">
+  =
+  <style type=3D"text/css">
+        @import url(https://fonts.googleapis.=
+com/css?family=3DUbuntu:300,400,500,700);
+        @import url();
+    </=
+style>
+    <!--<![endif]-->
+    <style type=3D"text/css">
+        @me=
+dia only screen and (min-width:480px) {
+            .mj-column-per-100 { =
+width:100% !important; }
+            .mj-column-per-10 { width:10% !impor=
+tant; }
+            .mj-column-per-90 { width:90% !important; }
+       =
+     .mj-column-per-75 { width:75% !important; }
+        }
+        .im =
+{
+            color: #000 !important;
+        }
+    </style>
+    <s=
+tyle type=3D"text/css">
+    </style>
+</head>
+<body>
+<div>
+    <!-=
+-[if mso | IE]>
+<table align=3D"center" border=3D"0" cellpadding=3D"0" ce=
+llspacing=3D"0" style=3D"width:600px;" width=3D"600">
+<tr>
+<td style=3D=
+"line-height:0px;font-size:0px;mso-line-height-rule:exactly;">
+<![endif]-=
+->
+<div style=3D"Margin:0px auto;max-width:600px;">
+    <table align=3D=
+"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentat=
+ion" style=3D"width:100%;">
+        <tbody>
+        <tr>
+            =
+<td style=3D"direction:ltr;font-size:0px;padding:20px 0;text-align:center;v=
+ertical-align:top;">
+                <!--[if mso | IE]>
+               =
+ <table role=3D"presentation" border=3D"0" cellpadding=3D"0" cellspacing=3D=
+"0">
+                    <tr>
+                        <td style=3D"vert=
+ical-align:top;width:600px;">
+                <![endif]-->
+            =
+    <div class=3D"mj-column-per-100 outlook-group-fix" style=3D"font-size:1=
+3px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;w=
+idth:100%;">
+                    <table border=3D"0" cellpadding=3D"0" ce=
+llspacing=3D"0" role=3D"presentation" style=3D"vertical-align:top;" width=
+=3D"100%">
+
+                        <tr>
+    <td align=3D"left" style=
+=3D"font-size: 0px;padding:0px 10px;word-break:break-word;">
+        <tab=
+le align=3D"left" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"=
+presentation" style=3D"border-collapse:collapse;border-spacing:0px;">
+   =
+         <tbody>
+            <tr>
+                <td style=3D"width:10=
+0px;padding-left: 6px;">
+                    <a href=3D"https://musescore=
+.com" target=3D"_blank">
+                        <img height=3D"auto" src=
+=3D"https://musescore.com/static/public/img/musescore/mail/logo_new.png" st=
+yle=3D"border:0;display:block;outline:none;text-decoration:none;width:100%;=
+" width=3D"100" alt=3D""/>
+                    </a>
+                </t=
+d>
+            </tr>
+            </tbody>
+        </table>
+    </td=
+>
+</tr>
+
+                    </table>
+                </div>
+    =
+            <!--[if mso | IE]>
+                </td>
+                </=
+tr>
+                </table>
+                <![endif]-->
+           =
+ </td>
+        </tr>
+        </tbody>
+    </table>
+</div>
+<!--[if=
+ mso | IE]>
+</td>
+</tr>
+</table>
+<![endif]-->
+
+<!--[if mso | IE=
+]>
+<table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"=
+0" style=3D"width:600px;" width=3D"600">
+<tr>
+<td style=3D"line-height:=
+0px;font-size:0px;mso-line-height-rule:exactly;">
+<![endif]-->
+<div sty=
+le=3D"Margin:0px auto;max-width:600px;">
+    <table align=3D"center" bord=
+er=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D=
+"width:100%;">
+        <tbody>
+        <tr>
+            <td style=3D"=
+direction:ltr;font-size:0px;padding:20px 0;text-align:center;vertical-align=
+:top;">
+                <!--[if mso | IE]>
+                <table role=
+=3D"presentation" border=3D"0" cellpadding=3D"0" cellspacing=3D"0">
+     =
+               <tr>
+                        <td style=3D"vertical-align:t=
+op;width:600px;">
+                <![endif]-->
+                <div cla=
+ss=3D"mj-column-per-100 outlook-group-fix" style=3D"font-size:13px;text-ali=
+gn:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;">=
+
+                    <table border=3D"0" cellpadding=3D"0" cellspacing=3D=
+"0" role=3D"presentation" style=3D"vertical-align:top;" width=3D"100%">
+=
+
+                       =20
+    <tr>
+    <td align=3D"center" style=3D"=
+font-size:0px;padding:10px 10px;padding-top:0px;padding-right:16px;padding-=
+bottom:6px;padding-left:16px;word-break:break-word;">
+        <div style=
+=3D"font-family:Arial,sans-serif;font-size:24px;font-weight:bold;line-heigh=
+t:32px;text-align:center;color:#253D51;">
+                    Thanks for =
+joining MuseScore.
+            </div>
+    </td>
+</tr>
+
+          =
+  <tr>
+    <td align=3D"left" style=3D"font-size:0px;padding-top:6px;padd=
+ing-right:16px;padding-bottom:6px;padding-left:16px;word-break:break-word;"=
+>
+        <div style=3D"font-family:Arial,sans-serif;font-size:16px;line-=
+height:24px;text-align:left;color:#253D51;">
+                        <p d=
+ir=3D"ltr" id=3D"docs-internal-guid-fd694f83-da75-a4cc-6e65-fb87080b5389">H=
+i oleg66654,</p>
+            <p dir=3D"ltr" id=3D"docs-internal-guid-fd69=
+4f83-da76-f5de-f3c3-85cc112881dc">Thank you for choosing the MuseScore!</p>=
+
+            <p dir=3D"ltr">Please confirm your email address to activate=
+ your account.</p>
+                </div>
+    </td>
+</tr>
+        <=
+tr>
+    <td align=3D"left" style=3D"font-size:0px;padding-top:6px;padding=
+-right:16px;padding-bottom:6px;padding-left:16px;word-break:break-word;">=
+
+        <div style=3D"font-family:Arial,sans-serif;font-size:16px;line-h=
+eight:24px;text-align:left;color:#253D51;">
+                        <div =
+style=3D"text-align: left;"><table align=3D"left" border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"margin: 0px 0px 16p=
+x 0px;border-collapse:separate;line-height:100%;">
+    <tr>
+        <td=
+ align=3D"center" bgcolor=3D"#3A80C6" role=3D"presentation" style=3D"border=
+:none;border-radius:3px;color:white;cursor:auto;height:28px;padding:10px 25=
+px;" valign=3D"middle">
+            <a href=3D"https://musescore.com/comp=
+onents/email/go/?message_id=3Dmucom_a647eae4c0c453caf3ffb9b9b0d0dde44f51672=
+d&url=3DaHR0cHM6Ly9tdXNlc2NvcmUuY29tL3VzZXIvYXV0aC9yZWdpc3Rlci9hY3RpdmF0ZT9=
+1c2VyX2lkPTY5NzEwODgxJmg9ZjkzMWFjMGU1M2M3MDJjM2Y4MzZiMGM1YTUwMjI1ZDcmdXRtX3=
+NvdXJjZT1lbWFpbCZ1dG1fbWVkaXVtPWVtYWlsJnV0bV9jYW1wYWlnbj11c2VyX3JlZ2lzdHJhd=
+GlvbiZ1dG1fY29udGVudD0yMDIzMDgwMQ%3D%3D&hash=3D519d16356f89aed9051107227251=
+f7c7052a2bd3" style=3D"background:#3A80C6;color:white;font-family:Ubuntu, H=
+elvetica, Arial, sans-serif;font-size:16px;font-weight:normal;line-height:1=
+20%;Margin:0;text-decoration:none;text-transform:none;" target=3D"_blank">=
+
+                Confirm email            </a>
+        </td>
+    </tr=
+>
+</table></div>
+                </div>
+    </td>
+</tr>
+        <=
+tr>
+    <td align=3D"left" style=3D"font-size:0px;padding-top:6px;padding=
+-right:16px;padding-bottom:6px;padding-left:16px;word-break:break-word;">=
+
+        <div style=3D"font-family:Arial,sans-serif;font-size:16px;line-h=
+eight:24px;text-align:left;color:#253D51;">
+                        <p di=
+r=3D"ltr">Use the link below to fill out payment details, if you were not a=
+ble to complete the form.</p>
+            <p dir=3D"ltr"><a style=3D"colo=
+r: #1F74BD; text-decoration: none; border-bottom: 1px solid #7EB0DA; paddin=
+g-bottom: 1px;" href=3D"https://musescore.com/components/email/go/?message_=
+id=3Dmucom_a647eae4c0c453caf3ffb9b9b0d0dde44f51672d&url=3DaHR0cHM6Ly9tdXNlc=
+2NvcmUuY29tL2NoZWNrb3V0P2ZlYXR1cmU9ZW1haWwtcmVnaXN0cmF0aW9uJnV0bV9zb3VyY2U9=
+ZW1haWwmdXRtX21lZGl1bT1lbWFpbCZ1dG1fY2FtcGFpZ249dXNlcl9yZWdpc3RyYXRpb24mdXR=
+tX2NvbnRlbnQ9MjAyMzA4MDE%3D&hash=3D65cb4b657d76fc6aedbf6203b7235dc4902672de=
+">
+    https://musescore.com/checkout?feature=3Demail-registration</a></p=
+>
+                </div>
+    </td>
+</tr>
+   =20
+
+                =
+    </table>
+                </div>
+                <!--[if mso | IE]>=
+
+                </td>
+                </tr>
+                </table>=
+
+                <![endif]-->
+            </td>
+        </tr>
+     =
+   </tbody>
+    </table>
+</div>
+<!--[if mso | IE]>
+</td>
+</tr>
+=
+</table>
+<![endif]-->
+<!--[if mso | IE]>
+<table align=3D"center" bord=
+er=3D"0" cellpadding=3D"0" cellspacing=3D"0" style=3D"width:600px;" width=
+=3D"600">
+<tr>
+<td style=3D"line-height:0px;font-size:0px;mso-line-heig=
+ht-rule:exactly;">
+<![endif]-->
+<div style=3D"Margin:0px auto;max-width=
+:600px;">
+    <table align=3D"center" border=3D"0" cellpadding=3D"0" cell=
+spacing=3D"0" role=3D"presentation" style=3D"width:100%;">
+        <tbody=
+>
+        <tr>
+            <td style=3D"direction:ltr;font-size:0px;pad=
+ding:20px 0;text-align:center;vertical-align:top;">
+                <!--[=
+if mso | IE]>
+                <table role=3D"presentation" border=3D"0" c=
+ellpadding=3D"0" cellspacing=3D"0">
+                    <tr>
+          =
+              <td style=3D"vertical-align:top;width:600px;">
+            =
+    <![endif]-->
+                <div class=3D"mj-column-per-100 outlook-=
+group-fix" style=3D"font-size:13px;text-align:left;direction:ltr;display:in=
+line-block;vertical-align:top;width:100%;">
+                    <table bo=
+rder=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=
+=3D"vertical-align:top;" width=3D"100%">
+
+                       =20
+<t=
+r>
+    <td align=3D"left" style=3D"font-size:0px;padding-top:6px;padding-=
+right:16px;padding-bottom:6px;padding-left:16px;word-break:break-word;">
+=
+        <div style=3D"font-family:Arial,sans-serif;font-size:16px;line-heig=
+ht:24px;text-align:left;color:#253D51;">
+                Sincerely Yours,=
+ MuseScore Team =F0=9F=8E=B6 <br /><br />
+        </div>
+    </td>
+</=
+tr>
+    <tr>
+    <td align=3D"center" style=3D"font-size:0px;padding:10=
+px 25px;padding-top:0px;padding-right:16px;padding-bottom:0px;padding-left:=
+16px;word-break:break-word; ">
+        <div style=3D"font-family:Arial,sa=
+ns-serif;font-size:12px;line-height:24px;text-align:center;color:#999999; "=
+>
+            <tr>
+    <td align=3D"center" style=3D"font-size:0px;padd=
+ing:10px 25px;padding-top:0px;padding-right:16px;padding-bottom:0px;padding=
+-left:16px;word-break:break-word; ">
+        <div style=3D"font-family:Ar=
+ial,sans-serif;font-size:12px;line-height:24px;text-align:center;color:#999=
+999; ">
+            <a style=3D"display: inline-block; " href=3D"https://=
+musescore.com/components/email/go/?message_id=3Dmucom_a647eae4c0c453caf3ffb=
+9b9b0d0dde44f51672d&url=3DaHR0cHM6Ly9tdXNlc2NvcmUuY29tL3VwZ3JhZGU%2FZmVhdHV=
+yZT1lbWFpbC1ub3RpZmljYXRpb24mdXRtX3NvdXJjZT1lbWFpbCZ1dG1fbWVkaXVtPWVtYWlsJn=
+V0bV9jYW1wYWlnbj11c2VyX3JlZ2lzdHJhdGlvbiZ1dG1fY29udGVudD0yMDIzMDgwMQ%3D%3D&=
+hash=3D40a9ac4b3b589d5a623a8ebcf663b77a824bb444">
+    <table align=3D"cen=
+ter" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation"=
+ style=3D"border-collapse:collapse;border-spacing:0px;">
+    <tbody>
+  =
+  <tr>
+        <td style=3D"width:100%;">
+            <img height=3D"au=
+to" src=3D"https://musescore.com/static/resources/musescore/mail/problock.p=
+ng" style=3D"border:0;display:block;outline:none;text-decoration:none;heigh=
+t:auto;width:100%;" width=3D"100%" alt=3D"Start Free Trial" />
+        </=
+td>
+    </tr>
+    </tbody>
+</table></a>        </div>
+    </td>
+<=
+/tr>        </div>
+    </td>
+</tr>
+
+    <tr>
+    <td align=3D"cen=
+ter" style=3D"font-size:0px;padding:10px 25px;padding-top:0px;padding-right=
+:16px;padding-bottom:0px;padding-left:16px;word-break:break-word; ">
+    =
+    <div style=3D"font-family:Arial,sans-serif;font-size:12px;line-height:2=
+4px;text-align:center;color:#999999; ">
+                    <tr>
+    <t=
+d align=3D"center" style=3D"font-size:0px;padding:10px 25px;padding-top:0px=
+;padding-right:16px;padding-bottom:0px;padding-left:16px;word-break:break-w=
+ord; ">
+        <div style=3D"font-family:Arial,sans-serif;font-size:12px=
+;line-height:24px;text-align:center;color:#999999; font-size: 16px; line-he=
+ight: 40px; margin-top: 16px;">
+                Stay tuned <br />
+     =
+   </div>
+    </td>
+</tr>
+
+<tr>
+    <td align=3D"center" style=3D=
+"font-size:0px;padding:10px 25px;padding-top:0px;padding-right:16px;padding=
+-bottom:0px;padding-left:16px;word-break:break-word; ">
+        <div styl=
+e=3D"font-family:Arial,sans-serif;font-size:12px;line-height:24px;text-alig=
+n:center;color:#999999; ">
+                <a style=3D"display: inline-bl=
+ock; margin:10px;" href=3D"https://musescore.com/components/email/go/?messa=
+ge_id=3Dmucom_a647eae4c0c453caf3ffb9b9b0d0dde44f51672d&url=3DaHR0cHM6Ly9tdX=
+Nlc2NvcmUuY29tL2FuZHJvaWQ%2FdWdfY2FtcGFpZ249ZW1haWwmdXRtX3NvdXJjZT1lbWFpbCZ=
+1dG1fbWVkaXVtPWVtYWlsJnV0bV9jYW1wYWlnbj11c2VyX3JlZ2lzdHJhdGlvbiZ1dG1fY29udG=
+VudD0yMDIzMDgwMQ%3D%3D&hash=3D05fc80b56ed74fa7995f94034320f1d97f08d09f">
+=
+    <table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0=
+" role=3D"presentation" style=3D"border-collapse:collapse;border-spacing:0p=
+x;">
+    <tbody>
+    <tr>
+        <td style=3D"width:100%;">
+      =
+      <img height=3D"auto" src=3D"https://musescore.com/static/public/img/m=
+usescore/mail/googleplay.png" style=3D"border:0;display:block;outline:none;=
+text-decoration:none;height:auto;width:100%;" width=3D"100%" alt=3D"Google =
+Play" />
+        </td>
+    </tr>
+    </tbody>
+</table></a>    <a st=
+yle=3D"display: inline-block; margin:10px;" href=3D"https://musescore.com/c=
+omponents/email/go/?message_id=3Dmucom_a647eae4c0c453caf3ffb9b9b0d0dde44f51=
+672d&url=3DaHR0cHM6Ly9tdXNlc2NvcmUuY29tL2lvcz91Z19jYW1wYWlnbj1lbWFpbCZ1dG1f=
+c291cmNlPWVtYWlsJnV0bV9tZWRpdW09ZW1haWwmdXRtX2NhbXBhaWduPXVzZXJfcmVnaXN0cmF=
+0aW9uJnV0bV9jb250ZW50PTIwMjMwODAx&hash=3D2c3373c09944f75b3766b392f4cb72ab65=
+aea007">
+    <table align=3D"center" border=3D"0" cellpadding=3D"0" cells=
+pacing=3D"0" role=3D"presentation" style=3D"border-collapse:collapse;border=
+-spacing:0px;">
+    <tbody>
+    <tr>
+        <td style=3D"width:100%;=
+">
+            <img height=3D"auto" src=3D"https://musescore.com/static/p=
+ublic/img/musescore/mail/applestore.png" style=3D"border:0;display:block;ou=
+tline:none;text-decoration:none;height:auto;width:100%;" width=3D"100%" alt=
+=3D"App Store" />
+        </td>
+    </tr>
+    </tbody>
+</table></a>=
+
+        </div>
+    </td>
+</tr>            </div>
+    </td>
+</tr>=
+
+    <tr>
+    <td align=3D"center" style=3D"font-size:0px;padding:10px =
+25px;padding-top:0px;padding-right:16px;padding-bottom:0px;padding-left:16p=
+x;word-break:break-word; ">
+        <div style=3D"font-family:Arial,sans-=
+serif;font-size:12px;line-height:24px;text-align:center;color:#999999; ">=
+
+                    Copyright &copy; 2023 MuseScore, All rights reserved=
+.
+            </div>
+    </td>
+</tr>
+    <tr>
+    <td align=3D"ce=
+nter" style=3D"font-size:0px;padding:10px 25px;padding-top:0px;padding-righ=
+t:16px;padding-bottom:0px;padding-left:16px;word-break:break-word; ">
+   =
+     <div style=3D"font-family:Arial,sans-serif;font-size:12px;line-height:=
+24px;text-align:center;color:#999999; ">
+                    <a style=3D"=
+color: #999999; text-decoration: none; border-bottom: 1px solid #999999; pa=
+dding-bottom: 1px;" href=3D"https://musescore.com/components/email/go/?mess=
+age_id=3Dmucom_a647eae4c0c453caf3ffb9b9b0d0dde44f51672d&url=3DaHR0cHM6Ly9td=
+XNlc2NvcmUuY29tL2NvbW11bml0eS1ndWlkZWxpbmVzP3V0bV9zb3VyY2U9ZW1haWwmdXRtX21l=
+ZGl1bT1lbWFpbCZ1dG1fY2FtcGFpZ249dXNlcl9yZWdpc3RyYXRpb24mdXRtX2NvbnRlbnQ9MjA=
+yMzA4MDE%3D&hash=3D75784bb71f17bead5ccfe88a01bb92d64cb2ac29">Community Guid=
+elines</a> | <a style=3D"color: #999999; text-decoration: none; border-bott=
+om: 1px solid #999999; padding-bottom: 1px;" href=3D"https://musescore.com/=
+components/email/go/?message_id=3Dmucom_a647eae4c0c453caf3ffb9b9b0d0dde44f5=
+1672d&url=3DaHR0cHM6Ly9tdXNlc2NvcmUuY29tL2xlZ2FsL3Rlcm1zP3V0bV9zb3VyY2U9ZW1=
+haWwmdXRtX21lZGl1bT1lbWFpbCZ1dG1fY2FtcGFpZ249dXNlcl9yZWdpc3RyYXRpb24mdXRtX2=
+NvbnRlbnQ9MjAyMzA4MDE%3D&hash=3D415e30063ce1c82ad60b855935ac79ee82f579bd">T=
+erms of use</a> | <a style=3D"color: #999999; text-decoration: none; border=
+-bottom: 1px solid #999999; padding-bottom: 1px;" href=3D"https://musescore=
+.com/components/email/go/?message_id=3Dmucom_a647eae4c0c453caf3ffb9b9b0d0dd=
+e44f51672d&url=3DaHR0cHM6Ly9tdXNlc2NvcmUuY29tL2xlZ2FsL3ByaXZhY3k%2FdXRtX3Nv=
+dXJjZT1lbWFpbCZ1dG1fbWVkaXVtPWVtYWlsJnV0bV9jYW1wYWlnbj11c2VyX3JlZ2lzdHJhdGl=
+vbiZ1dG1fY29udGVudD0yMDIzMDgwMQ%3D%3D&hash=3Da967bfae8549ac23c05293da535766=
+efa8fd323d">Privacy</a>
+                    </div>
+    </td>
+</tr>
+=
+    <tr>
+    <td align=3D"center" style=3D"font-size:0px;padding:10px 25p=
+x;padding-top:0px;padding-right:16px;padding-bottom:0px;padding-left:16px;w=
+ord-break:break-word; ">
+        <div style=3D"font-family:Arial,sans-ser=
+if;font-size:12px;line-height:24px;text-align:center;color:#999999; ">
+  =
+                  MuseScore Ltd Spyrou Kyprianou 84 4004 Limassol Cyprus   =
+         </div>
+    </td>
+</tr>
+
+                    </table>
+   =
+             </div>
+                <!--[if mso | IE]>
+                =
+</td>
+                </tr>
+                </table>
+                =
+<![endif]-->
+            </td>
+        </tr>
+        </tbody>
+    <=
+/table>
+</div>
+<!--[if mso | IE]>
+</td>
+</tr>
+</table>
+<![endif=
+]-->
+
+</div>
+
+<img src=3D"https://musescore.com/components/email/tr=
+ack-open/?message_id=3Dmucom_a647eae4c0c453caf3ffb9b9b0d0dde44f51672d" widt=
+h=3D"1" height=3D"1" style=3D"width: 1px; height: 1px;" /></body>
+</html>=
+
+
+
+--_=_swift_1690882904_b42ecf607eb31e022f7f7a8a64691194_=_--
+

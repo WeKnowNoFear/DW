@@ -1,0 +1,2039 @@
+From: newsletter@mailchi.mp
+Subject: Imatest February 2026 Newsletter: 26.1 Release
+X-Source-URL: https://mailchi.mp/imatest.com/february-2026-newsletter/
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<!DOCTYPE html>
+<html xmlns:fb=3D"http://www.facebook.com/2008/fbml" xmlns:og=3D"http://openg=
+raph.org/schema/"> <head>
+       =20
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1, m=
+aximum-scale=3D1">
+<meta name=3D"referrer" content=3D"origin">       =20
+<!--[if gte mso 15]>
+<xml>
+<o:OfficeDocumentSettings>
+<o:AllowPNG/>
+<o:PixelsPerInch>96</o:PixelsPerInch>
+</o:OfficeDocumentSettings>
+</xml>
+<![endif]-->
+<meta charset=3D"UTF-8">
+<meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1">
+<title>Imatest February 2026 Newsletter: 26.1 Release</title>
+<link rel=3D"preconnect" href=3D"https://fonts.googleapis.com">
+<link rel=3D"preconnect" href=3D"https://fonts.gstatic.com" crossorigin=3D"">
+<!--[if !mso]><!--><link rel=3D"stylesheet" type=3D"text/css" id=3D"newGoogle=
+FontsStatic" href=3D"https://fonts.googleapis.com/css?family=3DOpen+Sans:400,=
+400i,700,700i,900,900i"><!--<![endif]--><style>img{-ms-interpolation-mode:bic=
+ubic;}
+table, td{mso-table-lspace:0pt;mso-table-rspace:0pt;}
+.mceStandardButton, .mceStandardButton td, .mceStandardButton td a{mso-hide:a=
+ll!important;}
+p, a, li, td, blockquote{mso-line-height-rule:exactly;}
+p, a, li, td, body, table, blockquote{-ms-text-size-adjust:100%;-webkit-text-=
+size-adjust:100%;}
+.mcnPreviewText{display:none!important;}
+.bodyCell{margin:0 auto;padding:0;width:100%;}
+.ExternalClass, .ExternalClass p, .ExternalClass td, .ExternalClass div, .Ext=
+ernalClass span, .ExternalClass font{line-height:100%;}
+.ReadMsgBody, .ExternalClass{width:100%;}
+a[x-apple-data-detectors]{color:inherit!important;text-decoration:none!import=
+ant;font-size:inherit!important;font-family:inherit!important;font-weight:inh=
+erit!important;line-height:inherit!important;}
+body{height:100%;margin:0;padding:0;width:100%;background:#ffffff;}
+p{margin:0;padding:0;}
+table{border-collapse:collapse;}
+td, p, a{word-break:break-word;}
+h1, h2, h3, h4, h5, h6{display:block;margin:0;padding:0;}
+img, a img{border:0;height:auto;outline:none;text-decoration:none;}
+a[href^=3D"tel"], a[href^=3D"sms"]{color:inherit;cursor:default;text-decorati=
+on:none;}
+.mceColumn .mceButtonLink,
+            .mceColumn-1 .mceButtonLink,=20
+            .mceColumn-2 .mceButtonLink,=20
+            .mceColumn-3 .mceButtonLink,
+            .mceColumn-4 .mceButtonLink{min-width:30px;}
+div[contenteditable=3D"true"]{outline:0;}
+.mceImageBorder{display:inline-block;}
+.mceImageBorder img{border:0!important;}
+body, #bodyTable{background-color:rgb(179, 179, 179);}
+.mceText, .mcnTextContent, .mceLabel{font-family:"Helvetica Neue", Helvetica,=
+ Arial, Verdana, sans-serif;}
+.mceText, .mcnTextContent, .mceLabel{color:rgb(0, 0, 0);}
+.mceText h2, .mceText h3, .mceText p, .mceText ul, .mceText label, .mceText i=
+nput{margin-bottom:0;}
+.mceSpacing-24 .mceInput + .mceErrorMessage{margin-top:-12px;}
+.mceSpacing-12 .mceInput + .mceErrorMessage{margin-top:-6px;}
+.mceInput{background-color:transparent;border:2px solid rgb(208, 208, 208);wi=
+dth:60%;color:rgb(77, 77, 77);display:block;}
+.mceInput[type=3D"radio"], .mceInput[type=3D"checkbox"]{float:left;margin-rig=
+ht:12px;display:inline;width:auto!important;}
+.mceLabel > .mceInput{margin-bottom:0;margin-top:2px;}
+.mceLabel{display:block;}
+.mceText p, .mcnTextContent p{color:rgb(0, 0, 0);font-family:"Helvetica Neue"=
+, Helvetica, Arial, Verdana, sans-serif;font-size:16px;font-weight:normal;lin=
+e-height:1.5;mso-line-height-alt:150%;text-align:left;letter-spacing:0;direct=
+ion:ltr;margin:0;}
+.mceText h2, .mcnTextContent h2{color:rgb(0, 0, 0);font-family:"Helvetica Neu=
+e", Helvetica, Arial, Verdana, sans-serif;font-size:34px;font-weight:bold;lin=
+e-height:1.5;mso-line-height-alt:150%;text-align:center;letter-spacing:0;dire=
+ction:ltr;}
+.mceText h3, .mcnTextContent h3{color:rgb(0, 0, 0);font-family:"Helvetica Neu=
+e", Helvetica, Arial, Verdana, sans-serif;font-size:22px;font-weight:bold;lin=
+e-height:1.5;mso-line-height-alt:150%;text-align:center;letter-spacing:0;dire=
+ction:ltr;}
+.mceText a, .mcnTextContent a{color:rgb(8, 142, 203);font-style:normal;font-w=
+eight:normal;text-decoration:underline;direction:ltr;}
+.mceText h1 a, .mceText h2 a, .mceText h3 a, .mceText h4 a, .mceText h5 a, .m=
+ceText h6 a, .mcnTextContent h1 a, .mcnTextContent h2 a, .mcnTextContent h3 a=
+, .mcnTextContent h4 a, .mcnTextContent h5 a, .mcnTextContent h6 a{color:inhe=
+rit;font-weight:inherit;}
+p.mcePastedContent, h1.mcePastedContent, h2.mcePastedContent, h3.mcePastedCon=
+tent, h4.mcePastedContent{text-align:left;}
+#d60 p, #d60 h1, #d60 h2, #d60 h3, #d60 h4, #d60 ul{text-align:center;}
+#d60 p, #d60 h1, #d60 h2, #d60 h3, #d60 h4, #d60 ul{color:rgb(255, 255, 255);=
+font-family:"Helvetica Neue", Helvetica, Arial, Verdana, sans-serif;line-heig=
+ht:1.5;mso-line-height-alt:150%;text-align:center;}
+@media only screen and (max-width: 480px) {
+body, table, td, p, a, li, blockquote{-webkit-text-size-adjust:none!important=
+;}
+body{width:100%!important;min-width:100%!important;}
+body.mobile-native{-webkit-user-select:none;user-select:none;transition:trans=
+form 0.2s ease-in;transform-origin:top center;}
+colgroup{display:none;}
+.mceLogo img, .mceImage img, .mceSocialFollowIcon img{height:auto!important;}
+.mceWidthContainer{max-width:660px!important;}
+.mceColumn, .mceColumn-2{display:block!important;width:100%!important;}
+.mceColumn-forceSpan{display:table-cell!important;width:auto!important;}
+.mceColumn-forceSpan .mceButton a{min-width:0!important;}
+.mceReverseStack{display:table;width:100%;}
+.mceColumn-1{display:table-footer-group;width:100%!important;}
+.mceColumn-3{display:table-header-group;width:100%!important;}
+.mceColumn-4{display:table-caption;width:100%!important;}
+.mceKeepColumns .mceButtonLink{min-width:0;}
+.mceBlockContainer, .mceSpacing-24{padding-right:16px!important;padding-left:=
+16px!important;}
+.mceBlockContainerE2E{padding-right:0;padding-left:0;}
+.mceImage, .mceLogo{width:100%!important;height:auto!important;}
+.mceText img{max-width:100%!important;}
+.mceFooterSection .mceText, .mceFooterSection .mceText p{font-size:16px!impor=
+tant;line-height:140%!important;}
+.mceText p{margin:0;font-size:16px!important;line-height:1.5!important;mso-li=
+ne-height-alt:150%;}
+.mceText h2{font-size:25px!important;line-height:1.5!important;mso-line-heigh=
+t-alt:150%;}
+.mceText h3{font-size:20px!important;line-height:1.5!important;mso-line-heigh=
+t-alt:150%;}
+.bodyCell{padding-left:0!important;padding-right:0!important;}
+.mceButtonContainer{width:fit-content!important;max-width:fit-content!importa=
+nt;}
+.mceButtonLink{padding:18px 16px!important;font-size:16px!important;}
+#b59{padding:12px 0!important;}
+#b59 table, #b390 table, #b824 table, #b841 table, #b843 table, #b868 table, =
+#b872 table, #b877 table, #b888 table, #b896 table, #b902 table{margin-left:a=
+uto!important;margin-right:auto!important;float:none!important;}
+#b60 .mceTextBlockContainer{padding:12px 16px 0!important;}
+#gutterContainerId-60, #b468 .mceTextBlockContainer, #gutterContainerId-468, =
+#gutterContainerId-605, #gutterContainerId-608, #gutterContainerId-615, #gutt=
+erContainerId-803, #gutterContainerId-823, #gutterContainerId-834, #gutterCon=
+tainerId-835, #gutterContainerId-837, #gutterContainerId-865, #gutterContaine=
+rId-870, #gutterContainerId-873, #gutterContainerId-880, #gutterContainerId-8=
+82, #gutterContainerId-886, #gutterContainerId-892, #gutterContainerId-900, #=
+gutterContainerId-906{padding:0!important;}
+#b390, #b615 .mceTextBlockContainer, #b824, #b835 .mceTextBlockContainer, #b8=
+70 .mceTextBlockContainer{padding:0 12px!important;}
+#b605 .mceTextBlockContainer, #b823 .mceTextBlockContainer, #b865 .mceTextBlo=
+ckContainer{padding:0 12px 12px!important;}
+#b608 .mceTextBlockContainer, #b803 .mceTextBlockContainer, #b872, #b873 .mce=
+TextBlockContainer, #b880 .mceTextBlockContainer, #b892 .mceTextBlockContaine=
+r, #b900 .mceTextBlockContainer, #b906 .mceTextBlockContainer{padding:12px 24=
+px!important;}
+#b610 table, #b849 table, #b867 table, #b879 table, #b881 table, #b910 table{=
+float:none!important;margin:0 auto!important;}
+#b610, #b867, #b879{padding:24px 12px 12px 0!important;}
+#b610 .mceButtonLink, #b849 .mceButtonLink, #b867 .mceButtonLink, #b879 .mceB=
+uttonLink, #b881 .mceButtonLink, #b910 .mceButtonLink{padding-top:16px!import=
+ant;padding-bottom:16px!important;font-size:18px!important;}
+#b834 .mceTextBlockContainer{padding:0 24px 12px!important;}
+#b837 .mceTextBlockContainer{padding:0 24px!important;}
+#b841{padding:0 12px 0 0!important;}
+#b843{padding:12px 10px!important;}
+#b849, #b868, #b877, #b881, #b888, #b896, #b902, #b910{padding:12px 16px!impo=
+rtant;}
+#b882 .mceTextBlockContainer{padding:12px 12px 12px 0!important;}
+#b886 .mceTextBlockContainer{padding:12px 24px 12px 12px!important;}
+}
+@media only screen and (max-width: 640px) {
+.mceClusterLayout td{padding:4px!important;}
+}</style>       =20
+                 </head> <body> <!---->
+<!--[if !gte mso 9]><!----><span class=3D"mcnPreviewText" style=3D"display:no=
+ne; font-size:0px; line-height:0px; max-height:0px; max-width:0px; opacity:0;=
+ overflow:hidden; visibility:hidden; mso-hide:all;">26.1 Release, EI2026 Sche=
+dule, Color vs Mono MTF, Rocky Mountain Photonics</span><!--<![endif]-->
+<!---->
+<div style=3D"display: none; max-height: 0px; overflow: hidden;">=CD=8F =E2=
+=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =
+=C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =
+=E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=
+=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =
+=CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =
+=E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+ =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F =E2=80=8C =C2=A0 =E2=80=87  =CD=8F=
+ =E2=80=8C =C2=A0 =E2=80=87=C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =
+=C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =
+=C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =
+=C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =
+=C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =
+=C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =
+=C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =
+=C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =
+=C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =
+=C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =
+=C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =
+=C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =
+=C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =
+=C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =
+=C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =
+=C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =
+=C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =
+=C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =
+=C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =
+=C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =
+=C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =
+=C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =
+=C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =
+=C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =
+=C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =
+=C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD<=
+/div><!--MCE_TRACKING_PIXEL-->
+<center>
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" height=3D"100%" width=
+=3D"100%" id=3D"bodyTable" style=3D"background-color: rgb(179, 179, 179);">
+<tbody><tr>
+<td class=3D"bodyCell" align=3D"center" valign=3D"top">
+<table id=3D"root" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"=
+100%"><tbody data-block-id=3D"64" class=3D"mceWrapper"><tr><td style=3D"backg=
+round-color:#b3b3b3" valign=3D"top" align=3D"center" class=3D"mceSectionBody"=
+><!--[if (gte mso 9)|(IE)]><table align=3D"center" border=3D"0" cellspacing=
+=3D"0" cellpadding=3D"0" width=3D"660" style=3D"width:660px;"><tr><td><![endi=
+f]--><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" s=
+tyle=3D"max-width:660px" role=3D"presentation"><tbody><tr><td style=3D"backgr=
+ound-color:#ffffff" valign=3D"top" class=3D"mceWrapperInner"><table align=3D"=
+center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=
+=3D"presentation" data-block-id=3D"3"><tbody><tr class=3D"mceRow"><td style=
+=3D"background-position:center;background-repeat:no-repeat;background-size:co=
+ver" valign=3D"top"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" w=
+idth=3D"100%" role=3D"presentation"><tbody><tr><td style=3D"padding-top:0;pad=
+ding-bottom:0" valign=3D"top" class=3D"mceColumn" id=3D"mceColumnId--28" data=
+-block-id=3D"-28" colspan=3D"12" width=3D"100%"><table border=3D"0" cellpaddi=
+ng=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation"><tbody><tr><t=
+d valign=3D"top" class=3D"mceGutterContainer" id=3D"gutterContainerId-187"><t=
+able border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D=
+"border-collapse:separate" role=3D"presentation"><tbody><tr><td style=3D"padd=
+ing-top:12px;padding-bottom:12px;padding-right:0;padding-left:0;border:0;bord=
+er-radius:0" valign=3D"top" class=3D"mceLayoutContainer" id=3D"b187"><table a=
+lign=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100=
+%" role=3D"presentation" data-block-id=3D"187" id=3D"section_373f8129df112466=
+73a787b4d7aa7061" class=3D"mceLayout"><tbody><tr class=3D"mceRow"><td style=
+=3D"background-position:center;background-repeat:no-repeat;background-size:co=
+ver" valign=3D"top"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" w=
+idth=3D"100%" role=3D"presentation"><tbody><tr><td valign=3D"top" class=3D"mc=
+eColumn" id=3D"mceColumnId--30" data-block-id=3D"-30" colspan=3D"12" width=3D=
+"100%"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%"=
+ role=3D"presentation"><tbody><tr><td style=3D"border:0;border-radius:0" vali=
+gn=3D"top" align=3D"center" id=3D"b-5"><table align=3D"center" border=3D"0" c=
+ellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation" data-=
+block-id=3D"-5"><tbody><tr class=3D"mceRow"><td style=3D"background-position:=
+center;background-repeat:no-repeat;background-size:cover" valign=3D"top"><tab=
+le border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"pr=
+esentation"><tbody><tr><td valign=3D"top" class=3D"mceColumn" id=3D"mceColumn=
+Id--42" data-block-id=3D"-42" colspan=3D"12" width=3D"100%"><table border=3D"=
+0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation"><=
+tbody><tr><td style=3D"border:0;border-radius:0" valign=3D"top" id=3D"b192"><=
+table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%" role=3D"presentation" data-block-id=3D"192"><tbody><tr class=3D"mce=
+Row"><td style=3D"background-position:center;background-repeat:no-repeat;back=
+ground-size:cover;padding-top:0px;padding-bottom:0px" valign=3D"top"><table b=
+order=3D"0" cellpadding=3D"0" cellspacing=3D"24" width=3D"100%" style=3D"tabl=
+e-layout:fixed" role=3D"presentation"><colgroup><col span=3D"1" width=3D"8.33=
+3333333333332%"><col span=3D"1" width=3D"8.333333333333332%"><col span=3D"1" =
+width=3D"8.333333333333332%"><col span=3D"1" width=3D"8.333333333333332%"><co=
+l span=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=3D"8.33333333=
+3333332%"><col span=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=
+=3D"8.333333333333332%"><col span=3D"1" width=3D"8.333333333333332%"><col spa=
+n=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=3D"8.3333333333333=
+32%"><col span=3D"1" width=3D"8.333333333333332%"></colgroup><tbody><tr><td s=
+tyle=3D"padding-top:0;padding-bottom:0" valign=3D"top" class=3D"mceColumn" id=
+=3D"mceColumnId-189" data-block-id=3D"189" colspan=3D"6" width=3D"50%"><table=
+ border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"pres=
+entation"><tbody><tr><td style=3D"background-color:transparent;padding-top:0;=
+padding-bottom:0;padding-right:12px;padding-left:12px;border:0;border-radius:=
+0" valign=3D"top" class=3D"mceImageBlockContainer" align=3D"center" id=3D"b39=
+0"><div><!--[if !mso]><!--></div><a href=3D"https://www.imatest.com/" style=
+=3D"display:block" target=3D"_blank" data-block-id=3D"390"><table align=3D"ce=
+nter" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" style=
+=3D"border-collapse:separate;margin:0;vertical-align:top;max-width:100%;width=
+:100%;height:auto" role=3D"presentation" data-testid=3D"image-390"><tbody><tr=
+><td style=3D"border:0;border-radius:0;margin:0" valign=3D"top"><img alt=3D""=
+ src=3D"https://mcusercontent.com/61bed78dd79f42ab35ef27185/images/5f4a8855-4=
+10c-4bb7-030f-2c5aaeae4fca.png" width=3D"306" height=3D"auto" style=3D"displa=
+y:block;max-width:100%;height:auto;border-radius:0" class=3D"imageDropZone mc=
+eImage"></td></tr></tbody></table></a><div><!--<![endif]--></div><div>
+<!--[if mso]>
+<a href=3D"https://www.imatest.com/"><span class=3D"mceImageBorder" style=3D"=
+border:0;border-width:2px;vertical-align:top;margin:0"><img role=3D"presentat=
+ion" class=3D"imageDropZone mceImage" src=3D"https://mcusercontent.com/61bed7=
+8dd79f42ab35ef27185/images/5f4a8855-410c-4bb7-030f-2c5aaeae4fca.png" alt=3D""=
+ width=3D"306" height=3D"auto" style=3D"display:block;max-width:306px;width:3=
+06px;height:auto"/></span></a>
+<![endif]-->
+</div></td></tr></tbody></table></td><td style=3D"padding-top:0;padding-botto=
+m:0" valign=3D"top" class=3D"mceColumn" id=3D"mceColumnId-804" data-block-id=
+=3D"804" colspan=3D"6" width=3D"50%"><table border=3D"0" cellpadding=3D"0" ce=
+llspacing=3D"0" width=3D"100%" role=3D"presentation"><tbody><tr><td style=3D"=
+padding-top:0;padding-bottom:0;padding-right:0;padding-left:0" valign=3D"top"=
+ class=3D"mceGutterContainer" id=3D"gutterContainerId-803"><table border=3D"0=
+" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"border-collapse=
+:separate" role=3D"presentation"><tbody><tr><td style=3D"padding-top:0;paddin=
+g-bottom:0;padding-right:0;padding-left:0;border:0;border-radius:0" valign=3D=
+"top" id=3D"b803"><table width=3D"100%" style=3D"border:0;background-color:tr=
+ansparent;border-radius:0;border-collapse:separate"><tbody><tr><td style=3D"p=
+adding-left:24px;padding-right:24px;padding-top:12px;padding-bottom:12px" cla=
+ss=3D"mceTextBlockContainer"><div data-block-id=3D"803" class=3D"mceText" id=
+=3D"d803" style=3D"width:100%"><h2 class=3D"last-child">February 2026 </h2></=
+div></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></t=
+able></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></=
+table></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody><=
+/table></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody>=
+</table></td></tr><tr><td style=3D"border:0;border-radius:0" valign=3D"top" i=
+d=3D"b822"><div data-block-id=3D"822" class=3D"mceCode"><div style=3D"backgro=
+und-color:rgb(249,161,27);display:inline-block;width:25%;height:8px;margin:0p=
+x;padding:0px">=C2=A0</div><div style=3D"background-color:rgb(220,28,73);disp=
+lay:inline-block;width:25%;height:8px;margin:0px;padding:0px">=C2=A0</div><di=
+v style=3D"background-color:rgb(68,86,166);display:inline-block;width:25%;hei=
+ght:8px;margin:0px;padding:0px">=C2=A0</div><div style=3D"background-color:rg=
+b(8,142,203);display:inline-block;width:25%;height:8px;margin:0px;padding:0px=
+">=C2=A0</div></div></td></tr><tr><td style=3D"padding-top:0;padding-bottom:0=
+;padding-right:0;padding-left:0" valign=3D"top" class=3D"mceGutterContainer" =
+id=3D"gutterContainerId-823"><table border=3D"0" cellpadding=3D"0" cellspacin=
+g=3D"0" width=3D"100%" style=3D"border-collapse:separate" role=3D"presentatio=
+n"><tbody><tr><td style=3D"padding-top:0;padding-bottom:0;padding-right:0;pad=
+ding-left:0;border:0;border-radius:0" valign=3D"top" id=3D"b823"><table width=
+=3D"100%" style=3D"border:0;background-color:#ffffff;border-radius:0;border-c=
+ollapse:separate"><tbody><tr><td style=3D"padding-left:12px;padding-right:12p=
+x;padding-top:0;padding-bottom:12px" class=3D"mceTextBlockContainer"><div dat=
+a-block-id=3D"823" class=3D"mceText" id=3D"d823" style=3D"width:100%"><h3 cla=
+ss=3D"last-child"><a href=3D"https://www.imatest.com/26.1" target=3D"_blank">=
+<strong><span style=3D"font-size: 36px"><span style=3D"font-family: 'Open San=
+s', 'Helvetica Neue', Helvetica, Arial, sans-serif">Imatest 26.1 Released</sp=
+an></span></strong></a></h3></div></td></tr></tbody></table></td></tr></tbody=
+></table></td></tr><tr><td valign=3D"top" class=3D"mceGutterContainer" id=3D"=
+gutterContainerId-840"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0=
+" width=3D"100%" style=3D"border-collapse:separate" role=3D"presentation"><tb=
+ody><tr><td style=3D"padding-top:0;padding-bottom:0;padding-right:0;padding-l=
+eft:0;border:0;border-radius:0" valign=3D"top" class=3D"mceLayoutContainer" i=
+d=3D"b840"><table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" width=3D"100%" role=3D"presentation" data-block-id=3D"840" id=3D"secti=
+on_fffbae4153bec85f6803463bded49978" class=3D"mceLayout"><tbody><tr class=3D"=
+mceRow"><td style=3D"background-position:center;background-repeat:no-repeat;b=
+ackground-size:cover" valign=3D"top"><table border=3D"0" cellpadding=3D"0" ce=
+llspacing=3D"0" width=3D"100%" role=3D"presentation"><tbody><tr><td valign=3D=
+"top" class=3D"mceColumn" id=3D"mceColumnId--33" data-block-id=3D"-33" colspa=
+n=3D"12" width=3D"100%"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"=
+0" width=3D"100%" role=3D"presentation"><tbody><tr><td style=3D"border:0;bord=
+er-radius:0" valign=3D"top" align=3D"center" id=3D"b-11"><table align=3D"cent=
+er" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"p=
+resentation" data-block-id=3D"-11"><tbody><tr class=3D"mceRow"><td style=3D"b=
+ackground-position:center;background-repeat:no-repeat;background-size:cover" =
+valign=3D"top"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%" role=3D"presentation"><tbody><tr><td valign=3D"top" class=3D"mceCol=
+umn" id=3D"mceColumnId--45" data-block-id=3D"-45" colspan=3D"12" width=3D"100=
+%"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" rol=
+e=3D"presentation"><tbody><tr><td style=3D"border:0;border-radius:0" valign=
+=3D"top" id=3D"b839"><table align=3D"center" border=3D"0" cellpadding=3D"0" c=
+ellspacing=3D"0" width=3D"100%" role=3D"presentation" data-block-id=3D"839"><=
+tbody><tr class=3D"mceRow"><td style=3D"background-position:center;background=
+-repeat:no-repeat;background-size:cover;padding-top:0px;padding-bottom:0px" v=
+align=3D"top"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"24" width=
+=3D"100%" style=3D"table-layout:fixed" role=3D"presentation"><colgroup><col s=
+pan=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=3D"8.33333333333=
+3332%"><col span=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=3D"=
+8.333333333333332%"><col span=3D"1" width=3D"8.333333333333332%"><col span=3D=
+"1" width=3D"8.333333333333332%"><col span=3D"1" width=3D"8.333333333333332%"=
+><col span=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=3D"8.3333=
+33333333332%"><col span=3D"1" width=3D"8.333333333333332%"><col span=3D"1" wi=
+dth=3D"8.333333333333332%"><col span=3D"1" width=3D"8.333333333333332%"></col=
+group><tbody><tr><td style=3D"padding-top:0;padding-bottom:0" valign=3D"cente=
+r" class=3D"mceColumn" id=3D"mceColumnId-838" data-block-id=3D"838" colspan=
+=3D"8" width=3D"66.66666666666666%"><table border=3D"0" cellpadding=3D"0" cel=
+lspacing=3D"0" width=3D"100%" role=3D"presentation"><tbody><tr><td style=3D"p=
+adding-top:0;padding-bottom:0;padding-right:0;padding-left:0" valign=3D"top" =
+class=3D"mceGutterContainer" id=3D"gutterContainerId-837"><table border=3D"0"=
+ cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"border-collapse:=
+separate" role=3D"presentation"><tbody><tr><td style=3D"padding-top:0;padding=
+-bottom:0;padding-right:0;padding-left:0;border:0;border-radius:0" valign=3D"=
+top" id=3D"b837"><table width=3D"100%" style=3D"border:0;background-color:tra=
+nsparent;border-radius:0;border-collapse:separate"><tbody><tr><td style=3D"pa=
+dding-left:24px;padding-right:24px;padding-top:0;padding-bottom:0" class=3D"m=
+ceTextBlockContainer"><div data-block-id=3D"837" class=3D"mceText" id=3D"d837=
+" style=3D"width:100%"><h3 style=3D"text-align: left;">New Features:<br></h3>=
+<p><a href=3D"https://www.imatest.com/micro_site/imatest-26-1/#LocalMag" targ=
+et=3D"_blank"><strong><span style=3D"font-size: 20px">Checkerboard Local Magn=
+ification</span></strong></a></p><ul class=3D"last-child"><li><p>Quantifies h=
+ow magnification varies across the image field</p></li><li><p>Provides deeper=
+ insight into lens distortion beyond a single global distortion metric</p></l=
+i><li><p>Models the relationship between object and image radii</p></li><li><=
+p>Computes both radial and tangential magnification variations</p></li><li><p=
+>Outputs distortion plots, projection classification, corrected images, and d=
+ata for further analysis</p></li></ul></div></td></tr></tbody></table></td></=
+tr></tbody></table></td></tr></tbody></table></td><td style=3D"padding-top:0;=
+padding-bottom:0" valign=3D"center" class=3D"mceColumn" id=3D"mceColumnId-842=
+" data-block-id=3D"842" colspan=3D"4" width=3D"33.33333333333333%"><table bor=
+der=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presenta=
+tion"><tbody><tr><td style=3D"background-color:transparent;padding-top:0;padd=
+ing-bottom:0;padding-right:12px;padding-left:0;border:0;border-radius:0" vali=
+gn=3D"top" class=3D"mceImageBlockContainer" align=3D"center" id=3D"b841"><div=
+><!--[if !mso]><!--></div><a href=3D"https://www.imatest.com/micro_site/imate=
+st-26-1/#LocalMag" style=3D"display:block" target=3D"_blank" data-block-id=3D=
+"841"><table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0=
+" width=3D"100%" style=3D"border-collapse:separate;margin:0;vertical-align:to=
+p;max-width:100%;width:100%;height:auto" role=3D"presentation" data-testid=3D=
+"image-841"><tbody><tr><td style=3D"border:0;border-radius:0;margin:0" valign=
+=3D"top"><img alt=3D"" src=3D"https://mcusercontent.com/61bed78dd79f42ab35ef2=
+7185/images/3dda2409-203e-68a9-533d-80a7afaf6b77.png" width=3D"208" height=3D=
+"auto" style=3D"display:block;max-width:100%;height:auto;border-radius:0" cla=
+ss=3D"imageDropZone mceImage"></td></tr></tbody></table></a><div><!--<![endif=
+]--></div><div>
+<!--[if mso]>
+<a href=3D"https://www.imatest.com/micro_site/imatest-26-1/#LocalMag"><span c=
+lass=3D"mceImageBorder" style=3D"border:0;border-width:2px;vertical-align:top=
+;margin:0"><img role=3D"presentation" class=3D"imageDropZone mceImage" src=3D=
+"https://mcusercontent.com/61bed78dd79f42ab35ef27185/images/3dda2409-203e-68a=
+9-533d-80a7afaf6b77.png" alt=3D"" width=3D"208" height=3D"auto" style=3D"disp=
+lay:block;max-width:208px;width:208px;height:auto"/></span></a>
+<![endif]-->
+</div></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody><=
+/table></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody>=
+</table></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody=
+></table></td></tr></tbody></table></td></tr><tr><td valign=3D"top" class=3D"=
+mceGutterContainer" id=3D"gutterContainerId-885"><table border=3D"0" cellpadd=
+ing=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"border-collapse:separate"=
+ role=3D"presentation"><tbody><tr><td style=3D"padding-top:0;padding-bottom:0=
+;padding-right:0;padding-left:0;border:0;border-radius:0" valign=3D"top" clas=
+s=3D"mceLayoutContainer" id=3D"b885"><table align=3D"center" border=3D"0" cel=
+lpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation" data-bl=
+ock-id=3D"885" id=3D"section_8cfce7130ecd6848e48ff3273fc34de1" class=3D"mceLa=
+yout"><tbody><tr class=3D"mceRow"><td style=3D"background-position:center;bac=
+kground-repeat:no-repeat;background-size:cover" valign=3D"top"><table border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentatio=
+n"><tbody><tr><td valign=3D"top" class=3D"mceColumn" id=3D"mceColumnId--37" d=
+ata-block-id=3D"-37" colspan=3D"12" width=3D"100%"><table border=3D"0" cellpa=
+dding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation"><tbody><tr=
+><td style=3D"border:0;border-radius:0" valign=3D"top" align=3D"center" id=3D=
+"b-19"><table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"=
+0" width=3D"100%" role=3D"presentation" data-block-id=3D"-19"><tbody><tr clas=
+s=3D"mceRow"><td style=3D"background-position:center;background-repeat:no-rep=
+eat;background-size:cover" valign=3D"top"><table border=3D"0" cellpadding=3D"=
+0" cellspacing=3D"0" width=3D"100%" role=3D"presentation"><tbody><tr><td vali=
+gn=3D"top" class=3D"mceColumn" id=3D"mceColumnId--49" data-block-id=3D"-49" c=
+olspan=3D"12" width=3D"100%"><table border=3D"0" cellpadding=3D"0" cellspacin=
+g=3D"0" width=3D"100%" role=3D"presentation"><tbody><tr><td style=3D"border:0=
+;border-radius:0" valign=3D"top" id=3D"b884"><table align=3D"center" border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentatio=
+n" data-block-id=3D"884"><tbody><tr class=3D"mceRow"><td style=3D"background-=
+position:center;background-repeat:no-repeat;background-size:cover;padding-top=
+:0px;padding-bottom:0px" valign=3D"top"><table border=3D"0" cellpadding=3D"0"=
+ cellspacing=3D"24" width=3D"100%" style=3D"table-layout:fixed" role=3D"prese=
+ntation"><colgroup><col span=3D"1" width=3D"8.333333333333332%"><col span=3D"=
+1" width=3D"8.333333333333332%"><col span=3D"1" width=3D"8.333333333333332%">=
+<col span=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=3D"8.33333=
+3333333332%"><col span=3D"1" width=3D"8.333333333333332%"><col span=3D"1" wid=
+th=3D"8.333333333333332%"><col span=3D"1" width=3D"8.333333333333332%"><col s=
+pan=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=3D"8.33333333333=
+3332%"><col span=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=3D"=
+8.333333333333332%"></colgroup><tbody><tr><td style=3D"padding-top:0;padding-=
+bottom:0" valign=3D"center" class=3D"mceColumn" id=3D"mceColumnId-887" data-b=
+lock-id=3D"887" colspan=3D"6" width=3D"50%"><table border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation"><tbody><tr><td =
+style=3D"padding-top:0;padding-bottom:0;padding-right:0;padding-left:0" valig=
+n=3D"top" class=3D"mceGutterContainer" id=3D"gutterContainerId-886"><table bo=
+rder=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"border=
+-collapse:separate" role=3D"presentation"><tbody><tr><td style=3D"padding-top=
+:0;padding-bottom:0;padding-right:0;padding-left:0;border:0;border-radius:0" =
+valign=3D"top" id=3D"b886"><table width=3D"100%" style=3D"border:0;background=
+-color:transparent;border-radius:0;border-collapse:separate"><tbody><tr><td s=
+tyle=3D"padding-left:12px;padding-right:24px;padding-top:12px;padding-bottom:=
+12px" class=3D"mceTextBlockContainer"><div data-block-id=3D"886" class=3D"mce=
+Text" id=3D"d886" style=3D"width:100%"><p><a href=3D"https://www.imatest.com/=
+micro_site/imatest-26-1/#StrayLight" target=3D"_blank"><strong><span style=3D=
+"font-size: 20px">Stray Light Enhancements</span></strong></a></p><ul class=
+=3D"last-child"><li><p>Geometric camera model masking support for OpenCV Fish=
+eye, Brown-Conrady, pinhole, and radial distortion</p></li><li><p>Synchronize=
+ reference image detection settings with analysis image mask settings</p></li=
+><li><p>Analyze a single color channel.</p></li><li><p>Keep all connected com=
+ponents in image processing masking</p></li></ul></div></td></tr></tbody></ta=
+ble></td></tr></tbody></table></td></tr></tbody></table></td><td style=3D"pad=
+ding-top:0;padding-bottom:0" valign=3D"center" class=3D"mceColumn" id=3D"mceC=
+olumnId-908" data-block-id=3D"908" colspan=3D"6" width=3D"50%"><table border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentatio=
+n"><tbody><tr><td style=3D"padding-top:0;padding-bottom:0;padding-right:0;pad=
+ding-left:0" valign=3D"top" class=3D"mceGutterContainer" id=3D"gutterContaine=
+rId-882"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100=
+%" style=3D"border-collapse:separate" role=3D"presentation"><tbody><tr><td st=
+yle=3D"padding-top:0;padding-bottom:0;padding-right:0;padding-left:0;border:0=
+;border-radius:0" valign=3D"top" id=3D"b882"><table width=3D"100%" style=3D"b=
+order:0;background-color:transparent;border-radius:0;border-collapse:separate=
+"><tbody><tr><td style=3D"padding-left:0;padding-right:12px;padding-top:12px;=
+padding-bottom:12px" class=3D"mceTextBlockContainer"><div data-block-id=3D"88=
+2" class=3D"mceText" id=3D"d882" style=3D"width:100%"><p class=3D"last-child"=
+><a href=3D"https://www.imatest.com/micro_site/imatest-26-1/#StrayLight" targ=
+et=3D"_blank"><img src=3D"https://mcusercontent.com/61bed78dd79f42ab35ef27185=
+/images/310cd712-b376-5b59-1bc5-376d874062d5.png" style=3D"max-width: 100%; w=
+idth: 282px; height: auto; margin-top: 12px; margin-right: 12px; margin-botto=
+m: 12px; margin-left: 12px;" width=3D"282" height=3D"174" data-proportional=
+=3D"true"></a></p></div></td></tr></tbody></table></td></tr></tbody></table><=
+/td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table>=
+</td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table=
+></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></tabl=
+e></td></tr></tbody></table></td></tr><tr><td valign=3D"top" class=3D"mceGutt=
+erContainer" id=3D"gutterContainerId-899"><table border=3D"0" cellpadding=3D"=
+0" cellspacing=3D"0" width=3D"100%" style=3D"border-collapse:separate" role=
+=3D"presentation"><tbody><tr><td style=3D"padding-top:0;padding-bottom:0;padd=
+ing-right:0;padding-left:0;border:0;border-radius:0" valign=3D"top" class=3D"=
+mceLayoutContainer" id=3D"b899"><table align=3D"center" border=3D"0" cellpadd=
+ing=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation" data-block-i=
+d=3D"899" id=3D"section_96debe9f403ff6e97f2eca1b00dd0030" class=3D"mceLayout"=
+><tbody><tr class=3D"mceRow"><td style=3D"background-position:center;backgrou=
+nd-repeat:no-repeat;background-size:cover" valign=3D"top"><table border=3D"0"=
+ cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation"><tb=
+ody><tr><td valign=3D"top" class=3D"mceColumn" id=3D"mceColumnId--39" data-bl=
+ock-id=3D"-39" colspan=3D"12" width=3D"100%"><table border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation"><tbody><tr><td =
+style=3D"border:0;border-radius:0" valign=3D"top" align=3D"center" id=3D"b-23=
+"><table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" wi=
+dth=3D"100%" role=3D"presentation" data-block-id=3D"-23"><tbody><tr class=3D"=
+mceRow"><td style=3D"background-position:center;background-repeat:no-repeat;b=
+ackground-size:cover" valign=3D"top"><table border=3D"0" cellpadding=3D"0" ce=
+llspacing=3D"0" width=3D"100%" role=3D"presentation"><tbody><tr><td valign=3D=
+"top" class=3D"mceColumn" id=3D"mceColumnId--51" data-block-id=3D"-51" colspa=
+n=3D"12" width=3D"100%"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"=
+0" width=3D"100%" role=3D"presentation"><tbody><tr><td style=3D"border:0;bord=
+er-radius:0" valign=3D"top" id=3D"b898"><table align=3D"center" border=3D"0" =
+cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation" data=
+-block-id=3D"898"><tbody><tr class=3D"mceRow"><td style=3D"background-positio=
+n:center;background-repeat:no-repeat;background-size:cover;padding-top:0px;pa=
+dding-bottom:0px" valign=3D"top"><table border=3D"0" cellpadding=3D"0" cellsp=
+acing=3D"24" width=3D"100%" style=3D"table-layout:fixed" role=3D"presentation=
+"><colgroup><col span=3D"1" width=3D"8.333333333333332%"><col span=3D"1" widt=
+h=3D"8.333333333333332%"><col span=3D"1" width=3D"8.333333333333332%"><col sp=
+an=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=3D"8.333333333333=
+332%"><col span=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=3D"8=
+.333333333333332%"><col span=3D"1" width=3D"8.333333333333332%"><col span=3D"=
+1" width=3D"8.333333333333332%"><col span=3D"1" width=3D"8.333333333333332%">=
+<col span=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=3D"8.33333=
+3333333332%"></colgroup><tbody><tr><td style=3D"padding-top:0;padding-bottom:=
+0" valign=3D"center" class=3D"mceColumn" id=3D"mceColumnId-901" data-block-id=
+=3D"901" colspan=3D"6" width=3D"50%"><table border=3D"0" cellpadding=3D"0" ce=
+llspacing=3D"0" width=3D"100%" role=3D"presentation"><tbody><tr><td style=3D"=
+padding-top:0;padding-bottom:0;padding-right:0;padding-left:0" valign=3D"top"=
+ class=3D"mceGutterContainer" id=3D"gutterContainerId-900"><table border=3D"0=
+" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"border-collapse=
+:separate" role=3D"presentation"><tbody><tr><td style=3D"padding-top:0;paddin=
+g-bottom:0;padding-right:0;padding-left:0;border:0;border-radius:0" valign=3D=
+"top" id=3D"b900"><table width=3D"100%" style=3D"border:0;background-color:tr=
+ansparent;border-radius:0;border-collapse:separate"><tbody><tr><td style=3D"p=
+adding-left:24px;padding-right:24px;padding-top:12px;padding-bottom:12px" cla=
+ss=3D"mceTextBlockContainer"><div data-block-id=3D"900" class=3D"mceText" id=
+=3D"d900" style=3D"width:100%"><p><a href=3D"https://www.imatest.com/micro_si=
+te/imatest-26-1/#NewOutputs" target=3D"_blank"><strong><span style=3D"font-si=
+ze: 20px">New Outputs</span></strong></a></p><ul class=3D"last-child"><li><p>=
+Color/Tone: Color Contrast Enhancement (CCE) summary metrics from all patch p=
+airs</p></li><li><p>Flatfield nonuniformity with respect to the center ROI</p=
+></li></ul></div></td></tr></tbody></table></td></tr></tbody></table></td></t=
+r></tbody></table></td><td style=3D"padding-top:0;padding-bottom:0" valign=3D=
+"center" class=3D"mceColumn" id=3D"mceColumnId-897" data-block-id=3D"897" col=
+span=3D"6" width=3D"50%"><table border=3D"0" cellpadding=3D"0" cellspacing=3D=
+"0" width=3D"100%" role=3D"presentation"><tbody><tr><td style=3D"background-c=
+olor:transparent;padding-top:12px;padding-bottom:12px;padding-right:16px;padd=
+ing-left:16px;border:0;border-radius:0" valign=3D"top" class=3D"mceImageBlock=
+Container" align=3D"center" id=3D"b896"><div><!--[if !mso]><!--></div><a href=
+=3D"https://www.imatest.com/micro_site/imatest-26-1/#NewOutputs" style=3D"dis=
+play:block" target=3D"_blank" data-block-id=3D"896"><table align=3D"center" b=
+order=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"85%" style=3D"border=
+-collapse:separate;margin:0;vertical-align:top;max-width:85%;width:85%;height=
+:auto" role=3D"presentation" data-testid=3D"image-896"><tbody><tr><td style=
+=3D"border:0;border-radius:0;margin:0" valign=3D"top"><img alt=3D"" src=3D"ht=
+tps://mcusercontent.com/61bed78dd79f42ab35ef27185/images/680f9655-3013-7549-8=
+ef6-2f10af48efb1.png" width=3D"253.29999999999998" height=3D"auto" style=3D"d=
+isplay:block;max-width:100%;height:auto;border-radius:0" class=3D"imageDropZo=
+ne mceImage"></td></tr></tbody></table></a><div><!--<![endif]--></div><div>
+<!--[if mso]>
+<a href=3D"https://www.imatest.com/micro_site/imatest-26-1/#NewOutputs"><span=
+ class=3D"mceImageBorder" style=3D"border:0;border-width:2px;vertical-align:t=
+op;margin:0"><img role=3D"presentation" class=3D"imageDropZone mceImage" src=
+=3D"https://mcusercontent.com/61bed78dd79f42ab35ef27185/images/680f9655-3013-=
+7549-8ef6-2f10af48efb1.png" alt=3D"" width=3D"253.29999999999998" height=3D"a=
+uto" style=3D"display:block;max-width:253.29999999999998px;width:253.29999999=
+999998px;height:auto"/></span></a>
+<![endif]-->
+</div></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody><=
+/table></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody>=
+</table></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody=
+></table></td></tr></tbody></table></td></tr><tr><td valign=3D"top" class=3D"=
+mceGutterContainer" id=3D"gutterContainerId-891"><table border=3D"0" cellpadd=
+ing=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"border-collapse:separate"=
+ role=3D"presentation"><tbody><tr><td style=3D"padding-top:0;padding-bottom:0=
+;padding-right:0;padding-left:0;border:0;border-radius:0" valign=3D"top" clas=
+s=3D"mceLayoutContainer" id=3D"b891"><table align=3D"center" border=3D"0" cel=
+lpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation" data-bl=
+ock-id=3D"891" id=3D"section_8121a67ffce68ed065ff4dca0ee2572d" class=3D"mceLa=
+yout"><tbody><tr class=3D"mceRow"><td style=3D"background-position:center;bac=
+kground-repeat:no-repeat;background-size:cover" valign=3D"top"><table border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentatio=
+n"><tbody><tr><td valign=3D"top" class=3D"mceColumn" id=3D"mceColumnId--38" d=
+ata-block-id=3D"-38" colspan=3D"12" width=3D"100%"><table border=3D"0" cellpa=
+dding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation"><tbody><tr=
+><td style=3D"border:0;border-radius:0" valign=3D"top" align=3D"center" id=3D=
+"b-21"><table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"=
+0" width=3D"100%" role=3D"presentation" data-block-id=3D"-21"><tbody><tr clas=
+s=3D"mceRow"><td style=3D"background-position:center;background-repeat:no-rep=
+eat;background-size:cover" valign=3D"top"><table border=3D"0" cellpadding=3D"=
+0" cellspacing=3D"0" width=3D"100%" role=3D"presentation"><tbody><tr><td vali=
+gn=3D"top" class=3D"mceColumn" id=3D"mceColumnId--50" data-block-id=3D"-50" c=
+olspan=3D"12" width=3D"100%"><table border=3D"0" cellpadding=3D"0" cellspacin=
+g=3D"0" width=3D"100%" role=3D"presentation"><tbody><tr><td style=3D"border:0=
+;border-radius:0" valign=3D"top" id=3D"b890"><table align=3D"center" border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentatio=
+n" data-block-id=3D"890"><tbody><tr class=3D"mceRow"><td style=3D"background-=
+position:center;background-repeat:no-repeat;background-size:cover;padding-top=
+:0px;padding-bottom:0px" valign=3D"top"><table border=3D"0" cellpadding=3D"0"=
+ cellspacing=3D"24" width=3D"100%" style=3D"table-layout:fixed" role=3D"prese=
+ntation"><colgroup><col span=3D"1" width=3D"8.333333333333332%"><col span=3D"=
+1" width=3D"8.333333333333332%"><col span=3D"1" width=3D"8.333333333333332%">=
+<col span=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=3D"8.33333=
+3333333332%"><col span=3D"1" width=3D"8.333333333333332%"><col span=3D"1" wid=
+th=3D"8.333333333333332%"><col span=3D"1" width=3D"8.333333333333332%"><col s=
+pan=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=3D"8.33333333333=
+3332%"><col span=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=3D"=
+8.333333333333332%"></colgroup><tbody><tr><td style=3D"padding-top:0;padding-=
+bottom:0" valign=3D"center" class=3D"mceColumn" id=3D"mceColumnId-893" data-b=
+lock-id=3D"893" colspan=3D"8" width=3D"66.66666666666666%"><table border=3D"0=
+" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation"><t=
+body><tr><td style=3D"padding-top:0;padding-bottom:0;padding-right:0;padding-=
+left:0" valign=3D"top" class=3D"mceGutterContainer" id=3D"gutterContainerId-8=
+92"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" st=
+yle=3D"border-collapse:separate" role=3D"presentation"><tbody><tr><td style=
+=3D"padding-top:0;padding-bottom:0;padding-right:0;padding-left:0;border:0;bo=
+rder-radius:0" valign=3D"top" id=3D"b892"><table width=3D"100%" style=3D"bord=
+er:0;background-color:transparent;border-radius:0;border-collapse:separate"><=
+tbody><tr><td style=3D"padding-left:24px;padding-right:24px;padding-top:12px;=
+padding-bottom:12px" class=3D"mceTextBlockContainer"><div data-block-id=3D"89=
+2" class=3D"mceText" id=3D"d892" style=3D"width:100%"><p class=3D"mcePastedCo=
+ntent"><a href=3D"https://www.imatest.com/micro_site/imatest-26-1/#MainWindow=
+" target=3D"_blank"><strong><span style=3D"font-size: 20px">Main Window</span=
+></strong></a></p><ul class=3D"last-child"><li><p>Open an image in Image Stat=
+istics via the thumbnail menu</p></li><li><p>License Manager: New Offline Dea=
+ctivation workflow and general stability improvements</p></li></ul></div></td=
+></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table></t=
+d><td style=3D"padding-top:0;padding-bottom:0" valign=3D"center" class=3D"mce=
+Column" id=3D"mceColumnId-909" data-block-id=3D"909" colspan=3D"4" width=3D"3=
+3.33333333333333%"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" wi=
+dth=3D"100%" role=3D"presentation"><tbody><tr><td style=3D"background-color:t=
+ransparent;padding-top:12px;padding-bottom:12px;padding-right:16px;padding-le=
+ft:16px;border:0;border-radius:0" valign=3D"top" class=3D"mceImageBlockContai=
+ner" align=3D"center" id=3D"b888"><div><!--[if !mso]><!--></div><a href=3D"ht=
+tps://www.imatest.com/micro_site/imatest-26-1/#MainWindow" style=3D"display:b=
+lock" target=3D"_blank" data-block-id=3D"888"><table align=3D"center" border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"85%" style=3D"border-coll=
+apse:separate;margin:0;vertical-align:top;max-width:85%;width:85%;height:auto=
+" role=3D"presentation" data-testid=3D"image-888"><tbody><tr><td style=3D"bor=
+der:0;border-radius:0;margin:0" valign=3D"top"><img alt=3D"" src=3D"https://m=
+cusercontent.com/61bed78dd79f42ab35ef27185/images/9e4489db-950d-f41b-cafe-75c=
+318108337.png" width=3D"159.79999999999998" height=3D"auto" style=3D"display:=
+block;max-width:100%;height:auto;border-radius:0" class=3D"imageDropZone mceI=
+mage"></td></tr></tbody></table></a><div><!--<![endif]--></div><div>
+<!--[if mso]>
+<a href=3D"https://www.imatest.com/micro_site/imatest-26-1/#MainWindow"><span=
+ class=3D"mceImageBorder" style=3D"border:0;border-width:2px;vertical-align:t=
+op;margin:0"><img role=3D"presentation" class=3D"imageDropZone mceImage" src=
+=3D"https://mcusercontent.com/61bed78dd79f42ab35ef27185/images/9e4489db-950d-=
+f41b-cafe-75c318108337.png" alt=3D"" width=3D"159.79999999999998" height=3D"a=
+uto" style=3D"display:block;max-width:159.79999999999998px;width:159.79999999=
+999998px;height:auto"/></span></a>
+<![endif]-->
+</div></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody><=
+/table></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody>=
+</table></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody=
+></table></td></tr></tbody></table></td></tr><tr><td valign=3D"top" class=3D"=
+mceGutterContainer" id=3D"gutterContainerId-905"><table border=3D"0" cellpadd=
+ing=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"border-collapse:separate"=
+ role=3D"presentation"><tbody><tr><td style=3D"padding-top:0;padding-bottom:0=
+;padding-right:0;padding-left:0;border:0;border-radius:0" valign=3D"top" clas=
+s=3D"mceLayoutContainer" id=3D"b905"><table align=3D"center" border=3D"0" cel=
+lpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation" data-bl=
+ock-id=3D"905" id=3D"section_2fc70bb2d4164237887195001546011d" class=3D"mceLa=
+yout"><tbody><tr class=3D"mceRow"><td style=3D"background-position:center;bac=
+kground-repeat:no-repeat;background-size:cover" valign=3D"top"><table border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentatio=
+n"><tbody><tr><td valign=3D"top" class=3D"mceColumn" id=3D"mceColumnId--40" d=
+ata-block-id=3D"-40" colspan=3D"12" width=3D"100%"><table border=3D"0" cellpa=
+dding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation"><tbody><tr=
+><td style=3D"border:0;border-radius:0" valign=3D"top" align=3D"center" id=3D=
+"b-25"><table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"=
+0" width=3D"100%" role=3D"presentation" data-block-id=3D"-25"><tbody><tr clas=
+s=3D"mceRow"><td style=3D"background-position:center;background-repeat:no-rep=
+eat;background-size:cover" valign=3D"top"><table border=3D"0" cellpadding=3D"=
+0" cellspacing=3D"0" width=3D"100%" role=3D"presentation"><tbody><tr><td vali=
+gn=3D"top" class=3D"mceColumn" id=3D"mceColumnId--52" data-block-id=3D"-52" c=
+olspan=3D"12" width=3D"100%"><table border=3D"0" cellpadding=3D"0" cellspacin=
+g=3D"0" width=3D"100%" role=3D"presentation"><tbody><tr><td style=3D"border:0=
+;border-radius:0" valign=3D"top" id=3D"b904"><table align=3D"center" border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentatio=
+n" data-block-id=3D"904"><tbody><tr class=3D"mceRow"><td style=3D"background-=
+position:center;background-repeat:no-repeat;background-size:cover;padding-top=
+:0px;padding-bottom:0px" valign=3D"top"><table border=3D"0" cellpadding=3D"0"=
+ cellspacing=3D"24" width=3D"100%" style=3D"table-layout:fixed" role=3D"prese=
+ntation"><colgroup><col span=3D"1" width=3D"8.333333333333332%"><col span=3D"=
+1" width=3D"8.333333333333332%"><col span=3D"1" width=3D"8.333333333333332%">=
+<col span=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=3D"8.33333=
+3333333332%"><col span=3D"1" width=3D"8.333333333333332%"><col span=3D"1" wid=
+th=3D"8.333333333333332%"><col span=3D"1" width=3D"8.333333333333332%"><col s=
+pan=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=3D"8.33333333333=
+3332%"><col span=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=3D"=
+8.333333333333332%"></colgroup><tbody><tr><td style=3D"padding-top:0;padding-=
+bottom:0" valign=3D"center" class=3D"mceColumn" id=3D"mceColumnId-907" data-b=
+lock-id=3D"907" colspan=3D"7" width=3D"58.333333333333336%"><table border=3D"=
+0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation"><=
+tbody><tr><td style=3D"padding-top:0;padding-bottom:0;padding-right:0;padding=
+-left:0" valign=3D"top" class=3D"mceGutterContainer" id=3D"gutterContainerId-=
+906"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" s=
+tyle=3D"border-collapse:separate" role=3D"presentation"><tbody><tr><td style=
+=3D"padding-top:0;padding-bottom:0;padding-right:0;padding-left:0;border:0;bo=
+rder-radius:0" valign=3D"top" id=3D"b906"><table width=3D"100%" style=3D"bord=
+er:0;background-color:transparent;border-radius:0;border-collapse:separate"><=
+tbody><tr><td style=3D"padding-left:24px;padding-right:24px;padding-top:12px;=
+padding-bottom:12px" class=3D"mceTextBlockContainer"><div data-block-id=3D"90=
+6" class=3D"mceText" id=3D"d906" style=3D"width:100%"><p><a href=3D"https://w=
+ww.imatest.com/micro_site/imatest-26-1/#Other" target=3D"_blank"><strong><spa=
+n style=3D"font-size: 20px">Other</span></strong></a></p><ul class=3D"last-ch=
+ild"><li><p>Color Science: Ability to use Display P3 (D65) luminance weights<=
+/p></li><li><p>Imatest IT is now compatible with .NET Framework 9.0</p></li><=
+/ul></div></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbo=
+dy></table></td><td style=3D"padding-top:0;padding-bottom:0" valign=3D"center=
+" class=3D"mceColumn" id=3D"mceColumnId-903" data-block-id=3D"903" colspan=3D=
+"5" width=3D"41.66666666666667%"><table border=3D"0" cellpadding=3D"0" cellsp=
+acing=3D"0" width=3D"100%" role=3D"presentation"><tbody><tr><td style=3D"back=
+ground-color:transparent;padding-top:12px;padding-bottom:12px;padding-right:1=
+6px;padding-left:16px;border:0;border-radius:0" valign=3D"top" class=3D"mceIm=
+ageBlockContainer" align=3D"center" id=3D"b902"><div><!--[if !mso]><!--></div=
+><a href=3D"https://www.imatest.com/micro_site/imatest-26-1/#Other" style=3D"=
+display:block" target=3D"_blank" data-block-id=3D"902"><table align=3D"center=
+" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"bo=
+rder-collapse:separate;margin:0;vertical-align:top;max-width:100%;width:100%;=
+height:auto" role=3D"presentation" data-testid=3D"image-902"><tbody><tr><td s=
+tyle=3D"border:0;border-radius:0;margin:0" valign=3D"top"><img alt=3D"" src=
+=3D"https://dim.mcusercontent.com/cs/61bed78dd79f42ab35ef27185/images/b6d0491=
+3-189e-a7e4-b5ad-c8bc7f3b0dc3.png?dpr=3D2&rect=3D130%2C98%2C375%2C164&w=3D359=
+&h=3D157" width=3D"243" height=3D"auto" style=3D"display:block;max-width:100%=
+;height:auto;border-radius:0" class=3D"imageDropZone mceImage"></td></tr></tb=
+ody></table></a><div><!--<![endif]--></div><div>
+<!--[if mso]>
+<a href=3D"https://www.imatest.com/micro_site/imatest-26-1/#Other"><span clas=
+s=3D"mceImageBorder" style=3D"border:0;border-width:2px;vertical-align:top;ma=
+rgin:0"><img role=3D"presentation" class=3D"imageDropZone mceImage" src=3D"ht=
+tps://dim.mcusercontent.com/cs/61bed78dd79f42ab35ef27185/images/b6d04913-189e=
+-a7e4-b5ad-c8bc7f3b0dc3.png?dpr=3D2&amp;rect=3D130%2C98%2C375%2C164&amp;w=3D3=
+59&amp;h=3D157" alt=3D"" width=3D"243" height=3D"auto" style=3D"display:block=
+;max-width:243px;width:243px;height:auto"/></span></a>
+<![endif]-->
+</div></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody><=
+/table></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody>=
+</table></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody=
+></table></td></tr></tbody></table></td></tr><tr><td valign=3D"top" class=3D"=
+mceGutterContainer" id=3D"gutterContainerId-913"><table border=3D"0" cellpadd=
+ing=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"border-collapse:separate"=
+ role=3D"presentation"><tbody><tr><td style=3D"padding-top:8px;padding-bottom=
+:8px;padding-right:0;padding-left:0;border:0;border-radius:0" valign=3D"top" =
+class=3D"mceLayoutContainer" id=3D"b913"><table align=3D"center" border=3D"0"=
+ cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation" dat=
+a-block-id=3D"913" id=3D"section_69eda0feeaf6cdca81c5c0f1fa08c7ee" class=3D"m=
+ceLayout"><tbody><tr class=3D"mceRow"><td style=3D"background-position:center=
+;background-repeat:no-repeat;background-size:cover" valign=3D"top"><table bor=
+der=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presenta=
+tion"><tbody><tr><td valign=3D"top" class=3D"mceColumn" id=3D"mceColumnId--41=
+" data-block-id=3D"-41" colspan=3D"12" width=3D"100%"><table border=3D"0" cel=
+lpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation"><tbody>=
+<tr><td style=3D"border:0;border-radius:0" valign=3D"top" align=3D"center" id=
+=3D"b-27"><table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" width=3D"100%" role=3D"presentation" data-block-id=3D"-27"><tbody><tr =
+class=3D"mceRow"><td style=3D"background-position:center;background-repeat:no=
+-repeat;background-size:cover" valign=3D"top"><table border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation"><tbody><tr><td =
+valign=3D"top" class=3D"mceColumn" id=3D"mceColumnId--53" data-block-id=3D"-5=
+3" colspan=3D"12" width=3D"100%"><table border=3D"0" cellpadding=3D"0" cellsp=
+acing=3D"0" width=3D"100%" role=3D"presentation"><tbody><tr><td style=3D"bord=
+er:0;border-radius:0" valign=3D"top" id=3D"b912"><table align=3D"center" bord=
+er=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentat=
+ion" data-block-id=3D"912"><tbody><tr class=3D"mceRow"><td style=3D"backgroun=
+d-position:center;background-repeat:no-repeat;background-size:cover;padding-t=
+op:0px;padding-bottom:0px" valign=3D"top"><table border=3D"0" cellpadding=3D"=
+0" cellspacing=3D"24" width=3D"100%" style=3D"table-layout:fixed" role=3D"pre=
+sentation"><colgroup><col span=3D"1" width=3D"8.333333333333332%"><col span=
+=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=3D"8.33333333333333=
+2%"><col span=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=3D"8.3=
+33333333333332%"><col span=3D"1" width=3D"8.333333333333332%"><col span=3D"1"=
+ width=3D"8.333333333333332%"><col span=3D"1" width=3D"8.333333333333332%"><c=
+ol span=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=3D"8.3333333=
+33333332%"><col span=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=
+=3D"8.333333333333332%"></colgroup><tbody><tr><td style=3D"padding-top:0;padd=
+ing-bottom:0" valign=3D"top" class=3D"mceColumn" id=3D"mceColumnId-911" data-=
+block-id=3D"911" colspan=3D"6" width=3D"50%"><table border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation"><tbody><tr><td =
+style=3D"background-color:transparent;padding-top:12px;padding-bottom:12px;pa=
+dding-right:16px;padding-left:16px;border:0;border-radius:0" valign=3D"top" c=
+lass=3D"mceButtonBlockContainer" align=3D"center" id=3D"b849"><div><!--[if !m=
+so]><!--></div><table align=3D"center" border=3D"0" cellpadding=3D"0" cellspa=
+cing=3D"0" role=3D"presentation" data-block-id=3D"849" class=3D"mceButtonCont=
+ainer"><tbody><tr class=3D"mceStandardButton"><td style=3D"background-color:#=
+088ecb;border-radius:4px;text-align:center" valign=3D"top" class=3D"mceButton=
+"><a href=3D"https://www.imatest.com/26.1" target=3D"_blank" class=3D"mceButt=
+onLink" style=3D"background-color:#088ecb;border-radius:4px;border:2px solid =
+#5365ae;color:#FFFFFF;display:block;font-family:'Open Sans', 'Helvetica Neue'=
+, Helvetica, Arial, sans-serif;font-size:18px;font-weight:normal;font-style:n=
+ormal;padding:16px 16px;text-decoration:none;text-align:center;direction:ltr;=
+letter-spacing:0px" rel=3D"noreferrer">Learn More</a></td></tr></tbody></tabl=
+e><div><!--<![endif]--></div><table align=3D"center" border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" role=3D"presentation" data-block-id=3D"849" class=3D=
+"mceButtonContainer"><tbody><tr>
+<!--[if mso]>
+<td align=3D"center">
+<v:roundrect xmlns:v=3D"urn:schemas-microsoft-com:vml"
+xmlns:w=3D"urn:schemas-microsoft-com:office:word"
+href=3D"https://www.imatest.com/26.1"
+style=3D"v-text-anchor:middle; width:133.06px; height:60.5px;"
+arcsize=3D"3%"
+strokecolor=3D"#5365ae"
+strokeweight=3D"2px"
+fillcolor=3D"#088ecb">
+<v:stroke dashstyle=3D"solid"/>
+<w:anchorlock />
+<center style=3D"
+color: #FFFFFF;
+display: block;
+font-family: 'Open Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+font-size: 18;
+font-style: normal;
+font-weight: normal;
+letter-spacing: 0px;
+text-decoration: none;
+text-align: center;
+direction: ltr;"
+>
+Learn More
+</center>
+</v:roundrect>
+</td>
+<![endif]-->
+</tr></tbody></table></td></tr></tbody></table></td><td style=3D"padding-top:=
+0;padding-bottom:0" valign=3D"top" class=3D"mceColumn" id=3D"mceColumnId-914"=
+ data-block-id=3D"914" colspan=3D"6" width=3D"50%"><table border=3D"0" cellpa=
+dding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation"><tbody><tr=
+><td style=3D"background-color:transparent;padding-top:12px;padding-bottom:12=
+px;padding-right:16px;padding-left:16px;border:0;border-radius:0" valign=3D"t=
+op" class=3D"mceButtonBlockContainer" align=3D"center" id=3D"b910"><div><!--[=
+if !mso]><!--></div><table align=3D"center" border=3D"0" cellpadding=3D"0" ce=
+llspacing=3D"0" role=3D"presentation" data-block-id=3D"910" class=3D"mceButto=
+nContainer"><tbody><tr class=3D"mceStandardButton"><td style=3D"background-co=
+lor:#088ecb;border-radius:4px;text-align:center" valign=3D"top" class=3D"mceB=
+utton"><a href=3D"https://www.imatest.com/download" target=3D"_blank" class=
+=3D"mceButtonLink" style=3D"background-color:#088ecb;border-radius:4px;border=
+:2px solid #5365ae;color:#FFFFFF;display:block;font-family:'Open Sans', 'Helv=
+etica Neue', Helvetica, Arial, sans-serif;font-size:18px;font-weight:normal;f=
+ont-style:normal;padding:16px 16px;text-decoration:none;text-align:center;dir=
+ection:ltr;letter-spacing:0px" rel=3D"noreferrer">Download</a></td></tr></tbo=
+dy></table><div><!--<![endif]--></div><table align=3D"center" border=3D"0" ce=
+llpadding=3D"0" cellspacing=3D"0" role=3D"presentation" data-block-id=3D"910"=
+ class=3D"mceButtonContainer"><tbody><tr>
+<!--[if mso]>
+<td align=3D"center">
+<v:roundrect xmlns:v=3D"urn:schemas-microsoft-com:vml"
+xmlns:w=3D"urn:schemas-microsoft-com:office:word"
+href=3D"https://www.imatest.com/download"
+style=3D"v-text-anchor:middle; width:121.27px; height:60.5px;"
+arcsize=3D"3%"
+strokecolor=3D"#5365ae"
+strokeweight=3D"2px"
+fillcolor=3D"#088ecb">
+<v:stroke dashstyle=3D"solid"/>
+<w:anchorlock />
+<center style=3D"
+color: #FFFFFF;
+display: block;
+font-family: 'Open Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+font-size: 18;
+font-style: normal;
+font-weight: normal;
+letter-spacing: 0px;
+text-decoration: none;
+text-align: center;
+direction: ltr;"
+>
+Download
+</center>
+</v:roundrect>
+</td>
+<![endif]-->
+</tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table></td=
+></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table></t=
+d></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table></=
+td></tr></tbody></table></td></tr></tbody></table></td></tr><tr><td style=3D"=
+border:0;border-radius:0" valign=3D"top" id=3D"b866"><div data-block-id=3D"86=
+6" class=3D"mceCode"><div style=3D"background-color:rgb(249,161,27);display:i=
+nline-block;width:25%;height:8px;margin:0px;padding:0px">=C2=A0</div><div sty=
+le=3D"background-color:rgb(220,28,73);display:inline-block;width:25%;height:8=
+px;margin:0px;padding:0px">=C2=A0</div><div style=3D"background-color:rgb(68,=
+86,166);display:inline-block;width:25%;height:8px;margin:0px;padding:0px">=C2=
+=A0</div><div style=3D"background-color:rgb(8,142,203);display:inline-block;w=
+idth:25%;height:8px;margin:0px;padding:0px">=C2=A0</div></div></td></tr><tr><=
+td style=3D"padding-top:0;padding-bottom:0;padding-right:0;padding-left:0" va=
+lign=3D"top" class=3D"mceGutterContainer" id=3D"gutterContainerId-865"><table=
+ border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"bor=
+der-collapse:separate" role=3D"presentation"><tbody><tr><td style=3D"padding-=
+top:0;padding-bottom:0;padding-right:0;padding-left:0;border:0;border-radius:=
+0" valign=3D"top" id=3D"b865"><table width=3D"100%" style=3D"border:0;backgro=
+und-color:#ffffff;border-radius:0;border-collapse:separate"><tbody><tr><td st=
+yle=3D"padding-left:12px;padding-right:12px;padding-top:0;padding-bottom:12px=
+" class=3D"mceTextBlockContainer"><div data-block-id=3D"865" class=3D"mceText=
+" id=3D"d865" style=3D"width:100%"><h3 class=3D"last-child"><a href=3D"https:=
+//imatest.com/EI2026" target=3D"_blank" style=3D"color: #000000;"><strong><sp=
+an style=3D"color:rgb(0, 0, 0);"><span style=3D"font-family: 'Open Sans', 'He=
+lvetica Neue', Helvetica, Arial, sans-serif">Electronic Imaging 2026 Imatest =
+Presentation Lineup</span></span></strong></a> </h3></div></td></tr></tbody><=
+/table></td></tr></tbody></table></td></tr><tr><td style=3D"background-color:=
+transparent;padding-top:0;padding-bottom:0;padding-right:12px;padding-left:12=
+px;border:0;border-radius:0" valign=3D"top" class=3D"mceImageBlockContainer" =
+align=3D"center" id=3D"b824"><div><!--[if !mso]><!--></div><a href=3D"https:/=
+/imatest.com/EI2026" style=3D"display:block" target=3D"_blank" data-block-id=
+=3D"824"><table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" width=3D"100%" style=3D"border-collapse:separate;margin:0;vertical-ali=
+gn:top;max-width:100%;width:100%;height:auto" role=3D"presentation" data-test=
+id=3D"image-824"><tbody><tr><td style=3D"border:0;border-radius:0;margin:0" v=
+align=3D"top"><img alt=3D"" src=3D"https://mcusercontent.com/61bed78dd79f42ab=
+35ef27185/images/c7e0fd0e-45d4-7946-2655-4ec2c260e039.jpg" width=3D"636" heig=
+ht=3D"auto" style=3D"display:block;max-width:100%;height:auto;border-radius:0=
+" class=3D"imageDropZone mceImage"></td></tr></tbody></table></a><div><!--<![=
+endif]--></div><div>
+<!--[if mso]>
+<a href=3D"https://imatest.com/EI2026"><span class=3D"mceImageBorder" style=
+=3D"border:0;border-width:2px;vertical-align:top;margin:0"><img role=3D"prese=
+ntation" class=3D"imageDropZone mceImage" src=3D"https://mcusercontent.com/61=
+bed78dd79f42ab35ef27185/images/c7e0fd0e-45d4-7946-2655-4ec2c260e039.jpg" alt=
+=3D"" width=3D"636" height=3D"auto" style=3D"display:block;max-width:636px;wi=
+dth:636px;height:auto"/></span></a>
+<![endif]-->
+</div></td></tr><tr><td valign=3D"top" class=3D"mceGutterContainer" id=3D"gut=
+terContainerId-852"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" w=
+idth=3D"100%" style=3D"border-collapse:separate" role=3D"presentation"><tbody=
+><tr><td style=3D"padding-top:8px;padding-bottom:8px;padding-right:0;padding-=
+left:0;border:0;border-radius:0" valign=3D"top" class=3D"mceLayoutContainer" =
+id=3D"b852"><table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacin=
+g=3D"0" width=3D"100%" role=3D"presentation" data-block-id=3D"852" id=3D"sect=
+ion_61f9d40643f90dcdcb39820df1199db9" class=3D"mceLayout"><tbody><tr class=3D=
+"mceRow"><td style=3D"background-position:center;background-repeat:no-repeat;=
+background-size:cover" valign=3D"top"><table border=3D"0" cellpadding=3D"0" c=
+ellspacing=3D"0" width=3D"100%" role=3D"presentation"><tbody><tr><td valign=
+=3D"top" class=3D"mceColumn" id=3D"mceColumnId--35" data-block-id=3D"-35" col=
+span=3D"12" width=3D"100%"><table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" width=3D"100%" role=3D"presentation"><tbody><tr><td style=3D"border:0;=
+border-radius:0" valign=3D"top" align=3D"center" id=3D"b-15"><table align=3D"=
+center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=
+=3D"presentation" data-block-id=3D"-15"><tbody><tr class=3D"mceRow"><td style=
+=3D"background-position:center;background-repeat:no-repeat;background-size:co=
+ver" valign=3D"top"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" w=
+idth=3D"100%" role=3D"presentation"><tbody><tr><td valign=3D"top" class=3D"mc=
+eColumn" id=3D"mceColumnId--47" data-block-id=3D"-47" colspan=3D"12" width=3D=
+"100%"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%"=
+ role=3D"presentation"><tbody><tr><td style=3D"border:0;border-radius:0" vali=
+gn=3D"top" id=3D"b851"><table align=3D"center" border=3D"0" cellpadding=3D"0"=
+ cellspacing=3D"0" width=3D"100%" role=3D"presentation" data-block-id=3D"851"=
+><tbody><tr class=3D"mceRow"><td style=3D"background-position:center;backgrou=
+nd-repeat:no-repeat;background-size:cover" valign=3D"top"><table border=3D"0"=
+ cellpadding=3D"0" cellspacing=3D"24" width=3D"100%" role=3D"presentation"><t=
+body><tr><td style=3D"padding-top:0;padding-bottom:0" valign=3D"center" class=
+=3D"mceColumn" id=3D"mceColumnId-850" data-block-id=3D"850" colspan=3D"12" wi=
+dth=3D"100%"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D=
+"100%" role=3D"presentation"><tbody><tr><td style=3D"padding-top:0;padding-bo=
+ttom:0;padding-right:0;padding-left:0" valign=3D"top" class=3D"mceGutterConta=
+iner" id=3D"gutterContainerId-834"><table border=3D"0" cellpadding=3D"0" cell=
+spacing=3D"0" width=3D"100%" style=3D"border-collapse:separate" role=3D"prese=
+ntation"><tbody><tr><td style=3D"padding-top:0;padding-bottom:0;padding-right=
+:0;padding-left:0;border:0;border-radius:0" valign=3D"top" id=3D"b834"><table=
+ width=3D"100%" style=3D"border:0;background-color:transparent;border-radius:=
+0;border-collapse:separate"><tbody><tr><td style=3D"padding-left:24px;padding=
+-right:24px;padding-top:0;padding-bottom:12px" class=3D"mceTextBlockContainer=
+"><div data-block-id=3D"834" class=3D"mceText" id=3D"d834" style=3D"width:100=
+%"><p style=3D"line-height: 0; mso-line-height-alt: 0%;"><br></p><p><strong>E=
+xhibition=C2=A0March 3: 10 AM - 7 PM, =C2=A0March 4: 10 AM - 3:30 PM</strong>=
+</p><hr><p style=3D"line-height: 0; mso-line-height-alt: 0%;"><br></p><p styl=
+e=3D"line-height: 0; mso-line-height-alt: 0%;"><br></p><p><a href=3D"https://=
+www.imaging.org/IST/Conferences/EI/EI2026/Program.aspx?ProgramCCO=3D5#Program=
+CCO" target=3D"_blank"><strong>Short Course</strong></a><span style=3D"color:=
+rgb(0, 0, 0);"> March 1:</span><span style=3D"color:rgb(8, 142, 203);"> </spa=
+n><a href=3D"https://www.imatest.com/event/ei2026-short-course-camera-simulat=
+ion-info-metrics/" target=3D"_blank" style=3D"color: #088ecb;"><span style=3D=
+"color:rgb(8, 142, 203);">Camera Simulation for Predicting Information Metric=
+s and Machine Vision Performance</span></a></p><hr><p class=3D"mcePastedConte=
+nt"><a href=3D"https://www.imaging.org/IST/Conferences/EI/EI2026/Conference/C=
+_IQSP.aspx" target=3D"_blank"><strong>IQSP</strong></a> March 3, 11:00: <a hr=
+ef=3D"https://www.imatest.com/event/ei2026/#realskin">Toward Fair and Accurat=
+e Camera Testing: Validation of Skin Tone Test Charts with Real Human Data</a=
+></p><hr><p><a href=3D"https://www.imaging.org/IST/Conferences/EI/EI2026/Conf=
+erence/C_IQSP.aspx" target=3D"_blank"><strong>IQSP</strong></a> March 3, 3:30=
+: <a href=3D"https://www.imatest.com/event/ei2026/#noisesim">Image Sensor Noi=
+se model for Image System Simulation</a> =C2=A0 </p><hr><p style=3D"line-heig=
+ht: 0; mso-line-height-alt: 0%;"><br></p><p class=3D"mcePastedContent"><a hre=
+f=3D"https://www.imaging.org/IST/Conferences/EI/EI2026/Conference/C_AVM.aspx"=
+ target=3D"_blank"><strong>AVM</strong></a> March 3, 3:30: <a href=3D"https:/=
+/www.imatest.com/ei2026/#roadmarkings" target=3D"_blank">panel on road markin=
+gs &amp; signage for autonomous vehicles.</a></p><hr><p style=3D"line-height:=
+ 0; mso-line-height-alt: 0%;"><br></p><p class=3D"mcePastedContent" style=3D"=
+line-height: 0; mso-line-height-alt: 0%;"><br></p><p class=3D"mcePastedConten=
+t"><a href=3D"https://www.imaging.org/IST/Conferences/EI/EI2026/Conference/C_=
+IQSP.aspx" target=3D"_blank"><strong>IQSP</strong></a> March 4, 9:30: <a href=
+=3D"https://www.imatest.com/event/ei2026/#edgefitting">Centroid to Low-Pass E=
+dge Fitting in ISO 12233 eSFR: Accuracy and Impact on Digital Imaging Informa=
+tion Metrics</a> =C2=A0 </p><hr><p><a href=3D"https://www.imaging.org/IST/Con=
+ferences/EI/EI2026/Conference/C_AVM.aspx" target=3D"_blank"><strong>AVM</stro=
+ng></a> March 4, 3:30: <a href=3D"https://www.imatest.com/event/ei2026/#infod=
+r">Information-based Dynamic Range</a> =C2=A0 </p><hr><p class=3D"last-child"=
+><a href=3D"https://www.imaging.org/IST/Conferences/EI/EI2026/Conference/C_AV=
+M.aspx" target=3D"_blank"><strong>AVM</strong></a> March 4, 4:30: <a href=3D"=
+https://www.imatest.com/event/ei2026/#nirod">A method for calculating NIR ban=
+dpass-adjusted Optical Densities for better matching common standard test cha=
+rt specifications.</a> =C2=A0 </p></div></td></tr></tbody></table></td></tr><=
+/tbody></table></td></tr><tr><td style=3D"background-color:transparent;paddin=
+g-top:12px;padding-bottom:12px;padding-right:16px;padding-left:16px;border:0;=
+border-radius:0" valign=3D"top" class=3D"mceButtonBlockContainer" align=3D"ce=
+nter" id=3D"b881"><div><!--[if !mso]><!--></div><table align=3D"center" borde=
+r=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" data-block-=
+id=3D"881" class=3D"mceButtonContainer"><tbody><tr class=3D"mceStandardButton=
+"><td style=3D"background-color:#088ecb;border-radius:4px;text-align:center" =
+valign=3D"top" class=3D"mceButton"><a href=3D"https://www.imaging.org/IST/Con=
+ferences/EI/EI2026_STD/EI2026.aspx?4ce7f6947d2e=3D2#4ce7f6947d2e" target=3D"_=
+blank" class=3D"mceButtonLink" style=3D"background-color:#088ecb;border-radiu=
+s:4px;border:2px solid #5365ae;color:#FFFFFF;display:block;font-family:'Open =
+Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:18px;font-wei=
+ght:normal;font-style:normal;padding:16px 16px;text-decoration:none;text-alig=
+n:center;direction:ltr;letter-spacing:0px" rel=3D"noreferrer">View Full Sched=
+ule</a></td></tr></tbody></table><div><!--<![endif]--></div><table align=3D"c=
+enter" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation"=
+ data-block-id=3D"881" class=3D"mceButtonContainer"><tbody><tr>
+<!--[if mso]>
+<td align=3D"center">
+<v:roundrect xmlns:v=3D"urn:schemas-microsoft-com:vml"
+xmlns:w=3D"urn:schemas-microsoft-com:office:word"
+href=3D"https://www.imaging.org/IST/Conferences/EI/EI2026_STD/EI2026.aspx?4ce=
+7f6947d2e=3D2#4ce7f6947d2e"
+style=3D"v-text-anchor:middle; width:190.45000000000002px; height:60.5px;"
+arcsize=3D"2%"
+strokecolor=3D"#5365ae"
+strokeweight=3D"2px"
+fillcolor=3D"#088ecb">
+<v:stroke dashstyle=3D"solid"/>
+<w:anchorlock />
+<center style=3D"
+color: #FFFFFF;
+display: block;
+font-family: 'Open Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+font-size: 18;
+font-style: normal;
+font-weight: normal;
+letter-spacing: 0px;
+text-decoration: none;
+text-align: center;
+direction: ltr;"
+>
+View Full Schedule
+</center>
+</v:roundrect>
+</td>
+<![endif]-->
+</tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table></td=
+></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table></t=
+d></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table></=
+td></tr></tbody></table></td></tr></tbody></table></td></tr><tr><td style=3D"=
+border:0;border-radius:0" valign=3D"top" id=3D"b651"><div data-block-id=3D"65=
+1" class=3D"mceCode"><div style=3D"background-color:rgb(249,161,27);display:i=
+nline-block;width:25%;height:8px;margin:0px;padding:0px">=C2=A0</div><div sty=
+le=3D"background-color:rgb(220,28,73);display:inline-block;width:25%;height:8=
+px;margin:0px;padding:0px">=C2=A0</div><div style=3D"background-color:rgb(68,=
+86,166);display:inline-block;width:25%;height:8px;margin:0px;padding:0px">=C2=
+=A0</div><div style=3D"background-color:rgb(8,142,203);display:inline-block;w=
+idth:25%;height:8px;margin:0px;padding:0px">=C2=A0</div></div></td></tr><tr><=
+td style=3D"padding-top:0;padding-bottom:0;padding-right:0;padding-left:0" va=
+lign=3D"top" class=3D"mceGutterContainer" id=3D"gutterContainerId-835"><table=
+ border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"bor=
+der-collapse:separate" role=3D"presentation"><tbody><tr><td style=3D"padding-=
+top:0;padding-bottom:0;padding-right:0;padding-left:0;border:0;border-radius:=
+0" valign=3D"top" id=3D"b835"><table width=3D"100%" style=3D"border:0;backgro=
+und-color:#ffffff;border-radius:0;border-collapse:separate"><tbody><tr><td st=
+yle=3D"padding-left:12px;padding-right:12px;padding-top:0;padding-bottom:0" c=
+lass=3D"mceTextBlockContainer"><div data-block-id=3D"835" class=3D"mceText" i=
+d=3D"d835" style=3D"width:100%"><h3 class=3D"last-child"><a href=3D"https://i=
+matest.atlassian.net/wiki/spaces/KB/pages/12979798020" target=3D"_blank"><str=
+ong><span style=3D"font-family: 'Open Sans', 'Helvetica Neue', Helvetica, Ari=
+al, sans-serif">Can a Color or Monochrome Sensor Have Higher MTF?</span></str=
+ong></a></h3></div></td></tr></tbody></table></td></tr></tbody></table></td><=
+/tr><tr><td valign=3D"top" class=3D"mceGutterContainer" id=3D"gutterContainer=
+Id-876"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%=
+" style=3D"border-collapse:separate" role=3D"presentation"><tbody><tr><td sty=
+le=3D"padding-top:8px;padding-bottom:8px;padding-right:0;padding-left:0;borde=
+r:0;border-radius:0" valign=3D"top" class=3D"mceLayoutContainer" id=3D"b876">=
+<table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" widt=
+h=3D"100%" role=3D"presentation" data-block-id=3D"876" id=3D"section_18efd30c=
+9e7c77ca5700915451d5b675" class=3D"mceLayout"><tbody><tr class=3D"mceRow"><td=
+ style=3D"background-position:center;background-repeat:no-repeat;background-s=
+ize:cover" valign=3D"top"><table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" width=3D"100%" role=3D"presentation"><tbody><tr><td valign=3D"top" cla=
+ss=3D"mceColumn" id=3D"mceColumnId--36" data-block-id=3D"-36" colspan=3D"12" =
+width=3D"100%"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%" role=3D"presentation"><tbody><tr><td style=3D"border:0;border-radiu=
+s:0" valign=3D"top" align=3D"center" id=3D"b-17"><table align=3D"center" bord=
+er=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentat=
+ion" data-block-id=3D"-17"><tbody><tr class=3D"mceRow"><td style=3D"backgroun=
+d-position:center;background-repeat:no-repeat;background-size:cover" valign=
+=3D"top"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100=
+%" role=3D"presentation"><tbody><tr><td valign=3D"top" class=3D"mceColumn" id=
+=3D"mceColumnId--48" data-block-id=3D"-48" colspan=3D"12" width=3D"100%"><tab=
+le border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"pr=
+esentation"><tbody><tr><td style=3D"border:0;border-radius:0" valign=3D"top" =
+id=3D"b875"><table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacin=
+g=3D"0" width=3D"100%" role=3D"presentation" data-block-id=3D"875"><tbody><tr=
+ class=3D"mceRow"><td style=3D"background-position:center;background-repeat:n=
+o-repeat;background-size:cover;padding-top:0px;padding-bottom:0px" valign=3D"=
+top"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"24" width=3D"100%" =
+style=3D"table-layout:fixed" role=3D"presentation"><colgroup><col span=3D"1" =
+width=3D"8.333333333333332%"><col span=3D"1" width=3D"8.333333333333332%"><co=
+l span=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=3D"8.33333333=
+3333332%"><col span=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=
+=3D"8.333333333333332%"><col span=3D"1" width=3D"8.333333333333332%"><col spa=
+n=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=3D"8.3333333333333=
+32%"><col span=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=3D"8.=
+333333333333332%"><col span=3D"1" width=3D"8.333333333333332%"></colgroup><tb=
+ody><tr><td style=3D"padding-top:0;padding-bottom:0" valign=3D"center" class=
+=3D"mceColumn" id=3D"mceColumnId-874" data-block-id=3D"874" colspan=3D"7" wid=
+th=3D"58.333333333333336%"><table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" width=3D"100%" role=3D"presentation"><tbody><tr><td style=3D"padding-t=
+op:0;padding-bottom:0;padding-right:0;padding-left:0" valign=3D"top" class=3D=
+"mceGutterContainer" id=3D"gutterContainerId-873"><table border=3D"0" cellpad=
+ding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"border-collapse:separate=
+" role=3D"presentation"><tbody><tr><td style=3D"padding-top:0;padding-bottom:=
+0;padding-right:0;padding-left:0;border:0;border-radius:0" valign=3D"top" id=
+=3D"b873"><table width=3D"100%" style=3D"border:0;background-color:transparen=
+t;border-radius:0;border-collapse:separate"><tbody><tr><td style=3D"padding-l=
+eft:24px;padding-right:24px;padding-top:12px;padding-bottom:12px" class=3D"mc=
+eTextBlockContainer"><div data-block-id=3D"873" class=3D"mceText" id=3D"d873"=
+ style=3D"width:100%"><p style=3D"line-height: 0; mso-line-height-alt: 0%;"><=
+br></p><p class=3D"last-child">A monochrome sensor can be sharper than a Baye=
+r color sensor under narrow-band illumination because all pixels sample the s=
+ame light without filtering. But under broad-spectrum light, color sensors ca=
+n achieve higher effective MTF using demosaicing and chromatic-aberration cor=
+rection, especially by aligning color channels and optimizing the luminance (=
+green) channel.</p></div></td></tr></tbody></table></td></tr></tbody></table>=
+</td></tr><tr><td style=3D"background-color:transparent;padding-top:24px;padd=
+ing-bottom:12px;padding-right:12px;padding-left:0;border:0;border-radius:0" v=
+align=3D"top" class=3D"mceButtonBlockContainer" align=3D"center" id=3D"b879">=
+<div><!--[if !mso]><!--></div><table align=3D"center" border=3D"0" cellpaddin=
+g=3D"0" cellspacing=3D"0" role=3D"presentation" data-block-id=3D"879" class=
+=3D"mceButtonContainer"><tbody><tr class=3D"mceStandardButton"><td style=3D"b=
+ackground-color:#088ecb;border-radius:4px;text-align:center" valign=3D"top" c=
+lass=3D"mceButton"><a href=3D"https://imatest.atlassian.net/wiki/spaces/KB/pa=
+ges/12979798020/Can+a+color+or+monochrome+image+sensor+have+a+higher+MTF" tar=
+get=3D"_blank" class=3D"mceButtonLink" style=3D"background-color:#088ecb;bord=
+er-radius:4px;border:2px solid #5365ae;color:#ffffff;display:block;font-famil=
+y:'Open Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:18px;=
+font-weight:bold;font-style:normal;padding:16px 16px;text-decoration:none;tex=
+t-align:center;direction:ltr;letter-spacing:0px" rel=3D"noreferrer">Learn Mor=
+e</a></td></tr></tbody></table><div><!--<![endif]--></div><table align=3D"cen=
+ter" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" d=
+ata-block-id=3D"879" class=3D"mceButtonContainer"><tbody><tr>
+<!--[if mso]>
+<td align=3D"center">
+<v:roundrect xmlns:v=3D"urn:schemas-microsoft-com:vml"
+xmlns:w=3D"urn:schemas-microsoft-com:office:word"
+href=3D"https://imatest.atlassian.net/wiki/spaces/KB/pages/12979798020/Can+a+=
+color+or+monochrome+image+sensor+have+a+higher+MTF"
+style=3D"v-text-anchor:middle; width:139.28px; height:60.5px;"
+arcsize=3D"3%"
+strokecolor=3D"#5365ae"
+strokeweight=3D"2px"
+fillcolor=3D"#088ecb">
+<v:stroke dashstyle=3D"solid"/>
+<w:anchorlock />
+<center style=3D"
+color: #ffffff;
+display: block;
+font-family: 'Open Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+font-size: 18;
+font-style: normal;
+font-weight: bold;
+letter-spacing: 0px;
+text-decoration: none;
+text-align: center;
+direction: ltr;"
+>
+Learn More
+</center>
+</v:roundrect>
+</td>
+<![endif]-->
+</tr></tbody></table></td></tr></tbody></table></td><td style=3D"padding-top:=
+0;padding-bottom:0" valign=3D"center" class=3D"mceColumn" id=3D"mceColumnId-8=
+78" data-block-id=3D"878" colspan=3D"5" width=3D"41.66666666666667%"><table b=
+order=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presen=
+tation"><tbody><tr><td style=3D"background-color:transparent;padding-top:12px=
+;padding-bottom:12px;padding-right:16px;padding-left:16px;border:0;border-rad=
+ius:0" valign=3D"top" class=3D"mceImageBlockContainer" align=3D"center" id=3D=
+"b877"><div><!--[if !mso]><!--></div><a href=3D"https://imatest.atlassian.net=
+/wiki/spaces/KB/pages/12979798020" style=3D"display:block" target=3D"_blank" =
+data-block-id=3D"877"><table align=3D"center" border=3D"0" cellpadding=3D"0" =
+cellspacing=3D"0" width=3D"100%" style=3D"border-collapse:separate;margin:0;v=
+ertical-align:top;max-width:100%;width:100%;height:auto" role=3D"presentation=
+" data-testid=3D"image-877"><tbody><tr><td style=3D"border:0;border-radius:0;=
+margin:0" valign=3D"top"><img alt=3D"" src=3D"https://mcusercontent.com/61bed=
+78dd79f42ab35ef27185/images/d9cd3293-ed46-7986-b908-088e64e50df2.png" width=
+=3D"243" height=3D"auto" style=3D"display:block;max-width:100%;height:auto;bo=
+rder-radius:0" class=3D"imageDropZone mceImage"></td></tr></tbody></table></a=
+><div><!--<![endif]--></div><div>
+<!--[if mso]>
+<a href=3D"https://imatest.atlassian.net/wiki/spaces/KB/pages/12979798020"><s=
+pan class=3D"mceImageBorder" style=3D"border:0;border-width:2px;vertical-alig=
+n:top;margin:0"><img role=3D"presentation" class=3D"imageDropZone mceImage" s=
+rc=3D"https://mcusercontent.com/61bed78dd79f42ab35ef27185/images/d9cd3293-ed4=
+6-7986-b908-088e64e50df2.png" alt=3D"" width=3D"243" height=3D"auto" style=3D=
+"display:block;max-width:243px;width:243px;height:auto"/></span></a>
+<![endif]-->
+</div></td></tr><tr><td style=3D"padding-top:0;padding-bottom:0;padding-right=
+:0;padding-left:0" valign=3D"top" class=3D"mceGutterContainer" id=3D"gutterCo=
+ntainerId-880"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%" style=3D"border-collapse:separate" role=3D"presentation"><tbody><tr=
+><td style=3D"padding-top:0;padding-bottom:0;padding-right:0;padding-left:0;b=
+order:0;border-radius:0" valign=3D"top" id=3D"b880"><table width=3D"100%" sty=
+le=3D"border:0;background-color:transparent;border-radius:0;border-collapse:s=
+eparate"><tbody><tr><td style=3D"padding-left:24px;padding-right:24px;padding=
+-top:12px;padding-bottom:12px" class=3D"mceTextBlockContainer"><div data-bloc=
+k-id=3D"880" class=3D"mceText" id=3D"d880" style=3D"width:100%"><p style=3D"t=
+ext-align: center;" class=3D"last-child"><a href=3D"https://commons.wikimedia=
+.org/wiki/File:Bayer_pattern_on_sensor.svg" target=3D"_blank" style=3D"color:=
+ #d3e2ff;">image by Cburnett</a></p></div></td></tr></tbody></table></td></tr=
+></tbody></table></td></tr></tbody></table></td></tr></tbody></table></td></t=
+r></tbody></table></td></tr></tbody></table></td></tr></tbody></table></td></=
+tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table></td><=
+/tr></tbody></table></td></tr></tbody></table></td></tr><tr><td style=3D"bord=
+er:0;border-radius:0" valign=3D"top" id=3D"b871"><div data-block-id=3D"871" c=
+lass=3D"mceCode"><div style=3D"background-color:rgb(249,161,27);display:inlin=
+e-block;width:25%;height:8px;margin:0px;padding:0px">=C2=A0</div><div style=
+=3D"background-color:rgb(220,28,73);display:inline-block;width:25%;height:8px=
+;margin:0px;padding:0px">=C2=A0</div><div style=3D"background-color:rgb(68,86=
+,166);display:inline-block;width:25%;height:8px;margin:0px;padding:0px">=C2=
+=A0</div><div style=3D"background-color:rgb(8,142,203);display:inline-block;w=
+idth:25%;height:8px;margin:0px;padding:0px">=C2=A0</div></div></td></tr><tr><=
+td style=3D"padding-top:0;padding-bottom:0;padding-right:0;padding-left:0" va=
+lign=3D"top" class=3D"mceGutterContainer" id=3D"gutterContainerId-870"><table=
+ border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"bor=
+der-collapse:separate" role=3D"presentation"><tbody><tr><td style=3D"padding-=
+top:0;padding-bottom:0;padding-right:0;padding-left:0;border:0;border-radius:=
+0" valign=3D"top" id=3D"b870"><table width=3D"100%" style=3D"border:0;backgro=
+und-color:#ffffff;border-radius:0;border-collapse:separate"><tbody><tr><td st=
+yle=3D"padding-left:12px;padding-right:12px;padding-top:0;padding-bottom:0" c=
+lass=3D"mceTextBlockContainer"><div data-block-id=3D"870" class=3D"mceText" i=
+d=3D"d870" style=3D"width:100%"><h3 class=3D"last-child"><a href=3D"https://w=
+ww.imatest.com/event/cpia2026/" target=3D"_blank"><strong><span style=3D"font=
+-family: &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial,=
+ sans-serif">Rocky Mountain Photonics Summit &amp; Expo April 17</span></stro=
+ng></a></h3></div></td></tr></tbody></table></td></tr></tbody></table></td></=
+tr><tr><td style=3D"background-color:transparent;padding-top:12px;padding-bot=
+tom:12px;padding-right:24px;padding-left:24px;border:0;border-radius:0" valig=
+n=3D"top" class=3D"mceImageBlockContainer" align=3D"center" id=3D"b872"><div>=
+<!--[if !mso]><!--></div><a href=3D"https://www.imatest.com/event/cpia2026/" =
+style=3D"display:block" target=3D"_blank" data-block-id=3D"872"><table align=
+=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" s=
+tyle=3D"border-collapse:separate;margin:0;vertical-align:top;max-width:100%;w=
+idth:100%;height:auto" role=3D"presentation" data-testid=3D"image-872"><tbody=
+><tr><td style=3D"border:0;border-radius:0;margin:0" valign=3D"top"><img alt=
+=3D"" src=3D"https://mcusercontent.com/61bed78dd79f42ab35ef27185/images/a9527=
+711-6517-560f-e5a7-6ada13627cd2.jpg" width=3D"612" height=3D"auto" style=3D"d=
+isplay:block;max-width:100%;height:auto;border-radius:0" class=3D"imageDropZo=
+ne mceImage"></td></tr></tbody></table></a><div><!--<![endif]--></div><div>
+<!--[if mso]>
+<a href=3D"https://www.imatest.com/event/cpia2026/"><span class=3D"mceImageBo=
+rder" style=3D"border:0;border-width:2px;vertical-align:top;margin:0"><img ro=
+le=3D"presentation" class=3D"imageDropZone mceImage" src=3D"https://mcusercon=
+tent.com/61bed78dd79f42ab35ef27185/images/a9527711-6517-560f-e5a7-6ada13627cd=
+2.jpg" alt=3D"" width=3D"612" height=3D"auto" style=3D"display:block;max-widt=
+h:612px;width:612px;height:auto"/></span></a>
+<![endif]-->
+</div></td></tr><tr><td style=3D"border:0;border-radius:0" valign=3D"top" id=
+=3D"b836"><div data-block-id=3D"836" class=3D"mceCode"><div style=3D"backgrou=
+nd-color:rgb(249,161,27);display:inline-block;width:25%;height:8px;margin:0px=
+;padding:0px">=C2=A0</div><div style=3D"background-color:rgb(220,28,73);displ=
+ay:inline-block;width:25%;height:8px;margin:0px;padding:0px">=C2=A0</div><div=
+ style=3D"background-color:rgb(68,86,166);display:inline-block;width:25%;heig=
+ht:8px;margin:0px;padding:0px">=C2=A0</div><div style=3D"background-color:rgb=
+(8,142,203);display:inline-block;width:25%;height:8px;margin:0px;padding:0px"=
+>=C2=A0</div></div></td></tr><tr><td style=3D"padding-top:0;padding-bottom:0;=
+padding-right:0;padding-left:0" valign=3D"top" class=3D"mceGutterContainer" i=
+d=3D"gutterContainerId-615"><table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" width=3D"100%" style=3D"border-collapse:separate" role=3D"presentation=
+"><tbody><tr><td style=3D"padding-top:0;padding-bottom:0;padding-right:0;padd=
+ing-left:0;border:0;border-radius:0" valign=3D"top" id=3D"b615"><table width=
+=3D"100%" style=3D"border:0;background-color:#ffffff;border-radius:0;border-c=
+ollapse:separate"><tbody><tr><td style=3D"padding-left:12px;padding-right:12p=
+x;padding-top:0;padding-bottom:0" class=3D"mceTextBlockContainer"><div data-b=
+lock-id=3D"615" class=3D"mceText" id=3D"d615" style=3D"width:100%"><h3><stron=
+g><span style=3D"color:rgb(0, 0, 0);"><span style=3D"font-family: 'Open Sans'=
+, 'Helvetica Neue', Helvetica, Arial, sans-serif">In The Know: </span></span>=
+</strong></h3><h3 class=3D"last-child"><a href=3D"https://www.nasa.gov/aerona=
+utics/award-winning-nasa-camera-revolutionizes-how-we-see-the-invisible/" tar=
+get=3D"_blank">NASA=E2=80=99s Self-Aligned Focusing Schlieren (SAFS) Camera</=
+a></h3></div></td></tr></tbody></table></td></tr></tbody></table></td></tr><t=
+r><td style=3D"background-color:transparent;padding-top:12px;padding-bottom:1=
+2px;padding-right:10px;padding-left:10px;border:0;border-radius:0" valign=3D"=
+top" class=3D"mceImageBlockContainer" align=3D"center" id=3D"b843"><div><!--[=
+if !mso]><!--></div><a href=3D"https://www.nasa.gov/aeronautics/award-winning=
+-nasa-camera-revolutionizes-how-we-see-the-invisible/" style=3D"display:block=
+" target=3D"_blank" data-block-id=3D"843"><table align=3D"center" border=3D"0=
+" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"border-collapse=
+:separate;margin:0;vertical-align:top;max-width:100%;width:100%;height:auto" =
+role=3D"presentation" data-testid=3D"image-843"><tbody><tr><td style=3D"borde=
+r:0;border-radius:0;margin:0" valign=3D"top"><img alt=3D"" src=3D"https://mcu=
+sercontent.com/61bed78dd79f42ab35ef27185/images/7f7fecd7-ecb5-b5ad-e0b0-25847=
+94ff053.jpg" width=3D"640" height=3D"auto" style=3D"display:block;max-width:1=
+00%;height:auto;border-radius:0" class=3D"imageDropZone mceImage"></td></tr><=
+/tbody></table></a><div><!--<![endif]--></div><div>
+<!--[if mso]>
+<a href=3D"https://www.nasa.gov/aeronautics/award-winning-nasa-camera-revolut=
+ionizes-how-we-see-the-invisible/"><span class=3D"mceImageBorder" style=3D"bo=
+rder:0;border-width:2px;vertical-align:top;margin:0"><img role=3D"presentatio=
+n" class=3D"imageDropZone mceImage" src=3D"https://mcusercontent.com/61bed78d=
+d79f42ab35ef27185/images/7f7fecd7-ecb5-b5ad-e0b0-2584794ff053.jpg" alt=3D"" w=
+idth=3D"640" height=3D"auto" style=3D"display:block;max-width:640px;width:640=
+px;height:auto"/></span></a>
+<![endif]-->
+</div></td></tr><tr><td valign=3D"top" class=3D"mceGutterContainer" id=3D"gut=
+terContainerId-613"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" w=
+idth=3D"100%" style=3D"border-collapse:separate" role=3D"presentation"><tbody=
+><tr><td style=3D"padding-top:0;padding-bottom:8px;padding-right:0;padding-le=
+ft:0;border:0;border-radius:0" valign=3D"top" class=3D"mceLayoutContainer" id=
+=3D"b613"><table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" width=3D"100%" role=3D"presentation" data-block-id=3D"613" id=3D"secti=
+on_0c1d3f361de82e099eabe2f1a781a7e3" class=3D"mceLayout"><tbody><tr class=3D"=
+mceRow"><td style=3D"background-position:center;background-repeat:no-repeat;b=
+ackground-size:cover" valign=3D"top"><table border=3D"0" cellpadding=3D"0" ce=
+llspacing=3D"0" width=3D"100%" role=3D"presentation"><tbody><tr><td valign=3D=
+"top" class=3D"mceColumn" id=3D"mceColumnId--31" data-block-id=3D"-31" colspa=
+n=3D"12" width=3D"100%"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"=
+0" width=3D"100%" role=3D"presentation"><tbody><tr><td style=3D"border:0;bord=
+er-radius:0" valign=3D"top" align=3D"center" id=3D"b-7"><table align=3D"cente=
+r" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"pr=
+esentation" data-block-id=3D"-7"><tbody><tr class=3D"mceRow"><td style=3D"bac=
+kground-position:center;background-repeat:no-repeat;background-size:cover" va=
+lign=3D"top"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D=
+"100%" role=3D"presentation"><tbody><tr><td valign=3D"top" class=3D"mceColumn=
+" id=3D"mceColumnId--43" data-block-id=3D"-43" colspan=3D"12" width=3D"100%">=
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=
+=3D"presentation"><tbody><tr><td style=3D"border:0;border-radius:0" valign=3D=
+"top" id=3D"b612"><table align=3D"center" border=3D"0" cellpadding=3D"0" cell=
+spacing=3D"0" width=3D"100%" role=3D"presentation" data-block-id=3D"612"><tbo=
+dy><tr class=3D"mceRow"><td style=3D"background-position:center;background-re=
+peat:no-repeat;background-size:cover;padding-top:0px;padding-bottom:0px" vali=
+gn=3D"top"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"24" width=3D"=
+100%" style=3D"table-layout:fixed" role=3D"presentation"><colgroup><col span=
+=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=3D"8.33333333333333=
+2%"><col span=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=3D"8.3=
+33333333333332%"><col span=3D"1" width=3D"8.333333333333332%"><col span=3D"1"=
+ width=3D"8.333333333333332%"><col span=3D"1" width=3D"8.333333333333332%"><c=
+ol span=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=3D"8.3333333=
+33333332%"><col span=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=
+=3D"8.333333333333332%"><col span=3D"1" width=3D"8.333333333333332%"></colgro=
+up><tbody><tr><td style=3D"padding-top:0;padding-bottom:0" valign=3D"center" =
+class=3D"mceColumn" id=3D"mceColumnId-869" data-block-id=3D"869" colspan=3D"6=
+" width=3D"50%"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%" role=3D"presentation"><tbody><tr><td style=3D"padding-top:0;padding=
+-bottom:0;padding-right:0;padding-left:0" valign=3D"top" class=3D"mceGutterCo=
+ntainer" id=3D"gutterContainerId-608"><table border=3D"0" cellpadding=3D"0" c=
+ellspacing=3D"0" width=3D"100%" style=3D"border-collapse:separate" role=3D"pr=
+esentation"><tbody><tr><td style=3D"padding-top:0;padding-bottom:0;padding-ri=
+ght:0;padding-left:0;border:0;border-radius:0" valign=3D"top" id=3D"b608"><ta=
+ble width=3D"100%" style=3D"border:0;background-color:transparent;border-radi=
+us:0;border-collapse:separate"><tbody><tr><td style=3D"padding-left:24px;padd=
+ing-right:24px;padding-top:12px;padding-bottom:12px" class=3D"mceTextBlockCon=
+tainer"><div data-block-id=3D"608" class=3D"mceText" id=3D"d608" style=3D"wid=
+th:100%"><p style=3D"line-height: 0; mso-line-height-alt: 0%;"><br></p><p sty=
+le=3D"line-height: 0; mso-line-height-alt: 0%;"><br></p><p style=3D"line-heig=
+ht: 0; mso-line-height-alt: 0%;"><br></p><p style=3D"line-height: 0; mso-line=
+-height-alt: 0%;"><br></p><p class=3D"mcePastedContent last-child">This imagi=
+ng system lets researchers visualize invisible air movement by detecting tiny=
+ density changes, with polarization optics and a single grid, eliminating the=
+ complex alignment requirements of traditional Schlieren systems. Its higher-=
+speed, vibration-immune design improves wind-tunnel and flight testing effici=
+ency, which aids more efficient aerospace designs.</p></div></td></tr></tbody=
+></table></td></tr></tbody></table></td></tr></tbody></table></td><td style=
+=3D"padding-top:0;padding-bottom:0" valign=3D"center" class=3D"mceColumn" id=
+=3D"mceColumnId-611" data-block-id=3D"611" colspan=3D"6" width=3D"50%"><table=
+ border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"pres=
+entation"><tbody><tr><td style=3D"background-color:transparent;padding-top:12=
+px;padding-bottom:12px;padding-right:16px;padding-left:16px;border:0;border-r=
+adius:0" valign=3D"top" class=3D"mceImageBlockContainer" align=3D"center" id=
+=3D"b868"><div><!--[if !mso]><!--></div><a href=3D"https://www.nasa.gov/aeron=
+autics/award-winning-nasa-camera-revolutionizes-how-we-see-the-invisible/" st=
+yle=3D"display:block" target=3D"_blank" data-block-id=3D"868"><table align=3D=
+"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" styl=
+e=3D"border-collapse:separate;margin:0;vertical-align:top;max-width:100%;widt=
+h:100%;height:auto" role=3D"presentation" data-testid=3D"image-868"><tbody><t=
+r><td style=3D"border:0;border-radius:0;margin:0" valign=3D"top"><img alt=3D"=
+" src=3D"https://mcusercontent.com/61bed78dd79f42ab35ef27185/images/e6759767-=
+9be5-f65b-2a66-eda538cbfee1.jpg" width=3D"298" height=3D"auto" style=3D"displ=
+ay:block;max-width:100%;height:auto;border-radius:0" class=3D"imageDropZone m=
+ceImage"></td></tr></tbody></table></a><div><!--<![endif]--></div><div>
+<!--[if mso]>
+<a href=3D"https://www.nasa.gov/aeronautics/award-winning-nasa-camera-revolut=
+ionizes-how-we-see-the-invisible/"><span class=3D"mceImageBorder" style=3D"bo=
+rder:0;border-width:2px;vertical-align:top;margin:0"><img role=3D"presentatio=
+n" class=3D"imageDropZone mceImage" src=3D"https://mcusercontent.com/61bed78d=
+d79f42ab35ef27185/images/e6759767-9be5-f65b-2a66-eda538cbfee1.jpg" alt=3D"" w=
+idth=3D"298" height=3D"auto" style=3D"display:block;max-width:298px;width:298=
+px;height:auto"/></span></a>
+<![endif]-->
+</div></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody><=
+/table></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody>=
+</table></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody=
+></table></td></tr></tbody></table></td></tr><tr><td valign=3D"top" class=3D"=
+mceGutterContainer" id=3D"gutterContainerId-847"><table border=3D"0" cellpadd=
+ing=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"border-collapse:separate"=
+ role=3D"presentation"><tbody><tr><td style=3D"padding-top:8px;padding-bottom=
+:8px;padding-right:0;padding-left:0;border:0;border-radius:0" valign=3D"top" =
+class=3D"mceLayoutContainer" id=3D"b847"><table align=3D"center" border=3D"0"=
+ cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation" dat=
+a-block-id=3D"847" id=3D"section_03b7a78ca094c8f705c6aa6c8ebc5123" class=3D"m=
+ceLayout"><tbody><tr class=3D"mceRow"><td style=3D"background-position:center=
+;background-repeat:no-repeat;background-size:cover" valign=3D"top"><table bor=
+der=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presenta=
+tion"><tbody><tr><td valign=3D"top" class=3D"mceColumn" id=3D"mceColumnId--34=
+" data-block-id=3D"-34" colspan=3D"12" width=3D"100%"><table border=3D"0" cel=
+lpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation"><tbody>=
+<tr><td style=3D"border:0;border-radius:0" valign=3D"top" align=3D"center" id=
+=3D"b-13"><table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" width=3D"100%" role=3D"presentation" data-block-id=3D"-13"><tbody><tr =
+class=3D"mceRow"><td style=3D"background-position:center;background-repeat:no=
+-repeat;background-size:cover" valign=3D"top"><table border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation"><tbody><tr><td =
+valign=3D"top" class=3D"mceColumn" id=3D"mceColumnId--46" data-block-id=3D"-4=
+6" colspan=3D"12" width=3D"100%"><table border=3D"0" cellpadding=3D"0" cellsp=
+acing=3D"0" width=3D"100%" role=3D"presentation"><tbody><tr><td style=3D"bord=
+er:0;border-radius:0" valign=3D"top" id=3D"b846"><table align=3D"center" bord=
+er=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentat=
+ion" data-block-id=3D"846"><tbody><tr class=3D"mceRow"><td style=3D"backgroun=
+d-position:center;background-repeat:no-repeat;background-size:cover;padding-t=
+op:0px;padding-bottom:0px" valign=3D"top"><table border=3D"0" cellpadding=3D"=
+0" cellspacing=3D"24" width=3D"100%" style=3D"table-layout:fixed" role=3D"pre=
+sentation"><colgroup><col span=3D"1" width=3D"8.333333333333332%"><col span=
+=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=3D"8.33333333333333=
+2%"><col span=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=3D"8.3=
+33333333333332%"><col span=3D"1" width=3D"8.333333333333332%"><col span=3D"1"=
+ width=3D"8.333333333333332%"><col span=3D"1" width=3D"8.333333333333332%"><c=
+ol span=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=3D"8.3333333=
+33333332%"><col span=3D"1" width=3D"8.333333333333332%"><col span=3D"1" width=
+=3D"8.333333333333332%"></colgroup><tbody><tr><td style=3D"padding-top:0;padd=
+ing-bottom:0" valign=3D"top" class=3D"mceColumn" id=3D"mceColumnId-845" data-=
+block-id=3D"845" colspan=3D"6" width=3D"50%"><table border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation"><tbody><tr><td =
+style=3D"background-color:transparent;padding-top:24px;padding-bottom:12px;pa=
+dding-right:12px;padding-left:0;border:0;border-radius:0" valign=3D"top" clas=
+s=3D"mceButtonBlockContainer" align=3D"center" id=3D"b867"><div><!--[if !mso]=
+><!--></div><table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacin=
+g=3D"0" role=3D"presentation" data-block-id=3D"867" class=3D"mceButtonContain=
+er"><tbody><tr class=3D"mceStandardButton"><td style=3D"background-color:#088=
+ecb;border-radius:4px;text-align:center" valign=3D"top" class=3D"mceButton"><=
+a href=3D"https://www.nasa.gov/aeronautics/award-winning-nasa-camera-revoluti=
+onizes-how-we-see-the-invisible/" target=3D"_blank" class=3D"mceButtonLink" s=
+tyle=3D"background-color:#088ecb;border-radius:4px;border:2px solid #5365ae;c=
+olor:#ffffff;display:block;font-family:'Open Sans', 'Helvetica Neue', Helveti=
+ca, Arial, sans-serif;font-size:18px;font-weight:bold;font-style:normal;paddi=
+ng:16px 16px;text-decoration:none;text-align:center;direction:ltr;letter-spac=
+ing:0px" rel=3D"noreferrer">High Level Overview</a></td></tr></tbody></table>=
+<div><!--<![endif]--></div><table align=3D"center" border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" role=3D"presentation" data-block-id=3D"867" class=3D=
+"mceButtonContainer"><tbody><tr>
+<!--[if mso]>
+<td align=3D"center">
+<v:roundrect xmlns:v=3D"urn:schemas-microsoft-com:vml"
+xmlns:w=3D"urn:schemas-microsoft-com:office:word"
+href=3D"https://www.nasa.gov/aeronautics/award-winning-nasa-camera-revolution=
+izes-how-we-see-the-invisible/"
+style=3D"v-text-anchor:middle; width:218.94px; height:60.5px;"
+arcsize=3D"2%"
+strokecolor=3D"#5365ae"
+strokeweight=3D"2px"
+fillcolor=3D"#088ecb">
+<v:stroke dashstyle=3D"solid"/>
+<w:anchorlock />
+<center style=3D"
+color: #ffffff;
+display: block;
+font-family: 'Open Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+font-size: 18;
+font-style: normal;
+font-weight: bold;
+letter-spacing: 0px;
+text-decoration: none;
+text-align: center;
+direction: ltr;"
+>
+High Level Overview
+</center>
+</v:roundrect>
+</td>
+<![endif]-->
+</tr></tbody></table></td></tr></tbody></table></td><td style=3D"padding-top:=
+0;padding-bottom:0" valign=3D"top" class=3D"mceColumn" id=3D"mceColumnId-848"=
+ data-block-id=3D"848" colspan=3D"6" width=3D"50%"><table border=3D"0" cellpa=
+dding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation"><tbody><tr=
+><td style=3D"background-color:transparent;padding-top:24px;padding-bottom:12=
+px;padding-right:12px;padding-left:0;border:0;border-radius:0" valign=3D"top"=
+ class=3D"mceButtonBlockContainer" align=3D"center" id=3D"b610"><div><!--[if =
+!mso]><!--></div><table align=3D"center" border=3D"0" cellpadding=3D"0" cells=
+pacing=3D"0" role=3D"presentation" data-block-id=3D"610" class=3D"mceButtonCo=
+ntainer"><tbody><tr class=3D"mceStandardButton"><td style=3D"background-color=
+:#088ecb;border-radius:4px;text-align:center" valign=3D"top" class=3D"mceButt=
+on"><a href=3D"https://www.mdpi.com/2226-4310/11/8/603" target=3D"_blank" cla=
+ss=3D"mceButtonLink" style=3D"background-color:#088ecb;border-radius:4px;bord=
+er:2px solid #5365ae;color:#ffffff;display:block;font-family:'Open Sans', 'He=
+lvetica Neue', Helvetica, Arial, sans-serif;font-size:18px;font-weight:bold;f=
+ont-style:normal;padding:16px 16px;text-decoration:none;text-align:center;dir=
+ection:ltr;letter-spacing:0px" rel=3D"noreferrer">Journal Article</a></td></t=
+r></tbody></table><div><!--<![endif]--></div><table align=3D"center" border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" data-block-i=
+d=3D"610" class=3D"mceButtonContainer"><tbody><tr>
+<!--[if mso]>
+<td align=3D"center">
+<v:roundrect xmlns:v=3D"urn:schemas-microsoft-com:vml"
+xmlns:w=3D"urn:schemas-microsoft-com:office:word"
+href=3D"https://www.mdpi.com/2226-4310/11/8/603"
+style=3D"v-text-anchor:middle; width:165.27px; height:60.5px;"
+arcsize=3D"2%"
+strokecolor=3D"#5365ae"
+strokeweight=3D"2px"
+fillcolor=3D"#088ecb">
+<v:stroke dashstyle=3D"solid"/>
+<w:anchorlock />
+<center style=3D"
+color: #ffffff;
+display: block;
+font-family: 'Open Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+font-size: 18;
+font-style: normal;
+font-weight: bold;
+letter-spacing: 0px;
+text-decoration: none;
+text-align: center;
+direction: ltr;"
+>
+Journal Article
+</center>
+</v:roundrect>
+</td>
+<![endif]-->
+</tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table></td=
+></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table></t=
+d></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table></=
+td></tr></tbody></table></td></tr></tbody></table></td></tr><tr><td style=3D"=
+border:0;border-radius:0" valign=3D"top" id=3D"b595"><div data-block-id=3D"59=
+5" class=3D"mceCode"><div style=3D"background-color:rgb(249,161,27);display:i=
+nline-block;width:25%;height:8px;margin:0px;padding:0px">=C2=A0</div><div sty=
+le=3D"background-color:rgb(220,28,73);display:inline-block;width:25%;height:8=
+px;margin:0px;padding:0px">=C2=A0</div><div style=3D"background-color:rgb(68,=
+86,166);display:inline-block;width:25%;height:8px;margin:0px;padding:0px">=C2=
+=A0</div><div style=3D"background-color:rgb(8,142,203);display:inline-block;w=
+idth:25%;height:8px;margin:0px;padding:0px">=C2=A0</div></div></td></tr><tr><=
+td valign=3D"top" class=3D"mceGutterContainer" id=3D"gutterContainerId-833"><=
+table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" style=
+=3D"border-collapse:separate" role=3D"presentation"><tbody><tr><td style=3D"p=
+adding-top:8px;padding-bottom:8px;padding-right:0;padding-left:0;border:0;bor=
+der-radius:0" valign=3D"top" class=3D"mceLayoutContainer" id=3D"b833"><table =
+align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"10=
+0%" role=3D"presentation" data-block-id=3D"833" id=3D"section_5a84d530eaa9be2=
+b34323d2aa1f828c6" class=3D"mceLayout"><tbody><tr class=3D"mceRow"><td style=
+=3D"background-position:center;background-repeat:no-repeat;background-size:co=
+ver" valign=3D"top"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" w=
+idth=3D"100%" role=3D"presentation"><tbody><tr><td valign=3D"top" class=3D"mc=
+eColumn" id=3D"mceColumnId--32" data-block-id=3D"-32" colspan=3D"12" width=3D=
+"100%"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%"=
+ role=3D"presentation"><tbody><tr><td style=3D"border:0;border-radius:0" vali=
+gn=3D"top" align=3D"center" id=3D"b-9"><table align=3D"center" border=3D"0" c=
+ellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation" data-=
+block-id=3D"-9"><tbody><tr class=3D"mceRow"><td style=3D"background-position:=
+center;background-repeat:no-repeat;background-size:cover" valign=3D"top"><tab=
+le border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"pr=
+esentation"><tbody><tr><td valign=3D"top" class=3D"mceColumn" id=3D"mceColumn=
+Id--44" data-block-id=3D"-44" colspan=3D"12" width=3D"100%"><table border=3D"=
+0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation"><=
+tbody><tr><td style=3D"border:0;border-radius:0" valign=3D"top" id=3D"b832"><=
+table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%" role=3D"presentation" data-block-id=3D"832"><tbody><tr class=3D"mce=
+Row"><td style=3D"background-position:center;background-repeat:no-repeat;back=
+ground-size:cover" valign=3D"top"><table border=3D"0" cellpadding=3D"0" cells=
+pacing=3D"24" width=3D"100%" role=3D"presentation"><tbody><tr><td style=3D"pa=
+dding-top:0;padding-bottom:0" valign=3D"top" class=3D"mceColumn" id=3D"mceCol=
+umnId-831" data-block-id=3D"831" colspan=3D"12" width=3D"100%"><table border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentatio=
+n"><tbody><tr><td style=3D"padding-top:0;padding-bottom:0;padding-right:0;pad=
+ding-left:0" valign=3D"top" class=3D"mceGutterContainer" id=3D"gutterContaine=
+rId-605"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100=
+%" style=3D"border-collapse:separate" role=3D"presentation"><tbody><tr><td st=
+yle=3D"padding-top:0;padding-bottom:0;padding-right:0;padding-left:0;border:0=
+;border-radius:0" valign=3D"top" id=3D"b605"><table width=3D"100%" style=3D"b=
+order:0;background-color:#ffffff;border-radius:0;border-collapse:separate"><t=
+body><tr><td style=3D"padding-left:12px;padding-right:12px;padding-top:0;padd=
+ing-bottom:12px" class=3D"mceTextBlockContainer"><div data-block-id=3D"605" c=
+lass=3D"mceText" id=3D"d605" style=3D"width:100%"><h3 class=3D"last-child"><a=
+ href=3D"https://www.imatest.com/follow-us/" target=3D"_blank" style=3D"color=
+: #000000;"><strong><span style=3D"font-family: 'Open Sans', 'Helvetica Neue'=
+, Helvetica, Arial, sans-serif">Follow Us</span></strong></a></h3></div></td>=
+</tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table></td=
+></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table></t=
+d></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table></=
+td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table><=
+/td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table>=
+<table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" widt=
+h=3D"100%" role=3D"presentation" data-block-id=3D"5"><tbody><tr class=3D"mceR=
+ow"><td style=3D"background-color:#ffffff;background-position:center;backgrou=
+nd-repeat:no-repeat;background-size:cover" valign=3D"top"><table border=3D"0"=
+ cellpadding=3D"0" cellspacing=3D"24" width=3D"100%" role=3D"presentation"><t=
+body></tbody></table></td></tr></tbody></table><table align=3D"center" border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentatio=
+n" data-block-id=3D"13"><tbody><tr class=3D"mceRow"><td style=3D"background-p=
+osition:center;background-repeat:no-repeat;background-size:cover;padding-top:=
+0px;padding-bottom:0px" valign=3D"top"><table border=3D"0" cellpadding=3D"0" =
+cellspacing=3D"24" width=3D"100%" role=3D"presentation"><tbody></tbody></tabl=
+e></td></tr></tbody></table><table align=3D"center" border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation" data-block-id=
+=3D"20"><tbody><tr class=3D"mceRow"><td style=3D"background-position:center;b=
+ackground-repeat:no-repeat;background-size:cover;padding-top:0px;padding-bott=
+om:0px" valign=3D"top"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"2=
+4" width=3D"100%" role=3D"presentation"><tbody></tbody></table></td></tr></tb=
+ody></table><table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacin=
+g=3D"0" width=3D"100%" role=3D"presentation" data-block-id=3D"22"><tbody><tr =
+class=3D"mceRow"><td style=3D"background-color:#ffffff;background-position:ce=
+nter;background-repeat:no-repeat;background-size:cover" valign=3D"top"><table=
+ border=3D"0" cellpadding=3D"0" cellspacing=3D"24" width=3D"100%" role=3D"pre=
+sentation"><tbody></tbody></table></td></tr></tbody></table><table align=3D"c=
+enter" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=
+=3D"presentation" data-block-id=3D"30"><tbody><tr class=3D"mceRow"><td style=
+=3D"background-position:center;background-repeat:no-repeat;background-size:co=
+ver;padding-top:0px;padding-bottom:0px" valign=3D"top"><table border=3D"0" ce=
+llpadding=3D"0" cellspacing=3D"24" width=3D"100%" role=3D"presentation"><tbod=
+y></tbody></table></td></tr></tbody></table><table align=3D"center" border=3D=
+"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation" =
+data-block-id=3D"33"><tbody><tr class=3D"mceRow"><td style=3D"background-colo=
+r:#ffffff;background-position:center;background-repeat:no-repeat;background-s=
+ize:cover" valign=3D"top"><table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"24" width=3D"100%" role=3D"presentation"><tbody></tbody></table></td></tr=
+></tbody></table><table align=3D"center" border=3D"0" cellpadding=3D"0" cells=
+pacing=3D"0" width=3D"100%" role=3D"presentation" data-block-id=3D"41"><tbody=
+><tr class=3D"mceRow"><td style=3D"background-position:center;background-repe=
+at:no-repeat;background-size:cover;padding-top:0px;padding-bottom:0px" valign=
+=3D"top"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"24" width=3D"10=
+0%" role=3D"presentation"><tbody></tbody></table></td></tr></tbody></table><t=
+able align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%" role=3D"presentation" data-block-id=3D"47"><tbody><tr class=3D"mceR=
+ow"><td style=3D"background-color:#ffffff;background-position:center;backgrou=
+nd-repeat:no-repeat;background-size:cover" valign=3D"top"><table border=3D"0"=
+ cellpadding=3D"0" cellspacing=3D"24" width=3D"100%" role=3D"presentation"><t=
+body></tbody></table></td></tr></tbody></table><table align=3D"center" border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentatio=
+n" data-block-id=3D"55"><tbody><tr class=3D"mceRow"><td style=3D"background-p=
+osition:center;background-repeat:no-repeat;background-size:cover;padding-top:=
+0px;padding-bottom:0px" valign=3D"top"><table border=3D"0" cellpadding=3D"0" =
+cellspacing=3D"24" width=3D"100%" role=3D"presentation"><tbody></tbody></tabl=
+e></td></tr></tbody></table><table align=3D"center" border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation" data-block-id=
+=3D"58"><tbody><tr class=3D"mceRow"><td style=3D"background-color:#333333;bac=
+kground-position:center;background-repeat:no-repeat;background-size:cover" va=
+lign=3D"top"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"24" width=
+=3D"100%" role=3D"presentation"><tbody></tbody></table></td></tr></tbody></ta=
+ble><table align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" =
+width=3D"100%" role=3D"presentation" data-block-id=3D"63"><tbody><tr class=3D=
+"mceRow"><td style=3D"background-position:center;background-repeat:no-repeat;=
+background-size:cover" valign=3D"top"><table border=3D"0" cellpadding=3D"0" c=
+ellspacing=3D"0" width=3D"100%" role=3D"presentation"><tbody><tr><td style=3D=
+"padding-top:0;padding-bottom:0" valign=3D"top" class=3D"mceColumn" id=3D"mce=
+ColumnId--29" data-block-id=3D"-29" colspan=3D"12" width=3D"100%"><table bord=
+er=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentat=
+ion"><tbody><tr><td style=3D"padding-top:0;padding-bottom:0;padding-right:0;p=
+adding-left:0" valign=3D"top" class=3D"mceGutterContainer" id=3D"gutterContai=
+nerId-468"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"1=
+00%" style=3D"border-collapse:separate" role=3D"presentation"><tbody><tr><td =
+style=3D"padding-top:0;padding-bottom:0;padding-right:0;padding-left:0;border=
+:0;border-radius:0" valign=3D"top" id=3D"b468"><table width=3D"100%" style=3D=
+"border:0;background-color:#ffffff;border-radius:0;border-collapse:separate">=
+<tbody><tr><td style=3D"padding-left:0;padding-right:0;padding-top:0;padding-=
+bottom:0" class=3D"mceTextBlockContainer"><div data-block-id=3D"468" class=3D=
+"mceText" id=3D"d468" style=3D"width:100%"><table style=3D"width:100%" border=
+=3D"0" class=3D"last-child"><tbody><tr><td colspan=3D"1" rowspan=3D"1" style=
+=3D"background-color: rgb(255,255,255); background-position: center center; b=
+ackground-repeat: no-repeat; background-size: cover; padding-top: 0px; paddin=
+g-bottom: 0px; text-align: center;"><table style=3D"margin-left:auto; margin-=
+right:auto;margin-top:10px;" border=3D"0" cellspacing=3D"0" cellpadding=3D"0"=
+ class=3D"mceSocialFollowBlock"><tbody><tr><td colspan=3D"1" rowspan=3D"1" va=
+lign=3D"middle"><table style=3D"display: inline; float: left;" border=3D"0" c=
+ellspacing=3D"0" cellpadding=3D"0"><tbody><tr><td colspan=3D"1" rowspan=3D"1"=
+ style=3D"padding: 3px 12px;" valign=3D"top" width=3D"40" class=3D"mceSocialF=
+ollowIcon"><p><a href=3D"https://www.linkedin.com/company/imatest/mycompany/"=
+ target=3D"_blank"><span style=3D"background-color: rgb(255, 255, 255)"><img =
+src=3D"https://cdn-images.mailchimp.com/icons/social-block-v3/block-icons-v3/=
+linkedin-filled-dark-40.png" alt=3D"LinkedIn icon" style=3D"max-width: 100%;"=
+ width=3D"40" height=3D"40" class=3D"mceSocialFollowImage"></span></a></p></t=
+d></tr></tbody></table><table style=3D"display: inline; float: left;" border=
+=3D"0" cellspacing=3D"0" cellpadding=3D"0"><tbody><tr><td colspan=3D"1" rowsp=
+an=3D"1" style=3D"padding: 3px 12px;" valign=3D"top" width=3D"40" class=3D"mc=
+eSocialFollowIcon"><p><a href=3D"https://bsky.app/profile/imatest.bsky.social=
+" target=3D"_blank"><span style=3D"background-color: rgb(255, 255, 255)"><img=
+ src=3D"https://mcusercontent.com/61bed78dd79f42ab35ef27185/images/0124ca4c-9=
+5c2-182b-ac3e-929630248790.png" alt=3D"BlueSky icon" style=3D"max-width: 100%=
+;" width=3D"40" height=3D"40" class=3D"mceSocialFollowImage"></span></a></p><=
+/td></tr></tbody></table><table style=3D"display: inline; float: left;" borde=
+r=3D"0" cellspacing=3D"0" cellpadding=3D"0"><tbody><tr><td colspan=3D"1" rows=
+pan=3D"1" style=3D"padding: 3px 12px;" valign=3D"top" width=3D"40" class=3D"m=
+ceSocialFollowIcon"><p><a href=3D"https://mstdn.social/@imatest" target=3D"_b=
+lank"><span style=3D"background-color: rgb(255, 255, 255)"><img src=3D"https:=
+//mcusercontent.com/61bed78dd79f42ab35ef27185/images/15dd8065-be3f-7492-7fdb-=
+724e16514279.png" alt=3D"BlueSky icon" style=3D"max-width: 100%;" width=3D"40=
+" height=3D"40" class=3D"mceSocialFollowImage"></span></a></p></td></tr></tbo=
+dy></table><table style=3D"display: inline; float: left;" border=3D"0" cellsp=
+acing=3D"0" cellpadding=3D"0"><tbody><tr><td colspan=3D"1" rowspan=3D"1" styl=
+e=3D"padding: 3px 12px;" valign=3D"top" width=3D"40" class=3D"mceSocialFollow=
+Icon"><p><a href=3D"https://www.facebook.com/imatest/" target=3D"_blank"><spa=
+n style=3D"background-color: rgb(255, 255, 255)"><img src=3D"https://cdn-imag=
+es.mailchimp.com/icons/social-block-v3/block-icons-v3/facebook-filled-dark-40=
+.png" alt=3D"Facebook icon" style=3D"max-width: 100%;" width=3D"40" height=3D=
+"40" class=3D"mceSocialFollowImage"></span></a></p></td></tr></tbody></table>=
+<table style=3D"display: inline; float: left;" border=3D"0" cellspacing=3D"0"=
+ cellpadding=3D"0"><tbody><tr><td colspan=3D"1" rowspan=3D"1" style=3D"paddin=
+g: 3px 12px;" valign=3D"top" width=3D"40" class=3D"mceSocialFollowIcon"><p><a=
+ href=3D"https://www.instagram.com/imatestllc/?hl=3Den" target=3D"_blank"><sp=
+an style=3D"background-color: rgb(255, 255, 255)"><img src=3D"https://cdn-ima=
+ges.mailchimp.com/icons/social-block-v3/block-icons-v3/instagram-filled-dark-=
+40.png" alt=3D"Instagram icon" style=3D"max-width: 100%;" width=3D"40" height=
+=3D"40" class=3D"mceSocialFollowImage"></span></a></p></td></tr></tbody></tab=
+le><table style=3D"display: inline; float: left;" border=3D"0" cellspacing=3D=
+"0" cellpadding=3D"0"><tbody><tr><td colspan=3D"1" rowspan=3D"1" style=3D"pad=
+ding: 3px 12px;" valign=3D"top" width=3D"40" class=3D"mceSocialFollowIcon"><p=
+><a href=3D"https://threads.net/@imatestllc" target=3D"_blank"><span style=3D=
+"background-color: rgb(255, 255, 255)"><img src=3D"https://cdn-images.mailchi=
+mp.com/icons/social-block-v3/block-icons-v3/threads-filled-dark-40.png" alt=
+=3D"Threads icon" style=3D"max-width: 100%;" width=3D"40" height=3D"40" class=
+=3D"mceSocialFollowImage"></span></a></p></td></tr></tbody></table><table sty=
+le=3D"display: inline; float: left;" border=3D"0" cellspacing=3D"0" cellpaddi=
+ng=3D"0"><tbody><tr><td colspan=3D"1" rowspan=3D"1" style=3D"padding: 3px 12p=
+x;" valign=3D"top" width=3D"40" class=3D"mceSocialFollowIcon"><p><a href=3D"h=
+ttps://www.tiktok.com/@imatestllc" target=3D"_blank"><span style=3D"backgroun=
+d-color: rgb(255, 255, 255)"><img src=3D"https://cdn-images.mailchimp.com/ico=
+ns/social-block-v3/block-icons-v3/tiktok-filled-dark-40.png" alt=3D"TikTok ic=
+on" style=3D"max-width: 100%;" width=3D"40" height=3D"40" class=3D"mceSocialF=
+ollowImage"></span></a></p></td></tr></tbody></table><table style=3D"display:=
+ inline; float: left;" border=3D"0" cellspacing=3D"0" cellpadding=3D"0"><tbod=
+y><tr><td colspan=3D"1" rowspan=3D"1" style=3D"padding: 3px 12px;" valign=3D"=
+top" width=3D"40" class=3D"mceSocialFollowIcon"><p><a href=3D"https://www.you=
+tube.com/c/ImatestLLC" target=3D"_blank"><span style=3D"background-color: rgb=
+(255, 255, 255)"><img src=3D"https://cdn-images.mailchimp.com/icons/social-bl=
+ock-v3/block-icons-v3/youtube-filled-dark-40.png" alt=3D"YouTube icon" style=
+=3D"max-width: 100%;" width=3D"40" height=3D"40" class=3D"mceSocialFollowImag=
+e"></span></a></p></td></tr></tbody></table></td></tr></tbody></table></td></=
+tr></tbody></table></div></td></tr></tbody></table></td></tr></tbody></table>=
+</td></tr><tr><td style=3D"background-color:#ffffff;padding-top:0;padding-bot=
+tom:0;padding-right:0;padding-left:0;border:0;border-radius:0" valign=3D"top"=
+ class=3D"mceLayoutContainer" id=3D"b62"><table align=3D"center" border=3D"0"=
+ cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation" dat=
+a-block-id=3D"62" id=3D"section_f51702170435d5133990ee14e12153aa" class=3D"mc=
+eFooterSection"><tbody><tr class=3D"mceRow"><td style=3D"background-color:#ff=
+ffff;background-position:center;background-repeat:no-repeat;background-size:c=
+over;padding-top:0px;padding-bottom:0px" valign=3D"top"><table border=3D"0" c=
+ellpadding=3D"0" cellspacing=3D"12" width=3D"100%" role=3D"presentation"><tbo=
+dy><tr><td style=3D"padding-top:0;padding-bottom:0" valign=3D"top" class=3D"m=
+ceColumn" id=3D"mceColumnId--3" data-block-id=3D"-3" colspan=3D"12" width=3D"=
+100%"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" =
+role=3D"presentation"><tbody><tr><td style=3D"background-color:#ffffff;paddin=
+g-top:12px;padding-bottom:12px;padding-right:0;padding-left:0;border:0;border=
+-radius:0" valign=3D"top" class=3D"mceImageBlockContainer" align=3D"center" i=
+d=3D"b59"><div><!--[if !mso]><!--></div><a href=3D"https://www.imatest.com" s=
+tyle=3D"display:block" target=3D"_blank" data-block-id=3D"59"><table align=3D=
+"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"43%" style=
+=3D"border-collapse:separate;margin:0;vertical-align:top;max-width:43%;width:=
+43%;height:auto" role=3D"presentation" data-testid=3D"image-59"><tbody><tr><t=
+d style=3D"border:0;border-radius:0;margin:0" valign=3D"top"><img alt=3D"" sr=
+c=3D"https://mcusercontent.com/61bed78dd79f42ab35ef27185/images/da0edcd9-abf8=
+-783f-c237-d9a1ee23f5c6.png" width=3D"283.8" height=3D"auto" style=3D"display=
+:block;max-width:100%;height:auto;border-radius:0" class=3D"imageDropZone mce=
+Logo"></td></tr></tbody></table></a><div><!--<![endif]--></div><div>
+<!--[if mso]>
+<a href=3D"https://www.imatest.com"><span class=3D"mceImageBorder" style=3D"b=
+order:0;border-width:2px;vertical-align:top;margin:0"><img role=3D"presentati=
+on" class=3D"imageDropZone mceLogo" src=3D"https://mcusercontent.com/61bed78d=
+d79f42ab35ef27185/images/da0edcd9-abf8-783f-c237-d9a1ee23f5c6.png" alt=3D"" w=
+idth=3D"283.8" height=3D"auto" style=3D"display:block;max-width:283.8px;width=
+:283.8px;height:auto"/></span></a>
+<![endif]-->
+</div></td></tr><tr><td style=3D"padding-top:0;padding-bottom:0;padding-right=
+:0;padding-left:0" valign=3D"top" class=3D"mceGutterContainer" id=3D"gutterCo=
+ntainerId-60"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%" style=3D"border-collapse:separate" role=3D"presentation"><tbody><tr=
+><td style=3D"padding-top:0;padding-bottom:0;padding-right:0;padding-left:0;b=
+order:0;border-radius:0" valign=3D"top" align=3D"center" id=3D"b60"><table wi=
+dth=3D"100%" style=3D"border:0;background-color:transparent;border-radius:0;b=
+order-collapse:separate"><tbody><tr><td style=3D"padding-left:16px;padding-ri=
+ght:16px;padding-top:12px;padding-bottom:0" class=3D"mceTextBlockContainer"><=
+div data-block-id=3D"60" class=3D"mceText" id=3D"d60" style=3D"display:inline=
+-block;width:100%"><p><strong><span style=3D"color:#000000;"><span style=3D"f=
+ont-size: 8pt"> Copyright =C2=A9 2026 Imatest LLC, All rights reserved.</span=
+></span></strong><span style=3D"color:#000000;"><span style=3D"font-size: 8pt=
+"><br>You are receiving this email because you have subscribed to one of our =
+email lists by filling out a form on the website.</span></span></p><table><tb=
+ody><tr><td colspan=3D"1" rowspan=3D"1" width=3D"314" class=3D"text-align: le=
+ft"><p style=3D"line-height: 1; mso-line-height-alt: 100%;"><br></p><p style=
+=3D"line-height: 1; mso-line-height-alt: 100%; text-align: left;"><span style=
+=3D"color:#000000;"><span style=3D"font-size: 11px">Imatest LLC<br>2525=C2=A0=
+Frontier=C2=A0Ave, Suite=C2=A0B<br>Boulder,=C2=A0CO=C2=A080301</span></span><=
+/p><p style=3D"line-height: 1; mso-line-height-alt: 100%; text-align: left;">=
+<a href=3D"https://www.imatest.com/" target=3D"_blank" style=3D"color: #00000=
+0;"><span style=3D"font-size: 11px">www.imatest.com</span></a></p><p style=3D=
+"line-height: 1; mso-line-height-alt: 100%; text-align: left;"><a href=3D"htt=
+ps://imatest.us1.list-manage.com/vcard?u=3D61bed78dd79f42ab35ef27185&id=3D3bd=
+89baab7" style=3D"color: #000000;"><span style=3D"font-size: 10px">Add us to =
+your address book</span></a><span style=3D"color:#000000;"> </span></p></td><=
+td colspan=3D"1" rowspan=3D"1" width=3D"314"><p style=3D"text-align: left;"><=
+span style=3D"color:#000000;"><br><span style=3D"font-size: 13px">Want to cha=
+nge how you receive these emails?</span></span></p><p style=3D"text-align: le=
+ft;"><span style=3D"color:#000000;"><br><span style=3D"font-size: 11px">You c=
+an=C2=A0</span></span><a href=3D"https://imatest.us1.list-manage.com/profile?=
+u=3D61bed78dd79f42ab35ef27185&id=3D3bd89baab7&e=3D[UNIQID]&c=3Dcf71f85edd" st=
+yle=3D"color: #000000;"><span style=3D"font-size: 11px">update your preferenc=
+es</span></a><span style=3D"color:#000000;"><span style=3D"font-size: 11px">=
+=C2=A0or=C2=A0</span></span><a href=3D"https://imatest.us1.list-manage.com/un=
+subscribe?u=3D61bed78dd79f42ab35ef27185&id=3D3bd89baab7&e=3D[UNIQID]&c=3Dcf71=
+f85edd" style=3D"color: #000000;"><span style=3D"font-size: 11px">unsubscribe=
+ from this list</span></a><span style=3D"color:#000000;"><span style=3D"font-=
+size: 11px">.</span> </span></p></td></tr></tbody></table><p class=3D"last-ch=
+ild"><br></p></div></td></tr></tbody></table></td></tr></tbody></table></td><=
+/tr><tr><td style=3D"border:0;border-radius:0" valign=3D"top" class=3D"mceLay=
+outContainer" align=3D"center" id=3D"b-2"><table align=3D"center" border=3D"0=
+" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" role=3D"presentation" da=
+ta-block-id=3D"-2"><tbody><tr class=3D"mceRow"><td style=3D"background-positi=
+on:center;background-repeat:no-repeat;background-size:cover;padding-top:0px;p=
+adding-bottom:0px" valign=3D"top"><table border=3D"0" cellpadding=3D"0" cells=
+pacing=3D"24" width=3D"100%" role=3D"presentation"><tbody></tbody></table></t=
+d></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table></=
+td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table><=
+/td></tr></tbody></table></td></tr></tbody></table><!--[if (gte mso 9)|(IE)]>=
+</td></tr></table><![endif]--></td></tr></tbody></table>
+</td>
+</tr>
+</tbody></table>
+</center>
+            <center>
+                <br>
+                <br>
+                <br>
+                <br>
+                <br>
+                <br>
+                <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%" id=3D"canspamBarWrapper" style=3D"background-color:#FFFFFF; border-=
+top:1px solid #E5E5E5;">
+                    <tr>
+                        <td align=3D"center" valign=3D"top" style=3D"padding-=
+top:20px; padding-bottom:20px;">
+                            <table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" id=3D"canspamBar">
+                                <tr>
+                                    <td align=3D"center" valign=3D"top" style=
+=3D"color:#606060; font-family:Helvetica, Arial, sans-serif; font-size:11px; =
+line-height:150%; padding-right:20px; padding-bottom:5px; padding-left:20px; =
+text-align:center;">
+                                        This email was sent to <a href=3D"mai=
+lto:&lt;&lt;*Email Address&gt;&gt;" target=3D"_blank" style=3D"color:#404040 =
+!important;">&lt;&lt;*Email Address>></a>
+                                        <br>
+                                        <a href=3D"https://imatest.us1.list-m=
+anage.com/about?u=3D61bed78dd79f42ab35ef27185&id=3D3bd89baab7&e=3D[UNIQID]&c=
+=3De6723ca321" target=3D"_blank" style=3D"color:#404040 !important;"><em>why =
+did I get this?</em></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href=3D"https://imatest.us=
+1.list-manage.com/unsubscribe?u=3D61bed78dd79f42ab35ef27185&id=3D3bd89baab7&t=
+=3Db&e=3D[UNIQID]&c=3De6723ca321" style=3D"color:#404040 !important;">unsubsc=
+ribe from this list</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href=3D"https://imatest.us1=
+.list-manage.com/profile?u=3D61bed78dd79f42ab35ef27185&id=3D3bd89baab7&e=3D[U=
+NIQID]&c=3De6723ca321" style=3D"color:#404040 !important;">update subscriptio=
+n preferences</a>
+                                        <br>
+                                        imatest &middot; 2525 Frontier Ave &m=
+iddot; Boulder, CO 80301 &middot; USA
+                                        <br>
+                                        <br>
+                                       =20
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+                <style type=3D"text/css">
+                    @media only screen and (max-width: 480px){
+                        table#canspamBar td{font-size:14px !important;}
+                        table#canspamBar td a{display:block !important; margi=
+n-top:10px !important;}
+                    }
+                </style>
+            </center></body>    </body> </html>

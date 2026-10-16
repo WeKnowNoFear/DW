@@ -1,0 +1,119 @@
+Return-Path: <users-return-123032-archive-asf-public=cust-asf.ponee.io@spamassassin.apache.org>
+X-Original-To: archive-asf-public@cust-asf.ponee.io
+Delivered-To: archive-asf-public@cust-asf.ponee.io
+Received: from mxout1-he-de.apache.org (mxout1-he-de.apache.org [95.216.194.37])
+	by mx-eu-01.ponee.io (Postfix) with ESMTPS id 5AF3418063D
+	for <archive-asf-public@cust-asf.ponee.io>; Thu, 24 Sep 2020 17:55:09 +0200 (CEST)
+Received: from mail.apache.org (mailroute1-lw-us.apache.org [207.244.88.153])
+	by mxout1-he-de.apache.org (ASF Mail Server at mxout1-he-de.apache.org) with SMTP id 20C2364919
+	for <archive-asf-public@cust-asf.ponee.io>; Thu, 24 Sep 2020 15:55:06 +0000 (UTC)
+Received: (qmail 46073 invoked by uid 500); 24 Sep 2020 15:55:04 -0000
+Mailing-List: contact users-help@spamassassin.apache.org; run by ezmlm
+Precedence: bulk
+list-help: <mailto:users-help@spamassassin.apache.org>
+list-unsubscribe: <mailto:users-unsubscribe@spamassassin.apache.org>
+List-Post: <mailto:users@spamassassin.apache.org>
+List-Id: <users.spamassassin.apache.org>
+Delivered-To: mailing list users@spamassassin.apache.org
+Received: (qmail 46058 invoked by uid 99); 24 Sep 2020 15:55:03 -0000
+Received: from spamproc1-he-fi.apache.org (HELO spamproc1-he-fi.apache.org) (95.217.134.168)
+    by apache.org (qpsmtpd/0.29) with ESMTP; Thu, 24 Sep 2020 15:55:03 +0000
+Received: from localhost (localhost [127.0.0.1])
+	by spamproc1-he-fi.apache.org (ASF Mail Server at spamproc1-he-fi.apache.org) with ESMTP id 16150C0104
+	for <users@spamassassin.apache.org>; Thu, 24 Sep 2020 15:55:03 +0000 (UTC)
+X-Virus-Scanned: Debian amavisd-new at spamproc1-he-fi.apache.org
+X-Spam-Flag: NO
+X-Spam-Score: 0.1
+X-Spam-Level:
+X-Spam-Status: No, score=0.1 tagged_above=-999 required=6.31
+	tests=[DKIM_SIGNED=0.1, DKIM_VALID=-0.1, DKIM_VALID_AU=-0.1,
+	HTML_MESSAGE=0.2, SPF_PASS=-0.001, URIBL_BLOCKED=0.001]
+	autolearn=disabled
+Authentication-Results: spamproc1-he-fi.apache.org (amavisd-new);
+	dkim=pass (2048-bit key) header.d=lists.simkin.ca
+Received: from mx1-he-de.apache.org ([116.203.227.195])
+	by localhost (spamproc1-he-fi.apache.org [95.217.134.168]) (amavisd-new, port 10024)
+	with ESMTP id L_3iWW5ERd8j for <users@spamassassin.apache.org>;
+	Thu, 24 Sep 2020 15:55:01 +0000 (UTC)
+Received-SPF: Pass (mailfrom) identity=mailfrom; client-ip=2607:f040:1001:2::ff:2; helo=athena.simkin.ca; envelope-from=ahodgson@lists.simkin.ca; receiver=<UNKNOWN> 
+Received: from athena.simkin.ca (athena.simkin.ca [IPv6:2607:f040:1001:2::ff:2])
+	by mx1-he-de.apache.org (ASF Mail Server at mx1-he-de.apache.org) with ESMTPS id 82C027F981
+	for <users@spamassassin.apache.org>; Thu, 24 Sep 2020 15:55:01 +0000 (UTC)
+Received: from skynet.simkin.ca (node-1w7jr9sr73xr4ze19xwgjcteu.ipv6.telus.net [IPv6:2001:569:bce0:6400:fa75:a4ff:fe2f:92e6])
+	(using TLSv1.3 with cipher TLS_AES_256_GCM_SHA384 (256/256 bits)
+	 key-exchange X25519 server-signature ECDSA (P-384) server-digest SHA384)
+	(No client certificate requested)
+	by athena.simkin.ca (Postfix) with ESMTPSA id 62B0ADC696EB
+	for <users@spamassassin.apache.org>; Thu, 24 Sep 2020 08:54:59 -0700 (PDT)
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/simple; d=lists.simkin.ca;
+	s=athena; t=1600962899;
+	bh=OJVKLPJxyR2vCIco8ifqmyZe77/vgYxEyah7R1dq1Q4=;
+	h=Subject:From:To:Date:From:To:Subject:Date:Reply-To;
+	b=GHMqqkELc6WYvYWn8p8DnjYkOj5zBmO7ru9GA+hWuhPJXw7TcFa2s0QQa5B9PZh/S
+	 p9NjWhznqkuzSImiycIxmmnyznsCc7NlcQjp10Px0rsV4fi1SssloD5UUL5pFLEeV1
+	 APb13xZbwqHxJwofzVmnvo3BQPsJvjnl/iV5OCcEuAhaZdH5K14KHd49DrTCjnodI7
+	 0p25HhzDByucAXSLZyFvZoC3j5amcCRo3gqOzc8YYwqbQw+2+bzAVHi5xAzOMKvFcY
+	 M0Odhc8qS6ED2rv2ieU9f27aSXt5i1zHyazE6RrYlyDUm7EU4TZskSRtEnGxVQpQmE
+	 X6sOmEgOx3yLA==
+Received: from skynet.simkin.ca (skynet.simkin.ca [IPv6:::1])
+	by skynet.simkin.ca (Postfix) with ESMTP id D0B50105B1BBC
+	for <users@spamassassin.apache.org>; Thu, 24 Sep 2020 08:54:55 -0700 (PDT)
+Message-ID: <0450538ac403e934a181d8b06eb9def0144c0e50.camel@lists.simkin.ca>
+Subject: Re: SpamAssassin DKIM with Virtual Hosting
+From: Alan Hodgson <ahodgson@lists.simkin.ca>
+To: users@spamassassin.apache.org
+Date: Thu, 24 Sep 2020 08:54:55 -0700
+In-Reply-To: <20200924142506.2dc51c86@gumby.homeunix.com>
+References: <96ef9b8d-3e18-b2af-27bc-d063bdd9d167@malcolms.com>
+	 <20200924142506.2dc51c86@gumby.homeunix.com>
+Content-Type: multipart/alternative; boundary="=-djfnJmyHez3NP/3Y0sS0"
+X-PGP-Key: fp="EF82 6F8D A3BA A096 FFA3 05F2 A7A0 40A5 34E5 AA0B"; id="0x34E5AA0B"; get=<https://athena.simkin.ca/pgp/ahodgson.public.asc>
+User-Agent: Evolution 3.36.5 
+MIME-Version: 1.0
+
+
+--=-djfnJmyHez3NP/3Y0sS0
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: 7bit
+
+> 
+
+> > Or is there some criteria to determine which domain name
+> > should have the DKIM signature?  Is there a penalty score if one or
+> > the other is missing?
+> 
+> It's doesn't make much difference, unless there's a whitelist involved.
+
+If you publish a DMARC record, DMARC requires that the DKIM signing domain be
+aligned with the From: header domain in order to pass. SA doesn't currently
+check DMARC I don't think but lots of other receivers do.
+
+And even if you don't want to publish DMARC records now it's probably best
+practice to sign with the organizational domain of the From: header. A DKIM
+signature from an unrelated domain doesn't really say anything except that the
+message wasn't altered in transit.
+
+--=-djfnJmyHez3NP/3Y0sS0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<html dir=3D"ltr"><head></head><body style=3D"text-align:left; direction:lt=
+r;"><blockquote type=3D"cite" style=3D"margin:0 0 0 .8ex; border-left:2px #=
+729fcf solid;padding-left:1ex"><pre><br><br></pre><blockquote type=3D"cite"=
+ style=3D"margin:0 0 0 .8ex; border-left:2px #729fcf solid;padding-left:1ex=
+"><pre>Or is there some criteria to determine which domain name</pre><pre>s=
+hould have the DKIM signature?&nbsp; Is there a penalty score if one or</pr=
+e><pre>the other is missing?</pre></blockquote><pre><br></pre><pre>It's doe=
+sn't make much difference, unless there's a whitelist involved.</pre></bloc=
+kquote><pre><br></pre><div>If you publish a DMARC record, DMARC requires th=
+at the DKIM signing domain be aligned with the From: header domain in order=
+ to pass. SA doesn't currently check DMARC I don't think but lots of other =
+receivers do.</div><div><br></div><div>And even if you don't want to publis=
+h DMARC records now it's probably best practice to sign with the organizati=
+onal domain of the From: header. A DKIM signature from an unrelated domain =
+doesn't really say anything except that the message wasn't altered in trans=
+it.</div></body></html>
+
+--=-djfnJmyHez3NP/3Y0sS0--
+
+

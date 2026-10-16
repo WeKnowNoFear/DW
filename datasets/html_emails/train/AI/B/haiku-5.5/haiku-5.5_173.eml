@@ -1,0 +1,140 @@
+From: ОблакоСфера <noreply@oblakosfera.ru>
+To: customer@example.com
+Subject: Восстановление доступа к аккаунту ОблакоСфера
+Date: Sat, 10 Oct 2026 11:02:00 +0300
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!doctype html>
+<html lang="ru" xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+  <title>Восстановление доступа ОблакоСфера</title>
+  <!--[if !mso]><!-->
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <!--<![endif]-->
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style type="text/css">
+    #outlook a { padding: 0; }
+    body { margin: 0; padding: 0; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
+    table, td { border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
+    img { border: 0; height: auto; line-height: 100%; outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; }
+    p { display: block; margin: 13px 0; }
+  </style>
+  <!--[if !mso]><!-->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" type="text/css">
+  <style type="text/css">@import url(https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap);</style>
+  <!--<![endif]-->
+  <style type="text/css">
+    @media only screen and (max-width:480px) {
+      table.mj-full-width-mobile { width: 100% !important; }
+      td.mj-full-width-mobile { width: auto !important; }
+    }
+  </style>
+</head>
+<body style="background-color:#eef3fb; margin:0; padding:0;">
+  <div style="display:none;font-size:1px;color:#eef3fb;line-height:1px;max-height:0px;max-width:0px;opacity:0;overflow:hidden;">Ссылка для сброса пароля действует 1 час.</div>
+  <div style="background-color:#eef3fb;">
+    <div style="margin:0px auto;max-width:600px;">
+      <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width:100%;">
+        <tbody>
+          <tr>
+            <td style="direction:ltr;font-size:0px;padding:20px 0;text-align:center;">
+              <div class="mj-column-per-100" style="font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;">
+                <table border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%">
+                  <tr>
+                    <td align="center" style="font-size:0px;padding:10px 25px;word-break:break-word;">
+                      <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse:collapse;border-spacing:0px;">
+                        <tbody>
+                          <tr>
+                            <td style="width:64px;">
+                              <img height="auto" src="https://oblakosfera.ru/img/logo-64.png" alt="ОблакоСфера" style="border:0;display:block;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;" width="64">
+                            </td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </td>
+                  </tr>
+                </table>
+              </div>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div style="background:#ffffff;background-color:#ffffff;margin:0px auto;max-width:600px;">
+      <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="background:#ffffff;background-color:#ffffff;width:100%;">
+        <tbody>
+          <tr>
+            <td style="direction:ltr;font-size:0px;padding:20px 0;text-align:center;">
+              <div class="mj-column-per-100" style="font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;">
+                <table border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%">
+                  <tr>
+                    <td align="left" style="font-size:0px;padding:10px 25px;word-break:break-word;">
+                      <div style="font-family:Roboto, Arial, sans-serif;font-size:22px;font-weight:500;line-height:28px;text-align:left;color:#1d2433;">
+                        <h1 style="margin:0;font-size:22px;line-height:28px;font-weight:500;">Восстановление доступа</h1>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td align="left" style="font-size:0px;padding:10px 25px;word-break:break-word;">
+                      <div style="font-family:Roboto, Arial, sans-serif;font-size:15px;font-weight:400;line-height:22px;text-align:left;color:#3c4456;">
+                        <p style="margin:0;">Мы получили запрос на смену пароля для аккаунта, привязанного к адресу customer@example.com.</p>
+                        <p style="margin:12px 0 0 0;">Чтобы задать новый пароль, нажмите кнопку ниже. Ссылка действует 1 час, после этого её нужно будет запросить снова.</p>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td align="left" style="font-size:0px;padding:10px 25px 20px 25px;word-break:break-word;">
+                      <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse:separate;line-height:100%;">
+                        <tr>
+                          <td align="center" bgcolor="#2563eb" role="presentation" style="border:none;border-radius:6px;cursor:auto;background:#2563eb;" valign="middle">
+                            <a href="https://oblakosfera.ru/reset?token=8f3a1c" target="_blank" style="display:inline-block;background:#2563eb;color:#ffffff;font-family:Roboto, Arial, sans-serif;font-size:15px;font-weight:500;line-height:20px;margin:0;text-decoration:none;padding:12px 26px;border-radius:6px;">Задать новый пароль</a>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td align="left" style="font-size:0px;padding:0px 25px 10px 25px;word-break:break-word;">
+                      <div style="font-family:Roboto, Arial, sans-serif;font-size:13px;line-height:20px;color:#6b7385;">
+                        <p style="margin:0;">Если кнопка не работает, скопируйте адрес в браузер:<br><a href="https://oblakosfera.ru/reset?token=8f3a1c" style="color:#2563eb;word-break:break-all;">https://oblakosfera.ru/reset?token=8f3a1c</a></p>
+                        <p style="margin:12px 0 0 0;">Если вы не запрашивали смену пароля, просто проигнорируйте это письмо: доступ к аккаунту останется прежним.</p>
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+              </div>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div style="margin:0px auto;max-width:600px;">
+      <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width:100%;">
+        <tbody>
+          <tr>
+            <td style="direction:ltr;font-size:0px;padding:20px 0;text-align:center;">
+              <div class="mj-column-per-100" style="font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;">
+                <table border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%">
+                  <tr>
+                    <td align="center" style="font-size:0px;padding:10px 25px;word-break:break-word;">
+                      <div style="font-family:Roboto, Arial, sans-serif;font-size:12px;line-height:18px;text-align:center;color:#8a93a6;">
+                        ООО «ОблакоСфера» · 660049, г. Красноярск, пр. Мира, 33<br>
+                        Вопросы? Напишите в <a href="https://oblakosfera.ru/help" style="color:#2563eb;text-decoration:none;">службу поддержки</a>.
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+              </div>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</body>
+</html>

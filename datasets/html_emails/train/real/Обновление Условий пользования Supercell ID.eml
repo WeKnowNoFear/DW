@@ -1,0 +1,704 @@
+Delivered-To: sasacuvahin@gmail.com
+Received: by 2002:a05:6020:ca1b:b0:290:5e6e:3077 with SMTP id kk27csp1037188wdb;
+        Mon, 3 Jul 2023 06:06:01 -0700 (PDT)
+X-Google-Smtp-Source: APBJJlHjJuXVwfOtgezKw2Wx7pXW8zkrSuiEJuB2UglQz7Vq5/bMtZsGrca9qoV4c3zdtH0jsJ80
+X-Received: by 2002:a05:6a20:488:b0:114:7637:344f with SMTP id 8-20020a056a20048800b001147637344fmr11090124pzc.49.1688389560623;
+        Mon, 03 Jul 2023 06:06:00 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1688389560; cv=none;
+        d=google.com; s=arc-20160816;
+        b=NqxkLdrl0lLnf0pK1PSbvKskZiLfzhDMlAsWXrpyenDYx+rRg+oxTb7MutYhj2DvG0
+         giJoeNFycpd6QigjWDEQKgxEz1lYz9tB+JyCGY2jhvfJSUNDVfIgCsnw03qnfuvyVmZh
+         TFObb4g+1KHEWoludtox2AGvVaOCYCnRomDS2aewCSswnfTfNjrtWwDrPKZ1J5hIvAkk
+         p1uLN14sbwY5Mf2Au49GPwYY+MpmLbt/tkDx1h9UBU7ZuTTrtA3rip0+G9WkfOyMUXCS
+         dN0IVEEfLeabV67LnJOf40G3psipFOKYst48kUZGtypQHiWKzJy3FiR2iSr0Mg51cg57
+         Oi6g==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20160816;
+        h=list-unsubscribe:to:reply-to:subject:message-id:mime-version:from
+         :date:dkim-signature:dkim-signature;
+        bh=3TzKVGHiIkaNnnIszr4d5VnZ9MNDVk+FakSqvacqZPg=;
+        fh=F4FR988knycW6TVcWcVfQhGtjyXoN4OPttuW6CgDOnY=;
+        b=zvWRXPzfHaZLLLXfMklgeKZOnd2FPc6t6P6/ZgXLWoutKJHl/q0FIu2Z+SDXMNs4+u
+         SE/VW+bXZ6vzZ+Wyf5pLONS2N64FxzNog+Mju0bLj4mFXeZJ34umD4zfEsW0mr2r61R+
+         uS5UB4hAExly/ZxC+Zhu96kMayNdDUqKQ0uNSc3vp4gsT98HWsVairlGh9/eJD8rmfyF
+         vCQOxBkuIKmiHvLHlsCeBKdzZin5EyLuHVgjodeEduLLgo6Q+ZI62FTTaQoV+Cf1dkhQ
+         K/qr6BPpYmoY/xPrg1gc2iAvGaq7CuyyTLr4PWKmZMKa4fP0gh9NQ9Hy4j9XOjHbvNJB
+         jjmw==
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@news.supercell.com header.s=s1 header.b=eTHIDTH1;
+       dkim=pass header.i=@sendgrid.info header.s=smtpapi header.b=OqdhJd73;
+       spf=pass (google.com: domain of bounces+7743367-5c71-sasacuvahin=gmail.com@sg.news.supercell.com designates 168.245.53.145 as permitted sender) smtp.mailfrom="bounces+7743367-5c71-sasacuvahin=gmail.com@sg.news.supercell.com";
+       dmarc=pass (p=QUARANTINE sp=QUARANTINE dis=NONE) header.from=supercell.com
+Return-Path: <bounces+7743367-5c71-sasacuvahin=gmail.com@sg.news.supercell.com>
+Received: from o7.sg.news.supercell.com (o7.sg.news.supercell.com. [168.245.53.145])
+        by mx.google.com with ESMTPS id w8-20020a63f508000000b00553a56f7b36si19569318pgh.522.2023.07.03.06.06.00
+        for <sasacuvahin@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Mon, 03 Jul 2023 06:06:00 -0700 (PDT)
+Received-SPF: pass (google.com: domain of bounces+7743367-5c71-sasacuvahin=gmail.com@sg.news.supercell.com designates 168.245.53.145 as permitted sender) client-ip=168.245.53.145;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@news.supercell.com header.s=s1 header.b=eTHIDTH1;
+       dkim=pass header.i=@sendgrid.info header.s=smtpapi header.b=OqdhJd73;
+       spf=pass (google.com: domain of bounces+7743367-5c71-sasacuvahin=gmail.com@sg.news.supercell.com designates 168.245.53.145 as permitted sender) smtp.mailfrom="bounces+7743367-5c71-sasacuvahin=gmail.com@sg.news.supercell.com";
+       dmarc=pass (p=QUARANTINE sp=QUARANTINE dis=NONE) header.from=supercell.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=news.supercell.com;
+	h=content-type:from:mime-version:subject:reply-to:x-feedback-id:to:
+	list-unsubscribe:cc:content-type:from:subject:to;
+	s=s1; bh=3TzKVGHiIkaNnnIszr4d5VnZ9MNDVk+FakSqvacqZPg=;
+	b=eTHIDTH1KNXPSMQRB1AbPVf5PVn2kAY2lUlJE/fIokJeegB83twMoRDsvuooJ5guGoJf
+	4TvnTa1p6g0bAH7/l/ME4GoRZsZM4fonSLhDdMPKOrKI6QcPk7GFka3WUJVnDEv0qLxCgE
+	kpvGNyRDR/dVjaekY/bKzTI0znFuHywqiLKkP12h22MgK5nBPY14p3W8r6yJKT1WKHVIUM
+	tlKXB9RBiLnLfkzUSejiNgzvlBeTia+zzRwoYsO0rz/OKMPchY/dXjwm99VRWFhb/PKVDe
+	P0ZQJ7/Y1HYj0BoN4rsJ8hZvXRtNxE8IKNO2SmcRFCvbfBILqZPZ74bjrOao+cWQ==
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=sendgrid.info;
+	h=content-type:from:mime-version:subject:reply-to:x-feedback-id:to:
+	list-unsubscribe:cc:content-type:from:subject:to;
+	s=smtpapi; bh=3TzKVGHiIkaNnnIszr4d5VnZ9MNDVk+FakSqvacqZPg=;
+	b=OqdhJd73uRbZmJnU9TBRvP9M70Qg6BHOv8nczeaU1CYH7XgDlRJFwqDJfwYFcDtk43en
+	PJb1A3e4jj0/PGoSm9bSaw0+4RwV2Z7M8dpwuZLWeIRXhE+vlFDKUjzydqE7xQmt4HHI5P
+	du1JSZ91+8UWailfSdpk6FWtfUmqVJ8mA=
+Received: by filterdrecv-77c9d84d4f-5sltf with SMTP id filterdrecv-77c9d84d4f-5sltf-1-64A2C7B5-B7
+        2023-07-03 13:05:57.721776348 +0000 UTC m=+4627660.114737970
+Received: from Nzc0MzM2Nw (unknown)
+	by geopod-ismtpd-21 (SG) with HTTP
+	id tkHcgdrUTxaiBmQvJQK_3w
+	Mon, 03 Jul 2023 13:05:57.592 +0000 (UTC)
+Content-Type: multipart/alternative; boundary=54a6e6d1642171387c87d592d24b358d362ecf90400e6822b4252c71c9e9
+Date: Mon, 03 Jul 2023 13:05:59 +0000 (UTC)
+From: Supercell <no-reply@news.supercell.com>
+Mime-Version: 1.0
+Message-ID: <tkHcgdrUTxaiBmQvJQK_3w@geopod-ismtpd-21>
+Subject: =?UTF-8?B?0J7QsdC90L7QstC70LXQvdC40LUg0KPRgdC70L7QstC40Lk=?=
+ =?UTF-8?B?INC/0L7Qu9GM0LfQvtCy0LDQvdC40Y8=?= Supercell ID
+Reply-To: no-reply@news.supercell.com
+X-Feedback-ID: 7743367:SG
+X-SG-EID: 
+ =?us-ascii?Q?cQyIDp3d3Oy3jSEfV61h7XrDomaQvZJWietvdz6xZAZ2zYB0jWH6lHEK=2FdPnel?=
+ =?us-ascii?Q?NYZ3LIgt5ho6YHY7sefCX5DQ3N+nm52M0Ll2G38?=
+ =?us-ascii?Q?oLJICi4PM47TGE+HkUUYN=2FGoivhRMOHbuNR7UXq?=
+ =?us-ascii?Q?bVX68yoCdIvFZB=2FEM+b2CgYHLUs=2Fr=2FP+TD9a3Ar?=
+ =?us-ascii?Q?AE4zRy5wDw6Z5u6mL6lr3zqOSIMSNbO4t7Jqs8o?=
+ =?us-ascii?Q?40+4icbJ0Pm1R5iWZc7aJ14R3n5CG+BXTavH+y?=
+X-SG-ID: 
+ =?us-ascii?Q?se=2F49CGmbS0sfR97ImeXvHXrrVL2Offtw4yYbzuCkeHq1=2FIsUQ4yVSoWPdlMCN?=
+ =?us-ascii?Q?Saz1ZglwQLbeeeM+FDV6Pq6e9wqIgnWHqsixEna?=
+ =?us-ascii?Q?85V01WtTjQjejxK6OSKqSfTiff=2Fk2ePmwew5zkp?=
+ =?us-ascii?Q?+j6yJTK+g0CyzyBFN3QT1rW7JNv9CDmqwqkbKC+?=
+ =?us-ascii?Q?cF5S6zk7wqoK8HFEs2tYIPbBu4SK2uGSsWwffJu?=
+ =?us-ascii?Q?DCCMbMcRlPND6HN80b0iMk63MAeG8S0oLc1=2F65P?=
+ =?us-ascii?Q?nO52O57=2FPxvt8zqoKnOiAVlLoCG+qcLsi6K6HDe?=
+ =?us-ascii?Q?sDEoijT58Y=2FSsFiDq8jDFH6G8=2FtpW76NlG80kl2?=
+ =?us-ascii?Q?4+xWs5xFqtqk=2Fc0DaKjGtQ90E=2FofEPZogOh4urj?=
+ =?us-ascii?Q?Q0qPL+8JqDXPU7DjbLsfqqOfrtzvAeKYDvOj6IF?=
+ =?us-ascii?Q?K31C9w=2FGq8P1lWuNmvLn7QMThiXqj0Ie1CiuEpQ?=
+ =?us-ascii?Q?5Bu+e9Qs8cT8IT3NUpEQDa01Dkx6b8Of+JMsw5P?=
+ =?us-ascii?Q?q9Q+kW7fSNvcHOdm=2FqYbwDHLqc5NBjWD7R7Jc0m?=
+ =?us-ascii?Q?VJXvD6OSNTkqdhpnIVVRgdK=2FpsFQGZkJKhXYIwZ?=
+ =?us-ascii?Q?8Pt3BX6zeSxVJxJ4BA7q+xd1gZkHrVEsEB1Rs2S?=
+ =?us-ascii?Q?LbbjABeLwjVICOaqrEuwLbgsHOdiNThc0eeJBNn?=
+ =?us-ascii?Q?PXk+ROF9JfIVlXBhlPP9=2FR1Q0dVAM9zC2o7uU87?=
+ =?us-ascii?Q?hdWogr6ZI3zI1uYQMS5kCs9Ou=2FnRE4ez7pxPmZM?=
+ =?us-ascii?Q?r2bK81nQVRPuL2sIb8HqngWjUedv72EHoEuFfNr?= =?us-ascii?Q?lu2p?=
+To: sasacuvahin@gmail.com
+X-Entity-ID: 5Kzl3HFR3siqUBoUdlAaRA==
+List-Unsubscribe: 
+ =?us-ascii?Q?=3Cmailto=3Aunsubscribe=40sg=2Enews=2Esupercell=2Ecom=3Fsubject=3D7743367=2Eu6D9?=
+ =?us-ascii?Q?7YwMIh9XKGLCb4ge3qzf0HRGqD6ffQTWq69l04h?=
+ =?us-ascii?Q?oMDAwdTAwMCvKqThHyT8DoA-x4ouc3Dnn0jroTP?=
+ =?us-ascii?Q?u9N7qTlhPu3UxkkuRfqtnBnAzqK=5FhHTT=5FqW7Rfq?=
+ =?us-ascii?Q?1r0sD=5Fxl-4Nx5tw-uCYernOP8UNPgSZHexwfmDx?=
+ =?us-ascii?Q?n96D8YATkihfseIdW7lmVg=3D=3D=2Eft9DYeOTq7Oon5?=
+ =?us-ascii?Q?0wqcki7LnvZSy8tQ2NCZhz3eHn6bxoMDAwdTAwM?=
+ =?us-ascii?Q?NFcAHj=5F3WFDse9qWHdzrZnr3fTmf4OPDE0PMGwB?=
+ =?us-ascii?Q?pQNHaZTvuuNH1ok=5FN5lq8oON56pYxhMrbaUm1cJ?=
+ =?us-ascii?Q?96P75IPyQiF4piOvvKDhdmdLixECnjQBCn=5FlWrL?=
+ =?us-ascii?Q?N5P6HDb=5FpAsn1lA6asSBbdWxrRdM5GUWMV4KMl=5F?=
+ =?us-ascii?Q?kB15n4ERqAYkEqpk3MlhXIJ2inPRkwhpW0la0Lo?=
+ =?us-ascii?Q?1ObBGL7C2NwhxcyI7gPnflX8Bb=5FHxRnN7BT6py=5F?=
+ =?us-ascii?Q?5NvLs9razkGQoOy7jpaL5E=5F2LG1GlJV9iMFZLb9?=
+ =?us-ascii?Q?YFi3ixjRySRiFU7EjqWZuBj4ItmJzjRixyhtdZ3?=
+ =?us-ascii?Q?DgYAHV13u6OO7W=5F9q7njDza0vTK0y=5FmvNA04QRP?=
+ =?us-ascii?Q?alQTOU-YwPghQcpW-8nj5qQj3sJbMwaSC7V1Kys?=
+ =?us-ascii?Q?e39Ot1Wo9497i8C7FpilHUw1XD0hcVDIKTj9fib?=
+ =?us-ascii?Q?dUs3TaF=5Fcl5SKdmmKXXeSazLz3CO1Fm6NISbVy0?=
+ =?us-ascii?Q?4eP-CqKDvnnIUiwwE0gyoq7C2vI7mawp172dSOu?=
+ =?us-ascii?Q?tkkvWuD=5Fh8-Ihy1RF92VV0VXyTuV=5FwlyGyyqza-?=
+ =?us-ascii?Q?hSb6LxLFwAhNgBZsIHvYsOylCAWqPgaFk8xipEZ?=
+ =?us-ascii?Q?MWwc7WWbKyA=5Fovwt0pWODEwOokIzz27xF7QDY=5FJ?=
+ =?us-ascii?Q?aqWAzFKzVLMkI3WxXzr0lOqhve-1crqZRoFY9Wh?=
+ =?us-ascii?Q?d1pbisG7LaIeSasyYdLdYGcm9vVm0RlGND9JfBw?=
+ =?us-ascii?Q?l7ZbdcyMNAGqmh0qbyGB=5FNizjI6dMqzTF1jq6OR?=
+ =?us-ascii?Q?5A2nYtHhHpO4gWivsDy36z0wb1MQtR51I0UYfBn?=
+ =?us-ascii?Q?wF-wbvqJcVzXJFlNhE7jJu-Rat7uiW-u39cpVQ6?=
+ =?us-ascii?Q?goUDI86AHYAtv7Mel1inqoUcgcv9xscob8ckkPl?=
+ =?us-ascii?Q?gRIGnYZWLMhCOUWMzeQIcaeCogxQINI2uJMqnFb?=
+ =?us-ascii?Q?Psx2xF-xP5T0E3Te1gz7QblM4SBDsVPtRxDDVsg?=
+ =?us-ascii?Q?V0R8Ri5J8czrkRy4wkERZj2VeZ8jdNAESRn9LGT?=
+ =?us-ascii?Q?yOexSGYLRq-G83w-6wFfJw9=5Fhyf9=3E?=
+
+--54a6e6d1642171387c87d592d24b358d362ecf90400e6822b4252c71c9e9
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset=utf-8
+Mime-Version: 1.0
+
+*************
+=D0=97=D0=B4=D1=80=D0=B0=D0=B2=D1=81=D1=82=D0=B2=D1=83=D0=B9=D1=82=D0=B5!
+*************
+
+=D0=9C=D1=8B =D0=BF=D1=80=D0=BE=D0=B4=D0=BE=D0=BB=D0=B6=D0=B0=D0=B5=D0=BC =
+=D1=80=D0=B0=D0=B1=D0=BE=D1=82=D1=83 =D0=BD=D0=B0=D0=B4 =D0=BF=D0=BE=D0=B2=
+=D1=8B=D1=88=D0=B5=D0=BD=D0=B8=D0=B5=D0=BC =D0=BD=D0=B0=D0=B4=D0=B5=D0=B6=
+=D0=BD=D0=BE=D1=81=D1=82=D0=B8 =D0=B8 =D0=B1=D0=B5=D0=B7=D0=BE=D0=BF=D0=B0=
+=D1=81=D0=BD=D0=BE=D1=81=D1=82=D0=B8 Supercell ID =D0=B8 =D1=85=D0=BE=D1=82=
+=D0=B8=D0=BC =D1=81=D0=BE=D0=BE=D0=B1=D1=89=D0=B8=D1=82=D1=8C =D0=B2=D0=B0=
+=D0=BC =D0=BE=D0=B1 =D0=B8=D0=B7=D0=BC=D0=B5=D0=BD=D0=B5=D0=BD=D0=B8=D1=8F=
+=D1=85 =D0=BD=D0=B0=D1=88=D0=B8=D1=85 =D0=A3=D1=81=D0=BB=D0=BE=D0=B2=D0=B8=
+=D0=B9 =D0=BF=D0=BE=D0=BB=D1=8C=D0=B7=D0=BE=D0=B2=D0=B0=D0=BD=D0=B8=D1=8F.
+
+*=D0=9F=D1=80=D0=B8=D0=B2=D1=8F=D0=B7=D0=BA=D0=B0 =D0=B8=D0=B3=D1=80=D0=BE=
+=D0=B2=D0=BE=D0=B9 =D1=83=D1=87=D0=B5=D1=82=D0=BD=D0=BE=D0=B9 =D0=B7=D0=B0=
+=D0=BF=D0=B8=D1=81=D0=B8 =D1=81=D1=82=D0=B0=D0=BD=D0=B5=D1=82 =D0=BF=D0=BE=
+=D1=81=D1=82=D0=BE=D1=8F=D0=BD=D0=BD=D0=BE=D0=B9*
+=D0=9D=D0=B0=D1=87=D0=B8=D0=BD=D0=B0=D1=8F =D1=81 1 =D1=81=D0=B5=D0=BD=D1=
+=82=D1=8F=D0=B1=D1=80=D1=8F 2023 =D0=B3=D0=BE=D0=B4=D0=B0 Supercell ID =D0=
+=BD=D0=B5=D0=BB=D1=8C=D0=B7=D1=8F =D0=B1=D1=83=D0=B4=D0=B5=D1=82 =D0=BE=D1=
+=82=D0=BA=D0=BB=D1=8E=D1=87=D0=B8=D1=82=D1=8C =D0=BE=D1=82 =D0=BF=D0=BE=D0=
+=B4=D0=BA=D0=BB=D1=8E=D1=87=D0=B5=D0=BD=D0=BD=D0=BE=D0=B9 =D0=BA =D0=BD=D0=
+=B5=D0=BC=D1=83 =D1=83=D1=87=D0=B5=D1=82=D0=BD=D0=BE=D0=B9 =D0=B7=D0=B0=D0=
+=BF=D0=B8=D1=81=D0=B8. =D0=95=D1=81=D0=BB=D0=B8 =D0=B2=D1=8B =D1=85=D0=BE=
+=D1=82=D0=B8=D1=82=D0=B5 =D0=BE=D1=82=D0=BA=D0=BB=D1=8E=D1=87=D0=B8=D1=82=
+=D1=8C =D1=81=D0=B2=D0=BE=D1=8E =D0=B8=D0=B3=D1=80=D0=BE=D0=B2=D1=83=D1=8E =
+=D1=83=D1=87=D0=B5=D1=82=D0=BD=D1=83=D1=8E =D0=B7=D0=B0=D0=BF=D0=B8=D1=81=
+=D1=8C =D0=BE=D1=82 Supercell ID, =D0=BE=D0=B1=D1=80=D0=B0=D1=82=D0=B8=D1=
+=82=D0=B5=D1=81=D1=8C =D0=B2 =D1=81=D0=BB=D1=83=D0=B6=D0=B1=D1=83 =D0=BF=D0=
+=BE=D0=B4=D0=B4=D0=B5=D1=80=D0=B6=D0=BA=D0=B8 =D1=87=D0=B5=D1=80=D0=B5=D0=
+=B7 =D0=BC=D0=B5=D0=BD=D1=8E =D0=B8=D0=B3=D1=80=D0=BE=D0=B2=D1=8B=D1=85 =D0=
+=BD=D0=B0=D1=81=D1=82=D1=80=D0=BE=D0=B5=D0=BA =D0=B4=D0=BE =D1=8D=D1=82=D0=
+=BE=D0=B9 =D0=B4=D0=B0=D1=82=D1=8B. =D0=9E=D0=B4=D0=BD=D0=B0=D0=BA=D0=BE =
+=D0=BD=D0=B0=D0=BF=D0=BE=D0=BC=D0=B8=D0=BD=D0=B0=D0=B5=D0=BC =D0=B2=D0=B0=
+=D0=BC, =D1=87=D1=82=D0=BE Supercell ID =D0=BD=D0=B5 =D0=BD=D0=B5=D1=81=D0=
+=B5=D1=82 =D0=B4=D0=BB=D1=8F =D0=B8=D0=B3=D1=80=D0=BE=D0=BA=D0=BE=D0=B2 =D0=
+=BD=D0=B8=D1=87=D0=B5=D0=B3=D0=BE, =D0=BA=D1=80=D0=BE=D0=BC=D0=B5 =D0=BF=D0=
+=BE=D0=BB=D1=8C=D0=B7=D1=8B.
+
+=D0=A1 =D1=83=D0=B2=D0=B0=D0=B6=D0=B5=D0=BD=D0=B8=D0=B5=D0=BC,
+=D0=BA=D0=BE=D0=BC=D0=B0=D0=BD=D0=B4=D0=B0 Supercell
+
+=D0=A3=D1=81=D0=BB=D0=BE=D0=B2=D0=B8=D1=8F =D0=BF=D0=BE=D0=BB=D1=8C=D0=B7=
+=D0=BE=D0=B2=D0=B0=D0=BD=D0=B8=D1=8F ( https://supercell.com/en/terms-of-se=
+rvice/ru/ )
+
+=D0=9F=D0=BE=D0=BB=D0=B8=D1=82=D0=B8=D0=BA=D0=B0 =D0=BA=D0=BE=D0=BD=D1=84=
+=D0=B8=D0=B4=D0=B5=D0=BD=D1=86=D0=B8=D0=B0=D0=BB=D1=8C=D0=BD=D0=BE=D1=81=D1=
+=82=D0=B8 ( https://supercell.com/en/privacy-policy/ru/ )
+Unsubscribe From This List http://click.news.supercell.com/asm/unsubscribe/=
+?user_id=3D7743367&data=3D8srtu1nN3YkO8S9VcV0vn9VLvyXFiGSfPUUDTV9UqGdoMDAwd=
+TAwMGGjWyBoSpW17ovv4LkFpMR5WpbCMb2YMqlgUdj0CCBUbGB70hzysGmv_WepejNnKMAV6i-P=
+0FFdsmUF8pv5CjDlRGAE7-God6AziAdpER-9xI9N2LuXqJIfg3xO1C0XsJ_HskKBcQjUXd92M9o=
+qpBJpKGC5HXDytrrFKzDHG0rwjsBI6lLZI1hbuktmKL5PNM8BY125BZUWJ0Z0XVTtYnY8lnGgio=
+rSGtYISqQTGk1aLH-6OXXoQQgnwH20cJzuo2DyuYvy9S-r8TVy5q1AseYxRyb1o-tGX1ZvKbsIO=
+WiZjaW89h34otec8SPBmo1lTl9h4LgrFdDSxK3QC6Pl4UGijCjCuSu1zXONnpF3DfLx-xAIFFD7=
+jieaLnmT2lI9523TsnpeTBESa_NZsDA18TFQ0MA-LQwQvNtiXt80QNos0bRarpKw4mDLHFX6PJh=
+bmpmwkMa0xDhc_LsmjzOxReLQY-HsUBXeywPtWSIDLlQoxsdtSDWGfDds75LuUCUL8A5pJnrS3a=
+MdqOocQoR3ctCldfH3ukgXxPCWaj4BQOntBWIxxOP3oHri7rHdOOqItmjlIyxoXbVIGTGJ6Wy8U=
+PZU2ZQWXGfP6NGgMCWvnkI83cSpiv22UkjjDxPfuKgmlaAYmFo6m4SNq3OqHDTH99ggWPUm9xOl=
+CXLg1x_UhjPU396tQa-4nrtqiwptDyjiI0Yp0ATl5986z1sB_Clzdp8-Yf79uHJa1Vx_xIxFLKa=
+y3we6Pa14-B4jH1w4hW0JAyS-wputP2KtD7qO4ng0Y87RTSpn2m18LNBtv5B_d8_BtOUW3geYJh=
+Y1VSF1HVG4wxz5WxSRr8T1HPwUCCqurHotQv-_mr-Fxgy7_iX-AVL4qEWRbSBH1ParHF6h90cA2=
+DdynUCeUzq37Adg6kU2WO9uO629OHWgRiKXkSNXsrEXB4wKdGuUY0Siuz8wcvJZm1d3Jy4UKhDz=
+E_L1PuLbrQioP-8EQIW0nFVDTyO3sZr1Cv1UZsm5QsKreQC28Q36ugmN6PKBMHr5LyE4hx8kwFy=
+vICaMrb2vN5XpS61xFlGlnrCdm_NZ48Jo_4WGYy1hvzD0x2d1tOhkGhwnT8cCy6OLkwfywRfHdj=
+wgE1Arge5DJ8pyGZ-ctzNhMBNHYSaFz7_xD7x9cf4Jb4TqFkIw4Qs=3D | Manage Email Pre=
+ferences http://click.news.supercell.com/asm/?user_id=3D7743367&data=3DVfrP=
+DCPoR_ybnR-d7pFN-U4NI4EetS6D2LVYCP6xA5VoMDAwdTAwMBFnPAKCwKxpR78hoqJ-B1YQkeD=
+YdFvEDpfRNUGQcUwipl7pmEVO6oRosHa62zZSECwcBcQZHShF8QqHVtocRWKjey3Mo2evs5_e2Y=
+h4k-kuRzUp-sx6Z19-Sfvi0edomUXU3ijCcgvVI8pFagMMLX5zD1FDILXKQDewtt6YeIP5QW1_0=
+uuc5Lq1gd0bnHS9zidGM9pDizi63Ha1wQOqi3GACWovslPDRYPyIMf2JNwaM0nKv-gEUfCbPWly=
+KWZpOA64fqjXzpv40a0BdJPqpv3ZrnzGhPgXp7q4o_ffWtUQ9AbCSlKMVg9sViuIvlN_58kL9zI=
+bKZma8GP_HQPOn2wRdLg831wP0N8NIsz7MkHI1bBngyUSn7U8I3qE_OY2ER8TWhdPaNU7pVVyhx=
+cD-idc2R4RwHsDnKuWwEIWjBO0p02tlhQCVLp5W53WHJHn9qZam_b8QIul6w2geltvABtpNBIx_=
+dd9O97Yeerqkba42RtwvmKjLEHzFuOjfGALprYUjnVB8dM3IWsA2uZ3Tn665LDges6GTYXavZso=
+XoSvnIzYlf35AKvnbt7-pMj6gsYU0ts8UgwB6S6ykrJVqZFVGoMjMJ-AX1fFNCEAoZFPwnCB0uC=
+t8sr2bGjuVb-Ak65N_7eEHs8nlc_i-ai57FBjanF4EaPUhXWfm7GztWbmtCrWAxbihEURnDZpjb=
+4DXZj58NJ_NtBspWScKU_d9JK9-LZi4oDU62rosgQpHqhaxm3cZ2lf8mW1qdS5UHdpSEx584KrG=
+_5IGJv9bqFsh7xpqGXiUOLO9XzQaFZxpk1P62NvQUaMN4nWfEYSeNBpyppOxCErRRtqy13wDlZi=
+K5fyuS2AN91qB02K9M_47l4ILZ0wsMASAQvLaj2tYZTsXG6Aeb9jASD_ODgRQTyuD9XM8-RDL_W=
+OkO0uMQq-dRx0fbTYzbjmvLaXuJlSYzAQC2Cr2I5F3OQPyfM1TKeQnVi4Kz0g9KcrLYWBvnsBeZ=
+5ZNy-ZJpdd07-rIVWMUAc78JGmmKkTHhoLcWvXaKTPVP5Ie4_GKBhVBJMjKijdD9THUyKVDOdHW=
+l4GjCYctUaASHDmRFxccFEPixfunWEX_L3PE0T4EwiRjREuXTEmLx5hKnHjlLlyJuBvr13MpzzT=
+SQ=3D=3D
+--54a6e6d1642171387c87d592d24b358d362ecf90400e6822b4252c71c9e9
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=utf-8
+Mime-Version: 1.0
+
+<!DOCTYPE html>
+<html lang=3D"en" xmlns=3D"http://www.w3.org/1999/xhtml" xmlns:v=3D"urn:sch=
+emas-microsoft-com:vml" xmlns:o=3D"urn:schemas-microsoft-com:office:office"=
+>
+<head>
+    <meta charset=3D"utf-8">
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width">
+    <meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge">
+    <meta name=3D"x-apple-disable-message-reformatting">
+    <title>=D0=9E=D0=B1=D0=BD=D0=BE=D0=B2=D0=BB=D0=B5=D0=BD=D0=B8=D0=B5 =D0=
+=A3=D1=81=D0=BB=D0=BE=D0=B2=D0=B8=D0=B9 =D0=BF=D0=BE=D0=BB=D1=8C=D0=B7=D0=
+=BE=D0=B2=D0=B0=D0=BD=D0=B8=D1=8F Supercell ID</title>
+
+    <!-- Web Font / @font-face : BEGIN -->
+    <!--[if mso]>
+    <style>
+        * {
+            font-family: Arial, sans-serif !important;
+        }
+    </style>
+    <![endif]-->
+
+    <!--[if !mso]><!-->
+    <link href=3D"https://fonts.googleapis.com/css?family=3DRoboto:300,500"=
+ rel=3D"stylesheet">
+    <!--<![endif]-->
+    <!-- Web Font / @font-face : END -->
+
+    <!-- CSS Reset -->
+    <style>
+        html,
+        body {
+            margin: 0 auto !important;
+            padding: 0 !important;
+            height: 100% !important;
+            width: 100% !important;
+        }
+
+        * {
+            -ms-text-size-adjust: 100%;
+            -webkit-text-size-adjust: 100%;
+        }
+
+        div[style*=3D"margin: 16px 0"] {
+            margin:0 !important;
+        }
+
+        table,
+        td {
+            mso-table-lspace: 0pt !important;
+            mso-table-rspace: 0pt !important;
+        }
+
+        table {
+            border-spacing: 0 !important;
+            border-collapse: collapse !important;
+            table-layout: fixed !important;
+            margin: 0 auto !important;
+        }
+        table table table {
+            table-layout: auto;
+        }
+
+        img {
+            -ms-interpolation-mode:bicubic;
+        }
+
+        *[x-apple-data-detectors],  /* iOS */
+        .x-gmail-data-detectors,    /* Gmail */
+        .x-gmail-data-detectors *,
+        .aBn {
+            border-bottom: 0 !important;
+            cursor: default !important;
+            color: inherit !important;
+            text-decoration: none !important;
+            font-size: inherit !important;
+            font-family: inherit !important;
+            font-weight: inherit !important;
+            line-height: inherit !important;
+        }
+
+        .a6S {
+            display: none !important;
+            opacity: 0.01 !important;
+        }
+        img.g-img + div {
+            display:none !important;
+        }
+
+        .button-link {
+            text-decoration: none !important;
+        }
+
+        @media only screen and (min-device-width: 375px) and (max-device-wi=
+dth: 413px) { /* iPhone 6 and 6+ */
+            .email-container {
+                min-width: 375px !important;
+            }
+        }
+    </style>
+
+    <!-- Progressive Enhancements -->
+    <style>
+
+        .button-td,
+        .button-a {
+            transition: all 100ms ease-in;
+        }
+        .button-td:hover,
+        .button-a:hover {
+            background: #555555 !important;
+            border-color: #555555 !important;
+        }
+
+        /* Media Queries */
+        @media screen and (max-width: 480px) {
+
+            .fluid {
+                width: 100% !important;
+                max-width: 100% !important;
+                height: auto !important;
+                margin-left: auto !important;
+                margin-right: auto !important;
+            }
+
+            .stack-column,
+            .stack-column-center {
+                display: block !important;
+                width: 100% !important;
+                max-width: 100% !important;
+                direction: ltr !important;
+            }
+            .stack-column-center {
+                text-align: center !important;
+            }
+
+            .center-on-narrow {
+                text-align: center !important;
+                display: block !important;
+                margin-left: auto !important;
+                margin-right: auto !important;
+                float: none !important;
+            }
+            table.center-on-narrow {
+                display: inline-block !important;
+            }
+
+            .email-container p {
+                font-size: 17px !important;
+                line-height: 22px !important;
+            }
+        }
+
+    </style>
+
+
+    <!--[if gte mso 9]>
+    <xml>
+        <o:OfficeDocumentSettings>
+            <o:AllowPNG/>
+            <o:PixelsPerInch>96</o:PixelsPerInch>
+        </o:OfficeDocumentSettings>
+    </xml>
+    <![endif]-->
+
+</head>
+<body width=3D"100%" bgcolor=3D"#F1F1F1" style=3D"margin: 0; mso-line-heigh=
+t-rule: exactly;">
+<center style=3D"width: 100%; background: #F1F1F1; text-align: left;">
+
+    <div style=3D"max-width: 600px; margin: auto;" class=3D"email-container=
+">
+        <!--[if mso]>
+        <table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" bo=
+rder=3D"0" width=3D"680" align=3D"center">
+            <tr>
+                <td>
+        <![endif]-->
+
+        <!-- Email Body : BEGIN -->
+        <table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" bo=
+rder=3D"0" align=3D"center" width=3D"100%" style=3D"max-width: 600px;" clas=
+s=3D"email-container">
+
+            <!-- Header : BEGIN -->
+            <tr>
+                <td bgcolor=3D"#051036" align=3D"center" valign=3D"top" sty=
+le=3D"text-align: center; background-position: center center !important; ba=
+ckground-size: cover !important;">
+                    <!--[if gte mso 9]>
+                    <v:rect xmlns:v=3D"urn:schemas-microsoft-com:vml" fill=
+=3D"true" stroke=3D"false" style=3D"width:600px; height:134px; background-p=
+osition: center center !important;">
+                        <v:fill type=3D"tile" color=3D"#051036" />
+                        <v:textbox inset=3D"0,0,0,0">
+                    <![endif]-->
+                    <div>
+                        <!--[if mso]>
+                        <table role=3D"presentation" border=3D"0" cellspaci=
+ng=3D"0" cellpadding=3D"0" align=3D"center" width=3D"600">
+                            <tr>
+                                <td align=3D"center" valign=3D"middle" widt=
+h=3D"600">
+                        <![endif]-->
+                        <table role=3D"presentation" border=3D"0" cellpaddi=
+ng=3D"0" cellspacing=3D"0" align=3D"center" width=3D"100%" style=3D"max-wid=
+th:600px; margin: auto;">
+
+
+
+                            <tr>
+                                <td align=3D"right" valign=3D"middle">
+
+                                    <table role=3D"presentation" border=3D"=
+0" cellpadding=3D"0" cellspacing=3D"0" align=3D"center" width=3D"100%" styl=
+e=3D"max-width:600px; margin: auto;">
+                                        <tr>
+                                            <td valign=3D"middle" style=3D"=
+text-align: center; padding: 0;">
+
+                                                <img src=3D"https://cdn.sup=
+ercell.com/scid-email/v2/header.png" width=3D"100%" alt=3D"Supercell ID" bo=
+rder=3D"0" style=3D"display: block; height: auto; font-family: 'Roboto', sa=
+ns-serif; font-size: 15px; line-height: 20px; color: #FFF;">
+
+                                            </td>
+                                        </tr>
+                                    </table>
+
+                                </td>
+                            </tr>
+
+
+
+                        </table>
+                        <!--[if mso]>
+                        </td>
+                        </tr>
+                        </table>
+                        <![endif]-->
+                    </div>
+                    <!--[if gte mso 9]>
+                    </v:textbox>
+                    </v:rect>
+                    <![endif]-->
+                </td>
+            </tr>
+            <!-- Header : END -->
+
+            <!-- Main Section : BEGIN -->
+
+            <tr>
+                <td bgcolor=3D"#FFFFFF">
+                    <table role=3D"presentation" cellspacing=3D"0" cellpadd=
+ing=3D"0" border=3D"0" width=3D"100%" align=3D"center" bgcolor=3D"#FFFFFF">
+                        <tr>
+                            <td style=3D"padding: 40px 40px 20px 40px; text=
+-align: center;">
+
+                                <img src=3D"https://cdn.supercell.com/scid-=
+email/v3/welcome-back.png" width=3D"100%" alt=3D"Welcome Back!" border=3D"0=
+" style=3D"display: block; height: auto; font-family: 'Roboto', sans-serif;=
+ font-size: 15px; line-height: 20px; color: #FFF; max-width: 408px; margin:=
+ 0 auto;">
+
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style=3D"padding: 20px 40px 20px 40px; text=
+-align: center;">
+
+                                <h1 dir=3D"ltr" style=3D"margin: 0; font-fa=
+mily: 'Roboto', sans-serif; font-size: 34px; line-height: 40px; color: #333=
+333; font-weight: bold;">=D0=97=D0=B4=D1=80=D0=B0=D0=B2=D1=81=D1=82=D0=B2=
+=D1=83=D0=B9=D1=82=D0=B5!</h1>
+
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style=3D"padding: 0px 40px 20px 40px; font-=
+family: 'Roboto', sans-serif; font-size: 15px; line-height: 20px; color: #5=
+55555; text-align: center; font-weight:300;">
+                                <p dir=3D"ltr" style=3D"margin: 0 0 25px 0;=
+">=D0=9C=D1=8B =D0=BF=D1=80=D0=BE=D0=B4=D0=BE=D0=BB=D0=B6=D0=B0=D0=B5=D0=BC=
+ =D1=80=D0=B0=D0=B1=D0=BE=D1=82=D1=83 =D0=BD=D0=B0=D0=B4 =D0=BF=D0=BE=D0=B2=
+=D1=8B=D1=88=D0=B5=D0=BD=D0=B8=D0=B5=D0=BC =D0=BD=D0=B0=D0=B4=D0=B5=D0=B6=
+=D0=BD=D0=BE=D1=81=D1=82=D0=B8 =D0=B8 =D0=B1=D0=B5=D0=B7=D0=BE=D0=BF=D0=B0=
+=D1=81=D0=BD=D0=BE=D1=81=D1=82=D0=B8 Supercell ID =D0=B8 =D1=85=D0=BE=D1=82=
+=D0=B8=D0=BC =D1=81=D0=BE=D0=BE=D0=B1=D1=89=D0=B8=D1=82=D1=8C =D0=B2=D0=B0=
+=D0=BC =D0=BE=D0=B1 =D0=B8=D0=B7=D0=BC=D0=B5=D0=BD=D0=B5=D0=BD=D0=B8=D1=8F=
+=D1=85 =D0=BD=D0=B0=D1=88=D0=B8=D1=85 =D0=A3=D1=81=D0=BB=D0=BE=D0=B2=D0=B8=
+=D0=B9 =D0=BF=D0=BE=D0=BB=D1=8C=D0=B7=D0=BE=D0=B2=D0=B0=D0=BD=D0=B8=D1=8F.<=
+/p>
+                                <p dir=3D"ltr" style=3D"margin: 0 0 25px 0;=
+">
+                                    <strong>=D0=9F=D1=80=D0=B8=D0=B2=D1=8F=
+=D0=B7=D0=BA=D0=B0 =D0=B8=D0=B3=D1=80=D0=BE=D0=B2=D0=BE=D0=B9 =D1=83=D1=87=
+=D0=B5=D1=82=D0=BD=D0=BE=D0=B9 =D0=B7=D0=B0=D0=BF=D0=B8=D1=81=D0=B8 =D1=81=
+=D1=82=D0=B0=D0=BD=D0=B5=D1=82 =D0=BF=D0=BE=D1=81=D1=82=D0=BE=D1=8F=D0=BD=
+=D0=BD=D0=BE=D0=B9</strong><br />
+                                    =D0=9D=D0=B0=D1=87=D0=B8=D0=BD=D0=B0=D1=
+=8F =D1=81 1 =D1=81=D0=B5=D0=BD=D1=82=D1=8F=D0=B1=D1=80=D1=8F 2023 =D0=B3=
+=D0=BE=D0=B4=D0=B0 Supercell ID =D0=BD=D0=B5=D0=BB=D1=8C=D0=B7=D1=8F =D0=B1=
+=D1=83=D0=B4=D0=B5=D1=82 =D0=BE=D1=82=D0=BA=D0=BB=D1=8E=D1=87=D0=B8=D1=82=
+=D1=8C =D0=BE=D1=82 =D0=BF=D0=BE=D0=B4=D0=BA=D0=BB=D1=8E=D1=87=D0=B5=D0=BD=
+=D0=BD=D0=BE=D0=B9 =D0=BA =D0=BD=D0=B5=D0=BC=D1=83 =D1=83=D1=87=D0=B5=D1=82=
+=D0=BD=D0=BE=D0=B9 =D0=B7=D0=B0=D0=BF=D0=B8=D1=81=D0=B8. =D0=95=D1=81=D0=BB=
+=D0=B8 =D0=B2=D1=8B =D1=85=D0=BE=D1=82=D0=B8=D1=82=D0=B5 =D0=BE=D1=82=D0=BA=
+=D0=BB=D1=8E=D1=87=D0=B8=D1=82=D1=8C =D1=81=D0=B2=D0=BE=D1=8E =D0=B8=D0=B3=
+=D1=80=D0=BE=D0=B2=D1=83=D1=8E =D1=83=D1=87=D0=B5=D1=82=D0=BD=D1=83=D1=8E =
+=D0=B7=D0=B0=D0=BF=D0=B8=D1=81=D1=8C =D0=BE=D1=82 Supercell ID, =D0=BE=D0=
+=B1=D1=80=D0=B0=D1=82=D0=B8=D1=82=D0=B5=D1=81=D1=8C =D0=B2 =D1=81=D0=BB=D1=
+=83=D0=B6=D0=B1=D1=83 =D0=BF=D0=BE=D0=B4=D0=B4=D0=B5=D1=80=D0=B6=D0=BA=D0=
+=B8 =D1=87=D0=B5=D1=80=D0=B5=D0=B7 =D0=BC=D0=B5=D0=BD=D1=8E =D0=B8=D0=B3=D1=
+=80=D0=BE=D0=B2=D1=8B=D1=85 =D0=BD=D0=B0=D1=81=D1=82=D1=80=D0=BE=D0=B5=D0=
+=BA =D0=B4=D0=BE =D1=8D=D1=82=D0=BE=D0=B9 =D0=B4=D0=B0=D1=82=D1=8B. =D0=9E=
+=D0=B4=D0=BD=D0=B0=D0=BA=D0=BE =D0=BD=D0=B0=D0=BF=D0=BE=D0=BC=D0=B8=D0=BD=
+=D0=B0=D0=B5=D0=BC =D0=B2=D0=B0=D0=BC, =D1=87=D1=82=D0=BE Supercell ID =D0=
+=BD=D0=B5 =D0=BD=D0=B5=D1=81=D0=B5=D1=82 =D0=B4=D0=BB=D1=8F =D0=B8=D0=B3=D1=
+=80=D0=BE=D0=BA=D0=BE=D0=B2 =D0=BD=D0=B8=D1=87=D0=B5=D0=B3=D0=BE, =D0=BA=D1=
+=80=D0=BE=D0=BC=D0=B5 =D0=BF=D0=BE=D0=BB=D1=8C=D0=B7=D1=8B.
+                                </p>
+                                <p dir=3D"ltr" style=3D"margin: 0 0 25px 0;=
+">
+                                    =D0=A1 =D1=83=D0=B2=D0=B0=D0=B6=D0=B5=
+=D0=BD=D0=B8=D0=B5=D0=BC, <br />=D0=BA=D0=BE=D0=BC=D0=B0=D0=BD=D0=B4=D0=B0 =
+Supercell
+                                </p>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <!-- Main Section : END -->
+
+            <!-- FOOTER : BEGIN -->
+            <tr>
+                <td bgcolor=3D"#000000">
+                    <table role=3D"presentation" cellspacing=3D"0" cellpadd=
+ing=3D"0" border=3D"0" width=3D"100%">
+                        <tr>
+                            <td align=3D"left" style=3D"padding: 40px 10px =
+40px 40px; font-family: 'Roboto', sans-serif; font-size: 14px; line-height:=
+ 20px; color: #FFFFFF; text-align: left; font-weight:300;">
+                                <p dir=3D"ltr" style=3D"margin: 0 0 10px 0;=
+"><a href=3D"http://click.news.supercell.com/ls/click?upn=3Dq0IdZNje0GCbhms=
+7MIFIa5ug5jckz4rwdyNwv59KNeqC2ChU-2BVtbumU2TJwGnF9uEnm9tvHzbjzeDovev26sWQ-3=
+D-3DHapm_88PYzD7Hs4W2DRL7n71m0LdaG8KYSGOwjMTTg9RL8qHp9zC48K-2FIIksPLv-2FAkz=
+oDgX3s9k6qvJ4OVa1PgaMhYbzVtc7liPevo219ZPk6I9Pw6AvkMR3dFwrBDbk7CccnDE6dq9HzC=
+1B-2B0kSpLcdnr6bmggz53NPJj-2BA9ygarcwe1WiL4ZSBubLBGBVMi43d1ViLFxQ-2Faczqpa-=
+2BEgi5p11KPPRuADDl2ERLfbAcvKDhyGil1wLsGEf7TfTOBQ57fkFmcrDdSU-2FE6M7NFh3-2BS=
+vzJh-2FXFvYsyqti6gGooI6vEt-2B3IsWUxrd-2FY6VGhCUFSVAefh2eXANZQq-2FK1JQ5ImGDM=
+uR-2BriP4U8rTzLe03BqLum55aCMc1eHoQaWTCIpfMjEHi4vdYNxIpV7rhrXT0AHmNVZlA3-2Bb=
+Wn5SVZf5fNRD-2Fn-2FiaElrO7QtFjM2SeM7FTCghMhZfFVQRDsmfK1W51YD6Vsz184TQJ3H-2B=
+Mu6pFF3UwpdJlk68qLevgnik0oZz8Bu6F6tFxaGXJA1JKSjM1dUZmaHnqZTC1VN3a9sjwvsNuce=
+PFXozl-2Bo5wFvJbAZNe80vEmDqYaJl6o7e7Ud9-2BOrWHeGT-2FHcQo2LBCfTJCBA8OSnbfoLq=
+t0garEgmccZZm8ReCAIhUmlnzozPxL63HTytw0O9LWJw31i-2Fg1CaTmS2bW9zgllLdkLLlPtQk=
+IfVuwRC-2BEFRazztuPm7w9mA6-2FdXdVr2lHnS8etib5qmOZV7rXbOqg99mDPvoovyvyD-2FZo=
+d-2FfBkJTE83UAKmVYinX3JPFydzSzk1lgEnkJbqxawpm17Qp4LgqDIn3BXtKLvlv-2FWumRokL=
+SEeppKthYgWU3EOQYtBHY4srp3xbUOXZTfyygQ7QRvSipstUaxFeZTVRlmQ11LGWg5jTdwIbaSz=
+6-2F5UejSESYAdqPHKaYE95N9J-2BHU9os1X9Xq8a9APqoz58BVHqAdH-2B2vNFuSVARme3D034=
+Cqi2THgixVnQehYSLCWdWHZnGJZSAaTRiQiu9F8xI" class=3D"links__link" style=3D"c=
+olor: #ffffff; font-size: 12px; font-weight: bold; text-decoration: none;">=
+=D0=A3=D1=81=D0=BB=D0=BE=D0=B2=D0=B8=D1=8F =D0=BF=D0=BE=D0=BB=D1=8C=D0=B7=
+=D0=BE=D0=B2=D0=B0=D0=BD=D0=B8=D1=8F</a></p>
+                                <p dir=3D"ltr" style=3D"margin: 0;"><a href=
+=3D"http://click.news.supercell.com/ls/click?upn=3Dq0IdZNje0GCbhms7MIFIa5ug=
+5jckz4rwdyNwv59KNerK4Y3zJe3qBgTx7s-2F05RKCud2CX0E6OUu03E6jWmLx3g-3D-3DITTz_=
+88PYzD7Hs4W2DRL7n71m0LdaG8KYSGOwjMTTg9RL8qHp9zC48K-2FIIksPLv-2FAkzoDgX3s9k6=
+qvJ4OVa1PgaMhYbzVtc7liPevo219ZPk6I9Pw6AvkMR3dFwrBDbk7CccnDE6dq9HzC1B-2B0kSp=
+Lcdnr6bmggz53NPJj-2BA9ygarcwe1WiL4ZSBubLBGBVMi43d1ViLFxQ-2Faczqpa-2BEgi5p11=
+KPPRuADDl2ERLfbAcvKDhyGil1wLsGEf7TfTOBQ57fkFmcrDdSU-2FE6M7NFh3-2BSvzJh-2FXF=
+vYsyqti6gGooI6vEt-2B3IsWUxrd-2FY6VGhCUFSVAefh2eXANZQq-2FK1JQ5ImGDMuR-2BriP4=
+U8rTzLe03BqLum55aCMc1eHoQaWTCIpfMjEHi4vdYNxIpV7rhrXT0AHmNVZlA3-2BbWn5SVZf5f=
+NRD-2Fn-2FiaElrO7QtFjM2SeM7FTCghMhZfFVQRDsmfK1W51YD6Vsz184TQJ3H-2BMu6pFF3Uw=
+pdJlk68qLevgnik0oZz8Bu6F6tFxaGXJA1JKSjM1dUZmaHnqZTC1VN3a9sjwvsNucePFXozl-2B=
+o5wFvJbAZNe80vEmDqYaJl6o7e7Ud9-2BOrWHeGT-2FHcQo2LBCfTJCBA8OSnbfoLqt0garEgmc=
+cZZm8ReCAIhUmlnzozPxL63HTytw0O9LWJw31i-2Fg1CaTmS2bW9zgllLdkLLlPtQkIfVuwRC-2=
+BEFRazztuPm7w9mA6-2FdXdVr2lHnS8etib5qmOZV7rXbOqg99mDPvoovyvyD-2FZoz4uB-2Bkx=
+lIFhAlRhn3d5UyeWbK-2BGFG56xx68YFMc-2FiFJwYBZZz-2FHfrLf8SS3Xi5bGJ-2B33aJcL3R=
+RWzpYJpQf-2BbARHVzTnFy3SnLZ4YNn-2FXfhDuuAgBR9k5gMA-2BtiZSeGB7ORa-2BQ0Vz-2BU=
+2XwOXsvYg83-2Bbg1-2FhoiwRRz63N-2FZqnWLJ2ukPB-2FKhlnCUTnU2dvfkxA815o5BGsVCxb=
+-2BirpHl-2FYgEaOAlNEzPeHHnbLJN2Br4frxW4lD0TyGVcvTXOe2e" class=3D"links__lin=
+k" style=3D"color: #ffffff; font-size: 12px; font-weight: bold; text-decora=
+tion: none;">=D0=9F=D0=BE=D0=BB=D0=B8=D1=82=D0=B8=D0=BA=D0=B0 =D0=BA=D0=BE=
+=D0=BD=D1=84=D0=B8=D0=B4=D0=B5=D0=BD=D1=86=D0=B8=D0=B0=D0=BB=D1=8C=D0=BD=D0=
+=BE=D1=81=D1=82=D0=B8</a></p>
+                            </td>
+                            <td align=3D"right" style=3D"padding: 40px 40px=
+ 40px 10px; text-align: right;">
+                                <img src=3D"https://cdn.supercell.com/scid-=
+email/v2/supercell-logo.png" alt=3D"Supercell" width=3D"80" height=3D"70" /=
+>
+                            </td>
+                        </tr>
+
+                    </table>
+                </td>
+            </tr>
+            <!-- FOOTER : END -->
+
+        </table>
+        <!-- Email Body : END -->
+
+        <!--[if mso]>
+        </td>
+        </tr>
+        </table>
+        <![endif]-->
+    </div>
+
+</center>
+<a href=3D'http://click.news.supercell.com/asm/unsubscribe/?user_id=3D77433=
+67&amp;data=3D8srtu1nN3YkO8S9VcV0vn9VLvyXFiGSfPUUDTV9UqGdoMDAwdTAwMGGjWyBoS=
+pW17ovv4LkFpMR5WpbCMb2YMqlgUdj0CCBUbGB70hzysGmv_WepejNnKMAV6i-P0FFdsmUF8pv5=
+CjDlRGAE7-God6AziAdpER-9xI9N2LuXqJIfg3xO1C0XsJ_HskKBcQjUXd92M9oqpBJpKGC5HXD=
+ytrrFKzDHG0rwjsBI6lLZI1hbuktmKL5PNM8BY125BZUWJ0Z0XVTtYnY8lnGgiorSGtYISqQTGk=
+1aLH-6OXXoQQgnwH20cJzuo2DyuYvy9S-r8TVy5q1AseYxRyb1o-tGX1ZvKbsIOWiZjaW89h34o=
+tec8SPBmo1lTl9h4LgrFdDSxK3QC6Pl4UGijCjCuSu1zXONnpF3DfLx-xAIFFD7jieaLnmT2lI9=
+523TsnpeTBESa_NZsDA18TFQ0MA-LQwQvNtiXt80QNos0bRarpKw4mDLHFX6PJhbmpmwkMa0xDh=
+c_LsmjzOxReLQY-HsUBXeywPtWSIDLlQoxsdtSDWGfDds75LuUCUL8A5pJnrS3aMdqOocQoR3ct=
+CldfH3ukgXxPCWaj4BQOntBWIxxOP3oHri7rHdOOqItmjlIyxoXbVIGTGJ6Wy8UPZU2ZQWXGfP6=
+NGgMCWvnkI83cSpiv22UkjjDxPfuKgmlaAYmFo6m4SNq3OqHDTH99ggWPUm9xOlCXLg1x_UhjPU=
+396tQa-4nrtqiwptDyjiI0Yp0ATl5986z1sB_Clzdp8-Yf79uHJa1Vx_xIxFLKay3we6Pa14-B4=
+jH1w4hW0JAyS-wputP2KtD7qO4ng0Y87RTSpn2m18LNBtv5B_d8_BtOUW3geYJhY1VSF1HVG4wx=
+z5WxSRr8T1HPwUCCqurHotQv-_mr-Fxgy7_iX-AVL4qEWRbSBH1ParHF6h90cA2DdynUCeUzq37=
+Adg6kU2WO9uO629OHWgRiKXkSNXsrEXB4wKdGuUY0Siuz8wcvJZm1d3Jy4UKhDzE_L1PuLbrQio=
+P-8EQIW0nFVDTyO3sZr1Cv1UZsm5QsKreQC28Q36ugmN6PKBMHr5LyE4hx8kwFyvICaMrb2vN5X=
+pS61xFlGlnrCdm_NZ48Jo_4WGYy1hvzD0x2d1tOhkGhwnT8cCy6OLkwfywRfHdjwgE1Arge5DJ8=
+pyGZ-ctzNhMBNHYSaFz7_xD7x9cf4Jb4TqFkIw4Qs=3D'>Unsubscribe From This List</a=
+> | <a href=3D'http://click.news.supercell.com/asm/?user_id=3D7743367&amp;d=
+ata=3DVfrPDCPoR_ybnR-d7pFN-U4NI4EetS6D2LVYCP6xA5VoMDAwdTAwMBFnPAKCwKxpR78ho=
+qJ-B1YQkeDYdFvEDpfRNUGQcUwipl7pmEVO6oRosHa62zZSECwcBcQZHShF8QqHVtocRWKjey3M=
+o2evs5_e2Yh4k-kuRzUp-sx6Z19-Sfvi0edomUXU3ijCcgvVI8pFagMMLX5zD1FDILXKQDewtt6=
+YeIP5QW1_0uuc5Lq1gd0bnHS9zidGM9pDizi63Ha1wQOqi3GACWovslPDRYPyIMf2JNwaM0nKv-=
+gEUfCbPWlyKWZpOA64fqjXzpv40a0BdJPqpv3ZrnzGhPgXp7q4o_ffWtUQ9AbCSlKMVg9sViuIv=
+lN_58kL9zIbKZma8GP_HQPOn2wRdLg831wP0N8NIsz7MkHI1bBngyUSn7U8I3qE_OY2ER8TWhdP=
+aNU7pVVyhxcD-idc2R4RwHsDnKuWwEIWjBO0p02tlhQCVLp5W53WHJHn9qZam_b8QIul6w2gelt=
+vABtpNBIx_dd9O97Yeerqkba42RtwvmKjLEHzFuOjfGALprYUjnVB8dM3IWsA2uZ3Tn665LDges=
+6GTYXavZsoXoSvnIzYlf35AKvnbt7-pMj6gsYU0ts8UgwB6S6ykrJVqZFVGoMjMJ-AX1fFNCEAo=
+ZFPwnCB0uCt8sr2bGjuVb-Ak65N_7eEHs8nlc_i-ai57FBjanF4EaPUhXWfm7GztWbmtCrWAxbi=
+hEURnDZpjb4DXZj58NJ_NtBspWScKU_d9JK9-LZi4oDU62rosgQpHqhaxm3cZ2lf8mW1qdS5UHd=
+pSEx584KrG_5IGJv9bqFsh7xpqGXiUOLO9XzQaFZxpk1P62NvQUaMN4nWfEYSeNBpyppOxCErRR=
+tqy13wDlZiK5fyuS2AN91qB02K9M_47l4ILZ0wsMASAQvLaj2tYZTsXG6Aeb9jASD_ODgRQTyuD=
+9XM8-RDL_WOkO0uMQq-dRx0fbTYzbjmvLaXuJlSYzAQC2Cr2I5F3OQPyfM1TKeQnVi4Kz0g9Kcr=
+LYWBvnsBeZ5ZNy-ZJpdd07-rIVWMUAc78JGmmKkTHhoLcWvXaKTPVP5Ie4_GKBhVBJMjKijdD9T=
+HUyKVDOdHWl4GjCYctUaASHDmRFxccFEPixfunWEX_L3PE0T4EwiRjREuXTEmLx5hKnHjlLlyJu=
+Bvr13MpzzTSQ=3D=3D'>Manage Email Preferences</a><img src=3D"http://click.ne=
+ws.supercell.com/wf/open?upn=3DnU-2BmDQLUvhAHQ11jH46f-2BPFIx0m0sEHlBo1Tzqr0=
+ovROwwhGNKvEx4HZwOWrpFBnH0F2eVcTE-2B6WYwIRDdJklr6bmO-2B9eSCbrPthlrfe2l2-2B6=
+ANrJHgt0z8-2BD2e7mqTXBNgOaa7kkeV5hdHs3sMelNmTNTeohe6Sz6xNm3r6ZRGkoDwXL3mITH=
+jXZn4diTjnZDg3-2Banrjm-2FaP-2Bo3DVcHdlrnfXrb5tIMYnxPAUt3HPPFaPV4nYk6EAmUkkS=
+BFYgfCcPoybpLBAEJaqinY8Cm0rUklLZ1IpxsLlyT2Bu1vouXOm4MBEqUOj622gpcA3UPlo0wai=
+WbfpT6qQF3h3gbr0WfVgvhDgY1qfRQf8Ftmv2jmU5C-2FLyYdVz7BGxp6qBu-2FLznfowzjXW6U=
+qh9aMppZKxyF2RVM07wF4ddvET2X8zMjqO1LcODly-2FC-2FdcgFREIAiIYMkhHpHfl-2FQ2tYT=
+S0XaTGnWqKHUdaLfIZtrKGtxWdVra38KbAPGIqCVkxbPHaovyPDbATNntHdy6kOj388XJ0I8lZT=
+lqZ87CniL9mK1gBrapoxvyqbSANDbcZtd-2FeEHgcmY51ZevtqXgJcvPMyaGHbA5kQOkQR-2Fmt=
+tRcW6kA32CxNLS7Tzh0M65eLO6edLxC-2FUuoBISHWxf29ypVI1zKjSc8y1rK5WI65ozGGTnFI4=
+6l-2BswthuRDRUsBwkdPVfkGrq-2FTAR4TgkO9CACdpJXvP15DhCPDpTc96eFs2k8h-2FKsMl-2=
+Fv71uiz33Hgc4IyfQeOvO-2FPy9GKJC7BkH5s7aW0wOjg72PfTF9-2F3WeLTtGyaMFrzkZwe1qs=
+D6sf4eq-2FdgU4J9j5I5dKykZxuxQi2LsIDQZm9BkyGp-2FdUN-2Bzxu8zHJMOYuJwKwvNN1iGf=
+ZuL-2F4AVHm1KLtoMO77X7s88xFFQ00sMgAnyq3SYURK-2F1YkrQbyaj1K0qRFPSwlbN81rBwL1=
+6qj22t9j6yIFaFcFtjHPMwrR8R1Cu7CVQoebt1w3gLH1WziWEqh1zU4v6Ansr" alt=3D"" wid=
+th=3D"1" height=3D"1" border=3D"0" style=3D"height:1px !important;width:1px=
+ !important;border-width:0 !important;margin-top:0 !important;margin-bottom=
+:0 !important;margin-right:0 !important;margin-left:0 !important;padding-to=
+p:0 !important;padding-bottom:0 !important;padding-right:0 !important;paddi=
+ng-left:0 !important;"/></body>
+</html>
+
+--54a6e6d1642171387c87d592d24b358d362ecf90400e6822b4252c71c9e9--

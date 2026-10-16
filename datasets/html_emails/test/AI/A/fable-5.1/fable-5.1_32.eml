@@ -1,0 +1,91 @@
+From: Lumenix People Team <people@lumenix.com>
+To: customer@example.com
+Subject: Save the date: Q4 All-Hands, Oct 30 at 3:00 PM
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Q4 All-Hands Meeting</title>
+<style>
+  body { margin: 0; padding: 0; background-color: #f3f4f8; font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: #202533; }
+  .container { max-width: 600px; margin: 0 auto; background-color: #ffffff; border-radius: 10px; overflow: hidden; }
+  .header { background-color: #1d1b4c; padding: 32px; color: #ffffff; }
+  .logo { color: #ffd166; font-weight: 800; font-size: 18px; text-decoration: none; letter-spacing: 1px; }
+  .header h1 { font-size: 28px; margin: 18px 0 6px; }
+  .header p { margin: 0; color: #c9c8ea; font-size: 15px; }
+  .content { padding: 32px; }
+  p { font-size: 15px; line-height: 1.6; margin: 0 0 14px; }
+  .details { background-color: #f6f6fc; border-radius: 8px; padding: 18px 22px; margin: 20px 0 24px; }
+  .details td { font-size: 15px; padding: 6px 0; vertical-align: top; }
+  .details .label { width: 100px; color: #6a6f85; }
+  h2 { font-size: 18px; margin: 0 0 12px; }
+  .agenda td { padding: 10px 0; border-bottom: 1px solid #eceef4; font-size: 15px; vertical-align: top; }
+  .agenda .time { width: 80px; color: #5a4fcf; font-weight: 600; }
+  .btn { display: inline-block; background-color: #5a4fcf; color: #ffffff !important; padding: 13px 26px; border-radius: 6px; font-weight: 600; text-decoration: none; font-size: 15px; margin: 4px; }
+  .btn-outline { background-color: #ffffff; color: #5a4fcf !important; border: 2px solid #5a4fcf; }
+  .footer { padding: 20px 32px; font-size: 12px; color: #8a8fa3; text-align: center; line-height: 1.6; }
+  .footer a { color: #8a8fa3; }
+</style>
+</head>
+<body>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f3f4f8; padding: 24px 0;">
+  <tr>
+    <td align="center">
+      <table role="presentation" class="container" width="100%" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+          <td class="header">
+            <a href="https://lumenix.com" class="logo">LUMENIX</a>
+            <h1>Q4 All-Hands Meeting</h1>
+            <p>Friday, October 30 &middot; 3:00 PM</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="content">
+            <p>Hi team,</p>
+            <p>It's time for our quarterly all-hands! Join us as we look back on Q3, celebrate our wins, and share our priorities for the final quarter of the year. Leadership will also take your questions live, so bring your curiosity.</p>
+
+            <table role="presentation" width="100%" class="details" cellpadding="0" cellspacing="0" border="0">
+              <tr><td class="label">&#128197; When</td><td><strong>Friday, October 30, 3:00 &ndash; 4:30 PM</strong></td></tr>
+              <tr><td class="label">&#128205; Where</td><td>Main Hall, HQ (2nd floor)</td></tr>
+              <tr><td class="label">&#128187; Online</td><td><a href="https://lumenix.com/allhands/q4-zoom" style="color:#5a4fcf;">Join via Zoom</a></td></tr>
+            </table>
+
+            <h2>Agenda</h2>
+            <table role="presentation" width="100%" class="agenda" cellpadding="0" cellspacing="0" border="0">
+              <tr><td class="time">3:00 PM</td><td>Welcome &amp; opening remarks from the CEO</td></tr>
+              <tr><td class="time">3:10 PM</td><td>Q3 results and key metrics</td></tr>
+              <tr><td class="time">3:30 PM</td><td>Product roadmap highlights for Q4</td></tr>
+              <tr><td class="time">3:50 PM</td><td>Team spotlights &amp; shout-outs</td></tr>
+              <tr><td class="time">4:05 PM</td><td>Open Q&amp;A with leadership</td></tr>
+              <tr><td class="time">4:25 PM</td><td>Closing &amp; announcements</td></tr>
+            </table>
+
+            <p style="margin-top: 24px;">Have a question for leadership? Submit it in advance (anonymously if you prefer) using the <a href="https://lumenix.com/allhands/questions" style="color:#5a4fcf;">Q&amp;A form</a>.</p>
+
+            <p style="text-align: center; margin: 28px 0 10px;">
+              <a href="https://lumenix.com/allhands/q4-calendar.ics" class="btn">Add to calendar</a>
+              <a href="https://lumenix.com/allhands/q4-zoom" class="btn btn-outline">Zoom link</a>
+            </p>
+
+            <p style="margin-top: 24px;">Snacks and drinks will be served in the Main Hall after the meeting. The session will be recorded for anyone who can't attend live.</p>
+            <p>See you there!<br><strong>The Lumenix People Team</strong></p>
+          </td>
+        </tr>
+        <tr>
+          <td class="footer">
+            This is an internal communication for Lumenix employees. Please do not forward outside the company.<br>
+            <a href="https://lumenix.com/intranet">Lumenix Intranet</a>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+</body>
+</html>

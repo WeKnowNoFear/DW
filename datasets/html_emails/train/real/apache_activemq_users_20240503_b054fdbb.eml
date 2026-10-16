@@ -1,0 +1,298 @@
+Return-Path: <users-return-57007-archive-asf-public=cust-asf.ponee.io@activemq.apache.org>
+X-Original-To: archive-asf-public@cust-asf.ponee.io
+Delivered-To: archive-asf-public@cust-asf.ponee.io
+Received: from mxout1-he-de.apache.org (mxout1-he-de.apache.org [95.216.194.37])
+	by mx-eu-03.ponee.io (Postfix) with ESMTPS id 691293E7CD
+	for <archive-asf-public@cust-asf.ponee.io>; Fri,  3 May 2024 13:54:35 +0000 (UTC)
+Received: from mail.apache.org (mailgw-he-de.apache.org [IPv6:2a01:4f8:c2c:d4aa::1])
+	(using TLSv1.3 with cipher TLS_AES_256_GCM_SHA384 (256/256 bits)
+	 key-exchange X25519 server-signature RSA-PSS (4096 bits) server-digest SHA256)
+	(No client certificate requested)
+	by mxout1-he-de.apache.org (ASF Mail Server at mxout1-he-de.apache.org) with ESMTPS id 441CB68EE5
+	for <archive-asf-public@cust-asf.ponee.io>; Fri,  3 May 2024 13:54:35 +0000 (UTC)
+Received: (qmail 3031406 invoked by uid 998); 3 May 2024 13:54:33 -0000
+Mailing-List: contact users-help@activemq.apache.org; run by ezmlm
+Precedence: bulk
+List-Help: <mailto:users-help@activemq.apache.org>
+List-Unsubscribe: <mailto:users-unsubscribe@activemq.apache.org>
+List-Post: <mailto:users@activemq.apache.org>
+List-Id: <users.activemq.apache.org>
+Reply-To: users@activemq.apache.org
+Delivered-To: mailing list users@activemq.apache.org
+Received: (qmail 3031385 invoked by uid 116); 3 May 2024 13:54:31 -0000
+Received: from spamproc1-he-de.apache.org (HELO spamproc1-he-de.apache.org) (116.203.196.100)
+ by apache.org (qpsmtpd/0.94) with ESMTP; Fri, 03 May 2024 13:54:31 +0000
+Authentication-Results: apache.org; auth=none
+Received: from localhost (localhost [127.0.0.1])
+	by spamproc1-he-de.apache.org (ASF Mail Server at spamproc1-he-de.apache.org) with ESMTP id E72481FFE10
+	for <users@activemq.apache.org>; Fri,  3 May 2024 13:54:30 +0000 (UTC)
+X-Virus-Scanned: Debian amavisd-new at spamproc1-he-de.apache.org
+X-Spam-Flag: NO
+X-Spam-Score: -0.115
+X-Spam-Level:
+X-Spam-Status: No, score=-0.115 tagged_above=-999 required=6.31
+	tests=[DKIMWL_WL_HIGH=-0.114, DKIM_SIGNED=0.1, DKIM_VALID=-0.1,
+	DKIM_VALID_AU=-0.1, DKIM_VALID_EF=-0.1, HTML_MESSAGE=0.2,
+	RCVD_IN_DNSWL_NONE=-0.0001, RCVD_IN_MSPIKE_H2=-0.001, SPF_PASS=-0.001,
+	URIBL_BLOCKED=0.001] autolearn=disabled
+Authentication-Results: spamproc1-he-de.apache.org (amavisd-new);
+	dkim=pass (1024-bit key) header.d=broadcom.com
+Received: from mx1-ec2-va.apache.org ([116.203.227.195])
+	by localhost (spamproc1-he-de.apache.org [116.203.196.100]) (amavisd-new, port 10024)
+	with ESMTP id f5nkTZY1qwCd for <users@activemq.apache.org>;
+	Fri,  3 May 2024 13:54:30 +0000 (UTC)
+Received-SPF: Pass (mailfrom) identity=mailfrom; client-ip=209.85.218.48; helo=mail-ej1-f48.google.com; envelope-from=vaclav.haisman@broadcom.com; receiver=<UNKNOWN> 
+Received: from mail-ej1-f48.google.com (mail-ej1-f48.google.com [209.85.218.48])
+	by mx1-ec2-va.apache.org (ASF Mail Server at mx1-ec2-va.apache.org) with ESMTPS id C2AABBF311
+	for <users@activemq.apache.org>; Fri,  3 May 2024 13:54:29 +0000 (UTC)
+Received: by mail-ej1-f48.google.com with SMTP id a640c23a62f3a-a524ecaf215so1305355166b.2
+        for <users@activemq.apache.org>; Fri, 03 May 2024 06:54:29 -0700 (PDT)
+X-ASF-DKIM-Sig: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=broadcom.com; s=google; t=1714744468; x=1715349268; darn=activemq.apache.org;
+        h=to:subject:message-id:date:from:in-reply-to:references:mime-version
+         :from:to:cc:subject:date:message-id:reply-to;
+        bh=j8lBnW0/spQtDiLGV+y4USYp3FVT4FvTN2A2/6csYr0=;
+        b=CYQUPwFYo9vlb9tISOqb88WRTeJguZQiXPK0GFvj/puHTH4dYHrzuZLWGVZPuP9k9y
+         eGHvaxNas2QziHttIblXpXItwWgPvzvrgnT5X/osrwedJ/Dc0j2ewz4yoq93Ug4ov/1Q
+         Le8ArCOa/5A6RtWB5Vk6arLNuPzVWr0bcrqeY=
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20230601; t=1714744468; x=1715349268;
+        h=to:subject:message-id:date:from:in-reply-to:references:mime-version
+         :x-gm-message-state:from:to:cc:subject:date:message-id:reply-to;
+        bh=j8lBnW0/spQtDiLGV+y4USYp3FVT4FvTN2A2/6csYr0=;
+        b=acGlRoPndYrHf6FDNMmZePCrmS5QolpSJY8y29cofQjYE0mghvbeVrzyVv5QXBD78u
+         ngJ5Z/1YSQF/D5xxtyElqnSnJSyt0BEuwkYnA9hrINIHYaD1NCmM3QikRw49okb1oyH9
+         wCB0Ajc0LPReNTShcndn2B2hclgh9KAUwlZh1e5KZ2VduiHRH+MMtLRt41xDG4wLVsyA
+         uVirRlyd0S2VHgSVjVgw1o3oDAiNrhwot2giWKz1++uR2ayQLAlQHFNIJ3mmfgRrMhcJ
+         woRYdHbMFOKM1pAdxvQMSde518mdskV5+YQmozSg8V3AvtuOmpwCriSWtKMpiBb7YffM
+         KlIg==
+X-Gm-Message-State: AOJu0YxJ7pUrRaY0pF8/aUo9VQq55FOurRtL6Jybk6Npbnkwrjz8O1wH
+	6zzw3/Q66finM/pSf23woN7RNSipRxaQcnGEXKi9kFGsE5uwMMj9OOcPQaf7+CARS4t7KsmVCva
+	lcrZ1zkCSZE1KpE9vn8A7N2fHR3GWT4pHe2njZbLrrzw2v83cKHBh5+XO8sEB2U9pPGnHkB09eO
+	7qAQO8mZaYmCnxX1+R9HvTDycE8xMXmEbmCkU=
+X-Google-Smtp-Source: AGHT+IEiu1HFqIQqjLEGahmlHNcIMMm6hVeUmU/BAJ30BlSLbq38/kPCHhLAajDVMvi4TldNXSBnIYLcmt4SM+8MzpY=
+X-Received: by 2002:a17:906:2bda:b0:a55:ae98:3aae with SMTP id
+ n26-20020a1709062bda00b00a55ae983aaemr1527783ejg.30.1714744468083; Fri, 03
+ May 2024 06:54:28 -0700 (PDT)
+MIME-Version: 1.0
+References: <CA+QpFg2b493Y7mtAxiTDpFZ1KuQhpugs4BNVbje3XkpY5CnkGw@mail.gmail.com>
+In-Reply-To: <CA+QpFg2b493Y7mtAxiTDpFZ1KuQhpugs4BNVbje3XkpY5CnkGw@mail.gmail.com>
+From: Vaclav Haisman <vaclav.haisman@broadcom.com.INVALID>
+Date: Fri, 3 May 2024 15:54:15 +0200
+Message-ID: <CAB1R2hPFTh5gB1YZ5mqVh+X67_ureTRSmQ-qEkHXSV4o595kzA@mail.gmail.com>
+Subject: Re: Reg, How to subscribe already created queue using MQQT
+To: users@activemq.apache.org
+Content-Type: multipart/signed; protocol="application/pkcs7-signature"; micalg=sha-256;
+	boundary="000000000000ecda2406178d0ea1"
+
+--000000000000ecda2406178d0ea1
+Content-Type: multipart/alternative; boundary="000000000000e7245006178d0e08"
+
+--000000000000e7245006178d0e08
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+On Fri, May 3, 2024 at 2:14=E2=80=AFPM Balamurugan Ranganathan <
+rbalamurugantech@gmail.com> wrote:
+
+> Dear All,
+>
+> I have configured Artemis and created an address & topic using the consol=
+e.
+>
+> Address  --> *UI*
+> Queue --> *ALERTS* (ANYCAST,MULTICAST).
+>
+> In backend (using java 21)  I am able to access the queue name as
+> *UI::ALERTS.*
+>
+> But using ANGULAR (ngx-mqtt ) It shows an error message as *Queue does no=
+t
+> exist *
+>
+> Anyone please guide how to subscribe *ALERTS* queue using angular
+>
+>
+> Note: I already tried *UI::ALERTS, UI.ALERTS , UI/ALERTS , UI/+/ALERTS*
+>
+>
+>
+My experience with MQTT in Artemis is rather limited, so please correct me
+if I am wrong. But I think MQTT does not work the way you are trying to use
+it.
+
+IME, the MQTT topics are mapped to native Artemis addresses. And any MQTT
+client that connects and wants to consume messages from the topic, will
+have a queue created under the native Artemis address. The queue will be
+named with a name derived from the address and the MQTT client ID.
+
+So, my suggestion is to set up an address like "UI.ALERTS" using the native
+syntax. Then your MQTT client would be connecting to a "UI/ALERTS" topic.
+This also means that your address should be MULTICAST, otherwise only one
+of the clients / queues will get the message.
+
+--=20
+
+--=20
+VH
+
+--=20
+This electronic communication and the information and any files transmitted=
+=20
+with it, or attached to it, are confidential and are intended solely for=20
+the use of the individual or entity to whom it is addressed and may contain=
+=20
+information that is confidential, legally privileged, protected by privacy=
+=20
+laws, or otherwise restricted from disclosure to anyone else. If you are=20
+not the intended recipient or the person responsible for delivering the=20
+e-mail to the intended recipient, you are hereby notified that any use,=20
+copying, distributing, dissemination, forwarding, printing, or copying of=
+=20
+this e-mail is strictly prohibited. If you received this e-mail in error,=
+=20
+please return the e-mail to the sender, delete it from your computer, and=
+=20
+destroy any printed copy of it.
+
+--000000000000e7245006178d0e08
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<div dir=3D"ltr"><div dir=3D"ltr"><br></div><br><div class=3D"gmail_quote">=
+<div dir=3D"ltr" class=3D"gmail_attr">On Fri, May 3, 2024 at 2:14=E2=80=AFP=
+M Balamurugan Ranganathan &lt;<a href=3D"mailto:rbalamurugantech@gmail.com"=
+>rbalamurugantech@gmail.com</a>&gt; wrote:<br></div><blockquote class=3D"gm=
+ail_quote" style=3D"margin:0px 0px 0px 0.8ex;border-left:1px solid rgb(204,=
+204,204);padding-left:1ex">Dear All,<br>
+<br>
+I have configured Artemis and created an address &amp; topic using the cons=
+ole.<br>
+<br>
+Address=C2=A0 --&gt; *UI*<br>
+Queue --&gt; *ALERTS* (ANYCAST,MULTICAST).<br>
+<br>
+In backend (using java 21)=C2=A0 I am able to access the queue name as<br>
+*UI::ALERTS.*<br>
+<br>
+But using ANGULAR (ngx-mqtt ) It shows an error message as *Queue does not<=
+br>
+exist *<br>
+<br>
+Anyone please guide how to subscribe *ALERTS* queue using angular<br>
+<br>
+<br>
+Note: I already tried *UI::ALERTS, UI.ALERTS , UI/ALERTS , UI/+/ALERTS*<br>=
+<br><br></blockquote><div><br></div><div>My experience with MQTT in Artemis=
+ is rather limited, so please correct me if I am wrong. But I think MQTT do=
+es not work the way you are trying to use it.</div><div><br></div><div>IME,=
+ the MQTT topics are mapped to native Artemis addresses. And any MQTT clien=
+t that connects and wants to consume messages from the topic, will have a q=
+ueue created under the native Artemis address. The queue will be named with=
+ a name derived from the address and the MQTT client ID. <br></div><div><br=
+></div><div>So, my suggestion is to set up an address like &quot;UI.ALERTS&=
+quot; using the native syntax. Then your MQTT client would be connecting to=
+ a &quot;UI/ALERTS&quot; topic. This also means that your address should be=
+ MULTICAST, otherwise only one of the clients / queues will get the message=
+.<br></div></div><br><span class=3D"gmail_signature_prefix">-- </span><br><=
+div dir=3D"ltr" class=3D"gmail_signature"><div dir=3D"ltr"><div><div dir=3D=
+"ltr"><div><br></div><div>-- <br></div><div>VH</div><div><br></div></div></=
+div></div></div></div>
+
+<br>
+<span style=3D"background-color:rgb(255,255,255)"><font size=3D"2">This ele=
+ctronic communication and the information and any files transmitted with it=
+, or attached to it, are confidential and are intended solely for the use o=
+f the individual or entity to whom it is addressed and may contain informat=
+ion that is confidential, legally privileged, protected by privacy laws, or=
+ otherwise restricted from disclosure to anyone else. If you are not the in=
+tended recipient or the person responsible for delivering the e-mail to the=
+ intended recipient, you are hereby notified that any use, copying, distrib=
+uting, dissemination, forwarding, printing, or copying of this e-mail is st=
+rictly prohibited. If you received this e-mail in error, please return the =
+e-mail to the sender, delete it from your computer, and destroy any printed=
+ copy of it.</font></span>
+--000000000000e7245006178d0e08--
+
+--000000000000ecda2406178d0ea1
+Content-Type: application/pkcs7-signature; name="smime.p7s"
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="smime.p7s"
+Content-Description: S/MIME Cryptographic Signature
+
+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
+o4Yxx93hi0M0fTO2FzeY4pODp67wPwYdxYqmur1z29BY9lNuIXUOHiSc+Y/gIIbCP1RWPKCfN1bN
+UwMqKKgx/aIARPiAVqqF63peW/pPZ/3aV8ZKchMJdtoDA56FAgMBAAGjggHcMIIB2DAOBgNVHQ8B
+Af8EBAMCBaAwgaMGCCsGAQUFBwEBBIGWMIGTME4GCCsGAQUFBzAChkJodHRwOi8vc2VjdXJlLmds
+b2JhbHNpZ24uY29tL2NhY2VydC9nc2djY3IzcGVyc29uYWxzaWduMmNhMjAyMC5jcnQwQQYIKwYB
+BQUHMAGGNWh0dHA6Ly9vY3NwLmdsb2JhbHNpZ24uY29tL2dzZ2NjcjNwZXJzb25hbHNpZ24yY2Ey
+MDIwME0GA1UdIARGMEQwQgYKKwYBBAGgMgEoCjA0MDIGCCsGAQUFBwIBFiZodHRwczovL3d3dy5n
+bG9iYWxzaWduLmNvbS9yZXBvc2l0b3J5LzAJBgNVHRMEAjAAMEkGA1UdHwRCMEAwPqA8oDqGOGh0
+dHA6Ly9jcmwuZ2xvYmFsc2lnbi5jb20vZ3NnY2NyM3BlcnNvbmFsc2lnbjJjYTIwMjAuY3JsMCYG
+A1UdEQQfMB2BG3ZhY2xhdi5oYWlzbWFuQGJyb2FkY29tLmNvbTATBgNVHSUEDDAKBggrBgEFBQcD
+BDAfBgNVHSMEGDAWgBSWM9HmWBdbNHWKgVZk1b5I3qGPzzAdBgNVHQ4EFgQUxuhl5Lx99AJ4ve7I
+5xKB9oD8V8AwDQYJKoZIhvcNAQELBQADggEBAIvDRWFh9cYmdMq3dzwOKMNEXkfcIrcOg7d6Tumt
+A9aYwT48cA5FSxUcomQv3/RkxM436GgmaoFoisHpeRGozLA8yKzjrEfFzSJY/ijL9kb3Wvy0pg59
+WxcuB+sE/gC7zspSNlU6CVv5ZxHNdaQZbiybX72No0fsOcBwnd7/g9GHVtTMJhgdrAod9TeQSTrh
+ASbMk6y7Iof/QEi7TGn+Ay6u47eZaaYZtE50e9QTgIKp2EqooVkePqRHkLdOfrThYh73xtLC7oIm
+zTmY5HNVKTYIuWlp8b5+XkflM8L6jUGmbjviwuraLw7A2PhQEvQY323XeI67A8QEcooY/+VnbGYx
+ggJtMIICaQIBATBrMFsxCzAJBgNVBAYTAkJFMRkwFwYDVQQKExBHbG9iYWxTaWduIG52LXNhMTEw
+LwYDVQQDEyhHbG9iYWxTaWduIEdDQyBSMyBQZXJzb25hbFNpZ24gMiBDQSAyMDIwAgx9aFlLygcR
+TmS8t98wDQYJYIZIAWUDBAIBBQCggdQwLwYJKoZIhvcNAQkEMSIEIN5fTqxhv8TKV/ettL9EUVgs
+qfRHEmsOeXuHkwaZzHwqMBgGCSqGSIb3DQEJAzELBgkqhkiG9w0BBwEwHAYJKoZIhvcNAQkFMQ8X
+DTI0MDUwMzEzNTQyOFowaQYJKoZIhvcNAQkPMVwwWjALBglghkgBZQMEASowCwYJYIZIAWUDBAEW
+MAsGCWCGSAFlAwQBAjAKBggqhkiG9w0DBzALBgkqhkiG9w0BAQowCwYJKoZIhvcNAQEHMAsGCWCG
+SAFlAwQCATANBgkqhkiG9w0BAQEFAASCAQBHBvlN/kNOab/5EWKW3JZE3voxd6hyioKOT03e44mh
+4Jps4CwX9FO9CfndVswmie9s6pXxiTTAbRDL6V8o+wCo6tGFFZ9PMumdhuOizvvAuKqD2oZwe6w2
+nSKSBu/M7NmDwH/z5aHMUgh5TLgiv39kQAGJg8F5wnhVUOmzun+SWIgftnnVcBJbCxsGrbH34H62
+kflPry6QF7RH4NAMd3R56TOxtuEM/3xCGVHtFPQCvm3v7FfoE+EMCsiIJ0H0UpxymlK6Jksnr3Yk
+SA211ec7xh2NxJaLfKhQPF991QZTMWVdshm4wh03L9vPW7US1BdGxWhYJxm+coFEtHzfM8Ze
+--000000000000ecda2406178d0ea1--
+

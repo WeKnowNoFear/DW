@@ -1,0 +1,428 @@
+From: newsletter@raw.githubusercontent.com
+Subject: 
+X-Source-URL: =?utf-8?q?https=3A//raw=2Egithubusercontent=2Ecom/sendgrid/ema?=
+ =?utf-8?q?il-templates/12f459a7848761c7dba024a5431c0ce468aca82d/dynamic-tem?=
+ =?utf-8?q?plates/different-languages/different=5Flanguages=2Ehtml?=
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/T=
+R/xhtml1/DTD/xhtml1-strict.dtd">
+<html data-editor-version=3D"2" class=3D"sg-campaigns" xmlns=3D"http://www.w3=
+.org/1999/xhtml">
+  <head>
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8" =
+/>
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D=
+1, minimum-scale=3D1, maximum-scale=3D1" /><!--[if !mso]><!-->
+    <meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3DEdge" /><!--<![endif=
+]-->
+    <!--[if (gte mso 9)|(IE)]>
+    <xml>
+    <o:OfficeDocumentSettings>
+    <o:AllowPNG/>
+    <o:PixelsPerInch>96</o:PixelsPerInch>
+    </o:OfficeDocumentSettings>
+    </xml>
+    <![endif]-->
+    <!--[if (gte mso 9)|(IE)]>
+    <style type=3D"text/css">
+      body {width: 600px;margin: 0 auto;}
+      table {border-collapse: collapse;}
+      table, td {mso-table-lspace: 0pt;mso-table-rspace: 0pt;}
+      img {-ms-interpolation-mode: bicubic;}
+    </style>
+    <![endif]-->
+
+    <style type=3D"text/css">
+      body, p, div {
+        font-family: arial;
+        font-size: 14px;
+      }
+      body {
+        color: #000000;
+      }
+      body a {
+        color: #1188E6;
+        text-decoration: none;
+      }
+      p { margin: 0; padding: 0; }
+      table.wrapper {
+        width:100% !important;
+        table-layout: fixed;
+        -webkit-font-smoothing: antialiased;
+        -webkit-text-size-adjust: 100%;
+        -moz-text-size-adjust: 100%;
+        -ms-text-size-adjust: 100%;
+      }
+      img.max-width {
+        max-width: 100% !important;
+      }
+      .column.of-2 {
+        width: 50%;
+      }
+      .column.of-3 {
+        width: 33.333%;
+      }
+      .column.of-4 {
+        width: 25%;
+      }
+      @media screen and (max-width:480px) {
+        .preheader .rightColumnContent,
+        .footer .rightColumnContent {
+            text-align: left !important;
+        }
+        .preheader .rightColumnContent div,
+        .preheader .rightColumnContent span,
+        .footer .rightColumnContent div,
+        .footer .rightColumnContent span {
+          text-align: left !important;
+        }
+        .preheader .rightColumnContent,
+        .preheader .leftColumnContent {
+          font-size: 80% !important;
+          padding: 5px 0;
+        }
+        table.wrapper-mobile {
+          width: 100% !important;
+          table-layout: fixed;
+        }
+        img.max-width {
+          height: auto !important;
+          max-width: 480px !important;
+        }
+        a.bulletproof-button {
+          display: block !important;
+          width: auto !important;
+          font-size: 80%;
+          padding-left: 0 !important;
+          padding-right: 0 !important;
+        }
+        .columns {
+          width: 100% !important;
+        }
+        .column {
+          display: block !important;
+          width: 100% !important;
+          padding-left: 0 !important;
+          padding-right: 0 !important;
+          margin-left: 0 !important;
+          margin-right: 0 !important;
+        }
+        .total_spacer {
+          padding:0px 0px 0px 0px;
+        }
+      }
+    </style>
+    <!--user entered Head Start-->
+   =20
+     <!--End Head user entered-->
+  </head>
+  <body>
+    <center class=3D"wrapper" data-link-color=3D"#1188E6" data-body-style=3D"=
+font-size: 14px; font-family: arial; color: #000000; background-color: #ebebe=
+b;">
+      <div class=3D"webkit">
+        <table cellpadding=3D"0" cellspacing=3D"0" border=3D"0" width=3D"100%=
+" class=3D"wrapper" bgcolor=3D"#ebebeb">
+          <tr>
+            <td valign=3D"top" bgcolor=3D"#ebebeb" width=3D"100%">
+              <table width=3D"100%" role=3D"content-container" class=3D"outer=
+" align=3D"center" cellpadding=3D"0" cellspacing=3D"0" border=3D"0">
+                <tr>
+                  <td width=3D"100%">
+                    <table width=3D"100%" cellpadding=3D"0" cellspacing=3D"0"=
+ border=3D"0">
+                      <tr>
+                        <td>
+                          <!--[if mso]>
+                          <center>
+                          <table><tr><td width=3D"600">
+                          <![endif]-->
+                          <table width=3D"100%" cellpadding=3D"0" cellspacing=
+=3D"0" border=3D"0" style=3D"width: 100%; max-width:600px;" align=3D"center">
+                            <tr>
+                              <td role=3D"modules-container" style=3D"padding=
+: 0px 0px 0px 0px; color: #000000; text-align: left;" bgcolor=3D"#ffffff" wid=
+th=3D"100%" align=3D"left">
+                               =20
+    <table class=3D"module preheader preheader-hide" role=3D"module" data-typ=
+e=3D"preheader" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100=
+%"
+           style=3D"display: none !important; mso-hide: all; visibility: hidd=
+en; opacity: 0; color: transparent; height: 0; width: 0;">
+      <tr>
+        <td role=3D"module-content">
+          <p></p>
+        </td>
+      </tr>
+    </table>
+       =20
+    <table class=3D"wrapper" role=3D"module" data-type=3D"image" border=3D"0"=
+ cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"table-layout: fi=
+xed;">
+      <tr>
+        <td style=3D"font-size:6px;line-height:10px;padding:0px 0px 0px 0px;"=
+ valign=3D"top" align=3D"center">
+          <img class=3D"max-width" border=3D"0" style=3D"display:block;color:=
+#000000;text-decoration:none;font-family:Helvetica, arial, sans-serif;font-si=
+ze:16px;max-width:100% !important;width:100%;height:auto !important;" src=3D"=
+https://marketing-image-production.s3.amazonaws.com/uploads/b09553df6918fe296=
+ecfc240db655a184ff3a1317ee2d54e13d532e60177715894449dc25615184d98cf1c480c7935=
+c7953cf6eeef5742bfdb6a66aecb5eabee.png" alt=3D"" width=3D"600">
+        </td>
+      </tr>
+    </table>
+
+
+    <table class=3D"module" role=3D"module" data-type=3D"text" border=3D"0" c=
+ellpadding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"table-layout: fixe=
+d;">
+      <tr>
+        <td style=3D"padding:30px 45px 30px 45px;line-height:22px;text-align:=
+inherit;"
+            height=3D"100%"
+            valign=3D"top"
+            bgcolor=3D"">
+            <div style=3D"text-align: center;"><span style=3D"color:#333333;">
+              <p>This content can be presented in multiple languages. This cu=
+rrent example is in English language.</p>
+              <p>&nbsp;</p>
+              <p>How much wood could a woodchuck chuck</p>
+              <p>If a woodchuck could chuck wood?</p>
+              <p>As much wood as a woodchuck could chuck,</p>
+              <p>If a woodchuck could chuck wood.</p>
+              </span></div>
+        </td>
+      </tr>
+    </table>
+Alex   =20
+    <table class=3D"module" role=3D"module" data-type=3D"text" border=3D"0" c=
+ellpadding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"table-layout: fixe=
+d;">
+      <tr>
+        <td style=3D"padding:30px 45px 30px 45px;line-height:22px;text-align:=
+inherit;"
+            height=3D"100%"
+            valign=3D"top"
+            bgcolor=3D"">
+            <div style=3D"text-align: center;"><span style=3D"color:#333333;">
+              <p>Este contenido puede presentarse en varios idiomas. Este eje=
+mplo actual est=C3=A1 en lenguaje Spanish.</p>
+              <p>&nbsp;</p>
+              <p>=C2=BFCu=C3=A1nta madera podr=C3=ADa hacer una marmota</p>
+              <p>Si una marmota podr=C3=ADa tirar madera?</p>
+              <p>Tanta madera como una marmota podr=C3=ADa arrojar,</p>
+              <p>Si una marmota pudiera tirar madera.</p>
+              </span></div>
+        </td>
+      </tr>
+    </table>
+Alex
+    <table class=3D"module" role=3D"module" data-type=3D"text" border=3D"0" c=
+ellpadding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"table-layout: fixe=
+d;">
+      <tr>
+        <td style=3D"padding:30px 45px 30px 45px;line-height:22px;text-align:=
+inherit;"
+            height=3D"100%"
+            valign=3D"top"
+            bgcolor=3D"">
+            <div style=3D"text-align: center;"><span style=3D"color:#333333;">
+              <p>Ce contenu peut =C3=AAtre pr=C3=A9sent=C3=A9 dans plusieurs =
+langues. Cet exemple actuel est en langage French.</p>
+              <p>&nbsp;</p>
+              <p>Quelle quantit=C3=A9 de bois peut avoir un mandrin de marmot=
+te</p>
+              <p>Si une marmotte pouvait jeter du bois?</p>
+              <p>Autant de bois qu'une marmotte pourrait jeter,</p>
+              <p>Si une marmotte pouvait jeter du bois.</p>
+              </span></div>
+        </td>
+      </tr>
+    </table>
+
+
+    <table class=3D"module"
+           role=3D"module"
+           data-type=3D"divider"
+           border=3D"0"
+           cellpadding=3D"0"
+           cellspacing=3D"0"
+           width=3D"100%"
+           style=3D"table-layout: fixed;">
+      <tr>
+        <td style=3D"padding:0px 0px 0px 0px;"
+            role=3D"module-content"
+            height=3D"100%"
+            valign=3D"top"
+            bgcolor=3D"">
+          <table border=3D"0"
+                 cellpadding=3D"0"
+                 cellspacing=3D"0"
+                 align=3D"center"
+                 width=3D"100%"
+                 height=3D"5px"
+                 style=3D"line-height:5px; font-size:5px;">
+            <tr>
+              <td
+                style=3D"padding: 0px 0px 5px 0px;"
+                bgcolor=3D"#ebebeb"></td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+
+
+    <table class=3D"module" role=3D"module" data-type=3D"text" border=3D"0" c=
+ellpadding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"table-layout: fixe=
+d;">
+      <tr>
+        <td style=3D"padding:30px 20px 0px 20px;line-height:22px;text-align:i=
+nherit;background-color:#F5F5F5;"
+            height=3D"100%"
+            valign=3D"top"
+            bgcolor=3D"#F5F5F5">
+            <div style=3D"text-align: center;"><span style=3D"color:#7a7a7a;"=
+><span style=3D"font-size:11px;">Lorem ipsum dolor sit amet, consectetur adip=
+iscing elit. Aliquam tincidunt elementum sem.</span></span></div>
+        </td>
+      </tr>
+    </table>
+ =20
+    <table class=3D"module" role=3D"module" data-type=3D"social" align=3D"cen=
+ter" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D=
+"table-layout: fixed;">
+      <tbody>
+        <tr>
+          <td valign=3D"top" style=3D"padding:10px 0px 30px 0px;font-size:6px=
+;line-height:10px;background-color:#F5F5F5;">
+            <table align=3D"center">
+              <tbody>
+                <tr>
+                  <td style=3D"padding: 0px 5px;">
+        <a role=3D"social-icon-link"  href=3D"facebook.com" target=3D"_blank"=
+ alt=3D"Facebook"
+          data-nolink=3D"false"
+          title=3D"Facebook "
+          style=3D"-webkit-border-radius:3px;-moz-border-radius:3px;border-ra=
+dius:3px;display:inline-block;background-color:#3B579D;">
+          <img role=3D"social-icon" alt=3D"Facebook" title=3D"Facebook "
+            height=3D"30"
+            width=3D"30"
+            style=3D"height: 30px, width: 30px"
+            src=3D"https://marketing-image-production.s3.amazonaws.com/social=
+/white/facebook.png" />
+        </a>
+      </td>
+                  <td style=3D"padding: 0px 5px;">
+        <a role=3D"social-icon-link"  href=3D"twitter.com" target=3D"_blank" =
+alt=3D"Twitter"
+          data-nolink=3D"false"
+          title=3D"Twitter "
+          style=3D"-webkit-border-radius:3px;-moz-border-radius:3px;border-ra=
+dius:3px;display:inline-block;background-color:#7AC4F7;">
+          <img role=3D"social-icon" alt=3D"Twitter" title=3D"Twitter "
+            height=3D"30"
+            width=3D"30"
+            style=3D"height: 30px, width: 30px"
+            src=3D"https://marketing-image-production.s3.amazonaws.com/social=
+/white/twitter.png" />
+        </a>
+      </td>
+                  <td style=3D"padding: 0px 5px;">
+        <a role=3D"social-icon-link"  href=3D"instagram.com" target=3D"_blank=
+" alt=3D"Instagram"
+          data-nolink=3D"false"
+          title=3D"Instagram "
+          style=3D"-webkit-border-radius:3px;-moz-border-radius:3px;border-ra=
+dius:3px;display:inline-block;background-color:#7F4B30;">
+          <img role=3D"social-icon" alt=3D"Instagram" title=3D"Instagram "
+            height=3D"30"
+            width=3D"30"
+            style=3D"height: 30px, width: 30px"
+            src=3D"https://marketing-image-production.s3.amazonaws.com/social=
+/white/instagram.png" />
+        </a>
+      </td>
+                  <td style=3D"padding: 0px 5px;">
+        <a role=3D"social-icon-link"  href=3D"google.com" target=3D"_blank" a=
+lt=3D"Google"
+          data-nolink=3D"false"
+          title=3D"Google "
+          style=3D"-webkit-border-radius:3px;-moz-border-radius:3px;border-ra=
+dius:3px;display:inline-block;background-color:#D44132;">
+          <img role=3D"social-icon" alt=3D"Google" title=3D"Google "
+            height=3D"30"
+            width=3D"30"
+            style=3D"height: 30px, width: 30px"
+            src=3D"https://marketing-image-production.s3.amazonaws.com/social=
+/white/google-plus.png" />
+        </a>
+      </td>
+                  <td style=3D"padding: 0px 5px;">
+        <a role=3D"social-icon-link"  href=3D"pinterest.com" target=3D"_blank=
+" alt=3D"Pinterest"
+          data-nolink=3D"false"
+          title=3D"Pinterest "
+          style=3D"-webkit-border-radius:3px;-moz-border-radius:3px;border-ra=
+dius:3px;display:inline-block;background-color:#CB2027;">
+          <img role=3D"social-icon" alt=3D"Pinterest" title=3D"Pinterest "
+            height=3D"30"
+            width=3D"30"
+            style=3D"height: 30px, width: 30px"
+            src=3D"https://marketing-image-production.s3.amazonaws.com/social=
+/white/pinterest.png" />
+        </a>
+      </td>
+                 =20
+                </tr>
+              </tbody>
+            </table>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+  <div data-role=3D"module-unsubscribe" class=3D"module unsubscribe-css__unsu=
+bscribe___2CDlR" role=3D"module" data-type=3D"unsubscribe" style=3D"backgroun=
+d-color:#ebebeb;color:#7a7a7a;font-size:11px;line-height:20px;padding:30px 0p=
+x 30px 0px;text-align:center"><div class=3D"Unsubscribe--addressLine"><p clas=
+s=3D"Unsubscribe--senderName" style=3D"font-family:;font-size:11px;line-heigh=
+t:20px">[Sender_Name]</p><p style=3D"font-family:;font-size:11px;line-height:=
+20px"><span class=3D"Unsubscribe--senderAddress">[Sender_Address]</span>, <sp=
+an class=3D"Unsubscribe--senderCity">[Sender_City]</span>, <span class=3D"Uns=
+ubscribe--senderState">[Sender_State]</span> <span class=3D"Unsubscribe--send=
+erZip">[Sender_Zip]</span> </p></div><p style=3D"font-family:;font-size:11px;=
+line-height:20px"><a class=3D"Unsubscribe--unsubscribeLink" href=3D"<%asm_glo=
+bal_unsubscribe_raw_url%>" style=3D"color:#2277ee">Unsubscribe</a> - <a class=
+=3D"Unsubscribe--unsubscribePreferences" href=3D"[Unsubscribe_Preferences]" s=
+tyle=3D"color:#2277ee">Unsubscribe Preferences</a></p></div>
+
+
+                              </td>
+                            </tr>
+                          </table>
+                          <!--[if mso]>
+                          </td></tr></table>
+                          </center>
+                          <![endif]-->
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </div>
+    </center>
+  <img src=3D"https://25ea15a1fb.r.eu-west-1.d.sendibm2.com/mk/op/JQZxUguKtdt=
+YUAiSbIMvUCb-YXFmiwQA-hW5xzXtTZshIiqeGv-VEbRkNWevoq6-af2N89lh1cYGJpuW-Kjhjyuy=
+4ayGHz1GS7hojoHwQzWg_t" width=3D"1" height=3D"1" border=3D"0" alt=3D"" style=
+=3D"height:1px !important;width:1px !important;border-width:0 !important;marg=
+in:0 !important;padding:0 !important"></body>
+</html>

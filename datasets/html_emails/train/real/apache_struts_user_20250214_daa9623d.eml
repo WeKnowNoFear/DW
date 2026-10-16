@@ -1,0 +1,160 @@
+Return-Path: <user-return-220475-archive-asf-public=cust-asf.ponee.io@struts.apache.org>
+X-Original-To: archive-asf-public@cust-asf.ponee.io
+Delivered-To: archive-asf-public@cust-asf.ponee.io
+Received: from mxout1-ec2-va.apache.org (mxout1-ec2-va.apache.org [3.227.148.255])
+	by mx-eu-03.ponee.io (Postfix) with ESMTPS id D987B3E6DE
+	for <archive-asf-public@cust-asf.ponee.io>; Fri, 14 Feb 2025 08:46:04 +0000 (UTC)
+Received: from mail.apache.org (mailgw-he-de.apache.org [116.203.246.181])
+	(using TLSv1.3 with cipher TLS_AES_256_GCM_SHA384 (256/256 bits))
+	(No client certificate requested)
+	by mxout1-ec2-va.apache.org (ASF Mail Server at mxout1-ec2-va.apache.org) with ESMTPS id 1479D538A4
+	for <archive-asf-public@cust-asf.ponee.io>; Fri, 14 Feb 2025 08:45:49 +0000 (UTC)
+Received: (qmail 2754992 invoked by uid 998); 14 Feb 2025 08:45:47 -0000
+Mailing-List: contact user-help@struts.apache.org; run by ezmlm
+Precedence: bulk
+List-Unsubscribe: <mailto:user-unsubscribe@struts.apache.org>
+List-Help: <mailto:user-help@struts.apache.org>
+List-Post: <mailto:user@struts.apache.org>
+List-Id: "Struts Users Mailing List" <user.struts.apache.org>
+Reply-To: "Struts Users Mailing List" <user@struts.apache.org>
+Delivered-To: mailing list user@struts.apache.org
+Received: (qmail 2754937 invoked by uid 116); 14 Feb 2025 08:45:46 -0000
+Received: from spamproc1-he-de.apache.org (HELO spamproc1-he-de.apache.org) (116.203.196.100)
+ by apache.org (qpsmtpd/0.94) with ESMTP; Fri, 14 Feb 2025 08:45:46 +0000
+Authentication-Results: apache.org; auth=none
+Received: from localhost (localhost [127.0.0.1])
+	by spamproc1-he-de.apache.org (ASF Mail Server at spamproc1-he-de.apache.org) with ESMTP id 0911A20049B
+	for <user@struts.apache.org>; Fri, 14 Feb 2025 08:45:46 +0000 (UTC)
+X-Virus-Scanned: Debian amavisd-new at spamproc1-he-de.apache.org
+X-Spam-Flag: NO
+X-Spam-Score: 4.919
+X-Spam-Level: ****
+X-Spam-Status: No, score=4.919 tagged_above=-999 required=6.31
+	tests=[DKIM_SIGNED=0.1, DKIM_VALID=-0.1, DKIM_VALID_AU=-0.1,
+	DKIM_VALID_EF=-0.1, FREEMAIL_ENVFROM_END_DIGIT=0.25,
+	FROM_EXCESS_BASE64=0.001, HELO_DYNAMIC_IPADDR=3.243,
+	HTML_IMAGE_ONLY_16=1.048, HTML_MESSAGE=0.2, NO_FM_NAME_IP_HOSTN=0.001,
+	RCVD_IN_DNSWL_BLOCKED=0.001, RCVD_IN_VALIDITY_CERTIFIED_BLOCKED=0.001,
+	RCVD_IN_VALIDITY_RPBL_BLOCKED=0.001, RDNS_DYNAMIC=0.363,
+	SPF_PASS=-0.001, T_REMOTE_IMAGE=0.01, URIBL_BLOCKED=0.001]
+	autolearn=disabled
+Authentication-Results: spamproc1-he-de.apache.org (amavisd-new);
+	dkim=pass (1024-bit key) header.d=qq.com
+Received: from mx1-ec2-va.apache.org ([116.203.227.195])
+	by localhost (spamproc1-he-de.apache.org [116.203.196.100]) (amavisd-new, port 10024)
+	with ESMTP id Ay74y4z9o9bK for <user@struts.apache.org>;
+	Fri, 14 Feb 2025 08:45:44 +0000 (UTC)
+Received-SPF: Pass (mailfrom) identity=mailfrom; client-ip=203.205.221.164; helo=out203-205-221-164.mail.qq.com; envelope-from=517654828@qq.com; receiver=<UNKNOWN> 
+Received: from out203-205-221-164.mail.qq.com (out203-205-221-164.mail.qq.com [203.205.221.164])
+	by mx1-ec2-va.apache.org (ASF Mail Server at mx1-ec2-va.apache.org) with ESMTPS id 0DABABFB90
+	for <user@struts.apache.org>; Fri, 14 Feb 2025 08:45:42 +0000 (UTC)
+X-ASF-DKIM-Sig: v=1; a=rsa-sha256; c=relaxed/relaxed; d=qq.com; s=s201512;
+	t=1739522732; bh=XDwtvnMlQzna68bPutKT8MRiDsC8932kG+6CWVloRXU=;
+	h=In-Reply-To:References:From:To:Subject:Date;
+	b=lIvKqhQrykgnxM9mR1xLwUWResbTT3Ox4W4Czu8iF1zaSdwi2bOG0BZjmpVCdy6us
+	 VmoFdU+oUJJT8OzOYsMfr8RQDPUeNIvCOKQGDNq7Af2i6kr6XtKFkqLQ4+5G+SbjlW
+	 O6az9sIbTY5ovXmn7NSe5R9PQoP84OsVMdXeNnUI=
+X-QQ-FEAT: DI46iX4Hri4+DE0xtTdvUQjeHYezU8zL
+X-QQ-SSF: 00000000000000F1000000000000
+X-QQ-XMRINFO: Mgo7HCA7/T7wHQuXcPxwuSA=
+X-QQ-XMAILINFO: Nb282r+inErYpi83Qzlevn2s9hCTLcqnhx5g5GedvypfJgNi/kOFOba3/9IhI+
+	 BvmUAHBC4+NW9pdaup4km6iTC2jJMBsDYy5EmodiCnofc4PKIXXPfMHHMQT7y4EWuiSgooGDApro2
+	 Neq4U+XInCDc/Q4IP13SDjU5vgWMw7uttiSv6Qs3dr2+CIRTqxPu6UrNrt6mctweeU2G8t9yoNkxb
+	 D6GPajUbdVeaMGxTooA8AKjUGu53PUyhurM24Z/1FJ55rd6wpddDu2WuRtde4/0VSxhRO0STfZVGj
+	 +NLE5ePHRoD9tbAdpx/D2FplQSUvsYHpC+bcDOLlFUnkujvUiRXqhsZqSJ9kIEOiH97Q/WRSv0Bwd
+	 Yxa0C3O62WzoTVtZJfTeH4kmCv/tz2OZwLe759paF2mz6+BA20AuvGfBt6B/ExNg4hRaPHfvP7Yvp
+	 tOeaP5LDzOs5T0StlKKPdyaQSpJsYnD0QDPqlO+qqDvQtuFh3buWHvSuz3cS0l9vmZzR971b43w6c
+	 jb2zxOpBCEna4ZudpEaZ2pXynZiNa4DrwSpM3TaYHnO+qT0TIa+VugRGlH4cXbXMoOvSf4xWofH0v
+	 5744X798jbVjQI4ov6/oI8yjNRzypgWljc00M56E9zssm6UN+l886wKcBlBe4z+17W5g80lYN+MSa
+	 Jv7DT56eVyUrJQ5rWg8646O7FQmjR/PLjNG4KtGR1Vv8vokVFdq88bocZ/wPTekMenQibqZaLBE7m
+	 r2P62VulDS7slayD/zuiq+lDfefRKiOZSdZQ7fYq2sG9U3gfC3m/DZXrlJld2vC6Cj1xcbkAwLuov
+	 RMcAXOsv17mGuwe/4gmJoLLkEFoNRu5j80QFGxRNfF+4JFSqZzZJXqzw5BFNOT+dfLVZPkUe+3NhP
+	 Yaeu7NeqjbBphbr/jxbBirT6XF1/eFxyxJHzShVChcZHcLlH5uiXRcRqcLxMGRv
+X-HAS-ATTACH: no
+X-QQ-BUSINESS-ORIGIN: 2
+X-Originating-IP: 116.23.118.57
+In-Reply-To: <CAMopvkNUVDPF3NcfPwankxGC7j29vK3oPhZwQ4Xz4GvnDP6Zag@mail.gmail.com>
+References: <CA+cwYWD_c3yt+XdNmR1eLZ+HX-CSNXWfnancshJhjLj0no0bQw@mail.gmail.com>
+ <CA+cwYWBQ1k98TOSaLHeN0NNKmWsL7dn5NioVPFsvJDDPJYGHJg@mail.gmail.com>
+ <CAMopvkMJ9Wg9T30guOTB9CqT0hE-7EPsYc0thJHnAOt22eVwjQ@mail.gmail.com>
+ <CACGXYk1iDfUj4m_NeTgRd+h5bJ8C7L3HwAEHYUOtXGAO3+m_rw@mail.gmail.com>
+ <CACGXYk1KRkr1JfA4KcnNna3Y53KXmf_zQ2n3hobdJVbO=zXu9A@mail.gmail.com>
+ <CAMopvkMcT_BXvNw9c4axCt3tn2Nmwpphuks-L=fxa5+261RXXQ@mail.gmail.com>
+ <CACGXYk3UE+A9FxBLoD39scGcbF+mkO6zOGM11j-3tSU_BH=kLA@mail.gmail.com>
+ <CAMopvkN72v_EE8=4WHh4p4NWz58cyEjevh+ESEYk+iUiHPpjsg@mail.gmail.com>
+ <CACGXYk3Tg4rABs3Y+jjwofaz=h0+tXi6A6c2GCy8gvis-=VnBg@mail.gmail.com>
+ <CAMopvkO1vT_x8uf_hZdPjv_sfyF6D0AwqAYmnFW_CG-wVi3+sw@mail.gmail.com>
+ <CACGXYk3_ce-NyKqxdyGCgEGRjKuMj2cLUfz+aQ=DiZfxS69C1w@mail.gmail.com>
+ <CAMopvkNZQUavWrEGJMKmnwDPwej=LKTNn=c0YKxW_9f6Jpxonw@mail.gmail.com>
+ <CACGXYk2xDGJw-07tPWssCVJSzPi786pGCzCpNc7_O7pOEtGkcA@mail.gmail.com>
+ <CAMopvkM2jeWDR01zxKwUd78UmKnGYhu4t_J-sRO6V=9SETxA-g@mail.gmail.com>
+ <CACGXYk2keEES5j_X-QQ-STYLE: 
+X-QQ-mid: webmail535t1739522731t3358413
+From: "=?ISO-8859-1?B?d3d5eXp6XzAwMQ==?=" <517654828@qq.com.INVALID>
+To: "=?ISO-8859-1?B?U3RydXRzIFVzZXJzIE1haWxpbmcgTGlzdA==?=" <user@struts.apache.org>
+Subject: struct2 2.3.34 upgrade 6.7.0,all page show messy code
+Mime-Version: 1.0
+Content-Type: multipart/related;
+	type="multipart/alternative";
+	boundary="----=_NextPart_67AF02AB_18E42918_03213670"
+Content-Transfer-Encoding: 8Bit
+Date: Fri, 14 Feb 2025 16:45:31 +0800
+X-Priority: 3
+Message-ID: <tencent_2DC97ECDCA2F34FF82E53ED1D77922D43D08@qq.com>
+X-QQ-MIME: TCMime 1.0 by Tencent
+X-Mailer: QQMail 2.x
+X-QQ-Mailer: QQMail 2.x
+
+------=_NextPart_67AF02AB_18E42918_03213670
+Content-Type: multipart/alternative;
+	boundary="----=_NextPart_67AF02AB_18E42918_51CA582E";
+
+------=_NextPart_67AF02AB_18E42918_51CA582E
+Content-Type: text/plain;
+	charset="ISO-8859-1"
+Content-Transfer-Encoding: base64
+
+RGVhciBMdWthc3osDQoNCk15IHByb2plY3QgZnJvbSZuYnNwO3N0cnVjdDIgMi4zLjM0IHVw
+Z3JhZGUgNi43LjAsYWxsIHBhZ2Ugc2hvdyBtZXNzeSBjb2RlLG5vcm1hbCBpcyBjaGluZXNl
+LGFzIHNob3duIGluIHRoZSBhdHRhY2hlZCBmaWd1cmUuDQoNCk1heSBJIGFzayBpZiB0aGVy
+ZSBhcmUgYW55IGFkZGl0aW9uYWwgY29uZmlndXJhdGlvbnMgbmVlZGVkPw0KDQpUaGFuayB5
+b3UuDQoNClJlZ2FyZHMNCnd3eXl6eg==
+
+------=_NextPart_67AF02AB_18E42918_51CA582E
+Content-Type: text/html;
+	charset="ISO-8859-1"
+Content-Transfer-Encoding: base64
+
+PG1ldGEgaHR0cC1lcXVpdj0iQ29udGVudC1UeXBlIiBjb250ZW50PSJ0ZXh0L2h0bWw7IGNo
+YXJzZXQ9R0IxODAzMCI+PHNwYW4gc3R5bGU9ImZvbnQtZmFtaWx5OiAmcXVvdDtsdWNpZGEg
+R3JhbmRlJnF1b3Q7LCBWZXJkYW5hLCAmcXVvdDtNaWNyb3NvZnQgWWFIZWkmcXVvdDs7Ij5E
+ZWFyIEx1a2Fzeiw8L3NwYW4+PGJyIHN0eWxlPSJmb250LWZhbWlseTogJnF1b3Q7bHVjaWRh
+IEdyYW5kZSZxdW90OywgVmVyZGFuYSwgJnF1b3Q7TWljcm9zb2Z0IFlhSGVpJnF1b3Q7OyI+
+PGJyPk15IHByb2plY3QgZnJvbSZuYnNwO3N0cnVjdDIgMi4zLjM0IHVwZ3JhZGUgNi43LjAs
+YWxsIHBhZ2Ugc2hvdyBtZXNzeSBjb2RlLG5vcm1hbCBpcyBjaGluZXNlLGFzIHNob3duIGlu
+IHRoZSBhdHRhY2hlZCBmaWd1cmUuPGRpdj48YnI+PC9kaXY+PGRpdj5NYXkgSSBhc2sgaWYg
+dGhlcmUgYXJlIGFueSBhZGRpdGlvbmFsIGNvbmZpZ3VyYXRpb25zIG5lZWRlZD88YnIgc3R5
+bGU9IiI+PGJyIHN0eWxlPSJmb250LWZhbWlseTogJnF1b3Q7bHVjaWRhIEdyYW5kZSZxdW90
+OywgVmVyZGFuYSwgJnF1b3Q7TWljcm9zb2Z0IFlhSGVpJnF1b3Q7OyI+PHNwYW4gc3R5bGU9
+ImZvbnQtZmFtaWx5OiAmcXVvdDtsdWNpZGEgR3JhbmRlJnF1b3Q7LCBWZXJkYW5hLCAmcXVv
+dDtNaWNyb3NvZnQgWWFIZWkmcXVvdDs7Ij5UaGFuayB5b3UuPC9zcGFuPjxiciBzdHlsZT0i
+Zm9udC1mYW1pbHk6ICZxdW90O2x1Y2lkYSBHcmFuZGUmcXVvdDssIFZlcmRhbmEsICZxdW90
+O01pY3Jvc29mdCBZYUhlaSZxdW90OzsiPjxiciBzdHlsZT0iZm9udC1mYW1pbHk6ICZxdW90
+O2x1Y2lkYSBHcmFuZGUmcXVvdDssIFZlcmRhbmEsICZxdW90O01pY3Jvc29mdCBZYUhlaSZx
+dW90OzsiPjxzcGFuIHN0eWxlPSJmb250LWZhbWlseTogJnF1b3Q7bHVjaWRhIEdyYW5kZSZx
+dW90OywgVmVyZGFuYSwgJnF1b3Q7TWljcm9zb2Z0IFlhSGVpJnF1b3Q7OyI+UmVnYXJkczwv
+c3Bhbj48YnIgc3R5bGU9ImZvbnQtZmFtaWx5OiAmcXVvdDtsdWNpZGEgR3JhbmRlJnF1b3Q7
+LCBWZXJkYW5hLCAmcXVvdDtNaWNyb3NvZnQgWWFIZWkmcXVvdDs7Ij48c3BhbiBzdHlsZT0i
+Zm9udC1mYW1pbHk6ICZxdW90O2x1Y2lkYSBHcmFuZGUmcXVvdDssIFZlcmRhbmEsICZxdW90
+O01pY3Jvc29mdCBZYUhlaSZxdW90OzsiPnd3eXl6ejwvc3Bhbj48L2Rpdj48YnI+PGltZyBz
+cmM9ImNpZDo4QUZERkQyOUBEQkEyMEU3OS5BQjAyQUY2Ny5wbmciIHN0eWxlPSIiIGlkPSJp
+bWdfaW5zZXJ0XzE3Mzk1MjI2ODEzOTMwNDkzOTAxNjE2NTIwMjkxODUiPjxicj48YnI+PGRp
+dj48aW1nIHNyYz0iY2lkOkQ1NjUyQjM3QEI5RUFBNDUxLkFCMDJBRjY3LnBuZyIgc3R5bGU9
+IiIgaWQ9ImltZ19pbnNlcnRfMTczOTUyMjY5MzEwMDA3NjU4NTY4Mjg1ODI4NjQyIj48YnI+
+PGJyPjwvZGl2Pg==
+
+------=_NextPart_67AF02AB_18E42918_51CA582E--
+
+------=_NextPart_67AF02AB_18E42918_03213670--
+
+

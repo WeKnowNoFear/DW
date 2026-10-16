@@ -1,0 +1,237 @@
+From: Harborstack <noreply@harborstack.io>
+To: customer@example.com
+Subject: New sign-in to your Harborstack account
+Date: Fri, 09 Oct 2026 18:42:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3=
+.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns=3D"http://www.w3.org/1999/xhtml" style=3D"color-scheme: light dar=
+k; supported-color-schemes: light dark;">
+  <head>
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D=
+1.0" />
+    <meta name=3D"x-apple-disable-message-reformatting" />
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8" =
+/>
+    <meta name=3D"color-scheme" content=3D"light dark" />
+    <meta name=3D"supported-color-schemes" content=3D"light dark" />
+    <title>New sign-in to your Harborstack account</title>
+    <style type=3D"text/css" rel=3D"stylesheet" media=3D"all">
+    body { width: 100% !important; height: 100%; margin: 0; -webkit-text-size=
+-adjust: none; }
+    a { color: #2F6BD0; }
+    a img { border: none; }
+    td { word-break: break-word; }
+    .preheader { display: none !important; visibility: hidden; mso-hide: all;=
+ font-size: 1px; line-height: 1px; max-height: 0; max-width: 0; opacity: 0; o=
+verflow: hidden; }
+    body, td, th { font-family: "Nunito Sans", Helvetica, Arial, sans-serif; }
+    h1 { margin-top: 0; color: #1F2430; font-size: 22px; font-weight: bold; t=
+ext-align: left; }
+    h3 { margin-top: 0; color: #1F2430; font-size: 14px; font-weight: bold; t=
+ext-align: left; }
+    td, th { font-size: 16px; }
+    p, ul, ol, blockquote { margin: .4em 0 1.1875em; font-size: 16px; line-he=
+ight: 1.625; }
+    p.sub { font-size: 13px; }
+    .align-right { text-align: right; }
+    .align-center { text-align: center; }
+    .button { background-color: #2F6BD0; border-top: 10px solid #2F6BD0; bord=
+er-right: 18px solid #2F6BD0; border-bottom: 10px solid #2F6BD0; border-left:=
+ 18px solid #2F6BD0; display: inline-block; color: #FFF; text-decoration: non=
+e; border-radius: 3px; box-shadow: 0 2px 3px rgba(0, 0, 0, 0.16); -webkit-tex=
+t-size-adjust: none; box-sizing: border-box; }
+    .button--ghost { background-color: #FFFFFF; color: #2F6BD0; border-color:=
+ #FFFFFF; }
+    @media only screen and (max-width: 500px) { .button { width: 100% !import=
+ant; text-align: center !important; } }
+    .attributes { margin: 0 0 21px; }
+    .attributes_content { background-color: #F4F6FA; padding: 16px; }
+    .attributes_item { padding: 0; }
+    .email-wrapper { width: 100%; margin: 0; padding: 0; background-color: #E=
+EF1F6; }
+    .email-content { width: 100%; margin: 0; padding: 0; }
+    .email-masthead { padding: 25px 0; text-align: center; }
+    .email-masthead_name { font-size: 18px; font-weight: bold; color: #1F2430=
+; text-decoration: none; letter-spacing: 1px; }
+    .email-body_inner { width: 570px; margin: 0 auto; padding: 0; background-=
+color: #FFFFFF; }
+    .email-footer { width: 570px; margin: 0 auto; padding: 0; text-align: cen=
+ter; }
+    .email-footer p { color: #8A90A0; }
+    .body-action { width: 100%; margin: 30px auto; padding: 0; text-align: ce=
+nter; }
+    .body-sub { margin-top: 25px; padding-top: 25px; border-top: 1px solid #E=
+4E7EE; }
+    .content-cell { padding: 45px; }
+    @media only screen and (max-width: 600px) { .email-body_inner, .email-foo=
+ter { width: 100% !important; } }
+    @media (prefers-color-scheme: dark) {
+      body, .email-body, .email-body_inner, .email-content, .email-wrapper, .=
+email-masthead, .email-footer { background-color: #1B1F29 !important; color: =
+#FFF !important; }
+      p, ul, ol, blockquote, h1, h3, span { color: #FFF !important; }
+      .attributes_content { background-color: #242A36 !important; }
+      .email-masthead_name { color: #FFF !important; }
+    }
+    </style>
+  </head>
+  <body style=3D"width: 100% !important; height: 100%; -webkit-text-size-adju=
+st: none; font-family: 'Nunito Sans', Helvetica, Arial, sans-serif; backgroun=
+d-color: #EEF1F6; color: #51545E; margin: 0;" bgcolor=3D"#EEF1F6">
+    <span class=3D"preheader" style=3D"display: none !important; visibility: =
+hidden; mso-hide: all; font-size: 1px; line-height: 1px; max-height: 0; max-w=
+idth: 0; opacity: 0; overflow: hidden;">A new device signed in to your accoun=
+t from Lisbon, Portugal.</span>
+    <table class=3D"email-wrapper" width=3D"100%" cellpadding=3D"0" cellspaci=
+ng=3D"0" role=3D"presentation" style=3D"width: 100%; background-color: #EEF1F=
+6; margin: 0; padding: 0;" bgcolor=3D"#EEF1F6">
+      <tr>
+        <td align=3D"center" style=3D"font-family: 'Nunito Sans', Helvetica, =
+Arial, sans-serif; font-size: 16px;">
+          <table class=3D"email-content" width=3D"100%" cellpadding=3D"0" cel=
+lspacing=3D"0" role=3D"presentation" style=3D"width: 100%; margin: 0; padding=
+: 0;">
+            <tr>
+              <td class=3D"email-masthead" align=3D"center" style=3D"text-ali=
+gn: center; padding: 25px 0;">
+                <a href=3D"https://b70adbfb48.r.eu-west-1.d.sendibm7.com/mk/c=
+l/f/xfcrWKTlUXYiV6b0Nw08rZt_3273X_mWXHggTLU-hBN-kiceFL3D2Qerj6T4lNXsxK5lwJj4x=
+YY3FUTDFTj_WZT7ll0um3ars-XzGqhlXL7Wxj025tfo1-49bjU2Y32SRAzL7kMI6fx9" class=3D=
+"email-masthead_name" style=3D"color: #1F2430; font-size: 18px; font-weight: =
+bold; text-decoration: none; letter-spacing: 1px;">HARBORSTACK</a>
+              </td>
+            </tr>
+            <tr>
+              <td class=3D"email-body" width=3D"570" style=3D"width: 100%; ma=
+rgin: 0; padding: 0;">
+                <table class=3D"email-body_inner" align=3D"center" width=3D"5=
+70" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"width:=
+ 570px; background-color: #FFFFFF; margin: 0 auto; padding: 0;" bgcolor=3D"#F=
+FFFFF">
+                  <tr>
+                    <td class=3D"content-cell" style=3D"font-family: 'Nunito =
+Sans', Helvetica, Arial, sans-serif; font-size: 16px; padding: 45px;">
+                      <div>
+                        <h1 style=3D"margin-top: 0; color: #1F2430; font-size=
+: 22px; font-weight: bold; text-align: left;" align=3D"left">Hi Maya,</h1>
+                        <p style=3D"font-size: 16px; line-height: 1.625; colo=
+r: #51545E; margin: .4em 0 1.1875em;">We noticed a new sign-in to your Harbor=
+stack account. If this was you, there is nothing else to do.</p>
+                        <table class=3D"attributes" width=3D"100%" cellpaddin=
+g=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"margin: 0 0 21px;">
+                          <tr>
+                            <td class=3D"attributes_content" style=3D"font-si=
+ze: 16px; background-color: #F4F6FA; padding: 16px;" bgcolor=3D"#F4F6FA">
+                              <table width=3D"100%" cellpadding=3D"0" cellspa=
+cing=3D"0" role=3D"presentation">
+                                <tr>
+                                  <td class=3D"attributes_item" style=3D"font=
+-size: 16px; padding: 0;"><strong>Device:</strong> Chrome on Windows 11</td>
+                                </tr>
+                                <tr>
+                                  <td class=3D"attributes_item" style=3D"font=
+-size: 16px; padding: 0;"><strong>Location:</strong> Lisbon, Portugal (approx=
+imate)</td>
+                                </tr>
+                                <tr>
+                                  <td class=3D"attributes_item" style=3D"font=
+-size: 16px; padding: 0;"><strong>Time:</strong> Fri, 9 Oct 2026 at 18:37 UTC=
+</td>
+                                </tr>
+                              </table>
+                            </td>
+                          </tr>
+                        </table>
+                        <table class=3D"body-action" align=3D"center" width=
+=3D"100%" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"=
+width: 100%; text-align: center; margin: 30px auto; padding: 0;">
+                          <tr>
+                            <td align=3D"center" style=3D"font-size: 16px;">
+                              <table width=3D"100%" border=3D"0" cellspacing=
+=3D"0" cellpadding=3D"0" role=3D"presentation">
+                                <tr>
+                                  <td align=3D"center" style=3D"font-size: 16=
+px;">
+                                    <a href=3D"https://b70adbfb48.r.eu-west-1=
+.d.sendibm7.com/mk/cl/f/LAY82Inkx4AyXcxQB4MxBeSa4oRojt-uTjWD5CyPKamsYyeYXF8uF=
+CqlpBrh5ZRD6kPo1Kx3gG2OZJjIoGwnXuSx9ubBkKqyocWlAWkI_2-B-4xYHFUuDNf9Z6r8w_RbFK=
+py8ZbfUSj7" class=3D"button" target=3D"_blank" style=3D"color: #FFF; backgrou=
+nd-color: #2F6BD0; display: inline-block; text-decoration: none; border-radiu=
+s: 3px; box-sizing: border-box; border-color: #2F6BD0; border-style: solid; b=
+order-width: 10px 18px;">Review account activity</a>
+                                  </td>
+                                </tr>
+                              </table>
+                            </td>
+                          </tr>
+                        </table>
+                        <p style=3D"font-size: 16px; line-height: 1.625; colo=
+r: #51545E; margin: .4em 0 1.1875em;">If you do not recognize this sign-in, c=
+hange your password and sign out of all sessions right away. Our support team=
+ can also help you secure the account.</p>
+                        <p style=3D"font-size: 16px; line-height: 1.625; colo=
+r: #51545E; margin: .4em 0 1.1875em;">Thanks,<br />The Harborstack Security T=
+eam</p>
+                        <table class=3D"body-sub" role=3D"presentation" style=
+=3D"margin-top: 25px; padding-top: 25px; border-top: 1px solid #E4E7EE;">
+                          <tr>
+                            <td style=3D"font-size: 16px;">
+                              <p class=3D"sub" style=3D"font-size: 13px; line=
+-height: 1.625; color: #51545E; margin: .4em 0 1.1875em;">If you are having t=
+rouble with the button above, copy and paste this URL into your web browser: =
+https://harborstack.io/account/security/activity</p>
+                            </td>
+                          </tr>
+                        </table>
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <table class=3D"email-footer" align=3D"center" width=3D"570" =
+cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"width: 570=
+px; text-align: center; margin: 0 auto; padding: 0;">
+                  <tr>
+                    <td class=3D"content-cell" align=3D"center" style=3D"font=
+-size: 16px; padding: 45px;">
+                      <p class=3D"sub align-center" style=3D"font-size: 13px;=
+ line-height: 1.625; text-align: center; color: #8A90A0; margin: .4em 0 1.187=
+5em;" align=3D"center">
+                        You are receiving this security notice because it is =
+required for your account.
+                        <br />Harborstack Inc., 88 Pier Street, Suite 400, Sa=
+n Francisco, CA 94111
+                      </p>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=
+=3D"0" border=3D"0"><tr><td align=3D"center" style=3D"padding:20px;font-famil=
+y:Arial,sans-serif;font-size:11px;line-height:150%;color:#8a8a8a">You receive=
+d this email because you subscribed to harborstack.<br><a href=3D"https://b70=
+adbfb48.r.eu-west-1.d.sendibm7.com/mk/cl/f/KkmywuDkry3UQv98kNdhmS04yT86GrA5kQ=
+EMistvQfTC12dw0YBihk2F-KxhmTvi5C4GB_0rtI-cORIUTnnhvUMYaoWUB8IRf6X5LKsHuIVAKA6=
+6QrR5iRjeW0inSE7A9ox2_a0Mv7R_" style=3D"color:#8a8a8a">Unsubscribe</a> | <a h=
+ref=3D"https://b70adbfb48.r.eu-west-1.d.sendibm7.com/mk/cl/f/_IhGIDxevK0yyqHa=
+kdh0oqONGRaF7EPOCrYgkH7GMvVaz_dFy9VGZl6oDg3JYU6rveMLKyHLPfetx421cu_U-0dzsCHgs=
+LGJ0ajoaxsJVQjf5Fy-SgRJg3tAmHmDGqz7OkreSzcglDQV" style=3D"color:#8a8a8a">Mana=
+ge preferences</a></td></tr></table><img src=3D"https://b70adbfb48.r.eu-west-=
+1.d.sendibm7.com/mk/op/HfLkBUaU74rlax2MBsO_-LourbKOzttEIc7HsAIF0aHZwI6hTNk6V6=
+4cgvaNXM-vVbOVNOMJW0j8aiqhng-LK47gKkWfjSjAFbl4Myb0kzzVkb" width=3D"1" height=
+=3D"1" border=3D"0" alt=3D"" style=3D"height:1px !important;width:1px !import=
+ant;border-width:0 !important;margin:0 !important;padding:0 !important"></bod=
+y>
+</html>

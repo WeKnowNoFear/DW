@@ -1,0 +1,183 @@
+From: Quizbyte <noreply@quizbyte.com>
+To: customer@example.com
+Subject: We couldn't process your payment
+Date: Sat, 10 Oct 2026 07:31:40 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style type="text/css">
+  @import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap");
+
+  img {
+    max-width: 600px;
+    outline: none;
+    text-decoration: none;
+    -ms-interpolation-mode: bicubic;
+  }
+
+  a {
+    text-decoration: none;
+    border: 0;
+    outline: none;
+    color: #212121;
+  }
+
+  p {
+    margin: 0;
+  }
+
+  a img {
+    border: none;
+  }
+
+  td,
+  h1,
+  h2,
+  h3 {
+    font-family: Helvetica, Arial, sans-serif;
+    font-weight: 400;
+  }
+
+  td {
+    text-align: center;
+  }
+
+  body {
+    -webkit-font-smoothing: antialiased;
+    -webkit-text-size-adjust: none;
+    width: 100%;
+    height: 100%;
+    color: #37302d;
+    background: #ffffff;
+    font-size: 16px;
+  }
+
+  table {
+    border-collapse: collapse !important;
+  }
+
+  .force-full-width {
+    width: 100% !important;
+  }
+</style>
+<style type="text/css" media="only screen and (max-width: 480px)">
+  @media only screen and (max-width: 480px) {
+    table[class="w320"] {
+      width: 320px !important;
+    }
+  }
+</style>
+  <title>Payment failed</title>
+</head>
+
+<body class="body" style="padding:0; margin:0; display:block; background:#ffffff; -webkit-text-size-adjust:none" bgcolor="#ffffff">
+  <table align="center" cellpadding="0" cellspacing="0" width="100%" height="100%">
+    <tr>
+      <td align="center" valign="top" bgcolor="#ffffff" width="100%">
+        <center>
+          <table style="margin: 0 auto;" cellpadding="0" cellspacing="0" width="534" class="w320">
+            <tr>
+              <td align="center" valign="top">
+                <table cellpadding="0" cellspacing="0" width="100%" style="margin:52px auto 0 auto;">
+                  <tr>
+                    <td style="text-align:center;">
+                      <img width="40" height="40"
+                        src="https://quizbyte.com/static/email/quizbyte-mark-40.png"
+                        alt="Quizbyte" class="quizbyte-logo">
+                    </td>
+                  </tr>
+                  <tr>
+                    <td style="font-size: 21px; text-align:center; font-weight: bold;">
+                      <div style="margin: 44px 0 16px 0; font-family: 'montserrat', Verdana;">
+                        Hi there!
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td style='font-size: 12px; text-align:center; width: 400px; font-family:Helvetica, Arial, sans-serif;
+ font-size: 14px; line-height: 1.43; letter-spacing: normal; color: #212121;' width="400">
+                      <div style="max-width: 400px; margin: 0 auto;">
+                        We weren't able to charge your payment method for your Quizbyte Plus subscription. The amount due is <strong>$12.99</strong>, and your access stays active for now.
+                        <br><br>
+                        Please update your payment method within 7 days to avoid losing access to premium quizzes and practice exams.
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+
+                <!-- CTA -->
+                <table style="margin: 40px auto 18px auto;" cellpadding="0" cellspacing="0">
+                  <tr>
+                    <td align="center">
+                      <a href="https://quizbyte.com/r/Hx83Lp/?acct=4c2d91&flow=billing_retry&src=email_payment_failed" style="display: inline-block; border-radius: 17.5px; background-color: #fea726; white-space: nowrap; padding: 10px 18px; font-size: 14px; font-weight: bold; color: #ffffff !important;">
+                        Update payment method &rsaquo;
+                      </a>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </center>
+      </td>
+    </tr>
+  </table>
+
+  <!-- Billing details card -->
+  <table align="center" cellpadding="0" cellspacing="0" width="534" class="w320" style="margin: 0 auto 52px auto; border-radius: 8px; border: solid 1px rgba(219, 223, 226, 0.7);">
+    <tr>
+      <td style="text-align:left; padding: 20px; font-family: Helvetica, Arial, sans-serif; font-size: 14px; line-height: 1.43; color: #212121;">
+        <span style="font-size: 12px; color: #afbdc5; font-weight: 500;">Plan</span><br>
+        <span style="font-weight: bold;">Quizbyte Plus, monthly</span>
+      </td>
+    </tr>
+    <tr>
+      <td style="padding:0 20px;" height="1">
+        <div style="border-bottom: solid 1px rgba(219, 223, 226, 0.7);"></div>
+      </td>
+    </tr>
+    <tr>
+      <td style="text-align:left; padding: 20px; font-family: Helvetica, Arial, sans-serif; font-size: 14px; line-height: 1.43; color: #212121;">
+        <span style="font-size: 12px; color: #afbdc5; font-weight: 500;">Amount due</span><br>
+        <span style="font-weight: bold;">$12.99 on October 13, 2026</span>
+      </td>
+    </tr>
+    <tr>
+      <td style="padding:0 20px;" height="1">
+        <div style="border-bottom: solid 1px rgba(219, 223, 226, 0.7);"></div>
+      </td>
+    </tr>
+    <tr>
+      <td style="text-align:left; padding: 20px; font-family: Helvetica, Arial, sans-serif; font-size: 14px; line-height: 1.43; color: #212121;">
+        <span style="font-size: 12px; color: #afbdc5; font-weight: 500;">Card</span><br>
+        <span style="font-weight: bold;">Visa ending in 2290 (expires 08/28)</span>
+      </td>
+    </tr>
+  </table>
+
+  <table cellspacing="0" cellpadding="0" class="force-full-width">
+    <tr>
+      <td style="color:#9e9e9e; font-size:12px;">
+        <img style="margin: 0 0 16px 0;" class="footer-logo" height="25"
+          src="https://quizbyte.com/static/email/quizbyte-wordmark-25.png" alt="Quizbyte" />
+      </td>
+    </tr>
+    <tr>
+      <td style="color:#727272; font-size:12px;">
+        <div style="margin: 0 0 52px 0">&#xa9;2026 Quizbyte Ltd. All rights reserved. <a
+            href="https://quizbyte.com/r/Hx83Lp/?acct=4c2d91&flow=billing_help&src=email_footer"
+            style="color: #727272; cursor: pointer; text-decoration: underline;">Billing help</a></div>
+      </td>
+    </tr>
+  </table>
+  <img alt="" src="https://mail.quizbyte.com/o/Hx83Lp/4c2d91.gif" style="display:none;" width="1" height="1">
+</body>
+
+</html>

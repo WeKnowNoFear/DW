@@ -1,0 +1,85 @@
+From: Siva <noreply@siva.ru>
+To: customer@example.com
+Subject: Чек об оплате подписки Siva
+Date: Sat, 10 Oct 2026 10:15:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Чек об оплате подписки Siva</title>
+  <style>
+    @media only screen and (max-width: 620px) {
+      .container { width: 100% !important; }
+      .px { padding-left: 16px !important; padding-right: 16px !important; }
+    }
+  </style>
+</head>
+<body style="margin:0; padding:0; background-color:#f3f4f6;">
+  <div style="display:none; max-height:0; overflow:hidden;">Спасибо за оплату. Чек за подписку Siva внутри</div>
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#f3f4f6;">
+    <tr>
+      <td align="center" style="padding:24px 12px;">
+        <table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" style="width:600px; max-width:600px; background-color:#ffffff; border-radius:8px;">
+          <tr>
+            <td class="px" style="padding:28px 32px 8px 32px; font-family:Helvetica, Arial, sans-serif; font-size:20px; font-weight:bold; color:#0f766e;">
+              Siva
+            </td>
+          </tr>
+          <tr>
+            <td class="px" style="padding:8px 32px 8px 32px; font-family:Helvetica, Arial, sans-serif; font-size:22px; font-weight:bold; color:#111827;">
+              Оплата прошла успешно
+            </td>
+          </tr>
+          <tr>
+            <td class="px" style="padding:8px 32px 20px 32px; font-family:Helvetica, Arial, sans-serif; font-size:15px; line-height:23px; color:#374151;">
+              <p style="margin:0;">Здравствуйте, {{first_name}}! Подписка продлена. Ниже данные платежа.</p>
+            </td>
+          </tr>
+          <tr>
+            <td class="px" style="padding:0 32px 8px 32px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="font-family:Helvetica, Arial, sans-serif; font-size:14px; color:#374151;">
+                <tr>
+                  <td style="padding:10px 0; border-bottom:1px solid #e5e7eb;">Номер чека</td>
+                  <td align="right" style="padding:10px 0; border-bottom:1px solid #e5e7eb;">{{receipt_number}}</td>
+                </tr>
+                <tr>
+                  <td style="padding:10px 0; border-bottom:1px solid #e5e7eb;">Дата оплаты</td>
+                  <td align="right" style="padding:10px 0; border-bottom:1px solid #e5e7eb;">{{payment_date}}</td>
+                </tr>
+                <tr>
+                  <td style="padding:10px 0; border-bottom:1px solid #e5e7eb;">Тариф</td>
+                  <td align="right" style="padding:10px 0; border-bottom:1px solid #e5e7eb;">{{plan_name}}</td>
+                </tr>
+                <tr>
+                  <td style="padding:10px 0; border-bottom:1px solid #e5e7eb;">Период</td>
+                  <td align="right" style="padding:10px 0; border-bottom:1px solid #e5e7eb;">{{period_from}} &ndash; {{period_to}}</td>
+                </tr>
+                <tr>
+                  <td style="padding:14px 0; font-weight:bold; color:#111827;">Итого</td>
+                  <td align="right" style="padding:14px 0; font-weight:bold; color:#111827;">{{amount}}</td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td class="px" style="padding:16px 32px 28px 32px; font-family:Helvetica, Arial, sans-serif; font-size:14px; line-height:22px; color:#6b7280;">
+              <p style="margin:0 0 16px 0;">Полный чек во вложении. Если вы не узнаете этот платёж, напишите нам, и мы разберёмся.</p>
+              <a href="https://siva.ru/account/billing" target="_blank" style="display:inline-block; background-color:#0f766e; color:#ffffff; text-decoration:none; font-family:Helvetica, Arial, sans-serif; font-size:15px; font-weight:bold; padding:12px 24px; border-radius:6px;">Открыть историю платежей</a>
+            </td>
+          </tr>
+          <tr>
+            <td class="px" style="padding:16px 32px; background-color:#f9fafb; border-radius:0 0 8px 8px; font-family:Helvetica, Arial, sans-serif; font-size:12px; line-height:18px; color:#9ca3af; text-align:center;">
+              Siva, сервис аренды квартир &middot; siva.ru &middot; Письмо отправлено автоматически
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

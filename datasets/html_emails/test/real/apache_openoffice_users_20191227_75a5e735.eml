@@ -1,0 +1,413 @@
+Return-Path: <users-return-19814-archive-asf-public=cust-asf.ponee.io@openoffice.apache.org>
+X-Original-To: archive-asf-public@cust-asf.ponee.io
+Delivered-To: archive-asf-public@cust-asf.ponee.io
+Received: from mail.apache.org (hermes.apache.org [207.244.88.153])
+	by mx-eu-01.ponee.io (Postfix) with SMTP id C6880180636
+	for <archive-asf-public@cust-asf.ponee.io>; Fri, 27 Dec 2019 02:31:14 +0100 (CET)
+Received: (qmail 69517 invoked by uid 500); 27 Dec 2019 01:31:13 -0000
+Mailing-List: contact users-help@openoffice.apache.org; run by ezmlm
+Precedence: bulk
+List-Help: <mailto:users-help@openoffice.apache.org>
+List-Unsubscribe: <mailto:users-unsubscribe@openoffice.apache.org>
+List-Post: <mailto:users@openoffice.apache.org>
+List-Id: <users.openoffice.apache.org>
+Reply-To: users@openoffice.apache.org
+Delivered-To: mailing list users@openoffice.apache.org
+Received: (qmail 69505 invoked by uid 99); 27 Dec 2019 01:31:13 -0000
+Received: from pnap-us-west-generic-nat.apache.org (HELO spamd3-us-west.apache.org) (209.188.14.142)
+    by apache.org (qpsmtpd/0.29) with ESMTP; Fri, 27 Dec 2019 01:31:13 +0000
+Received: from localhost (localhost [127.0.0.1])
+	by spamd3-us-west.apache.org (ASF Mail Server at spamd3-us-west.apache.org) with ESMTP id 35554180652
+	for <users@openoffice.apache.org>; Fri, 27 Dec 2019 01:31:12 +0000 (UTC)
+X-Virus-Scanned: Debian amavisd-new at spamd3-us-west.apache.org
+X-Spam-Flag: NO
+X-Spam-Score: -0.489
+X-Spam-Level:
+X-Spam-Status: No, score=-0.489 tagged_above=-999 required=6.31
+	tests=[HTML_MESSAGE=0.2, KAM_DMARC_STATUS=0.01,
+	RCVD_IN_DNSWL_LOW=-0.7, SPF_HELO_NONE=0.001, SPF_PASS=-0.001,
+	URIBL_BLOCKED=0.001] autolearn=disabled
+Received: from mx1-ec2-va.apache.org ([10.40.0.8])
+	by localhost (spamd3-us-west.apache.org [10.40.0.10]) (amavisd-new, port 10024)
+	with ESMTP id xjT4v615wpb9 for <users@openoffice.apache.org>;
+	Fri, 27 Dec 2019 01:31:10 +0000 (UTC)
+Received-SPF: Pass (mailfrom) identity=mailfrom; client-ip=203.38.21.19; helo=nsstlmta19p.bpe.bigpond.com; envelope-from=ar2lebe@bigpond.com; receiver=<UNKNOWN> 
+Received: from nsstlmta19p.bpe.bigpond.com (nsstlmta19p.bpe.bigpond.com [203.38.21.19])
+	by mx1-ec2-va.apache.org (ASF Mail Server at mx1-ec2-va.apache.org) with ESMTPS id 58E4CBC509
+	for <users@openoffice.apache.org>; Fri, 27 Dec 2019 01:31:07 +0000 (UTC)
+Received: from smtp.telstra.com ([10.10.24.4])
+          by nsstlfep19p-svc.bpe.nexus.telstra.com.au with ESMTP
+          id <20191227013058.XRXR6097.nsstlfep19p-svc.bpe.nexus.telstra.com.au@smtp.telstra.com>
+          for <users@openoffice.apache.org>;
+          Fri, 27 Dec 2019 12:30:58 +1100
+X-RG-Spam: Unknown
+X-RazorGate-Vade: gggruggvucftvghtrhhoucdtuddrgedufedrvddvjedgfeehucetufdoteggodetrfdotffvucfrrhhofhhilhgvmecuuffpveftpgfvgffnuffvtfetpdfqfgfvnecuuegrihhlohhuthemucegtddtnecunecujfgurhepkffhvfhfjgfuffggtgfriggkoffqsehrtdejpeiftdejnecuhfhrohhmpedftfhitghhrghrugcuuegvvghsthhonhdfuceorghrvdhlvggsvgessghighhpohhnugdrtghomheqnecuffhomhgrihhnpehsuhhrvhgvhihgihiimhhordgtohhmpdhophgvnhhofhhfihgtvgdrohhrghdpfhgrtggvsghoohhkrdgtohhmnecukfhppeeitddrvddvjedrleelrdehudenucfrrghrrghmpehhvghlohepqfifnhgvrhfrvedpihhnvghtpeeitddrvddvjedrleelrdehuddpmhgrihhlfhhrohhmpeeorghrvdhlvggsvgessghighhpohhnugdrtghomheqpdhrtghpthhtohepoehushgvrhhssehophgvnhhofhhfihgtvgdrrghprggthhgvrdhorhhgqeenucevlhhushhtvghrufhiiigvpedt
+X-RazorGate-Vade-Verdict: clean 0
+X-RazorGate-Vade-Classification: clean
+X-RG-VS-CLASS: clean
+Received: from OwnerPC (60.227.99.51) by smtp.telstra.com (5.8.418)
+        id 5DF70067041E88C1 for users@openoffice.apache.org; Fri, 27 Dec 2019 12:30:57 +1100
+Message-ID: <59262FD332B84BB4B7D8C3B948F17EBF@OwnerPC>
+From: "Richard Beeston" <ar2lebe@bigpond.com>
+To: <users@openoffice.apache.org>
+References: <D73FC8B6-84AF-458F-B1D8-1C0461E3949C@me.com>
+In-Reply-To: <D73FC8B6-84AF-458F-B1D8-1C0461E3949C@me.com>
+Subject: Re: Technical difficulties with OpenOffice.org and my updated Mac OS Catalina system; please help asap \ 
+Date: Fri, 27 Dec 2019 12:30:54 +1100
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="multipart/alternative";
+	boundary="----=_NextPart_000_00B0_01D5BCB1.7B882190"
+X-Priority: 3
+X-MSMail-Priority: Normal
+Importance: Normal
+X-Mailer: Microsoft Windows Live Mail 16.4.3528.331
+X-MimeOLE: Produced By Microsoft MimeOLE V16.4.3528.331
+
+------=_NextPart_000_00B0_01D5BCB1.7B882190
+Content-Type: multipart/alternative;
+	boundary="----=_NextPart_001_00B1_01D5BCB1.7B882190"
+
+
+------=_NextPart_001_00B1_01D5BCB1.7B882190
+Content-Type: text/plain;
+	charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Hi.
+
+I am not if you are aware that the latest Open Office version is 4.1.7?
+
+Cheers
+
+From: Dominique Kohlenberger=20
+Sent: Friday, December 27, 2019 6:55 AM
+To: users@openoffice.apache.org=20
+Subject: Technical difficulties with OpenOffice.org and my updated Mac =
+OS Catalina system; please help asap \=20
+
+Thank you for getting back with me so promptly=20
+To answer your questions
+1/ version 3.3.0
+2/ starting from dashboard and tried application=20
+3/ error message=20
+
+
+
+
+Thank you so much=20
+
+
+
+
+
+Dominique,=20
+
+Please provide more specific information:
+What version of OpenOffice are you using? Right click (control click) =
+the OpenOffice icon in the Applications folder and choose About.
+
+How are you trying to start OpenOffice? From the Dashboard, from the =
+Applications folder, double clicking a document, ...
+
+What if any error message(s) are you getting?
+
+Please respond to: users@openoffice.apache.org
+so that all users can assist you.
+
+As a courtesy I have copied this message to you. If you=E2=80=99re not =
+subscribed to the users group you may miss other users assistance.
+
+
+Sent from my iPhone
+
+
+  On Dec 26, 2019, at 12:43 PM, Dominique Kohlenberger =
+<dkohlenberger@me.com.invalid> wrote:
+
+
+  =EF=BB=BFHi=20
+  I have been using OpenOffice.org for years with my MacBook Pro Sierra. =
+I recently had update to Catalina and now I can no longer use your =
+software. Please advise what I need to do in order to be able to =
+continue to use OpenOffice.org. Do I need to download apache? Please =
+help asap!=20
+
+  Thank you kindly
+
+Dominique Kohlenberger, MSPT
+Certified Health Coach
+C: 941-928-6175
+
+=20
+
+
+A man=E2=80=99s health can be judged by which he takes two at the time: =
+"pills or stairs=E2=80=9D!
+
+https://www.facebook.com/dkohlenberger
+
+Take your wellbeing evaluation here: =
+http://www.surveygizmo.com/s3/2596183/Well-being-Evaluation?hc-email=3Ddk=
+ohlenberger@me.com
+
+
+
+
+
+
+
+------=_NextPart_001_00B1_01D5BCB1.7B882190
+Content-Type: text/html;
+	charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<HTML><HEAD>
+<META content=3D"text/html; charset=3Dutf-8" =
+http-equiv=3DContent-Type></HEAD>
+<BODY style=3D"WORD-WRAP: break-word; -webkit-nbsp-mode: space" =
+dir=3Dltr>
+<DIV dir=3Dltr>
+<DIV style=3D"FONT-SIZE: 12pt; FONT-FAMILY: 'Calibri'; COLOR: #000000">
+<DIV>Hi.</DIV>
+<DIV>&nbsp;</DIV>
+<DIV>I am not if you are aware that the latest Open Office version is=20
+4.1.7?</DIV>
+<DIV>&nbsp;</DIV>
+<DIV>Cheers</DIV>
+<DIV=20
+style=3D'FONT-SIZE: small; TEXT-DECORATION: none; FONT-FAMILY: =
+"Calibri"; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; =
+DISPLAY: inline'>
+<DIV style=3D"FONT: 10pt tahoma">
+<DIV>&nbsp;</DIV>
+<DIV style=3D"BACKGROUND: #f5f5f5">
+<DIV style=3D"font-color: black"><B>From:</B> <A=20
+title=3Ddkohlenberger@me.com.INVALID=20
+href=3D"mailto:dkohlenberger@me.com.INVALID">Dominique Kohlenberger</A> =
+</DIV>
+<DIV><B>Sent:</B> Friday, December 27, 2019 6:55 AM</DIV>
+<DIV><B>To:</B> <A title=3Dusers@openoffice.apache.org=20
+href=3D"mailto:users@openoffice.apache.org">users@openoffice.apache.org</=
+A> </DIV>
+<DIV><B>Subject:</B> Technical difficulties with OpenOffice.org and my =
+updated=20
+Mac OS Catalina system; please help asap \ </DIV></DIV></DIV>
+<DIV>&nbsp;</DIV></DIV>
+<DIV=20
+style=3D'FONT-SIZE: small; TEXT-DECORATION: none; FONT-FAMILY: =
+"Calibri"; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; =
+DISPLAY: inline'><SPAN=20
+style=3D"FONT-FAMILY: timesnewromanpsmt">Thank you for getting back with =
+me so=20
+promptly</SPAN>=20
+<DIV style=3D"FONT-FAMILY: timesnewromanpsmt">To answer your =
+questions</DIV>
+<DIV style=3D"FONT-FAMILY: timesnewromanpsmt">1/ version 3.3.0</DIV>
+<DIV style=3D"FONT-FAMILY: timesnewromanpsmt">2/ starting from dashboard =
+and tried=20
+application </DIV>
+<DIV style=3D"FONT-FAMILY: timesnewromanpsmt">3/ error message </DIV>
+<DIV style=3D"FONT-FAMILY: timesnewromanpsmt"><IMG=20
+id=3D6410A0DC-2ECF-4298-9D08-A5C826E90BA2=20
+src=3D"cid:08012FE06F944D2E988997E89E18C4C7@OwnerPC" =
+apple-inline=3D"yes"><BR>
+<DIV>&nbsp;</DIV>
+<DIV>&nbsp;</DIV>
+<DIV>Thank you so much </DIV>
+<DIV>&nbsp;</DIV>
+<DIV>&nbsp;</DIV>
+<DIV>&nbsp;</DIV>
+<DIV>&nbsp;</DIV>
+<DIV>&nbsp;</DIV>
+<DIV>Dominique,=20
+<DIV>&nbsp;</DIV>
+<DIV>Please provide more specific information:</DIV>
+<DIV>What version of OpenOffice are you using? Right click (control =
+click) the=20
+OpenOffice icon in the Applications folder and choose About.</DIV>
+<DIV>&nbsp;</DIV>
+<DIV>How are you trying to start OpenOffice? From the Dashboard, from =
+the=20
+Applications folder, double clicking a document, ...</DIV>
+<DIV>&nbsp;</DIV>
+<DIV>What if any error message(s) are you getting?</DIV>
+<DIV>&nbsp;</DIV>
+<DIV>Please respond to: <A=20
+href=3D"mailto:users@openoffice.apache.org">users@openoffice.apache.org</=
+A></DIV>
+<DIV>so that all users can assist you.</DIV>
+<DIV>&nbsp;</DIV>
+<DIV>As a courtesy I have copied this message to you. If you=E2=80=99re =
+not subscribed=20
+to the users group you may miss other users assistance.<BR><BR>
+<DIV dir=3Dltr>Sent from my iPhone</DIV>
+<DIV dir=3Dltr><BR>
+<BLOCKQUOTE type=3D"cite">On Dec 26, 2019, at 12:43 PM, Dominique =
+Kohlenberger=20
+  &lt;<A=20
+  =
+href=3D"mailto:dkohlenberger@me.com.invalid">dkohlenberger@me.com.invalid=
+</A>&gt;=20
+  wrote:<BR><BR></BLOCKQUOTE></DIV>
+<BLOCKQUOTE type=3D"cite">
+  <DIV dir=3Dltr>=EF=BB=BFHi=20
+  <DIV>I have been using <A =
+href=3D"http://OpenOffice.org">OpenOffice.org</A> for=20
+  years with my MacBook Pro Sierra. I recently had update to Catalina =
+and now I=20
+  can no longer use your software. Please advise what I need to do in =
+order to=20
+  be able to continue to use <A =
+href=3D"http://OpenOffice.org">OpenOffice.org</A>.=20
+  Do I need to download apache? Please help asap! </DIV>
+  <DIV>&nbsp;</DIV>
+  <DIV>Thank you kindly</DIV></DIV></BLOCKQUOTE></DIV>
+<DIV>
+<DIV dir=3Dltr>
+<DIV>&nbsp;</DIV></DIV></DIV></DIV></DIV>
+<DIV>
+<DIV=20
+style=3D'WORD-WRAP: break-word; FONT-SIZE: 16px; TEXT-DECORATION: none; =
+FONT-FAMILY: "Times New Roman"; WHITE-SPACE: normal; WORD-SPACING: 0px; =
+TEXT-TRANSFORM: none; FONT-WEIGHT: normal; COLOR: rgb(0,0,0); =
+FONT-STYLE: normal; LETTER-SPACING: normal; TEXT-INDENT: 0px; =
+-webkit-nbsp-mode: space; font-variant-caps: normal; =
+-webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; =
+caret-color: rgb(0, 0, 0)'>
+<DIV=20
+style=3D'WORD-WRAP: break-word; FONT-SIZE: 16px; TEXT-DECORATION: none; =
+FONT-FAMILY: "Times New Roman"; WHITE-SPACE: normal; WORD-SPACING: 0px; =
+TEXT-TRANSFORM: none; FONT-WEIGHT: normal; COLOR: rgb(0,0,0); =
+FONT-STYLE: normal; LETTER-SPACING: normal; TEXT-INDENT: 0px; =
+-webkit-nbsp-mode: space; font-variant-caps: normal; =
+-webkit-text-stroke-width: 0px; caret-color: rgb(0, 0, 0)'>
+<DIV=20
+style=3D'FONT-SIZE: 16px; TEXT-DECORATION: none; FONT-FAMILY: "Times New =
+Roman"; WHITE-SPACE: normal; WORD-SPACING: 0px; TEXT-TRANSFORM: none; =
+FONT-WEIGHT: normal; COLOR: rgb(0,0,0); FONT-STYLE: normal; =
+LETTER-SPACING: normal; TEXT-INDENT: 0px; font-variant-caps: normal; =
+-webkit-text-stroke-width: 0px; caret-color: rgb(0, 0, 0)'>Dominique=20
+Kohlenberger, MSPT<BR>Certified Health Coach<BR>C:=20
+941-928-6175</DIV></DIV></DIV><BR class=3DApple-interchange-newline=20
+style=3D'FONT-SIZE: 16px; TEXT-DECORATION: none; FONT-FAMILY: "Times New =
+Roman"; WHITE-SPACE: normal; WORD-SPACING: 0px; TEXT-TRANSFORM: none; =
+FONT-WEIGHT: normal; COLOR: rgb(0,0,0); FONT-STYLE: normal; =
+LETTER-SPACING: normal; TEXT-INDENT: 0px; font-variant-caps: normal; =
+-webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; =
+caret-color: rgb(0, 0, 0)'><SPAN=20
+style=3D'FONT-SIZE: 16px; TEXT-DECORATION: none; FONT-FAMILY: "Times New =
+Roman"; WHITE-SPACE: normal; WORD-SPACING: 0px; TEXT-TRANSFORM: none; =
+FONT-WEIGHT: normal; COLOR: rgb(0,0,0); FONT-STYLE: normal; =
+LETTER-SPACING: normal; TEXT-INDENT: 0px; font-variant-caps: normal; =
+-webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; =
+caret-color: rgb(0, 0, 0)'></SPAN><SPAN=20
+style=3D'FONT-SIZE: 16px; TEXT-DECORATION: none; FONT-FAMILY: "Times New =
+Roman"; WHITE-SPACE: normal; WORD-SPACING: 0px; TEXT-TRANSFORM: none; =
+FONT-WEIGHT: normal; COLOR: rgb(0,0,0); FONT-STYLE: normal; =
+LETTER-SPACING: normal; TEXT-INDENT: 0px; font-variant-caps: normal; =
+-webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; =
+caret-color: rgb(0, 0, 0)'></SPAN><SPAN=20
+style=3D'FONT-SIZE: 16px; TEXT-DECORATION: none; FONT-FAMILY: "Times New =
+Roman"; WHITE-SPACE: normal; WORD-SPACING: 0px; TEXT-TRANSFORM: none; =
+FONT-WEIGHT: normal; COLOR: rgb(0,0,0); FONT-STYLE: normal; =
+LETTER-SPACING: normal; TEXT-INDENT: 0px; font-variant-caps: normal; =
+-webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; =
+caret-color: rgb(0, 0, 0)'></SPAN><SPAN=20
+style=3D'FONT-SIZE: 16px; TEXT-DECORATION: none; FONT-FAMILY: "Times New =
+Roman"; WHITE-SPACE: normal; WORD-SPACING: 0px; TEXT-TRANSFORM: none; =
+FONT-WEIGHT: normal; COLOR: rgb(0,0,0); FONT-STYLE: normal; =
+LETTER-SPACING: normal; TEXT-INDENT: 0px; font-variant-caps: normal; =
+-webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; =
+caret-color: rgb(0, 0, 0)'></SPAN><SPAN=20
+style=3D'FONT-SIZE: 16px; TEXT-DECORATION: none; FONT-FAMILY: "Times New =
+Roman"; WHITE-SPACE: normal; WORD-SPACING: 0px; TEXT-TRANSFORM: none; =
+FONT-WEIGHT: normal; COLOR: rgb(0,0,0); FONT-STYLE: normal; =
+LETTER-SPACING: normal; TEXT-INDENT: 0px; font-variant-caps: normal; =
+-webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; =
+caret-color: rgb(0, 0, 0)'></SPAN><SPAN=20
+style=3D'FONT-SIZE: 16px; TEXT-DECORATION: none; FONT-FAMILY: "Times New =
+Roman"; WHITE-SPACE: normal; WORD-SPACING: 0px; TEXT-TRANSFORM: none; =
+FONT-WEIGHT: normal; COLOR: rgb(0,0,0); FONT-STYLE: normal; =
+LETTER-SPACING: normal; TEXT-INDENT: 0px; font-variant-caps: normal; =
+-webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; =
+caret-color: rgb(0, 0, 0)'></SPAN><SPAN><IMG=20
+id=3DEEC9F646-2830-4D5D-81D8-9C004F21A3CC=20
+src=3D"cid:AEC253AB968B4445B25E0F9558824CAE@OwnerPC" =
+apple-inline=3D"yes"></SPAN>=20
+<DIV=20
+style=3D'WORD-WRAP: break-word; FONT-SIZE: 16px; TEXT-DECORATION: none; =
+FONT-FAMILY: "Times New Roman"; WHITE-SPACE: normal; WORD-SPACING: 0px; =
+TEXT-TRANSFORM: none; FONT-WEIGHT: normal; COLOR: rgb(0,0,0); =
+FONT-STYLE: normal; LETTER-SPACING: normal; TEXT-INDENT: 0px; =
+-webkit-nbsp-mode: space; font-variant-caps: normal; =
+-webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; =
+caret-color: rgb(0, 0, 0)'>
+<DIV style=3D"WORD-WRAP: break-word; -webkit-nbsp-mode: space">
+<DIV=20
+style=3D'FONT-SIZE: 16px; TEXT-DECORATION: none; FONT-FAMILY: "Times New =
+Roman"; WHITE-SPACE: normal; WORD-SPACING: 0px; TEXT-TRANSFORM: none; =
+FONT-WEIGHT: normal; COLOR: rgb(0,0,0); FONT-STYLE: normal; =
+LETTER-SPACING: normal; TEXT-INDENT: 0px; font-variant-caps: normal; =
+-webkit-text-stroke-width: 0px; caret-color: rgb(0, 0, 0)'><BR=20
+class=3DApple-interchange-newline><BR =
+class=3DApple-interchange-newline>A man=E2=80=99s=20
+health can be judged by which he takes two at the time: "pills or =
+stairs=E2=80=9D!</DIV>
+<DIV=20
+style=3D'FONT-SIZE: 16px; TEXT-DECORATION: none; FONT-FAMILY: "Times New =
+Roman"; WHITE-SPACE: normal; WORD-SPACING: 0px; TEXT-TRANSFORM: none; =
+FONT-WEIGHT: normal; COLOR: rgb(0,0,0); FONT-STYLE: normal; =
+LETTER-SPACING: normal; TEXT-INDENT: 0px; font-variant-caps: normal; =
+-webkit-text-stroke-width: 0px; caret-color: rgb(0, 0, 0)'>&nbsp;</DIV>
+<DIV=20
+style=3D'FONT-SIZE: 16px; TEXT-DECORATION: none; FONT-FAMILY: "Times New =
+Roman"; WHITE-SPACE: normal; WORD-SPACING: 0px; TEXT-TRANSFORM: none; =
+FONT-WEIGHT: normal; COLOR: rgb(0,0,0); FONT-STYLE: normal; =
+LETTER-SPACING: normal; TEXT-INDENT: 0px; font-variant-caps: normal; =
+-webkit-text-stroke-width: 0px; caret-color: rgb(0, 0, 0)'><A=20
+href=3D"https://www.facebook.com/dkohlenberger">https://www.facebook.com/=
+dkohlenberger</A></DIV>
+<DIV=20
+style=3D'FONT-SIZE: 16px; TEXT-DECORATION: none; FONT-FAMILY: "Times New =
+Roman"; WHITE-SPACE: normal; WORD-SPACING: 0px; TEXT-TRANSFORM: none; =
+FONT-WEIGHT: normal; COLOR: rgb(0,0,0); FONT-STYLE: normal; =
+LETTER-SPACING: normal; TEXT-INDENT: 0px; font-variant-caps: normal; =
+-webkit-text-stroke-width: 0px; caret-color: rgb(0, 0, 0)'>&nbsp;</DIV>
+<DIV=20
+style=3D'FONT-SIZE: 16px; TEXT-DECORATION: none; FONT-FAMILY: "Times New =
+Roman"; WHITE-SPACE: normal; WORD-SPACING: 0px; TEXT-TRANSFORM: none; =
+FONT-WEIGHT: normal; COLOR: rgb(0,0,0); FONT-STYLE: normal; =
+LETTER-SPACING: normal; TEXT-INDENT: 0px; font-variant-caps: normal; =
+-webkit-text-stroke-width: 0px; caret-color: rgb(0, 0, 0)'>Take=20
+your wellbeing evaluation here: <A=20
+href=3D"http://www.surveygizmo.com/s3/2596183/Well-being-Evaluation?hc-em=
+ail=3Ddkohlenberger@me.com">http://www.surveygizmo.com/s3/2596183/Well-be=
+ing-Evaluation?hc-email=3Ddkohlenberger@me.com</A></DIV>
+<DIV=20
+style=3D'FONT-SIZE: 16px; TEXT-DECORATION: none; FONT-FAMILY: "Times New =
+Roman"; WHITE-SPACE: normal; WORD-SPACING: 0px; TEXT-TRANSFORM: none; =
+FONT-WEIGHT: normal; COLOR: rgb(0,0,0); FONT-STYLE: normal; =
+LETTER-SPACING: normal; TEXT-INDENT: 0px; font-variant-caps: normal; =
+-webkit-text-stroke-width: 0px; caret-color: rgb(0, 0, =
+0)'><BR><BR></DIV></DIV></DIV><SPAN=20
+style=3D'FONT-SIZE: 16px; TEXT-DECORATION: none; FONT-FAMILY: "Times New =
+Roman"; WHITE-SPACE: normal; WORD-SPACING: 0px; TEXT-TRANSFORM: none; =
+FONT-WEIGHT: normal; COLOR: rgb(0,0,0); FONT-STYLE: normal; =
+LETTER-SPACING: normal; TEXT-INDENT: 0px; font-variant-caps: normal; =
+-webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; =
+caret-color: rgb(0, 0, 0)'><BR></SPAN><BR=20
+class=3DApple-interchange-newline=20
+style=3D'FONT-SIZE: 16px; TEXT-DECORATION: none; FONT-FAMILY: "Times New =
+Roman"; WHITE-SPACE: normal; WORD-SPACING: 0px; TEXT-TRANSFORM: none; =
+FONT-WEIGHT: normal; COLOR: rgb(0,0,0); FONT-STYLE: normal; =
+LETTER-SPACING: normal; TEXT-INDENT: 0px; font-variant-caps: normal; =
+-webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; =
+caret-color: rgb(0, 0, 0)'></DIV>
+<DIV>&nbsp;</DIV></DIV></DIV></DIV></BODY></HTML>
+
+------=_NextPart_001_00B1_01D5BCB1.7B882190--
+
+------=_NextPart_000_00B0_01D5BCB1.7B882190--
+
+

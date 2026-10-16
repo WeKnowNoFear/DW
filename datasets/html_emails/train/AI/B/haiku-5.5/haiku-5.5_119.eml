@@ -1,0 +1,122 @@
+From: Tidewell Audio <noreply@tidewell.fm>
+To: customer@example.com
+Subject: Payment received: your monthly receipt
+Date: Wed, 07 Oct 2026 08:05:19 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!doctype html>
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <title>Your receipt</title>
+    <style>
+      img { border: none; -ms-interpolation-mode: bicubic; max-width: 100%; }
+      body { background-color: #f6f6f6; font-family: Helvetica, Arial, sans-serif; -webkit-font-smoothing: antialiased; font-size: 14px; line-height: 1.4; margin: 0; padding: 0; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; }
+      table { border-collapse: separate; mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%; }
+      table td { font-family: Helvetica, Arial, sans-serif; font-size: 14px; vertical-align: top; }
+      .body { background-color: #f6f6f6; width: 100%; }
+      .container { display: block; margin: 0 auto !important; max-width: 580px; padding: 10px; width: 580px; }
+      .content { box-sizing: border-box; display: block; margin: 0 auto; max-width: 580px; padding: 10px; }
+      .main { background: #ffffff; border-radius: 3px; width: 100%; }
+      .wrapper { box-sizing: border-box; padding: 20px; }
+      .footer { clear: both; margin-top: 10px; text-align: center; width: 100%; }
+      .footer td, .footer p, .footer span, .footer a { color: #999999; font-size: 12px; text-align: center; }
+      h1 { color: #000000; font-family: Helvetica, Arial, sans-serif; font-weight: 300; line-height: 1.4; margin: 0 0 20px; font-size: 28px; text-align: center; }
+      p { font-family: Helvetica, Arial, sans-serif; font-size: 14px; font-weight: normal; margin: 0 0 15px; }
+      a { color: #3498db; text-decoration: underline; }
+      .btn table { width: auto; }
+      .btn table td { background-color: #ffffff; border-radius: 5px; text-align: center; }
+      .btn a { background-color: #3498db; border: solid 1px #3498db; border-radius: 5px; box-sizing: border-box; color: #ffffff; display: inline-block; font-size: 14px; font-weight: bold; margin: 0; padding: 12px 25px; text-decoration: none; }
+      .receipt td { padding: 6px 0; border-bottom: 1px solid #eeeeee; }
+      @media only screen and (max-width: 620px) {
+        table.body .main { border-radius: 0 !important; }
+        table.body .content { padding: 0 !important; }
+        table.body .container { padding: 0 !important; width: 100% !important; }
+        table.body .wrapper { padding: 10px !important; }
+      }
+    </style>
+  </head>
+  <body>
+    <span style="display:none;max-height:0;overflow:hidden;">Thanks, your October payment of 9.99 EUR went through.</span>
+    <table role="presentation" border="0" cellpadding="0" cellspacing="0" class="body">
+      <tr>
+        <td>&nbsp;</td>
+        <td class="container">
+          <div class="content">
+
+            <div style="text-align:center;padding:14px 0 10px;">
+              <span style="font-family:Helvetica, Arial, sans-serif;font-size:20px;font-weight:bold;color:#0e7c66;">Tidewell Audio</span>
+            </div>
+
+            <table role="presentation" class="main">
+              <tr>
+                <td class="wrapper">
+                  <table role="presentation" border="0" cellpadding="0" cellspacing="0">
+                    <tr>
+                      <td>
+                        <h1>Payment received</h1>
+                        <p>Hi there,</p>
+                        <p>Thanks for staying with Tidewell Audio. Your payment went through and your Premium plan is active until 7 November 2026.</p>
+
+                        <table role="presentation" border="0" cellpadding="0" cellspacing="0" class="receipt" style="margin: 10px 0 20px;">
+                          <tr>
+                            <td style="color:#666;">Receipt no.</td>
+                            <td align="right">TW-2026-10-88412</td>
+                          </tr>
+                          <tr>
+                            <td style="color:#666;">Plan</td>
+                            <td align="right">Premium Monthly</td>
+                          </tr>
+                          <tr>
+                            <td style="color:#666;">Billing period</td>
+                            <td align="right">7 Oct 2026 - 7 Nov 2026</td>
+                          </tr>
+                          <tr>
+                            <td style="color:#333;font-weight:bold;">Total paid</td>
+                            <td align="right" style="font-weight:bold;">9.99 EUR</td>
+                          </tr>
+                        </table>
+
+                        <table role="presentation" border="0" cellpadding="0" cellspacing="0" class="btn btn-primary" style="margin-bottom:15px;">
+                          <tr>
+                            <td align="left">
+                              <table role="presentation" border="0" cellpadding="0" cellspacing="0">
+                                <tr>
+                                  <td><a href="https://tidewell.fm/account/invoices" target="_blank">View or download receipt</a></td>
+                                </tr>
+                              </table>
+                            </td>
+                          </tr>
+                        </table>
+
+                        <p>You can change your plan or update your payment method at any time in account settings.</p>
+                        <p>Enjoy listening!</p>
+                        <p>The Tidewell team</p>
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+            </table>
+
+            <div class="footer">
+              <table role="presentation" border="0" cellpadding="0" cellspacing="0">
+                <tr>
+                  <td style="padding-top:10px;">
+                    Tidewell Audio GmbH, Kastanienallee 21, 10435 Berlin, Germany<br>
+                    This is a billing message for your subscription. <a href="https://tidewell.fm/account/notifications">Manage notifications</a>.
+                  </td>
+                </tr>
+              </table>
+            </div>
+
+          </div>
+        </td>
+        <td>&nbsp;</td>
+      </tr>
+    </table>
+  </body>
+</html>

@@ -1,0 +1,317 @@
+Return-Path: <users-return-142279-archive-asf-public=cust-asf.ponee.io@maven.apache.org>
+X-Original-To: archive-asf-public-internal@cust-asf2.ponee.io
+Delivered-To: archive-asf-public-internal@cust-asf2.ponee.io
+Received: from cust-asf.ponee.io (cust-asf.ponee.io [163.172.22.183])
+	by cust-asf2.ponee.io (Postfix) with ESMTP id 84CA5200CC4
+	for <archive-asf-public-internal@cust-asf2.ponee.io>; Thu, 13 Jul 2017 16:58:14 +0200 (CEST)
+Received: by cust-asf.ponee.io (Postfix)
+	id 8373A16C2ED; Thu, 13 Jul 2017 14:58:14 +0000 (UTC)
+Delivered-To: archive-asf-public@cust-asf.ponee.io
+Received: from mail.apache.org (hermes.apache.org [140.211.11.3])
+	by cust-asf.ponee.io (Postfix) with SMTP id 7860816C2EC
+	for <archive-asf-public@cust-asf.ponee.io>; Thu, 13 Jul 2017 16:58:13 +0200 (CEST)
+Received: (qmail 8687 invoked by uid 500); 13 Jul 2017 14:58:12 -0000
+Mailing-List: contact users-help@maven.apache.org; run by ezmlm
+Precedence: bulk
+List-Unsubscribe: <mailto:users-unsubscribe@maven.apache.org>
+List-Help: <mailto:users-help@maven.apache.org>
+List-Post: <mailto:users@maven.apache.org>
+List-Id: "Maven Users List" <users.maven.apache.org>
+Reply-To: "Maven Users List" <users@maven.apache.org>
+Delivered-To: mailing list users@maven.apache.org
+Received: (qmail 8676 invoked by uid 99); 13 Jul 2017 14:58:12 -0000
+Received: from pnap-us-west-generic-nat.apache.org (HELO spamd1-us-west.apache.org) (209.188.14.142)
+    by apache.org (qpsmtpd/0.29) with ESMTP; Thu, 13 Jul 2017 14:58:12 +0000
+Received: from localhost (localhost [127.0.0.1])
+	by spamd1-us-west.apache.org (ASF Mail Server at spamd1-us-west.apache.org) with ESMTP id AD5D8C049C
+	for <users@maven.apache.org>; Thu, 13 Jul 2017 14:58:11 +0000 (UTC)
+X-Virus-Scanned: Debian amavisd-new at spamd1-us-west.apache.org
+X-Spam-Flag: NO
+X-Spam-Score: 1.201
+X-Spam-Level: *
+X-Spam-Status: No, score=1.201 tagged_above=-999 required=6.31
+	tests=[HTML_MESSAGE=2, KAM_LAZY_DOMAIN_SECURITY=1, KAM_LIVE=1,
+	RCVD_IN_MSPIKE_H2=-2.8, URIBL_BLOCKED=0.001] autolearn=disabled
+Received: from mx1-lw-us.apache.org ([10.40.0.8])
+	by localhost (spamd1-us-west.apache.org [10.40.0.7]) (amavisd-new, port 10024)
+	with ESMTP id dicygXczEcAm for <users@maven.apache.org>;
+	Thu, 13 Jul 2017 14:58:01 +0000 (UTC)
+Received: from smtp.outgoing.loopia.se (smtp.outgoing.loopia.se [194.9.95.112])
+	by mx1-lw-us.apache.org (ASF Mail Server at mx1-lw-us.apache.org) with ESMTPS id 6D97C5F30C
+	for <users@maven.apache.org>; Thu, 13 Jul 2017 14:58:01 +0000 (UTC)
+Received: from s554.loopia.se (localhost [127.0.0.1])
+	by s554.loopia.se (Postfix) with ESMTP id 985EC1C750BB
+	for <users@maven.apache.org>; Thu, 13 Jul 2017 16:57:53 +0200 (CEST)
+Received: from s498.loopia.se (unknown [172.21.200.96])
+	by s554.loopia.se (Postfix) with ESMTP id 7634394EF43
+	for <users@maven.apache.org>; Thu, 13 Jul 2017 16:57:53 +0200 (CEST)
+Received: from s405.loopia.se (unknown [172.21.200.105])
+	by s498.loopia.se (Postfix) with ESMTP id 6EBE545117F
+	for <users@maven.apache.org>; Thu, 13 Jul 2017 16:57:53 +0200 (CEST)
+X-Virus-Scanned: amavisd-new at amavis.loopia.se
+Received: from s630.loopia.se ([172.21.200.105])
+	by s405.loopia.se (s405.loopia.se [172.21.200.135]) (amavisd-new, port 10024)
+	with UTF8LMTP id UNAv3UE3JiBH for <users@maven.apache.org>;
+	Thu, 13 Jul 2017 16:57:52 +0200 (CEST)
+X-Loopia-Auth: user
+X-Loopia-User: tommy@natusoft.se
+X-Loopia-Originating-IP: 81.61.85.3
+Received: from Tommys-MBP4.local.mail (81.61.85.3.dyn.user.ono.com [81.61.85.3])
+	(Authenticated sender: tommy@natusoft.se)
+	by s630.loopia.se (Postfix) with ESMTPSA id 25CFDC66530
+	for <users@maven.apache.org>; Thu, 13 Jul 2017 16:57:52 +0200 (CEST)
+Date: Thu, 13 Jul 2017 15:57:47 +0100
+From: Tommy Svensson <tommy@natusoft.se>
+To: Maven Users List <users@maven.apache.org>
+Message-ID: <etPan.59678a6b.51067462.164@natusoft.se>
+In-Reply-To: <CAOZwAUyF_4TRsS3idhGwct=DephJwBf=gkzHDQz2AHYiHi+yVg@mail.gmail.com>
+References: <CAOZwAUyY-wTf52QmyF4noBB-POqCb9Auu2i-d7dt6zP9h18ARg@mail.gmail.com>
+ <3B7A7BDFFD286F49A19A5B35D26E08FB0235BF4A@srvmail2.aurenz.local>
+ <CAOZwAUyF_4TRsS3idhGwct=DephJwBf=gkzHDQz2AHYiHi+yVg@mail.gmail.com>
+Subject: Re: Is it possible to search maven site?
+X-Mailer: Airmail (442)
+MIME-Version: 1.0
+Content-Type: multipart/signed;
+ boundary="F2564690-A10B-499B-ABF0-4AE9317AE6B0";
+ protocol="application/pgp-signature"; micalg=pgp-sha512
+archived-at: Thu, 13 Jul 2017 14:58:14 -0000
+
+--F2564690-A10B-499B-ABF0-4AE9317AE6B0
+Content-Type: multipart/alternative; boundary="59678a6b_2e73807_164"
+
+--59678a6b_2e73807_164
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+Content-Disposition: inline
+
+I know of nothing that does both, but if you want to find something local=
+ly and are on:
+
+Mac:=C2=A0
+=C2=A0 =C2=A0 You=E2=80=99d think that spotlight would be able to help he=
+re but NO=21
+
+Any unix (including Mac), in a shell:
+=C2=A0 =C2=A0 find =7E/.m2/repository -name <name>*-*.jar -print
+
+=C2=A0 =C2=A0 This should give you a pretty clear result.
+
+Windows:
+=C2=A0 =C2=A0 Sorry, I have no idea about how to do it on this platform. =
+Installing Cygwin or even the git bash would allow you to use the unix fi=
+nd, but =7E/.m2/repository will not work then so you would have to resolv=
+e the path from the bash shell to your windows home directory (which is n=
+ot where =24HOME points to in Cygwin nor Git bash). Windows wise it would=
+ be =22C:=5CUsers=5C<user>=5C.m2=5Crepository=E2=80=9D. I think cygwin ha=
+s a =E2=80=9Dcygpath -u <windows path>=E2=80=9D command that would give y=
+ou the cygwin path.
+
+Regards,
+Tommy
+
+
+=46r=C3=A5n:=C2=A0Bruce Wen <crest.boy=40gmail.com>
+Svara:=C2=A0Maven Users List <users=40maven.apache.org>
+Datum:=C2=A013 juli 2017 at 13:33:28
+Till:=C2=A0Maven Users List <users=40maven.apache.org>
+=C3=84mne:=C2=A0 Re: Is it possible to search maven site=3F =20
+
+Hi, =20
+
+Thanks for your reply=21 =20
+
+Yes, I want to search maven site content even it's not published to =20
+internet. =20
+
+On Thu, Jul 13, 2017 at 2:29 PM, <g.hohl=40aurenz.de> wrote: =20
+
+> Hello Bruce, =20
+> =20
+> depends on what you mean. You can use the Google search: =20
+> https://maven.apache.org/skins/maven-fluido-skin/=23GoogleSearch =20
+> Of course this only works if your Maven site is accessible from the =20
+> Internet. =20
+> =20
+> So far I haven't seen any plugin or whatsoever which enables some kind =
+of =20
+> offline search. =20
+> =20
+> Regards, =20
+> Gerrit =20
+> -----Urspr=C3=BCngliche Nachricht----- =20
+> Von: Bruce Wen =5Bmailto:crest.boy=40gmail.com=5D =20
+> Gesendet: Donnerstag, 13. Juli 2017 13:53 =20
+> An: users=40maven.apache.org =20
+> Betreff: Is it possible to search maven site=3F =20
+> =20
+> Hi All, =20
+> =20
+> Is there any existing solution to search maven site=3F Any maven plugin=
+ to =20
+> do that=3F =20
+> =20
+> Bruce Wen (GuangMing) =20
+> =20
+> --------------------------------------------------------------------- =20
+> To unsubscribe, e-mail: users-unsubscribe=40maven.apache.org =20
+> =46or additional commands, e-mail: users-help=40maven.apache.org =20
+> =20
+
+
+
+-- =20
+Bruce Wen (GuangMing) =20
+-------------------------------------------------------------------------=
+---------------------------------------- =20
+=22Undertake not what you cannot perform, but be careful to keep your pro=
+mise =20
+- George Washington=22 =20
+-------------------------------------------------------------------------=
+---------------------------------------- =20
+Internet Email:crest.boy=40gmail.com =20
+LinkedIn:cn.linkedin.com/in/wengm =20
+Blog:crest-boy.livejournal.com =20
+MSN:crest-boy=40hotmail.com =20
+
+--59678a6b_2e73807_164
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+Content-Disposition: inline
+
+<html><head><style>body=7Bfont-family:Helvetica,Arial;font-size:13px=7D</=
+style></head><body style=3D=22word-wrap: break-word; -webkit-nbsp-mode: s=
+pace; -webkit-line-break: after-white-space;=22><div id=3D=22bloop=5Fcust=
+omfont=22 style=3D=22font-family:Helvetica,Arial;font-size:13px; color: r=
+gba(0,0,0,1.0); margin: 0px; line-height: auto;=22>I know of nothing that=
+ does both, but if you want to find something locally and are on:</div><d=
+iv id=3D=22bloop=5Fcustomfont=22 style=3D=22font-family:Helvetica,Arial;f=
+ont-size:13px; color: rgba(0,0,0,1.0); margin: 0px; line-height: auto;=22=
+><br></div><div id=3D=22bloop=5Fcustomfont=22 style=3D=22font-family:Helv=
+etica,Arial;font-size:13px; color: rgba(0,0,0,1.0); margin: 0px; line-hei=
+ght: auto;=22>Mac:&nbsp;</div><div id=3D=22bloop=5Fcustomfont=22 style=3D=
+=22font-family:Helvetica,Arial;font-size:13px; color: rgba(0,0,0,1.0); ma=
+rgin: 0px; line-height: auto;=22>&nbsp; &nbsp; You=E2=80=99d think that s=
+potlight would be able to help here but NO=21</div><div id=3D=22bloop=5Fc=
+ustomfont=22 style=3D=22font-family:Helvetica,Arial;font-size:13px; color=
+: rgba(0,0,0,1.0); margin: 0px; line-height: auto;=22><br></div><div id=3D=
+=22bloop=5Fcustomfont=22 style=3D=22font-family:Helvetica,Arial;font-size=
+:13px; color: rgba(0,0,0,1.0); margin: 0px; line-height: auto;=22>Any uni=
+x (including Mac), in a shell:</div><div id=3D=22bloop=5Fcustomfont=22 st=
+yle=3D=22font-family:Helvetica,Arial;font-size:13px; color: rgba(0,0,0,1.=
+0); margin: 0px; line-height: auto;=22>&nbsp; &nbsp; find =7E/.m2/reposit=
+ory -name &lt;name&gt;*-*.jar -print</div><div id=3D=22bloop=5Fcustomfont=
+=22 style=3D=22font-family:Helvetica,Arial;font-size:13px; color: rgba(0,=
+0,0,1.0); margin: 0px; line-height: auto;=22><br></div><div id=3D=22bloop=
+=5Fcustomfont=22 style=3D=22font-family:Helvetica,Arial;font-size:13px; c=
+olor: rgba(0,0,0,1.0); margin: 0px; line-height: auto;=22>&nbsp; &nbsp; T=
+his should give you a pretty clear result.</div><div id=3D=22bloop=5Fcust=
+omfont=22 style=3D=22font-family:Helvetica,Arial;font-size:13px; color: r=
+gba(0,0,0,1.0); margin: 0px; line-height: auto;=22><br></div><div id=3D=22=
+bloop=5Fcustomfont=22 style=3D=22font-family:Helvetica,Arial;font-size:13=
+px; color: rgba(0,0,0,1.0); margin: 0px; line-height: auto;=22>Windows:</=
+div><div id=3D=22bloop=5Fcustomfont=22 style=3D=22font-family:Helvetica,A=
+rial;font-size:13px; color: rgba(0,0,0,1.0); margin: 0px; line-height: au=
+to;=22>&nbsp; &nbsp; Sorry, I have no idea about how to do it on this pla=
+tform. Installing Cygwin or even the git bash would allow you to use the =
+unix find, but =7E/.m2/repository will not work then so you would have to=
+ resolve the path from the bash shell to your windows home directory (whi=
+ch is not where =24HOME points to in Cygwin nor Git bash). Windows wise i=
+t would be =22C:=5CUsers=5C&lt;user&gt;=5C.m2=5Crepository=E2=80=9D. I th=
+ink cygwin has a =E2=80=9Dcygpath -u &lt;windows path&gt;=E2=80=9D comman=
+d that would give you the cygwin path.</div><div id=3D=22bloop=5Fcustomfo=
+nt=22 style=3D=22font-family:Helvetica,Arial;font-size:13px; color: rgba(=
+0,0,0,1.0); margin: 0px; line-height: auto;=22><br></div><div id=3D=22blo=
+op=5Fcustomfont=22 style=3D=22font-family:Helvetica,Arial;font-size:13px;=
+ color: rgba(0,0,0,1.0); margin: 0px; line-height: auto;=22>Regards,</div=
+><div id=3D=22bloop=5Fcustomfont=22 style=3D=22font-family:Helvetica,Aria=
+l;font-size:13px; color: rgba(0,0,0,1.0); margin: 0px; line-height: auto;=
+=22>Tommy</div> <br> <div class=3D=22bloop=5Fsign=22 id=3D=22bloop=5Fsign=
+=5F1499955185111724800=22></div> <div class=3D=22airmail=5Fext=5Fon=22 st=
+yle=3D=22color:black=22><br>=46r=C3=A5n:&nbsp;<span style=3D=22color:blac=
+k=22>Bruce Wen</span> <a href=3D=22mailto:crest.boy=40gmail.com=22>&lt;cr=
+est.boy=40gmail.com&gt;</a><br>Svara:&nbsp;<span style=3D=22color:black=22=
+>Maven Users List</span> <a href=3D=22mailto:users=40maven.apache.org=22>=
+&lt;users=40maven.apache.org&gt;</a><br>Datum:&nbsp;<span style=3D=22colo=
+r:black=22>13 juli 2017 at 13:33:28</span><br>Till:&nbsp;<span style=3D=22=
+color:black=22>Maven Users List</span> <a href=3D=22mailto:users=40maven.=
+apache.org=22>&lt;users=40maven.apache.org&gt;</a><br>=C3=84mne:&nbsp;<sp=
+an style=3D=22color:black=22> Re: Is it possible to search maven site=3F =
+<br></span></div><br> <blockquote type=3D=22cite=22 class=3D=22clean=5Fbq=
+=22><span><div><div></div><div>Hi,
+<br>
+<br>Thanks for your reply=21
+<br>
+<br>Yes, I want to search maven site content even it's not published to
+<br>internet.
+<br>
+<br>On Thu, Jul 13, 2017 at 2:29 PM, &lt;g.hohl=40aurenz.de&gt; wrote:
+<br>
+<br>&gt; Hello Bruce,
+<br>&gt;
+<br>&gt; depends on what you mean. You can use the Google search:
+<br>&gt; https://maven.apache.org/skins/maven-fluido-skin/=23GoogleSearch=
+
+<br>&gt; Of course this only works if your Maven site is accessible from =
+the
+<br>&gt; Internet.
+<br>&gt;
+<br>&gt; So far I haven't seen any plugin or whatsoever which enables som=
+e kind of
+<br>&gt; offline search.
+<br>&gt;
+<br>&gt; Regards,
+<br>&gt; Gerrit
+<br>&gt; -----Urspr=C3=BCngliche Nachricht-----
+<br>&gt; Von: Bruce Wen =5Bmailto:crest.boy=40gmail.com=5D
+<br>&gt; Gesendet: Donnerstag, 13. Juli 2017 13:53
+<br>&gt; An: users=40maven.apache.org
+<br>&gt; Betreff: Is it possible to search maven site=3F
+<br>&gt;
+<br>&gt; Hi All,
+<br>&gt;
+<br>&gt; Is there any existing solution to search maven site=3F Any maven=
+ plugin to
+<br>&gt; do that=3F
+<br>&gt;
+<br>&gt; Bruce Wen (GuangMing)
+<br>&gt;
+<br>&gt; ----------------------------------------------------------------=
+-----
+<br>&gt; To unsubscribe, e-mail: users-unsubscribe=40maven.apache.org
+<br>&gt; =46or additional commands, e-mail: users-help=40maven.apache.org=
+
+<br>&gt;
+<br>
+<br>
+<br>
+<br>-- =20
+<br>Bruce Wen (GuangMing)
+<br>---------------------------------------------------------------------=
+--------------------------------------------
+<br>=22Undertake not what you cannot perform, but be careful to keep your=
+ promise
+<br>- George Washington=22
+<br>---------------------------------------------------------------------=
+--------------------------------------------
+<br>Internet Email:crest.boy=40gmail.com
+<br>LinkedIn:cn.linkedin.com/in/wengm
+<br>Blog:crest-boy.livejournal.com
+<br>MSN:crest-boy=40hotmail.com
+<br></div></div></span></blockquote></body></html>
+--59678a6b_2e73807_164--
+
+--F2564690-A10B-499B-ABF0-4AE9317AE6B0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename=signature.asc
+Content-Type: application/pgp-signature; name=signature.asc
+Content-Description: Message signed with OpenPGP using AMPGpg
+
+-----BEGIN PGP SIGNATURE-----
+Comment: GPGTools - https://gpgtools.org
+
+iF4EAREIAAYFAllnimsACgkQd8ugvU8KCX/zPgD/aGt/gQnnIra35YmCu3bkd07M
+JdOS63IJgnN9jDs43wYBALtPBbGfOkNgLIfl6TLr39XRv5uwchk3RKl9Ye9NB/t9
+-----END PGP SIGNATURE-----
+
+--F2564690-A10B-499B-ABF0-4AE9317AE6B0--
+

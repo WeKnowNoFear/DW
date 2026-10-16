@@ -1,0 +1,132 @@
+From: Lyfi <noreply@lyfi.com>
+To: customer@example.com
+Subject: Reset your Lyfi password
+Date: Sat, 10 Oct 2026 09:05:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en">
+<head>
+<meta charset=3D"UTF-8">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1">
+<meta name=3D"x-apple-disable-message-reformatting">
+<title>Reset your Lyfi password</title>
+<style>
+body { margin: 0; padding: 0; background-color: #f3f4f6; }
+table { border-collapse: collapse; }
+a { color: #0f766e; }
+@media only screen and (max-width: 620px) {
+  .container { width: 100% !important; }
+  .px { padding-left: 22px !important; padding-right: 22px !important; }
+  .btn { width: 100% !important; }
+}
+</style>
+</head>
+<body style=3D"margin:0; padding:0; background-color:#f3f4f6; font-family:Ari=
+al, Helvetica, sans-serif; color:#1f2937;">
+<div style=3D"display:none; max-height:0; overflow:hidden;">Use the link belo=
+w to reset your password. It expires in 60 minutes.</div>
+
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" border=3D"0" style=3D"background-color:#f3f4f6;">
+  <tr>
+    <td align=3D"center" style=3D"padding:32px 12px;">
+      <table role=3D"presentation" class=3D"container" width=3D"560" cellpadd=
+ing=3D"0" cellspacing=3D"0" border=3D"0" style=3D"width:560px; max-width:560p=
+x; background-color:#ffffff; border-radius:8px;">
+
+        <tr>
+          <td class=3D"px" style=3D"padding:28px 40px 0 40px;">
+            <span style=3D"font-size:20px; font-weight:bold; color:#0f766e;">=
+Lyfi</span>
+          </td>
+        </tr>
+
+        <tr>
+          <td class=3D"px" style=3D"padding:24px 40px 8px 40px;">
+            <h1 style=3D"margin:0 0 16px 0; font-size:24px; line-height:1.3; =
+color:#111827;">Reset your password</h1>
+            <p style=3D"margin:0 0 16px 0; font-size:16px; line-height:1.6; c=
+olor:#374151;">
+              We received a request to reset the password for your Lyfi accou=
+nt. Click the button below to choose a new password.
+            </p>
+          </td>
+        </tr>
+
+        <tr>
+          <td class=3D"px" align=3D"center" style=3D"padding:8px 40px 24px 40=
+px;">
+            <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" =
+border=3D"0" class=3D"btn">
+              <tr>
+                <td align=3D"center" style=3D"background-color:#0f766e; borde=
+r-radius:6px;">
+                  <a href=3D"https://lyfi.us13.list-manage.com/track/click?u=
+=3D4bcb4360bcfa38e5df188540e&amp;id=3D6b3d8b8ca7&amp;e=3Dc830662e31" target=
+=3D"_blank" style=3D"display:inline-block; padding:14px 32px; font-size:16px;=
+ font-weight:bold; color:#ffffff; text-decoration:none;">Reset password</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <tr>
+          <td class=3D"px" style=3D"padding:0 40px 24px 40px;">
+            <p style=3D"margin:0 0 12px 0; font-size:14px; line-height:1.6; c=
+olor:#6b7280;">
+              This link expires in 60 minutes. If the button does not work, c=
+opy and paste this address into your browser:
+            </p>
+            <p style=3D"margin:0 0 16px 0; font-size:13px; line-height:1.5; w=
+ord-break:break-all;">
+              <a href=3D"https://lyfi.us13.list-manage.com/track/click?u=3D4b=
+cb4360bcfa38e5df188540e&amp;id=3D72c06e6305&amp;e=3Dc830662e31" style=3D"colo=
+r:#0f766e;">https://lyfi.com/auth/reset-password?token=3DRESET_TOKEN</a>
+            </p>
+            <p style=3D"margin:0; font-size:14px; line-height:1.6; color:#6b7=
+280;">
+              Did not request a password reset? You can safely ignore this em=
+ail. Your password will not change.
+            </p>
+          </td>
+        </tr>
+
+        <tr>
+          <td class=3D"px" style=3D"padding:20px 40px; background-color:#f9fa=
+fb; border-top:1px solid #e5e7eb; border-radius:0 0 8px 8px;">
+            <p style=3D"margin:0 0 6px 0; font-size:12px; line-height:1.5; co=
+lor:#9ca3af; text-align:center;">
+              Lyfi, apartment rentals made simple. <a href=3D"https://lyfi.us=
+13.list-manage.com/track/click?u=3D4bcb4360bcfa38e5df188540e&amp;id=3Db32e6a6=
+fff&amp;e=3Dc830662e31" style=3D"color:#6b7280;">Help center</a>
+            </p>
+            <p style=3D"margin:0; font-size:12px; line-height:1.5; color:#9ca=
+3af; text-align:center;">
+              This is an automated message about your account security. Pleas=
+e do not reply to this email.
+            </p>
+          </td>
+        </tr>
+
+      </table>
+    </td>
+  </tr>
+</table>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" border=3D"0"><tr><td align=3D"center" style=3D"padding:20px;font-family:Ar=
+ial,sans-serif;font-size:11px;line-height:150%;color:#8a8a8a">You received th=
+is email because you subscribed to lyfi.<br><a href=3D"https://lyfi.us13.list=
+-manage.com/track/click?u=3D4bcb4360bcfa38e5df188540e&amp;id=3D25941aaa9b&amp=
+;e=3Dc830662e31" style=3D"color:#8a8a8a">Unsubscribe</a> | <a href=3D"https:/=
+/lyfi.us13.list-manage.com/track/click?u=3D4bcb4360bcfa38e5df188540e&amp;id=
+=3Db09221fb87&amp;e=3Dc830662e31" style=3D"color:#8a8a8a">Manage preferences<=
+/a></td></tr></table><img src=3D"https://lyfi.us13.list-manage.com/track/open=
+.php?u=3D4bcb4360bcfa38e5df188540e&amp;id=3De06f642007&amp;e=3Dc830662e31" wi=
+dth=3D"1" height=3D"1" border=3D"0" alt=3D"" style=3D"height:1px !important;w=
+idth:1px !important;border-width:0 !important;margin:0 !important;padding:0 !=
+important"></body>
+</html>

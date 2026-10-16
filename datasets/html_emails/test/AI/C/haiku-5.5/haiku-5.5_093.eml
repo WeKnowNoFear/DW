@@ -1,0 +1,78 @@
+From: Sita <noreply@sita.ru>
+To: customer@example.com
+Subject: Код подтверждения для входа в Sita
+Date: Sat, 10 Oct 2026 09:10:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="x-ua-compatible" content="IE=edge">
+<title>Код подтверждения для входа в Sita</title>
+<style>
+@media only screen and (max-width:620px) {
+  .container { width:100% !important; }
+  .px { padding-left:20px !important; padding-right:20px !important; }
+  .code { font-size:30px !important; letter-spacing:6px !important; }
+}
+</style>
+</head>
+<body style="margin:0; padding:0; background-color:#f2f4f7; -webkit-text-size-adjust:100%;">
+<div style="display:none; max-height:0; overflow:hidden; opacity:0; font-size:1px; line-height:1px; color:#f2f4f7;">Ваш код для входа в Sita: действует 10 минут.</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f2f4f7;">
+  <tr>
+    <td align="center" style="padding:24px 12px;">
+      <table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px; max-width:600px; background-color:#ffffff; border-radius:8px;">
+        <tr>
+          <td class="px" style="padding:28px 32px 8px 32px; font-family:Arial,Helvetica,sans-serif; font-size:20px; font-weight:bold; color:#0f766e;">
+            Sita
+          </td>
+        </tr>
+        <tr>
+          <td class="px" style="padding:12px 32px 0 32px; font-family:Arial,Helvetica,sans-serif; font-size:24px; font-weight:bold; line-height:30px; color:#1f2937;">
+            Код для входа
+          </td>
+        </tr>
+        <tr>
+          <td class="px" style="padding:16px 32px; font-family:Arial,Helvetica,sans-serif; font-size:16px; line-height:24px; color:#4b5563;">
+            <p style="margin:0 0 16px 0;">Здравствуйте!</p>
+            <p style="margin:0 0 16px 0;">Кто-то попытался войти в аккаунт Sita. Если это были вы, введите код ниже в приложении или на сайте.</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="px" align="center" style="padding:0 32px 16px 32px;">
+            <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="background-color:#f0fdfa; border:1px dashed #0f766e; border-radius:8px;">
+              <tr>
+                <td class="code" align="center" style="padding:18px 36px; font-family:'Courier New',Courier,monospace; font-size:36px; font-weight:bold; letter-spacing:8px; color:#0f766e;">
+                  482915
+                </td>
+              </tr>
+            </table>
+            <p style="margin:12px 0 0 0; font-family:Arial,Helvetica,sans-serif; font-size:14px; color:#6b7280;">Код действует 10 минут.</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="px" style="padding:8px 32px 28px 32px; font-family:Arial,Helvetica,sans-serif; font-size:14px; line-height:22px; color:#4b5563;">
+            <p style="margin:0 0 12px 0;">Никому не сообщайте этот код, в том числе сотрудникам Sita. Мы никогда не просим его по телефону или в сообщениях.</p>
+            <p style="margin:0; padding-top:12px; border-top:1px solid #e5e7eb;">Если вы не запрашивали вход, просто проигнорируйте это письмо. Ваш аккаунт в безопасности.</p>
+          </td>
+        </tr>
+      </table>
+      <table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px; max-width:600px;">
+        <tr>
+          <td align="center" style="padding:20px 16px; font-family:Arial,Helvetica,sans-serif; font-size:12px; line-height:18px; color:#9ca3af;">
+            Письмо отправлено автоматически, отвечать на него не нужно.<br>
+            <a href="https://sita.ru/help" style="color:#9ca3af;">Помощь</a> &nbsp;|&nbsp; <a href="https://sita.ru/privacy" style="color:#9ca3af;">Политика конфиденциальности</a><br>
+            &copy; 2026 Sita
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+</body>
+</html>

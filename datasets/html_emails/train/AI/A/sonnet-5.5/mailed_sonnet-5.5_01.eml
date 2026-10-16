@@ -1,0 +1,98 @@
+From: Crumb & Co <hello@crumbandco.com>
+To: jamie.rivera@example.com
+Subject: Pumpkin bread is back + new Sunday hours
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en">
+<head>
+<meta charset=3D"utf-8">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1">
+<title>Crumb &amp; Co - This Week</title>
+<style>
+  body { margin:0; padding:0; background:#f6efe6; font-family: Georgia, 'Time=
+s New Roman', serif; color:#3b2a1e; }
+  .wrap { max-width:600px; margin:0 auto; background:#fffaf3; }
+  .header { background:#8a4b22; color:#fffaf3; text-align:center; padding:28p=
+x 20px; }
+  .header h1 { margin:0; font-size:30px; letter-spacing:1px; }
+  .header p { margin:6px 0 0; font-size:14px; font-style:italic; color:#f1d9b=
+f; }
+  .hero { padding:36px 30px 20px; text-align:center; }
+  .hero h2 { margin:0 0 12px; font-size:28px; color:#b5541a; }
+  .hero p { margin:0 0 20px; font-size:16px; line-height:1.6; }
+  .btn { display:inline-block; background:#b5541a; color:#ffffff !important; =
+text-decoration:none; padding:14px 28px; border-radius:4px; font-family:Arial=
+, sans-serif; font-weight:bold; font-size:15px; }
+  .section { padding:20px 30px; }
+  .card { border:1px solid #ead9c3; border-radius:6px; padding:20px; backgrou=
+nd:#fff; }
+  .card h3 { margin:0 0 8px; color:#8a4b22; font-size:20px; }
+  .card p { margin:0; font-size:15px; line-height:1.6; }
+  .code { background:#f6efe6; border:2px dashed #b5541a; text-align:center; p=
+adding:18px; margin:16px 0; border-radius:6px; }
+  .code span { font-family:'Courier New', monospace; font-size:28px; font-wei=
+ght:bold; letter-spacing:4px; color:#b5541a; }
+  .footer { background:#3b2a1e; color:#e8d6c0; text-align:center; padding:24p=
+x 20px; font-family:Arial, sans-serif; font-size:12px; line-height:1.7; }
+  .footer a { color:#f1d9bf; }
+</style>
+</head>
+<body>
+<div class=3D"wrap">
+  <div class=3D"header">
+    <h1>Crumb &amp; Co</h1>
+    <p>Small-batch bakery, baked fresh every morning</p>
+  </div>
+
+  <div class=3D"hero">
+    <h2>Pumpkin bread is back</h2>
+    <p>Warm spices, a tender crumb and a crackly brown-sugar top. Our fall fa=
+vorite is out of the oven and waiting for you, but it never lasts long.</p>
+    <a class=3D"btn" href=3D"https://click.mailerlite.com/link/c/HgnGHDUIVsLC=
+eWswJWnXjqCIXoCthttvWbvQGpdfOppepr-5FS6xudh25zU1j9tlhz_XkEymbfvp29cuCp6-ExqxC=
+aZ34VVKDLDNqY1CaLuohS">See the menu</a>
+  </div>
+
+  <div class=3D"section">
+    <div class=3D"card">
+      <h3>New Sunday hours: 8am - 2pm</h3>
+      <p>We're now open every Sunday from 8am to 2pm. Come by for coffee, a c=
+innamon roll and a loaf for the week ahead.</p>
+    </div>
+  </div>
+
+  <div class=3D"section">
+    <div class=3D"card">
+      <h3>10% off pre-orders</h3>
+      <p>Skip the line and reserve your loaves, pies and pastries ahead of ti=
+me. Use this code at checkout:</p>
+      <div class=3D"code"><span>FALL10</span></div>
+      <p style=3D"text-align:center;"><a class=3D"btn" href=3D"https://click.=
+mailerlite.com/link/c/jA703SynUAfr50TV2srqV7_xYexUlvaSnxusL8bQfGSPBR3Fv3XaRER=
+CAwVxYQv7pz0NFmbisqjGwc5aNkmcv83PSV9yv3Mlac-_eLC722l9eT">Pre-order now</a></p>
+    </div>
+  </div>
+
+  <div class=3D"footer">
+    Crumb &amp; Co &middot; 214 Maple Street &middot; Portland, OR 97205<br>
+    <a href=3D"https://click.mailerlite.com/link/c/OE29l1XfAGh1uLRiv828xBh7kY=
+ev6T7LJ09Qqg1mFBgZb4CemQrHTSq_bLJKR2QLnQfviYtIz_j896JmspXpMwy5dVyFxOdRv2B0PMb=
+oT_6aZ8">crumbandco.com</a> &middot;
+    <a href=3D"https://click.mailerlite.com/link/c/QPdSFdiV0KX9EwhaQmCWaynl2V=
+P6viKPG0SoDk_0VhtQ8QUUUYyUOnE9sSyrjJh1gRDLUN-ySn84eS_grsEtGAPSEjHwiYHDjo5lMNG=
+TuxRhav">Unsubscribe</a> &middot;
+    <a href=3D"https://click.mailerlite.com/link/c/s5zB6iTSNVWe0QMpHYhkRlZnCP=
+PUfx2gAuu2KZIggLkKH2YVnNmrSTow2j3Y4mGNDfEiNhJMjOxXXV_k2Ka_MaNCTCmFm0fzvKL1IMl=
+99FMI35">Email preferences</a>
+  </div>
+</div>
+<img src=3D"https://click.mailerlite.com/link/o/SGSjGOvoLeicNeZC_QRfa_YjdNaDl=
+oPnmeNrghse7twh20n-UPICm-hzANy1T5vngiFxu4chWqWneeQaGMXkj-Gwl8m0YSfL1sj1CVHmhx=
+qw9Q" width=3D"1" height=3D"1" border=3D"0" alt=3D"" style=3D"height:1px !imp=
+ortant;width:1px !important;border-width:0 !important;margin:0 !important;pad=
+ding:0 !important"></body>
+</html>

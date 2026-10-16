@@ -1,0 +1,107 @@
+From: Берёзка Облако <noreply@berezka-cloud.ru>
+To: customer@example.com
+Subject: Уведомление: пароль успешно изменён
+Date: Mon, 05 Oct 2026 10:12:44 +0300
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>Уведомление: пароль успешно изменён</title>
+<style type="text/css">
+p { margin: 10px 0; padding: 0; }
+table { border-collapse: collapse; }
+body, #bodyTable, #bodyCell { height: 100%; margin: 0; padding: 0; width: 100%; }
+img { border: 0; height: auto; outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; }
+a img { border: 0; }
+.templateContainer { max-width: 600px !important; }
+@media only screen and (max-width: 480px) {
+  h1 { font-size: 22px !important; line-height: 125% !important; }
+  .mcnTextContent, .mcnTextContent p { font-size: 15px !important; line-height: 150% !important; }
+  .templateContainer { width: 100% !important; }
+}
+</style>
+</head>
+<body style="margin:0;padding:0;background-color:#FAFAFA;">
+<span style="display:none;font-size:0px;line-height:0px;max-height:0px;max-width:0px;opacity:0;overflow:hidden;visibility:hidden;mso-hide:all;">Пароль к вашему аккаунту Берёзка Облако был изменён.</span>
+<center>
+<table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" id="bodyTable" style="background-color:#FAFAFA;">
+<tr>
+<td align="center" valign="top" id="bodyCell" style="padding:10px;">
+
+<table border="0" cellpadding="0" cellspacing="0" width="100%" class="templateContainer" style="max-width:600px;">
+<tr>
+<td valign="top" style="padding:9px 0;">
+<table width="100%" cellpadding="0" cellspacing="0" border="0">
+<tr><td style="padding:9px 18px;color:#656565;font-family:Helvetica,Arial,sans-serif;font-size:12px;line-height:150%;text-align:left;">
+Если письмо отображается неправильно, <a href="https://berezka-cloud.ru/mail/view?id=7731" target="_blank" style="color:#656565;text-decoration:underline;">откройте его в браузере</a>.
+</td></tr>
+</table>
+</td>
+</tr>
+
+<tr>
+<td valign="top" style="background-color:#ffffff;padding:24px 0 0 0;">
+<table width="100%" cellpadding="0" cellspacing="0" border="0">
+<tr><td align="center" style="padding:0 18px 16px 18px;">
+<span style="font-family:Helvetica,Arial,sans-serif;font-size:20px;font-weight:bold;color:#1F6F4A;">БЕРЁЗКА ОБЛАКО</span>
+</td></tr>
+</table>
+</td>
+</tr>
+
+<tr>
+<td valign="top" style="background-color:#ffffff;padding:20px 0;">
+<table width="100%" cellpadding="0" cellspacing="0" border="0">
+<tr><td class="mcnTextContent" valign="top" style="padding:0 18px 9px 18px;color:#333333;font-family:Tahoma,Verdana,Segoe,sans-serif;font-size:16px;line-height:150%;text-align:left;">
+<h1 style="display:block;margin:0 0 12px 0;padding:0;color:#333333;font-family:Tahoma,Verdana,Segoe,sans-serif;font-size:26px;font-weight:normal;line-height:125%;">Пароль успешно изменён</h1>
+<p style="margin:10px 0;">Здравствуйте!</p>
+<p style="margin:10px 0;">Пароль от вашего аккаунта Берёзка Облако был изменён <b>5 октября 2026 г. в 10:11 (МСК)</b>. Новый пароль начнёт действовать при следующем входе.</p>
+<p style="margin:10px 0;">Устройство: Chrome, Windows 11<br>Регион: Москва, Россия</p>
+</td></tr>
+</table>
+</td>
+</tr>
+
+<tr>
+<td valign="top" style="background-color:#ffffff;padding:0 0 24px 0;">
+<table width="100%" cellpadding="0" cellspacing="0" border="0">
+<tr><td style="padding:0 18px;" class="mcnTextContent">
+<table cellpadding="0" cellspacing="0" border="0" style="background-color:#FFF8E5;border:1px solid #F0D98C;border-radius:4px;" width="100%">
+<tr><td style="padding:16px 18px;font-family:Tahoma,Verdana,Segoe,sans-serif;font-size:15px;line-height:150%;color:#333333;">
+<b>Если это были не вы</b><br>
+Немедленно обратитесь в службу поддержки, чтобы мы могли заблокировать доступ к аккаунту и вернуть его владельцу. Ссылка ниже ведёт на форму обращения.
+</td></tr>
+<tr><td style="padding:0 18px 16px 18px;">
+<a href="https://berezka-cloud.ru/support/security" target="_blank" style="display:inline-block;background-color:#1F6F4A;color:#ffffff;font-family:Tahoma,Verdana,Segoe,sans-serif;font-size:15px;text-decoration:none;padding:12px 22px;border-radius:4px;">Написать в поддержку</a>
+</td></tr>
+</table>
+</td></tr>
+</table>
+</td>
+</tr>
+
+<tr>
+<td valign="top" style="background-color:#FAFAFA;padding:9px 0;">
+<table width="100%" cellpadding="0" cellspacing="0" border="0">
+<tr><td align="center" style="padding:9px 18px;color:#656565;font-family:Helvetica,Arial,sans-serif;font-size:12px;line-height:150%;">
+Вы получили это письмо, потому что к вашему аккаунту привязан адрес электронной почты.<br>
+ООО «Берёзка Облако», Тверская ул., 12, Москва, 125009<br>
+<a href="https://berezka-cloud.ru/account/notifications" style="color:#656565;text-decoration:underline;">Настройки уведомлений</a>
+</td></tr>
+</table>
+</td>
+</tr>
+</table>
+
+</td>
+</tr>
+</table>
+</center>
+</body>
+</html>

@@ -1,0 +1,387 @@
+From: Quillx Team <news@quillx.dev>
+To: customer@example.com
+Subject: Quillx 3.0 is here: new Plugin API and 2x faster rendering
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en">
+<head>
+<meta charset=3D"utf-8">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1">
+<title>Quillx 3.0 Release</title>
+<style>
+  body { margin: 0; padding: 0; background: #0f1117; }
+  a { text-decoration: none; }
+  img { border: 0; display: block; }
+  @media only screen and (max-width: 620px) {
+    .container { width: 100% !important; }
+    .px { padding-left: 20px !important; padding-right: 20px !important; }
+    .h1 { font-size: 34px !important; line-height: 40px !important; }
+    .stack { display: block !important; width: 100% !important; box-sizing: b=
+order-box; }
+    pre { font-size: 12px !important; }
+  }
+</style>
+</head>
+<body style=3D"margin:0;padding:0;background:#0f1117;">
+<div style=3D"display:none;max-height:0;overflow:hidden;opacity:0;mso-hide:al=
+l;">A brand-new plugin API, rendering that's twice as fast, a smaller bundle,=
+ and a codemod to help you upgrade.</div>
+
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" border=3D"0" style=3D"background:#0f1117;">
+  <tr>
+    <td align=3D"center" style=3D"padding:24px 12px;">
+
+      <table role=3D"presentation" class=3D"container" width=3D"600" cellpadd=
+ing=3D"0" cellspacing=3D"0" border=3D"0" style=3D"width:600px;max-width:600px=
+;background:#ffffff;border-radius:14px;overflow:hidden;font-family:-apple-sys=
+tem,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;color:#1c1f26;">
+
+        <!-- Hero -->
+        <tr>
+          <td class=3D"px" style=3D"padding:30px 40px 40px;background-color:#=
+161a23;background-image:linear-gradient(160deg,#161a23 0%,#1f2547 60%,#2b2f7a=
+ 100%);color:#ffffff;">
+            <a href=3D"https://click.mailerlite.com/link/c/Mb9UVd_-XF0jWdJXcF=
+sXJ7cOU6LhANoGMS1RwNj1Fsx_fvHjjE5cafnwL4QN5FB1lhSv07jOiHm_4ynFBurJyIAvEjkOR5T=
+G9HV0pgx70-BP4m" style=3D"font-size:20px;font-weight:700;color:#ffffff;font-f=
+amily:'SFMono-Regular',Consolas,'Liberation Mono',monospace;">&#10002; quillx=
+</a>
+            <div style=3D"margin-top:34px;">
+              <span style=3D"display:inline-block;background:#3ddc97;color:#0=
+f1117;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;fon=
+t-family:'SFMono-Regular',Consolas,monospace;">v3.0.0</span>
+              <span style=3D"display:inline-block;color:#9aa4c7;font-size:13p=
+x;margin-left:8px;">Released October 1, 2026</span>
+            </div>
+            <h1 class=3D"h1" style=3D"margin:14px 0 12px;font-size:40px;line-=
+height:46px;font-weight:800;color:#ffffff;">Quillx 3.0 is here &#127881;</h1>
+            <p style=3D"margin:0 0 26px;font-size:17px;line-height:26px;color=
+:#c9d0ea;">Our biggest release yet: a brand-new plugin API, rendering that's =
+twice as fast, and a leaner core. Thank you to everyone who tested the betas =
+and RCs over the last six months.</p>
+            <a href=3D"https://click.mailerlite.com/link/c/MG-QggO8eFjD-z3NGD=
+kJlwKXeVruvPIvGPS08WHlkIu_th-N9P56gprFVNijIP3wyBuY1WPS4bNU7-W0Cy_dsmV93BpxzFG=
+OfnP5K_2gxk_fOP" style=3D"display:inline-block;background:#6c72ff;color:#ffff=
+ff;font-size:15px;font-weight:700;padding:13px 26px;border-radius:8px;margin:=
+0 8px 8px 0;">Read the release notes</a>
+            <a href=3D"https://click.mailerlite.com/link/c/B0fhad8UxhuCkkM2FP=
+-Ad-w8mTbBCfTULvcq36wWvJBggrwXye683cZ26AhCsigrqkC0ZWwF97kbT8aYZhDy-2nrEUhqi55=
+Zfp0IQOfHETQWUd" style=3D"display:inline-block;background:#ffffff;color:#161a=
+23;font-size:15px;font-weight:700;padding:13px 26px;border-radius:8px;margin:=
+0 0 8px;">&#9733; Star on GitHub</a>
+          </td>
+        </tr>
+
+        <!-- Plugin API -->
+        <tr>
+          <td class=3D"px" style=3D"padding:36px 40px 6px;">
+            <div style=3D"font-size:12px;font-weight:700;letter-spacing:1.5px=
+;text-transform:uppercase;color:#6c72ff;">New</div>
+            <h2 style=3D"margin:6px 0 10px;font-size:23px;line-height:29px;co=
+lor:#1c1f26;">&#129513; A plugin API built for humans</h2>
+            <p style=3D"margin:0 0 16px;font-size:15px;line-height:24px;color=
+:#4a5161;">Plugins are now plain objects created with <code style=3D"backgrou=
+nd:#f1f2f6;border-radius:4px;padding:1px 5px;font-size:13px;">definePlugin()<=
+/code>. They get typed access to the editor state, lifecycle hooks, scoped co=
+mmands and automatic cleanup &ndash; no more monkey-patching internals.</p>
+            <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cel=
+lspacing=3D"0" border=3D"0" style=3D"background:#161a23;border-radius:10px;">
+              <tr>
+                <td style=3D"padding:18px 20px;">
+<pre style=3D"margin:0;font-family:'SFMono-Regular',Consolas,'Liberation Mono=
+',Menlo,monospace;font-size:13px;line-height:20px;color:#d6dbf0;white-space:p=
+re-wrap;"><span style=3D"color:#c792ea;">import</span> { definePlugin } <span=
+ style=3D"color:#c792ea;">from</span> <span style=3D"color:#c3e88d;">'quillx'=
+</span>;
+
+<span style=3D"color:#c792ea;">export default</span> <span style=3D"color:#82=
+aaff;">definePlugin</span>({
+  name: <span style=3D"color:#c3e88d;">'word-count'</span>,
+  <span style=3D"color:#82aaff;">setup</span>(editor) {
+    <span style=3D"color:#c792ea;">const</span> off =3D editor.<span style=3D=
+"color:#82aaff;">on</span>(<span style=3D"color:#c3e88d;">'change'</span>, ()=
+ =3D&gt; {
+      editor.status.<span style=3D"color:#82aaff;">set</span>(<span style=3D"=
+color:#c3e88d;">'words'</span>, editor.doc.<span style=3D"color:#82aaff;">wor=
+dCount</span>());
+    });
+    <span style=3D"color:#c792ea;">return</span> off; <span style=3D"color:#6=
+76e95;">// cleaned up automatically</span>
+  },
+});</pre>
+                </td>
+              </tr>
+            </table>
+            <p style=3D"margin:12px 0 0;font-size:14px;"><a href=3D"https://c=
+lick.mailerlite.com/link/c/tyndwdepjO5HA_1kX-drlL_KTp91tIXHmDeC9zi5WuQrD9X27L=
+O8xWlcacTmrnnR5owvOqQ_EwBua-ZqdYf66v7aYcaeJrxeds4x1c6HwKMvup" style=3D"color:=
+#6c72ff;font-weight:700;">Explore the Plugin API docs &rarr;</a></p>
+          </td>
+        </tr>
+
+        <!-- Performance -->
+        <tr>
+          <td class=3D"px" style=3D"padding:36px 40px 6px;">
+            <div style=3D"font-size:12px;font-weight:700;letter-spacing:1.5px=
+;text-transform:uppercase;color:#1fae74;">Faster</div>
+            <h2 style=3D"margin:6px 0 10px;font-size:23px;line-height:29px;co=
+lor:#1c1f26;">&#9889; 2x faster rendering</h2>
+            <p style=3D"margin:0 0 18px;font-size:15px;line-height:24px;color=
+:#4a5161;">The new incremental renderer only touches the DOM nodes that actua=
+lly changed. Large documents open in half the time and typing stays smooth ev=
+en at 10k+ paragraphs.</p>
+
+            <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cel=
+lspacing=3D"0" border=3D"0" style=3D"font-size:13px;line-height:18px;color:#4=
+a5161;">
+              <tr><td colspan=3D"2" style=3D"padding:0 0 6px;font-weight:700;=
+color:#1c1f26;">Initial render, 10k-paragraph doc</td></tr>
+              <tr>
+                <td width=3D"60" style=3D"padding:3px 0;">v2.9</td>
+                <td style=3D"padding:3px 0;"><table role=3D"presentation" wid=
+th=3D"100%" cellpadding=3D"0" cellspacing=3D"0" border=3D"0"><tr><td width=3D=
+"100%" style=3D"background:#d4d7e3;border-radius:4px;height:18px;padding:0 8p=
+x;font-size:12px;color:#1c1f26;">840 ms</td></tr></table></td>
+              </tr>
+              <tr>
+                <td style=3D"padding:3px 0 14px;font-weight:700;color:#1c1f26=
+;">v3.0</td>
+                <td style=3D"padding:3px 0 14px;"><table role=3D"presentation=
+" width=3D"49%" cellpadding=3D"0" cellspacing=3D"0" border=3D"0"><tr><td styl=
+e=3D"background:#3ddc97;border-radius:4px;height:18px;padding:0 8px;font-size=
+:12px;font-weight:700;color:#0f1117;">410 ms</td></tr></table></td>
+              </tr>
+              <tr><td colspan=3D"2" style=3D"padding:0 0 6px;font-weight:700;=
+color:#1c1f26;">Keystroke latency (p95)</td></tr>
+              <tr>
+                <td style=3D"padding:3px 0;">v2.9</td>
+                <td style=3D"padding:3px 0;"><table role=3D"presentation" wid=
+th=3D"100%" cellpadding=3D"0" cellspacing=3D"0" border=3D"0"><tr><td style=3D=
+"background:#d4d7e3;border-radius:4px;height:18px;padding:0 8px;font-size:12p=
+x;color:#1c1f26;">16 ms</td></tr></table></td>
+              </tr>
+              <tr>
+                <td style=3D"padding:3px 0;font-weight:700;color:#1c1f26;">v3=
+.0</td>
+                <td style=3D"padding:3px 0;"><table role=3D"presentation" wid=
+th=3D"44%" cellpadding=3D"0" cellspacing=3D"0" border=3D"0"><tr><td style=3D"=
+background:#3ddc97;border-radius:4px;height:18px;padding:0 8px;font-size:12px=
+;font-weight:700;color:#0f1117;">7 ms</td></tr></table></td>
+              </tr>
+            </table>
+            <p style=3D"margin:12px 0 0;font-size:12px;color:#8a90a0;">Measur=
+ed on Chrome 129, M2 MacBook Air. <a href=3D"https://click.mailerlite.com/lin=
+k/c/9RWFotwD9y8uYF9HekqldFgB0fCbHnS4aG5ZCmSv_ZQVyJhN0aasyFpKJSvpNEVXFjP-EQCLC=
+8fyq3z-NNBzzSWdHC4llc8Hk_Tfqsa3Oo9DLf" style=3D"color:#6c72ff;">Full benchmar=
+k methodology</a>.</p>
+          </td>
+        </tr>
+
+        <!-- More highlights -->
+        <tr>
+          <td class=3D"px" style=3D"padding:30px 40px 6px;">
+            <h2 style=3D"margin:0 0 14px;font-size:19px;color:#1c1f26;">Also =
+in 3.0</h2>
+            <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cel=
+lspacing=3D"0" border=3D"0" style=3D"font-size:14px;line-height:21px;color:#4=
+a5161;">
+              <tr>
+                <td class=3D"stack" width=3D"50%" valign=3D"top" style=3D"pad=
+ding:0 8px 12px 0;"><strong style=3D"color:#1c1f26;">&#128230; 18% smaller co=
+re</strong><br>Tree-shakeable modules, zero runtime dependencies.</td>
+                <td class=3D"stack" width=3D"50%" valign=3D"top" style=3D"pad=
+ding:0 0 12px 8px;"><strong style=3D"color:#1c1f26;">&#128311; First-class Ty=
+peScript</strong><br>Strict types for documents, commands and plugins.</td>
+              </tr>
+              <tr>
+                <td class=3D"stack" width=3D"50%" valign=3D"top" style=3D"pad=
+ding:0 8px 12px 0;"><strong style=3D"color:#1c1f26;">&#9855; Better accessibi=
+lity</strong><br>Improved screen reader announcements and keyboard navigation=
+.</td>
+                <td class=3D"stack" width=3D"50%" valign=3D"top" style=3D"pad=
+ding:0 0 12px 8px;"><strong style=3D"color:#1c1f26;">&#127760; Collaborative =
+cursors</strong><br>Built-in presence layer for real-time editing.</td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <!-- Migration -->
+        <tr>
+          <td class=3D"px" style=3D"padding:24px 40px 6px;">
+            <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cel=
+lspacing=3D"0" border=3D"0" style=3D"background:#fff8e8;border:1px solid #f5d=
+fa6;border-radius:10px;">
+              <tr>
+                <td style=3D"padding:20px 22px;font-size:14px;line-height:22p=
+x;color:#5a4a1d;">
+                  <strong style=3D"font-size:16px;color:#3d3212;">&#128679; U=
+pgrading from 2.x?</strong><br>
+                  3.0 contains breaking changes to the plugin system and a fe=
+w renamed options. Most projects can upgrade in minutes with our codemod:
+                  <div style=3D"margin:10px 0;background:#161a23;color:#3ddc9=
+7;border-radius:6px;padding:10px 14px;font-family:'SFMono-Regular',Consolas,m=
+onospace;font-size:13px;">npx @quillx/codemod v3 ./src</div>
+                  <a href=3D"https://click.mailerlite.com/link/c/JY5sOKUjFpNL=
+yLgr_RM2dXK5z9RP5fNhklcqMVhek7ZdLgqWx4Eaab4016RfXYej_NhVGEF3Nflh7U3wI96YdCPuK=
+01zjw90aAhAgTMJe-EHfn" style=3D"display:inline-block;background:#3d3212;color=
+:#ffffff;font-size:14px;font-weight:700;padding:10px 20px;border-radius:6px;m=
+argin-top:4px;">Read the migration guide</a>
+                  <div style=3D"margin-top:10px;font-size:13px;color:#7a6a3a;=
+">2.x will keep receiving security fixes until April 2027.</div>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <!-- Contributors -->
+        <tr>
+          <td class=3D"px" style=3D"padding:36px 40px 6px;">
+            <h2 style=3D"margin:0 0 10px;font-size:23px;line-height:29px;colo=
+r:#1c1f26;">&#128153; Thank you, contributors</h2>
+            <p style=3D"margin:0 0 18px;font-size:15px;line-height:24px;color=
+:#4a5161;">Quillx 3.0 was built by <strong>142 contributors</strong> who merg=
+ed <strong>1,180 pull requests</strong>. A special shout-out to a few people =
+who went above and beyond:</p>
+            <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cel=
+lspacing=3D"0" border=3D"0" style=3D"font-size:14px;line-height:20px;">
+              <tr>
+                <td class=3D"stack" width=3D"50%" valign=3D"top" style=3D"pad=
+ding:0 8px 14px 0;">
+                  <table role=3D"presentation" cellpadding=3D"0" cellspacing=
+=3D"0" border=3D"0"><tr>
+                    <td width=3D"40" height=3D"40" align=3D"center" valign=3D=
+"middle" style=3D"width:40px;height:40px;border-radius:20px;background:#6c72f=
+f;color:#ffffff;font-weight:700;font-size:14px;">MR</td>
+                    <td style=3D"padding-left:12px;color:#4a5161;"><a href=3D=
+"https://click.mailerlite.com/link/c/GbJVfPInmEcwS7WvtP-fMcb8Dr6EhNHJ6Kb2K52f=
+SnJc4ik9jaR6t5C31ODYXsCTLouR0TOvQIMxVt6bLUu1pw8qwFWYeW2w1Xz535TMssQssL" style=
+=3D"color:#1c1f26;font-weight:700;">@mirela-dev</a><br>Designed the new Plugi=
+n API</td>
+                  </tr></table>
+                </td>
+                <td class=3D"stack" width=3D"50%" valign=3D"top" style=3D"pad=
+ding:0 0 14px 8px;">
+                  <table role=3D"presentation" cellpadding=3D"0" cellspacing=
+=3D"0" border=3D"0"><tr>
+                    <td width=3D"40" height=3D"40" align=3D"center" valign=3D=
+"middle" style=3D"width:40px;height:40px;border-radius:20px;background:#1fae7=
+4;color:#ffffff;font-weight:700;font-size:14px;">TK</td>
+                    <td style=3D"padding-left:12px;color:#4a5161;"><a href=3D=
+"https://click.mailerlite.com/link/c/FhgfGdxLzgmu86nK5Nh-HLPzCTd0Uqzc_r-yhRF9=
+yDbTkQBRod2gvJZ7ajPkS-bJPCcIis2XeGOHiQYtLMXQq9o074CwICrQqVHFv38gkmz2F9" style=
+=3D"color:#1c1f26;font-weight:700;">@tkaczmarek</a><br>Rewrote the incrementa=
+l renderer</td>
+                  </tr></table>
+                </td>
+              </tr>
+              <tr>
+                <td class=3D"stack" width=3D"50%" valign=3D"top" style=3D"pad=
+ding:0 8px 14px 0;">
+                  <table role=3D"presentation" cellpadding=3D"0" cellspacing=
+=3D"0" border=3D"0"><tr>
+                    <td width=3D"40" height=3D"40" align=3D"center" valign=3D=
+"middle" style=3D"width:40px;height:40px;border-radius:20px;background:#ff8a4=
+c;color:#ffffff;font-weight:700;font-size:14px;">AN</td>
+                    <td style=3D"padding-left:12px;color:#4a5161;"><a href=3D=
+"https://click.mailerlite.com/link/c/-H72bZUBvRUM3nd4twsvJoBChvbs93t85DMkWiY0=
+vIstZI-Oyo2x3G-tqL6fS0QzRNH3n3N5TlyRDuY6dXDu_pQW51WOmRY1ieFV1Aim_VyQFe" style=
+=3D"color:#1c1f26;font-weight:700;">@aiko-n</a><br>Accessibility audit &amp; =
+fixes</td>
+                  </tr></table>
+                </td>
+                <td class=3D"stack" width=3D"50%" valign=3D"top" style=3D"pad=
+ding:0 0 14px 8px;">
+                  <table role=3D"presentation" cellpadding=3D"0" cellspacing=
+=3D"0" border=3D"0"><tr>
+                    <td width=3D"40" height=3D"40" align=3D"center" valign=3D=
+"middle" style=3D"width:40px;height:40px;border-radius:20px;background:#d64b8=
+a;color:#ffffff;font-weight:700;font-size:14px;">RB</td>
+                    <td style=3D"padding-left:12px;color:#4a5161;"><a href=3D=
+"https://click.mailerlite.com/link/c/8B8AfQQcazDBrkM_JwJMONGY5NT1qFQo_uVie-ie=
+u0oA6tO9a0iDwDXpAPweAqL8IxT6Svhayb4qoTJwa1ZpHPDEX_yWna1vpjg2bJtKIgJnKU" style=
+=3D"color:#1c1f26;font-weight:700;">@rbarros</a><br>Built the v3 codemod</td>
+                  </tr></table>
+                </td>
+              </tr>
+            </table>
+            <p style=3D"margin:4px 0 0;font-size:14px;line-height:22px;color:=
+#4a5161;">&hellip;and to <strong>37 first-time contributors</strong> &ndash; =
+welcome aboard! <a href=3D"https://click.mailerlite.com/link/c/qN4cyUNy_vNgIc=
+RpqwlHd3GBZkfMUwNw44srdFEc0GKty39Bnlz36Bq9YF7tbNOnBwWtqs1WUKP3kwjFqBqp5VnEUQ5=
+LwlG7ipZjnwEsPOFwAT" style=3D"color:#6c72ff;font-weight:700;">See everyone wh=
+o contributed &rarr;</a></p>
+          </td>
+        </tr>
+
+        <!-- GitHub CTA -->
+        <tr>
+          <td class=3D"px" style=3D"padding:30px 40px 36px;">
+            <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cel=
+lspacing=3D"0" border=3D"0" style=3D"background:#161a23;border-radius:12px;">
+              <tr>
+                <td align=3D"center" style=3D"padding:28px 24px;color:#ffffff=
+;">
+                  <div style=3D"font-size:20px;font-weight:800;line-height:26=
+px;">Quillx is free and open source</div>
+                  <p style=3D"margin:8px 0 18px;font-size:14px;line-height:21=
+px;color:#9aa4c7;">Star the repo, open an issue, or pick up a <em>good first =
+issue</em> &ndash; every contribution helps.</p>
+                  <a href=3D"https://click.mailerlite.com/link/c/1DANGKP_GLGl=
+TkXErcqpkUKkNZXfs-AayEVjM7RDzf5Xh3OaFmiLI3x-GgMl-mDDwb5a-_FT9qCEmXX4WkUEyWono=
+CEcnbysJjid6OQdtFZD7E" style=3D"display:inline-block;background:#ffffff;color=
+:#161a23;font-size:15px;font-weight:700;padding:13px 30px;border-radius:8px;"=
+>View on GitHub</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <!-- Footer -->
+        <tr>
+          <td class=3D"px" align=3D"center" style=3D"padding:22px 40px 28px;b=
+ackground:#f5f6f9;border-top:1px solid #e6e8ee;font-size:12px;line-height:19p=
+x;color:#8a90a0;">
+            <p style=3D"margin:0 0 8px;">
+              <a href=3D"https://click.mailerlite.com/link/c/K93OFak2TzjEzA-v=
+_EO8ZmsUb7HhQzeXB5hHvmvdcKyXcRutl_ro2y6UnDnaLjkiJdSNlna82iWh_jTMEB2cTSGXcdmjL=
+ejnPwSTwSx_LMCT61" style=3D"color:#4a5161;font-weight:600;">Docs</a> &nbsp;&m=
+iddot;&nbsp;
+              <a href=3D"https://click.mailerlite.com/link/c/MbT0-MxkrVeqsH-v=
+sTDj4HvPPmJlxjEFBUpNAtnipr2SGYvAno1zpmgPKXoyzqG3au00ax1zTsPLW6LU9L2U0OOJb5r9V=
+vMiN1FLElYBEYP50e" style=3D"color:#4a5161;font-weight:600;">Blog</a> &nbsp;&m=
+iddot;&nbsp;
+              <a href=3D"https://click.mailerlite.com/link/c/Jq6nlOWQoQ9CNHzk=
+jIVaBVK4nRLCfr52fRdEa8XHOHJEIOBGUTV3VXFzo9BYAkxTcWGB6cKYd9TnptLYe3Wx2hD6RIbHe=
+nEX94csdGkLPfoUa4" style=3D"color:#4a5161;font-weight:600;">Community</a> &nb=
+sp;&middot;&nbsp;
+              <a href=3D"https://click.mailerlite.com/link/c/0xtPFWu-uAbvKHCg=
+tNm9pkMUhbe2aeyuxrRD1RdF6eTdAfaVGNbQfeLy3eOPY1IV6-Q4S1rBwnbLLdBsXMuAh4Q-pvREB=
+_Y06mUSBnxEd7--9o" style=3D"color:#4a5161;font-weight:600;">Sponsor</a>
+            </p>
+            <p style=3D"margin:0;">You're receiving this because you subscrib=
+ed to the Quillx newsletter.<br>Quillx is released under the MIT License.<br>=
+<a href=3D"https://click.mailerlite.com/link/c/8lpFYIKw5HBGXy2bP1H18fpngKmSwe=
+JOfzvWoVvMbPMkcb7y0GnmaIH1MfsaX0hP88trZmOgF9yu9k-CHYtj34okdEpsMta9iitFuLn7q_V=
+tMh" style=3D"color:#8a90a0;text-decoration:underline;">Unsubscribe</a></p>
+          </td>
+        </tr>
+
+      </table>
+
+    </td>
+  </tr>
+</table>
+<img src=3D"https://click.mailerlite.com/link/o/NupXt27r-RjsVF30n3OMMKxEqm0Xw=
+Lg1vkfjD4-6xhtwUH4HphYewXm-b3hNZyFEcb41oxD5lFf8CBl98qsiv6Cn9Uev_74gsSWNxdHnex=
+SOi2" width=3D"1" height=3D"1" border=3D"0" alt=3D"" style=3D"height:1px !imp=
+ortant;width:1px !important;border-width:0 !important;margin:0 !important;pad=
+ding:0 !important"></body>
+</html>

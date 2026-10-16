@@ -1,0 +1,1585 @@
+From: newsletter@eocampaign1.com
+Subject: 
+X-Source-URL: =?utf-8?q?https=3A//eocampaign1=2Ecom/web-version/dummy=3Fp=3D?=
+ =?utf-8?q?d7f6f1b6-36d0-11ee-a8e5-674e0ff41d29=26pt=3Dcampaign=26t=3D171889?=
+ =?utf-8?q?0465=26s=3D244013b692787560101b407c17ef7b7e22278db8e205f063579ba7?=
+ =?utf-8?q?a3590c9d86?=
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3=
+.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html><head>
+    <meta charset=3D"UTF-8">
+
+    <!-- Sets size and scale of the viewport. -->
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width" initial-scale=3D=
+"1">
+
+    <!-- IE=3DEdge makes good things happen on Windows Phones. -->
+    <!--[if !mso]>
+        <meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge">
+    <![endif]-->
+
+    <!-- Disables auto-scaling in iOS Mail 10. -->
+    <meta name=3D"x-apple-disable-message-reformatting">
+
+    <!-- Will display in auto-preview area in some clients. -->
+    <title></title>
+
+    <!-- Desktop Outlook defaults to Times New Roman. Forces a less obscene f=
+allback font. -->
+    <!--[if mso]>
+        <style>
+            * { font-family: sans-serif !important; }
+        </style>
+    <![endif]-->
+
+    <style>
+        /* Box sizing. Gets decent support. */
+
+        *,
+        *:after,
+        *:before {
+            -webkit-box-sizing: border-box;
+            -moz-box-sizing: border-box;
+            box-sizing: border-box;
+        }
+        /* Prevents small text resizing. */
+
+        * {
+            -ms-text-size-adjust: 100%;
+            -webkit-text-size-adjust: 100%;
+        }
+        /* Basic reset. Removes default spacing around emails in various clie=
+nts.  */
+
+        html,
+        body,
+        .document {
+            width: 100% !important;
+            height: 100% !important;
+            margin: 0;
+            padding: 0;
+        }
+        /* Improves text rendering when supported. */
+
+        body {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            text-rendering: optimizeLegibility;
+        }
+        /* Centers email to device width in Android 4.4.  */
+        div[style*=3D"margin: 16px 0"] {
+            margin: 0 !important;
+        }
+        /* Removes added spacing within tables in Outlook.  */
+
+        table,
+        td {
+            mso-table-lspace: 0pt;
+            mso-table-rspace: 0pt;
+            padding: 0;
+        }
+        /* Removes added spacing within tables in WebKit. */
+
+        table {
+            border-spacing: 0;
+            border-collapse: collapse;
+            table-layout: fixed;
+            margin: 0 auto;
+        }
+        /* Responsive images. Improves rendering of scaled images in IE. */
+        img {
+            -ms-interpolation-mode: bicubic;
+            max-width: 100%;
+            border: 0;
+        }
+        /* Overrules triggered links in iOS. */
+
+        *[x-apple-data-detectors] {
+            color: inherit !important;
+            text-decoration: none !important;
+        }
+        /* Overrules triggered links in Gmail. */
+
+        .x-gmail-data-detectors,
+        .x-gmail-data-detectors *,
+        .aBn {
+            border-bottom: 0 !important;
+            cursor: default !important;
+        }
+
+        /* Define font */
+        body,
+        html,
+        td {
+            font-family: Arial, "Helvetica Neue", Helvetica, sans-serif; /* F=
+ont family */
+            color: rgb(0, 0, 0); /* Font color */
+        }
+
+        a, .container a{
+            color: #70C2C3; /* Link color */
+            text-decoration: underline; /* Link decoration */
+        }
+
+        /* Froala specific styling to make the link take wrapper styling */
+        span > a {
+            color: inherit !important;
+        }
+
+        /* Media queries o' doom. */
+        @media screen and (max-width: 450px) {
+            /* Transitions container to a fluid layout. */
+            .container {
+                width: 100%;
+                margin: auto;
+            }
+            /* Collapses table cells into full-width rows. */
+            .stack {
+                display: block!important;
+                width: 100%!important;
+                max-width: 100%!important;
+            }
+            /* Centers and expands CTA. */
+            .eo-button{
+                width: 100%!important;
+                text-align: center;
+                margin: auto!important;
+            }
+            .eo-button td, .eo-button tr {
+                display: block!important;
+            }
+        }
+    </style>
+<meta name=3D"robots" content=3D"noindex,nofollow"></head>
+
+<body style=3D"background-color: #E8E9EB; color: rgb(0, 0, 0); font-family: A=
+rial, 'Helvetica Neue', Helvetica, sans-serif; font-size: 16px;"><div style=
+=3D"display: none; max-height: 0px; overflow: hidden;">
+        A few days late but here's August's newsletter ...
+    </div>
+   =20
+    <div style=3D"display: none; max-height: 0px; overflow: hidden;">&nbsp;&z=
+wnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&=
+nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;=
+&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj=
+;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbs=
+p;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nb=
+sp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&z=
+wnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&=
+nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;=
+&zwnj;&nbsp;</div>
+
+    <table role=3D"presentation" class=3D"document" align=3D"center">
+        <tbody>
+            <tr>
+                <td valign=3D"top">
+                   =20
+                    <table role=3D"presentation" cellspacing=3D"0" cellpaddin=
+g=3D"0" align=3D"center" width=3D"600" class=3D"container">
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <table role=3D"presentation" cellspacing=
+=3D"0" cellpadding=3D"0" align=3D"center" width=3D"100%">
+                                       =20
+                                        <tbody>
+                                            <tr>
+                                                <td class=3D"container" style=
+=3D"background-color: rgb(255, 255, 255);" bgcolor=3D"rgb(255, 255, 255)">
+                                                    <table role=3D"presentati=
+on" width=3D"100%">
+                                                        <tbody>
+                                                            <tr>
+                                                                <td class=3D"=
+container">
+                                                                    <table ro=
+le=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" align=3D"center" widt=
+h=3D"100%" style=3D"position: static;" bgcolor>
+                                                                        <tbod=
+y>
+                                                                            <=
+tr>
+                                                                             =
+   <td style=3D"padding: 0px 15px;">
+                                                                             =
+       <table role=3D"presentation" class=3D"container" align=3D"center" cell=
+padding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"margin-bottom: 10px; =
+margin-top: 10px; position: static;" bgcolor>
+                                                                             =
+           <tbody>
+                                                                             =
+               <tr>
+                                                                             =
+                   <td align=3D"center" class=3D"hero" style=3D"border-collap=
+se: collapse; border-spacing: 0px; margin: 0px; padding: 0px;" valign=3D"top">
+                                                                             =
+                       <img src=3D"https://gallery.eocampaign1.com/7f9f9264-2=
+f02-11ee-b188-f797516f7b61%2F1691600476770-CCC+LOGO+large+OCTOBER+2021+FINAL.=
+png" width=3D"290" alt=3D"Example logo" style=3D"width: 51%; max-width: 100%;=
+ object-fit: cover; padding: 0px; outline: currentcolor; border: medium; disp=
+lay: block;">
+                                                                             =
+                   </td>
+                                                                             =
+               </tr>
+                                                                             =
+           </tbody>
+                                                                             =
+       </table><table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"=
+0" align=3D"center" width=3D"100%" bgcolor>
+    <tbody>
+        <tr>
+            <td class=3D"container" style=3D"padding-top: 15px; padding-botto=
+m: 15px;">
+                <div class=3D"text-block fr-inner"><div style=3D"text-align: =
+center;"><a href=3D"https://eocampaign1.us1.list-manage.com/track/click?u=3Da=
+6ea76aa3b29810f8df47e234&amp;id=3D84b7eeddf7&amp;e=3D31ec1abae1">View this em=
+ail in your browser</a></div><br></div>
+            </td>
+        </tr>
+    </tbody>
+</table>
+                                                                             =
+   </td>
+                                                                            <=
+/tr>
+                                                                        </tbo=
+dy>
+                                                                    </table>
+                                                                </td>
+                                                            </tr>
+                                                        </tbody>
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                           =20
+                                            <tr style=3D"background-color:#ff=
+ffff">
+                                                <td class=3D"container">
+                                                    <table role=3D"presentati=
+on" cellspacing=3D"0" cellpadding=3D"0" align=3D"center" width=3D"100%" style=
+=3D"position: static;" bgcolor>
+                                                        <tbody>
+                                                            <tr>
+                                                                <td style=3D"=
+padding: 0px;">
+                                                                    <table ro=
+le=3D"presentation" class=3D"container" align=3D"center" cellpadding=3D"0" ce=
+llspacing=3D"0" width=3D"100%" style=3D"margin-bottom: 0px; margin-top: 0px; =
+position: static;" bgcolor>
+                                                                        <tbod=
+y>
+                                                                            <=
+tr>
+                                                                             =
+   <td align=3D"center" class=3D"hero" style=3D"border-collapse: collapse; bo=
+rder-spacing: 0px; margin: 0px; padding: 0px;" valign=3D"top">
+                                                                             =
+       <img src=3D"https://gallery.eocampaign1.com/7f9f9264-2f02-11ee-b188-f7=
+97516f7b61%2F1691600494311-IMG_4648.jpg" width=3D"600" alt=3D"Bicycle on foot=
+bridge" style=3D"
+                        width: 100%;
+                        max-width: 100%;
+                        object-fit: cover;
+                        padding: 0;
+                        outline: none;
+                        border: none;
+                        display: block;
+                     ">
+                                                                             =
+   </td>
+                                                                            <=
+/tr>
+                                                                        </tbo=
+dy>
+                                                                    </table>
+                                                                </td>
+                                                            </tr>
+                                                        </tbody>
+                                                    </table>
+                                                    <table role=3D"presentati=
+on" class=3D"container" align=3D"center" cellpadding=3D"0" cellspacing=3D"0" =
+style=3D"margin-bottom: 0px; position: static; padding-top: 5px; padding-bott=
+om: 5px; background-color: rgb(255, 255, 255);" bgcolor=3D"rgb(255, 255, 255)=
+" width=3D"100%">
+                                                        <tbody>
+                                                            <tr>
+                                                                <td width=3D"=
+100%" class=3D"container" style=3D"padding: 0px 15px 15px;">
+                                                                    <table ro=
+le=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" align=3D"center" widt=
+h=3D"100%" style=3D"position: static;" bgcolor>
+                                                                        <tbod=
+y>
+                                                                            <=
+tr>
+                                                                             =
+   <td class=3D"container" style=3D"padding-top: 25px; padding-bottom: 0px;">
+                                                                             =
+       <div class=3D"text-block fr-inner"><div style=3D"text-align: center; c=
+olor:#999794;">It's August and ...</div></div>
+                                                                             =
+   </td>
+                                                                            <=
+/tr>
+                                                                        </tbo=
+dy>
+                                                                    </table>
+                                                                    <table ro=
+le=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" align=3D"center" widt=
+h=3D"100%" style=3D"position: static;" bgcolor>
+                                                                        <tbod=
+y>
+                                                                            <=
+tr>
+                                                                             =
+   <td width=3D"100%" style=3D"text-decoration: none; padding-top: 5px; paddi=
+ng-bottom: 15px;" class=3D"container text-block fr-inner"><h1 style=3D"margin=
+-top: 0px; margin-bottom: 0px; font-size: 26px; line-height: 1; text-align: c=
+enter;color:#313638;">The rain has stopped!</h1></td>
+                                                                            <=
+/tr>
+                                                                        </tbo=
+dy>
+                                                                    </table>
+                                                                    <table ro=
+le=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" align=3D"center" widt=
+h=3D"100%" style=3D"position: static;" bgcolor>
+                                                                        <tbod=
+y>
+                                                                            <=
+tr>
+                                                                             =
+   <td class=3D"container" style=3D"padding-top: 5px; padding-bottom: 20px;">
+                                                                             =
+       <div class=3D"text-block fr-inner" style=3D"color:#313638;">Dear &lt;&=
+lt;First Name&gt;&gt;&nbsp;<br>It's been a wet summer so far but lots of peop=
+le seem to have taken to two wheels judging by all the cyclists whizzing arou=
+nd. We have lots to report this month including the second Colchester Kidical=
+ Mass, Pam's bicycle funeral and a new 248-mile cycle route in Suffolk. As yo=
+u read on, please think of friends and acquaintances to whom you can forward =
+this newsletter. The cycling campaign always needs new members and supporters=
+.&nbsp;</div>
+                                                                             =
+   </td>
+                                                                            <=
+/tr>
+                                                                        </tbo=
+dy>
+                                                                    </table><=
+table width=3D"100%" style=3D"
+            table-layout: fixed;
+            width: 100%;
+        " role=3D"presentation" bgcolor>
+    <tbody>
+    <tr>
+        <td style=3D"min-width:100%;padding-top:15px; padding-bottom:15px;">
+            <table cellpadding=3D"0" cellspacing=3D"0" align=3D"center" style=
+=3D"border-top:1px solid #DCD6D1;border-collapse:collapse; width:100%">
+                <tbody>
+                    <tr>
+                        <td>
+                            <span></span>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </td>
+    </tr>
+    </tbody>
+</table><table class=3D"container" align=3D"center" cellpadding=3D"0" cellspa=
+cing=3D"0" width=3D"100%" style=3D"margin-bottom: 5px;margin-top: 5px;" role=
+=3D"presentation" bgcolor>
+    <tbody>
+        <tr>
+            <td align=3D"center" class=3D"hero" style=3D"border-collapse: col=
+lapse; border-spacing: 0px; margin: 0px; padding: 0px;" valign=3D"top">
+                <img src=3D"https://gallery.eocampaign1.com/7f9f9264-2f02-11e=
+e-b188-f797516f7b61%2F1691601486987-Screenshot+2023-08-09+at+18.13.46.png" wi=
+dth=3D"570" style=3D"
+                        width: 100%;
+                        max-width: 100%;
+                        object-fit: cover;
+                        padding: 0;
+                        outline: none;
+                        border: none;
+                        display: block;
+                     " alt=3D"Bottom of bridge">
+            </td>
+        </tr>
+    </tbody>
+</table><table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" alig=
+n=3D"center" width=3D"100%" bgcolor>
+    <tbody><tr>
+        <td width=3D"100%" style=3D"text-decoration: none;padding-top: 15px; =
+padding-bottom: 15px;" class=3D"container text-block fr-inner"><h1 style=3D"m=
+argin-top: 0px; margin-bottom: 0px; font-size: 26px; line-height: 34px; text-=
+align: center;">Just for fun</h1></td>
+    </tr>
+</tbody></table><table role=3D"presentation" cellspacing=3D"0" cellpadding=3D=
+"0" align=3D"center" width=3D"100%" bgcolor>
+    <tbody>
+        <tr>
+            <td class=3D"container" style=3D"padding-top: 15px; padding-botto=
+m: 15px;">
+                <div class=3D"text-block fr-inner"><span style=3D"font-size: =
+11pt; font-family: Raleway, sans-serif; font-variant-ligatures: normal; font-=
+variant-alternates: normal; font-variant-numeric: normal; font-variant-east-a=
+sian: normal; font-variant-position: normal; vertical-align: baseline; white-=
+space: pre-wrap;">This piece of infrastructure in the countryside within six =
+miles of Colchester has a connection to ancient Egypt. But do you know which =
+infrastructure and why?</span><br><br><span style=3D"font-size: 11pt; font-fa=
+mily: Raleway, sans-serif; font-variant-ligatures: normal; font-variant-alter=
+nates: normal; font-variant-numeric: normal; font-variant-east-asian: normal;=
+ font-variant-position: normal; vertical-align: baseline; white-space: pre-wr=
+ap;">We know this is a difficult one, so the picture above is a clue! Answer =
+at the bottom of this newsletter.</span></div>
+            </td>
+        </tr>
+    </tbody>
+</table><table width=3D"100%" style=3D"
+            table-layout: fixed;
+            width: 100%;
+        " role=3D"presentation">
+    <tbody>
+    <tr>
+        <td style=3D"min-width:100%;padding-top:15px; padding-bottom:15px;">
+            <table cellpadding=3D"0" cellspacing=3D"0" align=3D"center" style=
+=3D"border-top:1px solid #DCD6D1;border-collapse:collapse; width:100%">
+                <tbody>
+                    <tr>
+                        <td>
+                            <span></span>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </td>
+    </tr>
+    </tbody>
+</table><table class=3D"container" align=3D"center" cellpadding=3D"0" cellspa=
+cing=3D"0" width=3D"100%" style=3D"margin-bottom: 5px;margin-top: 5px;" role=
+=3D"presentation" bgcolor>
+    <tbody>
+        <tr>
+            <td align=3D"center" class=3D"hero" style=3D"border-collapse: col=
+lapse; border-spacing: 0px; margin: 0px; padding: 0px;" valign=3D"top">
+                <img src=3D"https://gallery.eocampaign1.com/7f9f9264-2f02-11e=
+e-b188-f797516f7b61%2F1691601613705-Good+all+2.jpg" width=3D"570" style=3D"
+                        width: 100%;
+                        max-width: 100%;
+                        object-fit: cover;
+                        padding: 0;
+                        outline: none;
+                        border: none;
+                        display: block;
+                     " alt=3D"Pam's bicycle funeral / Picture: Seana Hughes">
+            </td>
+        </tr>
+    </tbody>
+</table><table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" alig=
+n=3D"center" width=3D"100%" bgcolor>
+    <tbody><tr>
+        <td width=3D"100%" style=3D"text-decoration: none;padding-top: 15px; =
+padding-bottom: 15px;" class=3D"container text-block fr-inner"><h1 style=3D"m=
+argin-top: 0px; margin-bottom: 0px; font-size: 26px; line-height: 34px; text-=
+align: center;">Pam Nelson 1954-2023</h1></td>
+    </tr>
+</tbody></table><table role=3D"presentation" cellspacing=3D"0" cellpadding=3D=
+"0" align=3D"center" width=3D"100%" bgcolor>
+    <tbody>
+        <tr>
+            <td class=3D"container" style=3D"padding-top: 15px; padding-botto=
+m: 15px;">
+                <div class=3D"text-block fr-inner"><span style=3D"font-size: =
+11pt; font-family: Raleway, sans-serif; font-variant-ligatures: normal; font-=
+variant-alternates: normal; font-variant-numeric: normal; font-variant-east-a=
+sian: normal; font-variant-position: normal; vertical-align: baseline; white-=
+space: pre-wrap;">A fleet of nearly 50 cyclists took part in the funeral cort=
+ege for Pam Nelson. The long-time Colchester cycling activist died in July ag=
+ed 68 after having cancer for seven years.</span><br><br><span style=3D"font-=
+size: 11pt; font-family: Raleway, sans-serif; font-variant-ligatures: normal;=
+ font-variant-alternates: normal; font-variant-numeric: normal; font-variant-=
+east-asian: normal; font-variant-position: normal; vertical-align: baseline; =
+white-space: pre-wrap;">Mike Polom of&nbsp;</span><a href=3D"https://eocampai=
+gn1.us1.list-manage.com/track/click?u=3Da6ea76aa3b29810f8df47e234&amp;id=3D4b=
+8cc0f05f&amp;e=3D31ec1abae1" style=3D"text-decoration: none;" target=3D"_blan=
+k"><span style=3D"font-size: 11pt; font-family: Raleway, sans-serif; color: r=
+gb(17, 85, 204); font-variant-ligatures: normal; font-variant-alternates: nor=
+mal; font-variant-numeric: normal; font-variant-east-asian: normal; font-vari=
+ant-position: normal; text-decoration: underline; text-decoration-skip-ink: n=
+one; vertical-align: baseline; white-space: pre-wrap;">Colchester Bike Kitche=
+n</span></a><span style=3D"font-size: 11pt; font-family: Raleway, sans-serif;=
+ font-variant-ligatures: normal; font-variant-alternates: normal; font-varian=
+t-numeric: normal; font-variant-east-asian: normal; font-variant-position: no=
+rmal; vertical-align: baseline; white-space: pre-wrap;">&nbsp;led the process=
+ion riding a bicycle hearse made by Mike, Neil Allen and Phin Wenlock. </span=
+><br><span style=3D"font-size: 11pt; font-family: Raleway, sans-serif; font-v=
+ariant-ligatures: normal; font-variant-alternates: normal; font-variant-numer=
+ic: normal; font-variant-east-asian: normal; font-variant-position: normal; v=
+ertical-align: baseline; white-space: pre-wrap;"></span><br><span style=3D"fo=
+nt-size: 11pt; font-family: Raleway, sans-serif; font-variant-ligatures: norm=
+al; font-variant-alternates: normal; font-variant-numeric: normal; font-varia=
+nt-east-asian: normal; font-variant-position: normal; vertical-align: baselin=
+e; white-space: pre-wrap;">Lee Pugh of&nbsp;</span><a href=3D"https://eocampa=
+ign1.us1.list-manage.com/track/click?u=3Da6ea76aa3b29810f8df47e234&amp;id=3D6=
+f460be343&amp;e=3D31ec1abae1" style=3D"text-decoration: none;" target=3D"_bla=
+nk"><span style=3D"font-size: 11pt; font-family: Raleway, sans-serif; color: =
+rgb(17, 85, 204); font-variant-ligatures: normal; font-variant-alternates: no=
+rmal; font-variant-numeric: normal; font-variant-east-asian: normal; font-var=
+iant-position: normal; text-decoration: underline; text-decoration-skip-ink: =
+none; vertical-align: baseline; white-space: pre-wrap;">Colchester eCargo</sp=
+an></a><span style=3D"font-size: 11pt; font-family: Raleway, sans-serif; font=
+-variant-ligatures: normal; font-variant-alternates: normal; font-variant-num=
+eric: normal; font-variant-east-asian: normal; font-variant-position: normal;=
+ vertical-align: baseline; white-space: pre-wrap;">, Nik Hughes of&nbsp;</spa=
+n><a href=3D"https://eocampaign1.us1.list-manage.com/track/click?u=3Da6ea76aa=
+3b29810f8df47e234&amp;id=3Dcd5cc5f785&amp;e=3D31ec1abae1" style=3D"text-decor=
+ation: none;" target=3D"_blank"><span style=3D"font-size: 11pt; font-family: =
+Raleway, sans-serif; color: rgb(17, 85, 204); font-variant-ligatures: normal;=
+ font-variant-alternates: normal; font-variant-numeric: normal; font-variant-=
+east-asian: normal; font-variant-position: normal; text-decoration: underline=
+; text-decoration-skip-ink: none; vertical-align: baseline; white-space: pre-=
+wrap;">Essex Pedal Power</span></a><span style=3D"font-size: 11pt; font-famil=
+y: Raleway, sans-serif; font-variant-ligatures: normal; font-variant-alternat=
+es: normal; font-variant-numeric: normal; font-variant-east-asian: normal; fo=
+nt-variant-position: normal; vertical-align: baseline; white-space: pre-wrap;=
+">&nbsp;and Phin from CBK acted as escorts.</span><br><br><span style=3D"font=
+-size: 11pt; font-family: Raleway, sans-serif; font-variant-ligatures: normal=
+; font-variant-alternates: normal; font-variant-numeric: normal; font-variant=
+-east-asian: normal; font-variant-position: normal; vertical-align: baseline;=
+ white-space: pre-wrap;">We met at Hunnaball&rsquo;s chapel of rest near East=
+ Gates and cycled along East Bay, Brook Street, Wimpole Road, Bourne Road and=
+ Mersea Road to reach the crematorium. The rear half of the cortege is pictur=
+ed below queueing in Brook Street.</span></div>
+            </td>
+        </tr>
+    </tbody>
+</table><table class=3D"container" align=3D"center" cellpadding=3D"0" cellspa=
+cing=3D"0" width=3D"100%" style=3D"margin-bottom: 5px;margin-top: 5px;" role=
+=3D"presentation" bgcolor>
+    <tbody>
+        <tr>
+            <td align=3D"center" class=3D"hero" style=3D"border-collapse: col=
+lapse; border-spacing: 0px; margin: 0px; padding: 0px;" valign=3D"top">
+                <img src=3D"https://gallery.eocampaign1.com/7f9f9264-2f02-11e=
+e-b188-f797516f7b61%2F1691601725900-Screenshot+2023-08-09+at+18.14.04.png" wi=
+dth=3D"570" style=3D"
+                        width: 100%;
+                        max-width: 100%;
+                        object-fit: cover;
+                        padding: 0;
+                        outline: none;
+                        border: none;
+                        display: block;
+                     " alt=3D"Cyclists in cortege">
+            </td>
+        </tr>
+    </tbody>
+</table><table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" alig=
+n=3D"center" width=3D"100%" bgcolor>
+    <tbody>
+        <tr>
+            <td class=3D"container" style=3D"padding-top: 15px; padding-botto=
+m: 15px;">
+                <div class=3D"text-block fr-inner"><span style=3D"font-size: =
+11pt; font-family: Raleway, sans-serif; font-variant-ligatures: normal; font-=
+variant-alternates: normal; font-variant-numeric: normal; font-variant-east-a=
+sian: normal; font-variant-position: normal; vertical-align: baseline; white-=
+space: pre-wrap;">More than 200 people  gathered to say farewell to Pam. As w=
+ell as cycling she was involved in local politics, Parkrun, Colchester Jazz C=
+lub, Camra, the Headgate Theatre and much, much more.</span><span style=3D"fo=
+nt-size: 11pt; font-family: Raleway, sans-serif; font-variant-ligatures: norm=
+al; font-variant-alternates: normal; font-variant-numeric: normal; font-varia=
+nt-east-asian: normal; font-variant-position: normal; vertical-align: baselin=
+e; white-space: pre-wrap;"><br></span><span style=3D"font-size: 11pt; font-fa=
+mily: Raleway, sans-serif; font-variant-ligatures: normal; font-variant-alter=
+nates: normal; font-variant-numeric: normal; font-variant-east-asian: normal;=
+ font-variant-position: normal; vertical-align: baseline; white-space: pre-wr=
+ap;"><br></span><span style=3D"font-size: 11pt; font-family: Raleway, sans-se=
+rif; font-variant-ligatures: normal; font-variant-alternates: normal; font-va=
+riant-numeric: normal; font-variant-east-asian: normal; font-variant-position=
+: normal; vertical-align: baseline; white-space: pre-wrap;">Pam became involv=
+ed in the cycling campaign in about 1999 and was known for her infectious ent=
+husiasm. Nothing was impossible; we could do everything!&nbsp;</span><a href=
+=3D"https://eocampaign1.us1.list-manage.com/track/click?u=3Da6ea76aa3b29810f8=
+df47e234&amp;id=3D185ca99c0c&amp;e=3D31ec1abae1" style=3D"text-decoration: no=
+ne;" target=3D"_blank"><span style=3D"font-size: 11pt; font-family: Raleway, =
+sans-serif; color: rgb(17, 85, 204); font-variant-ligatures: normal; font-var=
+iant-alternates: normal; font-variant-numeric: normal; font-variant-east-asia=
+n: normal; font-variant-position: normal; text-decoration: underline; text-de=
+coration-skip-ink: none; vertical-align: baseline; white-space: pre-wrap;">Re=
+ad Will Bramhill&rsquo;s eulogy to Pam</span></a><span style=3D"font-size: 11=
+pt; font-family: Raleway, sans-serif; font-variant-ligatures: normal; font-va=
+riant-alternates: normal; font-variant-numeric: normal; font-variant-east-asi=
+an: normal; font-variant-position: normal; vertical-align: baseline; white-sp=
+ace: pre-wrap;">.</span><span style=3D"font-size: 11pt; font-family: Raleway,=
+ sans-serif; font-variant-ligatures: normal; font-variant-alternates: normal;=
+ font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-=
+position: normal; vertical-align: baseline; white-space: pre-wrap;"><br></spa=
+n><span style=3D"font-size: 11pt; font-family: Raleway, sans-serif; font-vari=
+ant-ligatures: normal; font-variant-alternates: normal; font-variant-numeric:=
+ normal; font-variant-east-asian: normal; font-variant-position: normal; vert=
+ical-align: baseline; white-space: pre-wrap;"><br></span><span style=3D"font-=
+size: 11pt; font-family: Raleway, sans-serif; font-variant-ligatures: normal;=
+ font-variant-alternates: normal; font-variant-numeric: normal; font-variant-=
+east-asian: normal; font-variant-position: normal; vertical-align: baseline; =
+white-space: pre-wrap;">Below is a tribute to Pam painted on the graffiti wal=
+l at the Moors/Haddon Way by her friend Shaun. It is nearly 15 metres long an=
+d reads: Pam &ndash; Ride in Peace.</span></div>
+            </td>
+        </tr>
+    </tbody>
+</table><table class=3D"container" align=3D"center" cellpadding=3D"0" cellspa=
+cing=3D"0" width=3D"100%" style=3D"margin-bottom: 5px;margin-top: 5px;" role=
+=3D"presentation" bgcolor>
+    <tbody>
+        <tr>
+            <td align=3D"center" class=3D"hero" style=3D"border-collapse: col=
+lapse; border-spacing: 0px; margin: 0px; padding: 0px;" valign=3D"top">
+                <img src=3D"https://gallery.eocampaign1.com/7f9f9264-2f02-11e=
+e-b188-f797516f7b61%2F1691601791897-Screenshot+2023-08-09+at+18.14.23.png" wi=
+dth=3D"570" style=3D"
+                        width: 100%;
+                        max-width: 100%;
+                        object-fit: cover;
+                        padding: 0;
+                        outline: none;
+                        border: none;
+                        display: block;
+                     " alt=3D"Pam Nelson graffito">
+            </td>
+        </tr>
+    </tbody>
+</table><table class=3D"container" align=3D"center" cellpadding=3D"0" cellspa=
+cing=3D"0" width=3D"100%" style=3D"margin-bottom: 5px;margin-top: 5px;" role=
+=3D"presentation" bgcolor>
+    <tbody>
+        <tr>
+            <td align=3D"center" class=3D"hero" style=3D"border-collapse: col=
+lapse; border-spacing: 0px; margin: 0px; padding: 0px;" valign=3D"top">
+                <img src=3D"https://gallery.eocampaign1.com/7f9f9264-2f02-11e=
+e-b188-f797516f7b61%2F1691601852262-Screenshot+2023-08-09+at+18.14.39.png" wi=
+dth=3D"570" style=3D"
+                        width: 100%;
+                        max-width: 100%;
+                        object-fit: cover;
+                        padding: 0;
+                        outline: none;
+                        border: none;
+                        display: block;
+                     " alt=3D"Pam Nelson bike wheels">
+            </td>
+        </tr>
+    </tbody>
+</table><table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" alig=
+n=3D"center" width=3D"100%" bgcolor>
+    <tbody>
+        <tr>
+            <td class=3D"container" style=3D"padding-top: 15px; padding-botto=
+m: 15px;">
+                <div class=3D"text-block fr-inner"><span style=3D"font-size: =
+11pt; font-family: Raleway, sans-serif; font-variant-ligatures: normal; font-=
+variant-alternates: normal; font-variant-numeric: normal; font-variant-east-a=
+sian: normal; font-variant-position: normal; vertical-align: baseline; white-=
+space: pre-wrap;">As Richard Monk, a campaign supporter, said on social media=
+: &ldquo;Can we celebrate her legacy by fighting tenaciously and positively f=
+or a cycling environment in Colchester so good that, like Amsterdam, it gives=
+ the vast majority of people the confidence to travel and live peacefully, ha=
+rmoniously, healthily and, most important, happily &ndash; as Pam showed by e=
+xample.&rdquo;&nbsp;</span></div>
+            </td>
+        </tr>
+    </tbody>
+</table><table width=3D"100%" style=3D"
+            table-layout: fixed;
+            width: 100%;
+        " role=3D"presentation">
+    <tbody>
+    <tr>
+        <td style=3D"min-width:100%;padding-top:15px; padding-bottom:15px;">
+            <table cellpadding=3D"0" cellspacing=3D"0" align=3D"center" style=
+=3D"border-top:1px solid #DCD6D1;border-collapse:collapse; width:100%">
+                <tbody>
+                    <tr>
+                        <td>
+                            <span></span>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </td>
+    </tr>
+    </tbody>
+</table><table class=3D"container" align=3D"center" cellpadding=3D"0" cellspa=
+cing=3D"0" width=3D"100%" style=3D"margin-bottom: 5px;margin-top: 5px;" role=
+=3D"presentation" bgcolor>
+    <tbody>
+        <tr>
+            <td align=3D"center" class=3D"hero" style=3D"border-collapse: col=
+lapse; border-spacing: 0px; margin: 0px; padding: 0px;" valign=3D"top">
+                <img src=3D"https://gallery.eocampaign1.com/7f9f9264-2f02-11e=
+e-b188-f797516f7b61%2F1691602084142-Screenshot+2023-08-09+at+18.14.59.png" wi=
+dth=3D"570" style=3D"
+                        width: 100%;
+                        max-width: 100%;
+                        object-fit: cover;
+                        padding: 0;
+                        outline: none;
+                        border: none;
+                        display: block;
+                     " alt=3D"Kidical Mass Colchester">
+            </td>
+        </tr>
+    </tbody>
+</table><table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" alig=
+n=3D"center" width=3D"100%" bgcolor>
+    <tbody><tr>
+        <td width=3D"100%" style=3D"text-decoration: none;padding-top: 15px; =
+padding-bottom: 15px;" class=3D"container text-block fr-inner"><h1 style=3D"m=
+argin-top:0; margin-bottom:0; font-size: 26px; line-height: 34px;">Best Kidic=
+al Mass yet</h1></td>
+    </tr>
+</tbody></table><table role=3D"presentation" cellspacing=3D"0" cellpadding=3D=
+"0" align=3D"center" width=3D"100%" bgcolor>
+    <tbody>
+        <tr>
+            <td class=3D"container" style=3D"padding-top: 15px; padding-botto=
+m: 15px;">
+                <div class=3D"text-block fr-inner"><span style=3D"font-size: =
+11pt; font-family: Raleway, sans-serif; font-variant-ligatures: normal; font-=
+variant-alternates: normal; font-variant-numeric: normal; font-variant-east-a=
+sian: normal; font-variant-position: normal; vertical-align: baseline; white-=
+space: pre-wrap;">Colchester&rsquo;s second Kidical Mass ride was even better=
+ than the first. The event took place on Sunday July 23, setting off from Nor=
+man Way with a rousing cornet fanfare from Jan Young. &nbsp;It then went alon=
+g Lexden Road to the Mercury Theatre to pick up younger riders, Here we were =
+entertained by Tetley Carter, a unicyclist. He invited everyone to have a go =
+themselves. &nbsp;</span><br><br><span style=3D"font-size: 11pt; font-family:=
+ Raleway, sans-serif; font-variant-ligatures: normal; font-variant-alternates=
+: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font=
+-variant-position: normal; vertical-align: baseline; white-space: pre-wrap;">=
+More than 80 riders then cycled along High Street where shoppers and tourists=
+ stopped and clapped. Their attention was drawn by the energising music and b=
+lue &ldquo;day smoke&rdquo; provided by Tim Edwards from Ipswich. There was a=
+lso an odd Scotsman on a scaled down penny-farthing (who was that man?) who i=
+n tribute to Pam Nelson displayed a photo of her on his trailer. &nbsp;</span=
+><br><br><span style=3D"font-size: 11pt; font-family: Raleway, sans-serif; fo=
+nt-variant-ligatures: normal; font-variant-alternates: normal; font-variant-n=
+umeric: normal; font-variant-east-asian: normal; font-variant-position: norma=
+l; vertical-align: baseline; white-space: pre-wrap;">As the ride went along H=
+igh Street, the two teenagers who had joined us on the first ride in May took=
+ a position in the vanguard and showed everyone how to do wheelies.</span><br=
+><br><span style=3D"font-size: 11pt; font-family: Raleway, sans-serif; font-v=
+ariant-ligatures: normal; font-variant-alternates: normal; font-variant-numer=
+ic: normal; font-variant-east-asian: normal; font-variant-position: normal; v=
+ertical-align: baseline; white-space: pre-wrap;">The ride ended in Castle Par=
+k with the traditional cyclists&rsquo; cake.</span><br><br><span style=3D"fon=
+t-size: 11pt; font-family: Raleway, sans-serif; font-variant-ligatures: norma=
+l; font-variant-alternates: normal; font-variant-numeric: normal; font-varian=
+t-east-asian: normal; font-variant-position: normal; vertical-align: baseline=
+; white-space: pre-wrap;">The event was organised by Kim and Simon Barnetson =
+and Jean Quinn, Colchester members of Kidical Mass UK, who thanked their volu=
+nteer marshals and photographers. &nbsp;The next rides are on September 2 and=
+ October 28.&nbsp;</span><a href=3D"https://eocampaign1.us1.list-manage.com/t=
+rack/click?u=3Da6ea76aa3b29810f8df47e234&amp;id=3Da742276189&amp;e=3D31ec1aba=
+e1" style=3D"text-decoration: none;" target=3D"_blank"><span style=3D"font-si=
+ze: 11pt; font-family: Raleway, sans-serif; color: rgb(17, 85, 204); font-var=
+iant-ligatures: normal; font-variant-alternates: normal; font-variant-numeric=
+: normal; font-variant-east-asian: normal; font-variant-position: normal; tex=
+t-decoration: underline; text-decoration-skip-ink: none; vertical-align: base=
+line; white-space: pre-wrap;">Follow Kidical Mass Colchester on Facebook</spa=
+n></a><span style=3D"font-size: 11pt; font-family: Raleway, sans-serif; font-=
+variant-ligatures: normal; font-variant-alternates: normal; font-variant-nume=
+ric: normal; font-variant-east-asian: normal; font-variant-position: normal; =
+vertical-align: baseline; white-space: pre-wrap;">&nbsp;for details.</span></=
+div>
+            </td>
+        </tr>
+    </tbody>
+</table><table class=3D"container" align=3D"center" cellpadding=3D"0" cellspa=
+cing=3D"0" width=3D"100%" style=3D"margin-bottom: 5px;margin-top: 5px;" role=
+=3D"presentation" bgcolor>
+    <tbody>
+        <tr>
+            <td align=3D"center" class=3D"hero" style=3D"border-collapse: col=
+lapse; border-spacing: 0px; margin: 0px; padding: 0px;" valign=3D"top">
+                <img src=3D"https://gallery.eocampaign1.com/7f9f9264-2f02-11e=
+e-b188-f797516f7b61%2F1691603834357-Screenshot+2023-08-09+at+18.15.14.png" wi=
+dth=3D"473" style=3D"width: 83%; max-width: 100%; object-fit: cover; padding:=
+ 0px; outline: currentcolor; border: medium; display: block;" alt=3D"Mad cycl=
+ing Scotsman">
+            </td>
+        </tr>
+    </tbody>
+</table><table class=3D"container" align=3D"center" cellpadding=3D"0" cellspa=
+cing=3D"0" width=3D"100%" style=3D"margin-bottom: 5px;margin-top: 5px;" role=
+=3D"presentation" bgcolor>
+    <tbody>
+        <tr>
+            <td align=3D"center" class=3D"hero" style=3D"border-collapse: col=
+lapse; border-spacing: 0px; margin: 0px; padding: 0px;" valign=3D"top">
+                <img src=3D"https://gallery.eocampaign1.com/7f9f9264-2f02-11e=
+e-b188-f797516f7b61%2F1691603848837-Screenshot+2023-08-09+at+18.15.25.png" wi=
+dth=3D"473" style=3D"width: 83%; max-width: 100%; object-fit: cover; padding:=
+ 0px; outline: currentcolor; border: medium; display: block;" alt=3D"Parents,=
+ marshals and children Colchester Kidical Mass">
+            </td>
+        </tr>
+    </tbody>
+</table><table width=3D"100%" style=3D"
+            table-layout: fixed;
+            width: 100%;
+        " role=3D"presentation">
+    <tbody>
+    <tr>
+        <td style=3D"min-width:100%;padding-top:15px; padding-bottom:15px;">
+            <table cellpadding=3D"0" cellspacing=3D"0" align=3D"center" style=
+=3D"border-top:1px solid #DCD6D1;border-collapse:collapse; width:100%">
+                <tbody>
+                    <tr>
+                        <td>
+                            <span></span>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </td>
+    </tr>
+    </tbody>
+</table><table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" alig=
+n=3D"center" width=3D"100%" bgcolor>
+    <tbody><tr>
+        <td width=3D"100%" style=3D"text-decoration: none;padding-top: 15px; =
+padding-bottom: 15px;" class=3D"container text-block fr-inner"><h1 style=3D"m=
+argin-top:0; margin-bottom:0; font-size: 26px; line-height: 34px;">St Botolph=
+'s, the masterplan and Crouch Street</h1></td>
+    </tr>
+</tbody></table><table role=3D"presentation" cellspacing=3D"0" cellpadding=3D=
+"0" align=3D"center" width=3D"100%" bgcolor>
+    <tbody>
+        <tr>
+            <td class=3D"container" style=3D"padding-top: 15px; padding-botto=
+m: 15px;">
+                <div class=3D"text-block fr-inner"><span style=3D"font-size: =
+11pt; font-family: Raleway, sans-serif; font-variant-ligatures: normal; font-=
+variant-alternates: normal; font-variant-numeric: normal; font-variant-east-a=
+sian: normal; font-variant-position: normal; vertical-align: baseline; white-=
+space: pre-wrap;">The campaign has submitted our responses to both the St Bot=
+olph&rsquo;s and the masterplan consultations. Thanks to everyone who chipped=
+ in via Google Docs. We&rsquo;ve very pleased to see how this cooperative wor=
+king is panning out. The final, submitted versions are&nbsp;</span><span clas=
+s=3D"eo-link-wrapper" style=3D"font-size: 11pt; font-family: Raleway, sans-se=
+rif; color: rgb(17, 85, 204); font-variant-ligatures: normal; font-variant-al=
+ternates: normal; font-variant-numeric: normal; font-variant-east-asian: norm=
+al; font-variant-position: normal; text-decoration: underline; text-decoratio=
+n-skip-ink: none; vertical-align: baseline; white-space: pre-wrap;"><a href=
+=3D"https://eocampaign1.us1.list-manage.com/track/click?u=3Da6ea76aa3b29810f8=
+df47e234&amp;id=3D43fa69bd8b&amp;e=3D31ec1abae1" style=3D"text-decoration: no=
+ne; color: inherit;" target=3D"_blank">here (masterplan)</a></span><span styl=
+e=3D"font-size: 11pt; font-family: Raleway, sans-serif; font-variant-ligature=
+s: normal; font-variant-alternates: normal; font-variant-numeric: normal; fon=
+t-variant-east-asian: normal; font-variant-position: normal; vertical-align: =
+baseline; white-space: pre-wrap;">&nbsp;and </span><span class=3D"eo-link-wra=
+pper" style=3D"font-size: 11pt; font-family: Raleway, sans-serif; font-varian=
+t-ligatures: normal; font-variant-alternates: normal; font-variant-numeric: n=
+ormal; font-variant-east-asian: normal; font-variant-position: normal; vertic=
+al-align: baseline; white-space: pre-wrap;"><a href=3D"https://eocampaign1.us=
+1.list-manage.com/track/click?u=3Da6ea76aa3b29810f8df47e234&amp;id=3D099d5809=
+93&amp;e=3D31ec1abae1" target=3D"_blank">here (St Botolph&rsquo;s)</a></span>=
+<span style=3D"font-size: 11pt; font-family: Raleway, sans-serif; font-varian=
+t-ligatures: normal; font-variant-alternates: normal; font-variant-numeric: n=
+ormal; font-variant-east-asian: normal; font-variant-position: normal; vertic=
+al-align: baseline; white-space: pre-wrap;">.&nbsp;</span><br><br><span style=
+=3D"font-size: 11pt; font-family: Raleway, sans-serif; font-variant-ligatures=
+: normal; font-variant-alternates: normal; font-variant-numeric: normal; font=
+-variant-east-asian: normal; font-variant-position: normal; vertical-align: b=
+aseline; white-space: pre-wrap;">We&rsquo;ve also taken the chance to point o=
+ut what went wrong with the Crouch Street scheme sending a paper </span><span=
+ style=3D"font-size: 11pt; font-family: Raleway, sans-serif; font-variant-lig=
+atures: normal; font-variant-alternates: normal; font-variant-numeric: normal=
+; font-variant-east-asian: normal; font-variant-position: normal; vertical-al=
+ign: baseline; white-space: pre-wrap;">to both Essex County Council and Activ=
+e Travel England.</span><br><br><span style=3D"font-size: 11pt; font-family: =
+Raleway, sans-serif; font-variant-ligatures: normal; font-variant-alternates:=
+ normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-=
+variant-position: normal; vertical-align: baseline; white-space: pre-wrap;">F=
+inally we are happy to report that Essex should meet LTN 1/20 in all schemes =
+that involve cycling (ie not just cycling schemes). See this letter here.</sp=
+an><br><br><div style=3D"page: WordSection1;"><span style=3D"font-size: 11.5p=
+t; font-family: Arial, sans-serif; color: rgb(34, 34, 34);">The detail is in =
+the </span><span class=3D"eo-link-wrapper" style=3D"font-size: 11.5pt; font-f=
+amily: Arial, sans-serif; color: rgb(34, 34, 34);"><a href=3D"https://eocampa=
+ign1.us1.list-manage.com/track/click?u=3Da6ea76aa3b29810f8df47e234&amp;id=3Dc=
+62dc93f11&amp;e=3D31ec1abae1" style=3D"color: inherit;" target=3D"_blank">Act=
+ive Travel England framework document</a></span><span style=3D"font-size: 11.=
+5pt; font-family: Arial, sans-serif; color: rgb(34, 34, 34);">. </span></div>=
+<div style=3D"page: WordSection1;"><span style=3D"font-size: 11.5pt; font-fam=
+ily: Arial, sans-serif; color: rgb(34, 34, 34);">Note particularly the follow=
+ing paragraphs:</span><em><span style=3D"font-size: 11.5pt; font-family: Aria=
+l, sans-serif; color: rgb(34, 34, 34);">&ldquo;Active Travel England will hol=
+d the active travel budget, including for behaviour change and cycle training=
+. It will assess all applications for active travel capital and revenue fundi=
+ng, including from wider funds such as the <strong>City Region Sustainable Tr=
+ansport Fund, the Levelling Up Fund and RIS2</strong>.&nbsp;</span></em></div=
+><div style=3D"page: WordSection1;"><em></em><em><span style=3D"font-size: 11=
+.5pt; font-family: Arial, sans-serif; color: rgb(34, 34, 34);">"It will award=
+ funding to schemes <strong>only if they meet the standards and principles</s=
+trong> set out in&nbsp;</span></em><em><span style=3D"font-family: Calibri, s=
+ans-serif;"><span class=3D"eo-link-wrapper" style=3D"font-size: 11.5pt; font-=
+family: Arial, sans-serif;"><a href=3D"https://eocampaign1.us1.list-manage.co=
+m/track/click?u=3Da6ea76aa3b29810f8df47e234&amp;id=3D177e08e843&amp;e=3D31ec1=
+abae1" style=3D"color: blue;" target=3D"_blank">Local Transport Note 1/20</a>=
+</span></span></em><em><span style=3D"font-size: 11.5pt; font-family: Arial, =
+sans-serif; color: rgb(34, 34, 34);">&nbsp;, or any later national design sta=
+ndards.&nbsp;</span></em></div><div style=3D"page: WordSection1;"><em><span s=
+tyle=3D"font-size: 11.5pt; font-family: Arial, sans-serif; color: rgb(34, 34,=
+ 34);">"(Gear Change was clear that to receive government funding for local h=
+ighways investment where the main element is not walking or cycling improveme=
+nts, there will be a <strong>presumption that all new schemes will deliver or=
+ improve cycling infrastructure to the new standards laid down</strong>, unle=
+ss it can be shown that there is little or no need for cycling in that partic=
+ular road scheme. ATE will also assess these schemes.)</span></em><em><span s=
+tyle=3D"font-size: 11.5pt; font-family: Arial, sans-serif; color: rgb(34, 34,=
+ 34);">&rdquo;</span></em></div><br></div>
+            </td>
+        </tr>
+    </tbody>
+</table><table width=3D"100%" style=3D"
+            table-layout: fixed;
+            width: 100%;
+        " role=3D"presentation">
+    <tbody>
+    <tr>
+        <td style=3D"min-width:100%;padding-top:15px; padding-bottom:15px;">
+            <table cellpadding=3D"0" cellspacing=3D"0" align=3D"center" style=
+=3D"border-top:1px solid #DCD6D1;border-collapse:collapse; width:100%">
+                <tbody>
+                    <tr>
+                        <td>
+                            <span></span>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </td>
+    </tr>
+    </tbody>
+</table><table class=3D"container" align=3D"center" cellpadding=3D"0" cellspa=
+cing=3D"0" width=3D"100%" style=3D"margin-bottom: 5px;margin-top: 5px;" role=
+=3D"presentation" bgcolor>
+    <tbody>
+        <tr>
+            <td align=3D"center" class=3D"hero" style=3D"border-collapse: col=
+lapse; border-spacing: 0px; margin: 0px; padding: 0px;" valign=3D"top">
+                <img src=3D"https://gallery.eocampaign1.com/7f9f9264-2f02-11e=
+e-b188-f797516f7b61%2F1691606512788-Screenshot+2023-08-09+at+18.15.40.png" wi=
+dth=3D"570" style=3D"
+                        width: 100%;
+                        max-width: 100%;
+                        object-fit: cover;
+                        padding: 0;
+                        outline: none;
+                        border: none;
+                        display: block;
+                     " alt=3D"Map of Wolf Way Suffolk">
+            </td>
+        </tr>
+    </tbody>
+</table><table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" alig=
+n=3D"center" width=3D"100%" bgcolor>
+    <tbody><tr>
+        <td width=3D"100%" style=3D"text-decoration: none;padding-top: 15px; =
+padding-bottom: 15px;" class=3D"container text-block fr-inner"><h1 style=3D"m=
+argin-top:0; margin-bottom:0; font-size: 26px; line-height: 34px;">Take the W=
+olf Way in Suffolk</h1></td>
+    </tr>
+</tbody></table><table role=3D"presentation" cellspacing=3D"0" cellpadding=3D=
+"0" align=3D"center" width=3D"100%" bgcolor>
+    <tbody>
+        <tr>
+            <td class=3D"container" style=3D"padding-top: 15px; padding-botto=
+m: 15px;">
+                <div class=3D"text-block fr-inner"><span style=3D"font-size: =
+11pt; font-family: Raleway, sans-serif; font-variant-ligatures: normal; font-=
+variant-alternates: normal; font-variant-numeric: normal; font-variant-east-a=
+sian: normal; font-variant-position: normal; vertical-align: baseline; white-=
+space: pre-wrap;">The Wolf Way is a&nbsp;</span><a href=3D"https://eocampaign=
+1.us1.list-manage.com/track/click?u=3Da6ea76aa3b29810f8df47e234&amp;id=3D41dc=
+0b0ad0&amp;e=3D31ec1abae1" style=3D"text-decoration: none;" target=3D"_blank"=
+><span style=3D"font-size: 11pt; font-family: Raleway, sans-serif; color: rgb=
+(17, 85, 204); font-variant-ligatures: normal; font-variant-alternates: norma=
+l; font-variant-numeric: normal; font-variant-east-asian: normal; font-varian=
+t-position: normal; text-decoration: underline; text-decoration-skip-ink: non=
+e; vertical-align: baseline; white-space: pre-wrap;">248 mile/400km cycling a=
+dventure around Suffolk</span></a><span style=3D"font-size: 11pt; font-family=
+: Raleway, sans-serif; font-variant-ligatures: normal; font-variant-alternate=
+s: normal; font-variant-numeric: normal; font-variant-east-asian: normal; fon=
+t-variant-position: normal; vertical-align: baseline; white-space: pre-wrap;"=
+>. Winding its way around many of the best bridleways, byways, gravel tracks,=
+ cycle paths and quiet back roads, it takes in some of Suffolk&rsquo;s most b=
+eautiful locations and hidden gems. Do it all in one go over five days or sim=
+ply tackle a section at a time, travelling to Diss, Lowestoft, Bury St Edmund=
+s or Ipswich by train. Thanks to Chris Bower and Sharon Calton for devising i=
+t. &nbsp;</span></div>
+            </td>
+        </tr>
+    </tbody>
+</table><table width=3D"100%" style=3D"
+            table-layout: fixed;
+            width: 100%;
+        " role=3D"presentation">
+    <tbody>
+    <tr>
+        <td style=3D"min-width:100%;padding-top:15px; padding-bottom:15px;">
+            <table cellpadding=3D"0" cellspacing=3D"0" align=3D"center" style=
+=3D"border-top:1px solid #DCD6D1;border-collapse:collapse; width:100%">
+                <tbody>
+                    <tr>
+                        <td>
+                            <span></span>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </td>
+    </tr>
+    </tbody>
+</table><table class=3D"container" align=3D"center" cellpadding=3D"0" cellspa=
+cing=3D"0" width=3D"100%" style=3D"margin-bottom: 5px;margin-top: 5px;" role=
+=3D"presentation" bgcolor>
+    <tbody>
+        <tr>
+            <td align=3D"center" class=3D"hero" style=3D"border-collapse: col=
+lapse; border-spacing: 0px; margin: 0px; padding: 0px;" valign=3D"top">
+                <img src=3D"https://gallery.eocampaign1.com/7f9f9264-2f02-11e=
+e-b188-f797516f7b61%2F1691606643283-Screenshot+2023-08-09+at+18.15.52.png" wi=
+dth=3D"570" style=3D"
+                        width: 100%;
+                        max-width: 100%;
+                        object-fit: cover;
+                        padding: 0;
+                        outline: none;
+                        border: none;
+                        display: block;
+                     " alt=3D"Bikes in Netherlands sand dunes ">
+            </td>
+        </tr>
+    </tbody>
+</table><table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" alig=
+n=3D"center" width=3D"100%" bgcolor>
+    <tbody><tr>
+        <td width=3D"100%" style=3D"text-decoration: none;padding-top: 15px; =
+padding-bottom: 15px;" class=3D"container text-block fr-inner"><h1 style=3D"m=
+argin-top:0; margin-bottom:0; font-size: 26px; line-height: 34px;">A little s=
+chadenfreude</h1></td>
+    </tr>
+</tbody></table><table role=3D"presentation" cellspacing=3D"0" cellpadding=3D=
+"0" align=3D"center" width=3D"100%" bgcolor>
+    <tbody>
+        <tr>
+            <td class=3D"container" style=3D"padding-top: 15px; padding-botto=
+m: 15px;">
+                <div class=3D"text-block fr-inner"><span style=3D"font-size: =
+11pt; font-family: Raleway, sans-serif; font-variant-ligatures: normal; font-=
+variant-alternates: normal; font-variant-numeric: normal; font-variant-east-a=
+sian: normal; font-variant-position: normal; vertical-align: baseline; white-=
+space: pre-wrap;">It&rsquo;s great to hear that even in the Netherlands there=
+ is friction over cycle routes. It makes us feel a whole lot better about cha=
+llenging our councils.&nbsp;</span><a href=3D"https://eocampaign1.us1.list-ma=
+nage.com/track/click?u=3Da6ea76aa3b29810f8df47e234&amp;id=3D43f10e4841&amp;e=
+=3D31ec1abae1" style=3D"text-decoration: none;" target=3D"_blank"><span style=
+=3D"font-size: 11pt; font-family: Raleway, sans-serif; color: rgb(17, 85, 204=
+); font-variant-ligatures: normal; font-variant-alternates: normal; font-vari=
+ant-numeric: normal; font-variant-east-asian: normal; font-variant-position: =
+normal; text-decoration: underline; text-decoration-skip-ink: none; vertical-=
+align: baseline; white-space: pre-wrap;">This is the latest dispute</span></a=
+><span style=3D"font-size: 11pt; font-family: Raleway, sans-serif; font-varia=
+nt-ligatures: normal; font-variant-alternates: normal; font-variant-numeric: =
+normal; font-variant-east-asian: normal; font-variant-position: normal; verti=
+cal-align: baseline; white-space: pre-wrap;">&nbsp;affecting the Dutch part o=
+f the North Sea Cycle Route, which takes in the east coast of Britain, the Ne=
+therlands, Germany, Denmark and Norway. Many Colchester riders have ridden at=
+ least part of it, some of them in the dry.&nbsp;</span><a href=3D"https://eo=
+campaign1.us1.list-manage.com/track/click?u=3Da6ea76aa3b29810f8df47e234&amp;i=
+d=3Dfa70ee44cd&amp;e=3D31ec1abae1" style=3D"text-decoration: none;" target=3D=
+"_blank"><span style=3D"font-size: 11pt; font-family: Raleway, sans-serif; co=
+lor: rgb(17, 85, 204); font-variant-ligatures: normal; font-variant-alternate=
+s: normal; font-variant-numeric: normal; font-variant-east-asian: normal; fon=
+t-variant-position: normal; text-decoration: underline; text-decoration-skip-=
+ink: none; vertical-align: baseline; white-space: pre-wrap;">Watch the video =
+here</span></a><span style=3D"font-size: 11pt; font-family: Raleway, sans-ser=
+if; font-variant-ligatures: normal; font-variant-alternates: normal; font-var=
+iant-numeric: normal; font-variant-east-asian: normal; font-variant-position:=
+ normal; vertical-align: baseline; white-space: pre-wrap;">.</span></div>
+            </td>
+        </tr>
+    </tbody>
+</table><table class=3D"container" align=3D"center" cellpadding=3D"0" cellspa=
+cing=3D"0" width=3D"100%" style=3D"margin-bottom: 5px;margin-top: 5px;" role=
+=3D"presentation" bgcolor>
+    <tbody>
+        <tr>
+            <td align=3D"center" class=3D"hero" style=3D"border-collapse: col=
+lapse; border-spacing: 0px; margin: 0px; padding: 0px;" valign=3D"top">
+                <img src=3D"https://gallery.eocampaign1.com/7f9f9264-2f02-11e=
+e-b188-f797516f7b61%2F1691606672142-Screenshot+2023-08-09+at+18.16.05.png" wi=
+dth=3D"416" style=3D"width: 73%; max-width: 100%; object-fit: cover; padding:=
+ 0px; outline: currentcolor; border: medium; display: block;" alt=3D"Map of t=
+he North Sea cycle route">
+            </td>
+        </tr>
+    </tbody>
+</table><table width=3D"100%" style=3D"
+            table-layout: fixed;
+            width: 100%;
+        " role=3D"presentation">
+    <tbody>
+    <tr>
+        <td style=3D"min-width:100%;padding-top:15px; padding-bottom:15px;">
+            <table cellpadding=3D"0" cellspacing=3D"0" align=3D"center" style=
+=3D"border-top:1px solid #DCD6D1;border-collapse:collapse; width:100%">
+                <tbody>
+                    <tr>
+                        <td>
+                            <span></span>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </td>
+    </tr>
+    </tbody>
+</table><table class=3D"container" align=3D"center" cellpadding=3D"0" cellspa=
+cing=3D"0" width=3D"100%" style=3D"margin-bottom: 5px;margin-top: 5px;" role=
+=3D"presentation" bgcolor>
+    <tbody>
+        <tr>
+            <td align=3D"center" class=3D"hero" style=3D"border-collapse: col=
+lapse; border-spacing: 0px; margin: 0px; padding: 0px;" valign=3D"top">
+                <img src=3D"https://gallery.eocampaign1.com/7f9f9264-2f02-11e=
+e-b188-f797516f7b61%2F1691606743294-Screenshot+2023-08-09+at+18.16.19.png" wi=
+dth=3D"570" style=3D"
+                        width: 100%;
+                        max-width: 100%;
+                        object-fit: cover;
+                        padding: 0;
+                        outline: none;
+                        border: none;
+                        display: block;
+                     " alt=3D"Tricycle outside the Carpenters Arms, Colcheste=
+r">
+            </td>
+        </tr>
+    </tbody>
+</table><table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" alig=
+n=3D"center" width=3D"100%" bgcolor>
+    <tbody><tr>
+        <td width=3D"100%" style=3D"text-decoration: none;padding-top: 15px; =
+padding-bottom: 15px;" class=3D"container text-block fr-inner"><h1 style=3D"m=
+argin-top:0; margin-bottom:0; font-size: 26px; line-height: 34px;">Picture fr=
+om the past</h1></td>
+    </tr>
+</tbody></table><table role=3D"presentation" cellspacing=3D"0" cellpadding=3D=
+"0" align=3D"center" width=3D"100%" bgcolor>
+    <tbody>
+        <tr>
+            <td class=3D"container" style=3D"padding-top: 15px; padding-botto=
+m: 15px;">
+                <div class=3D"text-block fr-inner"><span style=3D"font-size: =
+11pt; font-family: Raleway, sans-serif; font-weight: 400; font-variant-ligatu=
+res: normal; font-variant-alternates: normal; font-variant-numeric: normal; f=
+ont-variant-east-asian: normal; font-variant-position: normal; vertical-align=
+: baseline; white-space: pre-wrap;">Is this the oldest picture of someone on =
+a cycle in Colchester? We reckon this snap dates to the 1870s or 1880s, just =
+before the advent of James Starley&rsquo;s Rover safety cycle. The Carpenters=
+ Arms with its distinctive curved front was open until at least 1948. Where w=
+as it? If you stand on the central reservation of Southway between the two ha=
+lves of Chapel Street, you&rsquo;ll probably be next to the door of the saloo=
+n bar,&nbsp;</span></div>
+            </td>
+        </tr>
+    </tbody>
+</table><table width=3D"100%" style=3D"
+            table-layout: fixed;
+            width: 100%;
+        " role=3D"presentation">
+    <tbody>
+    <tr>
+        <td style=3D"min-width:100%;padding-top:15px; padding-bottom:15px;">
+            <table cellpadding=3D"0" cellspacing=3D"0" align=3D"center" style=
+=3D"border-top:1px solid #DCD6D1;border-collapse:collapse; width:100%">
+                <tbody>
+                    <tr>
+                        <td>
+                            <span></span>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </td>
+    </tr>
+    </tbody>
+</table><table class=3D"container" align=3D"center" cellpadding=3D"0" cellspa=
+cing=3D"0" width=3D"100%" style=3D"margin-bottom: 5px;margin-top: 5px;" role=
+=3D"presentation" bgcolor>
+    <tbody>
+        <tr>
+            <td align=3D"center" class=3D"hero" style=3D"border-collapse: col=
+lapse; border-spacing: 0px; margin: 0px; padding: 0px;" valign=3D"top">
+                <img src=3D"https://gallery.eocampaign1.com/7f9f9264-2f02-11e=
+e-b188-f797516f7b61%2F1691606811035-Screenshot+2023-08-09+at+18.16.31.png" wi=
+dth=3D"570" style=3D"
+                        width: 100%;
+                        max-width: 100%;
+                        object-fit: cover;
+                        padding: 0;
+                        outline: none;
+                        border: none;
+                        display: block;
+                     " alt=3D"Boxted Bridge photoshop stunt ">
+            </td>
+        </tr>
+    </tbody>
+</table><table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" alig=
+n=3D"center" width=3D"100%" bgcolor>
+    <tbody><tr>
+        <td width=3D"100%" style=3D"text-decoration: none;padding-top: 15px; =
+padding-bottom: 15px;" class=3D"container text-block fr-inner"><h1 style=3D"m=
+argin-top:0; margin-bottom:0; font-size: 26px; line-height: 34px;">Boxted bri=
+dge still shut</h1></td>
+    </tr>
+</tbody></table><table role=3D"presentation" cellspacing=3D"0" cellpadding=3D=
+"0" align=3D"center" width=3D"100%" bgcolor>
+    <tbody>
+        <tr>
+            <td class=3D"container" style=3D"padding-top: 15px; padding-botto=
+m: 15px;">
+                <div class=3D"text-block fr-inner"><span style=3D"font-size: =
+11pt; font-family: Raleway, sans-serif; font-variant-ligatures: normal; font-=
+variant-alternates: normal; font-variant-numeric: normal; font-variant-east-a=
+sian: normal; font-variant-position: normal; vertical-align: baseline; white-=
+space: pre-wrap;">The campaign is putting pressure on Essex County Council to=
+ reopen the 125-year-old Boxted bridge to pedestrians and cyclists, The bridg=
+e forms part of various figure-of-eight routes for leisure cyclists and commu=
+ters from and into Suffolk. It has been closed for structural checks but Esse=
+x has placed 11 one-ton blocks on it to stop all through traffic. These make =
+it look like the former Checkpoint Charlie in Berlin. </span><span style=3D"f=
+ont-size: 11pt; font-family: Raleway, sans-serif; font-variant-ligatures: nor=
+mal; font-variant-alternates: normal; font-variant-numeric: normal; font-vari=
+ant-east-asian: normal; font-variant-position: normal; vertical-align: baseli=
+ne; white-space: pre-wrap;">&nbsp;&nbsp;</span></div>
+            </td>
+        </tr>
+    </tbody>
+</table><table width=3D"100%" style=3D"
+            table-layout: fixed;
+            width: 100%;
+        " role=3D"presentation">
+    <tbody>
+    <tr>
+        <td style=3D"min-width:100%;padding-top:15px; padding-bottom:15px;">
+            <table cellpadding=3D"0" cellspacing=3D"0" align=3D"center" style=
+=3D"border-top:1px solid #DCD6D1;border-collapse:collapse; width:100%">
+                <tbody>
+                    <tr>
+                        <td>
+                            <span></span>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </td>
+    </tr>
+    </tbody>
+</table><table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" alig=
+n=3D"center" width=3D"100%" bgcolor>
+    <tbody><tr>
+        <td width=3D"100%" style=3D"text-decoration: none;padding-top: 15px; =
+padding-bottom: 15px;" class=3D"container text-block fr-inner"><h1 style=3D"m=
+argin-top:0; margin-bottom:0; font-size: 26px; line-height: 34px;">August Bik=
+e Meet</h1></td>
+    </tr>
+</tbody></table><table role=3D"presentation" cellspacing=3D"0" cellpadding=3D=
+"0" align=3D"center" width=3D"100%" bgcolor>
+    <tbody>
+        <tr>
+            <td class=3D"container" style=3D"padding-top: 15px; padding-botto=
+m: 15px;">
+                <div class=3D"text-block fr-inner"><span style=3D"font-size: =
+11pt; font-family: Raleway, sans-serif; font-variant-ligatures: normal; font-=
+variant-alternates: normal; font-variant-numeric: normal; font-variant-east-a=
+sian: normal; font-variant-position: normal; vertical-align: baseline; white-=
+space: pre-wrap;">August Bike Meet takes place on August 21. We&rsquo;re not =
+yet sure whether it will be a video or pub meeting. If you are signed up as a=
+ member of CCC (it&rsquo;s free!) you should receive updates and links by ema=
+il.</span></div>
+            </td>
+        </tr>
+    </tbody>
+</table><table width=3D"100%" style=3D"
+            table-layout: fixed;
+            width: 100%;
+        " role=3D"presentation">
+    <tbody>
+    <tr>
+        <td style=3D"min-width:100%;padding-top:15px; padding-bottom:15px;">
+            <table cellpadding=3D"0" cellspacing=3D"0" align=3D"center" style=
+=3D"border-top:1px solid #DCD6D1;border-collapse:collapse; width:100%">
+                <tbody>
+                    <tr>
+                        <td>
+                            <span></span>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </td>
+    </tr>
+    </tbody>
+</table><table class=3D"container" align=3D"center" cellpadding=3D"0" cellspa=
+cing=3D"0" width=3D"100%" style=3D"margin-bottom: 5px;margin-top: 5px;" role=
+=3D"presentation" bgcolor>
+    <tbody>
+        <tr>
+            <td align=3D"center" class=3D"hero" style=3D"border-collapse: col=
+lapse; border-spacing: 0px; margin: 0px; padding: 0px;" valign=3D"top">
+                <img src=3D"https://gallery.eocampaign1.com/7f9f9264-2f02-11e=
+e-b188-f797516f7b61%2F1691607249253-Screenshot+2023-08-09+at+18.16.43.png" wi=
+dth=3D"490" style=3D"width: 86%; max-width: 100%; object-fit: cover; padding:=
+ 0px; outline: currentcolor; border: medium; display: block;" alt=3D"Cleopatr=
+a's needle">
+            </td>
+        </tr>
+    </tbody>
+</table><table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" alig=
+n=3D"center" width=3D"100%" bgcolor>
+    <tbody><tr>
+        <td width=3D"100%" style=3D"text-decoration: none;padding-top: 15px; =
+padding-bottom: 15px;" class=3D"container text-block fr-inner"><h1 style=3D"m=
+argin-top:0; margin-bottom:0; font-size: 26px; line-height: 34px;">Just for f=
+un (the answer)</h1></td>
+    </tr>
+</tbody></table><table role=3D"presentation" cellspacing=3D"0" cellpadding=3D=
+"0" align=3D"center" width=3D"100%" bgcolor>
+    <tbody>
+        <tr>
+            <td class=3D"container" style=3D"padding-top: 15px; padding-botto=
+m: 15px;">
+                <div class=3D"text-block fr-inner"><span style=3D"font-size: =
+11pt; font-family: Raleway, sans-serif; font-variant-ligatures: normal; font-=
+variant-alternates: normal; font-variant-numeric: normal; font-variant-east-a=
+sian: normal; font-variant-position: normal; vertical-align: baseline; white-=
+space: pre-wrap;">Ipswich engineer&nbsp;</span><a href=3D"https://eocampaign1=
+.us1.list-manage.com/track/click?u=3Da6ea76aa3b29810f8df47e234&amp;id=3Dce78a=
+d12a1&amp;e=3D31ec1abae1" style=3D"text-decoration: none;" target=3D"_blank">=
+<span style=3D"font-size: 11pt; font-family: Raleway, sans-serif; color: rgb(=
+17, 85, 204); font-variant-ligatures: normal; font-variant-alternates: normal=
+; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant=
+-position: normal; text-decoration: underline; text-decoration-skip-ink: none=
+; vertical-align: baseline; white-space: pre-wrap;">George Double</span></a><=
+span style=3D"font-size: 11pt; font-family: Raleway, sans-serif; font-variant=
+-ligatures: normal; font-variant-alternates: normal; font-variant-numeric: no=
+rmal; font-variant-east-asian: normal; font-variant-position: normal; vertica=
+l-align: baseline; white-space: pre-wrap;">&nbsp;(1840-1916) built Boxted bri=
+dge, known to locals as the Green Bridge. He was the foreman of the team that=
+&nbsp;</span><a href=3D"https://en.wikipedia.org/wiki/Cleopatra's_Needle%2C_L=
+ondon" style=3D"text-decoration: none;" target=3D"_blank"><span style=3D"font=
+-size: 11pt; font-family: Raleway, sans-serif; color: rgb(17, 85, 204); font-=
+variant-ligatures: normal; font-variant-alternates: normal; font-variant-nume=
+ric: normal; font-variant-east-asian: normal; font-variant-position: normal; =
+text-decoration: underline; text-decoration-skip-ink: none; vertical-align: b=
+aseline; white-space: pre-wrap;">raised Cleopatra&rsquo;s Needle</span></a><s=
+pan style=3D"font-size: 11pt; font-family: Raleway, sans-serif; font-variant-=
+ligatures: normal; font-variant-alternates: normal; font-variant-numeric: nor=
+mal; font-variant-east-asian: normal; font-variant-position: normal; vertical=
+-align: baseline; white-space: pre-wrap;">&nbsp;on the Embankment in London i=
+n 1878, 19 years before working at Boxted.&nbsp;</span></div>
+            </td>
+        </tr>
+    </tbody>
+</table><table width=3D"100%" style=3D"
+            table-layout: fixed;
+            width: 100%;
+        " role=3D"presentation">
+    <tbody>
+    <tr>
+        <td style=3D"min-width:100%;padding-top:15px; padding-bottom:15px;">
+            <table cellpadding=3D"0" cellspacing=3D"0" align=3D"center" style=
+=3D"border-top:1px solid #DCD6D1;border-collapse:collapse; width:100%">
+                <tbody>
+                    <tr>
+                        <td>
+                            <span></span>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </td>
+    </tr>
+    </tbody>
+</table>
+                                                                    <table ro=
+le=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" class=
+=3D"container" bgcolor>
+                                                                        <tbod=
+y><tr>
+                                                                            <=
+td valign=3D"top" align=3D"center" style=3D"padding-bottom: 10px">
+                                                                             =
+   <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" align=3D"=
+center" style=3D"border-radius: 21px; background-color: rgb(4, 156, 228); wid=
+th: 70%; border-collapse: separate !important; border: 5px rgb(153, 153, 153)=
+;" class=3D"eo-button" width=3D"399" bgcolor=3D"rgb(4, 156, 228)">
+                                                                             =
+       <tbody>
+                                                                             =
+       <tr>
+                                                                             =
+           <td align=3D"center" valign=3D"middle" style=3D"mso-line-height-ru=
+le: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;">
+                                                                             =
+               <a href=3D"https://eocampaign1.us1.list-manage.com/track/click=
+?u=3Da6ea76aa3b29810f8df47e234&amp;id=3D1ba829cb2d&amp;e=3D31ec1abae1" target=
+=3D"_blank" style=3D'font-weight: bold; font-size: 18px; padding: 18px; lette=
+r-spacing: -0.5px; line-height: 100%; text-align: center; text-decoration: no=
+ne; color: rgb(255, 255, 255); display: block; font-family: Arial, "Helvetica=
+ Neue", Helvetica, sans-serif;' title=3D"Become a member today &ndash; it's f=
+ree">Become a member today &ndash; it's free</a>
+                                                                             =
+           </td>
+                                                                             =
+       </tr>
+                                                                             =
+       </tbody>
+                                                                             =
+   </table>
+                                                                            <=
+/td>
+                                                                        </tr>
+                                                                    </tbody><=
+/table><table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" align=
+=3D"center" width=3D"100%" bgcolor>
+    <tbody>
+        <tr>
+            <td align=3D"center" valign=3D"top" style=3D"padding-top: 5px; pa=
+dding-bottom: 5px;">
+                <table class=3D"social-links-container" align=3D"center" cell=
+padding=3D"0" cellspacing=3D"0" style=3D"border-collapse: collapse;" role=3D"=
+presentation">
+                    <tbody>
+                        <tr><td class=3D"social-link-container" align=3D"cent=
+er" valign=3D"middle" width=3D"48" style=3D"padding: 5px;">
+    <a href=3D"https://eocampaign1.us1.list-manage.com/track/click?u=3Da6ea76=
+aa3b29810f8df47e234&amp;id=3Df534e2a4c2&amp;e=3D31ec1abae1" target=3D"_blank">
+        <img src=3D"https://gallery.eomail1.com/tentacles/icons/v1/social-blo=
+ck/square-facebook.png" style=3D"display: block; border: 0; height: auto; out=
+line: none; text-decoration: none; -ms-interpolation-mode: bicubic;" height=
+=3D"48" width=3D"48" alt=3D"facebook social link">
+    </a>
+</td><td class=3D"social-link-container" align=3D"center" valign=3D"middle" w=
+idth=3D"48" style=3D"padding: 5px;">
+    <a href=3D"https://eocampaign1.us1.list-manage.com/track/click?u=3Da6ea76=
+aa3b29810f8df47e234&amp;id=3Df3df1d7f40&amp;e=3D31ec1abae1" target=3D"_blank">
+        <img src=3D"https://gallery.eomail1.com/tentacles/icons/v1/social-blo=
+ck/square-twitter.png" style=3D"display: block; border: 0; height: auto; outl=
+ine: none; text-decoration: none; -ms-interpolation-mode: bicubic;" height=3D=
+"48" width=3D"48" alt=3D"twitter social link">
+    </a>
+</td></tr>
+                    </tbody>
+                </table>
+            </td>
+        </tr>
+    </tbody>
+</table>
+                                                                </td>
+                                                            </tr>
+                                                        </tbody>
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </td>
+                            </tr>
+                           =20
+                            <tr style=3D"background: none;">
+                                <td class=3D"container" bgcolor>
+                                    <table role=3D"presentation" cellspacing=
+=3D"0" cellpadding=3D"0" align=3D"center" width=3D"100%">
+                                        <tbody>
+                                            <tr>
+                                                <td>
+                                                    <table role=3D"presentati=
+on" cellspacing=3D"0" cellpadding=3D"0" align=3D"center" width=3D"100%" style=
+=3D"position: static;" bgcolor>
+                                                        <tbody>
+                                                            <tr>
+                                                                <td class=3D"=
+container" style=3D"padding-top: 20px;padding-bottom: 10px;">
+                                                                    <div clas=
+s=3D"text-block fr-inner" style=3D"font-size: 11px; text-align: center; color=
+: #313638"><span>You received this email because you subscribed to our list. =
+You can <a href=3D"https://eocampaign1.us1.list-manage.com/track/click?u=3Da6=
+ea76aa3b29810f8df47e234&amp;id=3D2d8a8e2774&amp;e=3D31ec1abae1" style=3D"colo=
+r:inherit!important;">unsubscribe</a> at any time.</span>
+                                                                        <span=
+><br>https://eocampaign1.com/unsubscribe/dummy?p=3Dd7f6f1b6-36d0-11ee-a8e5-67=
+4e0ff41d29&amp;pt=3Dcampaign&amp;t=3D1790939441&amp;s=3Dc523211de51d3b8df0dc9=
+c67b17dd611e937d4c75ac92449d9aaf330d2c978b9 </span><br><span>80 Mile End Road=
+<br>Colchester<br>CO4 5BY<br>United Kingdom<br></span></div>
+                                                                </td>
+                                                            </tr>
+                                                        </tbody>
+                                                    </table>
+                                                    <table role=3D"presentati=
+on" class=3D"container" align=3D"center" cellpadding=3D"0" cellspacing=3D"0" =
+width=3D"100%" style=3D"margin-bottom: 10px;margin-top: 0px;">
+                                                        <tbody>
+                                                           <tr>
+                                                              <td align=3D"ce=
+nter" class=3D"hero" style=3D"border-collapse: collapse; border-spacing: 0; m=
+argin: 0;padding: 0;" valign=3D"top">
+                                                                 <a href=3D"h=
+ttps://eocampaign1.us1.list-manage.com/track/click?u=3Da6ea76aa3b29810f8df47e=
+234&amp;id=3Da2d6827019&amp;e=3D31ec1abae1" style=3D"display: block;">
+                                                                    <img src=
+=3D"https://eogallery1.com/8324eba2-72c3-11ea-a3d0-06b4694bee2a%2F15865362664=
+96-bottom-badge.png" alt=3D"Powered by EmailOctopus" width=3D"150" style=3D"w=
+idth: 150px;object-fit: cover;padding: 0;outline: none;border: none;display: =
+block;">
+                                                                 </a>
+                                                              </td>
+                                                           </tr>
+                                                        </tbody>
+                                                     </table>
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </td>
+                            </tr>
+
+                        </tbody>
+                    </table>
+
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+
+
+
+
+<img src=3D"https://eocampaign1.us1.list-manage.com/track/open.php?u=3Da6ea76=
+aa3b29810f8df47e234&amp;id=3D7c4bc3a770&amp;e=3D31ec1abae1" width=3D"1" heigh=
+t=3D"1" border=3D"0" alt=3D"" style=3D"height:1px !important;width:1px !impor=
+tant;border-width:0 !important;margin:0 !important;padding:0 !important"></bo=
+dy></html>
+

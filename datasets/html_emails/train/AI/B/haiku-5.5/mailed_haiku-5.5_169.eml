@@ -1,0 +1,184 @@
+From: Tidewell Cloud <noreply@tidewellcloud.io>
+To: customer@example.com
+Subject: Reset your password (link expires in 1 hour)
+Date: Fri, 09 Oct 2026 11:20:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3=
+.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns=3D"http://www.w3.org/1999/xhtml">
+  <head>
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8" =
+/>
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D=
+1" />
+    <title>Tidewell Cloud - Password reset</title>
+
+    <style type=3D"text/css">
+    img { max-width: 600px; outline: none; text-decoration: none; -ms-interpo=
+lation-mode: bicubic;}
+    a img { border: none; }
+    table { border-collapse: collapse !important; }
+    td {
+      font-family: Arial, sans-serif;
+      color: #5e5e5e;
+      font-size: 16px;
+      text-align: left;
+    }
+    body {
+      -webkit-font-smoothing:antialiased;
+      -webkit-text-size-adjust:none;
+      width: 100%;
+      height: 100%;
+      color: #5e5e5e;
+      font-weight: 400;
+      font-size: 16px;
+    }
+    h1 { margin: 10px 0; }
+    a { color: #2b6cb0; text-decoration: none; }
+    .header { color: #1f2a37; font-size: 24px; }
+    .force-full-width { width: 100% !important; }
+    .logo { text-align: left; padding-left: 30px; }
+    .icons { text-align: right; padding-right: 30px; }
+    .header-text { text-align: left; padding-right: 30px; padding-left: 20px;=
+ }
+    .step-center { text-align: center; font-size: 14px; }
+    </style>
+
+    <style type=3D"text/css" media=3D"only screen and (max-width: 599px)">
+      @media only screen and (max-width: 599px) {
+        table[class*=3D"w320"] { width: 320px !important; }
+        td[class*=3D"icons"] { display: block !important; text-align: center =
+!important; padding: 0 !important; }
+        td[class*=3D"logo"] { display: block !important; text-align: center !=
+important; padding: 0 !important; }
+        td[class*=3D"header-text"] { display: block !important; text-align: c=
+enter !important; padding: 0 25px !important; padding-bottom: 25px !important=
+; }
+      }
+    </style>
+  </head>
+  <body offset=3D"0" class=3D"body" style=3D"padding:0; margin:0; display:blo=
+ck; background:#ffffff; -webkit-text-size-adjust:none" bgcolor=3D"#ffffff">
+  <table align=3D"center" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" =
+height=3D"100%">
+    <tr>
+      <td align=3D"center" valign=3D"top" style=3D"background-color:#ffffff" =
+width=3D"100%">
+      <center>
+        <table cellspacing=3D"0" cellpadding=3D"0" width=3D"600" class=3D"w32=
+0">
+          <tr>
+            <td align=3D"center" valign=3D"top" style=3D"background-color: #e=
+bebeb;">
+
+              <table class=3D"force-full-width" cellspacing=3D"0" cellpadding=
+=3D"0" bgcolor=3D"#1f2a37">
+                <tr>
+                  <td style=3D"background-color:#1f2a37" class=3D"logo">
+                    <br>
+                    <a href=3D"#"><img src=3D"https://tidewellcloud.io/img/lo=
+go-wave.png" alt=3D"Tidewell Cloud" width=3D"150" height=3D"40"></a>
+                  </td>
+                  <td class=3D"icons">
+                    <br>
+                    <a href=3D"#"><img src=3D"https://tidewellcloud.io/img/ic=
+o-help.png" alt=3D"help" width=3D"28" height=3D"28"></a>
+                    <a href=3D"#"><img src=3D"https://tidewellcloud.io/img/ic=
+o-status.png" alt=3D"status" width=3D"28" height=3D"28"></a>
+                  </td>
+                </tr>
+              </table>
+
+              <table cellspacing=3D"0" cellpadding=3D"0" class=3D"force-full-=
+width" bgcolor=3D"#1f2a37">
+                <tr>
+                  <td style=3D"color: #ffffff;" class=3D"header-text">
+                    <br>
+                    <span style=3D"font-size: 24px;">Password reset request</=
+span><br>
+                    We received a request to reset the password for your Tide=
+well Cloud account. Use the button below to choose a new password.
+                    <br>
+                  </td>
+                </tr>
+              </table>
+
+              <table class=3D"force-full-width" cellspacing=3D"0" cellpadding=
+=3D"0" bgcolor=3D"#ebebeb">
+                <tr>
+                  <td style=3D"padding:30px 30px 0; text-align:center;">
+                    <table cellspacing=3D"0" cellpadding=3D"0" width=3D"100%">
+                      <tr>
+                        <td align=3D"center">
+                          <a href=3D"https://u25975977.ct.sendgrid.net/ls/cli=
+ck?upn=3D9DSNpJPS1N5yimYPwZZD8cbICyfpMU8nZV3bgHieqKKZxv3i7AHWe6B3zkHylky5rtza=
+NRaDaDJokZK-0Gx9z0mAD8qu-njUSAxUFewlzY-i0gEFNj86Zbt_Nb8u0GjaRdFl19jwF4CQChtx5=
+mJ2SFOF1tFwf4vM1mkR3uDgX_diJX-ekJjt" style=3D"background-color:#2b6cb0;color:=
+#ffffff;display:inline-block;font-family:Arial, sans-serif;font-size:15px;fon=
+t-weight:bold;line-height:20px;text-align:center;text-decoration:none;padding=
+:12px 28px;border-radius:4px;">Set a new password</a>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+                <tr>
+                  <td style=3D"padding: 25px 30px 30px; text-align:center; fo=
+nt-size:14px; line-height:20px;">
+                    This link expires in 1 hour. If the button does not work,=
+ copy this address into your browser:<br>
+                    https://tidewellcloud.io/reset?token=3DREDACTED
+                  </td>
+                </tr>
+              </table>
+
+              <table cellspacing=3D"0" cellpadding=3D"30" width=3D"100%">
+                <tr>
+                  <td style=3D"text-align:center; font-size:14px;">
+                    Did not request this? You can safely ignore this email. Y=
+our password will stay the same.<br />
+                    <b>Tidewell Cloud Security</b>
+                  </td>
+                </tr>
+              </table>
+
+              <table class=3D"force-full-width" cellspacing=3D"0" cellpadding=
+=3D"20" bgcolor=3D"#2b6cb0">
+                <tr>
+                  <td style=3D"background-color:#2b6cb0; color:#ffffff; font-=
+size: 14px; text-align: center;">
+                    &copy; 2026 Tidewell Cloud Ltd. All rights reserved. 12 L=
+ighthouse Quay, Cork, Ireland
+                  </td>
+                </tr>
+              </table>
+
+            </td>
+          </tr>
+        </table>
+      </center>
+      </td>
+    </tr>
+  </table>
+  <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=
+=3D"0" border=3D"0"><tr><td align=3D"center" style=3D"padding:20px;font-famil=
+y:Arial,sans-serif;font-size:11px;line-height:150%;color:#8a8a8a">You receive=
+d this email because you subscribed to tidewellcloud.<br><a href=3D"https://u=
+25975977.ct.sendgrid.net/ls/click?upn=3DaGL4nuez1qK5NQZxB52i9Cq560d1yQiE0g2U8=
+Lj0GC1ZFF8V1kITCR959_UrJRD0jy4LNvyWeKqIIPaxSX_htp9wQjYnaD40AuLaCdMB-Glu3bWOOp=
+b0n7a_AAkEqMev8ULxTfiZV5UUO8MWBtjb_aRYhRO9AKogZad3Wo0iRyk4WZcvLLVW" style=3D"=
+color:#8a8a8a">Unsubscribe</a> | <a href=3D"https://u25975977.ct.sendgrid.net=
+/ls/click?upn=3D7lkLBDX5Q6QUHYcXyIx1cVyEuN3ZWgo7OeKnLcy1CN4HQnrXpE5hvuAcLLBiu=
+kzJPQ4df8xRZX-qFhWA1S5z4jVngKmEZ-69W-UzqqIX9B7k18OQ5pqdNQHduJMArW5ZJpEXX-I2Yb=
+92DkMpEPeKgKLH7Jx6g5rUMIRt90ihQG6u8Jh6OlFp" style=3D"color:#8a8a8a">Manage pr=
+eferences</a></td></tr></table><img src=3D"https://u25975977.ct.sendgrid.net/=
+wf/open?upn=3DGWaE5vdDO0ocV_96a8TdnyBwPY59MYFl99iZx0040iZDCYApEbzs0qM1MdGZYUJ=
+-5dOCYMIFGRKnqn7WvgejwFGubducTFXPdKTZ21fekvBylOrMbIpO6PIs721lw95zECEQ3NtclIGP=
+5YWk1wUg1KibBjNi-Fx0VrBG2VUK2iqhCJ06w3HMgjwoMAQBRHxR3q2a_kFK6QjFGf7IlOcVrHgSO=
+I1S" width=3D"1" height=3D"1" border=3D"0" alt=3D"" style=3D"height:1px !impo=
+rtant;width:1px !important;border-width:0 !important;margin:0 !important;padd=
+ing:0 !important"></body>
+</html>

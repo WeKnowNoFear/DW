@@ -1,0 +1,87 @@
+From: Halvorsen Vault <noreply@halvorsenvault.com>
+To: customer@example.com
+Subject: Your Halvorsen Vault sign-in code: 482915
+Date: Sat, 10 Oct 2026 14:21:37 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Halvorsen Vault sign-in code</title>
+    <style type="text/css">
+        body, table, td, p, a { -webkit-text-size-adjust:100%; -ms-text-size-adjust:100%; }
+        table, td { mso-table-lspace:0pt; mso-table-rspace:0pt; }
+        img { -ms-interpolation-mode:bicubic; border:0; outline:none; text-decoration:none; }
+        table { border-collapse:collapse !important; }
+        body { margin:0; padding:0; width:100% !important; background-color:#F2F4F7; }
+        .container { width:520px; background-color:#FFFFFF; border:1px solid #DCE1E8; }
+        .code { font-family:'Courier New', Courier, monospace; font-size:34px; font-weight:bold; letter-spacing:8px; color:#0F2B46; }
+        @media only screen and (max-width: 480px) {
+            .container { width:100% !important; }
+            .code { font-size:28px !important; letter-spacing:6px !important; }
+            .pad { padding:20px !important; }
+        }
+    </style>
+</head>
+<body leftmargin="0" topmargin="0" marginwidth="0" marginheight="0">
+<table width="100%" border="0" cellpadding="0" cellspacing="0" bgcolor="#F2F4F7">
+    <tr>
+        <td align="center" valign="top" style="padding:24px 10px;">
+            <table class="container" width="520" border="0" cellpadding="0" cellspacing="0">
+                <tr>
+                    <td class="pad" align="left" valign="middle" style="background-color:#0F2B46; padding:18px 28px;">
+                        <table border="0" cellpadding="0" cellspacing="0">
+                            <tr>
+                                <td valign="middle" style="padding-right:10px;">
+                                    <img src="https://assets.halvorsenvault.com/brand/mark-32.png" width="28" height="28" alt="" style="display:block;" />
+                                </td>
+                                <td valign="middle" style="color:#FFFFFF; font-family:Helvetica, Arial, sans-serif; font-size:18px; font-weight:bold;">Halvorsen Vault</td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="pad" align="left" valign="top" style="padding:32px 28px 8px 28px; color:#2A3440; font-family:Helvetica, Arial, sans-serif; font-size:15px; line-height:150%;">
+                        <h1 style="margin:0 0 14px 0; font-family:Helvetica, Arial, sans-serif; font-size:22px; line-height:120%; color:#16222E;">Confirm it's you</h1>
+                        Someone is trying to sign in to your Halvorsen Vault account. Enter this code on the sign-in page to continue:
+                    </td>
+                </tr>
+                <tr>
+                    <td align="center" valign="middle" style="padding:20px 28px;">
+                        <table border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color:#F5F8FB; border:1px dashed #9FB3C8;">
+                            <tr>
+                                <td align="center" valign="middle" style="padding:20px 10px;">
+                                    <span class="code">482 915</span>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="pad" align="left" valign="top" style="padding:0 28px 24px 28px; color:#2A3440; font-family:Helvetica, Arial, sans-serif; font-size:14px; line-height:150%;">
+                        This code expires in <strong>10 minutes</strong>. Do not share it with anyone. Our team will never ask you for this code by phone, chat or email.
+                        <br /><br />
+                        <span style="color:#5A6B7D;">Request time: 10 Oct 2026, 17:21 MSK<br />Device: Chrome on Windows</span>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="pad" align="left" valign="top" style="padding:0 28px 28px 28px; color:#2A3440; font-family:Helvetica, Arial, sans-serif; font-size:14px; line-height:150%;">
+                        If you did not try to sign in, you can ignore this email. Your account is safe and no changes were made. If you keep getting these messages, <a href="https://halvorsenvault.com/security/review" style="color:#1D5A8C;">review your security settings</a>.
+                    </td>
+                </tr>
+                <tr>
+                    <td align="left" valign="top" class="pad" style="background-color:#F5F8FB; border-top:1px solid #DCE1E8; padding:18px 28px; color:#7A8794; font-family:Helvetica, Arial, sans-serif; font-size:12px; line-height:150%;">
+                        Halvorsen Vault Inc., 1200 Quarry Road, Suite 400, Austin, TX 78701<br />
+                        <a href="https://halvorsenvault.com/help" style="color:#5A6B7D;">Help centre</a> &nbsp;|&nbsp; <a href="https://halvorsenvault.com/privacy" style="color:#5A6B7D;">Privacy</a>
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+</table>
+</body>
+</html>

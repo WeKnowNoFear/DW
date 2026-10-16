@@ -1,0 +1,313 @@
+From: newsletter@raw.githubusercontent.com
+Subject:
+X-Source-URL: =?utf-8?q?https=3A//raw=2Egithubusercontent=2Ecom/sendwithus/t?=
+ =?utf-8?q?emplates/5b250273e8344328fe3062f5cc254067858b6ba0/templates/cerbe?=
+ =?utf-8?q?rus/fluid=2Ehtml?=
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3=
+.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns=3D"http://www.w3.org/1999/xhtml">
+<head>
+	<meta charset=3D"utf-8"> <!-- utf-8 works for most cases -->
+	<meta name=3D"viewport" content=3D"width=3Ddevice-width"> <!-- Forcing initi=
+al-scale shouldn't be necessary -->
+	<meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge"> <!-- Use the lat=
+est (edge) version of IE rendering engine -->
+	<title></title> <!-- The title tag shows in email notifications, like Androi=
+d 4.4. -->
+
+	<!-- Web Font / @font-face : BEGIN -->
+	<!-- NOTE: If web fonts are not required, lines 9 - 26 can be safely removed=
+. -->
+=09
+	<!-- Desktop Outlook chokes on web font references and defaults to Times New=
+ Roman, so we force a safe fallback font. -->
+	<!--[if mso]>
+		<style>
+			* {
+				font-family: sans-serif !important;
+			}
+		</style>
+	<![endif]-->
+=09
+	<!-- All other clients get the webfont reference; some will render the font =
+and others will silently fail to the fallbacks. More on that here: http://sty=
+lecampaign.com/blog/2015/02/webfont-support-in-email/ -->
+	<!--[if !mso]><!-->
+		<!-- insert web font reference, eg: <link href=3D'https://fonts.googleapis.=
+com/css?family=3DRoboto:400,700' rel=3D'stylesheet' type=3D'text/css'> -->
+	<!--<![endif]-->
+
+	<!-- Web Font / @font-face : END -->
+=09
+  	<!-- CSS Reset -->
+    <style type=3D"text/css">
+
+		/* What it does: Remove spaces around the email design added by some email =
+clients. */
+		/* Beware: It can remove the padding / margin and add a background color to=
+ the compose a reply window. */
+        html,
+        body {
+	        margin: 0 auto !important;
+            padding: 0 !important;
+            height: 100% !important;
+            width: 100% !important;
+        }
+       =20
+        /* What it does: Stops email clients resizing small text. */
+        * {
+            -ms-text-size-adjust: 100%;
+            -webkit-text-size-adjust: 100%;
+        }
+       =20
+        /* What is does: Centers email on Android 4.4 */
+        div[style*=3D"margin: 16px 0"] {
+            margin:0 !important;
+        }
+       =20
+        /* What it does: Stops Outlook from adding extra spacing to tables. */
+        table,
+        td {
+            mso-table-lspace: 0pt !important;
+            mso-table-rspace: 0pt !important;
+        }
+               =20
+        /* What it does: Fixes webkit padding issue. Fix for Yahoo mail table=
+ alignment bug. Applies table-layout to the first 2 tables then removes for a=
+nything nested deeper. */
+        table {
+            border-spacing: 0 !important;
+            border-collapse: collapse !important;
+            table-layout: fixed !important;
+            Margin: 0 auto !important;
+        }
+        table table table {
+            table-layout: auto;=20
+        }
+       =20
+        /* What it does: Uses a better rendering method when resizing images =
+in IE. */
+        img {
+            -ms-interpolation-mode:bicubic;
+        }
+       =20
+        /* What it does: A work-around for iOS meddling in triggered links. */
+        .mobile-link--footer a,
+        a[x-apple-data-detectors] {
+            color:inherit !important;
+            text-decoration: underline !important;
+        }
+     =20
+    </style>
+   =20
+    <!-- Progressive Enhancements -->
+    <style>
+       =20
+        /* What it does: Hover styles for buttons */
+        .button-td,
+        .button-a {
+            transition: all 100ms ease-in;
+        }
+        .button-td:hover,
+        .button-a:hover {
+            background: #555555 !important;
+            border-color: #555555 !important;
+        }
+
+    </style>
+
+</head>
+<body width=3D"100%" bgcolor=3D"#222222" style=3D"Margin: 0;">
+    <center style=3D"width: 100%; background: #222222;">
+
+        <!-- Visually Hidden Preheader Text : BEGIN -->
+        <div style=3D"display:none;font-size:1px;line-height:1px;max-height:0=
+px;max-width:0px;opacity:0;overflow:hidden;mso-hide:all;font-family: sans-ser=
+if;">
+            (Optional) This text will appear in the inbox preview, but not th=
+e email body.
+        </div>
+        <!-- Visually Hidden Preheader Text : END -->
+
+        <!--   =20
+            Set the email width. Defined in two places:
+            1. max-width for all clients except Desktop Windows Outlook, allo=
+wing the email to squish on narrow but never go wider than 600px.
+            2. MSO tags for Desktop Windows Outlook enforce a 600px width.
+        -->
+        <div style=3D"max-width: 600px; margin: auto;">
+            <!--[if (gte mso 9)|(IE)]>
+            <table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" width=3D"=
+600" align=3D"center">
+            <tr>
+            <td>
+            <![endif]-->
+
+            <!-- Email Header : BEGIN -->
+            <table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" align=3D"=
+center" width=3D"100%" style=3D"max-width: 600px;">
+				<tr>
+					<td style=3D"padding: 20px 0; text-align: center">
+						<img src=3D"http://placehold.it/200x50" width=3D"200" height=3D"50" alt=
+=3D"alt_text" border=3D"0">
+					</td>
+				</tr>
+            </table>
+            <!-- Email Header : END -->
+           =20
+            <!-- Email Body : BEGIN -->
+            <table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" align=3D"=
+center" bgcolor=3D"#ffffff" width=3D"100%" style=3D"max-width: 600px;">
+               =20
+                <!-- Hero Image, Flush : BEGIN -->
+                <tr>
+					<td>
+						<img src=3D"http://placehold.it/600x300" width=3D"600" height=3D"" alt=
+=3D"alt_text" border=3D"0" align=3D"center" style=3D"width: 100%; max-width: =
+600px;">
+					</td>
+                </tr>
+                <!-- Hero Image, Flush : END -->
+
+                <!-- 1 Column Text + Button : BEGIN -->
+                <tr>
+                    <td>
+                        <table cellspacing=3D"0" cellpadding=3D"0" border=3D"=
+0" width=3D"100%">
+                        	<tr>
+	                            <td style=3D"padding: 40px; font-family: sans-se=
+rif; font-size: 15px; mso-height-rule: exactly; line-height: 20px; color: #55=
+5555;">
+	                                Maecenas sed ante pellentesque, posuere leo =
+id, eleifend dolor. Class aptent taciti sociosqu ad litora torquent per conub=
+ia nostra, per inceptos himenaeos. Praesent laoreet malesuada cursus. Maecena=
+s scelerisque congue eros eu posuere. Praesent in felis ut velit pretium lobo=
+rtis rhoncus ut&nbsp;erat.
+	                                <br><br>
+	                                <!-- Button : Begin -->
+	                                <table cellspacing=3D"0" cellpadding=3D"0" b=
+order=3D"0" align=3D"center" style=3D"Margin: auto;">
+	                                    <tr>
+	                                        <td style=3D"border-radius: 3px; bac=
+kground: #222222; text-align: center;" class=3D"button-td">
+	                                            <a href=3D"http://www.google.com=
+" style=3D"background: #222222; border: 15px solid #222222; font-family: sans=
+-serif; font-size: 13px; line-height: 1.1; text-align: center; text-decoratio=
+n: none; display: block; border-radius: 3px; font-weight: bold;" class=3D"but=
+ton-a">
+				                                    &nbsp;&nbsp;&nbsp;&nbsp;<span style=
+=3D"color:#ffffff">A Button</span>&nbsp;&nbsp;&nbsp;&nbsp;
+				                                </a>
+	                                        </td>
+	                                    </tr>
+	                                </table>
+	                                <!-- Button : END -->
+	                                <br>
+	                                Maecenas sed ante pellentesque, posuere leo =
+id, eleifend dolor. Class aptent taciti sociosqu ad litora torquent per conub=
+ia nostra, per inceptos himenaeos. Praesent laoreet malesuada cursus. Maecena=
+s scelerisque congue eros eu posuere. Praesent in felis ut velit pretium lobo=
+rtis rhoncus ut&nbsp;erat.
+	                            </td>
+								</tr>
+                        </table>
+                    </td>
+                </tr>
+                <!-- 1 Column Text + Button : BEGIN -->
+              =20
+                <!-- 2 Even Columns : BEGIN -->
+                <tr>
+                    <td bgcolor=3D"#ffffff" align=3D"center" height=3D"100%" =
+valign=3D"top" width=3D"100%" style=3D"padding-bottom: 40px">
+                        <table border=3D"0" cellpadding=3D"0" cellspacing=3D"=
+0" align=3D"center" width=3D"100%" style=3D"max-width:560px;">
+                            <tr>
+                                <td align=3D"center" valign=3D"top" width=3D"=
+50%">
+                                    <table cellspacing=3D"0" cellpadding=3D"0=
+" border=3D"0" width=3D"100%" style=3D"font-size: 14px;text-align: left;">
+                                        <tr>
+                                            <td style=3D"text-align: center; =
+padding: 0 10px;">
+                                                <img src=3D"http://placehold.=
+it/200" width=3D"200" alt=3D"" style=3D"border: 0;width: 100%;max-width: 200p=
+x;" class=3D"center-on-narrow">
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td style=3D"text-align: center;f=
+ont-family: sans-serif; font-size: 15px; mso-height-rule: exactly; line-heigh=
+t: 20px; color: #555555; padding: 10px 10px 0;" class=3D"stack-column-center">
+                                                Maecenas sed ante pellentesqu=
+e, posuere leo id, eleifend dolor. Class aptent taciti sociosqu ad litora per=
+ conubia nostra, per torquent inceptos&nbsp;himenaeos.=20
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                                <td align=3D"center" valign=3D"top" width=3D"=
+50%">
+                                    <table cellspacing=3D"0" cellpadding=3D"0=
+" border=3D"0" width=3D"100%" style=3D"font-size: 14px;text-align: left;">
+                                        <tr>
+                                            <td style=3D"text-align: center; =
+padding: 0 10px;">
+                                                <img src=3D"http://placehold.=
+it/200" width=3D"200" alt=3D"" style=3D"border: 0;width: 100%;max-width: 200p=
+x;" class=3D"center-on-narrow">
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td style=3D"text-align: center;f=
+ont-family: sans-serif; font-size: 15px; mso-height-rule: exactly; line-heigh=
+t: 20px; color: #555555; padding: 10px 10px 0;" class=3D"stack-column-center">
+                                                Maecenas sed ante pellentesqu=
+e, posuere leo id, eleifend dolor. Class aptent taciti sociosqu ad litora per=
+ conubia nostra, per torquent inceptos&nbsp;himenaeos.=20
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <!-- Two Even Columns : END -->
+
+            </table>
+            <!-- Email Body : END -->
+         =20
+            <!-- Email Footer : BEGIN -->
+            <table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" align=3D"=
+center" width=3D"100%" style=3D"max-width: 680px;">
+                <tr>
+                    <td style=3D"padding: 40px 10px;width: 100%;font-size: 12=
+px; font-family: sans-serif; mso-height-rule: exactly; line-height:18px; text=
+-align: center; color: #888888;">
+                        <webversion style=3D"color:#cccccc; text-decoration:u=
+nderline; font-weight: bold;">View as a Web Page</webversion>
+                        <br><br>
+                        Company Name<br><span class=3D"mobile-link--footer">1=
+23 Fake Street, SpringField, OR, 97477 US</span><br><span class=3D"mobile-lin=
+k--footer">(123) 456-7890</span>
+                        <br><br>
+                        <unsubscribe style=3D"color:#888888; text-decoration:=
+underline;">unsubscribe</unsubscribe>
+                    </td>
+                </tr>
+            </table>
+            <!-- Email Footer : END -->
+
+            <!--[if (gte mso 9)|(IE)]>
+            </td>
+            </tr>
+            </table>
+            <![endif]-->
+        </div>
+    </center>
+</body>
+</html>

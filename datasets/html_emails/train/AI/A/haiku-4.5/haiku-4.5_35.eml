@@ -1,0 +1,98 @@
+From: Hope River Foundation <events@hoperiver.org>
+To: guest@example.com
+Subject: You Are Cordially Invited to Our Annual Gala Dinner
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hope River Foundation Gala</title>
+    <style>
+        body { font-family: 'Garamond', 'Georgia', serif; margin: 0; padding: 0; background: #f5f1e8; }
+        .container { max-width: 700px; margin: 0 auto; background: #ffffff; }
+        .header { background: linear-gradient(135deg, #2c1810 0%, #1a0f08 100%); color: #f5f1e8; padding: 60px 30px; text-align: center; }
+        .header h1 { margin: 0; font-size: 42px; font-weight: 300; letter-spacing: 2px; }
+        .header p { margin: 15px 0 0 0; font-size: 16px; font-style: italic; letter-spacing: 1px; }
+        .invitation { padding: 50px 40px; text-align: center; border-bottom: 2px solid #d4af37; }
+        .invitation-text { font-size: 18px; color: #333; margin: 0 0 30px 0; line-height: 1.8; letter-spacing: 0.5px; }
+        .event-details { background: #f5f1e8; padding: 40px 35px; margin: 30px 0; border-left: 4px solid #d4af37; }
+        .detail-row { margin-bottom: 18px; font-size: 16px; }
+        .detail-label { color: #d4af37; font-weight: 600; display: block; font-size: 12px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 5px; }
+        .detail-value { color: #333; font-size: 16px; }
+        .dress-code { background: #fff8f0; border: 1px solid #d4af37; padding: 20px; margin: 30px 0; text-align: center; }
+        .dress-code-label { font-size: 12px; color: #d4af37; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px; }
+        .dress-code-value { font-size: 18px; color: #333; font-weight: 600; }
+        .button-group { text-align: center; margin: 40px 0; }
+        .rsvp-btn { background: #d4af37; color: #2c1810; padding: 15px 50px; text-decoration: none; display: inline-block; border-radius: 0; font-weight: 600; font-size: 14px; text-transform: uppercase; letter-spacing: 1px; margin: 0 10px; }
+        .rsvp-btn:hover { background: #c9a92d; }
+        .donate-btn { background: transparent; color: #d4af37; padding: 15px 50px; text-decoration: none; display: inline-block; border: 2px solid #d4af37; border-radius: 0; font-weight: 600; font-size: 14px; text-transform: uppercase; letter-spacing: 1px; margin: 0 10px; }
+        .donate-btn:hover { background: #f5f1e8; }
+        .mission { padding: 30px 40px; font-size: 15px; color: #555; line-height: 1.7; }
+        .mission p { margin: 0 0 15px 0; }
+        .footer { background: #2c1810; color: #d4af37; padding: 30px 40px; text-align: center; font-size: 12px; }
+        .footer a { color: #d4af37; text-decoration: none; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Hope River Foundation</h1>
+            <p>Annual Gala Dinner</p>
+        </div>
+
+        <div class="invitation">
+            <p class="invitation-text">
+                You are cordially invited to our<br>
+                <strong>2026 Annual Gala Dinner</strong>
+            </p>
+        </div>
+
+        <div class="event-details">
+            <div class="detail-row">
+                <span class="detail-label">Date</span>
+                <span class="detail-value">Saturday, December 6, 2026</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Time</span>
+                <span class="detail-value">6:30 PM - 11:00 PM</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Location</span>
+                <span class="detail-value">The Grand Ballroom<br>Renaissance Downtown Hotel<br>San Francisco, California</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Menu</span>
+                <span class="detail-value">Five-Course Gourmet Dinner with Wine Pairings</span>
+            </div>
+        </div>
+
+        <div class="dress-code">
+            <div class="dress-code-label">Dress Code</div>
+            <div class="dress-code-value">Black Tie</div>
+        </div>
+
+        <div class="mission">
+            <p>
+                Join us for an elegant evening celebrating the impact we've made together in our community. Proceeds from this year's gala support our water conservation and river restoration initiatives, protecting vital ecosystems for future generations.
+            </p>
+        </div>
+
+        <div class="button-group">
+            <a href="https://hoperiver.org/gala/rsvp" class="rsvp-btn">RSVP</a>
+            <a href="https://hoperiver.org/gala/donate" class="donate-btn">Make a Donation</a>
+        </div>
+
+        <div class="footer">
+            <p style="margin: 0 0 10px 0;">Hope River Foundation | San Francisco, CA</p>
+            <p style="margin: 0;">
+                <a href="https://hoperiver.org">hoperiver.org</a> | <a href="https://hoperiver.org/unsubscribe">Unsubscribe</a>
+            </p>
+        </div>
+    </div>
+</body>
+</html>

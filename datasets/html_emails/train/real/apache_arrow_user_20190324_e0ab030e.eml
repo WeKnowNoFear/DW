@@ -1,0 +1,263 @@
+Return-Path: <user-return-115-archive-asf-public=cust-asf.ponee.io@arrow.apache.org>
+X-Original-To: archive-asf-public@cust-asf.ponee.io
+Delivered-To: archive-asf-public@cust-asf.ponee.io
+Received: from mail.apache.org (hermes.apache.org [140.211.11.3])
+	by mx-eu-01.ponee.io (Postfix) with SMTP id E477718065B
+	for <archive-asf-public@cust-asf.ponee.io>; Sun, 24 Mar 2019 22:02:38 +0100 (CET)
+Received: (qmail 85768 invoked by uid 500); 24 Mar 2019 21:02:38 -0000
+Mailing-List: contact user-help@arrow.apache.org; run by ezmlm
+Precedence: bulk
+List-Help: <mailto:user-help@arrow.apache.org>
+List-Unsubscribe: <mailto:user-unsubscribe@arrow.apache.org>
+List-Post: <mailto:user@arrow.apache.org>
+List-Id: <user.arrow.apache.org>
+Reply-To: user@arrow.apache.org
+Delivered-To: mailing list user@arrow.apache.org
+Received: (qmail 85750 invoked by uid 99); 24 Mar 2019 21:02:38 -0000
+Received: from pnap-us-west-generic-nat.apache.org (HELO spamd4-us-west.apache.org) (209.188.14.142)
+    by apache.org (qpsmtpd/0.29) with ESMTP; Sun, 24 Mar 2019 21:02:38 +0000
+Received: from localhost (localhost [127.0.0.1])
+	by spamd4-us-west.apache.org (ASF Mail Server at spamd4-us-west.apache.org) with ESMTP id 9BB9DC03DE;
+	Sun, 24 Mar 2019 21:02:37 +0000 (UTC)
+X-Virus-Scanned: Debian amavisd-new at spamd4-us-west.apache.org
+X-Spam-Flag: NO
+X-Spam-Score: -0.3
+X-Spam-Level:
+X-Spam-Status: No, score=-0.3 tagged_above=-999 required=6.31
+	tests=[HTML_MESSAGE=2, RCVD_IN_DNSWL_MED=-2.3, SPF_PASS=-0.001,
+	URIBL_BLOCKED=0.001] autolearn=disabled
+Received: from mx1-lw-eu.apache.org ([10.40.0.8])
+	by localhost (spamd4-us-west.apache.org [10.40.0.11]) (amavisd-new, port 10024)
+	with ESMTP id b4ekqyXzIDIN; Sun, 24 Mar 2019 21:02:35 +0000 (UTC)
+Received: from mailservice.tudelft.nl (mailservice.tudelft.nl [130.161.131.5])
+	by mx1-lw-eu.apache.org (ASF Mail Server at mx1-lw-eu.apache.org) with ESMTPS id DC4696113E;
+	Sun, 24 Mar 2019 21:02:34 +0000 (UTC)
+Received: from localhost (localhost [127.0.0.1])
+	by amavis (Postfix) with ESMTP id C8E93400F6;
+	Sun, 24 Mar 2019 22:02:34 +0100 (CET)
+X-Virus-Scanned: amavisd-new at tudelft.nl
+Received: from mailservice.tudelft.nl ([130.161.131.69])
+	by localhost (tudelft.nl [127.0.0.1]) (amavisd-new, port 10026)
+	with ESMTP id 7NqvgCvAAzEb; Sun, 24 Mar 2019 22:02:33 +0100 (CET)
+Received: from SRV219.tudelft.net (srv219.tudelft.net [131.180.6.19])
+	(using TLSv1.2 with cipher ECDHE-RSA-AES256-SHA384 (256/256 bits))
+	(No client certificate requested)
+	by mx1.tudelft.nl (Postfix) with ESMTPS id EE3E7400B6;
+	Sun, 24 Mar 2019 22:02:33 +0100 (CET)
+Received: from SRV216.tudelft.net (131.180.6.16) by SRV219.tudelft.net
+ (131.180.6.19) with Microsoft SMTP Server (version=TLS1_2,
+ cipher=TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA384_P521) id 15.1.1713.5; Sun, 24
+ Mar 2019 22:02:27 +0100
+Received: from SRV216.tudelft.net ([fe80::6c3f:da5b:7e40:4649]) by
+ SRV216.tudelft.net ([fe80::6c3f:da5b:7e40:4649%13]) with mapi id
+ 15.01.1713.004; Sun, 24 Mar 2019 22:02:27 +0100
+From: Tanveer Ahmad - EWI <T.Ahmad@tudelft.nl>
+To: "dev@arrow.apache.org" <dev@arrow.apache.org>
+CC: "user@arrow.apache.org" <user@arrow.apache.org>
+Subject: Re: Java OutOfMemoryException!
+Thread-Topic: Java OutOfMemoryException!
+Thread-Index: AQHU4j2rhkXDQw50FEC8/ovt9KZb2qYaukqAgACKb0s=
+Date: Sun, 24 Mar 2019 21:02:27 +0000
+Message-ID: <e09ca3ce599442219d15f89a0d2d47db@tudelft.nl>
+References: <e893b271386e45c1a3571b9008fc903b@tudelft.nl>,<CABetyBsAT_O8Fcb_UvrWd8Lii8M9tJbLLc2wpM4u=Rv2ycriGw@mail.gmail.com>
+In-Reply-To: <CABetyBsAT_O8Fcb_UvrWd8Lii8M9tJbLLc2wpM4u=Rv2ycriGw@mail.gmail.com>
+Accept-Language: en-US, nl-NL
+Content-Language: en-US
+X-MS-Has-Attach:
+X-MS-TNEF-Correlator:
+Content-Type: multipart/alternative;
+	boundary="_000_e09ca3ce599442219d15f89a0d2d47dbtudelftnl_"
+MIME-Version: 1.0
+
+--_000_e09ca3ce599442219d15f89a0d2d47dbtudelftnl_
+Content-Type: text/plain; charset="us-ascii"
+Content-Transfer-Encoding: quoted-printable
+
+Thanks Razvan.
+
+Increasing the RootAllocator limit resolved the problem.
+
+
+Regards,
+Tanveer Ahmad
+
+________________________________
+From: Razvan Chitu <razvan.m.chitu@gmail.com>
+Sent: Sunday, March 24, 2019 2:44:57 PM
+To: dev@arrow.apache.org
+Cc: user@arrow.apache.org
+Subject: Re: Java OutOfMemoryException!
+
+Hi Tanveer,
+
+The stack trace seems to indicate that you you've breached the limit of the
+allocator used by the ArrowStreamReader, so that's where I'd look first.
+The limit is usually set when constructing an allocator (e.g. new
+RootAllocator(myLimit)) or when getting a child allocator (e.g.
+rootAllocator.newChildAllocator(...)).
+
+Razvan
+
+
+
+On Sun, Mar 24, 2019 at 12:33 PM Tanveer Ahmad - EWI <T.Ahmad@tudelft.nl>
+wrote:
+
+> Hi,
+>
+> I am de-serializing multiple plasma objects in java at the same time,
+> everything is working fine but when the data size increases the following
+> error is being occurred for some threads. Any suggestion where I can
+> increase/change the memory allocation for these processes (I have more
+> memory available)? Is it JVM related or Arrow specific?
+>
+> Exception in thread "Thread-1"
+> org.apache.arrow.memory.OutOfMemoryException: Unable to allocate buffer o=
+f
+> size 634729984 due to memory limit. Current allocation: 0
+>         at
+> org.apache.arrow.memory.BaseAllocator.buffer(BaseAllocator.java:273)
+>         at
+> org.apache.arrow.memory.BaseAllocator.buffer(BaseAllocator.java:249)
+>         at
+> org.apache.arrow.vector.ipc.message.MessageChannelReader.readMessageBody(=
+MessageChannelReader.java:88)
+>         at
+> org.apache.arrow.vector.ipc.message.MessageSerializer.deserializeRecordBa=
+tch(MessageSerializer.java:204)
+>         at
+> org.apache.arrow.vector.ipc.ArrowStreamReader.loadNextBatch(ArrowStreamRe=
+ader.java:116)
+>
+>
+>
+> Thanks.
+>
+>
+> Regards,
+> Tanveer Ahmad
+>
+
+--_000_e09ca3ce599442219d15f89a0d2d47dbtudelftnl_
+Content-Type: text/html; charset="us-ascii"
+Content-Transfer-Encoding: quoted-printable
+
+<html>
+<head>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dus-ascii"=
+>
+<meta name=3D"Generator" content=3D"Microsoft Exchange Server">
+<!-- converted from text --><style><!-- .EmailQuote { margin-left: 1pt; pad=
+ding-left: 4pt; border-left: #800000 2px solid; } --></style>
+</head>
+<body>
+<meta content=3D"text/html; charset=3DUTF-8">
+<style type=3D"text/css" style=3D"">
+<!--
+p
+	{margin-top:0;
+	margin-bottom:0}
+-->
+</style>
+<div dir=3D"ltr">
+<div id=3D"x_divtagdefaultwrapper" dir=3D"ltr" style=3D"font-size:11pt; col=
+or:#000000; font-family:Georgia,serif">
+<p><span style=3D"font-size:9pt">Thanks Razvan. </span><br>
+</p>
+<p><font size=3D"2"><span style=3D"font-size:10pt"><span style=3D"font-size=
+:9pt">Increasing
+</span><span style=3D"font-size:9pt">the </span><span style=3D"font-size:9p=
+t">RootAllocator limit resolved the problem.</span></span></font><span styl=
+e=3D"font-size:9pt">
+</span><br>
+</p>
+<p><br>
+</p>
+<div id=3D"x_Signature">
+<div class=3D"x_BodyFragment"><span style=3D"font-size:9pt"></span><font si=
+ze=3D"2"><span style=3D"font-size:10pt">
+<div class=3D"x_PlainText"><span style=3D"font-size:9pt">Regards,</span><br=
+>
+<span style=3D"font-size:9pt">Tanveer Ahmad</span><br>
+<br>
+</div>
+</span></font></div>
+</div>
+</div>
+<hr tabindex=3D"-1" style=3D"display:inline-block; width:98%">
+<div id=3D"x_divRplyFwdMsg" dir=3D"ltr"><font face=3D"Calibri, sans-serif" =
+color=3D"#000000" style=3D"font-size:11pt"><b>From:</b> Razvan Chitu &lt;ra=
+zvan.m.chitu@gmail.com&gt;<br>
+<b>Sent:</b> Sunday, March 24, 2019 2:44:57 PM<br>
+<b>To:</b> dev@arrow.apache.org<br>
+<b>Cc:</b> user@arrow.apache.org<br>
+<b>Subject:</b> Re: Java OutOfMemoryException!</font>
+<div>&nbsp;</div>
+</div>
+</div>
+<font size=3D"2"><span style=3D"font-size:10pt;">
+<div class=3D"PlainText">Hi Tanveer,<br>
+<br>
+The stack trace seems to indicate that you you've breached the limit of the=
+<br>
+allocator used by the ArrowStreamReader, so that's where I'd look first.<br=
+>
+The limit is usually set when constructing an allocator (e.g. new<br>
+RootAllocator(myLimit)) or when getting a child allocator (e.g.<br>
+rootAllocator.newChildAllocator(...)).<br>
+<br>
+Razvan<br>
+<br>
+<br>
+<br>
+On Sun, Mar 24, 2019 at 12:33 PM Tanveer Ahmad - EWI &lt;T.Ahmad@tudelft.nl=
+&gt;<br>
+wrote:<br>
+<br>
+&gt; Hi,<br>
+&gt;<br>
+&gt; I am de-serializing multiple plasma objects in java at the same time,<=
+br>
+&gt; everything is working fine but when the data size increases the follow=
+ing<br>
+&gt; error is being occurred for some threads. Any suggestion where I can<b=
+r>
+&gt; increase/change the memory allocation for these processes (I have more=
+<br>
+&gt; memory available)? Is it JVM related or Arrow specific?<br>
+&gt;<br>
+&gt; Exception in thread &quot;Thread-1&quot;<br>
+&gt; org.apache.arrow.memory.OutOfMemoryException: Unable to allocate buffe=
+r of<br>
+&gt; size 634729984 due to memory limit. Current allocation: 0<br>
+&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; at<br>
+&gt; org.apache.arrow.memory.BaseAllocator.buffer(BaseAllocator.java:273)<b=
+r>
+&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; at<br>
+&gt; org.apache.arrow.memory.BaseAllocator.buffer(BaseAllocator.java:249)<b=
+r>
+&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; at<br>
+&gt; org.apache.arrow.vector.ipc.message.MessageChannelReader.readMessageBo=
+dy(MessageChannelReader.java:88)<br>
+&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; at<br>
+&gt; org.apache.arrow.vector.ipc.message.MessageSerializer.deserializeRecor=
+dBatch(MessageSerializer.java:204)<br>
+&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; at<br>
+&gt; org.apache.arrow.vector.ipc.ArrowStreamReader.loadNextBatch(ArrowStrea=
+mReader.java:116)<br>
+&gt;<br>
+&gt;<br>
+&gt;<br>
+&gt; Thanks.<br>
+&gt;<br>
+&gt;<br>
+&gt; Regards,<br>
+&gt; Tanveer Ahmad<br>
+&gt;<br>
+</div>
+</span></font>
+</body>
+</html>
+
+--_000_e09ca3ce599442219d15f89a0d2d47dbtudelftnl_--
+

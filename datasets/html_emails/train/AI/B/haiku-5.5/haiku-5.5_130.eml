@@ -1,0 +1,98 @@
+From: Meridian Travel Circle <membership@meridiantc.org>
+To: customer@example.com
+Subject: Your account will be deleted in 30 days due to inactivity
+Date: Mon, 05 Oct 2026 09:30:14 +0200
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>Your Meridian Travel Circle account</title>
+  <style type="text/css">
+body { margin: 0; padding: 0; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; }
+table { border-spacing: 0; }
+table td { border-collapse: collapse; }
+table { mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
+img { -ms-interpolation-mode: bicubic; }
+@media screen and (max-width: 599px) {
+  .force-row, .container { width: 100% !important; max-width: 100% !important; }
+}
+@media screen and (max-width: 400px) {
+  .container-padding { padding-left: 12px !important; padding-right: 12px !important; }
+}
+  </style>
+</head>
+<body style="margin:0; padding:0;" bgcolor="#F0F0F0" leftmargin="0" topmargin="0" marginwidth="0" marginheight="0">
+<table border="0" width="100%" height="100%" cellpadding="0" cellspacing="0" bgcolor="#F0F0F0">
+  <tr>
+    <td align="center" valign="top" bgcolor="#F0F0F0" style="background-color: #F0F0F0;">
+      <br>
+      <table border="0" width="600" cellpadding="0" cellspacing="0" class="container" style="width:600px;max-width:600px">
+        <tr>
+          <td class="container-padding header" align="left" style="font-family:Helvetica, Arial, sans-serif;font-size:24px;font-weight:bold;padding-bottom:12px;color:#1B6E7A;padding-left:24px;padding-right:24px">
+            Meridian Travel Circle
+          </td>
+        </tr>
+        <tr>
+          <td class="container-padding content" align="left" style="padding-left:24px;padding-right:24px;padding-top:12px;padding-bottom:12px;background-color:#ffffff">
+            <br>
+            <div class="title" style="font-family:Helvetica, Arial, sans-serif;font-size:18px;font-weight:600;color:#374550">Your account is scheduled for deletion</div>
+            <br>
+            <div class="body-text" style="font-family:Helvetica, Arial, sans-serif;font-size:14px;line-height:20px;text-align:left;color:#333333">
+              Hello Lena,
+              <br><br>
+              We haven't seen you log in to your Meridian Travel Circle account since March 2025. To keep our member directory accurate, inactive accounts are closed automatically.
+              <br><br>
+              <strong>Your account will be deleted on November 4, 2026</strong> unless you sign in before then. Your saved itineraries, trip photos and membership history will be removed at that time.
+              <br><br>
+            </div>
+            <table width="100%" border="0" cellpadding="0" cellspacing="0" style="background-color:#F4F7F8;border:1px solid #D6E2E5;">
+              <tr>
+                <td style="padding:14px 18px;font-family:Helvetica, Arial, sans-serif;font-size:14px;line-height:20px;color:#333333;">
+                  <strong>Member ID:</strong> MTC-448201<br>
+                  <strong>Membership tier:</strong> Explorer<br>
+                  <strong>Last sign-in:</strong> March 14, 2025
+                </td>
+              </tr>
+            </table>
+            <br>
+            <table border="0" cellpadding="0" cellspacing="0" align="left" role="presentation">
+              <tr>
+                <td align="center" bgcolor="#1B6E7A" style="padding:12px 24px;border-radius:4px;">
+                  <a href="https://meridiantc.org/account/keep-active" target="_blank" style="font-family:Helvetica, Arial, sans-serif;font-size:15px;font-weight:bold;color:#FFFFFF;text-decoration:none;">Keep my account</a>
+                </td>
+              </tr>
+            </table>
+            <br><br><br>
+            <div class="body-text" style="font-family:Helvetica, Arial, sans-serif;font-size:14px;line-height:20px;text-align:left;color:#333333">
+              <br>
+              If you have questions, reply to this email or <a href="https://meridiantc.org/contact" style="color:#1B6E7A;">contact member services</a>. We're happy to help you reactivate your account or download your data before it is removed.
+              <br><br>
+              Warm regards,<br>
+              Meridian Travel Circle Membership Team
+            </div>
+            <br>
+          </td>
+        </tr>
+        <tr>
+          <td class="container-padding footer-text" align="left" style="font-family:Helvetica, Arial, sans-serif;font-size:12px;line-height:16px;color:#aaaaaa;padding-left:24px;padding-right:24px">
+            <br>
+            You are receiving this email because you have a Meridian Travel Circle account. Update your <a href="https://meridiantc.org/account/preferences" style="color:#aaaaaa">notification preferences</a> at any time.
+            <br><br>
+            <strong>Meridian Travel Circle e.V.</strong><br>
+            Kaiserstrasse 22, 60311 Frankfurt am Main, Germany<br>
+            <a href="https://meridiantc.org" style="color:#aaaaaa">www.meridiantc.org</a>
+            <br><br>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+</body>
+</html>

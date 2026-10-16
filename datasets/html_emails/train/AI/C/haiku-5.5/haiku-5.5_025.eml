@@ -1,0 +1,82 @@
+From: Lurikai <noreply@lurikai.com>
+To: customer@example.com
+Subject: Your Lurikai password was changed
+Date: Sat, 10 Oct 2026 13:30:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!doctype html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>Your Lurikai password was changed</title>
+  <style type="text/css">
+    body, table, td, a { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
+    table, td { mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
+    img { -ms-interpolation-mode: bicubic; border: 0; outline: none; text-decoration: none; }
+    body { margin: 0 !important; padding: 0 !important; width: 100% !important; background-color: #f2f2f2; }
+    @media only screen and (max-width: 600px) {
+      .container { width: 100% !important; }
+      .padded { padding-left: 20px !important; padding-right: 20px !important; }
+    }
+  </style>
+</head>
+<body style="margin:0; padding:0; background-color:#f2f2f2;">
+  <div style="display:none; max-height:0; overflow:hidden; opacity:0; color:transparent;">
+    The password for your Lurikai account was changed. If this was not you, contact us.
+  </div>
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f2f2f2;">
+    <tr>
+      <td align="center" style="padding:32px 12px;">
+        <table role="presentation" class="container" width="560" cellpadding="0" cellspacing="0" border="0" style="width:560px; max-width:560px; background-color:#ffffff; border-radius:8px;">
+          <tr>
+            <td class="padded" style="padding:28px 40px 12px 40px; font-family:Helvetica, Arial, sans-serif; font-size:20px; font-weight:bold; color:#111111;">
+              Lurikai
+            </td>
+          </tr>
+          <tr>
+            <td class="padded" style="padding:8px 40px 0 40px; font-family:Helvetica, Arial, sans-serif; font-size:22px; line-height:30px; font-weight:bold; color:#111111;">
+              Your password was changed
+            </td>
+          </tr>
+          <tr>
+            <td class="padded" style="padding:16px 40px 0 40px; font-family:Helvetica, Arial, sans-serif; font-size:16px; line-height:24px; color:#333333;">
+              <p style="margin:0 0 16px 0;">Hi,</p>
+              <p style="margin:0 0 16px 0;">The password for your Lurikai account was changed on <strong>10 October 2026 at 16:30</strong> (UTC+3).</p>
+            </td>
+          </tr>
+          <tr>
+            <td class="padded" style="padding:0 40px 20px 40px; font-family:Helvetica, Arial, sans-serif; font-size:14px; line-height:22px; color:#555555;">
+              <p style="margin:0 0 12px 0;">If you made this change, no action is needed. Your saved photos and print orders are not affected.</p>
+              <p style="margin:0;"><strong>If you did not change your password,</strong> reset it now and check your account for any unfamiliar activity.</p>
+            </td>
+          </tr>
+          <tr>
+            <td align="center" class="padded" style="padding:8px 40px 32px 40px;">
+              <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td align="center" bgcolor="#111111" style="border-radius:4px;">
+                    <a href="https://lurikai.com/account/security" target="_blank" style="display:inline-block; padding:12px 26px; font-family:Helvetica, Arial, sans-serif; font-size:15px; color:#ffffff; text-decoration:none;">Review account security</a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:0 40px;"><hr style="border:0; border-top:1px solid #e6e6e6; margin:0;"></td>
+          </tr>
+          <tr>
+            <td align="center" class="padded" style="padding:20px 40px 28px 40px; font-family:Helvetica, Arial, sans-serif; font-size:12px; line-height:18px; color:#8a8a8a;">
+              Lurikai &middot; Photo printing service<br>
+              Need help? <a href="https://lurikai.com/help" style="color:#8a8a8a;">Visit our help center</a>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

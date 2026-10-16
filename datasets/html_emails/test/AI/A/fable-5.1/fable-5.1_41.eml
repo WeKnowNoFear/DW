@@ -1,0 +1,117 @@
+From: Lotus Flow Yoga <studio@lotusflow.yoga>
+To: customer@example.com
+Subject: Your November schedule + meet our new teacher, Priya 🌿
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lotus Flow - November Newsletter</title>
+<style>
+  body { margin: 0; padding: 0; background-color: #f7f1ee; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #3e3a3f; }
+  table { border-collapse: collapse; }
+  .container { width: 600px; max-width: 100%; background-color: #ffffff; border-radius: 16px; overflow: hidden; }
+  .header { background-color: #e9d8d1; padding: 36px 32px 28px; text-align: center; }
+  .lotus { font-size: 34px; }
+  .brand { font-family: Georgia, 'Times New Roman', serif; font-size: 28px; color: #5c3d55; text-decoration: none; letter-spacing: 2px; }
+  .sub { font-size: 12px; letter-spacing: 4px; text-transform: uppercase; color: #8a6a80; margin-top: 6px; }
+  .section { padding: 28px 32px; }
+  h1 { font-family: Georgia, serif; font-weight: normal; font-size: 26px; color: #5c3d55; margin: 0 0 12px; text-align: center; }
+  h2 { font-family: Georgia, serif; font-weight: normal; font-size: 22px; color: #5c3d55; margin: 0 0 14px; }
+  p { font-size: 15px; line-height: 1.7; color: #5a555c; margin: 0 0 14px; }
+  .schedule { width: 100%; }
+  .schedule th { background-color: #5c3d55; color: #ffffff; font-size: 12px; text-transform: uppercase; letter-spacing: 1px; padding: 10px 8px; text-align: left; }
+  .schedule td { font-size: 14px; padding: 11px 8px; border-bottom: 1px solid #efe6e2; color: #3e3a3f; vertical-align: top; }
+  .schedule tr:nth-child(even) td { background-color: #fbf7f5; }
+  .level { display: inline-block; font-size: 11px; padding: 2px 8px; border-radius: 10px; background-color: #e3efe5; color: #3f6b4a; }
+  .level-int { background-color: #fbeedd; color: #9a6418; }
+  .teacher { background-color: #f4ece8; border-radius: 12px; padding: 24px; }
+  .avatar { width: 96px; height: 96px; border-radius: 50%; background-color: #b08ba5; color: #ffffff; font-family: Georgia, serif; font-size: 34px; text-align: center; line-height: 96px; }
+  .button { display: inline-block; background-color: #5c3d55; color: #ffffff !important; text-decoration: none; font-size: 16px; letter-spacing: 1px; padding: 15px 38px; border-radius: 30px; }
+  .footer { padding: 26px 32px; text-align: center; font-size: 12px; color: #9a9099; line-height: 1.7; background-color: #fbf7f5; }
+  .footer a { color: #5c3d55; }
+  @media only screen and (max-width: 620px) {
+    .section, .footer, .header { padding-left: 16px !important; padding-right: 16px !important; }
+    .schedule td, .schedule th { font-size: 12px !important; padding: 8px 4px !important; }
+    .teacher-photo { display: block !important; width: 100% !important; text-align: center !important; padding-bottom: 14px !important; }
+    .teacher-text { display: block !important; width: 100% !important; }
+  }
+</style>
+</head>
+<body>
+<div style="display:none;max-height:0;overflow:hidden;">New classes, a warm welcome to Priya, and your mat waiting for you this November.</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#f7f1ee;padding:28px 0;">
+  <tr>
+    <td align="center">
+      <table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0">
+        <tr>
+          <td class="header">
+            <div class="lotus">&#127800;</div>
+            <a href="https://lotusflow.yoga" class="brand">LOTUS FLOW</a>
+            <div class="sub">Yoga &middot; Breath &middot; Community</div>
+          </td>
+        </tr>
+        <tr>
+          <td class="section" style="padding-bottom:8px;">
+            <h1>Slow down into November</h1>
+            <p style="text-align:center;">As the days grow shorter, it's the perfect time to turn inward. This month we're adding grounding evening classes, a weekend restorative workshop, and a wonderful new face to our teaching family.</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="section">
+            <h2>November Class Schedule</h2>
+            <table role="presentation" class="schedule" cellpadding="0" cellspacing="0">
+              <tr><th>Day</th><th>Time</th><th>Class</th><th>Teacher</th></tr>
+              <tr><td>Monday</td><td>7:00 AM</td><td>Sunrise Vinyasa <span class="level level-int">All levels</span></td><td>Maya</td></tr>
+              <tr><td>Monday</td><td>6:30 PM</td><td>Gentle Hatha <span class="level">Beginner</span></td><td>Priya</td></tr>
+              <tr><td>Tuesday</td><td>12:15 PM</td><td>Lunchtime Flow (45 min) <span class="level level-int">All levels</span></td><td>Daniel</td></tr>
+              <tr><td>Wednesday</td><td>6:00 PM</td><td>Power Vinyasa <span class="level level-int">Intermediate</span></td><td>Maya</td></tr>
+              <tr><td>Thursday</td><td>7:30 PM</td><td>Yin &amp; Sound Bath <span class="level">All levels</span></td><td>Priya</td></tr>
+              <tr><td>Friday</td><td>9:00 AM</td><td>Prenatal Yoga <span class="level">Beginner</span></td><td>Sofia</td></tr>
+              <tr><td>Saturday</td><td>10:00 AM</td><td>Weekend Slow Flow <span class="level level-int">All levels</span></td><td>Daniel</td></tr>
+              <tr><td>Sunday</td><td>5:00 PM</td><td>Restorative &amp; Yoga Nidra <span class="level">All levels</span></td><td>Sofia</td></tr>
+            </table>
+            <p style="font-size:13px;color:#8a8289;margin-top:12px;">&#10022; Special workshop: <strong>Restore &amp; Renew</strong>, Saturday, November 21, 2:00&ndash;4:30 PM. Limited to 16 mats.</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="section">
+            <h2>Meet Priya, our new teacher</h2>
+            <div class="teacher">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+                <tr>
+                  <td class="teacher-photo" width="116" valign="top"><div class="avatar">P</div></td>
+                  <td class="teacher-text" valign="top">
+                    <p style="margin-bottom:10px;"><strong style="color:#5c3d55;">Priya Raman, E-RYT 500</strong></p>
+                    <p>Priya trained in Rishikesh and has been teaching for over eight years. Her classes blend mindful alignment with breathwork and a good dose of humor. She believes yoga should feel like coming home to yourself.</p>
+                    <p style="margin-bottom:0;">Catch her <strong>Gentle Hatha</strong> on Mondays and <strong>Yin &amp; Sound Bath</strong> on Thursdays. Your first class with Priya is free in November!</p>
+                  </td>
+                </tr>
+              </table>
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td class="section" style="text-align:center;padding-bottom:36px;">
+            <p>Spots fill quickly, so reserve your mat today.</p>
+            <a href="https://lotusflow.yoga/book" class="button">Book a class</a>
+          </td>
+        </tr>
+        <tr>
+          <td class="footer">
+            Lotus Flow Yoga Studio &middot; 27 Willow Lane, 2nd floor, Asheville, NC 28801<br>
+            <a href="https://lotusflow.yoga/schedule">Full schedule</a> &middot; <a href="https://lotusflow.yoga/memberships">Memberships</a> &middot; <a href="https://lotusflow.yoga/unsubscribe">Unsubscribe</a><br>
+            Namaste &#128591;
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+</body>
+</html>

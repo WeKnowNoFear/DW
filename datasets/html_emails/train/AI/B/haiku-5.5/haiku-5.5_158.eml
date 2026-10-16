@@ -1,0 +1,100 @@
+From: Fernhill Accounts <noreply@fernhillaccounts.com>
+To: customer@example.com
+Subject: A new phone number was added to your Fernhill account
+Date: Tue, 13 Oct 2026 14:31:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!doctype html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <title>A new phone number was added to your Fernhill account</title>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style type="text/css">
+    #outlook a { padding: 0; }
+    body, table, td, p, a, li, blockquote { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
+    table, td { mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
+    img { -ms-interpolation-mode: bicubic; border: 0; height: auto; line-height: 100%; outline: none; text-decoration: none; }
+    body { margin: 0; padding: 0; width: 100% !important; height: 100% !important; }
+    table { border-collapse: collapse !important; }
+    #bodyCell { padding: 20px; }
+    #templateContainer { width: 600px; }
+    body, #bodyTable, #bodyCell { background-color: #E6ECEA; }
+    #templateContainer { border: 1px solid #C9D4D0; }
+    h1 { color: #1F3A34 !important; font-family: Helvetica, Arial, sans-serif; font-size: 24px; font-weight: bold; line-height: 100%; margin: 0 0 10px 0; text-align: left; }
+    .bodyContent { color: #33423D; font-family: Helvetica, Arial, sans-serif; font-size: 16px; line-height: 150%; padding: 20px; text-align: left; }
+    .bodyContent a:link, .bodyContent a:visited { color: #2A7A62; font-weight: normal; text-decoration: underline; }
+    .footerContent { color: #6B7A74; font-family: Helvetica, Arial, sans-serif; font-size: 11px; line-height: 150%; padding: 20px; text-align: left; }
+    .footerContent a:link, .footerContent a:visited { color: #55655F; font-weight: normal; text-decoration: underline; }
+    @media only screen and (max-width: 480px) {
+      body, table, td, p, a, li, blockquote { -webkit-text-size-adjust: none !important; }
+      body { width: 100% !important; min-width: 100% !important; }
+      #bodyCell { padding: 10px !important; }
+      #templateContainer { max-width: 600px !important; width: 100% !important; }
+      h1 { font-size: 22px !important; line-height: 100% !important; }
+      .bodyContent { font-size: 16px !important; line-height: 125% !important; }
+    }
+  </style>
+</head>
+<body leftmargin="0" marginwidth="0" topmargin="0" marginheight="0" offset="0">
+  <center>
+    <table align="center" border="0" cellpadding="0" cellspacing="0" height="100%" width="100%" id="bodyTable">
+      <tr>
+        <td align="center" valign="top" id="bodyCell">
+          <table border="0" cellpadding="0" cellspacing="0" id="templateContainer">
+            <tr>
+              <td align="center" valign="top">
+                <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                  <tr>
+                    <td valign="top" style="padding: 10px 20px; font-family: Helvetica, Arial, sans-serif; font-size: 12px; color: #6B7A74; background-color: #F4F8F6;">
+                      Your Fernhill account was updated. <a href="https://fernhillaccounts.com/mail/view" target="_blank" style="color: #55655F;">View in browser</a>.
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" valign="top" style="background-color: #1F3A34; padding: 22px 20px;">
+                <img src="https://static.fernhillaccounts.com/brand/fernhill-wordmark-light.png" width="200" alt="Fernhill Accounts" style="display: block; width: 200px; max-width: 100%;" />
+              </td>
+            </tr>
+            <tr>
+              <td align="center" valign="top">
+                <table border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #FFFFFF;">
+                  <tr>
+                    <td valign="top" class="bodyContent">
+                      <h1>A new phone number was added to your account</h1>
+                      <p style="margin: 0 0 14px 0;">Hello,</p>
+                      <p style="margin: 0 0 14px 0;">On <strong>13 October 2026 at 14:27 UTC</strong> the phone number ending in <strong>&bull;&bull;&bull;&bull; 4821</strong> was linked to your Fernhill account as a recovery and sign-in number.</p>
+                      <p style="margin: 0 0 14px 0;">If this was you, no action is needed. You can review your devices and sign-in methods at any time from your security settings.</p>
+                      <p style="margin: 0 0 20px 0;">If you did not make this change, please secure your account now. Your existing sign-in methods will stay active until you remove the number.</p>
+                      <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="margin: 0 auto 10px auto;">
+                        <tr>
+                          <td align="center" bgcolor="#2A7A62" style="border-radius: 4px; background-color: #2A7A62;">
+                            <a href="https://fernhillaccounts.com/security/review" target="_blank" style="display: inline-block; padding: 12px 26px; font-family: Helvetica, Arial, sans-serif; font-size: 15px; font-weight: bold; color: #FFFFFF; text-decoration: none; border-radius: 4px;">Review security settings</a>
+                          </td>
+                        </tr>
+                      </table>
+                      <p style="margin: 14px 0 0 0; font-size: 13px; color: #6B7A74;">Need help? Visit our <a href="https://fernhillaccounts.com/help/security">security help center</a>. Please do not reply to this message.</p>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+            <tr>
+              <td valign="top" class="footerContent" style="background-color: #F4F8F6;">
+                <a href="https://fernhillaccounts.com/account/notifications">Notification preferences</a>&nbsp;&nbsp;&nbsp;<a href="https://fernhillaccounts.com/privacy">Privacy policy</a>&nbsp;&nbsp;&nbsp;<a href="https://fernhillaccounts.com/help">Help center</a>
+                <br /><br />
+                You are receiving this security notice because it concerns your Fernhill account.<br />
+                Fernhill Accounts Inc., 2100 Alder Avenue, Floor 4, Boise, ID 83702
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </center>
+</body>
+</html>

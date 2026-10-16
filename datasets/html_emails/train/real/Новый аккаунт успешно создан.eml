@@ -1,0 +1,644 @@
+Delivered-To: sasacuvahin@gmail.com
+Received: by 2002:a05:6021:8b87:b0:292:38a7:c2a0 with SMTP id eo7csp1142230wdc;
+        Mon, 10 Jul 2023 04:53:48 -0700 (PDT)
+X-Google-Smtp-Source: APBJJlHykZK81cJjedSt7TMdLgaBcdd4mKeDmytKPiV+xHTtWx4Me872l6kdlJTZgQh3pB4pF+Ls
+X-Received: by 2002:a05:6512:2529:b0:4fb:751a:98d5 with SMTP id be41-20020a056512252900b004fb751a98d5mr10941603lfb.18.1688990028777;
+        Mon, 10 Jul 2023 04:53:48 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1688990028; cv=none;
+        d=google.com; s=arc-20160816;
+        b=jhEYdzywDgRZ+SNUpQ7XGmu1r0jSr9WoXnbelESoapMBhjLM4Cyoa0f9urHpMdRNz/
+         OViJ1Q+bFY3nwb4biPVJi8i41g8y9tJasUz+lrQ9ua29p9VQG5x1TWCpVO2ITOWecjhK
+         UohlagpBpviBa8r872hRdOujpHf5o3r6ODKqf4bzv7daCA1QA/wKDwkdG6hAYLQx8qcE
+         v8PAhLdOTDIPfM3zuiEcLlaww6yqAoWc8kpMDcsdy60WAclrA2+EWvYzx9cyEUeceNBq
+         t0AKshhnv9ortb8GYw69F/Gxmk2a6vMvpu6fqY9LOs/w5KPaBoJxF9VDjmVMdL41cJGg
+         C9aQ==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20160816;
+        h=mime-version:date:content-transfer-encoding:message-id:subject:to
+         :from:dkim-signature;
+        bh=JXHbK+cjkzMOlAN75xg2sP2KWOLBLos4mm1oGr/hdvE=;
+        fh=DCpTrq3gmVK4y2Ik1H5N9s55WOamypLFQ4Fkq7h0lpM=;
+        b=IBQEY/I3CC8OZkS/sp3mwxS0wsGn4IcrPRNJtc3OSrBA90KslND5F6nrvUlJyfv0mk
+         i37xYGUuiiS7tskVxV2JtRzYoXczsENnDqTk1Xy02jhGVNn2GXsjaejCtcUGZr9gstxj
+         Zxxd1I8drkOEn+vPFFthapNBA2ruEzm9LZNJCpg5XOP8/UvRNyabk5doRDtVLeou7DDM
+         mYlysRe49J2VM3ERTKUJhg3gMGvUhsJ2z2tGp4QKju/RKQUy7bz7SNMjonSds/ojCPLZ
+         89BqHHh7Ba+rRYkuvI39pL5cmqt3fq/ldcPyBje2A1X14/XJmONrhgWQ/21GkVvYd856
+         irAg==
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@support.yandex.ru header.s=mail header.b=HdyQKWZG;
+       spf=pass (google.com: domain of cloud@support.yandex.ru designates 178.154.239.139 as permitted sender) smtp.mailfrom=cloud@support.yandex.ru;
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=yandex.ru
+Return-Path: <cloud@support.yandex.ru>
+Received: from forward302b.mail.yandex.net (forward302b.mail.yandex.net. [178.154.239.139])
+        by mx.google.com with ESMTPS id x22-20020ac24896000000b004fb97825496si3228736lfc.339.2023.07.10.04.53.48
+        for <sasacuvahin@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
+        Mon, 10 Jul 2023 04:53:48 -0700 (PDT)
+Received-SPF: pass (google.com: domain of cloud@support.yandex.ru designates 178.154.239.139 as permitted sender) client-ip=178.154.239.139;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@support.yandex.ru header.s=mail header.b=HdyQKWZG;
+       spf=pass (google.com: domain of cloud@support.yandex.ru designates 178.154.239.139 as permitted sender) smtp.mailfrom=cloud@support.yandex.ru;
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=yandex.ru
+Received: from mail-nwsmtp-yaback-production-main-22.sas.yp-c.yandex.net (mail-nwsmtp-yaback-production-main-22.sas.yp-c.yandex.net [IPv6:2a02:6b8:c14:631b:0:640:7c88:0])
+	by forward302b.mail.yandex.net (Yandex) with ESMTP id 61E5F5992D
+	for <sasacuvahin@gmail.com>; Mon, 10 Jul 2023 14:53:48 +0300 (MSK)
+Received: from ac36d6sv5olx3lpm.myt.yp-c.yandex.net (ac36d6sv5olx3lpm.myt.yp-c.yandex.net [2a02:6b8:c12:1413:0:4364:ee46:0])
+	by mail-nwsmtp-yaback-production-main-22.sas.yp-c.yandex.net (yaback/Yandex) with ESMTPS id mrWwiQgSka60-vrJ3z5mo;
+	Mon, 10 Jul 2023 14:53:48 +0300
+X-Yandex-Fwd: 1
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=support.yandex.ru; s=mail;
+	t=1688990028; bh=JXHbK+cjkzMOlAN75xg2sP2KWOLBLos4mm1oGr/hdvE=;
+	h=Date:Message-ID:Subject:To:From;
+	b=HdyQKWZGmXt+2j1lQDU7jSvFtjWFIZNWGkkJBjtCtS5uQge16Hi5Mysy14oS0I7Ns
+	 MDxtgaNDiA2VdS5xluansRV/NlncZpw/WWFvO9q/aHlH1ATQrsLcHsHNjm9/BO2vtk
+	 bPehtTM9bV3QHG3Ryo6epVj3J36OZKZwY9b5jcqI=
+Authentication-Results: mail-nwsmtp-yaback-production-main-22.sas.yp-c.yandex.net; dkim=pass header.i=@support.yandex.ru
+Content-Type: text/html; charset=utf-8
+From: Yandex Cloud <cloud@support.yandex.ru>
+To: sasacuvahin@gmail.com
+Subject: =?UTF-8?B?0J3QvtCy0YvQuSDQsNC60LrQsNGD0L3RgiDRg9GB?=
+ =?UTF-8?B?0L/QtdGI0L3QviDRgdC+0LfQtNCw0L0=?=
+Message-ID: <7babdeb2-01cd-9a43-4cfa-2c0a0cfc1eb0@support.yandex.ru>
+Content-Transfer-Encoding: quoted-printable
+Date: Mon, 10 Jul 2023 11:53:48 +0000
+MIME-Version: 1.0
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.=
+w3.org/TR/html4/loose.dtd">
+<html xmlns=3D"http://www.w3.org/1999/xhtml">
+    <head>
+        <meta http-equiv=3D"Content-Type" content=3D"text/html; =
+charset=3Dutf-8" >
+        <meta name=3D"viewport" content=3D"width=3Ddevic=
+e-width, initial-scale=3D1.0" >
+        <meta name=3D"x-apple-disable-messa=
+ge-reformatting" >
+    </head>
+    <body>
+        <table             =
+border=3D"0"
+            cellpadding=3D"0"
+            cellspacing=3D"0"
+            width=3D"100%"
+            style=3D"background-color: #F1F1F1"
+        >
+            <tr>
+                <td>
+                    <table =
+                        border=3D"0"
+                        =
+cellpadding=3D"0"
+                        cellspacing=3D"0"
+                        align=3D"center"
+                        =
+width=3D"100%"
+                        bgcolor=3D"#F1F1F1"
+                    >
+
+                        <tr>
+                            <td align=3D"center" valign=3D"top">
+                                <table                                     =
+border=3D"0"
+                                    cellpadding=3D"0"
+                                    cellspacing=3D"0"
+                                    align=3D"center"
+                                    width=3D"94%"
+                         =
+           style=3D"max-width: 600px"
+                                >
+                                    <tr>
+                                  =
+      <td align=3D"center">
+                                            =
+<div                                                 class=3D"main-column"
+                                                style=3D"overflow: hidden; =
+max-width: 600px"
+                                            >
+                                                <table                     =
+                                border=3D"0"
+                              =
+                      cellpadding=3D"0"
+                                   =
+                 cellspacing=3D"0"
+                                        =
+            width=3D"100%"
+                                                =
+    style=3D"min-width:280px;"
+                                            =
+    >
+                                                    <tr>
+                                                        <td height=3D"24">
+                                                            <div =
+style=3D"height:24px;line-height:24px;font-size:24px;">
+                                                                =C2=A0
+                                                            </div>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td =
+align=3D"center">
+                                                         =
+   <table                                                                 =
+style=3D"border-radius: 16px;background-color:#5282FF; color:#FFFFFF;"
+                                                                =
+border=3D"0"
+                                                              =
+  cellpadding=3D"0"
+                                                       =
+         cellspacing=3D"0"
+                                                =
+                width=3D"100%"
+                                            =
+                    height=3D"52"
+                                         =
+                       align=3D"center"
+                                   =
+                         >
+                                                =
+                <tr>
+                                                      =
+              <td align=3D"left" valign=3D"middle">
+                                                                        =
+<table                                                                     =
+        border=3D"0"
+                                                      =
+                      cellpadding=3D"0"
+                                   =
+                                         cellspacing=3D"0"
+                                                                           =
+ style=3D"padding: 0 16px"
+                                                =
+                        >
+                                                 =
+                           <tr>
+                                           =
+                                     <td align=3D"left" valign=3D"middle">
+                                                                           =
+         <a href=3D"https://console.cloud.yandex.ru/?=
+utm_source=3Demailing&utm_campaign=3Dlinks&utm_content=3Dconsole&utm_id=3Df=
+93055ce-0ec3-4234-99e6-afd3ebb52783&utm_medium=3Dmail&utm_term=3D1" =
+target=3D"_blank" rel=3D"noopener noreferrer">
+                            =
+                                                            <img           =
+                                                                           =
+       style=3D"display: block; margin: 0;"
+                               =
+                                                             height=3D"22"
+                                                                           =
+                 border=3D"0"
+                                             =
+                                               alt=3D"Yandex Cloud"
+                                                                           =
+                 src=3D"https://storage.yandexcloud.=
+net/notify-static/logo/cloud.png"
+                                         =
+                                               >
+                          =
+                                                          </a>
+                                                                           =
+     </td>
+                                                                =
+                <td width=3D"100%" style=3D"min-width: 12px;"></td>
+                                                                           =
+     <td align=3D"right" valign=3D"middle"></td>
+                          =
+                                                  </tr>
+                                                                        =
+</table>
+                                                                  =
+  </td>
+                                                                =
+</tr>
+                                                            </table>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td height=3D"24">
+                                                            <div =
+style=3D"height:24px;line-height:24px;font-size:24px;">
+                                                                =C2=A0
+                                                            </div>
+                                                        </td>
+                                                    </tr> <tr> <td> <table =
+            style=3D"border-radius: 16px;background-color: #FFFFFF;"       =
+      border=3D"0"             cellpadding=3D"0"             =
+cellspacing=3D"0"             width=3D"100%"         > <tr> <td =
+align=3D"center"> <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" =
+width=3D"90%"> <tr> <td height=3D"24"> <div style=3D"height:24px;line-heigh=
+t:24px;font-size:24px;"> =C2=A0 </div> </td> </tr> <tr> <td> <table        =
+                             border=3D"0"                                  =
+   cellpadding=3D"0"                                     cellspacing=3D"0" =
+                                    width=3D"100%"                         =
+        > <tr> <td></td> </tr> <tr> <td><tr><td valign=3D"top" =
+align=3D"left"><div style=3D"font-weight: bold; font-family: Arial, =
+Helvetica, Tahoma, sans-serif;margin-bottom:8px;font-size:22px;line-height:=
+26px;color:#262626;">=D0=97=D0=B4=D1=80=D0=B0=D0=B2=D1=81=D1=82=D0=B2=
+=D1=83=D0=B9=D1=82=D0=B5!</div></td></tr><tr><td valign=3D"top" =
+align=3D"left"><div style=3D"max-width: 536px; font-family: Arial, =
+Helvetica, Tahoma, sans-serif;font-size: 16px;line-height: 20px;color: =
+#262626;">=D0=9D=D0=BE=D0=B2=D1=8B=D0=B9 =D0=B0=D0=BA=D0=BA=D0=B0=D1=83=
+=D0=BD=D1=82 =D1=83=D1=81=D0=BF=D0=B5=D1=88=D0=BD=D0=BE =
+=D1=81=D0=BE=D0=B7=D0=B4=D0=B0=D0=BD=C2=A0=E2=80=94 =
+=D0=B2=D1=8B=C2=A0=D0=BD=D0=B0=D1=87=D0=B0=D0=BB=D0=B8 =
+=D0=B8=D1=81=D0=BF=D0=BE=D0=BB=D1=8C=D0=B7=D0=BE=D0=B2=D0=B0=D1=82=D1=8C =
+=D0=BF=D0=BB=D0=B0=D1=82=D0=BD=D1=83=D1=8E =D0=B2=D0=B5=D1=80=D1=81=D0=B8=
+=D1=8E Yandex Cloud. =D0=A3=C2=A0=D0=B2=D0=B0=D1=81 =D1=83=D0=B6=D0=B5 =
+=D0=B5=D1=81=D1=82=D1=8C =D0=B0=D0=BA=D1=82=D0=B8=D0=B2=D0=B8=D1=80=D0=BE=
+=D0=B2=D0=B0=D0=BD=D0=BD=D1=8B=D0=B9 =D0=B3=D1=80=D0=B0=D0=BD=D1=82.=
+</div></td></tr><tr> <td height=3D"8"> <div style=3D"height:8px;line-height=
+:8px;font-size:8px;"> =C2=A0 </div> </td> </tr><tr><td valign=3D"top" =
+align=3D"left"><div style=3D"max-width: 536px; font-family: Arial, =
+Helvetica, Tahoma, sans-serif;font-size: 16px;line-height: 20px;color: =
+#262626;">=D0=A1=D0=BF=D0=B8=D1=81=D0=BE=D0=BA =D0=B2=D1=81=D0=B5=D1=85 =
+=D0=B2=D0=B0=D1=88=D0=B8=D1=85 =D0=B3=D1=80=D0=B0=D0=BD=D1=82=D0=BE=D0=B2 =
+=D0=BC=D0=BE=D0=B6=D0=BD=D0=BE =D0=BF=D0=BE=D1=81=D0=BC=D0=BE=D1=82=D1=80=
+=D0=B5=D1=82=D1=8C =D0=B2=C2=A0=D0=BD=D0=B0=D1=81=D1=82=D1=80=D0=BE=D0=B9=
+=D0=BA=D0=B0=D1=85 <strong>=D0=91=D0=B8=D0=BB=D0=BB=D0=B8=D0=BD=D0=B3=D0=B0=
+</strong>. =D0=A2=D0=B0=D0=BC=C2=A0=D0=B6=D0=B5 =D0=BC=D0=BE=D0=B6=D0=BD=
+=D0=BE =D1=83=D0=BF=D1=80=D0=B0=D0=B2=D0=BB=D1=8F=D1=82=D1=8C =
+=D0=B1=D1=8E=D0=B4=D0=B6=D0=B5=D1=82=D0=B0=D0=BC=D0=B8 =
+=D0=B8=C2=A0=D1=80=D0=B0=D1=81=D1=85=D0=BE=D0=B4=D0=B0=D0=BC=D0=B8.=
+</div></td></tr><tr> <td height=3D"8"> <div style=3D"height:8px;line-height=
+:8px;font-size:8px;"> =C2=A0 </div> </td> </tr><tr><td =
+align=3D"center"><table align=3D"center" border=3D"0" cellpadding=3D"0" =
+cellspacing=3D"0"><tbody><tr> <td height=3D"8"> <div =
+style=3D"height:8px;line-height:8px;font-size:8px;"> =C2=A0 </div> </td> =
+</tr><tr><td align=3D"center" style=3D"background-color:#5282FF;border-radi=
+us: 8px;"><a style=3D"display: inline-block;cursor:pointer;color:#FFFFFF;pa=
+dding:10px 28px; font-size: 16px;line-height: 20px;text-align: =
+center;text-decoration: none;font-family: Arial, Helvetica, sans-serif;" =
+href=3D"https://console.cloud.yandex.ru/billing?utm_source=3Dyc_notify&utm_=
+medium=3Dmail&utm_campaign=3Dbilling_paid_account_create&utm_id=3Df93055ce-=
+0ec3-4234-99e6-afd3ebb52783&utm_term=3D2" target=3D"_blank" rel=3D"noopener=
+ noreferrer">=D0=97=D0=B0=D0=B9=D1=82=D0=B8 =D0=B2=C2=A0=D0=BA=D0=BE=
+=D0=BD=D1=81=D0=BE=D0=BB=D1=8C </a></td></tr><tr> <td height=3D"8"> <div =
+style=3D"height:8px;line-height:8px;font-size:8px;"> =C2=A0 </div> </td> =
+</tr></tbody></table></td></tr><tr> <td height=3D"8"> <div =
+style=3D"height:8px;line-height:8px;font-size:8px;"> =C2=A0 </div> </td> =
+</tr></td> </tr> </table> </td> </tr> <tr> <td height=3D"24"> <div =
+style=3D"height:24px;line-height:24px;font-size:24px;"> =C2=A0 </div> </td>=
+ </tr> </table> </td> </tr> </table> </td> </tr><tr> <td height=3D"28"> =
+<div style=3D"height:28px;line-height:28px;font-size:28px;"> =C2=A0 </div> =
+</td> </tr><tr> <td> <table             style=3D"border-radius: =
+16px;background-color: #FFFFFF;"             border=3D"0"             =
+cellpadding=3D"0"             cellspacing=3D"0"             width=3D"100%" =
+        > <tr> <td align=3D"center"> <table border=3D"0" cellpadding=3D"0" =
+cellspacing=3D"0" width=3D"90%"> <tr> <td height=3D"24"> <div =
+style=3D"height:24px;line-height:24px;font-size:24px;"> =C2=A0 </div> </td>=
+ </tr> <tr> <td> <div                                     =
+style=3D"width:100%;max-width:308px;display:inline-block;vertical-align:top=
+;padding: 0 20px 10px 0;"                                 > <table         =
+                                align=3D"center"                           =
+              border=3D"0"                                         =
+cellpadding=3D"0"                                         cellspacing=3D"0"=
+                                         width=3D"100%"                    =
+                     style=3D"display: block;"                             =
+        > <tr> <td                                                 =
+align=3D"left"                                                 =
+valign=3D"bottom"                                                 =
+width=3D"100%"                                                 =
+style=3D"font-size: 22px;line-height: 26px;font-family: Arial, Helvetica, =
+sans-serif;color: #262626;"                                             > =
+<b></b> </td> </tr> <tr> <td height=3D"6"> <div style=3D"height:6px;line-he=
+ight:6px;font-size:6px;"> =C2=A0 </div> </td> </tr> <tr> <td><tr><td =
+valign=3D"top" align=3D"left"><div style=3D"font-weight: bold; font-family:=
+ Arial, Helvetica, Tahoma, sans-serif;margin-bottom:8px;font-size:22px;line=
+-height:26px;color:#262626;">=D0=9A=D0=B0=D0=BA =D1=82=D1=83=D1=82 =
+=D0=B2=D1=81=D1=91 =D1=83=D1=81=D1=82=D1=80=D0=BE=D0=B5=D0=BD=D0=BE</div></=
+td></tr><tr><td valign=3D"top" align=3D"left"><div style=3D"max-width: =
+536px; font-family: Arial, Helvetica, Tahoma, sans-serif;font-size: =
+16px;line-height: 20px;color: #262626;">=D0=9F=D0=BE=D1=81=D0=BC=D0=BE=
+=D1=82=D1=80=D0=B8=D1=82=D0=B5 =D0=BA=D0=BE=D1=80=D0=BE=D1=82=D0=BA=D0=B8=
+=D0=B9 =D0=B2=D0=B8=D0=B4=D0=B5=D0=BE=D0=BE=D0=B1=D0=B7=D0=BE=D1=80 =
+=D0=BD=D0=B0=D1=88=D0=B5=D0=B9 =D0=BF=D0=BB=D0=B0=D1=82=D1=84=D0=BE=D1=80=
+=D0=BC=D1=8B. =D0=92=D1=8B=C2=A0=D1=83=D0=B7=D0=BD=D0=B0=D0=B5=D1=82=D0=B5,=
+ =D1=81=C2=A0=D1=87=D0=B5=D0=B3=D0=BE =D0=BD=D0=B0=D1=87=D0=B0=D1=82=D1=8C =
+=D0=B7=D0=BD=D0=B0=D0=BA=D0=BE=D0=BC=D1=81=D1=82=D0=B2=D0=BE, =
+=D0=BA=D0=B0=D0=BA=D0=B8=D0=B5 =D1=81=D0=B5=D1=80=D0=B2=D0=B8=D1=81=D1=8B =
+=D0=B8=C2=A0=D1=82=D0=B5=D1=85=D0=BD=D0=BE=D0=BB=D0=BE=D0=B3=D0=B8=D0=B8 =
+=D1=83=C2=A0=D0=BD=D0=B0=D1=81 =D0=B5=D1=81=D1=82=D1=8C, =D0=BA=D0=B0=D0=BA=
+ =D0=BC=D1=8B=C2=A0=D0=B7=D0=B0=D1=89=D0=B8=D1=89=D0=B0=D0=B5=D0=BC =
+=D0=B4=D0=B0=D0=BD=D0=BD=D1=8B=D0=B5.</div></td></tr><tr> <td height=3D"8">=
+ <div style=3D"height:8px;line-height:8px;font-size:8px;"> =C2=A0 </div> =
+</td> </tr><tr><td valign=3D"top" align=3D"left"><div style=3D"max-width: =
+536px; font-family: Arial, Helvetica, Tahoma, sans-serif;font-size: =
+16px;line-height: 20px;color: #262626;"><a href=3D"https://www.youtube.=
+com/watch?v=3DwjAjGMtx9zI&utm_source=3Dyc_notify&utm_medium=3Dmail&utm_camp=
+aign=3Dbilling_paid_account_create&utm_id=3Df93055ce-0ec3-4234-99e6-afd3ebb=
+52783&utm_term=3D3" style=3D"color:#5282FF;text-decoration:none;font-family=
+:Arial,Helvetica,sans-serif;font-size:16px;cursor:pointer;" =
+target=3D"_blank" rel=3D"noopener noreferrer">=D0=A1=D0=BC=D0=BE=D1=82=
+=D1=80=D0=B5=D1=82=D1=8C =D0=BE=D0=B1=D0=B7=D0=BE=D1=80 =
+=E2=86=92</a></div></td></tr><tr> <td height=3D"8"> <div =
+style=3D"height:8px;line-height:8px;font-size:8px;"> =C2=A0 </div> </td> =
+</tr></td> </tr> <tr> <td height=3D"6"> <div style=3D"height:6px;line-heigh=
+t:6px;font-size:6px;"> =C2=A0 </div> </td> </tr> <tr> <td =
+align=3D"left"></td> </tr> </table> </div> <div                            =
+         style=3D"width:100%;max-width:208px;display:inline-block;vertical-=
+align:top;padding-bottom: 24px;"                                 > <table  =
+                                       align=3D"right"                     =
+                    border=3D"0"                                         =
+cellpadding=3D"0"                                         cellspacing=3D"0"=
+                                         width=3D"208px"                   =
+                      style=3D"display: block;"                            =
+         > <tr> <td valign=3D"top"> <img                                   =
+                  width=3D"208px"                                          =
+           height=3D"256px"                                                =
+     src=3D"https://storage.yandexcloud.net/notify-static/paid_account_crea=
+te.png"                                                     alt=3D""       =
+                                              border=3D"0"                 =
+                                    style=3D"background-color: =
+#EDEDED;border-radius: 16px;display:block;object-fit: cover;"              =
+                                   > </td> </tr> </table> </div> </td> =
+</tr> <tr> <td height=3D"8"> <div style=3D"height:8px;line-height:8px;font-=
+size:8px;"> =C2=A0 </div> </td> </tr> </table> </td> </tr> </table> </td> =
+</tr><tr> <td height=3D"28"> <div style=3D"height:28px;line-height:28px;fon=
+t-size:28px;"> =C2=A0 </div> </td> </tr><tr> <td> <table             =
+style=3D"border-radius: 16px;background-color: #FFFFFF;"             =
+border=3D"0"             cellpadding=3D"0"             cellspacing=3D"0"   =
+          width=3D"100%"         > <tr> <td align=3D"center"> <table =
+border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"90%"> <tr> <td =
+height=3D"24"> <div style=3D"height:24px;line-height:24px;font-size:24px;">=
+ =C2=A0 </div> </td> </tr> <tr> <td> <table                                =
+     border=3D"0"                                     cellpadding=3D"0"    =
+                                 cellspacing=3D"0"                         =
+            width=3D"100%"                                 > <tr> <td></td>=
+ </tr> <tr> <td><tr><td valign=3D"top" align=3D"left"><div =
+style=3D"font-weight: bold; font-family: Arial, Helvetica, Tahoma, =
+sans-serif;margin-bottom:8px;font-size:22px;line-height:26px;color:#262626;=
+">=D0=A1=D0=B5=D1=80=D0=B2=D0=B8=D1=81=D1=8B Yandex =
+Cloud</div></td></tr><tr><td valign=3D"top" align=3D"left"><div =
+style=3D"max-width: 536px; font-family: Arial, Helvetica, Tahoma, =
+sans-serif;font-size: 16px;line-height: 20px;color: =
+#262626;">=D0=92=D1=81=D0=B5 =D0=BD=D0=B0=D1=88=D0=B8 =
+=D1=81=D0=B5=D1=80=D0=B2=D0=B8=D1=81=D1=8B=C2=A0=E2=80=94 =
+=D0=BD=D0=B0=C2=A0<a href=3D"https://cloud.yandex.ru/services?=
+utm_source=3Dyc_notify&utm_medium=3Dmail&utm_campaign=3Dbilling_paid_accoun=
+t_create&utm_id=3Df93055ce-0ec3-4234-99e6-afd3ebb52783&utm_term=3D4" =
+style=3D"color:#5282FF;text-decoration:none;font-family:Arial,Helvetica,=
+sans-serif;font-size:16px;cursor:pointer;" target=3D"_blank" =
+rel=3D"noopener noreferrer">=D1=8D=D1=82=D0=BE=D0=B9 =
+=D1=81=D1=82=D1=80=D0=B0=D0=BD=D0=B8=D1=86=D0=B5</a>.</div></td></tr><tr> =
+<td height=3D"8"> <div style=3D"height:8px;line-height:8px;font-size:8px;">=
+ =C2=A0 </div> </td> </tr><tr><td valign=3D"top" align=3D"left"><div =
+style=3D"max-width: 536px; font-family: Arial, Helvetica, Tahoma, =
+sans-serif;font-size: 16px;line-height: 20px;color: =
+#262626;">=D0=9C=D0=B0=D0=BA=D1=81=D0=B8=D0=BC=D0=B0=D0=BB=D1=8C=D0=BD=
+=D0=BE =D0=BF=D0=BE=D0=B4=D1=80=D0=BE=D0=B1=D0=BD=D1=83=D1=8E =
+=D0=B8=D0=BD=D1=84=D0=BE=D1=80=D0=BC=D0=B0=D1=86=D0=B8=D1=8E =
+=D0=BE=C2=A0=D0=BA=D0=B0=D0=B6=D0=B4=D0=BE=D0=BC =D1=81=D0=B5=D1=80=D0=B2=
+=D0=B8=D1=81=D0=B5 =D0=B2=D1=8B=C2=A0<a href=3D"https://cloud.yandex.=
+ru/services?utm_source=3Dyc_notify&utm_medium=3Dmail&utm_campaign=3Dbilling=
+_paid_account_create&utm_id=3Df93055ce-0ec3-4234-99e6-afd3ebb52783&utm_term=
+=3D5" style=3D"color:#5282FF;text-decoration:none;font-family:Arial,=
+Helvetica,sans-serif;font-size:16px;cursor:pointer;" target=3D"_blank" =
+rel=3D"noopener noreferrer">=D0=BD=D0=B0=D0=B9=D0=B4=D1=91=D1=82=D0=B5 =
+=D0=B2=C2=A0=D0=B4=D0=BE=D0=BA=D1=83=D0=BC=D0=B5=D0=BD=D1=82=D0=B0=D1=86=
+=D0=B8=D0=B8</a>. =D0=95=D1=81=D0=BB=D0=B8 =D0=BD=D0=B5=C2=A0=D0=B7=D0=BD=
+=D0=B0=D0=B5=D1=82=D0=B5, =D1=81=C2=A0=D1=87=D0=B5=D0=B3=D0=BE =
+=D0=BD=D0=B0=D1=87=D0=B0=D1=82=D1=8C=C2=A0=E2=80=94 =
+=D0=B7=D0=B0=D0=BF=D1=80=D0=BE=D1=81=D0=B8=D1=82=D0=B5 =
+=D0=B1=D0=B5=D1=81=D0=BF=D0=BB=D0=B0=D1=82=D0=BD=D1=83=D1=8E =
+=D0=BA=D0=BE=D0=BD=D1=81=D1=83=D0=BB=D1=8C=D1=82=D0=B0=D1=86=D0=B8=D1=8E =
+=D1=81=C2=A0=D1=8D=D0=BA=D1=81=D0=BF=D0=B5=D1=80=D1=82=D0=BE=D0=BC Yandex =
+Cloud.</div></td></tr><tr> <td height=3D"8"> <div style=3D"height:8px;line-=
+height:8px;font-size:8px;"> =C2=A0 </div> </td> </tr><tr><td =
+align=3D"center"><table align=3D"center" border=3D"0" cellpadding=3D"0" =
+cellspacing=3D"0"><tbody><tr> <td height=3D"8"> <div =
+style=3D"height:8px;line-height:8px;font-size:8px;"> =C2=A0 </div> </td> =
+</tr><tr><td align=3D"center" style=3D"background-color:#5282FF;border-radi=
+us: 8px;"><a style=3D"display: inline-block;cursor:pointer;color:#FFFFFF;pa=
+dding:10px 28px; font-size: 16px;line-height: 20px;text-align: =
+center;text-decoration: none;font-family: Arial, Helvetica, sans-serif;" =
+href=3D"https://cloud.yandex.ru/?utm_source=3Dyc_notify&utm_medium=3Dmail&u=
+tm_campaign=3Dbilling_paid_account_create&utm_id=3Df93055ce-0ec3-4234-99e6-=
+afd3ebb52783&utm_term=3D6#contact-form" target=3D"_blank" rel=3D"noopener =
+noreferrer">=D0=97=D0=B0=D0=BF=D1=80=D0=BE=D1=81=D0=B8=D1=82=D1=8C =
+=D0=BA=D0=BE=D0=BD=D1=81=D1=83=D0=BB=D1=8C=D1=82=D0=B0=D1=86=D0=B8=D1=8E =
+</a></td></tr><tr> <td height=3D"8"> <div style=3D"height:8px;line-height:8=
+px;font-size:8px;"> =C2=A0 </div> </td> </tr></tbody></table></td></tr><tr>=
+ <td height=3D"8"> <div style=3D"height:8px;line-height:8px;font-size:8px;"=
+> =C2=A0 </div> </td> </tr></td> </tr> </table> </td> </tr> <tr> <td =
+height=3D"24"> <div style=3D"height:24px;line-height:24px;font-size:24px;">=
+ =C2=A0 </div> </td> </tr> </table> </td> </tr> </table> </td> </tr><tr> =
+<td height=3D"28"> <div style=3D"height:28px;line-height:28px;font-size:28p=
+x;"> =C2=A0 </div> </td> </tr><tr> <td> <table             =
+style=3D"border-radius: 16px;background-color: #FFFFFF;"             =
+border=3D"0"             cellpadding=3D"0"             cellspacing=3D"0"   =
+          width=3D"100%"         > <tr> <td align=3D"center"> <table =
+border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"90%"> <tr> <td =
+height=3D"24"> <div style=3D"height:24px;line-height:24px;font-size:24px;">=
+ =C2=A0 </div> </td> </tr> <tr> <td> <table                                =
+     border=3D"0"                                     cellpadding=3D"0"    =
+                                 cellspacing=3D"0"                         =
+            width=3D"100%"                                 > <tr> <td></td>=
+ </tr> <tr> <td><tr><td valign=3D"top" align=3D"left"><div =
+style=3D"font-weight: bold; font-family: Arial, Helvetica, Tahoma, =
+sans-serif;margin-bottom:8px;font-size:22px;line-height:26px;color:#262626;=
+">=D0=9E=D1=81=D1=82=D0=B0=D0=BB=D0=B8=D1=81=D1=8C =D0=B2=D0=BE=D0=BF=
+=D1=80=D0=BE=D1=81=D1=8B?</div></td></tr><tr><td valign=3D"top" =
+align=3D"left"><div style=3D"max-width: 536px; font-family: Arial, =
+Helvetica, Tahoma, sans-serif;font-size: 16px;line-height: 20px;color: =
+#262626;"><a href=3D"https://console.cloud.yandex.ru/support?=
+utm_source=3Dyc_notify&utm_medium=3Dmail&utm_campaign=3Dbilling_paid_accoun=
+t_create&utm_id=3Df93055ce-0ec3-4234-99e6-afd3ebb52783&utm_term=3D7" =
+style=3D"color:#5282FF;text-decoration:none;font-family:Arial,Helvetica,=
+sans-serif;font-size:16px;cursor:pointer;" target=3D"_blank" =
+rel=3D"noopener noreferrer">=D0=9D=D0=B0=D0=BF=D0=B8=D1=88=D0=B8=D1=82=
+=D0=B5 =D0=B2=C2=A0=D1=82=D0=B5=D1=85=D0=BF=D0=BE=D0=B4=D0=B4=D0=B5=D1=80=
+=D0=B6=D0=BA=D1=83</a> =D0=B8=D0=BB=D0=B8 =D0=BF=D1=80=D0=BE=D1=81=D1=82=
+=D0=BE =D0=B2=C2=A0=D0=BE=D1=82=D0=B2=D0=B5=D1=82 =D0=BD=D0=B0=C2=A0=
+=D1=8D=D1=82=D0=BE =D0=BF=D0=B8=D1=81=D1=8C=D0=BC=D0=BE. =
+=D0=9C=D1=8B=C2=A0=D1=81=D0=B2=D1=8F=D0=B6=D0=B5=D0=BC=D1=81=D1=8F =
+=D1=81=C2=A0=D0=B2=D0=B0=D0=BC=D0=B8 =D0=B8=C2=A0=D0=BF=D0=BE=D0=BC=D0=BE=
+=D0=B6=D0=B5=D0=BC =D0=B2=D0=BE=C2=A0=D0=B2=D1=81=D1=91=D0=BC =
+=D1=80=D0=B0=D0=B7=D0=BE=D0=B1=D1=80=D0=B0=D1=82=D1=8C=D1=81=D1=8F.=
+</div></td></tr><tr> <td height=3D"8"> <div style=3D"height:8px;line-height=
+:8px;font-size:8px;"> =C2=A0 </div> </td> </tr></td> </tr> </table> </td> =
+</tr> <tr> <td height=3D"24"> <div style=3D"height:24px;line-height:24px;fo=
+nt-size:24px;"> =C2=A0 </div> </td> </tr> </table> <tr> <td =
+align=3D"center"> <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" =
+width=3D"90%"> <tr> <td height=3D"1"> <div                                 =
+            style=3D"                                     height: 1px;     =
+                                line-height: 1px;                          =
+           border-bottom: 1px solid #ECECEC"                               =
+          > =C2=A0 </div> </td> </tr> </table> </td> </tr> <tr> <td =
+align=3D"center"> <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" =
+width=3D"90%"> <tr> <td height=3D"16"> <div style=3D"height:16px;line-heigh=
+t:16px;font-size:16px;"> =C2=A0 </div> </td> </tr> <tr> <td> <table =
+border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%"> <tr> <td =
+valign=3D"top" align=3D"left"> <div                                        =
+                 style=3D"                                                 =
+font-family: Arial, Helvetica, Tahoma, sans-serif;                         =
+                        font-size: 16px;                                   =
+              line-height: 20px;                                           =
+      color:  #262626;;"                                                   =
+  > =D0=9A=D0=BE=D0=BC=D0=B0=D0=BD=D0=B4=D0=B0 Yandex Cloud </div> </td> =
+</tr> </table> </td> </tr> <tr> <td height=3D"32"> <div =
+style=3D"height:32px;line-height:32px;font-size:32px;"> =C2=A0 </div> </td>=
+ </tr> </table> </td> </tr> </td> </tr> </table> </td> </tr>
+                                                    <tr>
+                                                        <td height=3D"24">
+                                                            <div =
+style=3D"height:24px;line-height:24px;font-size:24px;">
+                                                                =C2=A0
+                                                            </div>
+                                                        </td>
+                                                    </tr> <tr =
+valign=3D"top" align=3D"center"> <td> <table             border=3D"0"      =
+       cellpadding=3D"0"             cellspacing=3D"0"             =
+width=3D"90%"             align=3D"center"             valign=3D"top"      =
+   > <tr                 valign=3D"top"                 align=3D"left"     =
+            style=3D"display: inline-block; padding-bottom: 5px"           =
+  > <td> <table                         border=3D"0"                       =
+  cellpadding=3D"0"                         cellspacing=3D"0"              =
+           width=3D"100%"                         align=3D"left"           =
+              valign=3D"top"                     > <tr> <td><a =
+style=3D"text-decoration: none;font-family: Arial, Helvetica, =
+sans-serif;font-size: 15px; color: #5282FF;" href=3D"https://cloud.yandex.=
+ru/docs?utm_source=3Demailing&utm_campaign=3Dlinks&utm_content=3Ddocs&utm_i=
+d=3Df93055ce-0ec3-4234-99e6-afd3ebb52783&utm_medium=3Dmail&utm_term=3D8" =
+target=3D"_blank" rel=3D"noopener noreferrer">=D0=94=D0=BE=D0=BA=D1=83=
+=D0=BC=D0=B5=D0=BD=D1=82=D0=B0=D1=86=D0=B8=D1=8F</a></td> <td =
+width=3D"20">=C2=A0</td> <td><a style=3D"text-decoration: none;font-family:=
+ Arial, Helvetica, sans-serif;font-size: 15px; color: #5282FF;" =
+href=3D"https://cloud.yandex.ru/prices?utm_source=3Demailing&utm_campaign=
+=3Dlinks&utm_content=3Dprices&utm_id=3Df93055ce-0ec3-4234-99e6-afd3ebb52783=
+&utm_medium=3Dmail&utm_term=3D9" target=3D"_blank" rel=3D"noopener =
+noreferrer">=D0=A2=D0=B0=D1=80=D0=B8=D1=84=D1=8B</a></td> <td =
+width=3D"20">=C2=A0</td> </tr> </table> </td> </tr> <tr valign=3D"top" =
+align=3D"left" style=3D"display: inline-block;"> <td> <table               =
+          border=3D"0"                         cellpadding=3D"0"           =
+              cellspacing=3D"0"                         width=3D"100%"     =
+                    align=3D"left"                         valign=3D"top"  =
+                   > <tr> <td><a style=3D"text-decoration: =
+none;font-family: Arial, Helvetica, sans-serif;font-size: 15px; color: =
+#5282FF;" href=3D"https://cloud.yandex.ru/services?utm_source=3Demailing&ut=
+m_campaign=3Dlinks&utm_content=3Dservices&utm_id=3Df93055ce-0ec3-4234-99e6-=
+afd3ebb52783&utm_medium=3Dmail&utm_term=3D10" target=3D"_blank" =
+rel=3D"noopener noreferrer">=D0=A1=D0=B5=D1=80=D0=B2=D0=B8=D1=81=D1=8B</a><=
+/td> <td width=3D"20">=C2=A0</td> <td><a style=3D"text-decoration: =
+none;font-family: Arial, Helvetica, sans-serif;font-size: 15px; color: =
+#5282FF;" href=3D"https://cloud.yandex.ru/docs/support/overview?=
+utm_source=3Demailing&utm_campaign=3Dlinks&utm_content=3Dsupport&utm_id=3Df=
+93055ce-0ec3-4234-99e6-afd3ebb52783&utm_medium=3Dmail&utm_term=3D11" =
+target=3D"_blank" rel=3D"noopener noreferrer">=D0=9F=D0=BE=D0=B4=D0=B4=
+=D0=B5=D1=80=D0=B6=D0=BA=D0=B0</a></td> </tr> </table> </td> </tr> </table>=
+ </td> </tr> <tr> <td height=3D"16"> <div style=3D"height:16px;line-height:=
+16px;font-size:16px;"> =C2=A0 </div> </td> </tr>
+
+                         =
+                       </table>
+                                           =
+ </div>
+                                        </td>
+                                    </tr>
+                                =
+</table>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <table                 border=3D"0"
+                =
+cellpadding=3D"0"
+                cellspacing=3D"0"
+                align=3D"center"
+                width=3D"100%"
+                style=3D"background-color: #FFFFFF;"
+            >
+                <tbody>
+                    <tr>
+                        =
+<td height=3D"24">
+                            <div =
+style=3D"height:24px;line-height:24px;font-size:24px;">
+                                =C2=A0
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td align=3D"center">
+                            <table                                 =
+border=3D"0"
+                                cellpadding=3D"0"
+                                cellspacing=3D"0"
+                         =
+       align=3D"center"
+                                width=3D"94%"
+                                style=3D"max-width: 600px"
+                            >
+                                <tr>
+                                    <td align=3D"center">
+                                        <div style=3D"overflow: hidden; =
+max-width: 600px;">
+                                            <table     =
+                                            border=3D"0"
+                                                cellpadding=3D"0"
+                                                cellspacing=3D"0"
+                                                width=3D"90%"
+                                                style=3D"min-width:280px;"
+                                            >
+                             =
+                   <tbody>
+                                                =
+    <tr>
+                                                        <td =
+valign=3D"top" align=3D"left">
+                                            =
+                <div                                                       =
+          style=3D"font-family: Arial, Helvetica, Tahoma, =
+sans-serif;font-size: 12px;line-height: 16px;color: #262626;"
+                                                            >
+                                                                =
+=D0=AD=D1=82=D0=BE =D0=BE=D0=B1=D1=8F=D0=B7=D0=B0=D1=82=D0=B5=D0=BB=D1=8C=
+=D0=BD=D0=BE=D0=B5 =D1=83=D0=B2=D0=B5=D0=B4=D0=BE=D0=BC=D0=BB=D0=B5=D0=BD=
+=D0=B8=D0=B5 =D0=BE=C2=A0=D0=B2=D0=B0=D0=B6=D0=BD=D1=8B=D1=85 =
+=D0=B8=D0=B7=D0=BC=D0=B5=D0=BD=D0=B5=D0=BD=D0=B8=D1=8F=D1=85, =
+=D1=81=D0=B2=D1=8F=D0=B7=D0=B0=D0=BD=D0=BD=D1=8B=D1=85 =
+=D1=81=C2=A0=D0=B2=D0=B0=D1=88=D0=B8=D0=BC =D0=B0=D0=BA=D0=BA=D0=B0=D1=83=
+=D0=BD=D1=82=D0=BE=D0=BC =D0=B2=C2=A0Yandex Cloud. =D0=9D=D0=B0=D1=81=
+=D1=82=D1=80=D0=BE=D0=B8=D1=82=D1=8C =D0=BF=D0=BE=D0=B4=D0=BF=D0=B8=D1=81=
+=D0=BA=D1=83 =D0=BD=D0=B0=C2=A0=D1=80=D0=B0=D1=81=D1=81=D1=8B=D0=BB=D0=BA=
+=D0=B8 =D0=BC=D0=BE=D0=B6=D0=BD=D0=BE
+                                     =
+                                      <a style=3D"font-family: Arial, =
+Helvetica, sans-serif;font-size: 12px;text-decoration: none;color: =
+#5282FF;" href=3D"https://console.cloud.yandex.ru/?openSettings=3Dcommunica=
+tions&utm_source=3Demailing&utm_campaign=3Dlinks&utm_content=3Dsettings-ope=
+rational&utm_id=3Df93055ce-0ec3-4234-99e6-afd3ebb52783&utm_medium=3Dmail&ut=
+m_term=3D12" target=3D"_blank" rel=3D"noopener noreferrer">=D0=B7=D0=B4=
+=D0=B5=D1=81=D1=8C</a>.
+                                                   =
+         </div>
+                                                        =
+</td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                        </div>
+                            =
+        </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    <tr>
+                        =
+<td height=3D"32">
+                            <div =
+style=3D"height:32px;line-height:32px;font-size:32px;">
+                                =C2=A0
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table> <tr height=3D"0"> <td =
+height=3D"0" line-height=3D"0" style=3D"height: 0; line-height: 0; =
+font-size: 0;"> <img             width=3D"0"             height=3D"0"      =
+       src=3D"https://console.cloud.yandex.ru/mail/px.png?=
+utm_id=3Df93055ce-0ec3-4234-99e6-afd3ebb52783&utm_email_hash=3D2107eeb3100a=
+0ce6ddc27151966e27cd"         > </td> </tr>
+        </table>
+    </body>
+</html>

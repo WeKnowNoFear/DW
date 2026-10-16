@@ -1,0 +1,370 @@
+From: newsletter@raw.githubusercontent.com
+Subject: Sunday Reignite Email
+X-Source-URL: =?utf-8?q?https=3A//raw=2Egithubusercontent=2Ecom/sendwithus/t?=
+ =?utf-8?q?emplates/5b250273e8344328fe3062f5cc254067858b6ba0/templates/sunda?=
+ =?utf-8?q?y/reignite=2Ehtml?=
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3=
+.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns=3D"http://www.w3.org/1999/xhtml">
+<head>
+  <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8" />
+  <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1"=
+ />
+  <title>Sunday Reignite Email</title>
+  <!-- Designed by https://github.com/kaytcat -->
+  <!-- Header image designed by Freepik.com -->
+
+  <style type=3D"text/css">
+  /* Take care of image borders and formatting */
+
+  img { max-width: 600px; outline: none; text-decoration: none; -ms-interpola=
+tion-mode: bicubic;}
+  a img { border: none; }
+  table { border-collapse: collapse !important; }
+  #outlook a { padding:0; }
+  .ReadMsgBody { width: 100%; }
+  .ExternalClass {width:100%;}
+  .backgroundTable {margin:0 auto; padding:0; width:100% !important;}
+  table td {border-collapse: collapse;}
+  .ExternalClass * {line-height: 115%;}
+
+
+  /* General styling */
+
+  td {
+    font-family: Arial, sans-serif;
+    color: #6f6f6f;
+  }
+
+  body {
+    -webkit-font-smoothing:antialiased;
+    -webkit-text-size-adjust:none;
+    width: 100%;
+    height: 100%;
+    color: #6f6f6f;
+    font-weight: 400;
+    font-size: 18px;
+  }
+
+
+  h1 {
+    margin: 10px 0;
+  }
+
+  a {
+    color: #27aa90;
+    text-decoration: none;
+  }
+
+  .force-full-width {
+    width: 100% !important;
+  }
+
+
+  .body-padding {
+    padding: 0 75px;
+  }
+
+
+
+  </style>
+
+  <style type=3D"text/css" media=3D"screen">
+      @media screen {
+        @import url(http://fonts.googleapis.com/css?family=3DSource+Sans+Pro:=
+400,600,900);
+        /* Thanks Outlook 2013! */
+        * {
+          font-family: 'Source Sans Pro', 'Helvetica Neue', 'Arial', 'sans-se=
+rif' !important;
+        }
+        .w280 {
+          width: 280px !important;
+        }
+
+      }
+  </style>
+
+  <style type=3D"text/css" media=3D"only screen and (max-width: 480px)">
+    /* Mobile styles */
+    @media only screen and (max-width: 480px) {
+
+      table[class*=3D"w320"] {
+        width: 320px !important;
+      }
+
+      td[class*=3D"w320"] {
+        width: 280px !important;
+        padding-left: 20px !important;
+        padding-right: 20px !important;
+      }
+
+      img[class*=3D"w320"] {
+        width: 250px !important;
+        height: 67px !important;
+      }
+
+      td[class*=3D"mobile-spacing"] {
+        padding-top: 10px !important;
+        padding-bottom: 10px !important;
+      }
+
+      *[class*=3D"mobile-hide"] {
+        display: none !important;
+      }
+
+      *[class*=3D"mobile-br"] {
+        font-size: 12px !important;
+      }
+
+      td[class*=3D"mobile-w20"] {
+        width: 20px !important;
+      }
+
+      img[class*=3D"mobile-w20"] {
+        width: 20px !important;
+      }
+
+      td[class*=3D"mobile-center"] {
+        text-align: center !important;
+      }
+
+      table[class*=3D"w100p"] {
+        width: 100% !important;
+      }
+
+      td[class*=3D"activate-now"] {
+        padding-right: 0 !important;
+        padding-top: 20px !important;
+      }
+
+    }
+  </style>
+</head>
+<body  offset=3D"0" class=3D"body" style=3D"padding:0; margin:0; display:bloc=
+k; background:#eeebeb; -webkit-text-size-adjust:none" bgcolor=3D"#eeebeb">
+<table align=3D"center" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" he=
+ight=3D"100%">
+  <tr>
+    <td align=3D"center" valign=3D"top" style=3D"background-color:#eeebeb" wi=
+dth=3D"100%">
+
+    <center>
+
+      <table cellspacing=3D"0" cellpadding=3D"0" width=3D"600" class=3D"w320">
+        <tr>
+          <td align=3D"center" valign=3D"top">
+
+
+          <table style=3D"margin:0 auto;" cellspacing=3D"0" cellpadding=3D"0"=
+ width=3D"100%">
+            <tr>
+              <td style=3D"text-align: center;">
+                <a href=3D"#"><img class=3D"w320" width=3D"311" height=3D"83"=
+ src=3D"https://www.filepicker.io/api/file/HotdLrI8SCq4ZW3NRAUh" alt=3D"compa=
+ny logo" ></a>
+              </td>
+            </tr>
+          </table>
+
+
+          <table cellspacing=3D"0" cellpadding=3D"0" width=3D"100%" style=3D"=
+background-color:#3bcdb0;">
+            <tr>
+              <td style=3D"background-color:#3bcdb0;">
+
+                <table cellspacing=3D"0" cellpadding=3D"0" width=3D"100%">
+                  <tr>
+                    <td style=3D"font-size:40px; font-weight: 600; color: #ff=
+ffff; text-align:center;" class=3D"mobile-spacing">
+                    <div class=3D"mobile-br">&nbsp;</div>
+                      We really miss you!
+                    <br>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td style=3D"font-size:24px; text-align:center; padding: =
+0 75px; color: #6f6f6f;" class=3D"w320 mobile-spacing">
+                      And we want you back! Please give us another try.
+                    </td>
+                  </tr>
+                </table>
+
+                <table cellspacing=3D"0" cellpadding=3D"0" width=3D"100%">
+                  <tr>
+                    <td>
+                      <img src=3D"https://www.filepicker.io/api/file/4BgENLef=
+RVCrgMGTAENj" style=3D"max-width:100%; display:block;">
+                    </td>
+                  </tr>
+                </table>
+
+              </td>
+            </tr>
+          </table>
+
+          <table cellspacing=3D"0" cellpadding=3D"0" width=3D"100%" bgcolor=
+=3D"#ffffff" >
+            <tr>
+              <td style=3D"background-color:#ffffff;">
+
+              <table cellspacing=3D"0" cellpadding=3D"0" class=3D"force-full-=
+width">
+                <tr>
+                  <td width=3D"230" class=3D"mobile-hide">
+                    <table cellspacing=3D"0" cellpadding=3D"0" class=3D"force=
+-full-width">
+                      <tr>
+                        <td background=3D"https://www.filepicker.io/api/file/=
+fgh8Lk8YRYitm1rM4iLz" bgcolor=3D"#ffffff" width=3D"230" height=3D"113" valign=
+=3D"top" style=3D"background-repeat:no-repeat; ">
+                          <!--[if gte mso 9]>
+                          <v:rect xmlns:v=3D"urn:schemas-microsoft-com:vml" f=
+ill=3D"true" stroke=3D"false" style=3D"width:230px;height:113px;">
+                            <v:fill type=3D"frame" src=3D"https://www.filepic=
+ker.io/api/file/fgh8Lk8YRYitm1rM4iLz" color=3D"#ffffff" />
+                            <v:textbox inset=3D"0,0,0,0">
+                          <![endif]-->
+                          <div>
+                            <table cellspacing=3D"0" cellpadding=3D"0" class=
+=3D"force-full-width">
+                              <tr>
+                                <td style=3D"font-size: 45px; font-weight: 90=
+0; color: #ffffff; text-align:right; padding-top:10px; padding-right:40px; ">
+                                  20%
+                                </td>
+                              </tr>
+                            </table>
+                          </div>
+                          <!--[if gte mso 9]>
+                            </v:textbox>
+                          </v:rect>
+                          <![endif]-->
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                  <td width=3D"360" class=3D"w320">
+                    <table cellspacing=3D"0" cellpadding=3D"0" class=3D"w280 =
+w100p">
+                      <tr>
+                        <td class=3D"mobile-center activate-now" style=3D"col=
+or:#27aa90; font-size: 30px; font-weight: 600; line-height:30px; text-align:l=
+eft;" >
+                          Discount on your next purchase!
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+              </table>
+
+
+              <table cellspacing=3D"0" cellpadding=3D"0" width=3D"100%">
+                <tr>
+                  <td style=3D"text-align:left;" class=3D"mobile-center body-=
+padding w320">
+                  <br>
+                    Awesome Co is continuing to grow and we miss seeing you b=
+e a part of it! We've increased store hours and have lot's of new brands avai=
+lable. To welcome you back please accept this 20% discount on you next purcha=
+se by clicking the button below.
+                  </td>
+                </tr>
+              </table>
+
+
+              <table style=3D"margin:0 auto;" cellspacing=3D"0" cellpadding=
+=3D"10" width=3D"100%">
+                <tr>
+                  <td style=3D"text-align:center; margin:0 auto;">
+                  <br>
+                    <div><!--[if mso]>
+                      <v:rect xmlns:v=3D"urn:schemas-microsoft-com:vml" xmlns=
+:w=3D"urn:schemas-microsoft-com:office:word" href=3D"http://" style=3D"height=
+:45px;v-text-anchor:middle;width:180px;" stroke=3D"f" fillcolor=3D"#f5774e">
+                        <w:anchorlock/>
+                        <center>
+                      <![endif]-->
+                          <a href=3D"http://"
+                        style=3D"background-color:#f5774e;color:#ffffff;displ=
+ay:inline-block;font-family:'Source Sans Pro', Helvetica, Arial, sans-serif;f=
+ont-size:18px;font-weight:400;line-height:45px;text-align:center;text-decorat=
+ion:none;width:180px;-webkit-text-size-adjust:none;">Redeem Discount!</a>
+                          <!--[if mso]>
+                        </center>
+                      </v:rect>
+                    <![endif]--></div>
+                    <br>
+                  </td>
+                </tr>
+              </table>
+
+
+              <table cellspacing=3D"0" cellpadding=3D"0" bgcolor=3D"#363636" =
+ class=3D"force-full-width">
+                <tr>
+                  <td style=3D"background-color:#363636; text-align:center;">
+                  <br>
+                  <br>
+                    <img width=3D"62" height=3D"56" img src=3D"https://www.fi=
+lepicker.io/api/file/FjkhDKXsTFyaHnXhhBCw">
+                    <img width=3D"68" height=3D"56" src=3D"https://www.filepi=
+cker.io/api/file/W6gXqm5BRL6qSvQRcI7u">
+                    <img width=3D"61" height=3D"56" src=3D"https://www.filepi=
+cker.io/api/file/eV9YfQkBTiaOu9PA9gxv">
+                  <br>
+                  <br>
+                  </td>
+                </tr>
+                <tr>
+                  <td style=3D"color:#f0f0f0; font-size: 14px; text-align:cen=
+ter; padding-bottom:4px;">
+                    =C2=A9 2014 All Rights Reserved
+                  </td>
+                </tr>
+                <tr>
+                  <td style=3D"color:#27aa90; font-size: 14px; text-align:cen=
+ter;">
+                    <a href=3D"#">View in browser</a> | <a href=3D"#">Contact=
+</a> | <a href=3D"#">Unsubscribe</a>
+                  </td>
+                </tr>
+                <tr>
+                  <td style=3D"font-size:12px;">
+                    &nbsp;
+                  </td>
+                </tr>
+              </table>
+
+              </td>
+            </tr>
+          </table>
+
+
+
+
+
+
+
+          </td>
+        </tr>
+      </table>
+
+    </center>
+
+
+
+
+    </td>
+  </tr>
+</table>
+<img src=3D"https://example.us5.list-manage.com/track/open.php?u=3D70615f69e2=
+8aaeb2ffa12c182&amp;id=3D4167ab6150&amp;e=3D8912f65c43" width=3D"1" height=3D=
+"1" border=3D"0" alt=3D"" style=3D"height:1px !important;width:1px !important=
+;border-width:0 !important;margin:0 !important;padding:0 !important"></body>
+</html>

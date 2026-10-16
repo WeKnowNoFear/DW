@@ -1,0 +1,106 @@
+From: ГосПортал <noreply@gosportal.com>
+To: customer@example.com
+Subject: Восстановление доступа к аккаунту
+Date: Mon, 05 Oct 2026 10:12:44 +0300
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Восстановление доступа к аккаунту</title>
+</head>
+<body bgcolor="#ffffff" style="margin:0; padding:0;">
+    <div style="display:none !important; font-size:1px; color:#F5F7FA; line-height:1px; max-height:0px; max-width:0px; opacity:0; overflow:hidden;">
+        Задайте новый пароль по ссылке из письма
+    </div>
+    <div style="font-size:0px; color:transparent;">
+        ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+    </div>
+    <table bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" width="100%">
+        <tbody><tr>
+            <td align="center" bgcolor="#ffffff" style="-webkit-font-smoothing:antialiased; -webkit-text-size-adjust:none; -ms-text-size-adjust:none !important;">
+                <table bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" style="max-width:600px;">
+                    <tbody>
+                    <tr>
+                        <td align="center">
+                            <table bgcolor="#F5F7FA" border="0" cellpadding="0" cellspacing="0" style="width:100%;">
+                                <tbody>
+                                <tr style="width:100%; height:30px;"></tr>
+                                <tr>
+                                    <td style="width:100%;">
+                                        <table bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" style="width:100%;">
+                                            <tbody><tr>
+                                                <td bgcolor="#F5F7FA" style="width:5%;"></td>
+                                                <td>
+                                                    <table bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" style="width:100%; font-family:Arial,sans-serif; font-size:16px; line-height:24px; color:#0B1F33;">
+                                                        <tbody>
+                                                        <tr>
+                                                            <td align="left" style="padding: 32px 30px 0 30px; font-size: 20px; line-height: 28px;">
+                                                                <b>Восстановление доступа к аккаунту</b>
+                                                            </td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td align="left" style="padding: 24px 30px 0 30px;">
+                                                                <p style="margin: 0 0 16px 0; line-height: 24px;">Здравствуйте!</p>
+                                                                <p style="margin: 0 0 16px 0; line-height: 24px;">Мы получили запрос на восстановление пароля для вашей учётной записи на ГосПортале. Чтобы задать новый пароль, нажмите кнопку ниже.</p>
+                                                                <p style="margin: 0 0 16px 0; line-height: 24px;"><strong>Ссылка действует 1 час.</strong> После этого её нужно будет запросить заново.</p>
+                                                            </td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td align="center" style="padding: 32px 30px 32px 30px;">
+                                                                <a href="https://gosportal.com/ref?t=m&m=70118342907&c=RESET_PWD_26&to=https%3A%2F%2Fgosportal.com%2Frestore%2Fpassword%2F%3Ftoken%3D8f3c21a9b4e7d0165c2f98e1a7d3b604&hTo=3c91e0a6f5b2d8074e61a9c3f0d25b78e4a1c6d9f02b7e83a5d0c4f16b92e7a1&_=0.4417320916553" target="_blank" style="display:inline-block; padding: 14px 40px; border-radius:8px; background-color:#0D4CD3; color:#FFFFFF; font-family:Arial,sans-serif; font-size:16px; line-height:24px; text-decoration:none; -webkit-text-size-adjust:none;">
+                                                                    Задать новый пароль
+                                                                </a>
+                                                            </td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td align="left" style="padding: 0 30px 32px 30px;">
+                                                                <p style="margin: 0 0 16px 0; line-height: 24px;">Если кнопка не открывается, скопируйте эту ссылку в адресную строку браузера:<br>
+                                                                <a href="https://gosportal.com/restore/password/?token=8f3c21a9b4e7d0165c2f98e1a7d3b604" target="_blank" style="color: #0D4CD3; text-decoration: none; word-break: break-all;">https://gosportal.com/restore/password/?token=8f3c21a9b4e7d0165c2f98e1a7d3b604</a></p>
+                                                                <p style="margin: 0; line-height: 24px;"><strong>Не запрашивали восстановление?</strong> Проигнорируйте это письмо. Пароль останется прежним, а ваш аккаунт в безопасности.</p>
+                                                            </td>
+                                                        </tr>
+                                                        </tbody>
+                                                    </table>
+                                                </td>
+                                                <td bgcolor="#F5F7FA" style="width:5%;"></td>
+                                            </tr>
+                                        </tbody></table>
+                                    </td>
+                                </tr>
+                            </tbody></table>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td align="center" bgcolor="#F5F7FA" style="padding-bottom:32px; padding-top:32px;">
+                            <img src="https://static.gosportal.com/mail/logo_center.png" alt="ГосПортал. Госуслуги проще" width="169" height="44" border="0">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td align="center" style="padding: 0 20px 12px 20px; font-family:Arial,sans-serif; font-size:14px; line-height:20px; color:#86909C;">
+                            Скачать приложение «ГосПортал»:
+                            <a href="https://gosportal.com/ref?t=m&m=70118342907&c=RESET_PWD_26&to=https%3A%2F%2Fapps.gosportal.com%2Fandroid%3Futm_source%3Demail%26utm_medium%3Dfooter&hTo=7a1d0e4c9b3f28a5d6e01c7b94f2a83d5e6c0b19f7a4d2e8c3b05a61f9d8e427&_=0.2281735629" target="_blank" style="color:#0D4CD3; text-decoration:none;">RuStore</a>,
+                            <a href="https://gosportal.com/ref?t=m&m=70118342907&c=RESET_PWD_26&to=https%3A%2F%2Fapps.gosportal.com%2Fios%3Futm_source%3Demail%26utm_medium%3Dfooter&hTo=b40e9d2a7c15f863e0a9d4b71c25e8f3a6d09c4b2e7f15a8d6c3e90b2f4a7d15&_=0.7714620391" target="_blank" style="color:#0D4CD3; text-decoration:none;">App Store</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td align="center" style="padding: 0 8% 0 8%; font-family:Arial,sans-serif; font-size:14px; line-height:20px; color:#86909C;">
+                            Вы получили это письмо, потому что запросили восстановление доступа к аккаунту. <a href="https://gosportal.com/ref?t=m&m=70118342907&c=RESET_PWD_26&to=https%3A%2F%2Flk.gosportal.com%2Fsettings%2Fnotifications&hTo=51d51588fed6d7bf0eed74063678c7744bdd8a41f50d08adbac05a74334c8652&_=0.6126662909880224" target="_blank" style="color:#86909C; text-decoration:underline;">Настройки уведомлений</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td align="center" style="padding: 16px 8% 32px 8%; font-family:Arial,sans-serif; font-size:12px; line-height:18px; color:#86909C;">
+                            © 2026 ГосПортал. Все права защищены.
+                        </td>
+                    </tr>
+                    </tbody></table>
+            </td>
+        </tr>
+    </tbody></table>
+</body>
+</html>

@@ -1,0 +1,132 @@
+From: Кедр Облако <noreply@kedrcloud.ru>
+To: customer@example.com
+Subject: Восстановление доступа к аккаунту Кедр Облако
+Date: Sat, 10 Oct 2026 14:27:05 +0300
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="ru" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>Восстановление доступа</title>
+
+  <!--[if mso]>
+    <style>
+      * { font-family: sans-serif !important; }
+    </style>
+  <![endif]-->
+
+  <style type="text/css">
+    html,
+    body {
+        margin: 0 auto !important;
+        padding: 0 !important;
+        height: 100% !important;
+        width: 100% !important;
+    }
+    * {
+        -ms-text-size-adjust: 100%;
+        -webkit-text-size-adjust: 100%;
+    }
+    table,
+    td {
+        mso-table-lspace: 0pt !important;
+        mso-table-rspace: 0pt !important;
+    }
+    table {
+        border-spacing: 0 !important;
+        border-collapse: collapse !important;
+        table-layout: fixed !important;
+        Margin: 0 auto !important;
+    }
+    table table table {
+        table-layout: auto;
+    }
+    img {
+        -ms-interpolation-mode: bicubic;
+    }
+    .button-td,
+    .button-a {
+        transition: all 100ms ease-in;
+    }
+    .button-td:hover,
+    .button-a:hover {
+        background: #2c6b4f !important;
+        border-color: #2c6b4f !important;
+    }
+    a[x-apple-data-detectors] {
+        color: inherit !important;
+        text-decoration: underline !important;
+    }
+  </style>
+</head>
+<body width="100%" bgcolor="#eef3f0" style="Margin: 0;">
+    <center style="width: 100%; background: #eef3f0;">
+
+        <div style="display:none;font-size:1px;line-height:1px;max-height:0px;max-width:0px;opacity:0;overflow:hidden;mso-hide:all;font-family: sans-serif;">
+            Ссылка для нового пароля действует 1 час.
+        </div>
+
+        <div style="max-width: 600px; margin: auto;">
+
+            <table cellspacing="0" cellpadding="0" border="0" align="center" width="100%" style="max-width: 600px;">
+                <tr>
+                    <td style="padding: 24px 20px; text-align: left; font-family: Arial, sans-serif; font-size: 22px; font-weight: bold; color: #1d3d2f;">
+                        Кедр <span style="color:#3f8f6b;">Облако</span>
+                    </td>
+                </tr>
+            </table>
+
+            <table cellspacing="0" cellpadding="0" border="0" align="center" bgcolor="#ffffff" width="100%" style="max-width: 600px;">
+                <tr>
+                    <td style="padding: 36px 40px 8px; font-family: Arial, sans-serif; font-size: 24px; font-weight: bold; color: #1d3d2f;">
+                        Восстановление доступа
+                    </td>
+                </tr>
+                <tr>
+                    <td style="padding: 8px 40px 0; font-family: Arial, sans-serif; font-size: 15px; line-height: 22px; color: #4a5a52;">
+                        Мы получили запрос на смену пароля для вашего аккаунта. Чтобы задать новый пароль, нажмите на кнопку ниже.
+                    </td>
+                </tr>
+                <tr>
+                    <td style="padding: 24px 40px; text-align: center;">
+                        <table cellspacing="0" cellpadding="0" border="0" align="center" style="Margin: auto;">
+                            <tr>
+                                <td style="border-radius: 4px; background: #3f8f6b; text-align: center;" class="button-td">
+                                    <a href="https://kedrcloud.ru/reset?token=b41e7d09" style="background: #3f8f6b; border: 14px solid #3f8f6b; font-family: Arial, sans-serif; font-size: 15px; line-height: 1.1; text-align: center; text-decoration: none; display: block; border-radius: 4px; font-weight: bold;" class="button-a">
+                                        <span style="color:#ffffff">Задать новый пароль</span>
+                                    </a>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td style="padding: 0 40px 36px; font-family: Arial, sans-serif; font-size: 14px; line-height: 20px; color: #4a5a52;">
+                        Ссылка действует <strong>1 час</strong>. Если вы не запрашивали смену пароля, ничего не делайте: пароль останется прежним.
+                        <br><br>
+                        Если кнопка не открывается, скопируйте адрес в браузер:<br>
+                        <a href="https://kedrcloud.ru/reset?token=b41e7d09" style="color:#3f8f6b; word-break: break-all;">https://kedrcloud.ru/reset?token=b41e7d09</a>
+                    </td>
+                </tr>
+            </table>
+
+            <table cellspacing="0" cellpadding="0" border="0" align="center" width="100%" style="max-width: 600px;">
+                <tr>
+                    <td style="padding: 28px 20px; width: 100%; font-family: Arial, sans-serif; font-size: 12px; line-height: 18px; text-align: center; color: #7a8a82;">
+                        <a href="https://kedrcloud.ru/help" style="color:#3f8f6b; text-decoration:underline;">Центр помощи</a>
+                        <br><br>
+                        ООО «Кедр Облако», 630099, Новосибирск, ул. Ленина, 55<br>
+                        <a href="https://kedrcloud.ru/unsubscribe" style="color:#7a8a82; text-decoration:underline;">Отписаться от писем</a>
+                    </td>
+                </tr>
+            </table>
+
+        </div>
+    </center>
+</body>
+</html>

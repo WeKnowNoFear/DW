@@ -1,0 +1,151 @@
+From: Lakeshore Regional Transit <noreply@lakeshore-rta.org>
+To: customer@example.com
+Subject: Your account email address has been changed
+Date: Mon, 05 Oct 2026 10:12:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en-US">
+<head>
+<meta charset=3D"utf-8">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1">
+<title>Your account email address has been changed</title>
+<style>
+  body { margin: 0; padding: 0; background-color: #e6e6e6; }
+  .shell { background-color: #e6e6e6; }
+  .wrap { width: 622px; max-width: 100%; margin: 0 auto; }
+  .card { background-color: #ffffff; border: 1px solid #869198; }
+  .txt { font-family: Arial, Verdana, Helvetica, sans-serif; color: #403F42; =
+font-size: 14px; line-height: 1.4; }
+  .head { font-family: "Franklin Gothic Medium", Arial, Helvetica, sans-serif=
+; font-size: 22px; font-weight: bold; color: #1f3b57; }
+  .btn { background-color: #6caf6b; border-radius: 5px; color: #FFFFFF; font-=
+family: Arial, Verdana, Helvetica, sans-serif; font-size: 14px; text-decorati=
+on: none; padding: 12px 20px; display: inline-block; }
+  .foot { font-family: Verdana, Geneva, sans-serif; color: #595959; font-size=
+: 12px; line-height: 1.4; }
+  @media only screen and (max-width: 480px) {
+    .txt { font-size: 16px !important; }
+    .head { font-size: 20px !important; }
+    .pad { padding: 10px 20px !important; }
+  }
+</style>
+</head>
+<body>
+<div style=3D"display:none;font-size:1px;line-height:1px;max-height:0;max-wid=
+th:0;opacity:0;overflow:hidden;">The email address on your Lakeshore RTA acco=
+unt was changed.</div>
+<table class=3D"shell" width=3D"100%" border=3D"0" cellpadding=3D"0" cellspac=
+ing=3D"0" role=3D"presentation">
+<tr>
+<td align=3D"center" valign=3D"top" style=3D"padding: 15px 10px;">
+<table class=3D"wrap" width=3D"622" border=3D"0" cellpadding=3D"0" cellspacin=
+g=3D"0" role=3D"presentation">
+<tr>
+<td class=3D"card" style=3D"background-color:#ffffff; border:1px solid #86919=
+8;" align=3D"center" valign=3D"top">
+
+  <table width=3D"100%" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=
+=3D"presentation" style=3D"background-color:#1f3b57;">
+  <tr>
+    <td class=3D"pad txt" style=3D"padding:20px; color:#ffffff; text-align:ce=
+nter;">
+      <span style=3D"font-family: 'Franklin Gothic Medium', Arial, sans-serif=
+; font-size:24px; font-weight:bold;">Lakeshore Regional Transit</span>
+    </td>
+  </tr>
+  </table>
+
+  <table width=3D"100%" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=
+=3D"presentation">
+  <tr>
+    <td class=3D"pad txt" style=3D"padding:24px 28px 8px 28px;">
+      <p class=3D"head" style=3D"margin:0 0 14px 0;">Your account email addre=
+ss has been changed</p>
+      <p style=3D"margin:0 0 12px 0;">Hello,</p>
+      <p style=3D"margin:0 0 12px 0;">The email address associated with your =
+Lakeshore RTA rider account was changed on <strong>October 5, 2026 at 10:09 A=
+M ET</strong>.</p>
+      <table width=3D"100%" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" =
+role=3D"presentation" style=3D"background-color:#f2f4f5; border:1px solid #d5=
+dade; margin:14px 0;">
+      <tr>
+        <td class=3D"txt" style=3D"padding:12px 16px;">
+          <strong>Previous email:</strong> m***.k@mailbox.example<br>
+          <strong>New email:</strong> m***.k@webmail.example<br>
+          <strong>Account:</strong> Rider ID ending in 4471
+        </td>
+      </tr>
+      </table>
+      <p style=3D"margin:0 0 12px 0;">Your password and saved payment details=
+ were not changed. Future alerts and fare receipts will be sent to the new ad=
+dress.</p>
+      <p style=3D"margin:0 0 12px 0;"><strong>If you did not make this change=
+</strong>, please secure your account right away by resetting your password a=
+nd contacting rider support.</p>
+    </td>
+  </tr>
+  </table>
+
+  <table width=3D"100%" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=
+=3D"presentation">
+  <tr>
+    <td align=3D"center" style=3D"padding:10px 28px 22px 28px;">
+      <a class=3D"btn" href=3D"https://click.mailerlite.com/link/c/7Ra9UpZhJ1=
+m8wK2EpUndoclCuKuIY2ZuhsuHAI4e6N14sF_k1AAX6yTBT2kF253GzSu1jGD14_0zxIV3DFuuqmo=
+Xl5KPaa-YxnsNnsdipGaE1I" target=3D"_blank">Review account security</a>
+    </td>
+  </tr>
+  </table>
+
+  <table width=3D"100%" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=
+=3D"presentation" style=3D"background-color:#326D31;">
+  <tr>
+    <td class=3D"txt" style=3D"padding:14px 20px; color:#ffffff; text-align:c=
+enter; font-size:14px;">
+      Questions about your account? Call <strong>1-802-555-0148</strong> or v=
+isit <strong>lakeshore-rta.org/help</strong>
+    </td>
+  </tr>
+  </table>
+
+</td>
+</tr>
+</table>
+
+<table class=3D"wrap" width=3D"622" border=3D"0" cellpadding=3D"0" cellspacin=
+g=3D"0" role=3D"presentation">
+<tr>
+<td class=3D"foot" align=3D"center" style=3D"padding:12px 20px; color:#595959=
+; font-family: Verdana, Geneva, sans-serif; font-size:12px; line-height:1.4;">
+  <p style=3D"margin:0;">Lakeshore Regional Transit Authority | 40 Harbor Str=
+eet | Burlington, VT 05401 US</p>
+  <p style=3D"margin:8px 0 0 0;"><a href=3D"#" style=3D"color:#595959;">Manag=
+e notifications</a> | <a href=3D"#" style=3D"color:#595959;">Privacy notice</=
+a></p>
+  <p style=3D"margin:8px 0 0 0;">This is an automated message. Please do not =
+reply to this address.</p>
+</td>
+</tr>
+</table>
+
+</td>
+</tr>
+</table>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" border=3D"0"><tr><td align=3D"center" style=3D"padding:20px;font-family:Ar=
+ial,sans-serif;font-size:11px;line-height:150%;color:#8a8a8a">You received th=
+is email because you subscribed to lakeshorerta.<br><a href=3D"https://click.=
+mailerlite.com/link/c/fr98IJy0v0wUJ-baj_nXhBM_qQtGikrEdq0DCP3UZggb8KBm7wbr7wq=
+9KdNY3vsG0uYxmFpMiHRLGmmsqyfklSKzkcyLHoyAcDVvwP8gwcg96i" style=3D"color:#8a8a=
+8a">Unsubscribe</a> | <a href=3D"https://click.mailerlite.com/link/c/NLwnomcE=
+fUGUEJoYp6eIhVikM5GmIeplIVxwMcETXyrvmaoOwt6pPUI7CeWGCWXOhaycFoSSCAjPehqrbmbjj=
+94fFkssiG2mke_j2kVFAsVVYq" style=3D"color:#8a8a8a">Manage preferences</a></td=
+></tr></table><img src=3D"https://click.mailerlite.com/link/o/s7zGXRG-fs3Wc2n=
+pxAd2vydRCZk6G6N8gx7IexjN_RaWZEKmrM42Z93RMAVv21Psy7MoME0iya4GP8QzlD_e-mYfb_fH=
+ua7kcshvoXE4JKz27e" width=3D"1" height=3D"1" border=3D"0" alt=3D"" style=3D"h=
+eight:1px !important;width:1px !important;border-width:0 !important;margin:0 =
+!important;padding:0 !important"></body>
+</html>

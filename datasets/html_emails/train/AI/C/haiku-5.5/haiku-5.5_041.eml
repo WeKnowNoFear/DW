@@ -1,0 +1,103 @@
+From: Fily <noreply@fily.com>
+To: customer@example.com
+Subject: Пароль от аккаунта Fily изменён
+Date: Sat, 10 Oct 2026 12:14:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>Пароль от аккаунта Fily изменён</title>
+<style type="text/css">
+  body { margin:0; padding:0; background-color:#f4f5f7; }
+  table, td { border-collapse:collapse; mso-table-lspace:0pt; mso-table-rspace:0pt; }
+  img { border:0; display:block; outline:none; text-decoration:none; }
+  @media only screen and (max-width:620px) {
+    .container { width:100% !important; max-width:100% !important; }
+    .px { padding-left:20px !important; padding-right:20px !important; }
+    .btn a { display:block !important; }
+  }
+</style>
+</head>
+<body style="margin:0;padding:0;background-color:#f4f5f7;font-family:Arial,Helvetica,sans-serif;">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;">Мы изменили пароль вашего аккаунта Fily. Если это были не вы, срочно свяжитесь с нами.</div>
+
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f4f5f7;">
+  <tr>
+    <td align="center" style="padding:24px 12px;">
+
+      <table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:600px;background-color:#ffffff;border-radius:8px;">
+
+        <tr>
+          <td class="px" style="padding:28px 40px 12px 40px;">
+            <span style="font-size:22px;font-weight:bold;color:#1f2937;letter-spacing:0.5px;">Fily</span>
+          </td>
+        </tr>
+
+        <tr>
+          <td class="px" style="padding:12px 40px 0 40px;">
+            <h1 style="margin:0 0 16px 0;font-size:22px;line-height:28px;font-weight:bold;color:#111827;">Пароль был изменён</h1>
+            <p style="margin:0 0 14px 0;font-size:16px;line-height:24px;color:#374151;">Здравствуйте!</p>
+            <p style="margin:0 0 14px 0;font-size:16px;line-height:24px;color:#374151;">Пароль от вашего аккаунта Fily был успешно изменён 10 октября 2026 года в 15:14 (МСК).</p>
+          </td>
+        </tr>
+
+        <tr>
+          <td class="px" style="padding:8px 40px 8px 40px;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f9fafb;border:1px solid #e5e7eb;border-radius:6px;">
+              <tr>
+                <td style="padding:14px 18px;font-size:14px;line-height:22px;color:#4b5563;">
+                  <strong style="color:#111827;">Когда:</strong> 10.10.2026, 15:14 (МСК)<br>
+                  <strong style="color:#111827;">Аккаунт:</strong> ваш адрес электронной почты<br>
+                  <strong style="color:#111827;">Действие:</strong> смена пароля
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <tr>
+          <td class="px" style="padding:16px 40px 8px 40px;">
+            <p style="margin:0 0 14px 0;font-size:16px;line-height:24px;color:#374151;">Если это были вы, ничего делать не нужно.</p>
+            <p style="margin:0 0 14px 0;font-size:16px;line-height:24px;color:#374151;">Если вы не меняли пароль, немедленно <strong>восстановите доступ</strong> и проверьте, какие устройства подключены к аккаунту.</p>
+          </td>
+        </tr>
+
+        <tr>
+          <td class="px btn" align="left" style="padding:12px 40px 28px 40px;">
+            <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td align="center" bgcolor="#2563eb" style="border-radius:6px;">
+                  <a href="https://fily.com/account/security" target="_blank" style="display:inline-block;padding:12px 28px;font-size:16px;font-weight:bold;line-height:20px;color:#ffffff;text-decoration:none;border-radius:6px;">Проверить безопасность</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <tr>
+          <td class="px" style="padding:0 40px;">
+            <div style="height:1px;background-color:#e5e7eb;line-height:1px;font-size:1px;">&nbsp;</div>
+          </td>
+        </tr>
+
+        <tr>
+          <td class="px" style="padding:18px 40px 28px 40px;font-size:13px;line-height:20px;color:#6b7280;">
+            Вопросы? Напишите нам на <a href="mailto:support@fily.com" style="color:#2563eb;text-decoration:none;">support@fily.com</a>.<br><br>
+            Вы получили это письмо, потому что к вашему аккаунту Fily привязан этот адрес электронной почты. Это служебное уведомление, его нельзя отключить.<br><br>
+            © 2026 Fily · Сервис фотопечати · <a href="https://fily.com" style="color:#6b7280;text-decoration:underline;">fily.com</a>
+          </td>
+        </tr>
+
+      </table>
+
+    </td>
+  </tr>
+</table>
+</body>
+</html>

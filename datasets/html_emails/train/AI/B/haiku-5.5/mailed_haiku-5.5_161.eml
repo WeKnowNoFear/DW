@@ -1,0 +1,330 @@
+From: =?unknown-8bit?b?0KLQsNC50LzQodC70L7Rgg==?= <noreply@timeslot-app.ru>
+To: customer@example.com
+Subject: =?unknown-8bit?b?0JLQvtGB0YHRgtCw0L3QvtCy0LvQtdC90LjQtSDQtNC+0YHR?=
+ =?unknown-8bit?b?gtGD0L/QsCDQuiDQsNC60LrQsNGD0L3RgtGDOiDRgdGB0YvQu9C60LAs?=
+ =?unknown-8bit?b?INGH0YLQvtCx0Ysg0LfQsNC00LDRgtGMINC90L7QstGL0Lkg0L/QsNGA?=
+ =?unknown-8bit?b?0L7Qu9GM?=
+Date: Fri, 09 Oct 2026 12:14:00 +0300
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3=
+.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns=3D"http://www.w3.org/1999/xhtml" style=3D"color-scheme: light dar=
+k; supported-color-schemes: light dark;">
+  <head>
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D=
+1.0" />
+    <meta name=3D"x-apple-disable-message-reformatting" />
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8" =
+/>
+    <meta name=3D"color-scheme" content=3D"light dark" />
+    <meta name=3D"supported-color-schemes" content=3D"light dark" />
+    <title>=D0=92=D0=BE=D1=81=D1=81=D1=82=D0=B0=D0=BD=D0=BE=D0=B2=D0=BB=D0=B5=
+=D0=BD=D0=B8=D0=B5 =D0=B4=D0=BE=D1=81=D1=82=D1=83=D0=BF=D0=B0 =D0=BA =D0=B0=
+=D0=BA=D0=BA=D0=B0=D1=83=D0=BD=D1=82=D1=83 =D0=A2=D0=B0=D0=B9=D0=BC=D0=A1=D0=
+=BB=D0=BE=D1=82</title>
+    <style type=3D"text/css" rel=3D"stylesheet" media=3D"all">
+    /* Base ------------------------------ */
+    @import url("https://fonts.googleapis.com/css?family=3DNunito+Sans:400,70=
+0&amp;display=3Dswap");
+    body {
+      width: 100% !important;
+      height: 100%;
+      margin: 0;
+      -webkit-text-size-adjust: none;
+    }
+    a { color: #3869D4; }
+    a img { border: none; }
+    td { word-break: break-word; }
+    .preheader {
+      display: none !important;
+      visibility: hidden;
+      mso-hide: all;
+      font-size: 1px;
+      line-height: 1px;
+      max-height: 0;
+      max-width: 0;
+      opacity: 0;
+      overflow: hidden;
+    }
+    /* Type ------------------------------ */
+    body, td, th {
+      font-family: "Nunito Sans", Helvetica, Arial, sans-serif;
+    }
+    h1 {
+      margin-top: 0;
+      color: #333333;
+      font-size: 22px;
+      font-weight: bold;
+      text-align: left;
+    }
+    p, ul, ol, blockquote {
+      margin: .4em 0 1.1875em;
+      font-size: 16px;
+      line-height: 1.625;
+    }
+    p.sub { font-size: 13px; }
+    /* Buttons ------------------------------ */
+    .button {
+      background-color: #3869D4;
+      border-top: 10px solid #3869D4;
+      border-right: 18px solid #3869D4;
+      border-bottom: 10px solid #3869D4;
+      border-left: 18px solid #3869D4;
+      display: inline-block;
+      color: #FFF;
+      text-decoration: none;
+      border-radius: 3px;
+      box-shadow: 0 2px 3px rgba(0, 0, 0, 0.16);
+      -webkit-text-size-adjust: none;
+      box-sizing: border-box;
+    }
+    @media only screen and (max-width: 500px) {
+      .button { width: 100% !important; text-align: center !important; }
+    }
+    /* Body ------------------------------ */
+    .email-wrapper {
+      width: 100%;
+      margin: 0;
+      padding: 0;
+      background-color: #F4F4F7;
+    }
+    .email-content {
+      width: 100%;
+      margin: 0;
+      padding: 0;
+    }
+    .email-masthead {
+      padding: 25px 0;
+      text-align: center;
+    }
+    .email-masthead_name {
+      font-size: 16px;
+      font-weight: bold;
+      color: #A8AAAF;
+      text-decoration: none;
+      text-shadow: 0 1px 0 white;
+    }
+    .email-body {
+      width: 100%;
+      margin: 0;
+      padding: 0;
+      background-color: #FFFFFF;
+    }
+    .email-body_inner {
+      width: 570px;
+      margin: 0 auto;
+      padding: 0;
+      background-color: #FFFFFF;
+    }
+    .email-footer {
+      width: 570px;
+      margin: 0 auto;
+      padding: 0;
+      text-align: center;
+    }
+    .email-footer p { color: #6B6E76; }
+    .body-action {
+      width: 100%;
+      margin: 30px auto;
+      padding: 0;
+      text-align: center;
+    }
+    .body-sub {
+      margin-top: 25px;
+      padding-top: 25px;
+      border-top: 1px solid #EAEAEC;
+    }
+    .content-cell { padding: 35px; }
+    @media only screen and (max-width: 600px) {
+      .email-body_inner, .email-footer { width: 100% !important; }
+    }
+    @media (prefers-color-scheme: dark) {
+      body, .email-body, .email-body_inner, .email-content, .email-wrapper, .=
+email-masthead, .email-footer {
+        background-color: #333333 !important;
+        color: #FFF !important;
+      }
+      p, ul, ol, blockquote, h1 { color: #FFF !important; }
+      .email-masthead_name { text-shadow: none !important; }
+    }
+    </style>
+  </head>
+  <body style=3D"width: 100% !important; height: 100%; -webkit-text-size-adju=
+st: none; font-family: &quot;Nunito Sans&quot;, Helvetica, Arial, sans-serif;=
+ background-color: #F4F4F7; color: #51545E; margin: 0;" bgcolor=3D"#F4F4F7">
+    <span class=3D"preheader" style=3D"display: none !important; visibility: =
+hidden; mso-hide: all; font-size: 1px; line-height: 1px; max-height: 0; max-w=
+idth: 0; opacity: 0; overflow: hidden;">=D0=A1=D1=81=D1=8B=D0=BB=D0=BA=D0=B0 =
+=D0=B4=D0=BB=D1=8F =D1=81=D0=BC=D0=B5=D0=BD=D1=8B =D0=BF=D0=B0=D1=80=D0=BE=D0=
+=BB=D1=8F =D0=B4=D0=B5=D0=B9=D1=81=D1=82=D0=B2=D1=83=D0=B5=D1=82 60 =D0=BC=D0=
+=B8=D0=BD=D1=83=D1=82.</span>
+    <table class=3D"email-wrapper" width=3D"100%" cellpadding=3D"0" cellspaci=
+ng=3D"0" role=3D"presentation" style=3D"width: 100%; background-color: #F4F4F=
+7; margin: 0; padding: 0;" bgcolor=3D"#F4F4F7">
+      <tr>
+        <td align=3D"center" style=3D"word-break: break-word; font-family: &q=
+uot;Nunito Sans&quot;, Helvetica, Arial, sans-serif; font-size: 16px;">
+          <table class=3D"email-content" width=3D"100%" cellpadding=3D"0" cel=
+lspacing=3D"0" role=3D"presentation" style=3D"width: 100%; margin: 0; padding=
+: 0;">
+            <tr>
+              <td class=3D"email-masthead" style=3D"word-break: break-word; f=
+ont-family: &quot;Nunito Sans&quot;, Helvetica, Arial, sans-serif; font-size:=
+ 16px; text-align: center; padding: 25px 0;" align=3D"center">
+                <a href=3D"https://click.mailerlite.com/link/c/uLrO_K5sWcVByo=
+QSI9GpPpWjHvryKP76IZGELtzFX48cfyMGIqGDsCWqFRaarjqeP2XgiwbY8Soc_9qLNwUC74iZCI-=
+GRRXgfMe-jWqqH555-f" class=3D"email-masthead_name" style=3D"color: #A8AAAF; f=
+ont-size: 16px; font-weight: bold; text-decoration: none; text-shadow: 0 1px =
+0 white;">=D0=A2=D0=B0=D0=B9=D0=BC=D0=A1=D0=BB=D0=BE=D1=82</a>
+              </td>
+            </tr>
+            <tr>
+              <td class=3D"email-body" width=3D"100%" cellpadding=3D"0" cells=
+pacing=3D"0" style=3D"word-break: break-word; font-family: &quot;Nunito Sans&=
+quot;, Helvetica, Arial, sans-serif; font-size: 16px; width: 100%; background=
+-color: #FFFFFF; margin: 0; padding: 0;" bgcolor=3D"#FFFFFF">
+                <table class=3D"email-body_inner" align=3D"center" width=3D"5=
+70" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"width:=
+ 570px; background-color: #FFFFFF; margin: 0 auto; padding: 0;" bgcolor=3D"#F=
+FFFFF">
+                  <tr>
+                    <td class=3D"content-cell" style=3D"word-break: break-wor=
+d; font-family: &quot;Nunito Sans&quot;, Helvetica, Arial, sans-serif; font-s=
+ize: 16px; padding: 35px;">
+                      <h1 style=3D"margin-top: 0; color: #333333; font-size: =
+22px; font-weight: bold; text-align: left;" align=3D"left">=D0=97=D0=B4=D1=80=
+=D0=B0=D0=B2=D1=81=D1=82=D0=B2=D1=83=D0=B9=D1=82=D0=B5!</h1>
+                      <p style=3D"font-size: 16px; line-height: 1.625; color:=
+ #51545E; margin: .4em 0 1.1875em;">=D0=9C=D1=8B =D0=BF=D0=BE=D0=BB=D1=83=D1=
+=87=D0=B8=D0=BB=D0=B8 =D0=B7=D0=B0=D0=BF=D1=80=D0=BE=D1=81 =D0=BD=D0=B0 =D0=
+=B2=D0=BE=D1=81=D1=81=D1=82=D0=B0=D0=BD=D0=BE=D0=B2=D0=BB=D0=B5=D0=BD=D0=B8=
+=D0=B5 =D0=B4=D0=BE=D1=81=D1=82=D1=83=D0=BF=D0=B0 =D0=BA =D0=B2=D0=B0=D1=88=
+=D0=B5=D0=BC=D1=83 =D0=B0=D0=BA=D0=BA=D0=B0=D1=83=D0=BD=D1=82=D1=83 =D0=B2 =
+=D0=A2=D0=B0=D0=B9=D0=BC=D0=A1=D0=BB=D0=BE=D1=82. =D0=A7=D1=82=D0=BE=D0=B1=D1=
+=8B =D0=B7=D0=B0=D0=B4=D0=B0=D1=82=D1=8C =D0=BD=D0=BE=D0=B2=D1=8B=D0=B9 =D0=
+=BF=D0=B0=D1=80=D0=BE=D0=BB=D1=8C, =D0=BD=D0=B0=D0=B6=D0=BC=D0=B8=D1=82=D0=B5=
+ =D0=BA=D0=BD=D0=BE=D0=BF=D0=BA=D1=83 =D0=BD=D0=B8=D0=B6=D0=B5.</p>
+                      <table class=3D"body-action" align=3D"center" width=3D"=
+100%" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"widt=
+h: 100%; text-align: center; margin: 30px auto; padding: 0;">
+                        <tr>
+                          <td align=3D"center" style=3D"word-break: break-wor=
+d; font-family: &quot;Nunito Sans&quot;, Helvetica, Arial, sans-serif; font-s=
+ize: 16px;">
+                            <table width=3D"100%" border=3D"0" cellspacing=3D=
+"0" cellpadding=3D"0" role=3D"presentation">
+                              <tr>
+                                <td align=3D"center" style=3D"word-break: bre=
+ak-word; font-family: &quot;Nunito Sans&quot;, Helvetica, Arial, sans-serif; =
+font-size: 16px;">
+                                  <a href=3D"https://click.mailerlite.com/lin=
+k/c/8l0v_3M5rNPE_y2v0zt6Yr3HEB3Nsy-YPnbtA5Cgu3rFKl8_d421Kudm6PyRMmxHsmidvlwhG=
+h8WFxqRBAjJmkZ3MXrDHupCH9aTP0_xPij3gt" class=3D"button" target=3D"_blank" sty=
+le=3D"color: #FFF; background-color: #3869D4; display: inline-block; text-dec=
+oration: none; border-radius: 3px; box-shadow: 0 2px 3px rgba(0, 0, 0, 0.16);=
+ -webkit-text-size-adjust: none; box-sizing: border-box; border-color: #3869D=
+4; border-style: solid; border-width: 10px 18px;">=D0=97=D0=B0=D0=B4=D0=B0=D1=
+=82=D1=8C =D0=BD=D0=BE=D0=B2=D1=8B=D0=B9 =D0=BF=D0=B0=D1=80=D0=BE=D0=BB=D1=8C=
+</a>
+                                </td>
+                              </tr>
+                            </table>
+                          </td>
+                        </tr>
+                      </table>
+                      <p style=3D"font-size: 16px; line-height: 1.625; color:=
+ #51545E; margin: .4em 0 1.1875em;">=D0=A1=D1=81=D1=8B=D0=BB=D0=BA=D0=B0 =D0=
+=B4=D0=B5=D0=B9=D1=81=D1=82=D0=B2=D0=B8=D1=82=D0=B5=D0=BB=D1=8C=D0=BD=D0=B0 6=
+0 =D0=BC=D0=B8=D0=BD=D1=83=D1=82 =D0=B8 =D1=80=D0=B0=D0=B1=D0=BE=D1=82=D0=B0=
+=D0=B5=D1=82 =D0=BE=D0=B4=D0=B8=D0=BD =D1=80=D0=B0=D0=B7. =D0=95=D1=81=D0=BB=
+=D0=B8 =D0=B2=D1=8B =D0=BD=D0=B5 =D0=B7=D0=B0=D0=BF=D1=80=D0=B0=D1=88=D0=B8=
+=D0=B2=D0=B0=D0=BB=D0=B8 =D0=B2=D0=BE=D1=81=D1=81=D1=82=D0=B0=D0=BD=D0=BE=D0=
+=B2=D0=BB=D0=B5=D0=BD=D0=B8=D0=B5, =D0=BF=D1=80=D0=BE=D1=81=D1=82=D0=BE =D0=
+=BF=D1=80=D0=BE=D0=B8=D0=B3=D0=BD=D0=BE=D1=80=D0=B8=D1=80=D1=83=D0=B9=D1=82=
+=D0=B5 =D1=8D=D1=82=D0=BE =D0=BF=D0=B8=D1=81=D1=8C=D0=BC=D0=BE: =D0=B2=D0=B0=
+=D1=88 =D0=BF=D0=B0=D1=80=D0=BE=D0=BB=D1=8C =D0=BE=D1=81=D1=82=D0=B0=D0=BD=D0=
+=B5=D1=82=D1=81=D1=8F =D0=BF=D1=80=D0=B5=D0=B6=D0=BD=D0=B8=D0=BC.</p>
+                      <p style=3D"font-size: 16px; line-height: 1.625; color:=
+ #51545E; margin: .4em 0 1.1875em;">=D0=97=D0=B0=D0=BF=D1=80=D0=BE=D1=81 =D0=
+=BE=D1=82=D0=BF=D1=80=D0=B0=D0=B2=D0=BB=D0=B5=D0=BD =D1=81 =D1=83=D1=81=D1=82=
+=D1=80=D0=BE=D0=B9=D1=81=D1=82=D0=B2=D0=B0 Windows, =D0=B1=D1=80=D0=B0=D1=83=
+=D0=B7=D0=B5=D1=80 Chrome, =D0=9C=D0=BE=D1=81=D0=BA=D0=B2=D0=B0.</p>
+                      <p style=3D"font-size: 16px; line-height: 1.625; color:=
+ #51545E; margin: .4em 0 1.1875em;">=D0=A1 =D1=83=D0=B2=D0=B0=D0=B6=D0=B5=D0=
+=BD=D0=B8=D0=B5=D0=BC,<br />=D0=BA=D0=BE=D0=BC=D0=B0=D0=BD=D0=B4=D0=B0 =D0=A2=
+=D0=B0=D0=B9=D0=BC=D0=A1=D0=BB=D0=BE=D1=82</p>
+                      <table class=3D"body-sub" role=3D"presentation" style=
+=3D"margin-top: 25px; padding-top: 25px; border-top-width: 1px; border-top-co=
+lor: #EAEAEC; border-top-style: solid;">
+                        <tr>
+                          <td style=3D"word-break: break-word; font-family: &=
+quot;Nunito Sans&quot;, Helvetica, Arial, sans-serif; font-size: 16px;">
+                            <p class=3D"sub" style=3D"font-size: 13px; line-h=
+eight: 1.625; color: #6B6E76; margin: .4em 0 1.1875em;">=D0=95=D1=81=D0=BB=D0=
+=B8 =D0=BA=D0=BD=D0=BE=D0=BF=D0=BA=D0=B0 =D0=BD=D0=B5 =D1=80=D0=B0=D0=B1=D0=
+=BE=D1=82=D0=B0=D0=B5=D1=82, =D1=81=D0=BA=D0=BE=D0=BF=D0=B8=D1=80=D1=83=D0=B9=
+=D1=82=D0=B5 =D0=B0=D0=B4=D1=80=D0=B5=D1=81 =D0=BD=D0=B8=D0=B6=D0=B5 =D0=B8 =
+=D0=B2=D1=81=D1=82=D0=B0=D0=B2=D1=8C=D1=82=D0=B5 =D0=B5=D0=B3=D0=BE =D0=B2 =
+=D0=B1=D1=80=D0=B0=D1=83=D0=B7=D0=B5=D1=80:</p>
+                            <p class=3D"sub" style=3D"font-size: 13px; line-h=
+eight: 1.625; color: #6B6E76; margin: .4em 0 1.1875em;"><a href=3D"https://cl=
+ick.mailerlite.com/link/c/41Ofs61WPbsqWqFSLI_0TUaKwIw7whuO9mCAgtkoYMTOANcUOoI=
+ZW7BgPsuHgkWB7Sk3wjgQv5e0p6jkkN_h67AcIrrX8KUeJCcQeFa824awE3" style=3D"color: =
+#3869D4;">https://timeslot-app.ru/reset?token=3D7f3c2a9e41b8d0c6</a></p>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+            <tr>
+              <td style=3D"word-break: break-word; font-family: &quot;Nunito =
+Sans&quot;, Helvetica, Arial, sans-serif; font-size: 16px;">
+                <table class=3D"email-footer" align=3D"center" width=3D"570" =
+cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"width: 570=
+px; text-align: center; margin: 0 auto; padding: 0;">
+                  <tr>
+                    <td class=3D"content-cell" align=3D"center" style=3D"word=
+-break: break-word; font-family: &quot;Nunito Sans&quot;, Helvetica, Arial, s=
+ans-serif; font-size: 16px; padding: 35px;">
+                      <p class=3D"sub align-center" style=3D"font-size: 13px;=
+ line-height: 1.625; text-align: center; color: #6B6E76; margin: .4em 0 1.187=
+5em;" align=3D"center">
+                        =D0=9E=D0=9E=D0=9E =C2=AB=D0=A2=D0=B0=D0=B9=D0=BC=D1=
+=81=D0=BB=D0=BE=D1=82 =D0=A2=D0=B5=D1=85=D0=BD=D0=BE=D0=BB=D0=BE=D0=B3=D0=B8=
+=D0=B8=C2=BB
+                        <br />=D1=83=D0=BB. =D0=A1=D0=B0=D0=B4=D0=BE=D0=B2=D0=
+=B0=D1=8F-=D0=A2=D1=80=D0=B8=D1=83=D0=BC=D1=84=D0=B0=D0=BB=D1=8C=D0=BD=D0=B0=
+=D1=8F, 4, =D0=9C=D0=BE=D1=81=D0=BA=D0=B2=D0=B0
+                        <br />=D0=92=D0=BE=D0=BF=D1=80=D0=BE=D1=81=D1=8B: hel=
+p@timeslot-app.ru
+                      </p>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=
+=3D"0" border=3D"0"><tr><td align=3D"center" style=3D"padding:20px;font-famil=
+y:Arial,sans-serif;font-size:11px;line-height:150%;color:#8a8a8a">You receive=
+d this email because you subscribed to timeslotapp.<br><a href=3D"https://cli=
+ck.mailerlite.com/link/c/p7uBQtbNNhtCPZDp-JByrPMu83eb_BrDe3hwEtvXz_19ZW-5VDJF=
+8WvzfueleV3Yqqdzt3L3M44LBp1rgg9iAb3j-lpIfJKEP8ifDZ8G1jAtrH" style=3D"color:#8=
+a8a8a">Unsubscribe</a> | <a href=3D"https://click.mailerlite.com/link/c/shmTk=
+JTPElFqVaggQTCjJ2ydn9C9HuzupLfWOpwQsWlkXuBPf73GrL7QWxE0WjSygsEohxihlameZOuRbw=
+ESvpIKc6L53Amo61yn7iY8Vh9PEy" style=3D"color:#8a8a8a">Manage preferences</a><=
+/td></tr></table><img src=3D"https://click.mailerlite.com/link/o/38679MerJj0G=
+89wCxFjpXfb5sC0PYR8FaLrhTmQo1VgtNuygglsBoylutoTW-MtlAcQ_aYWHqedVRbv2a0V-O2fWI=
+CdF0LlU2TwxvuyLy3vzFX" width=3D"1" height=3D"1" border=3D"0" alt=3D"" style=
+=3D"height:1px !important;width:1px !important;border-width:0 !important;marg=
+in:0 !important;padding:0 !important"></body>
+</html>

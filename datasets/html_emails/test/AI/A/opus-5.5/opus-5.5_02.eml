@@ -1,0 +1,190 @@
+From: Leafline <orders@leafline.shop>
+To: customer@example.com
+Subject: Your Leafline order #48213 is confirmed
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Confirmation #48213 &ndash; Leafline</title>
+  <style>
+    body { margin: 0; padding: 0; background-color: #f1f5f0; }
+    table { border-collapse: collapse; }
+    a { color: #2f6b3f; }
+    @media only screen and (max-width: 600px) {
+      .wrapper { width: 100% !important; }
+      .inner { padding-left: 20px !important; padding-right: 20px !important; }
+      .hide-mobile { display: none !important; }
+    }
+  </style>
+</head>
+<body style="margin:0; padding:0; background-color:#f1f5f0;">
+
+  <div style="display:none; max-height:0; overflow:hidden; opacity:0; font-size:1px; line-height:1px; color:#f1f5f0;">
+    Thanks for your order! We're getting your plants ready to ship. Order total: $66.99.
+  </div>
+
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f1f5f0;">
+    <tr>
+      <td align="center" style="padding:32px 12px;">
+
+        <table role="presentation" class="wrapper" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px; max-width:600px; background-color:#ffffff; border-radius:10px;">
+
+          <!-- Logo -->
+          <tr>
+            <td class="inner" style="padding:28px 40px; border-bottom:1px solid #e4ebe3;">
+              <a href="https://leafline.shop" style="text-decoration:none; font-family:'Helvetica Neue', Helvetica, Arial, sans-serif; font-size:24px; font-weight:bold; color:#2f6b3f;">
+                &#127807; Leafline
+              </a>
+            </td>
+          </tr>
+
+          <!-- Heading -->
+          <tr>
+            <td class="inner" style="padding:36px 40px 12px 40px; font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;">
+              <h1 style="margin:0 0 12px 0; font-size:26px; line-height:32px; color:#1f3324;">Thanks for your order!</h1>
+              <p style="margin:0; font-size:16px; line-height:24px; color:#4d5e51;">
+                Your new green friends are being carefully packed by our team. We&rsquo;ll send you another email as soon as your order ships.
+              </p>
+            </td>
+          </tr>
+
+          <!-- Order meta -->
+          <tr>
+            <td class="inner" style="padding:24px 40px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f6f9f5; border-radius:8px;">
+                <tr>
+                  <td style="padding:18px 20px; font-family:'Helvetica Neue', Helvetica, Arial, sans-serif; font-size:14px; color:#4d5e51;">
+                    <span style="display:block; font-size:12px; text-transform:uppercase; letter-spacing:1px; color:#7c8c7f;">Order number</span>
+                    <strong style="font-size:16px; color:#1f3324;">#48213</strong>
+                  </td>
+                  <td align="right" style="padding:18px 20px; font-family:'Helvetica Neue', Helvetica, Arial, sans-serif; font-size:14px; color:#4d5e51;">
+                    <span style="display:block; font-size:12px; text-transform:uppercase; letter-spacing:1px; color:#7c8c7f;">Order date</span>
+                    <strong style="font-size:16px; color:#1f3324;">October 1, 2026</strong>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Items -->
+          <tr>
+            <td class="inner" style="padding:0 40px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;">
+                <tr>
+                  <td colspan="3" style="padding:8px 0 12px 0; font-size:13px; font-weight:bold; text-transform:uppercase; letter-spacing:1px; color:#7c8c7f; border-bottom:2px solid #e4ebe3;">
+                    Order summary
+                  </td>
+                </tr>
+                <!-- Item 1 -->
+                <tr>
+                  <td width="56" style="padding:16px 0; border-bottom:1px solid #eef2ed;">
+                    <div style="width:48px; height:48px; border-radius:8px; background-color:#dceadb; text-align:center; line-height:48px; font-size:24px;">&#127807;</div>
+                  </td>
+                  <td style="padding:16px 12px; border-bottom:1px solid #eef2ed; font-size:15px; color:#1f3324;">
+                    <strong>Monstera Deliciosa</strong><br>
+                    <span style="font-size:13px; color:#7c8c7f;">Qty: 1</span>
+                  </td>
+                  <td align="right" style="padding:16px 0; border-bottom:1px solid #eef2ed; font-size:15px; color:#1f3324;">$34.00</td>
+                </tr>
+                <!-- Item 2 -->
+                <tr>
+                  <td width="56" style="padding:16px 0; border-bottom:1px solid #eef2ed;">
+                    <div style="width:48px; height:48px; border-radius:8px; background-color:#efe6dc; text-align:center; line-height:48px; font-size:24px;">&#127994;</div>
+                  </td>
+                  <td style="padding:16px 12px; border-bottom:1px solid #eef2ed; font-size:15px; color:#1f3324;">
+                    <strong>Ceramic Pot</strong><br>
+                    <span style="font-size:13px; color:#7c8c7f;">Qty: 1</span>
+                  </td>
+                  <td align="right" style="padding:16px 0; border-bottom:1px solid #eef2ed; font-size:15px; color:#1f3324;">$18.00</td>
+                </tr>
+                <!-- Item 3 -->
+                <tr>
+                  <td width="56" style="padding:16px 0; border-bottom:1px solid #eef2ed;">
+                    <div style="width:48px; height:48px; border-radius:8px; background-color:#e6ecf3; text-align:center; line-height:48px; font-size:24px;">&#129716;</div>
+                  </td>
+                  <td style="padding:16px 12px; border-bottom:1px solid #eef2ed; font-size:15px; color:#1f3324;">
+                    <strong>Plant Food</strong><br>
+                    <span style="font-size:13px; color:#7c8c7f;">Qty: 1</span>
+                  </td>
+                  <td align="right" style="padding:16px 0; border-bottom:1px solid #eef2ed; font-size:15px; color:#1f3324;">$9.00</td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Totals -->
+          <tr>
+            <td class="inner" style="padding:16px 40px 8px 40px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="font-family:'Helvetica Neue', Helvetica, Arial, sans-serif; font-size:15px; color:#4d5e51;">
+                <tr>
+                  <td style="padding:6px 0;">Subtotal</td>
+                  <td align="right" style="padding:6px 0;">$61.00</td>
+                </tr>
+                <tr>
+                  <td style="padding:6px 0;">Shipping</td>
+                  <td align="right" style="padding:6px 0;">$5.99</td>
+                </tr>
+                <tr>
+                  <td style="padding:14px 0 6px 0; border-top:2px solid #e4ebe3; font-size:18px; font-weight:bold; color:#1f3324;">Total</td>
+                  <td align="right" style="padding:14px 0 6px 0; border-top:2px solid #e4ebe3; font-size:18px; font-weight:bold; color:#1f3324;">$66.99</td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Track button -->
+          <tr>
+            <td align="center" class="inner" style="padding:32px 40px 16px 40px;">
+              <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td align="center" bgcolor="#2f6b3f" style="border-radius:6px;">
+                    <a href="https://leafline.shop/orders/48213/track" target="_blank" style="display:inline-block; padding:14px 36px; font-family:'Helvetica Neue', Helvetica, Arial, sans-serif; font-size:16px; font-weight:bold; color:#ffffff; text-decoration:none; border-radius:6px;">
+                      Track Your Order
+                    </a>
+                  </td>
+                </tr>
+              </table>
+              <p style="margin:14px 0 0 0; font-family:'Helvetica Neue', Helvetica, Arial, sans-serif; font-size:13px; color:#7c8c7f;">
+                Or view it anytime in <a href="https://leafline.shop/account/orders" style="color:#2f6b3f;">your account</a>.
+              </p>
+            </td>
+          </tr>
+
+          <!-- Care tip -->
+          <tr>
+            <td class="inner" style="padding:24px 40px 36px 40px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#fbf8f1; border-left:4px solid #8bbf7a; border-radius:4px;">
+                <tr>
+                  <td style="padding:16px 20px; font-family:'Helvetica Neue', Helvetica, Arial, sans-serif; font-size:14px; line-height:22px; color:#4d5e51;">
+                    <strong style="color:#1f3324;">Plant care tip:</strong> When your Monstera arrives, let it rest in bright, indirect light for a few days before repotting. Check out our <a href="https://leafline.shop/guides/monstera-care" style="color:#2f6b3f;">Monstera care guide</a> for more.
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Footer -->
+          <tr>
+            <td align="center" class="inner" style="padding:24px 40px 32px 40px; border-top:1px solid #e4ebe3; font-family:'Helvetica Neue', Helvetica, Arial, sans-serif; font-size:12px; line-height:20px; color:#8a988d;">
+              <p style="margin:0 0 8px 0;">
+                Questions about your order? Visit our <a href="https://leafline.shop/help" style="color:#2f6b3f;">Help Center</a> or reply to this email.
+              </p>
+              <p style="margin:0;">
+                &copy; 2026 Leafline &middot; <a href="https://leafline.shop" style="color:#8a988d;">leafline.shop</a> &middot; <a href="https://leafline.shop/privacy" style="color:#8a988d;">Privacy Policy</a>
+              </p>
+            </td>
+          </tr>
+
+        </table>
+
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

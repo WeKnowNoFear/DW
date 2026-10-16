@@ -1,0 +1,126 @@
+From: Pelion ID <noreply@pelionid.com>
+To: customer@example.com
+Subject: Your subscription has ended. Renew with 30% off
+Date: Sun, 04 Oct 2026 18:30:05 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!doctype html>
+<html>
+<head>
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8" =
+/>
+    <title>Pelion ID</title>
+    <style>
+        .mail-address a,
+        .mail-address a[href] {
+            text-decoration: none !important;
+            color: #000000 !important;
+        }
+    </style>
+</head>
+<body>
+    <table cellpadding=3D"0" cellspacing=3D"0" align=3D"center" width=3D"770p=
+x"
+           style=3D"font-family: Arial, sans-serif; color: #000000; backgroun=
+d-color: #f8f8f8; font-size: 14px;">
+        <tr>
+            <td style=3D"padding-top: 60px; padding-right: 70px; padding-bott=
+om: 60px; padding-left: 70px;">
+                <div style=3D"margin-left: 30px; margin-bottom: 15px; font-fa=
+mily: Arial, sans-serif; font-size: 22px; font-weight: 700; color: #c2410c;">=
+Pelion ID</div>
+                <table width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" ali=
+gn=3D"center"
+                       style=3D"border-color: #e6e6e6; border-width: 1px; bor=
+der-style: solid; background-color: #fff;
+                              padding-top: 25px; padding-right: 0; padding-bo=
+ttom: 50px; padding-left: 30px;">
+                    <tr>
+                        <td style=3D"padding: 0 30px 30px;">
+                            <p style=3D"font-family: Arial, sans-serif; color=
+: #000000; font-size: 19px; margin-top: 14px;
+                                margin-bottom: 0;">
+                                Hello,
+                            </p>
+
+                            <p style=3D"font-family: Arial, sans-serif; color=
+: #000000; font-size: 14px; line-height: 17px;
+                                margin-top: 30px; margin-bottom: 0;">
+                                Your <b>Pelion Pro</b> subscription for the a=
+ccount <b>customer@example.com</b> ended on October 3, 2026.
+                                Your saved projects are kept for 30 days.
+                            </p>
+
+                            <p style=3D"font-family: Arial, sans-serif; color=
+: #000000; font-size: 14px; line-height: 17px;
+                                margin-top: 30px; margin-bottom: 0;">
+                                Renew by October 31 and get <b>30% off</b> yo=
+ur first three months with the code <b>RENEW30</b>.
+                            </p>
+
+                            <p style=3D"font-family: Arial, sans-serif; color=
+: #000000; font-size: 16px; line-height: 20px;
+                                margin-top: 20px; margin-bottom: 16px; font-w=
+eight: 600;">
+                                <a href=3D"https://u32137271.ct.sendgrid.net/=
+ls/click?upn=3DkUskZ3GGKRb7Gxj9_DdgS8TvQ_VyWKrYZjb3Dbc9vmvYSFQDuond0KrIDwkH7L=
+DPGNoa_V8-39Yc5hAUIu52qBk78e-5qEe23Ln2xeFoTpQ7znNydTYoXcUdUdFQlAZfLccnrvsFsbb=
+ZOSXMvJOi5uEZnsLvqw3mZ4EFY0fVyJGOvLcPLiCu" style=3D"color: #c2410c;" target=
+=3D"_blank" rel=3D"noopener noreferrer">Renew subscription</a>
+                            </p>
+
+                            <p style=3D"font-family: Arial, sans-serif; color=
+: #000000; font-size: 14px; line-height: 17px;
+                                margin-top: 30px; margin-bottom: 0;">
+                                The offer is valid for new and returning subs=
+cribers. You can cancel at any time.
+                            </p>
+
+                            <p style=3D"font-family: Arial, sans-serif; color=
+: #000000; font-size: 15px; font-style: italic; margin-top: 30px; margin-bott=
+om: 0;">
+                                Thanks for using Pelion.<br><br> Sincerely,<b=
+r> Pelion ID team
+                            </p>
+                        </td>
+                    </tr>
+                </table>
+                <table width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" ali=
+gn=3D"center">
+                    <tr>
+                        <td style=3D"font-family: Arial, sans-serif; font-siz=
+e: 12px; color: #888888; padding-top: 12px; padding-right: 30px; padding-left=
+: 30px;">
+                            Please do not respond to this message. You can co=
+ntact Pelion support using the <a href=3D'https://u32137271.ct.sendgrid.net/l=
+s/click?upn=3DA5lTEV7RDMRUqnPnON8EWUylEzZWRsaEOIZlsbTNEmAruVQ2dgnhoLRN9E2JC7H=
+sZrBs0miYzTjsH4aJymsGeqjKhmKtlHl4ncklOKgvtIh1GwbN2yAvchx3B7hd6yIQyoboF2lkSfZN=
+4TWYmy1jkg9YH6CLeE2mHeZmJOI3egmiLZOaAqd5' style=3D"color: #000000;">contact f=
+orm</a>.
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" border=3D"0"><tr><td align=3D"center" style=3D"padding:20px;font-family:Ar=
+ial,sans-serif;font-size:11px;line-height:150%;color:#8a8a8a">You received th=
+is email because you subscribed to pelionid.<br><a href=3D"https://u32137271.=
+ct.sendgrid.net/ls/click?upn=3D-wZlQ3IDFoK4ZJZDDL1AdjLNQauUtICotVIDpDeEVwN5wz=
+cbW5xuPvKGxAEllAx59AJrp4369gIUvrdQ9JUOMu8CaSo0DbjDwpTP6w35297ZeRlr5_rsG2zSSBs=
+jhQSXP9Xbo_rv2VkTSmYQ4j0o7tyoGdHpQFSMmy8fx2whcRvgES5LKinK" style=3D"color:#8a=
+8a8a">Unsubscribe</a> | <a href=3D"https://u32137271.ct.sendgrid.net/ls/click=
+?upn=3D0Rf8iMjVgG1S6qjm5sHAQ7gyVWSoi12a__MdDodVQFwUbUdHrW5s31XrMJ6IWxP41qG0PJ=
+hAQs0rjvhKb8NIE8ogdDlODlthHefZz5YCjR1cNUkEuBplF6nFKEeWE9hnt3_-c4IiJqwHElNJ2xh=
+Ickb-Jbb0SVCG8S9XPjB3gmBmCqld-bCv" style=3D"color:#8a8a8a">Manage preferences=
+</a></td></tr></table><img src=3D"https://u32137271.ct.sendgrid.net/wf/open?u=
+pn=3DK6r6osqMZDNHkL3COasUanH364BSA12W31i4fx87Sjlc5vGBOn19andE_7Q1V3OJZ9ARxwn5=
+2ZJUg7lh0JQ7gftJYtUWWdUjiM6tOL49Xpv3RCjKaaexD829B3dVk4iDXKJRwF2G-UkqMZivRSO1x=
+FiDoIwVXeyUmB8AFnG1c3iQcJUN9NAfduhnHh1JZWJxNKjv8PLBf7oMk5N_nU7JZH6vB3Yk" widt=
+h=3D"1" height=3D"1" border=3D"0" alt=3D"" style=3D"height:1px !important;wid=
+th:1px !important;border-width:0 !important;margin:0 !important;padding:0 !im=
+portant"></body>
+</html>

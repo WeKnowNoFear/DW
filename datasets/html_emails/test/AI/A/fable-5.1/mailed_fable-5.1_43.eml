@@ -1,0 +1,181 @@
+From: AutoCare Plus <service@autocareplus.com>
+To: customer@example.com
+Subject: Your car is due for its 30,000 mile service - save 15%
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en">
+<head>
+<meta charset=3D"utf-8">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1.0">
+<title>30,000 Mile Service Reminder - AutoCare Plus</title>
+<style>
+  body { margin: 0; padding: 0; background-color: #eceff2; font-family: Arial=
+, Helvetica, sans-serif; color: #1f2933; }
+  table { border-collapse: collapse; }
+  .container { width: 600px; max-width: 100%; background-color: #ffffff; }
+  .header { background-color: #1f2933; padding: 22px 30px; }
+  .brand { color: #ffffff; font-size: 22px; font-weight: bold; text-decoratio=
+n: none; }
+  .brand span { color: #f5a623; }
+  .phone { color: #cbd2d9; font-size: 13px; text-align: right; }
+  .hero { background-color: #f5a623; padding: 34px 30px; }
+  .hero h1 { margin: 0 0 8px; font-size: 30px; color: #1f2933; line-height: 1=
+.2; }
+  .hero p { margin: 0; font-size: 16px; color: #3e4c59; }
+  .section { padding: 28px 30px; }
+  p { font-size: 15px; line-height: 1.6; color: #3e4c59; margin: 0 0 14px; }
+  h2 { font-size: 18px; color: #1f2933; margin: 0 0 14px; }
+  .vehicle { background-color: #f5f7fa; border-radius: 6px; padding: 16px 20p=
+x; }
+  .vehicle td { font-size: 14px; padding: 4px 0; color: #3e4c59; }
+  .list td { padding: 8px 0; font-size: 14px; color: #3e4c59; border-bottom: =
+1px solid #eef1f4; }
+  .tick { color: #2f9e44; font-weight: bold; width: 26px; }
+  .coupon { border: 3px dashed #f5a623; border-radius: 8px; padding: 24px; te=
+xt-align: center; background-color: #fffaf0; }
+  .coupon-off { font-size: 44px; font-weight: bold; color: #d9480f; line-heig=
+ht: 1; }
+  .coupon-code { display: inline-block; margin-top: 12px; background-color: #=
+1f2933; color: #ffffff; font-family: 'Courier New', monospace; font-size: 20p=
+x; letter-spacing: 3px; padding: 8px 18px; border-radius: 4px; }
+  .button { display: inline-block; background-color: #d9480f; color: #ffffff =
+!important; text-decoration: none; font-weight: bold; font-size: 17px; paddin=
+g: 16px 40px; border-radius: 4px; }
+  .footer { background-color: #f5f7fa; padding: 22px 30px; font-size: 12px; c=
+olor: #7b8794; text-align: center; line-height: 1.6; }
+  .footer a { color: #3e4c59; }
+  @media only screen and (max-width: 620px) {
+    .section, .hero, .footer, .header { padding-left: 16px !important; paddin=
+g-right: 16px !important; }
+    .hero h1 { font-size: 24px !important; }
+    .phone { display: none !important; }
+  }
+</style>
+</head>
+<body>
+<div style=3D"display:none;max-height:0;overflow:hidden;">Keep your car runni=
+ng smoothly. Book your 30K service and take 15% off with code SERVICE15.</div>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" style=3D"background-color:#eceff2;padding:24px 0;">
+  <tr>
+    <td align=3D"center">
+      <table role=3D"presentation" class=3D"container" width=3D"600" cellpadd=
+ing=3D"0" cellspacing=3D"0">
+        <tr>
+          <td class=3D"header">
+            <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cel=
+lspacing=3D"0">
+              <tr>
+                <td><a href=3D"https://05237e04f8.r.eu-west-1.d.sendibm17.com=
+/mk/cl/f/15CpQUY3HJkC954yJzakJnt4IFbyxkRlc41ulk_uCtF_SD0du4-1fqU6mW5evgo2XFcI=
+c7dQsKaeu-TVyD6uzZv_rEw03M_zZzFncXjc-Zy9GmAR2nztcJDmycyQ5bgWExfLpmPqJMty" cla=
+ss=3D"brand">AutoCare<span>+</span>Plus</a></td>
+                <td class=3D"phone">&#128222; (555) 018-2300</td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td class=3D"hero">
+            <h1>&#128295; Time for your 30,000 mile service</h1>
+            <p>Our records show your vehicle is approaching an important main=
+tenance milestone.</p>
+          </td>
+        </tr>
+        <tr>
+          <td class=3D"section">
+            <p>Hi there,</p>
+            <p>Regular maintenance at 30,000 miles helps protect your engine,=
+ keeps your warranty valid and prevents costly repairs down the road. Here ar=
+e the details we have on file:</p>
+            <div class=3D"vehicle">
+              <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" c=
+ellspacing=3D"0">
+                <tr><td width=3D"45%"><strong>Vehicle</strong></td><td>2022 H=
+onda CR-V EX</td></tr>
+                <tr><td><strong>Last recorded mileage</strong></td><td>29,640=
+ miles</td></tr>
+                <tr><td><strong>Last service</strong></td><td>March 18, 2026 =
+(oil change)</td></tr>
+                <tr><td><strong>Preferred location</strong></td><td>AutoCare =
+Plus Westside</td></tr>
+              </table>
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td class=3D"section" style=3D"padding-top:0;">
+            <h2>What's included in the 30K service</h2>
+            <table role=3D"presentation" class=3D"list" width=3D"100%" cellpa=
+dding=3D"0" cellspacing=3D"0">
+              <tr><td class=3D"tick">&#10003;</td><td>Synthetic oil &amp; fil=
+ter change</td></tr>
+              <tr><td class=3D"tick">&#10003;</td><td>Engine and cabin air fi=
+lter replacement</td></tr>
+              <tr><td class=3D"tick">&#10003;</td><td>Tire rotation and press=
+ure check</td></tr>
+              <tr><td class=3D"tick">&#10003;</td><td>Brake pad, rotor and fl=
+uid inspection</td></tr>
+              <tr><td class=3D"tick">&#10003;</td><td>Battery and charging sy=
+stem test</td></tr>
+              <tr><td class=3D"tick">&#10003;</td><td>Multi-point safety insp=
+ection with digital report</td></tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td class=3D"section" style=3D"padding-top:0;">
+            <div class=3D"coupon">
+              <div style=3D"font-size:13px;letter-spacing:2px;text-transform:=
+uppercase;color:#7b8794;margin-bottom:8px;">Exclusive offer for you</div>
+              <div class=3D"coupon-off">15% OFF</div>
+              <div style=3D"font-size:16px;color:#1f2933;margin-top:6px;">you=
+r 30,000 mile service</div>
+              <div class=3D"coupon-code">SERVICE15</div>
+              <div style=3D"font-size:12px;color:#7b8794;margin-top:12px;">Va=
+lid through October 31, 2026. Show this email or mention the code when bookin=
+g.</div>
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td class=3D"section" style=3D"text-align:center;padding-top:4px;pa=
+dding-bottom:36px;">
+            <a href=3D"https://05237e04f8.r.eu-west-1.d.sendibm17.com/mk/cl/f=
+/gXMWUN7ar3LBHj-ouLL2vwBpv27L22GW2yb8YPLZRXN0SOFPLF0H6F622WdjZbBL0tW4FcMQn5FQ=
+z8k7TkEsRUCUmaP-y2Sw1Tj4cFe7ZwUmBFZklHKFsa_zJYCNsZQe43C03MKgiDNG" class=3D"bu=
+tton">Book appointment</a>
+            <p style=3D"font-size:13px;margin-top:16px;">Free shuttle service=
+ and Wi-Fi lounge available while you wait.</p>
+          </td>
+        </tr>
+        <tr>
+          <td class=3D"footer">
+            AutoCare Plus Westside &middot; 3150 Industrial Blvd, Columbus, O=
+H 43204<br>
+            Mon&ndash;Fri 7:30 AM&ndash;6 PM &middot; Sat 8 AM&ndash;3 PM<br>
+            Offer cannot be combined with other discounts. Excludes tires and=
+ taxes. Mileage is based on your last recorded visit.<br>
+            <a href=3D"https://05237e04f8.r.eu-west-1.d.sendibm17.com/mk/cl/f=
+/G7-EOy5wu11cK2-ASuDQeSSzFDxTFoIOC1Q3fad9yx5osTW-tPZlPzpiEr-LSTyi3JpApiWHO4op=
+7HmpHRiri0lDCTBnK_ulsoUomEeBlCxwQ9TJJ04e7s7R8UsXu_PnFz-ADUaKJN2F">Manage remi=
+nders</a> &middot; <a href=3D"https://05237e04f8.r.eu-west-1.d.sendibm17.com/=
+mk/cl/f/hC9fWI8xR__6Ef-5QR0io4UiX9rMS-iZWV6GSTlgTQu7pcfqeCB7h_Ik5QX9EstGkAOMr=
+EpJuaT0IpzibTu7DnmYXoSTjzCe-7v3hLM9QEgPsT96WTRwNkmwW0BiL263tc-jctV81_1z">Unsu=
+bscribe</a>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+<img src=3D"https://05237e04f8.r.eu-west-1.d.sendibm17.com/mk/op/RLJ2MFoXrLI8=
+s1uPj68WX7QorCWxtqfd_Dezy-9RGjvU0LQUpG34Q-VfNZan4MbfBfwoSnT3RyUDdkdb3UOBzhkpG=
+0qSdNvzJ_lV7Me-VyAsKm" width=3D"1" height=3D"1" border=3D"0" alt=3D"" style=
+=3D"height:1px !important;width:1px !important;border-width:0 !important;marg=
+in:0 !important;padding:0 !important"></body>
+</html>

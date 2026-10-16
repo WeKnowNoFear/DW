@@ -1,0 +1,218 @@
+From: Nina from Dealflow <nina@dealflow.app>
+To: customer@example.com
+Subject: Day 3: Get your contacts and pipeline set up in 10 minutes
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>Getting started with Dealflow - Step 2</title>
+  <style>
+    body { margin: 0; padding: 0; background-color: #f4f6fa; }
+    table { border-collapse: collapse; }
+    img { border: 0; display: block; outline: none; text-decoration: none; height: auto; }
+    a { color: #0f766e; }
+    @media only screen and (max-width: 620px) {
+      .container { width: 100% !important; }
+      .px { padding-left: 24px !important; padding-right: 24px !important; }
+      .h1 { font-size: 24px !important; line-height: 31px !important; }
+      .video-img { width: 100% !important; }
+    }
+  </style>
+</head>
+<body style="margin:0; padding:0; background-color:#f4f6fa;">
+
+  <div style="display:none; max-height:0; overflow:hidden; mso-hide:all; font-size:1px; line-height:1px; color:#f4f6fa;">
+    Import your contacts, build your first pipeline, and watch a 5-minute walkthrough.
+  </div>
+
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f4f6fa;">
+    <tr>
+      <td align="center" style="padding:32px 12px;">
+
+        <table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px; max-width:600px;">
+
+          <!-- Logo -->
+          <tr>
+            <td style="padding:0 8px 18px 8px;">
+              <a href="https://dealflow.app" style="text-decoration:none; font-family:'Segoe UI', Helvetica, Arial, sans-serif; font-size:21px; font-weight:700; color:#0b1f33;">
+                <span style="color:#14b8a6;">&#9650;</span> Dealflow
+              </a>
+            </td>
+          </tr>
+
+          <!-- Card -->
+          <tr>
+            <td style="background-color:#ffffff; border-radius:12px; border:1px solid #e3e8ef;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+
+                <!-- Progress -->
+                <tr>
+                  <td class="px" style="padding:30px 44px 0 44px; font-family:'Segoe UI', Helvetica, Arial, sans-serif;">
+                    <p style="margin:0 0 8px 0; font-size:12px; font-weight:600; letter-spacing:1px; text-transform:uppercase; color:#64748b;">Getting started &middot; Step 2 of 5</p>
+                    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                      <tr>
+                        <td width="20%" style="height:6px; background-color:#14b8a6; border-radius:3px 0 0 3px; font-size:0; line-height:0;">&nbsp;</td>
+                        <td width="20%" style="height:6px; background-color:#14b8a6; font-size:0; line-height:0; border-left:2px solid #ffffff;">&nbsp;</td>
+                        <td width="20%" style="height:6px; background-color:#e2e8f0; font-size:0; line-height:0; border-left:2px solid #ffffff;">&nbsp;</td>
+                        <td width="20%" style="height:6px; background-color:#e2e8f0; font-size:0; line-height:0; border-left:2px solid #ffffff;">&nbsp;</td>
+                        <td width="20%" style="height:6px; background-color:#e2e8f0; border-radius:0 3px 3px 0; font-size:0; line-height:0; border-left:2px solid #ffffff;">&nbsp;</td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+
+                <!-- Intro -->
+                <tr>
+                  <td class="px" style="padding:28px 44px 8px 44px; font-family:'Segoe UI', Helvetica, Arial, sans-serif;">
+                    <h1 class="h1" style="margin:0 0 16px 0; font-size:27px; line-height:35px; font-weight:700; color:#0b1f33;">Let's lay the foundation</h1>
+                    <p style="margin:0 0 14px 0; font-size:16px; line-height:25px; color:#334155;">Hi there,</p>
+                    <p style="margin:0 0 14px 0; font-size:16px; line-height:25px; color:#334155;">
+                      You've had Dealflow for a few days now &mdash; nice work getting started. Today is all about the two things that make everything else in Dealflow click: <strong style="color:#0b1f33;">your contacts</strong> and <strong style="color:#0b1f33;">your pipeline</strong>. Most teams get both done in about 10 minutes.
+                    </p>
+                  </td>
+                </tr>
+
+                <!-- Tip 1 -->
+                <tr>
+                  <td class="px" style="padding:20px 44px 0 44px;">
+                    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f8fafc; border-radius:10px;">
+                      <tr>
+                        <td width="64" valign="top" style="padding:22px 0 22px 22px;">
+                          <div style="width:40px; height:40px; border-radius:10px; background-color:#ccfbf1; text-align:center; line-height:40px; font-family:'Segoe UI', Helvetica, Arial, sans-serif; font-size:18px; font-weight:700; color:#0f766e;">1</div>
+                        </td>
+                        <td valign="top" style="padding:22px 22px 22px 14px; font-family:'Segoe UI', Helvetica, Arial, sans-serif;">
+                          <p style="margin:0 0 6px 0; font-size:17px; line-height:24px; font-weight:700; color:#0b1f33;">Import your contacts</p>
+                          <p style="margin:0 0 10px 0; font-size:15px; line-height:23px; color:#475569;">
+                            Bring everyone in at once from a CSV, Google Contacts or Outlook. Dealflow matches your columns automatically and flags duplicates before anything is saved.
+                          </p>
+                          <p style="margin:0 0 12px 0; font-size:14px; line-height:21px; color:#475569;">
+                            <strong style="color:#0f766e;">Pro tip:</strong> include a <em>Company</em> column and we'll link each contact to a company record for you.
+                          </p>
+                          <a href="https://dealflow.app/contacts/import" style="font-size:14px; font-weight:600; color:#0f766e; text-decoration:none;">Import contacts &rarr;</a>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+
+                <!-- Tip 2 -->
+                <tr>
+                  <td class="px" style="padding:14px 44px 0 44px;">
+                    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f8fafc; border-radius:10px;">
+                      <tr>
+                        <td width="64" valign="top" style="padding:22px 0 22px 22px;">
+                          <div style="width:40px; height:40px; border-radius:10px; background-color:#ccfbf1; text-align:center; line-height:40px; font-family:'Segoe UI', Helvetica, Arial, sans-serif; font-size:18px; font-weight:700; color:#0f766e;">2</div>
+                        </td>
+                        <td valign="top" style="padding:22px 22px 22px 14px; font-family:'Segoe UI', Helvetica, Arial, sans-serif;">
+                          <p style="margin:0 0 6px 0; font-size:17px; line-height:24px; font-weight:700; color:#0b1f33;">Set up your pipeline</p>
+                          <p style="margin:0 0 10px 0; font-size:15px; line-height:23px; color:#475569;">
+                            Start from a template &mdash; B2B Sales, Agency or Real Estate &mdash; or build your own stages from scratch. Keep it to 5&ndash;7 stages that match how deals really move for your team.
+                          </p>
+                          <p style="margin:0 0 12px 0; font-size:14px; line-height:21px; color:#475569;">
+                            <strong style="color:#0f766e;">Pro tip:</strong> add a win probability to each stage and Dealflow will start forecasting your revenue automatically.
+                          </p>
+                          <a href="https://dealflow.app/pipelines/new" style="font-size:14px; font-weight:600; color:#0f766e; text-decoration:none;">Create a pipeline &rarr;</a>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+
+                <!-- Tip 3 -->
+                <tr>
+                  <td class="px" style="padding:14px 44px 0 44px;">
+                    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f8fafc; border-radius:10px;">
+                      <tr>
+                        <td width="64" valign="top" style="padding:22px 0 22px 22px;">
+                          <div style="width:40px; height:40px; border-radius:10px; background-color:#fef3c7; text-align:center; line-height:40px; font-family:'Segoe UI', Helvetica, Arial, sans-serif; font-size:18px; font-weight:700; color:#b45309;">&#9733;</div>
+                        </td>
+                        <td valign="top" style="padding:22px 22px 22px 14px; font-family:'Segoe UI', Helvetica, Arial, sans-serif;">
+                          <p style="margin:0 0 6px 0; font-size:17px; line-height:24px; font-weight:700; color:#0b1f33;">Bonus: add your first deal</p>
+                          <p style="margin:0; font-size:15px; line-height:23px; color:#475569;">
+                            Once your pipeline is ready, add one real deal and drag it between stages. It's the fastest way to see how Dealflow tracks activity, reminders and next steps for you.
+                          </p>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+
+                <!-- Video -->
+                <tr>
+                  <td class="px" style="padding:34px 44px 0 44px; font-family:'Segoe UI', Helvetica, Arial, sans-serif;">
+                    <p style="margin:0 0 6px 0; font-size:17px; line-height:24px; font-weight:700; color:#0b1f33;">Prefer to watch?</p>
+                    <p style="margin:0 0 16px 0; font-size:15px; line-height:23px; color:#475569;">
+                      Our 5-minute tutorial walks through importing contacts and building a pipeline step by step.
+                    </p>
+                    <a href="https://dealflow.app/tutorials/getting-started-video" style="text-decoration:none;">
+                      <img class="video-img" src="https://dealflow.app/images/email/onboarding/video-thumbnail-play.png" width="512" alt="Play video: Dealflow in 5 minutes - importing contacts and setting up a pipeline" style="width:512px; max-width:100%; border-radius:10px; background-color:#0b1f33; font-family:'Segoe UI', Helvetica, Arial, sans-serif; font-size:15px; color:#ffffff;">
+                    </a>
+                  </td>
+                </tr>
+                <tr>
+                  <td align="center" class="px" style="padding:24px 44px 8px 44px;">
+                    <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                      <tr>
+                        <td bgcolor="#0f766e" style="border-radius:8px;">
+                          <a href="https://dealflow.app/tutorials/getting-started-video" style="display:inline-block; padding:14px 30px; font-family:'Segoe UI', Helvetica, Arial, sans-serif; font-size:15px; font-weight:600; color:#ffffff; text-decoration:none; border-radius:8px;">&#9654;&nbsp; Watch the 5-minute tutorial</a>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+
+                <!-- Sign-off -->
+                <tr>
+                  <td class="px" style="padding:28px 44px 36px 44px; font-family:'Segoe UI', Helvetica, Arial, sans-serif;">
+                    <p style="margin:0 0 14px 0; font-size:15px; line-height:24px; color:#334155;">
+                      Stuck on anything? Just hit reply &mdash; this email comes straight to me, and I'm happy to help you get set up.
+                    </p>
+                    <p style="margin:0 0 18px 0; font-size:15px; line-height:24px; color:#334155;">
+                      Talk soon,<br>
+                      <strong style="color:#0b1f33;">Nina Patel</strong><br>
+                      <span style="color:#64748b;">Customer Success, Dealflow</span>
+                    </p>
+                    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-top:1px solid #e3e8ef;">
+                      <tr>
+                        <td style="padding-top:16px; font-size:13px; line-height:20px; color:#64748b;">
+                          <strong style="color:#0b1f33;">Coming up next:</strong> automate your follow-ups with Sequences, so no lead slips through the cracks.
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+
+              </table>
+            </td>
+          </tr>
+
+          <!-- Footer -->
+          <tr>
+            <td class="px" align="center" style="padding:24px 32px 8px 32px; font-family:'Segoe UI', Helvetica, Arial, sans-serif; font-size:12px; line-height:19px; color:#94a3b8;">
+              <p style="margin:0 0 8px 0;">
+                <a href="https://dealflow.app/help" style="color:#64748b; text-decoration:underline;">Help center</a> &nbsp;&middot;&nbsp;
+                <a href="https://dealflow.app/webinars" style="color:#64748b; text-decoration:underline;">Live onboarding webinars</a> &nbsp;&middot;&nbsp;
+                <a href="https://dealflow.app/community" style="color:#64748b; text-decoration:underline;">Community</a>
+              </p>
+              <p style="margin:0 0 8px 0;">
+                You're receiving this because you recently signed up for Dealflow.<br>
+                <a href="https://dealflow.app/settings/notifications" style="color:#64748b; text-decoration:underline;">Manage emails</a> or <a href="https://dealflow.app/unsubscribe?list=onboarding" style="color:#64748b; text-decoration:underline;">unsubscribe from onboarding tips</a>.
+              </p>
+              <p style="margin:0;">Dealflow Software Ltd. &middot; 210 Harbor Point Blvd &middot; Austin, TX 78701</p>
+            </td>
+          </tr>
+
+        </table>
+
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

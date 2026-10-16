@@ -1,0 +1,191 @@
+From: Dealflow <onboarding@dealflow.app>
+To: newuser@example.com
+Subject: Welcome Back! Your Next Steps to Master Dealflow (Day 3)
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset=3D"utf-8">
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D=
+1.0">
+    <title>Welcome to Dealflow - Day 3</title>
+</head>
+<body style=3D"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Ar=
+ial, sans-serif; margin: 0; padding: 20px; background-color: #f5f5f7;">
+    <table style=3D"max-width: 600px; margin: 0 auto; background-color: white=
+; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.08=
+);">
+        <tr>
+            <td style=3D"padding: 40px 30px; background: linear-gradient(135d=
+eg, #4f46e5 0%, #7c3aed 100%); text-align: center;">
+                <h1 style=3D"color: white; margin: 0; font-size: 28px; font-w=
+eight: 600;">Dealflow</h1>
+                <p style=3D"color: #e9d5ff; margin: 8px 0 0 0; font-size: 14p=
+x;">Day 3 Onboarding</p>
+            </td>
+        </tr>
+        <tr>
+            <td style=3D"padding: 30px;">
+                <div style=3D"background-color: #faf8f3; padding: 20px; borde=
+r-radius: 6px; margin-bottom: 25px; border-left: 4px solid #7c3aed;">
+                    <p style=3D"color: #333; margin: 0; font-size: 16px;">Hi =
+there! You're three days into your Dealflow journey. Let's unlock the power o=
+f your CRM with these essential next steps.</p>
+                </div>
+
+                <h2 style=3D"color: #333; font-size: 22px; margin-top: 0; mar=
+gin-bottom: 20px;">What You'll Learn Today</h2>
+
+                <div style=3D"margin-bottom: 25px;">
+                    <div style=3D"background-color: #f5f3ff; padding: 20px; b=
+order-radius: 6px; margin-bottom: 15px; border-left: 4px solid #4f46e5;">
+                        <h3 style=3D"color: #4f46e5; margin-top: 0; margin-bo=
+ttom: 10px; font-size: 16px;">=F0=9F=93=A5 Import Your Contacts</h3>
+                        <p style=3D"color: #666; margin: 0 0 15px 0; line-hei=
+ght: 1.6;">
+                            Bring all your contacts into Dealflow in just a f=
+ew clicks. We support CSV, Google Sheets, and integrations with your existing=
+ tools.
+                        </p>
+                        <div style=3D"background-color: white; padding: 15px;=
+ border-radius: 4px; border: 1px solid #e9d5ff;">
+                            <p style=3D"color: #666; margin: 0 0 8px 0; font-=
+size: 13px;"><strong>How to:</strong></p>
+                            <ol style=3D"color: #666; margin: 0; padding-left=
+: 20px; font-size: 13px; line-height: 1.8;">
+                                <li>Go to <strong>Contacts =E2=86=92 Import</=
+strong></li>
+                                <li>Choose your import format (CSV, Google Sh=
+eets, or API)</li>
+                                <li>Map your fields to Dealflow's contact pro=
+perties</li>
+                                <li>Review and confirm the import</li>
+                                <li>Done! Your contacts are ready to work wit=
+h</li>
+                            </ol>
+                        </div>
+                        <p style=3D"color: #999; margin: 15px 0 0 0; font-siz=
+e: 12px;">=F0=9F=92=A1 Tip: Use our template to ensure perfect field mapping.=
+</p>
+                    </div>
+                </div>
+
+                <div style=3D"margin-bottom: 25px;">
+                    <div style=3D"background-color: #f0fdf4; padding: 20px; b=
+order-radius: 6px; margin-bottom: 15px; border-left: 4px solid #22c55e;">
+                        <h3 style=3D"color: #22c55e; margin-top: 0; margin-bo=
+ttom: 10px; font-size: 16px;">=F0=9F=94=84 Set Up Your Pipeline</h3>
+                        <p style=3D"color: #666; margin: 0 0 15px 0; line-hei=
+ght: 1.6;">
+                            Create a custom sales pipeline that matches your =
+business process. Define stages, set probabilities, and track deals as they m=
+ove forward.
+                        </p>
+                        <div style=3D"background-color: white; padding: 15px;=
+ border-radius: 4px; border: 1px solid #dcfce7;">
+                            <p style=3D"color: #666; margin: 0 0 8px 0; font-=
+size: 13px;"><strong>Quick Setup:</strong></p>
+                            <ol style=3D"color: #666; margin: 0; padding-left=
+: 20px; font-size: 13px; line-height: 1.8;">
+                                <li>Navigate to <strong>Settings =E2=86=92 Pi=
+peline</strong></li>
+                                <li>Add stages (e.g., Lead, Qualified, Propos=
+al, Closed)</li>
+                                <li>Set win probability for each stage</li>
+                                <li>Enable automations (auto-advance, notific=
+ations)</li>
+                            </ol>
+                        </div>
+                        <p style=3D"color: #999; margin: 15px 0 0 0; font-siz=
+e: 12px;">=F0=9F=92=A1 Tip: Use templates for common industry pipelines.</p>
+                    </div>
+                </div>
+
+                <div style=3D"background-color: #fef3c7; border-left: 4px sol=
+id #f59e0b; padding: 20px; border-radius: 6px; margin-bottom: 25px;">
+                    <h3 style=3D"color: #92400e; margin-top: 0; margin-bottom=
+: 10px; font-size: 15px;">=F0=9F=93=B9 5-Minute Video Tutorial</h3>
+                    <p style=3D"color: #666; margin: 0 0 15px 0; line-height:=
+ 1.6;">
+                        Watch our quick video to see these features in action=
+. We'll walk you through importing contacts and setting up your first pipelin=
+e.
+                    </p>
+                    <center>
+                        <a href=3D"https://click.mailerlite.com/link/c/qd4_U3=
+cVn18eJ32iilHT8ZFrpdulxz5VH9ix0ofDzsMrYbVhboIbMrOF9By899BmwXjsqsi9jvF0UCH0h3f=
+PYdyVY5Cq90uEK_j3d1iksfVJYJ" style=3D"display: inline-block; padding: 12px 28=
+px; background-color: #f59e0b; color: white; text-decoration: none; border-ra=
+dius: 4px; font-weight: bold; font-size: 14px;">Watch the Tutorial</a>
+                    </center>
+                </div>
+
+                <div style=3D"background-color: #f9f9f9; padding: 20px; borde=
+r-radius: 6px; margin-bottom: 25px;">
+                    <h3 style=3D"color: #333; margin-top: 0; margin-bottom: 1=
+5px; font-size: 15px;">=F0=9F=8E=AF Your Progress</h3>
+                    <table style=3D"width: 100%; border-collapse: collapse;">
+                        <tr style=3D"background-color: #f5f5f5;">
+                            <td style=3D"padding: 10px; color: #666; font-siz=
+e: 13px;">Day 1: Account Setup</td>
+                            <td style=3D"padding: 10px; text-align: right; co=
+lor: #22c55e; font-weight: bold; font-size: 13px;">=E2=9C=93 Complete</td>
+                        </tr>
+                        <tr>
+                            <td style=3D"padding: 10px; color: #666; font-siz=
+e: 13px;">Day 2: Team Invites</td>
+                            <td style=3D"padding: 10px; text-align: right; co=
+lor: #22c55e; font-weight: bold; font-size: 13px;">=E2=9C=93 Complete</td>
+                        </tr>
+                        <tr style=3D"background-color: #f0fdf4; border-left: =
+3px solid #22c55e;">
+                            <td style=3D"padding: 10px; color: #333; font-wei=
+ght: bold; font-size: 13px;">Day 3: Contacts & Pipeline</td>
+                            <td style=3D"padding: 10px; text-align: right; co=
+lor: #f59e0b; font-weight: bold; font-size: 13px;">=E2=8F=B3 In Progress</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <center style=3D"margin-top: 30px;">
+                    <a href=3D"https://click.mailerlite.com/link/c/7RMPN8-Xr8=
+Rl-RiGIIKDOPEySNyQ0JH2yrLyUPA7wpLFARx_VFY9I6RsGjGpWYaiyG_6J1zIg2-n83XOprxpUgf=
+iJnIqm2AfhboRJK3EDCITEt" style=3D"display: inline-block; padding: 14px 40px; =
+background-color: #4f46e5; color: white; text-decoration: none; border-radius=
+: 4px; font-weight: bold; font-size: 16px;">Start Importing Contacts</a>
+                </center>
+
+                <p style=3D"color: #999; text-align: center; font-size: 13px;=
+ margin-top: 25px; line-height: 1.6;">
+                    Need help? Check our <a href=3D"https://click.mailerlite.=
+com/link/c/cOCvXAculI-pmF0CE6vwCJnaEN3X5BDmk044tXWcIA-3RPc_X4AVsjWvZABOTZJFLD=
+W8dFi5cXSUWc-352l3GSDIUH9uvCzeWUgDlulgGkG5tL" style=3D"color: #4f46e5; text-d=
+ecoration: none;">docs</a> or email <strong>support@dealflow.app</strong>
+                </p>
+
+                <p style=3D"color: #999; font-size: 11px; text-align: center;=
+ margin-top: 25px; border-top: 1px solid #ddd; padding-top: 15px;">
+                    =C2=A9 2026 Dealflow. All rights reserved. | dealflow.app
+                </p>
+            </td>
+        </tr>
+    </table>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" border=3D"0"><tr><td align=3D"center" style=3D"padding:20px;font-family:Ar=
+ial,sans-serif;font-size:11px;line-height:150%;color:#8a8a8a">You received th=
+is email because you subscribed to dealflow.<br><a href=3D"https://click.mail=
+erlite.com/link/c/s3JxD0NviDlgwK82vEczjimIwp7VwtxFbPvIchYrvg8tqEVJ7F6woFufiWr=
+aK6-YZ7TZG0v_qeAjVMo0WWMVdO-zcB3s5rMYFscD4G-Z77VA7q" style=3D"color:#8a8a8a">=
+Unsubscribe</a> | <a href=3D"https://click.mailerlite.com/link/c/1gFsmLVgS7X3=
+jLT9f9iTQyNvbmsIhdBVd5ZQ6SPKVgp4-3eitWQ4IsszlXJYCffMbry1y1t2GAaiueH9iC7v_ok6R=
+V8HQPtJFCc39IQM_ZgMGn" style=3D"color:#8a8a8a">Manage preferences</a></td></t=
+r></table><img src=3D"https://click.mailerlite.com/link/o/sCCF7tmU0Z1QMkFu9iO=
+h3Z3t18dQVpNE--YBZ3EKFvRuPWkmkkbt2_ltga8werLUTlfvNQmekfayvY-nILjKri7Hum_CKeYR=
+u85TNLZ1ENPAE7" width=3D"1" height=3D"1" border=3D"0" alt=3D"" style=3D"heigh=
+t:1px !important;width:1px !important;border-width:0 !important;margin:0 !imp=
+ortant;padding:0 !important"></body>
+</html>

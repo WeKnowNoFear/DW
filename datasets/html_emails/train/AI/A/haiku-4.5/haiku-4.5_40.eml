@@ -1,0 +1,190 @@
+From: Metricly Team <support@metricly.io>
+To: trial@example.com
+Subject: Your Metricly Trial Ends in 3 Days - Choose Your Plan
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trial Ending Soon</title>
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; margin: 0; padding: 0; background: #f8f9fa; }
+        .container { max-width: 900px; margin: 0 auto; background: #ffffff; }
+        .header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 40px 30px; text-align: center; }
+        .header h1 { margin: 0; font-size: 32px; font-weight: 600; }
+        .header p { margin: 8px 0 0 0; font-size: 14px; opacity: 0.9; }
+        .content { padding: 40px 30px; }
+        .urgent-banner { background: #fff3cd; border: 2px solid #ffc107; padding: 18px 20px; border-radius: 4px; margin-bottom: 30px; text-align: center; }
+        .urgent-text { font-size: 16px; font-weight: 600; color: #856404; margin: 0; }
+        .countdown-text { font-size: 14px; color: #333; margin: 20px 0 0 0; }
+        .intro-section { margin-bottom: 30px; }
+        .intro-section p { font-size: 15px; color: #333; margin: 0 0 12px 0; line-height: 1.6; }
+        .pricing-section { margin: 40px 0; }
+        .pricing-section h2 { color: #333; margin: 0 0 25px 0; text-align: center; font-size: 24px; }
+        .pricing-table { width: 100%; border-collapse: collapse; margin-bottom: 30px; }
+        .pricing-table th { background: #f0f0f0; padding: 15px; text-align: left; font-weight: 600; color: #333; border-bottom: 2px solid #ddd; }
+        .pricing-table td { padding: 18px 15px; border-bottom: 1px solid #e0e0e0; }
+        .pricing-table tr:nth-child(even) { background: #fafafa; }
+        .plan-name { font-size: 16px; font-weight: 600; color: #667eea; }
+        .price { font-size: 20px; font-weight: 600; color: #333; }
+        .price-sub { font-size: 12px; color: #666; }
+        .feature-list { font-size: 13px; color: #555; line-height: 1.8; }
+        .feature-list li { margin-bottom: 6px; }
+        .checkmark { color: #16a34a; font-weight: bold; margin-right: 5px; }
+        .unavailable { color: #999; }
+        .button-cell { text-align: center; }
+        .upgrade-button { background: #667eea; color: white; padding: 12px 35px; text-decoration: none; display: inline-block; border-radius: 4px; font-weight: 600; font-size: 14px; }
+        .upgrade-button:hover { background: #5568d3; }
+        .upgrade-button.pro { background: #764ba2; }
+        .upgrade-button.pro:hover { background: #63398a; }
+        .upgrade-button.business { background: #f59e0b; }
+        .upgrade-button.business:hover { background: #d97706; }
+        .faq-section { background: #f0f4ff; border-left: 4px solid #667eea; padding: 20px; margin: 30px 0; border-radius: 4px; }
+        .faq-section h3 { color: #667eea; margin: 0 0 15px 0; }
+        .faq-item { margin-bottom: 15px; }
+        .faq-question { font-weight: 600; color: #333; font-size: 14px; margin-bottom: 5px; }
+        .faq-answer { font-size: 13px; color: #555; margin: 0; }
+        .footer { background: #f8f9fa; padding: 25px 30px; text-align: center; font-size: 12px; color: #666; border-top: 1px solid #e0e0e0; }
+        .footer a { color: #667eea; text-decoration: none; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Metricly</h1>
+            <p>Analytics for the Modern Cloud</p>
+        </div>
+
+        <div class="content">
+            <div class="urgent-banner">
+                <p class="urgent-text">⏰ Your trial expires in 3 days (October 4, 2026)</p>
+                <p class="countdown-text">Choose a plan to keep using Metricly and unlock full analytics power</p>
+            </div>
+
+            <div class="intro-section">
+                <p>
+                    <strong>We're so glad you've experienced Metricly!</strong> During your trial, you've gained insights into your cloud infrastructure, cost optimization opportunities, and performance metrics. Now it's time to select a plan that fits your organization's needs.
+                </p>
+                <p>
+                    All plans include 24/7 support, real-time dashboards, and unlimited custom metrics.
+                </p>
+            </div>
+
+            <div class="pricing-section">
+                <h2>Choose Your Plan</h2>
+                <table class="pricing-table">
+                    <thead>
+                        <tr>
+                            <th>Feature</th>
+                            <th style="text-align: center;">Starter</th>
+                            <th style="text-align: center;">Pro</th>
+                            <th style="text-align: center;">Business</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Monthly Price</strong></td>
+                            <td style="text-align: center;"><span class="price">$199</span><br><span class="price-sub">per month</span></td>
+                            <td style="text-align: center;"><span class="price">$599</span><br><span class="price-sub">per month</span></td>
+                            <td style="text-align: center;"><span class="price">Custom</span><br><span class="price-sub">contact sales</span></td>
+                        </tr>
+                        <tr>
+                            <td>Metrics Retention</td>
+                            <td style="text-align: center;"><span class="checkmark">✓</span> 30 days</td>
+                            <td style="text-align: center;"><span class="checkmark">✓</span> 90 days</td>
+                            <td style="text-align: center;"><span class="checkmark">✓</span> Unlimited</td>
+                        </tr>
+                        <tr>
+                            <td>Users</td>
+                            <td style="text-align: center;"><span class="checkmark">✓</span> 5</td>
+                            <td style="text-align: center;"><span class="checkmark">✓</span> 25</td>
+                            <td style="text-align: center;"><span class="checkmark">✓</span> Unlimited</td>
+                        </tr>
+                        <tr>
+                            <td>API Access</td>
+                            <td style="text-align: center;"><span class="checkmark">✓</span></td>
+                            <td style="text-align: center;"><span class="checkmark">✓</span></td>
+                            <td style="text-align: center;"><span class="checkmark">✓</span></td>
+                        </tr>
+                        <tr>
+                            <td>Custom Dashboards</td>
+                            <td style="text-align: center;"><span class="checkmark">✓</span> 10</td>
+                            <td style="text-align: center;"><span class="checkmark">✓</span> Unlimited</td>
+                            <td style="text-align: center;"><span class="checkmark">✓</span> Unlimited</td>
+                        </tr>
+                        <tr>
+                            <td>Alert Rules</td>
+                            <td style="text-align: center;"><span class="checkmark">✓</span> 50</td>
+                            <td style="text-align: center;"><span class="checkmark">✓</span> 500</td>
+                            <td style="text-align: center;"><span class="checkmark">✓</span> Unlimited</td>
+                        </tr>
+                        <tr>
+                            <td>Advanced Analytics</td>
+                            <td style="text-align: center;"><span class="unavailable">✗</span></td>
+                            <td style="text-align: center;"><span class="checkmark">✓</span></td>
+                            <td style="text-align: center;"><span class="checkmark">✓</span></td>
+                        </tr>
+                        <tr>
+                            <td>Predictive Forecasting</td>
+                            <td style="text-align: center;"><span class="unavailable">✗</span></td>
+                            <td style="text-align: center;"><span class="unavailable">✗</span></td>
+                            <td style="text-align: center;"><span class="checkmark">✓</span></td>
+                        </tr>
+                        <tr>
+                            <td>Dedicated Account Manager</td>
+                            <td style="text-align: center;"><span class="unavailable">✗</span></td>
+                            <td style="text-align: center;"><span class="unavailable">✗</span></td>
+                            <td style="text-align: center;"><span class="checkmark">✓</span></td>
+                        </tr>
+                        <tr>
+                            <td style="background: #f5f5f5; font-weight: 600;"></td>
+                            <td style="text-align: center; background: #f5f5f5;">
+                                <a href="https://metricly.io/upgrade/starter" class="upgrade-button">Choose Starter</a>
+                            </td>
+                            <td style="text-align: center; background: #f5f5f5;">
+                                <a href="https://metricly.io/upgrade/pro" class="upgrade-button pro">Choose Pro</a>
+                            </td>
+                            <td style="text-align: center; background: #f5f5f5;">
+                                <a href="https://metricly.io/contact-sales" class="upgrade-button business">Contact Sales</a>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="faq-section">
+                <h3>Frequently Asked Questions</h3>
+                <div class="faq-item">
+                    <p class="faq-question">Can I change plans anytime?</p>
+                    <p class="faq-answer">Yes! Upgrade or downgrade your plan at any time. Changes take effect on your next billing cycle.</p>
+                </div>
+                <div class="faq-item">
+                    <p class="faq-question">Is there a contract?</p>
+                    <p class="faq-answer">No long-term contracts required. All plans are month-to-month for maximum flexibility.</p>
+                </div>
+                <div class="faq-item">
+                    <p class="faq-question">What happens after my trial ends?</p>
+                    <p class="faq-answer">Your account will be paused, but your data remains safe. You have 30 days to choose a plan.</p>
+                </div>
+            </div>
+
+            <p style="text-align: center; font-size: 14px; color: #666; margin-top: 25px;">
+                Questions about which plan is right for you?<br>
+                <a href="https://metricly.io/contact-support" style="color: #667eea; text-decoration: none; font-weight: 600;">Contact our sales team</a>
+            </p>
+        </div>
+
+        <div class="footer">
+            <p>Metricly Analytics | metricly.io</p>
+            <p style="margin-top: 10px;">
+                <a href="https://metricly.io/pricing">Full Pricing Details</a> | <a href="https://metricly.io/unsubscribe">Unsubscribe</a>
+            </p>
+        </div>
+    </div>
+</body>
+</html>

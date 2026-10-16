@@ -1,0 +1,99 @@
+From: Brightwave Software <noreply@brightwave.dev>
+To: customer@example.com
+Subject: Your account has been created. Please confirm your email
+Date: Sat, 10 Oct 2026 09:14:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<meta name="x-apple-disable-message-reformatting">
+	<title>Your account has been created. Please confirm your email</title>
+	<!--[if mso]>
+	<noscript>
+		<xml>
+			<o:OfficeDocumentSettings>
+				<o:PixelsPerInch>96</o:PixelsPerInch>
+			</o:OfficeDocumentSettings>
+		</xml>
+	</noscript>
+	<![endif]-->
+	<style>
+		table, td, div, h1, p {font-family: Arial, sans-serif;}
+	</style>
+</head>
+<body style="margin:0;padding:0;">
+	<table role="presentation" style="width:100%;border-collapse:collapse;border:0;border-spacing:0;background:#ffffff;">
+		<tr>
+			<td align="center" style="padding:0;">
+				<table role="presentation" style="width:602px;border-collapse:collapse;border:1px solid #cccccc;border-spacing:0;text-align:left;">
+					<tr>
+						<td align="center" style="padding:40px 0 30px 0;background:#2b6cb0;">
+							<img src="https://brightwave.dev/static/img/logo-white.png" alt="Brightwave" width="220" style="height:auto;display:block;" />
+						</td>
+					</tr>
+					<tr>
+						<td style="padding:36px 30px 42px 30px;">
+							<table role="presentation" style="width:100%;border-collapse:collapse;border:0;border-spacing:0;">
+								<tr>
+									<td style="padding:0 0 36px 0;color:#153643;">
+										<h1 style="font-size:24px;margin:0 0 20px 0;font-family:Arial,sans-serif;">Welcome to Brightwave, Alex!</h1>
+										<p style="margin:0 0 12px 0;font-size:16px;line-height:24px;font-family:Arial,sans-serif;">Your account has been created. Before you can sign in and start using your workspace, we need to confirm that this email address belongs to you.</p>
+										<p style="margin:0 0 12px 0;font-size:16px;line-height:24px;font-family:Arial,sans-serif;">Click the button below to verify your email. The link is valid for 24 hours.</p>
+									</td>
+								</tr>
+								<tr>
+									<td align="center" style="padding:0 0 36px 0;">
+										<table role="presentation" style="border-collapse:collapse;border:0;border-spacing:0;">
+											<tr>
+												<td align="center" style="background:#2b6cb0;border-radius:4px;">
+													<a href="https://brightwave.dev/verify?token=7f3c9a1e" style="display:inline-block;padding:14px 32px;font-family:Arial,sans-serif;font-size:16px;font-weight:bold;color:#ffffff;text-decoration:none;">Confirm email address</a>
+												</td>
+											</tr>
+										</table>
+									</td>
+								</tr>
+								<tr>
+									<td style="padding:0;">
+										<p style="margin:0 0 12px 0;font-size:14px;line-height:22px;font-family:Arial,sans-serif;color:#153643;">If the button does not work, copy this link into your browser:<br/><a href="https://brightwave.dev/verify?token=7f3c9a1e" style="color:#2b6cb0;text-decoration:underline;">https://brightwave.dev/verify?token=7f3c9a1e</a></p>
+										<p style="margin:0;font-size:14px;line-height:22px;font-family:Arial,sans-serif;color:#153643;">Did not create this account? You can safely ignore this message, and no changes will be made.</p>
+									</td>
+								</tr>
+							</table>
+						</td>
+					</tr>
+					<tr>
+						<td style="padding:30px;background:#2b6cb0;">
+							<table role="presentation" style="width:100%;border-collapse:collapse;border:0;border-spacing:0;font-size:9px;font-family:Arial,sans-serif;">
+								<tr>
+									<td style="padding:0;width:50%;" align="left">
+										<p style="margin:0;font-size:14px;line-height:16px;font-family:Arial,sans-serif;color:#ffffff;">
+											&copy; Brightwave Software 2026<br/><a href="https://brightwave.dev/unsubscribe" style="color:#ffffff;text-decoration:underline;">Unsubscribe</a>
+										</p>
+									</td>
+									<td style="padding:0;width:50%;" align="right">
+										<table role="presentation" style="border-collapse:collapse;border:0;border-spacing:0;">
+											<tr>
+												<td style="padding:0 0 0 10px;width:38px;">
+													<a href="https://twitter.com/brightwave_dev" style="color:#ffffff;"><img src="https://brightwave.dev/static/img/tw.png" alt="Twitter" width="38" style="height:auto;display:block;border:0;" /></a>
+												</td>
+												<td style="padding:0 0 0 10px;width:38px;">
+													<a href="https://github.com/brightwave-dev" style="color:#ffffff;"><img src="https://brightwave.dev/static/img/gh.png" alt="GitHub" width="38" style="height:auto;display:block;border:0;" /></a>
+												</td>
+											</tr>
+										</table>
+									</td>
+								</tr>
+							</table>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+</body>
+</html>

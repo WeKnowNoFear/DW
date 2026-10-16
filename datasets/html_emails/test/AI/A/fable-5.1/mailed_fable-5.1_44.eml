@@ -1,0 +1,185 @@
+From: HackTheFjord 2026 <team@hackthefjord.no>
+To: customer@example.com
+Subject: =?unknown-8bit?q?=F0=9F=9A=80?= HackTheFjord 2026 is coming - 48
+ hours, 100K NOK in prizes, register now!
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en">
+<head>
+<meta charset=3D"utf-8">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1.0">
+<title>HackTheFjord 2026</title>
+<style>
+  body { margin: 0; padding: 0; background-color: #12103a; font-family: 'Treb=
+uchet MS', Arial, Helvetica, sans-serif; color: #ffffff; }
+  table { border-collapse: collapse; }
+  .container { width: 600px; max-width: 100%; background-color: #1b1852; bord=
+er-radius: 18px; overflow: hidden; }
+  .hero { background-color: #6c3cf0; background-image: linear-gradient(135deg=
+, #6c3cf0 0%, #ff4f9a 55%, #ffb547 100%); padding: 48px 32px 40px; text-align=
+: center; }
+  .hero .tag { display: inline-block; background-color: #12103a; color: #7cf5=
+d4; font-size: 12px; font-weight: bold; letter-spacing: 3px; padding: 6px 14p=
+x; border-radius: 20px; }
+  .hero h1 { font-size: 44px; line-height: 1.05; margin: 18px 0 10px; color: =
+#ffffff; text-shadow: 3px 3px 0 #12103a; }
+  .hero p { font-size: 17px; color: #ffffff; margin: 0; }
+  .section { padding: 30px 32px; }
+  h2 { font-size: 24px; margin: 0 0 16px; color: #7cf5d4; }
+  p { font-size: 15px; line-height: 1.6; color: #d8d5ff; margin: 0 0 14px; }
+  .date-card td { background-color: #26227a; border-radius: 12px; padding: 16=
+px; text-align: center; border: 4px solid #1b1852; }
+  .date-big { font-size: 28px; font-weight: bold; color: #ffb547; }
+  .date-small { font-size: 12px; text-transform: uppercase; letter-spacing: 2=
+px; color: #b8b3ff; }
+  .prize td { padding: 14px 16px; border-radius: 12px; border: 4px solid #1b1=
+852; vertical-align: middle; }
+  .medal { font-size: 32px; width: 50px; }
+  .prize-name { font-size: 17px; font-weight: bold; color: #12103a; }
+  .prize-desc { font-size: 13px; color: #2b2560; }
+  .sponsors td { text-align: center; padding: 6px; }
+  .logo-box { display: block; background-color: #ffffff; border-radius: 10px;=
+ padding: 16px 6px; font-weight: bold; font-size: 14px; }
+  .button { display: inline-block; background-color: #7cf5d4; color: #12103a =
+!important; text-decoration: none; font-weight: bold; font-size: 19px; paddin=
+g: 18px 46px; border-radius: 40px; box-shadow: 0 6px 0 #3bbf9c; }
+  .footer { padding: 26px 32px; text-align: center; font-size: 12px; color: #=
+8e89c9; line-height: 1.7; }
+  .footer a { color: #7cf5d4; }
+  @media only screen and (max-width: 620px) {
+    .hero, .section, .footer { padding-left: 16px !important; padding-right: =
+16px !important; }
+    .hero h1 { font-size: 34px !important; }
+    .sponsors td { display: inline-block !important; width: 45% !important; }
+  }
+</style>
+</head>
+<body>
+<div style=3D"display:none;max-height:0;overflow:hidden;">48 hours of code, c=
+offee and fjord views in Bergen. Free for students. Spots are limited!</div>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" style=3D"background-color:#12103a;padding:28px 0;">
+  <tr>
+    <td align=3D"center">
+      <table role=3D"presentation" class=3D"container" width=3D"600" cellpadd=
+ing=3D"0" cellspacing=3D"0">
+        <tr>
+          <td class=3D"hero">
+            <span class=3D"tag">STUDENT HACKATHON &middot; BERGEN</span>
+            <h1>HackThe<br>Fjord 2026 &#127956;&#65039;</h1>
+            <p>48 hours. 300 hackers. One epic fjord.<br>Build something wild=
+ with fellow students from across the Nordics.</p>
+          </td>
+        </tr>
+        <tr>
+          <td class=3D"section">
+            <h2>&#128197; Save the dates</h2>
+            <table role=3D"presentation" class=3D"date-card" width=3D"100%" c=
+ellpadding=3D"0" cellspacing=3D"0">
+              <tr>
+                <td width=3D"33%"><div class=3D"date-small">Kick-off</div><di=
+v class=3D"date-big">Nov 13</div><div class=3D"date-small">Fri &middot; 17:00=
+</div></td>
+                <td width=3D"33%"><div class=3D"date-small">Hacking</div><div=
+ class=3D"date-big">48h</div><div class=3D"date-small">Non-stop</div></td>
+                <td width=3D"33%"><div class=3D"date-small">Demo day</div><di=
+v class=3D"date-big">Nov 15</div><div class=3D"date-small">Sun &middot; 15:00=
+</div></td>
+              </tr>
+            </table>
+            <p style=3D"margin-top:16px;">&#128205; <strong style=3D"color:#f=
+fffff;">Location:</strong> Fjordhallen Innovation Hub, Bergen. Food, snacks, =
+sleeping areas and endless coffee included. Participation is <strong style=3D=
+"color:#ffb547;">100% free</strong> for students!</p>
+          </td>
+        </tr>
+        <tr>
+          <td class=3D"section" style=3D"padding-top:0;">
+            <h2>&#127942; Prizes worth 100,000 NOK</h2>
+            <table role=3D"presentation" class=3D"prize" width=3D"100%" cellp=
+adding=3D"0" cellspacing=3D"0">
+              <tr><td style=3D"background-color:#ffd447;"><table role=3D"pres=
+entation" width=3D"100%"><tr><td class=3D"medal" style=3D"border:none;padding=
+:0;">&#129351;</td><td style=3D"border:none;padding:0;"><div class=3D"prize-n=
+ame">1st Place &ndash; 50,000 NOK</div><div class=3D"prize-desc">Plus mentors=
+hip and a fast-track to the Nordic Startup Accelerator</div></td></tr></table=
+></td></tr>
+              <tr><td style=3D"background-color:#c9d6ff;"><table role=3D"pres=
+entation" width=3D"100%"><tr><td class=3D"medal" style=3D"border:none;padding=
+:0;">&#129352;</td><td style=3D"border:none;padding:0;"><div class=3D"prize-n=
+ame">2nd Place &ndash; 25,000 NOK</div><div class=3D"prize-desc">Plus new lap=
+tops for the whole team</div></td></tr></table></td></tr>
+              <tr><td style=3D"background-color:#ffb38a;"><table role=3D"pres=
+entation" width=3D"100%"><tr><td class=3D"medal" style=3D"border:none;padding=
+:0;">&#129353;</td><td style=3D"border:none;padding:0;"><div class=3D"prize-n=
+ame">3rd Place &ndash; 15,000 NOK</div><div class=3D"prize-desc">Plus a guide=
+d fjord cruise for the team</div></td></tr></table></td></tr>
+              <tr><td style=3D"background-color:#7cf5d4;"><table role=3D"pres=
+entation" width=3D"100%"><tr><td class=3D"medal" style=3D"border:none;padding=
+:0;">&#127793;</td><td style=3D"border:none;padding:0;"><div class=3D"prize-n=
+ame">Green Tech Award &ndash; 10,000 NOK</div><div class=3D"prize-desc">For t=
+he best project tackling climate and ocean challenges</div></td></tr></table>=
+</td></tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td class=3D"section" style=3D"padding-top:0;">
+            <h2>&#129309; Powered by our sponsors</h2>
+            <table role=3D"presentation" class=3D"sponsors" width=3D"100%" ce=
+llpadding=3D"0" cellspacing=3D"0">
+              <tr>
+                <td width=3D"25%"><span class=3D"logo-box" style=3D"color:#00=
+57b8;">&#9875; NordSea</span></td>
+                <td width=3D"25%"><span class=3D"logo-box" style=3D"color:#e4=
+572e;">&#9889; Voltify</span></td>
+                <td width=3D"25%"><span class=3D"logo-box" style=3D"color:#2a=
+9d8f;">&#9729; Skybit</span></td>
+                <td width=3D"25%"><span class=3D"logo-box" style=3D"color:#6c=
+3cf0;">&#9670; Fjordlabs</span></td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td class=3D"section" style=3D"text-align:center;padding-bottom:40p=
+x;">
+            <p style=3D"font-size:18px;color:#ffffff;font-weight:bold;">Solo =
+or in a team of up to 4, everyone's welcome!</p>
+            <p>Registration closes <strong style=3D"color:#ffb547;">October 3=
+0, 2026</strong> or when we hit 300 hackers.</p>
+            <p style=3D"margin-top:22px;"><a href=3D"https://08329aeb67.r.eu-=
+west-1.d.sendibm1.com/mk/cl/f/QiT6I2c17dylxG3Tza-twUQsiO5vDmH4RUU1Hpyq7QXbOYq=
+gtyRr5W9QW38BmVIp7mJ7WPka7YUpVsdBQeCY0d38IN1HkpEUv9acWtlthtKOd4WxLZIHnSRm69IF=
+Kgsk_hvc1CIAvCN2" class=3D"button">Register now &rarr;</a></p>
+          </td>
+        </tr>
+        <tr>
+          <td class=3D"footer">
+            HackTheFjord &middot; Student-run hackathon &middot; Bergen, Norw=
+ay<br>
+            <a href=3D"https://08329aeb67.r.eu-west-1.d.sendibm1.com/mk/cl/f/=
+yHlUumA19Nm4oGMTb7iFGQYJUWl3uJJCBDfGKiOosBY6C7Xdd1a-eLeBAuWznwQn742A08pEcUhPG=
+tJfpsw9ylVLtlqT7gZP7gxHIUthpLoVLgUbgRl3VbOrFQGpc6C5tgqxT5HXOJGf">FAQ</a> &mid=
+dot; <a href=3D"https://08329aeb67.r.eu-west-1.d.sendibm1.com/mk/cl/f/3zHLYfu=
+ELd-cx04r2fnbEoLOb_b6sLkLLKmjpYH0GJ8f1MWPHVghcd-FVflQBJKriN_Cdad7o5eqdweoCFr9=
+bolnMy7-AS2_jLRR0xka0gMdz_OAUWWtzONX5TCA4_qQ8KeP5y6XasVV">Code of Conduct</a>=
+ &middot; <a href=3D"https://08329aeb67.r.eu-west-1.d.sendibm1.com/mk/cl/f/sc=
+fqGYiLjsqRaGHUooaUUY-r9HjUX7ZBwnXvBr1T-xGGGyg44KHxkLQfN5H70KNmSg-QPzs3XqSw8l2=
+LHGvG91EQ-KXinzHOlyardEdA9rdU1uSdS_UsoH9Hrig22JX72D4Ye7Xc3Lrh">Unsubscribe</a>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+<img src=3D"https://08329aeb67.r.eu-west-1.d.sendibm1.com/mk/op/rtxSVqDJpWK5N=
+9Gdoh90oDciaDPXkHGvyZpp26-H57AjCBImn9fs7rFQS8FtY9i8_OhxIyoseZjRRxA67TxtySWTSk=
+Ops_QJma1-TTDJWsPgLo" width=3D"1" height=3D"1" border=3D"0" alt=3D"" style=3D=
+"height:1px !important;width:1px !important;border-width:0 !important;margin:=
+0 !important;padding:0 !important"></body>
+</html>

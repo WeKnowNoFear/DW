@@ -1,0 +1,231 @@
+From: The Long Read Weekly <editors@longreadweekly.com>
+To: customer@example.com
+Subject: The Last Lighthouse Keepers, and three more stories worth your evening
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>The Long Read Weekly - No. 142</title>
+  <style>
+    body { margin: 0; padding: 0; background-color: #f1ede4; }
+    table { border-collapse: collapse; }
+    img { border: 0; display: block; outline: none; text-decoration: none; height: auto; }
+    a { color: #7d2a2a; }
+    .serif { font-family: Georgia, 'Times New Roman', Times, serif; }
+    @media only screen and (max-width: 620px) {
+      .container { width: 100% !important; }
+      .px { padding-left: 24px !important; padding-right: 24px !important; }
+      .masthead { font-size: 34px !important; line-height: 40px !important; }
+      .feature-title { font-size: 28px !important; line-height: 34px !important; }
+      .story-img { display: block !important; width: 100% !important; padding: 0 0 14px 0 !important; }
+      .story-img img { width: 100% !important; }
+      .story-text { display: block !important; width: 100% !important; padding-left: 0 !important; }
+    }
+  </style>
+</head>
+<body style="margin:0; padding:0; background-color:#f1ede4;">
+
+  <div style="display:none; max-height:0; overflow:hidden; mso-hide:all; font-size:1px; line-height:1px; color:#f1ede4;">
+    On a rocky island, two brothers keep a light that no ship needs anymore.
+  </div>
+
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f1ede4;">
+    <tr>
+      <td align="center" style="padding:30px 12px;">
+
+        <table role="presentation" class="container" width="620" cellpadding="0" cellspacing="0" border="0" style="width:620px; max-width:620px; background-color:#fbf9f4;">
+
+          <!-- Top line -->
+          <tr>
+            <td class="px" style="padding:18px 48px 0 48px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td align="left" style="font-family:Georgia, 'Times New Roman', serif; font-size:12px; font-style:italic; color:#8a8378;">No. 142</td>
+                  <td align="right" style="font-family:Georgia, 'Times New Roman', serif; font-size:12px; font-style:italic; color:#8a8378;"><a href="https://longreadweekly.com/issues/142" style="color:#8a8378; text-decoration:underline;">Read in your browser</a></td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Masthead -->
+          <tr>
+            <td align="center" class="px" style="padding:26px 48px 0 48px;">
+              <a href="https://longreadweekly.com" style="text-decoration:none;">
+                <span class="masthead" style="font-family:Georgia, 'Times New Roman', Times, serif; font-size:44px; line-height:50px; font-weight:normal; letter-spacing:-0.5px; color:#1c1b19;">The Long Read Weekly</span>
+              </a>
+            </td>
+          </tr>
+          <tr>
+            <td class="px" style="padding:16px 48px 0 48px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-top:1px solid #1c1b19; border-bottom:3px double #1c1b19;">
+                <tr>
+                  <td align="center" style="padding:9px 0; font-family:Georgia, 'Times New Roman', serif; font-size:12px; letter-spacing:3px; text-transform:uppercase; color:#1c1b19;">
+                    Thursday, October 1, 2026 &nbsp;&middot;&nbsp; Essays, Reportage &amp; Ideas
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Editor's note -->
+          <tr>
+            <td class="px" style="padding:34px 64px 8px 64px;">
+              <p style="margin:0 0 14px 0; font-family:Georgia, 'Times New Roman', serif; font-size:12px; letter-spacing:3px; text-transform:uppercase; color:#7d2a2a; text-align:center;">From the Editor</p>
+              <p style="margin:0 0 14px 0; font-family:Georgia, 'Times New Roman', serif; font-size:17px; line-height:29px; color:#33302b;">
+                <span style="float:left; font-size:52px; line-height:44px; padding:4px 8px 0 0; color:#7d2a2a;">T</span>his week's issue is, in its quiet way, about attention: what we choose to keep watching after everyone else has looked away. Tomás Reyes spent three winters with the last keepers of the Harrow Rock light, and returned with an essay that I have not stopped thinking about since it landed on my desk.
+              </p>
+              <p style="margin:0 0 14px 0; font-family:Georgia, 'Times New Roman', serif; font-size:17px; line-height:29px; color:#33302b;">
+                Elsewhere, a town that voted itself out of existence, a defense of the novels writers never finish, and a remarkable new look at how bees remember the shape of a meadow. Settle in. None of these are short, and that is rather the point.
+              </p>
+              <p style="margin:0; font-family:Georgia, 'Times New Roman', serif; font-size:17px; line-height:29px; font-style:italic; color:#33302b;">
+                &mdash; Clara Whitfield, Editor
+              </p>
+            </td>
+          </tr>
+
+          <!-- Ornament -->
+          <tr>
+            <td align="center" style="padding:24px 0 10px 0; font-family:Georgia, 'Times New Roman', serif; font-size:16px; letter-spacing:10px; color:#b5aa98;">&#10045; &#10045; &#10045;</td>
+          </tr>
+
+          <!-- Featured essay -->
+          <tr>
+            <td class="px" style="padding:18px 48px 0 48px;">
+              <a href="https://longreadweekly.com/essays/the-last-lighthouse-keepers">
+                <img src="https://longreadweekly.com/images/issues/142/harrow-rock-lighthouse.jpg" width="524" alt="A white lighthouse on a dark, rocky island under a stormy sky" style="width:100%; max-width:524px; background-color:#d9d2c3; font-family:Georgia, serif; font-size:14px; color:#5f5a52;">
+              </a>
+              <p style="margin:8px 0 0 0; font-family:Georgia, 'Times New Roman', serif; font-size:12px; font-style:italic; color:#8a8378;">Harrow Rock light, off the northern coast. Photograph by Ingrid Solberg.</p>
+            </td>
+          </tr>
+          <tr>
+            <td class="px" style="padding:24px 48px 8px 48px;">
+              <p style="margin:0 0 10px 0; font-family:Georgia, 'Times New Roman', serif; font-size:12px; letter-spacing:3px; text-transform:uppercase; color:#7d2a2a;">The Essay</p>
+              <h1 class="feature-title" style="margin:0 0 14px 0; font-family:Georgia, 'Times New Roman', Times, serif; font-size:36px; line-height:42px; font-weight:normal; color:#1c1b19;">
+                <a href="https://longreadweekly.com/essays/the-last-lighthouse-keepers" style="color:#1c1b19; text-decoration:none;">The Last Lighthouse Keepers</a>
+              </h1>
+              <p style="margin:0 0 16px 0; font-family:Georgia, 'Times New Roman', serif; font-size:19px; line-height:29px; font-style:italic; color:#4a463f;">
+                On a rocky island off the northern coast, two brothers keep a light that no ship needs anymore. What does it mean to tend something the world has stopped looking at?
+              </p>
+              <p style="margin:0 0 18px 0; font-family:Georgia, 'Times New Roman', serif; font-size:13px; letter-spacing:1px; text-transform:uppercase; color:#8a8378;">
+                By Tomás Reyes &nbsp;&middot;&nbsp; 28 min read
+              </p>
+              <p style="margin:0 0 22px 0; font-family:Georgia, 'Times New Roman', serif; font-size:17px; line-height:29px; color:#33302b;">
+                The automated beacon was installed in 1994, and by every reasonable measure the Osk brothers should have left with the last supply boat that autumn. Instead they stayed &mdash; first out of habit, then out of stubbornness, and finally out of something neither of them can quite name&hellip;
+              </p>
+              <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td style="border:1px solid #1c1b19;">
+                    <a href="https://longreadweekly.com/essays/the-last-lighthouse-keepers" style="display:inline-block; padding:12px 28px; font-family:Georgia, 'Times New Roman', serif; font-size:14px; letter-spacing:2px; text-transform:uppercase; color:#1c1b19; text-decoration:none;">Continue reading</a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- More stories header -->
+          <tr>
+            <td class="px" style="padding:44px 48px 6px 48px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-top:1px solid #1c1b19;">
+                <tr>
+                  <td style="padding-top:12px; font-family:Georgia, 'Times New Roman', serif; font-size:12px; letter-spacing:3px; text-transform:uppercase; color:#1c1b19;">Also in this issue</td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Story 1 -->
+          <tr>
+            <td class="px" style="padding:20px 48px 0 48px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td class="story-img" width="150" valign="top">
+                    <a href="https://longreadweekly.com/reportage/the-town-that-voted-to-disappear"><img src="https://longreadweekly.com/images/issues/142/town-vote.jpg" width="150" alt="An empty main street in a small town at dusk" style="width:150px; background-color:#d9d2c3;"></a>
+                  </td>
+                  <td class="story-text" valign="top" style="padding-left:20px;">
+                    <p style="margin:0 0 6px 0; font-family:Georgia, 'Times New Roman', serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:#7d2a2a;">Reportage</p>
+                    <h2 style="margin:0 0 8px 0; font-family:Georgia, 'Times New Roman', serif; font-size:21px; line-height:27px; font-weight:normal;"><a href="https://longreadweekly.com/reportage/the-town-that-voted-to-disappear" style="color:#1c1b19; text-decoration:none;">The Town That Voted to Disappear</a></h2>
+                    <p style="margin:0 0 6px 0; font-family:Georgia, 'Times New Roman', serif; font-size:15px; line-height:24px; color:#4a463f;">When the mill closed, the 312 residents of Calder Falls made an extraordinary decision about their own future.</p>
+                    <p style="margin:0; font-family:Georgia, 'Times New Roman', serif; font-size:12px; font-style:italic; color:#8a8378;">Naomi Pratt &middot; 22 min read</p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Story 2 -->
+          <tr>
+            <td class="px" style="padding:26px 48px 0 48px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-top:1px solid #e3ddd0;">
+                <tr>
+                  <td class="story-img" width="150" valign="top" style="padding-top:26px;">
+                    <a href="https://longreadweekly.com/culture/in-praise-of-the-unfinished-novel"><img src="https://longreadweekly.com/images/issues/142/unfinished-novel.jpg" width="150" alt="A typewriter with a half-written page" style="width:150px; background-color:#d9d2c3;"></a>
+                  </td>
+                  <td class="story-text" valign="top" style="padding-left:20px; padding-top:26px;">
+                    <p style="margin:0 0 6px 0; font-family:Georgia, 'Times New Roman', serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:#7d2a2a;">Culture</p>
+                    <h2 style="margin:0 0 8px 0; font-family:Georgia, 'Times New Roman', serif; font-size:21px; line-height:27px; font-weight:normal;"><a href="https://longreadweekly.com/culture/in-praise-of-the-unfinished-novel" style="color:#1c1b19; text-decoration:none;">In Praise of the Unfinished Novel</a></h2>
+                    <p style="margin:0 0 6px 0; font-family:Georgia, 'Times New Roman', serif; font-size:15px; line-height:24px; color:#4a463f;">From Kafka to the drawer in your desk: why the books we abandon may tell us more than the ones we complete.</p>
+                    <p style="margin:0; font-family:Georgia, 'Times New Roman', serif; font-size:12px; font-style:italic; color:#8a8378;">Julian Ashby &middot; 15 min read</p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Story 3 -->
+          <tr>
+            <td class="px" style="padding:26px 48px 0 48px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-top:1px solid #e3ddd0;">
+                <tr>
+                  <td class="story-img" width="150" valign="top" style="padding-top:26px;">
+                    <a href="https://longreadweekly.com/science/what-the-bees-remember"><img src="https://longreadweekly.com/images/issues/142/bees-meadow.jpg" width="150" alt="A honeybee on a wildflower in a meadow" style="width:150px; background-color:#d9d2c3;"></a>
+                  </td>
+                  <td class="story-text" valign="top" style="padding-left:20px; padding-top:26px;">
+                    <p style="margin:0 0 6px 0; font-family:Georgia, 'Times New Roman', serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:#7d2a2a;">Science</p>
+                    <h2 style="margin:0 0 8px 0; font-family:Georgia, 'Times New Roman', serif; font-size:21px; line-height:27px; font-weight:normal;"><a href="https://longreadweekly.com/science/what-the-bees-remember" style="color:#1c1b19; text-decoration:none;">What the Bees Remember</a></h2>
+                    <p style="margin:0 0 6px 0; font-family:Georgia, 'Times New Roman', serif; font-size:15px; line-height:24px; color:#4a463f;">New research suggests honeybees carry a mental map of their meadow &mdash; and grieve, in their way, when it changes.</p>
+                    <p style="margin:0; font-family:Georgia, 'Times New Roman', serif; font-size:12px; font-style:italic; color:#8a8378;">Dr. Mei Lin Hart &middot; 19 min read</p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Closing -->
+          <tr>
+            <td align="center" class="px" style="padding:44px 48px 40px 48px;">
+              <p style="margin:0 0 16px 0; font-family:Georgia, 'Times New Roman', serif; font-size:16px; line-height:26px; font-style:italic; color:#4a463f;">
+                Know someone who'd enjoy a slower read this weekend?
+              </p>
+              <a href="https://longreadweekly.com/share?issue=142" style="font-family:Georgia, 'Times New Roman', serif; font-size:14px; letter-spacing:2px; text-transform:uppercase; color:#7d2a2a; text-decoration:underline;">Forward this issue</a>
+            </td>
+          </tr>
+
+          <!-- Footer -->
+          <tr>
+            <td class="px" align="center" style="background-color:#1c1b19; padding:28px 48px; font-family:Georgia, 'Times New Roman', serif; font-size:12px; line-height:20px; color:#a9a397;">
+              <p style="margin:0 0 6px 0; font-size:18px; color:#fbf9f4;">The Long Read Weekly</p>
+              <p style="margin:0 0 12px 0; font-style:italic;">Delivered every Thursday morning.</p>
+              <p style="margin:0 0 12px 0;">
+                <a href="https://longreadweekly.com/archive" style="color:#e2dccf;">Archive</a> &nbsp;&middot;&nbsp;
+                <a href="https://longreadweekly.com/subscribe" style="color:#e2dccf;">Become a member</a> &nbsp;&middot;&nbsp;
+                <a href="https://longreadweekly.com/account" style="color:#e2dccf;">Manage subscription</a> &nbsp;&middot;&nbsp;
+                <a href="https://longreadweekly.com/unsubscribe" style="color:#e2dccf;">Unsubscribe</a>
+              </p>
+              <p style="margin:0;">The Long Read Weekly &middot; 27 Mercer Lane, 3rd Floor &middot; Boston, MA 02116</p>
+            </td>
+          </tr>
+
+        </table>
+
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

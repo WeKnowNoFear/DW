@@ -1,0 +1,610 @@
+Delivered-To: sasacuvahin269@gmail.com
+Received: by 2002:a05:7208:1508:b0:107:2fd9:871 with SMTP id o8csp8143062rbf;
+        Tue, 7 Jul 2026 21:39:38 -0700 (PDT)
+X-Received: by 2002:a05:620a:7109:b0:92e:c117:5ecf with SMTP id af79cd13be357-92ecf69c9efmr64487585a.79.1783485578175;
+        Tue, 07 Jul 2026 21:39:38 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1783485578; cv=none;
+        d=google.com; s=arc-20260327;
+        b=HmUamBfoOb2aHHw9/5dHpnmZrRvKfMh2bFTwAyMA7ElztPGMVTbBZ48HT7HO09lBpe
+         /EpXEq8H0lw4lJlzOPa7n6XA7OMbf5etWENZfC9KZ06DFSoWN9FLMceI/Q3QXNDDi7/V
+         nsP6DXbA7nUiGQQiFLLFUhWgX0ERTGXFBVKjl4iTGDGBw1XYe9yba8Z+GqxDbdN5zeay
+         tRSSRSnBhjkBKiOaolKs2XGLZ4iiN8sQu070gqj5gDJJD7PgUf5vs3schiH/8DUMhtdk
+         qB4QJ6BEkyNRxA2xH2DIbWgXjQMGTG96eW4pHhQEzlFxGHkNAHN38C3q85kyzmqKwkCX
+         ReLg==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=to:from:subject:message-id:gmsai:feedback-id:reply-to:date
+         :mime-version:dkim-signature;
+        bh=qQGf9xKy16wG59HFKKpHEdExeCcNGa/zD96F4YVjg6o=;
+        fh=MC6kh9XPLNhTtMy0ttcNwTqGCMd1RoPQz4K/YcbMwp4=;
+        b=bk5f9M/lVu9HBlFoLhm5fhxTEcMltggoUbdYFhGqxvmnqOL8tvd1v62pLYlTvnz2S5
+         Qho9Et1EOsVJPFKNDME9BtLYR8iaBtyx6gwkI7MlBZD8NCPM9fc2mxgtuyZ7H+8BnCXy
+         Im3S1wxva3cwGfDxrQHqbGifNQ3lNzyngiJMlR5557Raqbu2cE5Tihx7q266t0NXON1o
+         u7CHTkmT8OvoN7l0x8pRqcQbxnYq0Vh8uZ0S8DrngQEVHJtgIrd4LH3LiJT7FNjCqcK9
+         IaBSh0aFUswA8ApIQ/a1dn5OTTBvbU+qB+Olg2t3+g9HK7Obht34w7ezLG3En5iDTUa8
+         M8xw==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@google.com header.s=20251104 header.b=FE4zZsWV;
+       spf=pass (google.com: domain of 3idrnahikdsiowwotmxti6-vwzmxt6owwotm.kwu0i0ik23ipqvaehouiqt.kwu@scoutcamp.bounces.google.com designates 209.85.220.69 as permitted sender) smtp.mailfrom=3idRNahIKDsIowwotmxti6-vwzmxt6owwotm.kwu0i0ik23ipqvAEHouiqt.kwu@scoutcamp.bounces.google.com;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=google.com;
+       dara=pass header.i=@gmail.com
+Return-Path: <3idRNahIKDsIowwotmxti6-vwzmxt6owwotm.kwu0i0ik23ipqvAEHouiqt.kwu@scoutcamp.bounces.google.com>
+Received: from mail-sor-f69.google.com (mail-sor-f69.google.com. [209.85.220.69])
+        by mx.google.com with SMTPS id af79cd13be357-92e927269fdsor1376595985a.2.2026.07.07.21.39.37
+        for <sasacuvahin269@gmail.com>
+        (Google Transport Security);
+        Tue, 07 Jul 2026 21:39:38 -0700 (PDT)
+Received-SPF: pass (google.com: domain of 3idrnahikdsiowwotmxti6-vwzmxt6owwotm.kwu0i0ik23ipqvaehouiqt.kwu@scoutcamp.bounces.google.com designates 209.85.220.69 as permitted sender) client-ip=209.85.220.69;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@google.com header.s=20251104 header.b=FE4zZsWV;
+       spf=pass (google.com: domain of 3idrnahikdsiowwotmxti6-vwzmxt6owwotm.kwu0i0ik23ipqvaehouiqt.kwu@scoutcamp.bounces.google.com designates 209.85.220.69 as permitted sender) smtp.mailfrom=3idRNahIKDsIowwotmxti6-vwzmxt6owwotm.kwu0i0ik23ipqvAEHouiqt.kwu@scoutcamp.bounces.google.com;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=google.com;
+       dara=pass header.i=@gmail.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=google.com; s=20251104; t=1783485577; x=1784090377; dara=google.com;
+        h=content-type:to:from:subject:message-id:gmsai:feedback-id:reply-to
+         :date:mime-version:from:to:cc:subject:date:message-id:reply-to
+         :content-type;
+        bh=qQGf9xKy16wG59HFKKpHEdExeCcNGa/zD96F4YVjg6o=;
+        b=FE4zZsWVtLnVnGGJpEipaapMJ8Ld4n8JTDtksdY5FA35uIcp3LzywP5JIiuSFcewV+
+         bZkxIPjyQECBgRgdCKdN+TRfF/9XrF9FcYxk1Qs6yJuRFc3QmGXgaVy3b0soYQ7x5kC7
+         GRN1Tkhhb3T0/VQD/FSDORlQKq+8JJBseoC8aO2o5x7Furx8T5aaZ0vtR+PKrRc/pQaf
+         EFhSupHQS0k6lGjoXALgvt4ePuqGwCUrKMIbMDO6GBgQ/H23xS9W1o4XiliYEkUsGBkj
+         39Kmp+VS4hafC2d9sGXceoTym2bLkeJfpQehspGuwyW8FLhquS4ezzq9uj16xHuu2kES
+         bXqw==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20251104; t=1783485577; x=1784090377;
+        h=content-type:to:from:subject:message-id:gmsai:feedback-id:reply-to
+         :date:mime-version:x-gm-message-state:from:to:cc:subject:date
+         :message-id:reply-to:content-type;
+        bh=qQGf9xKy16wG59HFKKpHEdExeCcNGa/zD96F4YVjg6o=;
+        b=gGTPLF/yZQmzE0DtMzr9lIlpJSdT/B1c4NXdCtxZD9lfIfKLgtOvFyZMCCw/utzkBL
+         5/IKjpCGd3XQU4ayYrHc+3xF9U6rYMmXWCGjRwK2xN24BGZtxx/6nfPAEaE8uJek4HOZ
+         N50N55+nbmImBFbVUtfA7J05f3A350SQ9Qd8LBslNllvxGf6ohFHtU4/LHIZDRfg/QGn
+         WeWdpipfY7uH8LA7c4xVbm0J6nugRi0Dq540PeKvqYzOiObnQZjeopwzvk5sPsWBV0l1
+         7K/Vl3jCmAfsABV2gqhQL6aBgtmUB/prxcnD2HuSsJDhEZZh165/OrCIMb4LgOln2mOJ
+         ASxg==
+X-Gm-Message-State: AOJu0Ywea5f+OBcE/rNvJJNBuzilJzfXGdp9Adb4DYhGvrUXfUVDAPXy
+	zDR7BhWJcwh2fbZhAhLADPfMmYJ+IWHw19WqJrUa8ANJOQ926sZbKOQGPIG5
+MIME-Version: 1.0
+X-Received: by 2002:a05:620a:6883:b0:92e:c117:5ed7 with SMTP id
+ af79cd13be357-92ecf6b0080mr62970485a.87.1783485577722; Tue, 07 Jul 2026
+ 21:39:37 -0700 (PDT)
+Date: Tue, 07 Jul 2026 21:39:37 -0700
+Reply-To: Google Play <googleplay-noreply@google.com>
+X-Google-Id: 4472202
+Feedback-ID: P-21-0:C20398694:M111211384-en:gamma
+gmsai: true
+X-Google-Notification-Metadata: CgISAA
+X-Notifications: 747be2b8266e0000
+X-Notifications-Bounce-Info: AShsMT84lsDxC7JrbN7Gl011rmSgIEF_Neu_NDNqQ6oTBqOd0UbtSko1aO_l-952m1C_kEtvZw8Cdw7Rf0R7PgfGCp1-_sNt3ZYr2z8s7TWqWA9bQuDZ1_jFmedclEgFTY24NS3ivbAa1ZYOP6si92wpzONlcgjt6YR1aj4z8WFWzelsi7jHEYXH-pLisH9oaSbgqLPKghc1P7WXNtOZBEMccJZFyLRaV5BVj3OxUlFT2Z-7UC2-_FtTaUeIiPom8rHc6Lg3ufhGuZBpcIn2SgBPQ8jCGVmfLhPqR7XI65m0u356aD8aY_2AVkyfYBko0kjfpUMBniThyr-Nvv7kXu-8wOP2rbQDNpCC99srAApJFENnC9D3cYJ2tlRYkGNwO-KM_VODFmrKwjp_r9QFUHZWuLtZeFKTxEhMCEW2lSQ1w7zdJWzZyCMPR0AcrkqX1yYZ495pnTgtI7yb6Pl8FoYs8ni86-QrdQRGFbrLKNQ3LMDMUJE7CG5uWofOBJIcaNBh0s1xeBLQWD-UVwNjAwNjA0MDQxNTM1NTk2OTMzMg
+Message-ID: <59b5509dc1ed9c11e74bc78e2723cecd510418f2-20398694-111876668@google.com>
+Subject: Updates to Google Play Terms of Service
+From: Google Play <googleplay-noreply@google.com>
+To: sasacuvahin269@gmail.com
+Content-Type: multipart/alternative; boundary="000000000000527ace0656121852"
+
+--000000000000527ace0656121852
+Content-Type: text/plain; charset="UTF-8"; format=flowed; delsp=yes
+Content-Transfer-Encoding: base64
+
+T24gSnVseSAyOSwgMjAyNiwgd2XigJlyZSBtYWtpbmcgc29tZSBjaGFuZ2VzIHRvIG91ciBHb29n
+bGUgUGxheSBUZXJtcyBvZiAgDQpTZXJ2aWNlLg0KDQpZb3UgY2FuIHJldmlldyB0aGUgbmV3IHRl
+cm1zIGhlcmUgIA0KPGh0dHBzOi8vYy5nbGUvQU9QeURLU2FpclJVMDJheXFGVm91MjJBczVOVXR2
+dkgxZmdmQzVvc2xLMVNrWHEyRWJqazNncUk5X0hEMnNzYTZrYnFMcDlEcjZ2bDlKNU1GOUM2b2hH
+TmVrUUVGeXVxMzJlN1RQZWlNOGNQanV6bl9rQS0wTVdmRzI2N3ZEWVhzQ05OeFppUDhwZU5kdkNZ
+Q3AwWVRrc0tXek9pMXktVnljTXNkczlNZTVoWXRtNU1iTms+LiAgDQpBdCBhIGdsYW5jZSwgaGVy
+ZeKAmXMgd2hhdCB0aGlzIHVwZGF0ZSBtZWFucyBmb3IgeW91Og0KDQrigKIgVGhpcmQtUGFydHkg
+RmVlczogV2UgYWRkZWQgbGFuZ3VhZ2UgdG8gY2xhcmlmeSB0aGF0IHlvdSBhcmUgcmVzcG9uc2li
+bGUgIA0KZm9yIGFueSB0aGlyZC1wYXJ0eSBmZWVzIHlvdSBpbmN1ciwgaW5jbHVkaW5nIGZvciBp
+bnN0YWxsYXRpb24gYW5kICANCm1haW50ZW5hbmNlIG9uIHlvdXIgZGV2aWNlIG9mIENvbnRlbnQg
+YW5kIEdvb2dsZSBQbGF5Lg0KDQrigKIgU3lzdGVtIFNlcnZpY2VzOiBXZSBhZGRlZCBsYW5ndWFn
+ZSBleHBsYWluaW5nIHRoYXQgR29vZ2xl4oCZcyBzeXN0ZW0gIA0Kc2VydmljZXMgKHdoaWNoIHBy
+b3ZpZGUgc2VydmljZXMvdXBkYXRlcyBvbiBjZXJ0aWZpZWQgQW5kcm9pZCBkZXZpY2VzKSBtYXkg
+IA0KcmVxdWlyZSBhIG5ldHdvcmsgY29ubmVjdGlvbiBhbmQgbWF5IHVzZSB5b3VyIGNlbGx1bGFy
+IGRhdGEuDQoNCuKAoiBBY2NvdW50IFNoYXJpbmc6IFdlIGFkZGVkIGxhbmd1YWdlIHRvIGNsYXJp
+ZnkgdGhhdCB5b3UgYXJlIHJlc3BvbnNpYmxlICANCmZvciBhbnkgaXNzdWVzIHdpdGggeW91ciBh
+Y2NvdW50IHRoYXQgcmVzdWx0IGZyb20geW91IHNoYXJpbmcgeW91ciBhY2NvdW50ICANCmRldGFp
+bHMgaW4gdmlvbGF0aW9uIG9mIHRoZSB0ZXJtcy4NCg0K4oCiIFN1YnNjcmlwdGlvbiBNYW5hZ2Vt
+ZW50OiBXZSBhZGRlZCBsYW5ndWFnZSBleHBsYWluaW5nIHRoYXQgeW91IHJlbWFpbiAgDQpyZXNw
+b25zaWJsZSBmb3IgYmFsYW5jZXMgaW4geW91ciBQbGF5IGFjY291bnQgaWYgd2UgYXJlIHVuYWJs
+ZSB0byBjaGFyZ2UgIA0KeW91ciBkZXNpZ25hdGVkIHBheW1lbnQgbWV0aG9kLg0KDQpJZiB5b3Ug
+dXNlIEZhbWlseSBMaW5rIHRvIG1hbmFnZSBhIEdvb2dsZSBBY2NvdW50IGZvciBzb21lb25lIGVs
+c2UsIHBsZWFzZSAgDQp0YWtlIHNvbWUgdGltZSB0byB0YWxrIHRvIHRoZW0gYWJvdXQgdGhlc2Ug
+Y2hhbmdlcy4NCg0KVGhhbmsgeW91IGZvciB1c2luZyBHb29nbGUgUGxheSENCg0KR29vZ2xlIExM
+QywgMTYwMCBBbXBoaXRoZWF0cmUgUGFya3dheSwgTW91bnRhaW4gVmlldywgQ0EgOTQwNDMsIFVT
+QQ0KDQooYykgMjAyNiBHb29nbGUgTExDLCAxNjAwIEFtcGhpdGhlYXRyZSBQYXJrd2F5LCBNb3Vu
+dGFpbiBWaWV3LCBDQSA5NDA0MywgVVNBDQoNCllvdSBoYXZlIHJlY2VpdmVkIHRoaXMgbWFuZGF0
+b3J5IGVtYWlsIHNlcnZpY2UgYW5ub3VuY2VtZW50IHRvIHVwZGF0ZSB5b3UgIA0KYWJvdXQgaW1w
+b3J0YW50IGNoYW5nZXMgdG8geW91ciBQbGF5IHByb2R1Y3Qgb3IgYWNjb3VudC4NCg==
+--000000000000527ace0656121852
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!-- Spacer -->
+<!-- Para -->
+<!-- Bullet Point -->
+<!-- Sub Bullet Point -->
+<!-- Sub Bullet Point -->
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www=
+.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns=3Dhttps://www.w3.org/1999/xhtml lang=3Den>
+   <head>
+      <title>Updates to Play Terms of Service</title>
+      <meta http-equiv=3DContent-Type content=3D"text/html; charset=3Dutf-8=
+">
+      <!--[if !mso]><!-->
+      <meta http-equiv=3DX-UA-Compatible content=3DIE=3Dedge>
+      <!--<![endif]-->
+      <meta name=3Dviewport content=3D"width=3Ddevice-width, initial-scale=
+=3D1.0">
+      <meta name=3Drobots content=3D"no index">
+      <!--[if mso | ie]>
+      <style>
+       =20
+         .padt8_out{padding-top: 9px !important;}
+         .sup {
+         vertical-align: 1px !important;
+         font-size: 100% !important;
+         }
+         .out_pt_5{padding-top: 5px !important;}
+         .ot_line_height{line-height: 16px !important;}
+      </style>
+      <![endif]-->
+      <!--[if ie]>
+      .padt8_out{padding-top: 8px !important;}
+      <style>
+         .sup {
+         vertical-align: 6px !important;
+         font-size: 80% !important;
+         }
+      </style>
+      <![endif]-->
+      <style>
+         body{
+         font-family:Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+         font-size:12px;
+         color:#000000;
+         -webkit-text-size-adjust: none !important;
+         -webkit-font-smoothing: antialiased !important;
+         -ms-text-size-adjust: none !important;
+         }
+         table, tr, td {
+         border-collapse:collapse;
+         mso-table-lspace:0pt;
+         mso-table-rspace:0pt;
+         }
+         a:link, a:visited, a:hover, a:active {
+         color: #4285f4;
+         text-decoration: none;
+         }
+         .appleLinks a {color:#000000 !important; text-decoration:none !imp=
+ortant;}
+         strong {
+         font-weight: bold !important;
+         }
+         em {
+         font-style: italic !important;
+         }
+         .yshortcuts a span {
+         color: inherit !important;
+         border-bottom: none !important;
+         }
+         html {
+         -webkit-text-size-adjust: none;
+         -ms-text-size-adjust: 100%;
+         }
+         .ReadMsgBody {
+         width: 100%;
+         }
+         .ExternalClass {
+         width: 100%;
+         }
+         .ExternalClass * {
+         line-height: 100%
+         }
+         td {
+         -webkit-text-size-adjust: none;
+         }
+         a[href^=3Dtel] {
+         color: inherit;
+         text-decoration: none;
+         }
+         .mob-hide {
+         display:none !important; }
+         div, p, a, li, td { -webkit-text-size-adjust:none; }
+         td { text-decoration:none !important; }
+         a[x-apple-data-detectors] {
+         color: inherit !important;
+         text-decoration: none !important;
+         font-size: inherit !important;
+         font-family: inherit !important;
+         font-weight: inherit !important;
+         line-height: inherit !important;
+         }
+         @media all and (max-width: 600px) {
+         .table-main-gmail { /* Forces Gmail to display Desktop view */
+         width: 360px !important;
+         }
+         .table-body-gmail{
+             width: 300px !important;
+          }
+         .wd_5{width: 5px !important;}
+         .table-420
+         {
+         width: 300px !important;
+         }
+         .pdb_135{padding-bottom:72px !important;}
+         .pdb_124{padding-bottom:61px !important;}
+         .show {
+         display: block !important;
+         padding-bottom: 10px !important;
+         }
+         .wid-100-per {
+         width: 100% !important;
+         }
+         .pdlr_20{padding-left: 20px !important;padding-right: 20px !import=
+ant;}
+         .pdlr_10{padding-left: 10px !important;padding-right: 10px !import=
+ant;}
+         .pdlr_15{padding-left: 20px !important;padding-right: 20px !import=
+ant;}
+         .cid_pad {
+         padding-top: 9px !important;
+         padding-bottom: 10px !important;
+         }
+         .bordertop {
+         border-top: 1px solid #9AA0A6 !important;
+         border-bottom: 1px solid #9AA0A6 !important;
+         }
+         .border_none{border-top: 0px !important;}
+         .al-l {
+         text-align: left !important;
+         }
+         .pad_bot0{
+         padding-bottom: 0px !important;
+         }
+         .w90
+         {
+         width: 90% !important;
+         }
+         .w30
+         {
+         width: 20% !important;
+         }
+         .w60
+         {
+         width: 60% !important;
+         }
+           .widthclass{width: 320px !important;}
+         .pdlrtb_4{padding: 6px !important;}
+         .pdlr_3{padding-left:3px !important; padding-right:3px !important;=
+}
+         .w40{width: 40% !important}
+         .w60{width: 60% !important}
+         .pfl25{padding-left: 25px !important}
+         .pdl30{padding-left: 30px !important}
+           .pad_10{
+             padding-top: 10px !important;
+             padding-left: 10px !important;
+             padding-right: 10px !important;
+           }
+         }
+      </style>
+   </head>
+   <body style=3D"margin: 0 auto; padding:0px;" bgcolor=3D#F2F2F2>
+      <table role=3Dpresentation border=3D0 cellpadding=3D0 cellspacing=3D0=
+ width=3D100% align=3Dcenter>
+      <tr>
+         <td align=3Dcenter valign=3Dtop bgcolor=3D#F2F2F2 style=3Dpadding-=
+top:20px; class=3Dpad_10>
+            <!--Main content start-->
+            <!--[if !mso]><!-->
+            <table role=3Dpresentation border=3D0 cellpadding=3D0 cellspaci=
+ng=3D0 width=3D600 align=3Dcenter class=3Dtable-main-gmail style=3D"max-wid=
+th:600px; width:100%;">
+               <!--<![endif]-->
+               <!--[if (gte mso 9)|(IE)]>
+               <table role=3D"presentation" border=3D"0" cellpadding=3D"0" =
+cellspacing=3D"0" width=3D"600" align=3D"center">
+                  <![endif]-->
+                  <tbody>
+                     <tr>
+                        <td align=3Dcenter valign=3Dtop style=3D"background=
+-color: #ffffff;">
+                           <table role=3Dpresentation border=3D0 cellpaddin=
+g=3D0 cellspacing=3D0 width=3D100% align=3Dcenter>
+                              <tbody>
+                                 <!--preheader start-->
+   <tr>
+      <td align=3Dcenter valign=3Dtop style=3D"padding:40px 40px 0px;">
+         <table role=3Dpresentation border=3D0 cellpadding=3D0 cellspacing=
+=3D0 width=3D100% align=3Dcenter>
+            <tbody>
+               <tr>
+                 <td class=3Dshow aria-hidden=3Dtrue align=3Dleft valign=3D=
+top><a href=3D#><img style=3D"outline: none; text-decoration: none; display=
+:block;" src=3Dhttps://www.gstatic.com/gumdrop/files/google-play-commerce-l=
+ogo-transparent-w646px-h128px-2x.png width=3D162 height=3Dauto border=3D0 a=
+lt=3D""></a></td>
+               </tr>
+            </tbody>
+         </table>
+      </td>
+   </tr>
+                                 <!--preheader end-->
+                                 <!--body start-->
+                                 <tr>
+                                    <td align=3Dcenter valign=3Dtop>
+                                       <table role=3Dpresentation border=3D=
+0 cellpadding=3D0 cellspacing=3D0 width=3D520 align=3Dcenter class=3Dtable-=
+body-gmail>
+                                          <tbody>
+
+<tr>
+   <td height=3D30 align=3Dleft valign=3Dtop style=3D"mso-table-lspace:0pt;=
+ mso-table-rspace:0pt; mso-line-height-rule:exactly; line-height: 30px;">
+      <img src=3Dhttps://www.gstatic.com/gumdrop/files/spacer-11.gif width=
+=3D1 height=3D1 alt=3D"" style=3D"display: block;">
+   </td>
+</tr>
+
+<tr>
+   <td align=3Dleft valign=3Dtop style=3D"font-family: Roboto, Arial, Helve=
+tica, sans-serif; font-size:14px; color:#414347; line-height:21px; font-wei=
+ght:400;">On July 29, 2026, we=E2=80=99re making some changes to our Google=
+ Play Terms of Service. </td>
+</tr>
+
+<tr>
+   <td height=3D15 align=3Dleft valign=3Dtop style=3D"mso-table-lspace:0pt;=
+ mso-table-rspace:0pt; mso-line-height-rule:exactly; line-height: 15px;">
+      <img src=3Dhttps://www.gstatic.com/gumdrop/files/spacer-11.gif width=
+=3D1 height=3D1 alt=3D"" style=3D"display: block;">
+   </td>
+</tr>
+
+<tr>
+   <td align=3Dleft valign=3Dtop style=3D"font-family: Roboto, Arial, Helve=
+tica, sans-serif; font-size:14px; color:#414347; line-height:21px; font-wei=
+ght:400;">You can review the new terms <a href=3Dhttps://c.gle/AOPyDKRFSvwq=
+rR8ZPM_UJikMxz_6NKpoyjWvzmznZOUhylg__0dPKLuOKvDlRkEyrShZ_IVCqABA1EGm8_cg6Td=
+mfhmxjNkRWUDV0rsT6j-MkYVCKpexrf7YEP4DchuhSt23mJpH3CXVGp2IvT3ygWZCom09pEOOD4=
+2FBHUWCCyd4XsflladPw target=3D_blank style=3D"text-decoration: none; color:=
+ #1A73E8">here</a><span aria-hidden=3Dtrue>.</span> At a glance, here=E2=80=
+=99s what this update means for you: </td>
+</tr>
+
+<tr>
+   <td height=3D15 align=3Dleft valign=3Dtop style=3D"mso-table-lspace:0pt;=
+ mso-table-rspace:0pt; mso-line-height-rule:exactly; line-height: 15px;">
+      <img src=3Dhttps://www.gstatic.com/gumdrop/files/spacer-11.gif width=
+=3D1 height=3D1 alt=3D"" style=3D"display: block;">
+   </td>
+</tr>
+
+<tr>
+   <td align=3Dleft valign=3Dtop>
+      <table role=3Dpresentation cellpadding=3D0 cellspacing=3D0 border=3D0=
+>
+         <tr>
+            <td align=3Dleft valign=3Dtop aria-hidden=3Dtrue style=3D"font-=
+family: Roboto, Arial, Helvetica, sans-serif; font-size:14px; color:#414347=
+; line-height:21px; font-weight:400; width:30px; text-align: center;">
+               &bull;
+            </td>
+            <td align=3Dleft valign=3Dtop style=3D"font-family: Roboto, Ari=
+al, Helvetica, sans-serif; font-size:14px; color:#414347; line-height:21px;=
+ font-weight:400;">
+               <span style=3D"font-weight: 700;">Third-Party Fees:</span> W=
+e added language to clarify that you are responsible for any third-party fe=
+es you incur, including for installation and maintenance on your device of =
+Content and Google Play.
+            </td>
+         </tr>
+      </table>
+   </td>
+</tr>
+
+<tr>
+   <td height=3D15 align=3Dleft valign=3Dtop style=3D"mso-table-lspace:0pt;=
+ mso-table-rspace:0pt; mso-line-height-rule:exactly; line-height: 15px;">
+      <img src=3Dhttps://www.gstatic.com/gumdrop/files/spacer-11.gif width=
+=3D1 height=3D1 alt=3D"" style=3D"display: block;">
+   </td>
+</tr>
+
+<tr>
+   <td align=3Dleft valign=3Dtop>
+      <table role=3Dpresentation cellpadding=3D0 cellspacing=3D0 border=3D0=
+>
+         <tr>
+            <td align=3Dleft valign=3Dtop aria-hidden=3Dtrue style=3D"font-=
+family: Roboto, Arial, Helvetica, sans-serif; font-size:14px; color:#414347=
+; line-height:21px; font-weight:400; width:30px; text-align: center;">
+               &bull;
+            </td>
+            <td align=3Dleft valign=3Dtop style=3D"font-family: Roboto, Ari=
+al, Helvetica, sans-serif; font-size:14px; color:#414347; line-height:21px;=
+ font-weight:400;">
+               <span style=3D"font-weight: 700;">System Services:</span> We=
+ added language explaining that Google=E2=80=99s system services (which pro=
+vide services/updates on certified Android devices) may require a network c=
+onnection and may use your cellular data.
+            </td>
+         </tr>
+      </table>
+   </td>
+</tr>
+
+<tr>
+   <td height=3D15 align=3Dleft valign=3Dtop style=3D"mso-table-lspace:0pt;=
+ mso-table-rspace:0pt; mso-line-height-rule:exactly; line-height: 15px;">
+      <img src=3Dhttps://www.gstatic.com/gumdrop/files/spacer-11.gif width=
+=3D1 height=3D1 alt=3D"" style=3D"display: block;">
+   </td>
+</tr>
+
+<tr>
+   <td align=3Dleft valign=3Dtop>
+      <table role=3Dpresentation cellpadding=3D0 cellspacing=3D0 border=3D0=
+>
+         <tr>
+            <td align=3Dleft valign=3Dtop aria-hidden=3Dtrue style=3D"font-=
+family: Roboto, Arial, Helvetica, sans-serif; font-size:14px; color:#414347=
+; line-height:21px; font-weight:400; width:30px; text-align: center;">
+               &bull;
+            </td>
+            <td align=3Dleft valign=3Dtop style=3D"font-family: Roboto, Ari=
+al, Helvetica, sans-serif; font-size:14px; color:#414347; line-height:21px;=
+ font-weight:400;">
+               <span style=3D"font-weight: 700;">Account Sharing:</span> We=
+ added language to clarify that you are responsible for any issues with you=
+r account that result from you sharing your account details in violation of=
+ the terms.
+            </td>
+         </tr>
+      </table>
+   </td>
+</tr>
+
+<tr>
+   <td height=3D15 align=3Dleft valign=3Dtop style=3D"mso-table-lspace:0pt;=
+ mso-table-rspace:0pt; mso-line-height-rule:exactly; line-height: 15px;">
+      <img src=3Dhttps://www.gstatic.com/gumdrop/files/spacer-11.gif width=
+=3D1 height=3D1 alt=3D"" style=3D"display: block;">
+   </td>
+</tr>
+
+<tr>
+   <td align=3Dleft valign=3Dtop>
+      <table role=3Dpresentation cellpadding=3D0 cellspacing=3D0 border=3D0=
+>
+         <tr>
+            <td align=3Dleft valign=3Dtop aria-hidden=3Dtrue style=3D"font-=
+family: Roboto, Arial, Helvetica, sans-serif; font-size:14px; color:#414347=
+; line-height:21px; font-weight:400; width:30px; text-align: center;">
+               &bull;
+            </td>
+            <td align=3Dleft valign=3Dtop style=3D"font-family: Roboto, Ari=
+al, Helvetica, sans-serif; font-size:14px; color:#414347; line-height:21px;=
+ font-weight:400;">
+               <span style=3D"font-weight: 700;">Subscription Management:</=
+span> We added language explaining that you remain responsible for balances=
+ in your Play account if we are unable to charge your designated payment me=
+thod.
+            </td>
+         </tr>
+      </table>
+   </td>
+</tr>
+
+<tr>
+   <td height=3D15 align=3Dleft valign=3Dtop style=3D"mso-table-lspace:0pt;=
+ mso-table-rspace:0pt; mso-line-height-rule:exactly; line-height: 15px;">
+      <img src=3Dhttps://www.gstatic.com/gumdrop/files/spacer-11.gif width=
+=3D1 height=3D1 alt=3D"" style=3D"display: block;">
+   </td>
+</tr>
+
+<tr>
+   <td align=3Dleft valign=3Dtop style=3D"font-family: Roboto, Arial, Helve=
+tica, sans-serif; font-size:14px; color:#414347; line-height:21px; font-wei=
+ght:400;">If you use Family Link to manage a Google Account for someone els=
+e, please take some time to talk to them about these changes. </td>
+</tr>
+
+<tr>
+   <td height=3D15 align=3Dleft valign=3Dtop style=3D"mso-table-lspace:0pt;=
+ mso-table-rspace:0pt; mso-line-height-rule:exactly; line-height: 15px;">
+      <img src=3Dhttps://www.gstatic.com/gumdrop/files/spacer-11.gif width=
+=3D1 height=3D1 alt=3D"" style=3D"display: block;">
+   </td>
+</tr>
+
+<tr>
+   <td align=3Dleft valign=3Dtop style=3D"font-family: Roboto, Arial, Helve=
+tica, sans-serif; font-size:14px; color:#414347; line-height:21px; font-wei=
+ght:400;">Thank you for using Google Play! </td>
+</tr>
+
+                                          </tbody>
+                                       </table>
+                                    </td>
+                                 </tr>
+                                 <!-- Colorful Ribbon -->
+                                 <tr>
+                                    <td align=3Dright valign=3Dtop style=3D=
+"padding-top: 34px;">
+                                       <table role=3Dpresentation cellspaci=
+ng=3D0 cellpadding=3D0 align=3Dright>
+                                          <tbody>
+                                             <tr>
+                                                <td align=3Dright valign=3D=
+top width=3D136 height=3D5 style=3Dline-height:5px;><img src=3Dhttps://www.=
+gstatic.com/gumdrop/files/google-footer-ribbon-2x-20135034.png width=3D136 =
+height=3D5 border=3D0 alt=3D"" style=3Ddisplay:block;></td>
+                                                <td class=3Dwidth30 width=
+=3D34 height=3D5 style=3Dline-height:5px;><img src=3Dhttps://www.gstatic.co=
+m/gumdrop/files/spacer-11.gif width=3D1 height=3D1 border=3D0 alt=3D"" styl=
+e=3Ddisplay:block;></td>
+                                             </tr>
+                                          </tbody>
+                                       </table>
+                                    </td>
+                                 </tr>
+                                 <!--body end-->
+                              </tbody>
+                           </table>
+                        </td>
+                     </tr>
+                     <!--footer start-->
+   <!--footer start-->
+   <tr>
+      <td align=3Dcenter valign=3Dtop style=3D"padding:55px 30px 25px;">
+         <table role=3Dpresentation border=3D0 cellpadding=3D0 cellspacing=
+=3D0 width=3D100% align=3Dcenter>
+            <tbody>
+               <tr>
+                  <td align=3Dcenter valign=3Dtop style=3D"font-family: Rob=
+oto, Helvetica, Arial, sans-serif; color: #5F6368; line-height: 22px; font-=
+size: 14px; letter-spacing: 0.25px;"><a style=3D"text-decoration: none; poi=
+nter-events: none; cursor: default; color: #5F6368;font-family: Roboto, Hel=
+vetica, Arial, sans-serif;">Google LLC, 1600 Amphitheatre Parkway, Mountain=
+ View, CA 94043, USA</a></td>
+               </tr>
+             =20
+               <tr>
+                  <td align=3Dcenter valign=3Dtop style=3D"font-family: Rob=
+oto, Helvetica, Arial, sans-serif; color: #5F6368; line-height: 22px; font-=
+size: 14px; letter-spacing: 0.25px; padding-top: 25px;"><a style=3D"text-de=
+coration: none; pointer-events: none; cursor: default; color: #5F6368;font-=
+family: Roboto, Helvetica, Arial, sans-serif;">&copy; 2026 Google LLC, 1600=
+ Amphitheatre Parkway, Mountain View, CA 94043, USA</a></td>
+               </tr>
+                           <tr>
+                              <td align=3Dcenter valign=3Dtop style=3D"font=
+-family: Roboto, Helvetica, Arial, sans-serif; color: #5F6368; line-height:=
+ 18px; font-size: 12px; letter-spacing: 0.25px; padding-top: 25px;">
+                                 You have received this mandatory email ser=
+vice announcement to update you about important changes to your Play produc=
+t or account.
+                              </td>
+                           </tr>
+                        <!-- More nested footer content as needed -->
+            </tbody>
+         </table>
+      </td>
+   </tr>
+   <!--footer end-->
+                    <!--footer end-->
+                  </tbody>
+               </table>
+               <!--Main content end-->
+               </td>
+               </tr>
+            </table>
+   </body>
+</html>
+
+--000000000000527ace0656121852--

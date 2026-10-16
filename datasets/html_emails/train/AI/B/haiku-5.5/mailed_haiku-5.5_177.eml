@@ -1,0 +1,132 @@
+From: Tessera Cloud <noreply@tessera-cloud.io>
+To: customer@example.com
+Subject: Your password was changed
+Date: Tue, 06 Oct 2026 14:42:10 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html xmlns=3D"http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8"/>
+<meta name=3D"viewport" content=3D"width=3Ddevice-width,initial-scale=3D1"/>
+<title>Your password was changed</title>
+<style type=3D"text/css">
+body { margin:0; padding:0; -webkit-text-size-adjust:100%; background-color:#=
+ffffff; }
+table, td { border-collapse:collapse; }
+a { color:#2B6CB0; }
+@media only screen and (max-width:480px) {
+  .container { width:100% !important; }
+  .pad { padding-left:20px !important; padding-right:20px !important; }
+}
+</style>
+</head>
+<body style=3D"margin:0; padding:0; background-color:#ffffff; font-family:'Se=
+goe UI',Helvetica,Arial,sans-serif; color:#1A202C;">
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" border=3D"0">
+  <tr>
+    <td align=3D"center" style=3D"padding:24px 0;">
+      <table role=3D"presentation" class=3D"container" width=3D"560" cellpadd=
+ing=3D"0" cellspacing=3D"0" border=3D"0" style=3D"width:560px;">
+        <tr>
+          <td class=3D"pad" style=3D"padding:8px 24px 16px 24px; border-botto=
+m:2px solid #1B365D;">
+            <span style=3D"font-size:18px; font-weight:bold; color:#1B365D;">=
+&#9670; Tessera Cloud</span>
+          </td>
+        </tr>
+        <tr>
+          <td class=3D"pad" style=3D"padding:28px 24px 8px 24px;">
+            <p style=3D"margin:0 0 16px 0; font-size:16px; line-height:24px;"=
+>Hello,</p>
+            <p style=3D"margin:0 0 16px 0; font-size:16px; line-height:24px;"=
+>The password for your Tessera Cloud account <strong>(j.morrow@example.com)</=
+strong> was changed on <strong>6 October 2026 at 14:41 UTC</strong>.</p>
+            <p style=3D"margin:0 0 16px 0; font-size:16px; line-height:24px;"=
+>If you made this change, no further action is needed.</p>
+          </td>
+        </tr>
+        <tr>
+          <td class=3D"pad" style=3D"padding:8px 24px 16px 24px;">
+            <table role=3D"presentation" width=3D"100%" cellpadding=3D"10" ce=
+llspacing=3D"0" border=3D"0" style=3D"background-color:#F7F9FC; border:1px so=
+lid #E2E8F0; border-radius:4px;">
+              <tr>
+                <td style=3D"font-size:14px; line-height:22px; color:#4A5568;=
+">
+                  <strong style=3D"color:#1A202C;">Change details</strong><br=
+/>
+                  Device: Chrome on Windows 11<br/>
+                  Location: Lisbon, Portugal (approximate)<br/>
+                  IP address: 185.23.114.90
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td class=3D"pad" style=3D"padding:8px 24px 20px 24px;">
+            <p style=3D"margin:0 0 16px 0; font-size:16px; line-height:24px;"=
+>If you did <strong>not</strong> change your password, secure your account ri=
+ght away:</p>
+            <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" =
+border=3D"0">
+              <tr>
+                <td bgcolor=3D"#1B365D" style=3D"border-radius:4px;">
+                  <a href=3D"https://u60574353.ct.sendgrid.net/ls/click?upn=
+=3DOdJNdV_og3qeetaongGlsU0fLYaruOfvdpnPRuYk-rr-fqWpqVq4-ZaGfx5oBbobgISsRHebBU=
+oBJO_XKM46tXjkZk0HXWYBx33Ckr46WtLVMOlY3x2CR4PLLQwMdSIo0zzpHwoN7wEeyu5gPQMJbv-=
+LlwGCtaQud8bHtX3mFW71yNUqPsOa" style=3D"display:inline-block; padding:12px 22=
+px; font-size:15px; font-weight:600; color:#ffffff; text-decoration:none;">Re=
+view account security</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td class=3D"pad" style=3D"padding:24px 24px 8px 24px; border-top:1=
+px solid #E2E8F0;">
+            <p style=3D"margin:0 0 8px 0; font-size:13px; line-height:20px; c=
+olor:#718096;">This is an automated security message. Please do not reply to =
+this address.</p>
+            <p style=3D"margin:0; font-size:13px; line-height:20px; color:#71=
+8096;">Need help? Visit <a href=3D"https://u60574353.ct.sendgrid.net/ls/click=
+?upn=3DAmtdoDv9YRVZPujl8-cbvohOBcFgWNpW_cvkMxh7yJamc76rSbqpfRBh3aIzslFVyIlp9s=
+7IwyDk7S3iy3zooUWSUMj6hRR_YEHp3xVCo2IdwA5DBgIV7Jmq2cF89dQHtOCk8dq_7-wm6-t6tXR=
+bgAkvAVKD31uODW-oAsBQzasjRRSxtBDn" style=3D"color:#2B6CB0;">our support cente=
+r</a>.</p>
+          </td>
+        </tr>
+        <tr>
+          <td class=3D"pad" style=3D"padding:12px 24px 24px 24px;">
+            <p style=3D"margin:0; font-size:12px; line-height:18px; color:#A0=
+AEC0;">Tessera Cloud Ltd, 22 River Street, Dublin 2, Ireland</p>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" border=3D"0"><tr><td align=3D"center" style=3D"padding:20px;font-family:Ar=
+ial,sans-serif;font-size:11px;line-height:150%;color:#8a8a8a">You received th=
+is email because you subscribed to tesseracloud.<br><a href=3D"https://u60574=
+353.ct.sendgrid.net/ls/click?upn=3DRkeTlQf99qumgo4bQgfgCmmCqeDZcYdyD_JZjvZa5q=
+h8FKL2WaoguBkE4hIIZaa_kGvBQuhw-AgN-eQPfnMJCamni2-dSnrjh8OFPzTLvF2VA9SVHmqwXNx=
+NkIQZoLZPRG4CEbk2pw8sMxWqkiPc5p1qAsp-okJW7OAelO-hQT5enJFcs4Y5" style=3D"color=
+:#8a8a8a">Unsubscribe</a> | <a href=3D"https://u60574353.ct.sendgrid.net/ls/c=
+lick?upn=3DpqJJbJsCqGvdfQIkeLq708YLr0FDApzuT1xkw7JkNbQVm3q77tiZp1CJ1l6NYG5xh8=
+Qth_R8cIXJz7kOAhy-1yo-Jn06GCnspx6tS16CL_Oyn9Lk2G7RWcnQ7VJnV62pHtxDJrvh42qtFPD=
+JwtpCt1__BvPXgFK_TVFMHEtfmGbKUj46cn-j" style=3D"color:#8a8a8a">Manage prefere=
+nces</a></td></tr></table><img src=3D"https://u60574353.ct.sendgrid.net/wf/op=
+en?upn=3DSKHOgVFXqE3b41u3D4KcWP3G0UriQ9sKQWYPJ2KB8Ba4aaJY01hUur0nrM-ozcQuaYId=
+ik5bY3DOLnculpHdlOOnZ-yBD6aLyO0Ex88gBZiCt_RrO728SxZIF4_-RrRMqm6lp1IQvWBNLOfPB=
+7UIhJRpiGobka7vWcSN5mz_yqWW2Vjz8ayI_CnxQJ_f_SmL_1_NhhtZ-Gm1d6ElUfI8rRUX1nxv" =
+width=3D"1" height=3D"1" border=3D"0" alt=3D"" style=3D"height:1px !important=
+;width:1px !important;border-width:0 !important;margin:0 !important;padding:0=
+ !important"></body>
+</html>

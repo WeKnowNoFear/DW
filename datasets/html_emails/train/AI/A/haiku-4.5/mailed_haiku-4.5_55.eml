@@ -1,0 +1,167 @@
+From: =?unknown-8bit?b?0KTQuNC90LfQvtGA?= <noreply@finzor.ru>
+To: user@example.com
+Subject: =?unknown-8bit?b?0JLQsNGIINC60L7QtCDQv9C+0LTRgtCy0LXRgNC20LTQtdC9?=
+ =?unknown-8bit?b?0LjRjzo=?= 731905
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"ru">
+<head>
+    <meta charset=3D"UTF-8">
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D=
+1.0">
+    <title>=D0=9A=D0=BE=D0=B4 =D0=BF=D0=BE=D0=B4=D1=82=D0=B2=D0=B5=D1=80=D0=
+=B6=D0=B4=D0=B5=D0=BD=D0=B8=D1=8F</title>
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; background: linear=
+-gradient(135deg, #667eea 0%, #764ba2 100%); margin: 0; padding: 20px; }
+        .container { max-width: 500px; margin: 0 auto; background-color: #fff=
+fff; border-radius: 8px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0=
+,0.2); }
+        .header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100=
+%); padding: 30px; text-align: center; color: white; }
+        .header h1 { margin: 0; font-size: 24px; font-weight: bold; }
+        .content { padding: 40px; text-align: center; }
+        .greeting { font-size: 16px; color: #333; margin-bottom: 30px; }
+        .code-section { margin: 40px 0; }
+        .code-label { color: #666; font-size: 12px; text-transform: uppercase=
+; letter-spacing: 2px; margin-bottom: 10px; }
+        .code-display { background: linear-gradient(135deg, #f0f4ff 0%, #f5f1=
+ff 100%); border: 2px solid #667eea; border-radius: 8px; padding: 20px; }
+        .code { font-size: 48px; font-weight: bold; letter-spacing: 8px; colo=
+r: #667eea; font-family: 'Courier New', monospace; }
+        .code-info { color: #666; font-size: 13px; margin-top: 20px; line-hei=
+ght: 1.6; }
+        .warning { background-color: #fef3c7; border-left: 4px solid #f59e0b;=
+ padding: 15px; margin: 20px 0; border-radius: 4px; color: #92400e; font-size=
+: 14px; }
+        .timer { background-color: #ffe0e0; border: 1px solid #feca93; paddin=
+g: 12px; border-radius: 4px; margin: 20px 0; font-weight: bold; color: #dc262=
+6; }
+        .security-tips { background-color: #ecfdf5; border-left: 4px solid #1=
+0b981; padding: 15px; margin: 20px 0; border-radius: 4px; }
+        .security-tips strong { color: #047857; }
+        .security-tips ul { margin: 10px 0; padding-left: 20px; }
+        .security-tips li { color: #065f46; font-size: 13px; margin: 5px 0; }
+        .footer-text { color: #999; font-size: 12px; margin-top: 30px; line-h=
+eight: 1.6; }
+        .footer { background-color: #f9fafb; padding: 20px; text-align: cente=
+r; font-size: 11px; color: #999; border-top: 1px solid #e5e7eb; }
+    </style>
+</head>
+<body>
+    <div class=3D"container">
+        <div class=3D"header">
+            <h1>=F0=9F=94=90 =D0=A4=D0=B8=D0=BD=D0=B7=D0=BE=D1=80</h1>
+        </div>
+
+        <div class=3D"content">
+            <div class=3D"greeting">
+                <p>=D0=97=D0=B4=D1=80=D0=B0=D0=B2=D1=81=D1=82=D0=B2=D1=83=D0=
+=B9=D1=82=D0=B5!</p>
+                <p>=D0=92=D1=8B =D0=B7=D0=B0=D0=BF=D1=80=D0=BE=D1=81=D0=B8=D0=
+=BB=D0=B8 =D0=B2=D1=85=D0=BE=D0=B4 =D0=B2 =D0=BF=D1=80=D0=B8=D0=BB=D0=BE=D0=
+=B6=D0=B5=D0=BD=D0=B8=D0=B5 =D0=A4=D0=B8=D0=BD=D0=B7=D0=BE=D1=80</p>
+            </div>
+
+            <div class=3D"code-section">
+                <div class=3D"code-label">=D0=92=D0=B0=D1=88 =D0=BA=D0=BE=D0=
+=B4 =D0=BF=D0=BE=D0=B4=D1=82=D0=B2=D0=B5=D1=80=D0=B6=D0=B4=D0=B5=D0=BD=D0=B8=
+=D1=8F</div>
+                <div class=3D"code-display">
+                    <div class=3D"code">731905</div>
+                </div>
+                <div class=3D"code-info">
+                    =D0=92=D0=B2=D0=B5=D0=B4=D0=B8=D1=82=D0=B5 =D1=8D=D1=82=
+=D0=BE=D1=82 =D0=BA=D0=BE=D0=B4 =D0=B2 =D0=BF=D1=80=D0=B8=D0=BB=D0=BE=D0=B6=
+=D0=B5=D0=BD=D0=B8=D0=B5, =D1=87=D1=82=D0=BE=D0=B1=D1=8B =D0=BF=D0=BE=D0=B4=
+=D1=82=D0=B2=D0=B5=D1=80=D0=B4=D0=B8=D1=82=D1=8C =D0=B2=D1=85=D0=BE=D0=B4
+                </div>
+            </div>
+
+            <div class=3D"timer">
+                =E2=8F=B1=EF=B8=8F =D0=AD=D1=82=D0=BE=D1=82 =D0=BA=D0=BE=D0=
+=B4 =D0=B4=D0=B5=D0=B9=D1=81=D1=82=D0=B2=D1=83=D0=B5=D1=82 5 =D0=BC=D0=B8=D0=
+=BD=D1=83=D1=82
+            </div>
+
+            <div class=3D"security-tips">
+                <strong>=F0=9F=92=A1 =D0=A1=D0=BE=D0=B2=D0=B5=D1=82=D1=8B =D0=
+=B1=D0=B5=D0=B7=D0=BE=D0=BF=D0=B0=D1=81=D0=BD=D0=BE=D1=81=D1=82=D0=B8:</stron=
+g>
+                <ul>
+                    <li>=D0=9D=D0=B8=D0=BA=D0=BE=D0=B3=D0=B4=D0=B0 =D0=BD=D0=
+=B5 =D0=B4=D0=B5=D0=BB=D0=B8=D1=82=D0=B5=D1=81=D1=8C =D1=8D=D1=82=D0=B8=D0=BC=
+ =D0=BA=D0=BE=D0=B4=D0=BE=D0=BC =D0=BD=D0=B8 =D1=81 =D0=BA=D0=B5=D0=BC</li>
+                    <li>=D0=A1=D0=BE=D1=82=D1=80=D1=83=D0=B4=D0=BD=D0=B8=D0=
+=BA=D0=B8 =D0=A4=D0=B8=D0=BD=D0=B7=D0=BE=D1=80 =D0=BD=D0=B8=D0=BA=D0=BE=D0=B3=
+=D0=B4=D0=B0 =D0=BD=D0=B5 =D0=B7=D0=B0=D0=BF=D1=80=D0=BE=D1=81=D1=8F=D1=82 =
+=D1=83 =D0=B2=D0=B0=D1=81 =D1=8D=D1=82=D0=BE=D1=82 =D0=BA=D0=BE=D0=B4</li>
+                    <li>=D0=9F=D1=80=D0=BE=D0=B2=D0=B5=D1=80=D1=8C=D1=82=D0=
+=B5, =D1=87=D1=82=D0=BE =D0=B2=D1=8B =D0=B2=D1=85=D0=BE=D0=B4=D0=B8=D1=82=D0=
+=B5 =D0=BD=D0=B0 =D0=BE=D1=84=D0=B8=D1=86=D0=B8=D0=B0=D0=BB=D1=8C=D0=BD=D1=8B=
+=D0=B9 =D1=81=D0=B0=D0=B9=D1=82 finzor.ru</li>
+                </ul>
+            </div>
+
+            <div class=3D"warning">
+                =E2=9A=A0=EF=B8=8F =D0=95=D1=81=D0=BB=D0=B8 =D1=8D=D1=82=D0=
+=BE =D0=B1=D1=8B=D0=BB=D0=B8 =D0=BD=D0=B5 =D0=B2=D1=8B, =D0=BF=D1=80=D0=BE=D0=
+=B2=D0=B5=D1=80=D1=8C=D1=82=D0=B5 =D0=B1=D0=B5=D0=B7=D0=BE=D0=BF=D0=B0=D1=81=
+=D0=BD=D0=BE=D1=81=D1=82=D1=8C =D1=81=D0=B2=D0=BE=D0=B5=D0=B3=D0=BE =D0=B0=D0=
+=BA=D0=BA=D0=B0=D1=83=D0=BD=D1=82=D0=B0 =D0=B2 =D0=BD=D0=B0=D1=81=D1=82=D1=80=
+=D0=BE=D0=B9=D0=BA=D0=B0=D1=85 =D0=B8=D0=BB=D0=B8 =D1=81=D0=B2=D1=8F=D0=B6=D0=
+=B8=D1=82=D0=B5=D1=81=D1=8C =D1=81 =D0=BF=D0=BE=D0=B4=D0=B4=D0=B5=D1=80=D0=B6=
+=D0=BA=D0=BE=D0=B9.
+            </div>
+
+            <div class=3D"footer-text">
+                <p>=D0=AD=D1=82=D0=BE =D0=BF=D0=B8=D1=81=D1=8C=D0=BC=D0=BE =
+=D0=BE=D1=82=D0=BF=D1=80=D0=B0=D0=B2=D0=BB=D0=B5=D0=BD=D0=BE =D0=B0=D0=B2=D1=
+=82=D0=BE=D0=BC=D0=B0=D1=82=D0=B8=D1=87=D0=B5=D1=81=D0=BA=D0=B8, =D0=BF=D0=BE=
+=D0=B6=D0=B0=D0=BB=D1=83=D0=B9=D1=81=D1=82=D0=B0, =D0=BD=D0=B5 =D0=BE=D1=82=
+=D0=B2=D0=B5=D1=87=D0=B0=D0=B9=D1=82=D0=B5 =D0=BD=D0=B0 =D0=BD=D0=B5=D0=B3=D0=
+=BE.</p>
+                <p>=D0=92=D0=BE=D0=BF=D1=80=D0=BE=D1=81=D1=8B? <a href=3D"htt=
+ps://u76891534.ct.sendgrid.net/ls/click?upn=3DV8sXhZJ4wyZ9tIGe5eogRKScW_3jCqd=
+0M6yu3J71y1mLdhXRn0Im6iImjvCZOfREQL0ErELeJE1mu-TrbrPl2KoL_xmnl6UJNpGiAo61__NJ=
+WWiZ75zFVPWhKNi61Ng7VKP8452k_KBY-cPOMoHlRd1_AeliMxzER4gpxSnWoEh3lG-E7BYD" sty=
+le=3D"color: #667eea; text-decoration: none;">=D0=A1=D0=B2=D1=8F=D0=B6=D0=B8=
+=D1=82=D0=B5=D1=81=D1=8C =D1=81 =D0=BF=D0=BE=D0=B4=D0=B4=D0=B5=D1=80=D0=B6=D0=
+=BA=D0=BE=D0=B9</a></p>
+            </div>
+        </div>
+
+        <div class=3D"footer">
+            <p>=C2=A9 2026 =D0=9E=D0=9E=D0=9E =C2=AB=D0=A4=D0=B8=D0=BD=D0=B7=
+=D0=BE=D1=80=C2=BB. =D0=92=D1=81=D0=B5 =D0=BF=D1=80=D0=B0=D0=B2=D0=B0 =D0=B7=
+=D0=B0=D1=89=D0=B8=D1=89=D0=B5=D0=BD=D1=8B.</p>
+            <p><a href=3D"https://u76891534.ct.sendgrid.net/ls/click?upn=3DMX=
+ueCpXGJwTlnzzl1vWBt-aEBaNng-UMoi2Jy9Y-gYkhWWFTFH6YyhhHcfd7tW_uPZhQNMpY_9pBNZ9=
+puIYCaIxrVpvneVCrDf7Etw195fGjTumWcQLQKmfxg7zTY-KilPGIdD7plT9kROWkH1SVG1gVokry=
+bpdJhZpnuI9ZCdAtcKP3mQ5m" style=3D"color: #667eea; text-decoration: none;">fi=
+nzor.ru</a></p>
+        </div>
+    </div>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" border=3D"0"><tr><td align=3D"center" style=3D"padding:20px;font-family:Ar=
+ial,sans-serif;font-size:11px;line-height:150%;color:#8a8a8a">You received th=
+is email because you subscribed to finzor.<br><a href=3D"https://u76891534.ct=
+.sendgrid.net/ls/click?upn=3DabMGAMD7ylUfkkPpmQCe-deEOM5HT0zUSDGi1J8ZJ0o1qo7Y=
+q765SM-o7jE7PrOfNnsj-ueqoZGArge48p4nYTI0bGYYDBiOXWgcZ1ot8DITdVS5UTKsAZZv2eSEn=
+68lyXnJGO_Vqmoz0ZBvpxIBSVgEWKvsI38pisQVXC4lhVSR1yFVxRY4" style=3D"color:#8a8a=
+8a">Unsubscribe</a> | <a href=3D"https://u76891534.ct.sendgrid.net/ls/click?u=
+pn=3DHv7aHC-qGFEkTUy50cNThVVj3VgVWclKrk7Fr26d_BLWMe_wGqHfnOC6tQ-Av4K9YHdbkv1J=
+35HkXfy7Z2SZhc3vrrXtCs9h0-GWS5gpYOXDfEntA1gYXIl5m7IQ3RAi6_j3H4t2sGrPHBgnTlHTH=
+nWpuTyisJ-64Yx_F02E9n6DJWXx8ewh" style=3D"color:#8a8a8a">Manage preferences</=
+a></td></tr></table><img src=3D"https://u76891534.ct.sendgrid.net/wf/open?upn=
+=3DoDvW3X73sRwv9HuqcbopYSWQRo1wmzJD0XIN886VyqCcrFCUs_uMgM5zhS7js7X5a2b4QBkJRl=
+mIVkpCzUWK7fZmvCSh08coPSFU-WddII6_5kiZTiKo5HbJm2_uAA1ZVBaT_YkIVa1B_Et1ZVT5b4w=
+hFKuLnrayXUfYlBsUY0SW3GQaAYYWerKGnrUye00gHQJCGsusm-_xeBnBLbY_Kdwv3RmU" width=
+=3D"1" height=3D"1" border=3D"0" alt=3D"" style=3D"height:1px !important;widt=
+h:1px !important;border-width:0 !important;margin:0 !important;padding:0 !imp=
+ortant"></body>
+</html>

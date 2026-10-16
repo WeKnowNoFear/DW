@@ -1,0 +1,416 @@
+Delivered-To: sasacuvahin@gmail.com
+Received: by 2002:a05:6020:d2c1:b0:261:e4f5:cde1 with SMTP id g1csp2977304wdv;
+        Tue, 28 Feb 2023 06:10:58 -0800 (PST)
+X-Google-Smtp-Source: AK7set8jNAeHc98XLGsAl2M+eDRAjIZf9NDwqCYAAIxmlDJoaeg/3WuLhanrSCGJTD+j5OlGHCGD
+X-Received: by 2002:a17:903:28cd:b0:19c:f1bd:e91b with SMTP id kv13-20020a17090328cd00b0019cf1bde91bmr2195001plb.36.1677593458589;
+        Tue, 28 Feb 2023 06:10:58 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1677593458; cv=none;
+        d=google.com; s=arc-20160816;
+        b=HeT71HDEyYL5bjlOBqDW5x1RpqCoTb+ZvrJ48y9k8PntcelW1LLh3G5Qv9nkW6SDll
+         Gqrr1l6A+1IQZ7CSi4ZUhlApzb1K7aZp8vt5HF/K0T4SBu2SCpwfQzEQ2/4/m2MD1rQR
+         P3EYdXDuPyBei/1g3uumra+M8KfmcNjmsVsK6lPgwpvuyph1RfOlpR/8JE8EUd1KIcv/
+         AvzHPQyRZATM4cPuIiwtwHKFNVd12urpgqyA0k7a2jXiZA9JXPBVMsNSvqih9LaTeehW
+         TzJDln2TkQUZbHhlkNrr/2Bb3JKIW0Gwb6i/Rzlfn3bTT8aQ13h8y9ynP/odOfInp4qj
+         jyFw==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20160816;
+        h=feedback-id:date:message-id:content-transfer-encoding:mime-version
+         :subject:to:from:dkim-signature:dkim-signature;
+        bh=8kXBaEOg7Gr+fNgGRiQ6tF12ZPCwPXVLeXXKGcr7IXw=;
+        b=sls0CQQGMsfaRmFD2EgVIcs/giOWxGl+LadoXIGP1MKFleLFiyEVgnQH2KSnrUVA5g
+         kY8vfzg26YniYgiow0HYdbedOdAmB9bcbER7ifjmCo21bZmknzZ75X57yEL/tEKbkk+f
+         2yR70FGoP6Swlk0QSJAhN6wlAuy6diSt/KB6wIMGll83fe2iwSwlXYJseYEAfcbKYuF2
+         w3WePa2d+B6rGcSRBxgwc/lKojL/02ixl0BVLzyVf3L2uiS2lsuATdpTF8MAzT4Dw+tY
+         SDvHEJfhn7rIx2mJ2EybTL+jvntU6IjQLi833PSok1fZ88C3ahyqXZbo5CFBsCo5MVdy
+         Af1g==
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@twitch.tv header.s=uder6jfl2ivm6ra4d56gtvzkfaq2gr2v header.b="B9ae/KkH";
+       dkim=pass header.i=@amazonses.com header.s=gdwg2y3kokkkj5a55z2ilkup5wp5hhxx header.b=cZirPX94;
+       spf=pass (google.com: domain of 01010186985cb53d-47809f01-151f-49af-bff7-7c4ae74ead7f-000000@bounce-west.twitch.tv designates 54.240.26.49 as permitted sender) smtp.mailfrom=01010186985cb53d-47809f01-151f-49af-bff7-7c4ae74ead7f-000000@bounce-west.twitch.tv;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=twitch.tv
+Return-Path: <01010186985cb53d-47809f01-151f-49af-bff7-7c4ae74ead7f-000000@bounce-west.twitch.tv>
+Received: from a26-49.smtp-out.us-west-2.amazonses.com (a26-49.smtp-out.us-west-2.amazonses.com. [54.240.26.49])
+        by mx.google.com with ESMTPS id h8-20020a170902ac8800b0018948b0082fsi10341946plr.244.2023.02.28.06.10.58
+        for <sasacuvahin@gmail.com>
+        (version=TLS1_2 cipher=ECDHE-ECDSA-AES128-GCM-SHA256 bits=128/128);
+        Tue, 28 Feb 2023 06:10:58 -0800 (PST)
+Received-SPF: pass (google.com: domain of 01010186985cb53d-47809f01-151f-49af-bff7-7c4ae74ead7f-000000@bounce-west.twitch.tv designates 54.240.26.49 as permitted sender) client-ip=54.240.26.49;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@twitch.tv header.s=uder6jfl2ivm6ra4d56gtvzkfaq2gr2v header.b="B9ae/KkH";
+       dkim=pass header.i=@amazonses.com header.s=gdwg2y3kokkkj5a55z2ilkup5wp5hhxx header.b=cZirPX94;
+       spf=pass (google.com: domain of 01010186985cb53d-47809f01-151f-49af-bff7-7c4ae74ead7f-000000@bounce-west.twitch.tv designates 54.240.26.49 as permitted sender) smtp.mailfrom=01010186985cb53d-47809f01-151f-49af-bff7-7c4ae74ead7f-000000@bounce-west.twitch.tv;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=twitch.tv
+DKIM-Signature: v=1; a=rsa-sha256; q=dns/txt; c=relaxed/simple;
+	s=uder6jfl2ivm6ra4d56gtvzkfaq2gr2v; d=twitch.tv; t=1677593458;
+	h=From:To:Subject:MIME-Version:Content-Type:Content-Transfer-Encoding:Message-ID:Date;
+	bh=8kXBaEOg7Gr+fNgGRiQ6tF12ZPCwPXVLeXXKGcr7IXw=;
+	b=B9ae/KkH4tbENesLdJ1uQVUawVJGKACM6avifGIU0GWlLetZ+3y7b462bi6EDDUS
+	gUPjehf97SJv24x7S7oE2EJgzT1+8gJ4D4kIQFYz1XJ9dAiI3LFjpiCegOgF8StVolO
+	Hj1DJuqk4DbnZ2KZ46vXpWcH7LkfHn5MfItPjzlc=
+DKIM-Signature: v=1; a=rsa-sha256; q=dns/txt; c=relaxed/simple;
+	s=gdwg2y3kokkkj5a55z2ilkup5wp5hhxx; d=amazonses.com; t=1677593458;
+	h=From:To:Subject:MIME-Version:Content-Type:Content-Transfer-Encoding:Message-ID:Date:Feedback-ID;
+	bh=8kXBaEOg7Gr+fNgGRiQ6tF12ZPCwPXVLeXXKGcr7IXw=;
+	b=cZirPX94YQg4wnt3ZFktx4LXoBWWHvugVBEgYgg/uWpzu7xPk2FYUxwjkmSkaiRR
+	8CskPNdPuq++A9ayZi0ZvUF0ey2PB/0ZQb+f8J/zk4ptsYTPoxO0bbDS95Fv3/rKynz
+	vkS851Chu3RsPb12ZMzAjdQIk+AhwF6s89GhYAdI=
+From: Twitch <no-reply@twitch.tv>
+To: sasacuvahin@gmail.com
+Subject: =?UTF-8?Q?Symfuhny_=D0=B2=D0=B5?=
+ =?UTF-8?Q?=D0=B4=D0=B5=D1=82_=D1=82=D1=80=D0=B0=D0=BD=D1=81=D0=BB=D1=8F?=
+ =?UTF-8?Q?=D1=86=D0=B8=D1=8E:_RPK_FINALLY_NERFED?=
+MIME-Version: 1.0
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+Message-ID: <01010186985cb53d-47809f01-151f-49af-bff7-7c4ae74ead7f-000000@us-west-2.amazonses.com>
+Date: Tue, 28 Feb 2023 14:10:57 +0000
+Feedback-ID: 1.us-west-2.6if1qLlyPRc8dOFaAhyZ7qPPGGxp441EVJenuzKlcvQ=:AmazonSES
+X-SES-Outgoing: 2023.02.28-54.240.26.49
+
+<!doctype html><html xmlns=3Dhttp://www.w3.org/1999/xhtml style=3D"backgrou=
+nd-color: #efeef1"><head><base target=3D=E2=80=9C_blank=E2=80=9D><meta char=
+set=3Dutf-8><meta name=3Dviewport content=3D"width=3Ddevice-width"></head><=
+body><div class=3Dpreview-text style=3Ddisplay:none;font-size:1px;color:#33=
+3333;line-height:1px;max-height:0px;max-width:0px;opacity:0;overflow:hidden=
+>Symfuhny =D0=B2=D0=B5=D0=B4=D0=B5=D1=82 =D1=82=D1=80=D0=B0=D0=BD=D1=81=D0=
+=BB=D1=8F=D1=86=D0=B8=D1=8E!</div><table class=3Dbody style=3DMargin:0;back=
+ground:#E5E3E8!important;border-collapse:collapse;border-spacing:0;color:#3=
+22F37;font-family:Helvetica,Arial,sans-serif;font-size:16px;font-weight:400=
+;height:100%;line-height:1.3;margin:0;padding:0;text-align:left;vertical-al=
+ign:top;width:100%><tbody><tr style=3Dpadding:0;text-align:left;vertical-al=
+ign:top><td class=3Dcenter align=3Dcenter valign=3Dtop style=3D-moz-hyphens=
+:auto;-webkit-hyphens:auto;Margin:0;border-collapse:collapse!important;colo=
+r:#322F37;font-family:Helvetica,Arial,sans-serif;font-size:16px;font-weight=
+:400;hyphens:auto;line-height:1.3;margin:0;padding:0;text-align:left;vertic=
+al-align:top;word-wrap:break-word><center data-parsed style=3Dmin-width:580=
+px;width:100%><table class=3D"spacer float-center" style=3D"Margin:0 auto;b=
+order-collapse:collapse;border-spacing:0;float:none;margin:0 auto;padding:0=
+;text-align:center;vertical-align:top;width:100%"><tbody><tr style=3Dpaddin=
+g:0;text-align:left;vertical-align:top><td height=3D10px style=3D-moz-hyphe=
+ns:auto;-webkit-hyphens:auto;Margin:0;border-collapse:collapse!important;co=
+lor:#322F37;font-family:Helvetica,Arial,sans-serif;font-size:10px;font-weig=
+ht:400;hyphens:auto;line-height:10px;margin:0;mso-line-height-rule:exactly;=
+padding:0;text-align:left;vertical-align:top;word-wrap:break-word>=C2=A0</t=
+d></tr></tbody></table><table align=3Dcenter class=3D"container float-cente=
+r" style=3D"Margin:0 auto;background:#fff;border-collapse:collapse;border-s=
+pacing:0;float:none;margin:0 auto;padding:0;text-align:center;vertical-alig=
+n:top;width:580px"><tbody><tr style=3Dpadding:0;text-align:left;vertical-al=
+ign:top><td style=3D-moz-hyphens:auto;-webkit-hyphens:auto;Margin:0;border-=
+collapse:collapse!important;color:#322F37;font-family:Helvetica,Arial,sans-=
+serif;font-size:16px;font-weight:400;hyphens:auto;line-height:1.3;margin:0;=
+padding:0;text-align:left;vertical-align:top;word-wrap:break-word><table cl=
+ass=3D"row header-v2 white border-bottom" style=3D"background-attachment:sc=
+roll;background-color:#fff;background-image:none;background-position:top le=
+ft;background-repeat:repeat;border-bottom:1px solid #bcbcbc;border-collapse=
+:collapse;border-spacing:0;display:table;margin:10px 0 15px 0;padding:0;pos=
+ition:relative;text-align:left;vertical-align:top;width:100%;z-index:1"><tb=
+ody><tr style=3Dpadding:0;text-align:left;vertical-align:top><th class=3D"f=
+lush small-12 large-12 columns first last" style=3D"Margin:0 auto;color:#32=
+2F37;font-family:Helvetica,Arial,sans-serif;font-size:16px;font-weight:400;=
+line-height:1.3;margin:0 auto;padding:0;padding-bottom:0!important;padding-=
+left:20px;padding-right:20px;padding-top:0!important;text-align:left;width:=
+560px"><table style=3Dborder-collapse:collapse;border-spacing:0;padding:0;t=
+ext-align:left;vertical-align:top;width:100%><tbody><tr style=3Dpadding:0;t=
+ext-align:left;vertical-align:top><th style=3DMargin:0;color:#322F37;font-f=
+amily:Helvetica,Arial,sans-serif;font-size:16px;font-weight:400;line-height=
+:1.3;margin:0;padding:0;text-align:left><a href=3D"https://www.twitch.tv/r/=
+e/eyJsb2NhdGlvbiI6ImxvZ28iLCJlbWFpbF9pZCI6ImEyNTdmYWRiLTgzMWQtNGZmZi1hMmViL=
+TY5ZTUxOTU2MWU5ZCIsIm5hbWUiOiJ0d2l0Y2hfZmF2b3JpdGVfdXAiLCJzb3VyY2VfZW1haWwi=
+OiJ0d2l0Y2hfZmF2b3JpdGVfdXAiLCJjdGFfdmFsdWUiOiIiLCJjaGFubmVsIjoic3ltZnVobnk=
+iLCJsb2dpbiI6ImRrZmlnaWlnaWZpZDJlXyJ9/756602907/d4a0dff4bbb570dc54767ba77c0=
+faab45ce5d01dda9b40311393eb937455cd6c?ignore_query=3Dtrue&tt_content=3Dtwit=
+ch_favorite_up&tt_email_id=3Da257fadb-831d-4fff-a2eb-69e519561e9d&tt_medium=
+=3Demail" style=3DMargin:0;color:#9147ff;font-family:Helvetica,Arial,sans-s=
+erif;font-weight:400;line-height:1.3;margin:0;padding:0;text-align:left;tex=
+t-decoration:none><img class=3Dfloat-center src=3Dhttps://static-cdn.jtvnw.=
+net/growth-assets/email_twitch_logo_uv alt=3DTwitch style=3D"-ms-interpolat=
+ion-mode:bicubic;Margin:0 auto;border:none;border-bottom:1px solid #9147ff;=
+clear:both;display:block;float:none;margin:0 auto;margin-bottom:-1px;max-wi=
+dth:100%;outline:0;padding:25px 0;position:relative;text-align:center;text-=
+decoration:none;width:114px!important;z-index:2"></a></th><th class=3Dexpan=
+der style=3DMargin:0;color:#322F37;font-family:Helvetica,Arial,sans-serif;f=
+ont-size:16px;font-weight:400;line-height:1.3;margin:0;padding:0!important;=
+text-align:left;visibility:hidden;width:0></th></tr></tbody></table></th></=
+tr></tbody></table><table class=3Dspacer style=3Dborder-collapse:collapse;b=
+order-spacing:0;padding:0;text-align:left;vertical-align:top;width:100%><tb=
+ody><tr style=3Dpadding:0;text-align:left;vertical-align:top><td height=3D1=
+5px style=3D-moz-hyphens:auto;-webkit-hyphens:auto;Margin:0;border-collapse=
+:collapse!important;color:#322F37;font-family:Helvetica,Arial,sans-serif;fo=
+nt-size:15px;font-weight:400;hyphens:auto;line-height:15px;margin:0;mso-lin=
+e-height-rule:exactly;padding:0;text-align:left;vertical-align:top;word-wra=
+p:break-word>=C2=A0</td></tr></tbody></table><table class=3Drow style=3Dbor=
+der-collapse:collapse;border-spacing:0;display:table;padding:0;position:rel=
+ative;text-align:left;vertical-align:top;width:100%><tbody><tr style=3Dpadd=
+ing:0;text-align:left;vertical-align:top><th class=3D"flush small-12 large-=
+12 columns first last" style=3D"Margin:0 auto;color:#322F37;font-family:Hel=
+vetica,Arial,sans-serif;font-size:16px;font-weight:400;line-height:1.3;marg=
+in:0 auto;padding:0;padding-bottom:0!important;padding-left:20px;padding-ri=
+ght:20px;padding-top:0!important;text-align:left;width:560px"><table style=
+=3Dborder-collapse:collapse;border-spacing:0;padding:0;text-align:left;vert=
+ical-align:top;width:100%><tbody><tr style=3Dpadding:0;text-align:left;vert=
+ical-align:top><th style=3DMargin:0;color:#322F37;font-family:Helvetica,Ari=
+al,sans-serif;font-size:16px;font-weight:400;line-height:1.3;margin:0;paddi=
+ng:0;text-align:left><h6 class=3D"text-center mb-0 title" style=3DMargin:0;=
+Margin-bottom:10px;color:inherit;font-family:Helvetica,Arial,sans-serif;fon=
+t-size:18px;font-weight:400;line-height:1.3;margin:0;margin-bottom:0;paddin=
+g:0;padding-bottom:0;text-align:center;word-wrap:normal>=D0=9F=D1=80=D0=B8=
+=D0=B2=D0=B5=D1=82, dkfigiigifid2e_!
+<a href=3D"https://www.twitch.tv/r/e/eyJsb2NhdGlvbiI6ImhlYWRlciIsImVtYWlsX2=
+lkIjoiYTI1N2ZhZGItODMxZC00ZmZmLWEyZWItNjllNTE5NTYxZTlkIiwibmFtZSI6InR3aXRja=
+F9mYXZvcml0ZV91cCIsInNvdXJjZV9lbWFpbCI6InR3aXRjaF9mYXZvcml0ZV91cCIsImN0YV92=
+YWx1ZSI6IiIsImNoYW5uZWwiOiJzeW1mdWhueSIsImxvZ2luIjoiZGtmaWdpaWdpZmlkMmVfIn0=
+=3D/756602907/88057708868b6bfcd738913bab6852494e25de79d614e49cf03ba9c5279d1=
+005/symfuhny?ignore_query=3Dtrue&tt_content=3Dtwitch_favorite_up&tt_email_i=
+d=3Da257fadb-831d-4fff-a2eb-69e519561e9d&tt_medium=3Demail" style=3DMargin:=
+0;color:#9147ff;font-family:Helvetica,Arial,sans-serif;font-weight:400;line=
+-height:1.3;margin:0;padding:0;text-align:left;text-decoration:none>Symfuhn=
+y =D0=B2=D0=B5=D0=B4=D0=B5=D1=82 =D1=82=D1=80=D0=B0=D0=BD=D1=81=D0=BB=D1=8F=
+=D1=86=D0=B8=D1=8E!</a></h6><table class=3Dspacer style=3Dborder-collapse:c=
+ollapse;border-spacing:0;padding:0;text-align:left;vertical-align:top;width=
+:100%><tbody><tr style=3Dpadding:0;text-align:left;vertical-align:top><td h=
+eight=3D10px style=3D-moz-hyphens:auto;-webkit-hyphens:auto;Margin:0;border=
+-collapse:collapse!important;color:#322F37;font-family:Helvetica,Arial,sans=
+-serif;font-size:10px;font-weight:400;hyphens:auto;line-height:10px;margin:=
+0;mso-line-height-rule:exactly;padding:0;text-align:left;vertical-align:top=
+;word-wrap:break-word>=C2=A0</td></tr></tbody></table><a href=3D"https://ww=
+w.twitch.tv/r/e/eyJsb2NhdGlvbiI6ImNoYW5uZWxfcGljdHVyZSIsImVtYWlsX2lkIjoiYTI=
+1N2ZhZGItODMxZC00ZmZmLWEyZWItNjllNTE5NTYxZTlkIiwibmFtZSI6InR3aXRjaF9mYXZvcm=
+l0ZV91cCIsInNvdXJjZV9lbWFpbCI6InR3aXRjaF9mYXZvcml0ZV91cCIsImN0YV92YWx1ZSI6I=
+iIsImNoYW5uZWwiOiJzeW1mdWhueSIsImxvZ2luIjoiZGtmaWdpaWdpZmlkMmVfIn0=3D/75660=
+2907/f94bf964359707d2ab2ac6ab38c42b7a55f01467beb147a0bdbffffc980fac3e/symfu=
+hny?ignore_query=3Dtrue&tt_content=3Dtwitch_favorite_up&tt_email_id=3Da257f=
+adb-831d-4fff-a2eb-69e519561e9d&tt_medium=3Demail" style=3DMargin:0;color:#=
+9147ff;font-family:Helvetica,Arial,sans-serif;font-weight:400;line-height:1=
+.3;margin:0;padding:0;text-align:left;text-decoration:none><center data-par=
+sed style=3Dmin-width:520px;width:100%><img class=3D"float-center small-70-=
+to-70" src=3Dhttps://static-cdn.jtvnw.net/jtv_user_pictures/1d41de3c-731d-4=
+1ae-b0e7-615ad74db8f3-profile_image-70x70.png align=3Dcenter width=3D70 hei=
+ght=3D70 style=3D"-ms-interpolation-mode:bicubic;Margin:0 auto;border:none;=
+clear:both;display:block;float:none;height:70px!important;margin:0 auto;max=
+-width:100%;outline:0;text-align:center;text-decoration:none;width:70px!imp=
+ortant">
+<center align=3Dcenter class=3Dfloat-center data-parsed style=3Dmin-width:5=
+20px;width:100%></center></center></a></th><th class=3Dexpander style=3DMar=
+gin:0;color:#322F37;font-family:Helvetica,Arial,sans-serif;font-size:16px;f=
+ont-weight:400;line-height:1.3;margin:0;padding:0!important;text-align:left=
+;visibility:hidden;width:0></th></tr></tbody></table></th></tr></tbody></ta=
+ble><table class=3Drow style=3Dborder-collapse:collapse;border-spacing:0;di=
+splay:table;padding:0;position:relative;text-align:left;vertical-align:top;=
+width:100%><tbody><tr style=3Dpadding:0;text-align:left;vertical-align:top>=
+<th class=3D"editable small-12 large-12 columns first last" style=3D"Margin=
+:0 auto;color:#322F37;font-family:Helvetica,Arial,sans-serif;font-size:16px=
+;font-weight:400;line-height:1.3;margin:0 auto;padding:0;padding-bottom:16p=
+x;padding-left:20px;padding-right:20px;padding-top:20px;text-align:left;wid=
+th:560px"><table style=3Dborder-collapse:collapse;border-spacing:0;padding:=
+0;text-align:left;vertical-align:top;width:100%><tbody><tr style=3Dpadding:=
+0;text-align:left;vertical-align:top><th style=3DMargin:0;color:#322F37;fon=
+t-family:Helvetica,Arial,sans-serif;font-size:16px;font-weight:400;line-hei=
+ght:1.3;margin:0;padding:0;text-align:left><p class=3D"mb-0 text-center sz-=
+14" style=3D"Margin:0;Margin-bottom:10px;color:#322F37;font-family:Helvetic=
+a,Arial,Verdana,'Trebuchet MS';font-size:16px;font-weight:400;line-height:2=
+4px;margin:0;margin-bottom:0;padding:0;padding-bottom:0;text-align:center">=
+<a href=3D"https://www.twitch.tv/r/e/eyJsb2NhdGlvbiI6ImNoYW5uZWxfc3RhdHVzIi=
+wiZW1haWxfaWQiOiJhMjU3ZmFkYi04MzFkLTRmZmYtYTJlYi02OWU1MTk1NjFlOWQiLCJuYW1lI=
+joidHdpdGNoX2Zhdm9yaXRlX3VwIiwic291cmNlX2VtYWlsIjoidHdpdGNoX2Zhdm9yaXRlX3Vw=
+IiwiY3RhX3ZhbHVlIjoiIiwiY2hhbm5lbCI6InN5bWZ1aG55IiwibG9naW4iOiJka2ZpZ2lpZ2l=
+maWQyZV8ifQ=3D=3D/756602907/cf9f87798ce2a0564fd14e14998497308e41cdca15864f5=
+d3026859883e886c4/symfuhny?ignore_query=3Dtrue&tt_content=3Dtwitch_favorite=
+_up&tt_email_id=3Da257fadb-831d-4fff-a2eb-69e519561e9d&tt_medium=3Demail" s=
+tyle=3Dcolor:#9147ff;text-decoration:none;><strong>WZ -> RANKED? | 101 NUKE=
+S! | 706 WINS!</strong></a></p><p class=3D"mb-0 text-center sz-13" style=3D=
+"Margin:0;Margin-bottom:10px;color:#322F37;font-family:Helvetica,Arial,Verd=
+ana,'Trebuchet MS';font-size:13px;font-weight:400;line-height:24px;margin:0=
+;margin-bottom:0;padding:0;padding-bottom:0;text-align:center"><a href=3D"h=
+ttps://www.twitch.tv/r/e/eyJsb2NhdGlvbiI6InN0YXR1cyIsImVtYWlsX2lkIjoiYTI1N2=
+ZhZGItODMxZC00ZmZmLWEyZWItNjllNTE5NTYxZTlkIiwibmFtZSI6InR3aXRjaF9mYXZvcml0Z=
+V91cCIsInNvdXJjZV9lbWFpbCI6InR3aXRjaF9mYXZvcml0ZV91cCIsImN0YV92YWx1ZSI6IiIs=
+ImNoYW5uZWwiOiJzeW1mdWhueSIsImxvZ2luIjoiZGtmaWdpaWdpZmlkMmVfIn0=3D/75660290=
+7/56762f6fc999ff8ddbdd61da275765428db2d7a941bc86f148ef52d459918e6e/symfuhny=
+?ignore_query=3Dtrue&tt_content=3Dtwitch_favorite_up&tt_email_id=3Da257fadb=
+-831d-4fff-a2eb-69e519561e9d&tt_medium=3Demail" style=3DMargin:0;color:#914=
+7ff;font-family:Helvetica,Arial,sans-serif;font-weight:400;line-height:1.3;=
+margin:0;padding:0;text-align:left;text-decoration:none>=D0=A2=D1=80=D0=B0=
+=D0=BD=D1=81=D0=BB=D1=8F=D1=86=D0=B8=D1=8F Call of Duty: Warzone</a></p><ta=
+ble class=3Dspacer style=3Dborder-collapse:collapse;border-spacing:0;paddin=
+g:0;text-align:left;vertical-align:top;width:100%><tbody><tr style=3Dpaddin=
+g:0;text-align:left;vertical-align:top><td height=3D10px style=3D-moz-hyphe=
+ns:auto;-webkit-hyphens:auto;Margin:0;border-collapse:collapse!important;co=
+lor:#322F37;font-family:Helvetica,Arial,sans-serif;font-size:10px;font-weig=
+ht:400;hyphens:auto;line-height:10px;margin:0;mso-line-height-rule:exactly;=
+padding:0;text-align:left;vertical-align:top;word-wrap:break-word>=C2=A0</t=
+d></tr></tbody></table><center data-parsed style=3Dmin-width:520px;width:10=
+0%><table class=3D"button large float-center" style=3D"Margin:0 0 16px 0;bo=
+rder-collapse:collapse;border-spacing:0;cursor:hand;float:none;font-weight:=
+300;margin:0 0 16px 0;margin-bottom:0;padding:0;padding-bottom:0;text-align=
+:center;vertical-align:top;width:auto"><tbody><tr style=3Dpadding:0;text-al=
+ign:left;vertical-align:top><td style=3D-moz-hyphens:auto;-webkit-hyphens:a=
+uto;Margin:0;border-collapse:collapse!important;color:#322F37;font-family:H=
+elvetica,Arial,sans-serif;font-size:16px;font-weight:400;hyphens:auto;line-=
+height:1.3;margin:0;padding:0;text-align:left;vertical-align:top;word-wrap:=
+break-word><table style=3Dborder-collapse:collapse;border-spacing:0;padding=
+:0;text-align:left;vertical-align:top;width:100%><tbody><tr style=3Dpadding=
+:0;text-align:left;vertical-align:top><td style=3D"-moz-hyphens:auto;-webki=
+t-hyphens:auto;Margin:0;background:#9147ff;border:2px solid #9147ff;border-=
+collapse:collapse!important;color:#fff;font-family:Helvetica,Arial,sans-ser=
+if;font-size:16px;font-weight:400;hyphens:auto;line-height:1.3;margin:0;pad=
+ding:0;text-align:left;vertical-align:top;word-wrap:break-word"><a href=3D"=
+https://www.twitch.tv/r/e/eyJsb2NhdGlvbiI6ImFjdGlvbiIsImVtYWlsX2lkIjoiYTI1N=
+2ZhZGItODMxZC00ZmZmLWEyZWItNjllNTE5NTYxZTlkIiwibmFtZSI6InR3aXRjaF9mYXZvcml0=
+ZV91cCIsInNvdXJjZV9lbWFpbCI6InR3aXRjaF9mYXZvcml0ZV91cCIsImN0YV92YWx1ZSI6IiI=
+sImNoYW5uZWwiOiJzeW1mdWhueSIsImxvZ2luIjoiZGtmaWdpaWdpZmlkMmVfIn0=3D/7566029=
+07/b121609cd24c13e2fd8399132d127e4707900c58c8055fe6b931781727b80140/symfuhn=
+y?ignore_query=3Dtrue&tt_content=3Dtwitch_favorite_up&tt_email_id=3Da257fad=
+b-831d-4fff-a2eb-69e519561e9d&tt_medium=3Demail" style=3D"Margin:0;border:0=
+ solid #9147ff;border-radius:3px;color:#fff;display:inline-block;font-famil=
+y:Helvetica,Arial,sans-serif;font-size:14px;font-weight:regular;line-height=
+:1.3;margin:0;padding:10px 55px 10px 55px;text-align:left;text-decoration:n=
+one">=D0=A1=D0=BC=D0=BE=D1=82=D1=80=D0=B5=D1=82=D1=8C</a></td></tr></tbody>=
+</table></td></tr></tbody></table></center><br><p class=3D"text-center sz-1=
+3 light-cta" style=3D"Margin:0;Margin-bottom:10px;color:#706A7C;font-family=
+:Helvetica,Arial,Verdana,'Trebuchet MS';font-size:13px;font-weight:400;line=
+-height:24px;margin:0;margin-bottom:10px;padding:0;padding-bottom:10px;text=
+-align:center">=D0=9B=D0=B8=D0=B1=D0=BE =D0=BF=D0=B5=D1=80=D0=B5=D0=B9=D0=
+=B4=D0=B8=D1=82=D0=B5 =D0=BF=D0=BE =D1=8D=D1=82=D0=BE=D0=B9 =D1=81=D1=81=D1=
+=8B=D0=BB=D0=BA=D0=B5: <a href=3D"https://www.twitch.tv/r/e/eyJsb2NhdGlvbiI=
+6ImFjdGlvbl9hbHQiLCJlbWFpbF9pZCI6ImEyNTdmYWRiLTgzMWQtNGZmZi1hMmViLTY5ZTUxOT=
+U2MWU5ZCIsIm5hbWUiOiJ0d2l0Y2hfZmF2b3JpdGVfdXAiLCJzb3VyY2VfZW1haWwiOiJ0d2l0Y=
+2hfZmF2b3JpdGVfdXAiLCJjdGFfdmFsdWUiOiIiLCJjaGFubmVsIjoic3ltZnVobnkiLCJsb2dp=
+biI6ImRrZmlnaWlnaWZpZDJlXyJ9/756602907/139a697920f58b01d8f6ebe3e28f8474b7a8=
+cabad5edb1098ef3d0486bdf2132/symfuhny?ignore_query=3Dtrue&tt_content=3Dtwit=
+ch_favorite_up&tt_email_id=3Da257fadb-831d-4fff-a2eb-69e519561e9d&tt_medium=
+=3Demail" style=3Dcolor:#999>https://www.twitch.tv/symfuhny</a></p></th><th=
+ class=3Dexpander style=3DMargin:0;color:#322F37;font-family:Helvetica,Aria=
+l,sans-serif;font-size:16px;font-weight:400;line-height:1.3;margin:0;paddin=
+g:0!important;text-align:left;visibility:hidden;width:0></th></tr></tbody><=
+/table></th></tr></tbody></table></td></tr></tbody></table><table class=3D"=
+spacer float-center" style=3D"Margin:0 auto;border-collapse:collapse;border=
+-spacing:0;float:none;margin:0 auto;padding:0;text-align:center;vertical-al=
+ign:top;width:100%"><tbody><tr style=3Dpadding:0;text-align:left;vertical-a=
+lign:top><td height=3D10px style=3D-moz-hyphens:auto;-webkit-hyphens:auto;M=
+argin:0;border-collapse:collapse!important;color:#322F37;font-family:Helvet=
+ica,Arial,sans-serif;font-size:10px;font-weight:400;hyphens:auto;line-heigh=
+t:10px;margin:0;mso-line-height-rule:exactly;padding:0;text-align:left;vert=
+ical-align:top;word-wrap:break-word>=C2=A0</td></tr></tbody></table><table =
+class=3D"spacer float-center" style=3D"Margin:0 auto;border-collapse:collap=
+se;border-spacing:0;float:none;margin:0 auto;padding:0;text-align:center;ve=
+rtical-align:top;width:100%"><tbody><tr style=3Dpadding:0;text-align:left;v=
+ertical-align:top><td height=3D30px style=3D-moz-hyphens:auto;-webkit-hyphe=
+ns:auto;Margin:0;border-collapse:collapse!important;color:#322F37;font-fami=
+ly:Helvetica,Arial,sans-serif;font-size:30px;font-weight:400;hyphens:auto;l=
+ine-height:30px;margin:0;mso-line-height-rule:exactly;padding:0;text-align:=
+left;vertical-align:top;word-wrap:break-word>=C2=A0</td></tr></tbody></tabl=
+e><table align=3Dcenter class=3D"container transparent float-center" style=
+=3D"Margin:0 auto;background:0 0!important;border-collapse:collapse;border-=
+spacing:0;float:none;margin:0 auto;padding:0;text-align:center;vertical-ali=
+gn:top;width:580px"><tbody><tr style=3Dpadding:0;text-align:left;vertical-a=
+lign:top><td style=3D-moz-hyphens:auto;-webkit-hyphens:auto;Margin:0;border=
+-collapse:collapse!important;color:#322F37;font-family:Helvetica,Arial,sans=
+-serif;font-size:16px;font-weight:400;hyphens:auto;line-height:1.3;margin:0=
+;padding:0;text-align:left;vertical-align:top;word-wrap:break-word><table c=
+lass=3Drow style=3Dborder-collapse:collapse;border-spacing:0;display:table;=
+padding:0;position:relative;text-align:left;vertical-align:top;width:100%><=
+tbody><tr style=3Dpadding:0;text-align:left;vertical-align:top><th class=3D=
+"flush small-6 large-6 columns first" style=3D"Margin:0 auto;color:#322F37;=
+font-family:Helvetica,Arial,sans-serif;font-size:16px;font-weight:400;line-=
+height:1.3;margin:0 auto;padding:0;padding-bottom:0!important;padding-left:=
+20px;padding-right:10px;padding-top:0!important;text-align:left;width:270px=
+"><table style=3Dborder-collapse:collapse;border-spacing:0;padding:0;text-a=
+lign:left;vertical-align:top;width:100%><tbody><tr style=3Dpadding:0;text-a=
+lign:left;vertical-align:top><th style=3DMargin:0;color:#322F37;font-family=
+:Helvetica,Arial,sans-serif;font-size:16px;font-weight:400;line-height:1.3;=
+margin:0;padding:0;text-align:left><a href=3D"https://www.twitch.tv/r/e/eyJ=
+sb2NhdGlvbiI6InR3aXR0ZXIiLCJlbWFpbF9pZCI6ImEyNTdmYWRiLTgzMWQtNGZmZi1hMmViLT=
+Y5ZTUxOTU2MWU5ZCIsIm5hbWUiOiJ0d2l0Y2hfZmF2b3JpdGVfdXAiLCJzb3VyY2VfZW1haWwiO=
+iJ0d2l0Y2hfZmF2b3JpdGVfdXAiLCJjdGFfdmFsdWUiOiIiLCJjaGFubmVsIjoic3ltZnVobnki=
+LCJsb2dpbiI6ImRrZmlnaWlnaWZpZDJlXyJ9/756602907/0c5bb1b40f43383fd185582de96c=
+a4d65d51cc20d24fda4bbb39a54182bb12ff/legacyPath?custom_domain_target_url=3D=
+https%3A%2F%2Ftwitter.com%2Ftwitch%2F" style=3DMargin:0;color:#9147ff;font-=
+family:Helvetica,Arial,sans-serif;font-weight:400;line-height:1.3;margin:0;=
+padding:0;text-align:left;text-decoration:none><img class=3Dfloat-right src=
+=3Dhttps://static-cdn.jtvnw.net/dartapi-assets/twitterlogo.png width=3D20 h=
+eight=3D20 alt=3Dtwitch-twitter style=3D-ms-interpolation-mode:bicubic;bord=
+er:none;clear:both;display:block;float:right;max-width:100%;outline:0;text-=
+align:right;text-decoration:none;width:auto></a></th></tr></tbody></table><=
+/th><th class=3D"flush small-6 large-6 columns last" style=3D"Margin:0 auto=
+;color:#322F37;font-family:Helvetica,Arial,sans-serif;font-size:16px;font-w=
+eight:400;line-height:1.3;margin:0 auto;padding:0;padding-bottom:0!importan=
+t;padding-left:10px;padding-right:20px;padding-top:0!important;text-align:l=
+eft;width:270px"><table style=3Dborder-collapse:collapse;border-spacing:0;p=
+adding:0;text-align:left;vertical-align:top;width:100%><tbody><tr style=3Dp=
+adding:0;text-align:left;vertical-align:top><th style=3DMargin:0;color:#322=
+F37;font-family:Helvetica,Arial,sans-serif;font-size:16px;font-weight:400;l=
+ine-height:1.3;margin:0;padding:0;text-align:left><a href=3D"https://www.tw=
+itch.tv/r/e/eyJsb2NhdGlvbiI6ImZhY2Vib29rIiwiZW1haWxfaWQiOiJhMjU3ZmFkYi04MzF=
+kLTRmZmYtYTJlYi02OWU1MTk1NjFlOWQiLCJuYW1lIjoidHdpdGNoX2Zhdm9yaXRlX3VwIiwic2=
+91cmNlX2VtYWlsIjoidHdpdGNoX2Zhdm9yaXRlX3VwIiwiY3RhX3ZhbHVlIjoiIiwiY2hhbm5lb=
+CI6InN5bWZ1aG55IiwibG9naW4iOiJka2ZpZ2lpZ2lmaWQyZV8ifQ=3D=3D/756602907/87016=
+d1a1ce2105a6e7113f90d8c77a621da545a511400637d2d6be052ebbff8/legacyPath?cust=
+om_domain_target_url=3Dhttps%3A%2F%2Fwww.facebook.com%2Ftwitch%2F" style=3D=
+Margin:0;color:#9147ff;font-family:Helvetica,Arial,sans-serif;font-weight:4=
+00;line-height:1.3;margin:0;padding:0;text-align:left;text-decoration:none>=
+<img class=3Dfloat-left src=3Dhttps://static-cdn.jtvnw.net/dartapi-assets/f=
+acebooklogo.png width=3D20 height=3D20 alt=3Dtwitch-facebook style=3D-ms-in=
+terpolation-mode:bicubic;border:none;clear:both;display:block;float:left;ma=
+x-width:100%;outline:0;text-align:left;text-decoration:none;width:auto></a>=
+</th></tr></tbody></table></th></tr></tbody></table><table class=3Drow styl=
+e=3Dborder-collapse:collapse;border-spacing:0;display:table;padding:0;posit=
+ion:relative;text-align:left;vertical-align:top;width:100%><tbody><tr style=
+=3Dpadding:0;text-align:left;vertical-align:top><th class=3D"small-12 large=
+-12 columns first last" style=3D"Margin:0 auto;color:#322F37;font-family:He=
+lvetica,Arial,sans-serif;font-size:16px;font-weight:400;line-height:1.3;mar=
+gin:0 auto;padding:0;padding-bottom:16px;padding-left:20px;padding-right:20=
+px;padding-top:20px;text-align:left;width:560px"><table style=3Dborder-coll=
+apse:collapse;border-spacing:0;padding:0;text-align:left;vertical-align:top=
+;width:100%><tbody><tr style=3Dpadding:0;text-align:left;vertical-align:top=
+><th style=3DMargin:0;color:#322F37;font-family:Helvetica,Arial,sans-serif;=
+font-size:16px;font-weight:400;line-height:1.3;margin:0;padding:0;text-alig=
+n:left><p class=3Dtext-center style=3D"Margin:0;Margin-bottom:10px;color:#3=
+22F37;font-family:Helvetica,Arial,Verdana,'Trebuchet MS';font-size:16px;fon=
+t-weight:400;line-height:24px;margin:0;margin-bottom:10px;padding:0;padding=
+-bottom:10px;text-align:center"><small style=3Dcolor:#706a7c;font-size:14px=
+>=D0=92=D1=8B =D0=BF=D0=BE=D0=BB=D1=83=D1=87=D0=B8=D0=BB=D0=B8 =D1=8D=D1=82=
+=D0=BE =D0=BF=D0=B8=D1=81=D1=8C=D0=BC=D0=BE, =D0=BF=D0=BE=D1=82=D0=BE=D0=BC=
+=D1=83 =D1=87=D1=82=D0=BE =D0=B2=D1=8B =D1=86=D0=B5=D0=BD=D0=BD=D1=8B=D0=B9=
+ =D1=83=D1=87=D0=B0=D1=81=D1=82=D0=BD=D0=B8=D0=BA =D1=81=D0=BE=D0=BE=D0=B1=
+=D1=89=D0=B5=D1=81=D1=82=D0=B2=D0=B0 Twitch.<br>=D0=A7=D1=82=D0=BE=D0=B1=D1=
+=8B =D0=BE=D1=82=D0=BA=D0=B0=D0=B7=D0=B0=D1=82=D1=8C=D1=81=D1=8F =D0=BE=D1=
+=82 =D1=81=D0=BE=D0=BE=D0=B1=D1=89=D0=B5=D0=BD=D0=B8=D0=B9 =D0=BE Symfuhny,=
+ <a href=3D"https://www.twitch.tv/email-unsubscribe?block=3Dchannel&email_i=
+d=3Da257fadb-831d-4fff-a2eb-69e519561e9d&user_id=3D756602907&channel_id=3D3=
+1688366&validating_hash=3D4a4229cad450cb3f5393f912eaf3c32e19d962fbd4cc795ea=
+8b711779abf7da9&tt_medium=3Dtwitch_favorite_up&tt_content=3Dchannel_unsubsc=
+ribe">=D1=89=D0=B5=D0=BB=D0=BA=D0=BD=D0=B8=D1=82=D0=B5 =D0=B7=D0=B4=D0=B5=
+=D1=81=D1=8C</a><br>=D0=A7=D1=82=D0=BE=D0=B1=D1=8B =D0=BE=D1=82=D0=BA=D0=B0=
+=D0=B7=D0=B0=D1=82=D1=8C=D1=81=D1=8F =D0=BE=D1=82 =D1=83=D0=B2=D0=B5=D0=B4=
+=D0=BE=D0=BC=D0=BB=D0=B5=D0=BD=D0=B8=D0=B9 =D0=BE =D0=BD=D0=B0=D1=87=D0=B0=
+=D0=BB=D0=B5 =D1=82=D1=80=D0=B0=D0=BD=D1=81=D0=BB=D1=8F=D1=86=D0=B8=D0=B9 =
+=D0=BE=D1=82=D1=81=D0=BB=D0=B5=D0=B6=D0=B8=D0=B2=D0=B0=D0=B5=D0=BC=D1=8B=D1=
+=85 =D1=81=D1=82=D1=80=D0=B8=D0=BC=D0=B5=D1=80=D0=BE=D0=B2, <a href=3D"http=
+s://www.twitch.tv/user/remove_me?block=3Dkind&email_id=3Da257fadb-831d-4fff=
+-a2eb-69e519561e9d&email_type=3Dlive&source_email=3Dlive&user_id=3D75660290=
+7&validating_hash=3Dfaabdc8ba0119ba5e34351ad06011614c5267de43ba71d484cb8a87=
+6db34e51f&tt_medium=3Dlive&tt_content=3Dkind_unsubscribe">=D1=89=D0=B5=D0=
+=BB=D0=BA=D0=BD=D0=B8=D1=82=D0=B5 =D0=B7=D0=B4=D0=B5=D1=81=D1=8C</a><br><a =
+href=3D"https://www.twitch.tv/r/e/eyJsb2NhdGlvbiI6InJlcG9ydCIsImVtYWlsX2lkI=
+joiYTI1N2ZhZGItODMxZC00ZmZmLWEyZWItNjllNTE5NTYxZTlkIiwibmFtZSI6InR3aXRjaF9m=
+YXZvcml0ZV91cCIsInNvdXJjZV9lbWFpbCI6InR3aXRjaF9mYXZvcml0ZV91cCIsImN0YV92YWx=
+1ZSI6IiIsImNoYW5uZWwiOiJzeW1mdWhueSIsImxvZ2luIjoiZGtmaWdpaWdpZmlkMmVfIn0=3D=
+/756602907/d984a6d2fe6c2a65b1a839ed5e1b9adeec704bb96b2d0f5a209fc549b6413ef7=
+/symfuhny/report?contentId=3D6976aa89afbc7f25546bb63d6882fd5df50233a416f83a=
+0ff24096739678be2b&contentType=3DLIVE_UP_REPORT&ignore_query=3Dtrue&liveUpM=
+essage=3DRPK+FINALLY+NERFED&tt_content=3Dtwitch_favorite_up&tt_email_id=3Da=
+257fadb-831d-4fff-a2eb-69e519561e9d&tt_medium=3Demail">=D0=9D=D0=B0=D0=B6=
+=D0=BC=D0=B8=D1=82=D0=B5 =D0=B7=D0=B4=D0=B5=D1=81=D1=8C</a>, =D1=87=D1=82=
+=D0=BE=D0=B1=D1=8B =D1=81=D0=BE=D0=BE=D0=B1=D1=89=D0=B8=D1=82=D1=8C =D0=BE=
+=D0=B1 =D0=BE=D1=81=D0=BA=D0=BE=D1=80=D0=B1=D0=B8=D1=82=D0=B5=D0=BB=D1=8C=
+=D0=BD=D1=8B=D1=85 =D0=BC=D0=B0=D1=82=D0=B5=D1=80=D0=B8=D0=B0=D0=BB=D0=B0=
+=D1=85<br>=C2=A9 2023 Twitch. =D0=92=D1=81=D0=B5 =D0=BF=D1=80=D0=B0=D0=B2=
+=D0=B0 =D0=B7=D0=B0=D1=89=D0=B8=D1=89=D0=B5=D0=BD=D1=8B.<br>350 Bush Street=
+, 2nd Floor, San Francisco, CA, 94104 - USA</small></p></th><th class=3Dexp=
+ander style=3DMargin:0;color:#322F37;font-family:Helvetica,Arial,sans-serif=
+;font-size:16px;font-weight:400;line-height:1.3;margin:0;padding:0!importan=
+t;text-align:left;visibility:hidden;width:0></th></tr></tbody></table></th>=
+</tr></tbody></table></td></tr></tbody></table></center></td></tr></tbody><=
+/table><img src=3D"https://spade.twitch.tv/track?data=3DeyJldmVudCI6ImVtYWl=
+sX29wZW4iLCJwcm9wZXJ0aWVzIjp7Im5vdGlmaWNhdGlvbl9pZCI6ImEyNTdmYWRiLTgzMWQtNG=
+ZmZi1hMmViLTY5ZTUxOTU2MWU5ZCIsIm5vdGlmaWNhdGlvbl90eXBlIjoibGl2ZV91cCJ9fQ%3D=
+%3D&img=3D1&ua=3D1" width=3D1 height=3D1></body></html>

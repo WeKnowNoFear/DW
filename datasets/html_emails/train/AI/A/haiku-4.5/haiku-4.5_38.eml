@@ -1,0 +1,128 @@
+From: Quantra Recruiting <careers@quantra.ai>
+To: candidate@example.com
+Subject: You're Invited: Technical Interview at Quantra
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technical Interview Invitation</title>
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; margin: 0; padding: 0; background: #f3f4f6; }
+        .container { max-width: 700px; margin: 0 auto; background: #ffffff; }
+        .header { background: linear-gradient(135deg, #1f2937 0%, #111827 100%); color: #f3f4f6; padding: 40px 30px; text-align: center; }
+        .header h1 { margin: 0; font-size: 32px; font-weight: 600; }
+        .header p { margin: 8px 0 0 0; font-size: 14px; color: #d1d5db; }
+        .content { padding: 40px 30px; }
+        .intro-text { font-size: 16px; color: #333; margin: 0 0 25px 0; line-height: 1.6; }
+        .interview-details { background: #f9fafb; border-left: 4px solid #3b82f6; padding: 25px; margin: 25px 0; border-radius: 4px; }
+        .interview-details h2 { color: #1f2937; margin: 0 0 15px 0; font-size: 18px; }
+        .detail-item { margin-bottom: 15px; }
+        .detail-label { font-size: 12px; color: #6b7280; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 5px; }
+        .detail-value { font-size: 15px; color: #333; font-weight: 500; }
+        .interviewer-section { background: #eff6ff; border: 1px solid #bfdbfe; padding: 20px; border-radius: 4px; margin: 20px 0; }
+        .interviewer-section h3 { color: #1f2937; margin: 0 0 15px 0; font-size: 15px; }
+        .interviewer { margin-bottom: 15px; font-size: 14px; }
+        .interviewer-name { font-weight: 600; color: #1f2937; }
+        .interviewer-title { font-size: 12px; color: #6b7280; }
+        .time-slots { margin: 25px 0; }
+        .time-slots h3 { color: #1f2937; margin: 0 0 15px 0; font-size: 16px; }
+        .time-options { display: flex; flex-direction: column; gap: 10px; }
+        .time-option { padding: 12px 15px; background: #f9fafb; border: 1px solid #d1d5db; border-radius: 4px; cursor: pointer; font-size: 14px; color: #333; }
+        .time-option:hover { background: #f3f4f6; border-color: #3b82f6; }
+        .schedule-button { background: #3b82f6; color: white; padding: 14px 35px; text-decoration: none; display: inline-block; border-radius: 4px; font-weight: 600; font-size: 15px; }
+        .schedule-button:hover { background: #2563eb; }
+        .tips-section { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 20px; margin: 25px 0; border-radius: 4px; }
+        .tips-section h3 { color: #166534; margin: 0 0 12px 0; }
+        .tips-section ul { margin: 0; padding-left: 20px; }
+        .tips-section li { margin-bottom: 8px; font-size: 14px; color: #333; }
+        .questions-link { color: #3b82f6; text-decoration: none; font-size: 14px; }
+        .questions-link:hover { text-decoration: underline; }
+        .footer { background: #f9fafb; padding: 25px 30px; text-align: center; font-size: 12px; color: #6b7280; border-top: 1px solid #e5e7eb; }
+        .footer a { color: #3b82f6; text-decoration: none; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Quantra</h1>
+            <p>We're excited about your candidacy</p>
+        </div>
+
+        <div class="content">
+            <p class="intro-text">
+                Thank you for your interest in joining Quantra! We've reviewed your application and would like to invite you to participate in a technical interview with our engineering team. This is an exciting opportunity to learn more about our work in AI infrastructure and to discuss how you can contribute to our mission.
+            </p>
+
+            <div class="interview-details">
+                <h2>Interview Details</h2>
+                <div class="detail-item">
+                    <div class="detail-label">Position</div>
+                    <div class="detail-value">Senior Machine Learning Engineer</div>
+                </div>
+                <div class="detail-item">
+                    <div class="detail-label">Format</div>
+                    <div class="detail-value">Virtual Interview (45 minutes)</div>
+                </div>
+                <div class="detail-item">
+                    <div class="detail-label">Topics</div>
+                    <div class="detail-value">System design, machine learning fundamentals, and problem-solving</div>
+                </div>
+            </div>
+
+            <div class="interviewer-section">
+                <h3>Your Interview Panel</h3>
+                <div class="interviewer">
+                    <div class="interviewer-name">Sarah Chen</div>
+                    <div class="interviewer-title">VP of Engineering</div>
+                </div>
+                <div class="interviewer">
+                    <div class="interviewer-name">Marcus Rodriguez</div>
+                    <div class="interviewer-title">Senior ML Engineer</div>
+                </div>
+            </div>
+
+            <div class="time-slots">
+                <h3>Available Time Slots</h3>
+                <p style="font-size: 14px; color: #666; margin: 0 0 12px 0;">Please select a time that works best for you:</p>
+                <div class="time-options">
+                    <div class="time-option">📅 Tuesday, October 10 - 2:00 PM EST</div>
+                    <div class="time-option">📅 Wednesday, October 11 - 10:30 AM EST</div>
+                    <div class="time-option">📅 Thursday, October 12 - 3:00 PM EST</div>
+                    <div class="time-option">📅 Friday, October 13 - 1:30 PM EST</div>
+                </div>
+            </div>
+
+            <p style="text-align: center; margin: 25px 0;">
+                <a href="https://quantra.ai/interview/schedule/candidate123" class="schedule-button">Schedule Your Interview</a>
+            </p>
+
+            <div class="tips-section">
+                <h3>Tips for Success</h3>
+                <ul>
+                    <li>Test your internet connection and video setup before the interview</li>
+                    <li>Have a quiet space ready for the conversation</li>
+                    <li>Prepare examples from your past projects that showcase your problem-solving skills</li>
+                    <li>Feel free to ask questions about the role and our team</li>
+                </ul>
+            </div>
+
+            <p style="font-size: 13px; color: #666; margin-top: 20px;">
+                Have questions before your interview? <a href="https://quantra.ai/faq/interviews" class="questions-link">Check our FAQ</a> or <a href="mailto:careers@quantra.ai" class="questions-link">reach out to us</a>.
+            </p>
+        </div>
+
+        <div class="footer">
+            <p>Quantra | quantra.ai</p>
+            <p style="margin-top: 10px;">
+                <a href="https://quantra.ai">Visit our website</a> | <a href="https://quantra.ai/careers">See other openings</a>
+            </p>
+        </div>
+    </div>
+</body>
+</html>

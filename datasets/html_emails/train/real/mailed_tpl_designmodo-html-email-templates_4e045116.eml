@@ -1,0 +1,1697 @@
+From: newsletter@raw.githubusercontent.com
+Subject: 
+X-Source-URL: =?utf-8?q?https=3A//raw=2Egithubusercontent=2Ecom/designmodo/h?=
+ =?utf-8?q?tml-email-templates/b582821f3d7cec7698c7262340bff23b886cdc1b/Emai?=
+ =?utf-8?q?l?= Newsletter with Best Articles/index.html
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3=
+.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns=3D"http://www.w3.org/1999/xhtml" xmlns:v=3D"urn:schemas-microsoft=
+-com:vml" xmlns:o=3D"urn:schemas-microsoft-com:office:office">
+<head>
+  <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8">
+  <meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge">
+  <meta name=3D"format-detection" content=3D"telephone=3Dno">
+  <meta name=3D"x-apple-disable-message-reformatting">
+  <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1.=
+0">
+  <title></title>
+  <style type=3D"text/css">
+    @media screen {
+      @font-face {
+        font-family: 'Fira Sans';
+        font-style: normal;
+        font-weight: 400;
+        src: local('Fira Sans Regular'), local('FiraSans-Regular'), url(https=
+://fonts.gstatic.com/s/firasans/v8/va9E4kDNxMZdWfMOD5Vvl4jLazX3dA.woff2) form=
+at('woff2');
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6,=
+ U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212,=
+ U+2215, U+FEFF, U+FFFD;
+      }
+      @font-face {
+        font-family: 'Fira Sans';
+        font-style: normal;
+        font-weight: 400;
+        src: local('Fira Sans Regular'), local('FiraSans-Regular'), url(https=
+://fonts.gstatic.com/s/firasans/v8/va9E4kDNxMZdWfMOD5Vvk4jLazX3dGTP.woff2) fo=
+rmat('woff2');
+        unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+      }
+      @font-face {
+        font-family: 'Fira Sans';
+        font-style: normal;
+        font-weight: 500;
+        src: local('Fira Sans Medium'), local('FiraSans-Medium'), url(https:/=
+/fonts.gstatic.com/s/firasans/v8/va9B4kDNxMZdWfMOD5VnZKveRhf6Xl7Glw.woff2) fo=
+rmat('woff2');
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6,=
+ U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212,=
+ U+2215, U+FEFF, U+FFFD;
+      }
+      @font-face {
+        font-family: 'Fira Sans';
+        font-style: normal;
+        font-weight: 500;
+        src: local('Fira Sans Medium'), local('FiraSans-Medium'), url(https:/=
+/fonts.gstatic.com/s/firasans/v8/va9B4kDNxMZdWfMOD5VnZKveQhf6Xl7Gl3LX.woff2) =
+format('woff2');
+        unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+      }
+      @font-face {
+        font-family: 'Fira Sans';
+        font-style: normal;
+        font-weight: 700;
+        src: local('Fira Sans Bold'), local('FiraSans-Bold'), url(https://fon=
+ts.gstatic.com/s/firasans/v8/va9B4kDNxMZdWfMOD5VnLK3eRhf6Xl7Glw.woff2) format=
+('woff2');
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6,=
+ U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212,=
+ U+2215, U+FEFF, U+FFFD;
+      }
+      @font-face {
+        font-family: 'Fira Sans';
+        font-style: normal;
+        font-weight: 700;
+        src: local('Fira Sans Bold'), local('FiraSans-Bold'), url(https://fon=
+ts.gstatic.com/s/firasans/v8/va9B4kDNxMZdWfMOD5VnLK3eQhf6Xl7Gl3LX.woff2) form=
+at('woff2');
+        unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+      }
+      @font-face {
+        font-family: 'Fira Sans';
+        font-style: normal;
+        font-weight: 800;
+        src: local('Fira Sans ExtraBold'), local('FiraSans-ExtraBold'), url(h=
+ttps://fonts.gstatic.com/s/firasans/v8/va9B4kDNxMZdWfMOD5VnMK7eRhf6Xl7Glw.wof=
+f2) format('woff2');
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6,=
+ U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212,=
+ U+2215, U+FEFF, U+FFFD;
+      }
+      @font-face {
+        font-family: 'Fira Sans';
+        font-style: normal;
+        font-weight: 800;
+        src: local('Fira Sans ExtraBold'), local('FiraSans-ExtraBold'), url(h=
+ttps://fonts.gstatic.com/s/firasans/v8/va9B4kDNxMZdWfMOD5VnMK7eQhf6Xl7Gl3LX.w=
+off2) format('woff2');
+        unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+      }
+    }
+
+    #outlook a {
+      padding: 0;
+    }
+
+    .ExternalClass,
+    .ReadMsgBody {
+      width: 100%;
+    }
+
+    .ExternalClass,
+    .ExternalClass p,
+    .ExternalClass td,
+    .ExternalClass div,
+    .ExternalClass span,
+    .ExternalClass font {
+      line-height: 100%;
+    }
+
+    div[style*=3D"margin: 14px 0;"],
+    div[style*=3D"margin: 16px 0;"] {
+      margin: 0 !important;
+    }
+
+    @media only screen and (min-width:621px) {
+      .pc-container {
+        width: 620px !important;
+      }
+    }
+
+    @media only screen and (max-width:620px) {
+      .pc-menu-box-s1 {
+        padding: 25px 30px !important
+      }
+      .pc-heading-s1 .pc-heading-action-in,
+      .pc-heading-s1 .pc-heading-col,
+      .pc-menu-box-s1 .pc-menu-col,
+      .pc-menu-box-s1 .pc-menu-socials-s1 {
+        width: 100% !important
+      }
+      .pc-content-box-s5 .pc-content-box-in {
+        padding: 25px 30px 35px !important
+      }
+      .pc-content-box-s4 {
+        padding: 25px 10px 15px !important
+      }
+      .pc-posts-row-s3 .pc-posts-row-col {
+        max-width: 50% !important
+      }
+      .pc-content-box-s1 {
+        padding: 15px 10px !important
+      }
+      .pc-post-s2 {
+        text-align: center !important
+      }
+      .pc-footer-row-s1 .pc-footer-row-col,
+      .pc-post-s2 .pc-post-col {
+        max-width: 100% !important
+      }
+      .pc-post-s2 .pc-post-col-in.pc-m-img {
+        padding-bottom: 0 !important
+      }
+      .pc-post-s2 .pc-post-col-in.pc-m-details {
+        padding-top: 16px !important
+      }
+      .pc-post-s2 .pc-post-img {
+        Margin: 0 auto !important
+      }
+      .pc-post-s2.pc-m-invert {
+        direction: ltr !important
+      }
+      .pc-cta-box-s1 {
+        padding: 35px 30px !important
+      }
+      .pc-footer-box-s1 {
+        padding-left: 10px !important;
+        padding-right: 10px !important
+      }
+      .pc-spacing.pc-m-footer-h-46 td,
+      .pc-spacing.pc-m-footer-h-57 td {
+        font-size: 20px !important;
+        height: 20px !important;
+        line-height: 20px !important
+      }
+    }
+
+    @media only screen and (max-width:525px) {
+      .pc-menu-box-s1 {
+        padding: 15px 20px !important
+      }
+      .pc-content-box-s5 .pc-content-box-in {
+        padding: 15px 20px 25px !important
+      }
+      .pc-spacing.pc-m-content-7 td {
+        font-size: 70px !important;
+        height: 70px !important;
+        line-height: 70px !important
+      }
+      .pc-content-box-s4 {
+        padding: 15px 0 5px !important
+      }
+      .pc-posts-row-s3 .pc-posts-row-col {
+        max-width: 100% !important
+      }
+      .pc-content-box-s1,
+      .pc-footer-box-s1 {
+        padding: 5px 0 !important
+      }
+      .pc-cta-box-s1 {
+        padding: 25px 20px !important
+      }
+      .pc-cta-s1 .pc-cta-title {
+        font-size: 24px !important;
+        line-height: 1.42 !important
+      }
+      .pc-cta-text br,
+      .pc-cta-title br,
+      .pc-footer-text-s1 br {
+        display: none !important
+      }
+    }
+  </style>
+  <!--[if mso]>
+  <style type=3D"text/css">
+    .pc-fb-font{font-family:Helvetica,Arial,sans-serif !important;}
+  </style>
+  <![endif]-->
+  <!--[if gte mso 9]>
+  <xml>
+    <o:OfficeDocumentSettings>
+      <o:AllowPNG/>
+      <o:PixelsPerInch>96</o:PixelsPerInch>
+    </o:OfficeDocumentSettings>
+  </xml>
+  <![endif]-->
+</head>
+<body class=3D"pc-fb-font" bgcolor=3D"#f4f4f4" style=3D"background-color: #f4=
+f4f4; font-family: 'Fira Sans', Helvetica, Arial, sans-serif; font-size: 16px=
+; width: 100% !important; Margin: 0 !important; padding: 0; line-height: 1.5;=
+ -webkit-font-smoothing: antialiased; -webkit-text-size-adjust: 100%; -ms-tex=
+t-size-adjust: 100%">
+  <table style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%;"=
+ width=3D"100%" border=3D"0" cellpadding=3D"0" cellspacing=3D"0">
+    <tbody>
+      <tr>
+        <td style=3D"padding: 0; vertical-align: top;" align=3D"center" valig=
+n=3D"top">
+          <!--[if (gte mso 9)|(IE)]>
+      <table width=3D"620" align=3D"center" border=3D"0" cellspacing=3D"0" ce=
+llpadding=3D"0"><tr><td width=3D"620" align=3D"center" valign=3D"top">
+      <![endif]-->
+          <table class=3D"pc-container" align=3D"center" style=3D"mso-table-l=
+space: 0pt; mso-table-rspace: 0pt; width: 100%; Margin: 0 auto; max-width: 62=
+0px;" width=3D"100%" border=3D"0" cellpadding=3D"0" cellspacing=3D"0">
+            <tbody>
+              <tr>
+                <td align=3D"left" style=3D"vertical-align: top; padding: 0 1=
+0px;" valign=3D"top"> <span class=3D"preheader" style=3D"color: transparent; =
+display: none; height: 0; max-height: 0; max-width: 0; opacity: 0; overflow: =
+hidden; mso-hide: all; visibility: hidden; width: 0;">Template created by Des=
+ignmodo.com.</span>
+                  <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" sty=
+le=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%;" width=3D"10=
+0%">
+                    <tbody>
+                      <tr>
+                        <td style=3D"vertical-align: top; padding: 0; height:=
+ 20px; font-size: 20px; line-height: 20px;" valign=3D"top">&nbsp;</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                  <table style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0p=
+t; box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.1)" border=3D"0" cellspacing=3D"0"=
+ cellpadding=3D"0">
+                    <tbody>
+                      <tr>
+                        <td>
+                          <!-- START MODULE: Menu 6 -->
+                          <table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%;" w=
+idth=3D"100%">
+                            <tbody>
+                              <tr>
+                                <td class=3D"pc-menu-box-s1" style=3D"vertica=
+l-align: top; padding: 29px 40px; background-color: #ffffff;" valign=3D"top" =
+bgcolor=3D"#ffffff">
+                                  <!--[if (gte mso 9)|(IE)]>
+            <table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=
+=3D"0">
+                <tr>
+                    <td width=3D"195" valign=3D"top">
+            <![endif]-->
+                                  <table class=3D"pc-menu-col" align=3D"left"=
+ border=3D"0" cellpadding=3D"0" cellspacing=3D"0" style=3D"mso-table-lspace: =
+0pt; mso-table-rspace: 0pt; width: 195px;" width=3D"195">
+                                    <tbody>
+                                      <tr>
+                                        <td align=3D"left" style=3D"vertical-=
+align: top; padding: 13px 0 10px;" valign=3D"top">
+                                          <table class=3D"pc-menu-socials-s1"=
+ border=3D"0" cellpadding=3D"0" cellspacing=3D"0" style=3D"mso-table-lspace: =
+0pt; mso-table-rspace: 0pt;">
+                                            <tbody>
+                                              <tr>
+                                                <td style=3D"vertical-align: =
+top; font-family: 'Fira Sans', Helvetica, Arial, sans-serif; font-size: 10px;=
+ line-height: 1.3; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%=
+; text-align: center;" valign=3D"top" align=3D"center"> <a href=3D"https://cl=
+ick.mailerlite.com/link/c/C31LrgW5Nj66dluib-d3_ZFGNkquiZBtU71tO7tC_JZ7X6Gi1uh=
+7oyej1P7LjT6KyhxzpCV1-gLS11mr9lMvaYIMmvV-TDfphoajQsOGrZFPeG" style=3D"text-de=
+coration: none;">
+                                        <img src=3D"images/facebook-dark.png"=
+ width=3D"15" height=3D"15" alt=3D"" style=3D"border: 0; line-height: 100%; o=
+utline: 0; -ms-interpolation-mode: bicubic; color: #1B1B1B;">
+                                    </a> <span>&nbsp;&nbsp;</span> <a href=3D=
+"https://click.mailerlite.com/link/c/j3sJQt1SxikVnLE-s_bo7rmTaVNNhijDqudWl-KL=
+QaDPmOtWWc_GGJM6vQjJg3SWZjLCP4Bubpi2CC7ArzrowjS4CDndy1DitGHNPfCsZgTfAT" style=
+=3D"text-decoration: none;">
+                                        <img src=3D"images/twitter-dark.png" =
+width=3D"16" height=3D"14" alt=3D"" style=3D"border: 0; line-height: 100%; ou=
+tline: 0; -ms-interpolation-mode: bicubic; color: #1B1B1B;">
+                                    </a> <span>&nbsp;&nbsp;</span> <a href=3D=
+"https://click.mailerlite.com/link/c/vZBI1YlynLP_aJGugPwzNHgFNf5X9RGkYFkQNzxh=
+79ImytoIj3nn6VcwEKXseTksgqAMgMJrhlgBIwY1I3Piupr0ZOAhkJtDGvTi7bxkWSeRZ4" style=
+=3D"text-decoration: none;">
+                                        <img src=3D"images/google-plus-dark.p=
+ng" width=3D"22" height=3D"15" alt=3D"" style=3D"border: 0; line-height: 100%=
+; outline: 0; -ms-interpolation-mode: bicubic; color: #1B1B1B;">
+                                    </a> <span>&nbsp;&nbsp;</span> <a href=3D=
+"https://click.mailerlite.com/link/c/rGWGr5Qf0dMwV9FlrpvuewRLQS3x6jkaaCikDWAO=
+eC1u2T4BY-Q9ODUVFtV6oKJiTaPj8XXTxV4d1Wn959IgzY058psmyi7l7l4E14QSvETkfJ" style=
+=3D"text-decoration: none;">
+                                        <img src=3D"images/instagram-dark.png=
+" width=3D"16" height=3D"15" alt=3D"" style=3D"border: 0; line-height: 100%; =
+outline: 0; -ms-interpolation-mode: bicubic; color: #1B1B1B;">
+                                    </a> </td>
+                                              </tr>
+                                            </tbody>
+                                          </table>
+                                        </td>
+                                      </tr>
+                                    </tbody>
+                                  </table>
+                                  <!--[if (gte mso 9)|(IE)]>
+            </td>
+            <td width=3D"130" valign=3D"top">
+            <![endif]-->
+                                  <table class=3D"pc-menu-col" align=3D"left"=
+ border=3D"0" cellpadding=3D"0" cellspacing=3D"0" style=3D"mso-table-lspace: =
+0pt; mso-table-rspace: 0pt; width: 130px;" width=3D"130">
+                                    <tbody>
+                                      <tr>
+                                        <td align=3D"center" style=3D"vertica=
+l-align: top; padding: 10px 0;" valign=3D"top">
+                                          <table border=3D"0" cellpadding=3D"=
+0" cellspacing=3D"0" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; w=
+idth: 130px;" width=3D"130">
+                                            <tbody>
+                                              <tr>
+                                                <td style=3D"vertical-align: =
+top;" valign=3D"top"> <a href=3D"https://click.mailerlite.com/link/c/H7btLHPn=
+tkpFkDz8dlwibmEVJ6HR4WEl_2LbvKWQ83yxmmfgU2TZAPmtIANJ-kA1OzoGzO2I8xYFwR_Kmhwq5=
+tVeibSwOeLITlu7-ieSfUrbrM" style=3D"text-decoration: none;">
+                                        <img src=3D"images/logo-dark.png" wid=
+th=3D"130" height=3D"22" alt=3D"" style=3D"border: 0; line-height: 100%; outl=
+ine: 0; -ms-interpolation-mode: bicubic; display: block; font-family: 'Fira S=
+ans', Helvetica, Arial, sans-serif; font-size: 20px; font-weight: 500; color:=
+ #1B1B1B;">
+                                    </a> </td>
+                                              </tr>
+                                            </tbody>
+                                          </table>
+                                        </td>
+                                      </tr>
+                                    </tbody>
+                                  </table>
+                                  <!--[if (gte mso 9)|(IE)]>
+            </td>
+            <td width=3D"195" valign=3D"top">
+            <![endif]-->
+                                  <table class=3D"pc-menu-col" align=3D"left"=
+ border=3D"0" cellpadding=3D"0" cellspacing=3D"0" style=3D"mso-table-lspace: =
+0pt; mso-table-rspace: 0pt; width: 195px;" width=3D"195">
+                                    <tbody>
+                                      <tr>
+                                        <td style=3D"vertical-align: top;" va=
+lign=3D"top"> <span style=3D"mso-hide: all; font-size: 1px; -webkit-text-size=
+-adjust: 100%; -ms-text-size-adjust: 100%;">&nbsp;</span> </td>
+                                      </tr>
+                                    </tbody>
+                                  </table>
+                                  <!--[if (gte mso 9)|(IE)]>
+            </td></tr></table>
+            <![endif]-->
+                                </td>
+                              </tr>
+                            </tbody>
+                          </table>
+                          <!-- END MODULE: Menu 6 -->
+                          <!-- START MODULE: Content 6 -->
+                          <table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%;" w=
+idth=3D"100%">
+                            <tbody>
+                              <tr>
+                                <td class=3D"pc-content-box-s5" background=3D=
+"images/content-6-image-1.jpg" style=3D"vertical-align: top; background-color=
+: #1B1B1B; width: 600px; background-image: url('images/content-6-image-1.jpg'=
+); background-position: top center; background-size: cover" width=3D"600" val=
+ign=3D"top" bgcolor=3D"#1B1B1B">
+                                  <!--[if gte mso 9]>
+            <v:rect xmlns:v=3D"urn:schemas-microsoft-com:vml" fill=3D"true" s=
+troke=3D"false" style=3D"width:600px;height:360px;">
+                <v:fill type=3D"frame" src=3D"images/content-6-image-1.jpg" c=
+olor=3D"#1B1B1B"></v:fill>
+                <v:textbox inset=3D"40px,30px,40px,40px">
+                    <div>
+            <![endif]-->
+                                  <div class=3D"pc-content-box-in" style=3D"p=
+adding: 30px 40px 40px;">
+                                    <table border=3D"0" cellpadding=3D"0" cel=
+lspacing=3D"0" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: =
+100%;" width=3D"100%">
+                                      <tbody>
+                                        <tr>
+                                          <td class=3D"pc-heading-s1" style=
+=3D"vertical-align: top;" valign=3D"top">
+                                            <!--[if (gte mso 9)|(IE)]>
+                            <table width=3D"100%" border=3D"0" cellspacing=3D=
+"0" cellpadding=3D"0">
+                                <tr>
+                                    <td width=3D"100" valign=3D"top">
+                            <![endif]-->
+                                            <table class=3D"pc-heading-col" b=
+order=3D"0" cellpadding=3D"0" cellspacing=3D"0" align=3D"left" style=3D"mso-t=
+able-lspace: 0pt; mso-table-rspace: 0pt; width: 100px; mso-line-height-rule: =
+exactly;" width=3D"100">
+                                              <tbody>
+                                                <tr>
+                                                  <td style=3D"vertical-align=
+: top; height: 1px; line-height: 1px; font-size: 1px;" valign=3D"top">&nbsp;<=
+/td>
+                                                </tr>
+                                              </tbody>
+                                            </table>
+                                            <!--[if (gte mso 9)|(IE)]>
+                            </td>
+                            <td width=3D"320" valign=3D"top">
+                            <![endif]-->
+                                            <table class=3D"pc-heading-col" b=
+order=3D"0" cellpadding=3D"0" cellspacing=3D"0" align=3D"left" style=3D"mso-t=
+able-lspace: 0pt; mso-table-rspace: 0pt; width: 320px;" width=3D"320">
+                                              <tbody>
+                                                <tr>
+                                                  <td class=3D"pc-fb-font" st=
+yle=3D"vertical-align: top; padding: 10px 0; font-family: 'Fira Sans', Helvet=
+ica, Arial, sans-serif; font-size: 24px; font-weight: 700; line-height: 1.42;=
+ letter-spacing: -0.4px; text-align: center; color: #ffffff;" valign=3D"top" =
+align=3D"center">Editor pick=E2=80=99s.</td>
+                                                </tr>
+                                              </tbody>
+                                            </table>
+                                            <!--[if (gte mso 9)|(IE)]>
+                            </td>
+                            <td width=3D"100" valign=3D"top" align=3D"right">
+                            <![endif]-->
+                                            <table class=3D"pc-heading-col" b=
+order=3D"0" cellpadding=3D"0" cellspacing=3D"0" align=3D"left" style=3D"mso-t=
+able-lspace: 0pt; mso-table-rspace: 0pt; width: 100px;" width=3D"100">
+                                              <tbody>
+                                                <tr>
+                                                  <td style=3D"vertical-align=
+: top; padding: 13px 0 10px; text-align: right;" valign=3D"top" align=3D"righ=
+t">
+                                                    <table class=3D"pc-headin=
+g-action-in" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" align=3D"right"=
+ style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt;">
+                                                      <tbody>
+                                                        <tr>
+                                                          <td style=3D"vertic=
+al-align: top;" valign=3D"top">
+                                                            <table border=3D"=
+0" cellpadding=3D"0" cellspacing=3D"0" style=3D"mso-table-lspace: 0pt; mso-ta=
+ble-rspace: 0pt; width: 100%;" width=3D"100%">
+                                                              <tbody>
+                                                                <tr>
+                                                                  <td align=
+=3D"center" style=3D"vertical-align: top;" valign=3D"top">
+                                                                    <table bo=
+rder=3D"0" cellpadding=3D"0" cellspacing=3D"0" style=3D"mso-table-lspace: 0pt=
+; mso-table-rspace: 0pt;">
+                                                                      <tbody>
+                                                                        <tr>
+                                                                          <td=
+ style=3D"vertical-align: top; text-align: center; background-color: #ffffff;=
+ border-radius: 14px;" valign=3D"top" bgcolor=3D"#ffffff" align=3D"center"> <=
+a class=3D"pc-fb-font" href=3D"https://click.mailerlite.com/link/c/RQIUs8nGhJ=
+Hvm19WD-y4U0kKkpl6oZHUbtjNsHpi7OKuw2vNQuhS048jo1J2bFmKW7GIpn5OM8plVm3egfiJCzP=
+msHv9IcIl78XXCFG0jZSQOp" style=3D"text-decoration: none; cursor: pointer; mar=
+gin: 0; white-space: nowrap; font-family: 'Fira Sans', Helvetica, Arial, sans=
+-serif; display: inline-block; background-color: #ffffff; border-radius: 14px=
+; font-size: 14px; font-weight: 500; color: #575757; padding: 7px 10px 7px 13=
+px; line-height: 1;"><span>See all</span>&nbsp;<img src=3D"images/arrow-right=
+-gray.png" alt=3D"" style=3D"border: 0; line-height: 100%; outline: 0; -ms-in=
+terpolation-mode: bicubic" height=3D"9" width=3D"6"></a> </td>
+                                                                        </tr>
+                                                                      </tbody>
+                                                                    </table>
+                                                                  </td>
+                                                                </tr>
+                                                              </tbody>
+                                                            </table>
+                                                          </td>
+                                                        </tr>
+                                                      </tbody>
+                                                    </table>
+                                                  </td>
+                                                </tr>
+                                              </tbody>
+                                            </table>
+                                            <!--[if (gte mso 9)|(IE)]>
+                            </td></tr></table>
+                            <![endif]-->
+                                          </td>
+                                        </tr>
+                                        <tr>
+                                          <td style=3D"vertical-align: top;" =
+valign=3D"top">
+                                            <table class=3D"pc-spacing pc-m-c=
+ontent-7" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" style=3D"mso-table=
+-lspace: 0pt; mso-table-rspace: 0pt; width: 100%;" width=3D"100%">
+                                              <tbody>
+                                                <tr>
+                                                  <td style=3D"vertical-align=
+: top; height: 108px; line-height: 108px; font-size: 108px;" valign=3D"top">&=
+nbsp;</td>
+                                                </tr>
+                                              </tbody>
+                                            </table>
+                                          </td>
+                                        </tr>
+                                        <tr>
+                                          <td style=3D"vertical-align: top;" =
+valign=3D"top">
+                                            <table border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0p=
+t; width: 100%;" width=3D"100%">
+                                              <tbody>
+                                                <tr>
+                                                  <td class=3D"pc-fb-font" st=
+yle=3D"vertical-align: top; line-height: 1.43; font-family: 'Fira Sans', Helv=
+etica, Arial, sans-serif; font-size: 14px; font-weight: 500; color: #40BE65; =
+text-align: center;" valign=3D"top" align=3D"center"> <a style=3D"text-decora=
+tion: none; cursor: text; color: #40BE65;">12 November 2017</a> </td>
+                                                </tr>
+                                                <tr>
+                                                  <td class=3D"pc-fb-font" st=
+yle=3D"vertical-align: top; padding: 8px 0 0 0; line-height: 1.42; font-famil=
+y: 'Fira Sans', Helvetica, Arial, sans-serif; font-size: 24px; font-weight: 7=
+00; letter-spacing: -0.4px; color: #ffffff; text-align: center;" valign=3D"to=
+p" align=3D"center"> <a href=3D"https://click.mailerlite.com/link/c/230BDHi81=
+rGi3AEuDBdkPbDsHeS7-z3HWdgxf8TzBgY7tFvW5bDGYDlGG7-AlRmRFXC_GQTeZqScCVnUleHR_M=
+_dpi-dMe_baHQ7G56ejSza3Y" style=3D"text-decoration: none; color: #ffffff;">Pa=
+rty Jokes Startling But Unnecessary.</a> </td>
+                                                </tr>
+                                                <tr>
+                                                  <td class=3D"pc-fb-font" st=
+yle=3D"vertical-align: top; padding: 10px 0 0 0; line-height: 1.56; font-fami=
+ly: 'Fira Sans', Helvetica, Arial, sans-serif; font-size: 18px; font-weight: =
+300; letter-spacing: -0.2px; color: #D8D8D8; text-align: center;" valign=3D"t=
+op" align=3D"center"> <a href=3D"https://click.mailerlite.com/link/c/TkPH_Oq1=
+Tlm6HPlX5brV957xcOHOox07mGpa2TFQZYCQWSEC7JEuZH_CHSUWyJtg-UvQJTZu7Ty-WVJoTn1_H=
+MOkx5OjRoYX2dG801uIVPxKNJ" style=3D"text-decoration: none; color: #D8D8D8;">
+                                            Living in today=E2=80=99s metropo=
+litan world of cellular phones, mobile computers and other.
+                                        </a> </td>
+                                                </tr>
+                                              </tbody>
+                                            </table>
+                                          </td>
+                                        </tr>
+                                      </tbody>
+                                    </table>
+                                  </div>
+                                  <!--[if gte mso 9]>
+            </div>
+            <p style=3D"margin:0;mso-hide:all">
+                <o:p xmlns:o=3D"urn:schemas-microsoft-com:office:office">&nbs=
+p;</o:p>
+            </p>
+            </v:textbox>
+            </v:rect>
+            <![endif]-->
+                                </td>
+                              </tr>
+                            </tbody>
+                          </table>
+                          <!-- END MODULE: Content 6 -->
+                          <!-- START MODULE: Content 5 -->
+                          <table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%;" w=
+idth=3D"100%">
+                            <tbody>
+                              <tr>
+                                <td class=3D"pc-content-box-s4" style=3D"vert=
+ical-align: top; padding: 30px 20px 20px; background-color: #ffffff" valign=
+=3D"top" bgcolor=3D"#ffffff">
+                                  <table border=3D"0" cellpadding=3D"0" cells=
+pacing=3D"0" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 10=
+0%;" width=3D"100%">
+                                    <tbody>
+                                      <tr>
+                                        <td class=3D"pc-heading-s1" style=3D"=
+vertical-align: top; padding: 0 20px;" valign=3D"top">
+                                          <!--[if (gte mso 9)|(IE)]>
+                        <table width=3D"100%" border=3D"0" cellspacing=3D"0" =
+cellpadding=3D"0">
+                            <tr>
+                                <td width=3D"100" valign=3D"top">
+                        <![endif]-->
+                                          <table class=3D"pc-heading-col" bor=
+der=3D"0" cellpadding=3D"0" cellspacing=3D"0" align=3D"left" style=3D"mso-tab=
+le-lspace: 0pt; mso-table-rspace: 0pt; width: 100px; mso-line-height-rule: ex=
+actly;" width=3D"100">
+                                            <tbody>
+                                              <tr>
+                                                <td style=3D"vertical-align: =
+top; height: 1px; line-height: 1px; font-size: 1px;" valign=3D"top">&nbsp;</t=
+d>
+                                              </tr>
+                                            </tbody>
+                                          </table>
+                                          <!--[if (gte mso 9)|(IE)]>
+                        </td>
+                        <td width=3D"320" valign=3D"top">
+                        <![endif]-->
+                                          <table class=3D"pc-heading-col" bor=
+der=3D"0" cellpadding=3D"0" cellspacing=3D"0" align=3D"left" style=3D"mso-tab=
+le-lspace: 0pt; mso-table-rspace: 0pt; width: 320px;" width=3D"320">
+                                            <tbody>
+                                              <tr>
+                                                <td class=3D"pc-fb-font" styl=
+e=3D"vertical-align: top; padding: 10px 0; font-family: 'Fira Sans', Helvetic=
+a, Arial, sans-serif; font-size: 24px; font-weight: 700; line-height: 1.42; l=
+etter-spacing: -0.4px; color: #151515; text-align: center;" valign=3D"top" al=
+ign=3D"center">Top Stories.</td>
+                                              </tr>
+                                            </tbody>
+                                          </table>
+                                          <!--[if (gte mso 9)|(IE)]>
+                        </td>
+                        <td width=3D"100" valign=3D"top">
+                        <![endif]-->
+                                          <table class=3D"pc-heading-col" bor=
+der=3D"0" cellpadding=3D"0" cellspacing=3D"0" align=3D"left" style=3D"mso-tab=
+le-lspace: 0pt; mso-table-rspace: 0pt; width: 100px;" width=3D"100">
+                                            <tbody>
+                                              <tr>
+                                                <td style=3D"vertical-align: =
+top; padding: 13px 0 10px; text-align: right;" valign=3D"top" align=3D"right">
+                                                  <table class=3D"pc-heading-=
+action-in" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" align=3D"right" s=
+tyle=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt;">
+                                                    <tbody>
+                                                      <tr>
+                                                        <td style=3D"vertical=
+-align: top;" valign=3D"top">
+                                                          <table border=3D"0"=
+ cellpadding=3D"0" cellspacing=3D"0" style=3D"mso-table-lspace: 0pt; mso-tabl=
+e-rspace: 0pt; width: 100%;" width=3D"100%">
+                                                            <tbody>
+                                                              <tr>
+                                                                <td align=3D"=
+center" style=3D"vertical-align: top;" valign=3D"top">
+                                                                  <table bord=
+er=3D"0" cellpadding=3D"0" cellspacing=3D"0" style=3D"mso-table-lspace: 0pt; =
+mso-table-rspace: 0pt;">
+                                                                    <tbody>
+                                                                      <tr>
+                                                                        <td s=
+tyle=3D"vertical-align: top; text-align: center; background-color: transparen=
+t; border-radius: 14px;" valign=3D"top" bgcolor=3D"transparent" align=3D"cent=
+er"> <a class=3D"pc-fb-font" href=3D"https://click.mailerlite.com/link/c/d1LH=
+jK_Rwa9b2xEGnLCdlKmS9MKEAqOotApd-_JfFkzVJtdOBJ9SFu2Gux3ID-QeKvCZDoQxnEcHf1GND=
+7-3XRpLzzir0Q_B3x80yedcvnqxXA" style=3D"text-decoration: none; cursor: pointe=
+r; margin: 0; white-space: nowrap; font-family: 'Fira Sans', Helvetica, Arial=
+, sans-serif; display: inline-block; background-color: transparent; border-ra=
+dius: 14px; border: 1px solid #CDCED2; font-size: 14px; font-weight: 500; col=
+or: #4B4B4B; padding: 6px 9px 6px 12px; line-height: 1;"><span>See all</span>=
+&nbsp;<img src=3D"images/arrow-right-gray.png" alt=3D"" style=3D"border: 0; l=
+ine-height: 100%; outline: 0; -ms-interpolation-mode: bicubic" height=3D"9" w=
+idth=3D"6"></a> </td>
+                                                                      </tr>
+                                                                    </tbody>
+                                                                  </table>
+                                                                </td>
+                                                              </tr>
+                                                            </tbody>
+                                                          </table>
+                                                        </td>
+                                                      </tr>
+                                                    </tbody>
+                                                  </table>
+                                                </td>
+                                              </tr>
+                                            </tbody>
+                                          </table>
+                                          <!--[if (gte mso 9)|(IE)]>
+                        </td></tr></table>
+                        <![endif]-->
+                                        </td>
+                                      </tr>
+                                      <tr>
+                                        <td>
+                                          <table border=3D"0" cellpadding=3D"=
+0" cellspacing=3D"0" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; w=
+idth: 100%;" width=3D"100%">
+                                            <tbody>
+                                              <tr>
+                                                <td class=3D"pc-posts-row-s3"=
+ style=3D"vertical-align: top; font-size: 0;" valign=3D"top">
+                                                  <!--[if (gte mso 9)|(IE)]>
+                                    <table width=3D"100%" border=3D"0" cellsp=
+acing=3D"0" cellpadding=3D"0">
+                                        <tr>
+                                            <td width=3D"50%" valign=3D"top">
+                                    <![endif]-->
+                                                  <div class=3D"pc-posts-row-=
+col" style=3D"display: inline-block; width: 100%; max-width: 280px; vertical-=
+align: top;">
+                                                    <table border=3D"0" cellp=
+adding=3D"0" cellspacing=3D"0" style=3D"mso-table-lspace: 0pt; mso-table-rspa=
+ce: 0pt; width: 100%;" width=3D"100%">
+                                                      <tbody>
+                                                        <tr>
+                                                          <td style=3D"vertic=
+al-align: top; padding: 20px;" valign=3D"top">
+                                                            <table border=3D"=
+0" cellpadding=3D"0" cellspacing=3D"0" style=3D"mso-table-lspace: 0pt; mso-ta=
+ble-rspace: 0pt; width: 100%;" width=3D"100%">
+                                                              <tbody>
+                                                                <tr>
+                                                                  <td style=
+=3D"vertical-align: top; text-align: center;" valign=3D"top" align=3D"center"=
+> <a href=3D"https://click.mailerlite.com/link/c/Z6abyvr7zYinwWwyBWbEuHDHXctt=
+aZoJDYBBUpG-TTpXdssJXox4SVW7nfq9PX_jQTM6CwCbyTDaT1-B7m5nBXWuimGWLOFYm2JZEHH_u=
+Aiozn" style=3D"text-decoration: none;">
+                                                                    <img src=
+=3D"images/content-5-image-1.jpg" width=3D"240" height=3D"200" alt=3D"" style=
+=3D"border: 0; line-height: 100%; outline: 0; -ms-interpolation-mode: bicubic=
+; display: block; font-family: 'Fira Sans', Helvetica, Arial, sans-serif; fon=
+t-size: 14px; color: #151515; border-radius: 6px; max-width: 100%; height: au=
+to; Margin: 0 auto;">
+                                                                </a> </td>
+                                                                </tr>
+                                                                <tr>
+                                                                  <td class=
+=3D"pc-fb-font" style=3D"vertical-align: top; line-height: 1.43; font-family:=
+ 'Fira Sans', Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 500=
+; color: #40BE65; padding: 16px 0 0 0; text-align: center;" valign=3D"top" al=
+ign=3D"center"> <a style=3D"text-decoration: none; cursor: text; color: #40BE=
+65;">12 November 2017</a> </td>
+                                                                </tr>
+                                                                <tr>
+                                                                  <td class=
+=3D"pc-fb-font" style=3D"vertical-align: top; padding: 8px 0 0 0; line-height=
+: 1.42; font-family: 'Fira Sans', Helvetica, Arial, sans-serif; font-size: 24=
+px; font-weight: 700; letter-spacing: -0.4px; color: #151515; text-align: cen=
+ter;" valign=3D"top" align=3D"center"> <a href=3D"https://click.mailerlite.co=
+m/link/c/GQRwYQoSH-4R6ngNfbdDk-KucqHXI4dytyRxwNcom589cwwuxCr6BpKBmEJgCUvyq80x=
+smRt-TfI7Px-vWNFaWL7VIh8vSdI1JVep6ENxjEwh0" style=3D"text-decoration: none; c=
+olor: #151515;">Go tell it to the mountain.</a> </td>
+                                                                </tr>
+                                                                <tr>
+                                                                  <td class=
+=3D"pc-fb-font" style=3D"vertical-align: top; padding: 10px 0 0 0; line-heigh=
+t: 1.56; font-family: 'Fira Sans', Helvetica, Arial, sans-serif; font-size: 1=
+8px; font-weight: 300; letter-spacing: -0.2px; color: #9B9B9B; text-align: ce=
+nter;" valign=3D"top" align=3D"center"> <a href=3D"https://click.mailerlite.c=
+om/link/c/ZvZigodD6-qxus1YDF8XkOXsJeBAa_PvFRNUlo-BtStxXs1BQXIRfS8D1DevDtXLzTp=
+s8TdqONpQ8udAupckYo5Wmj2xeY7NgtfvyX3PyWXY7E" style=3D"text-decoration: none; =
+color: #9B9B9B;">
+                                                                    We offer =
+the best in family holidays, perfect for kids looking for adventure.
+                                                                </a> </td>
+                                                                </tr>
+                                                              </tbody>
+                                                            </table>
+                                                          </td>
+                                                        </tr>
+                                                      </tbody>
+                                                    </table>
+                                                  </div>
+                                                  <!--[if (gte mso 9)|(IE)]>
+                                    </td>
+                                    <td width=3D"50%" valign=3D"top">
+                                    <![endif]-->
+                                                  <div class=3D"pc-posts-row-=
+col" style=3D"display: inline-block; width: 100%; max-width: 280px; vertical-=
+align: top;">
+                                                    <table border=3D"0" cellp=
+adding=3D"0" cellspacing=3D"0" style=3D"mso-table-lspace: 0pt; mso-table-rspa=
+ce: 0pt; width: 100%;" width=3D"100%">
+                                                      <tbody>
+                                                        <tr>
+                                                          <td style=3D"vertic=
+al-align: top; padding: 20px;" valign=3D"top">
+                                                            <table border=3D"=
+0" cellpadding=3D"0" cellspacing=3D"0" style=3D"mso-table-lspace: 0pt; mso-ta=
+ble-rspace: 0pt; width: 100%;" width=3D"100%">
+                                                              <tbody>
+                                                                <tr>
+                                                                  <td style=
+=3D"vertical-align: top; text-align: center;" valign=3D"top" align=3D"center"=
+> <a href=3D"https://click.mailerlite.com/link/c/B3nxaxHH1yDOBpZeHAwp8o3D2IEq=
+1_lUT4UglvNq5lOpK5Jbbkzfw_Nh8B0yRKznpC8EqOH-M7Y4uSD9N4v6d7Wyq4GNHv2oocJ2-YL_B=
+VeqCl" style=3D"text-decoration: none;">
+                                                                    <img src=
+=3D"images/content-5-image-2.jpg" width=3D"240" height=3D"200" alt=3D"" style=
+=3D"border: 0; line-height: 100%; outline: 0; -ms-interpolation-mode: bicubic=
+; display: block; font-family: 'Fira Sans', Helvetica, Arial, sans-serif; fon=
+t-size: 14px; color: #151515; border-radius: 6px; max-width: 100%; height: au=
+to; Margin: 0 auto;">
+                                                                </a> </td>
+                                                                </tr>
+                                                                <tr>
+                                                                  <td class=
+=3D"pc-fb-font" style=3D"vertical-align: top; line-height: 1.43; font-family:=
+ 'Fira Sans', Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 500=
+; color: #40BE65; padding: 16px 0 0 0; text-align: center;" valign=3D"top" al=
+ign=3D"center"> <a style=3D"text-decoration: none; cursor: text; color: #40BE=
+65;">7 November 2017</a> </td>
+                                                                </tr>
+                                                                <tr>
+                                                                  <td class=
+=3D"pc-fb-font" style=3D"vertical-align: top; padding: 8px 0 0 0; line-height=
+: 1.42; font-family: 'Fira Sans', Helvetica, Arial, sans-serif; font-size: 24=
+px; font-weight: 700; letter-spacing: -0.4px; color: #151515; text-align: cen=
+ter;" valign=3D"top" align=3D"center"> <a href=3D"https://click.mailerlite.co=
+m/link/c/cTLvI7HmsjEu6iWdGy3xT_WKSWmYeBWdfphf8i-VgCbL6TCY0RgzCDgEu5FtN40JoYhL=
+lPZblqg9uFi7o-1Vx5WqxscGTODocVtKWXuy4i02mQ" style=3D"text-decoration: none; c=
+olor: #151515;">Five other great coastal spots for kids.</a> </td>
+                                                                </tr>
+                                                                <tr>
+                                                                  <td class=
+=3D"pc-fb-font" style=3D"vertical-align: top; padding: 10px 0 0 0; line-heigh=
+t: 1.56; font-family: 'Fira Sans', Helvetica, Arial, sans-serif; font-size: 1=
+8px; font-weight: 300; letter-spacing: -0.2px; color: #9B9B9B; text-align: ce=
+nter;" valign=3D"top" align=3D"center"> <a href=3D"https://click.mailerlite.c=
+om/link/c/yeZn0xUG_fLHac8lSDEuB18R0a-qirJciNK8TLuFtX5h_Poi-MzrpBkIZiH9a-bpca0=
+OWdW-4fX-SBov7MyrI15ApKHMHsRPuut9kHOdrgd3Wu" style=3D"text-decoration: none; =
+color: #9B9B9B;">
+                                                                    Join Liz =
+Bird as she scales some of the world=E2=80=99s elevated escapes, from whitewa=
+ter...
+                                                                </a> </td>
+                                                                </tr>
+                                                              </tbody>
+                                                            </table>
+                                                          </td>
+                                                        </tr>
+                                                      </tbody>
+                                                    </table>
+                                                  </div>
+                                                  <!--[if (gte mso 9)|(IE)]>
+                                    </td></tr></table>
+                                    <![endif]-->
+                                                </td>
+                                              </tr>
+                                            </tbody>
+                                          </table>
+                                        </td>
+                                      </tr>
+                                    </tbody>
+                                  </table>
+                                </td>
+                              </tr>
+                            </tbody>
+                          </table>
+                          <!-- END MODULE: Content 5 -->
+                          <!-- START MODULE: Content 12 -->
+                          <table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%;" w=
+idth=3D"100%">
+                            <tbody>
+                              <tr>
+                                <td class=3D"pc-content-box-s1" style=3D"vert=
+ical-align: top; padding: 20px; background-color: #ffffff" valign=3D"top" bgc=
+olor=3D"#ffffff">
+                                  <table class=3D"pc-post-s2" border=3D"0" ce=
+llpadding=3D"0" cellspacing=3D"0" style=3D"mso-table-lspace: 0pt; mso-table-r=
+space: 0pt; width: 100%; font-size: 0;" width=3D"100%">
+                                    <tbody>
+                                      <tr>
+                                        <td style=3D"vertical-align: top;" va=
+lign=3D"top">
+                                          <!--[if (gte mso 9)|(IE)]>
+                    <table width=3D"100%" border=3D"0" cellspacing=3D"0" cell=
+padding=3D"0">
+                        <tr>
+                            <td width=3D"50%" valign=3D"top">
+                    <![endif]-->
+                                          <div class=3D"pc-post-col" style=3D=
+"display: inline-block; width: 100%; max-width: 280px; vertical-align: top;">
+                                            <table border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0p=
+t; width: 100%;" width=3D"100%">
+                                              <tbody>
+                                                <tr>
+                                                  <td class=3D"pc-post-col-in=
+ pc-m-img" style=3D"vertical-align: top; padding: 20px;" valign=3D"top"> <a h=
+ref=3D"https://click.mailerlite.com/link/c/Q033t0KATAJgGHuBzgqOX-MHFlQCpqWbjF=
+CGgAx5jqJL5HwSXCJZAzWVn_emfX2adAEvONusa0JDQ5gMwzCXOBQMxoz0x5xEW0inCb30iZ3qzE"=
+ style=3D"text-decoration: none;">
+                                        <img src=3D"images/content-12-image-1=
+.jpg" class=3D"pc-post-img" width=3D"240" height=3D"200" alt=3D"" style=3D"bo=
+rder: 0; line-height: 100%; outline: 0; -ms-interpolation-mode: bicubic; disp=
+lay: block; color: #151515; max-width: 100%; height: auto; font-family: 'Fira=
+ Sans', Helvetica, Arial, sans-serif; font-size: 14px; border-radius: 6px;">
+                                    </a> </td>
+                                                </tr>
+                                              </tbody>
+                                            </table>
+                                          </div>
+                                          <!--[if (gte mso 9)|(IE)]>
+                    </td>
+                    <td width=3D"50%" valign=3D"top">
+                    <![endif]-->
+                                          <div class=3D"pc-post-col" style=3D=
+"display: inline-block; width: 100%; max-width: 280px; vertical-align: top;">
+                                            <table border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0p=
+t; width: 100%;" width=3D"100%">
+                                              <tbody>
+                                                <tr>
+                                                  <td class=3D"pc-post-col-in=
+ pc-m-details" style=3D"vertical-align: top; padding: 20px;" valign=3D"top">
+                                                    <table border=3D"0" cellp=
+adding=3D"0" cellspacing=3D"0" style=3D"mso-table-lspace: 0pt; mso-table-rspa=
+ce: 0pt; width: 100%;" width=3D"100%">
+                                                      <tbody>
+                                                        <tr>
+                                                          <td class=3D"pc-fb-=
+font" style=3D"vertical-align: top; padding: 2px 0 0 0; line-height: 1.43; fo=
+nt-family: 'Fira Sans', Helvetica, Arial, sans-serif; font-size: 14px; font-w=
+eight: 500; color: #40BE65;" valign=3D"top"> <a style=3D"text-decoration: non=
+e; cursor: text; color: #40BE65;">7 November 2017</a> </td>
+                                                        </tr>
+                                                        <tr>
+                                                          <td class=3D"pc-fb-=
+font" style=3D"vertical-align: top; padding: 8px 0 0 0; line-height: 1.42; fo=
+nt-family: 'Fira Sans', Helvetica, Arial, sans-serif; font-size: 24px; font-w=
+eight: 700; letter-spacing: -0.4px; color: #151515;" valign=3D"top"> <a href=
+=3D"https://click.mailerlite.com/link/c/vsuMPqm8SgkQBnZCRJGqcBY9CCC0ISk_4dglT=
+9OlODPlawx1vgfvjrJ1jJ1YPtspQO54iEm3iXfSfcLRmNU9RLhIJc7dTUXo-ppC5krYgIE2DP" st=
+yle=3D"text-decoration: none; color: #151515;">Go tell it to the mountain.</a=
+> </td>
+                                                        </tr>
+                                                        <tr>
+                                                          <td class=3D"pc-fb-=
+font" style=3D"vertical-align: top; padding: 10px 0 0 0; line-height: 1.56; f=
+ont-family: 'Fira Sans', Helvetica, Arial, sans-serif; font-size: 18px; font-=
+weight: 300; letter-spacing: -0.2px; color: #9B9B9B;" valign=3D"top"> <a href=
+=3D"https://click.mailerlite.com/link/c/Fldgsn3YLlqFw_cc-t3-8nj51pFKWoysasPjK=
+uaX37RInAkvOYKMqzAkNRXhWhMQ96eGKg63vcbV1eyrOz5Pifhwox-7zmGv6gHAb5RLjpIzhO" st=
+yle=3D"text-decoration: none; color: #9B9B9B;">
+                                                    Join Liz Bird as she scal=
+es some of the world=E2=80=99s elevated escapes, from whitewater...
+                                                </a> </td>
+                                                        </tr>
+                                                      </tbody>
+                                                    </table>
+                                                  </td>
+                                                </tr>
+                                              </tbody>
+                                            </table>
+                                          </div>
+                                          <!--[if (gte mso 9)|(IE)]>
+                    </td></tr></table>
+                    <![endif]-->
+                                        </td>
+                                      </tr>
+                                    </tbody>
+                                  </table>
+                                </td>
+                              </tr>
+                            </tbody>
+                          </table>
+                          <!-- END MODULE: Content 12 -->
+                          <!-- START MODULE: Content 18 -->
+                          <table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%;" w=
+idth=3D"100%">
+                            <tbody>
+                              <tr>
+                                <td class=3D"pc-content-box-s1" style=3D"vert=
+ical-align: top; padding: 20px; background-color: #ffffff" valign=3D"top" bgc=
+olor=3D"#ffffff">
+                                  <table class=3D"pc-post-s2 pc-m-invert" dir=
+=3D"rtl" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" style=3D"mso-table-=
+lspace: 0pt; mso-table-rspace: 0pt; width: 100%; font-size: 0; direction: rtl=
+;" width=3D"100%">
+                                    <tbody>
+                                      <tr>
+                                        <td style=3D"vertical-align: top;" va=
+lign=3D"top">
+                                          <!--[if (gte mso 9)|(IE)]>
+                    <table width=3D"100%" border=3D"0" cellspacing=3D"0" cell=
+padding=3D"0">
+                        <tr>
+                            <td width=3D"50%" valign=3D"top">
+                    <![endif]-->
+                                          <div class=3D"pc-post-col" dir=3D"l=
+tr" style=3D"display: inline-block; width: 100%; max-width: 280px; vertical-a=
+lign: top; direction: ltr;">
+                                            <table border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0p=
+t; width: 100%;" width=3D"100%">
+                                              <tbody>
+                                                <tr>
+                                                  <td class=3D"pc-post-col-in=
+ pc-m-img" style=3D"vertical-align: top; padding: 20px;" valign=3D"top"> <a h=
+ref=3D"https://click.mailerlite.com/link/c/lk0c-5nTN6WDb5Je24yvF5bK9lyTLfeiJF=
+L3-BkYvw-wFzDDqOc8oKs_osPLnJYdhN-QyjXF_SRgbkaNp_Wt4AUJQoTM0PXkubkmnA6Wf486Af"=
+ style=3D"text-decoration: none;">
+                                        <img src=3D"images/content-18-image-1=
+.jpg" width=3D"240" height=3D"200" class=3D"pc-post-img" alt=3D"" style=3D"bo=
+rder: 0; line-height: 100%; outline: 0; -ms-interpolation-mode: bicubic; disp=
+lay: block; color: #151515; max-width: 100%; height: auto; font-family: 'Fira=
+ Sans', Helvetica, Arial, sans-serif; font-size: 14px; border-radius: 6px;">
+                                    </a> </td>
+                                                </tr>
+                                              </tbody>
+                                            </table>
+                                          </div>
+                                          <!--[if (gte mso 9)|(IE)]>
+                    </td>
+                    <td width=3D"50%" valign=3D"top">
+                    <![endif]-->
+                                          <div class=3D"pc-post-col" dir=3D"l=
+tr" style=3D"display: inline-block; width: 100%; max-width: 280px; vertical-a=
+lign: top; direction: ltr;">
+                                            <table border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0p=
+t; width: 100%;" width=3D"100%">
+                                              <tbody>
+                                                <tr>
+                                                  <td class=3D"pc-post-col-in=
+ pc-m-details" style=3D"vertical-align: top; padding: 20px;" valign=3D"top">
+                                                    <table border=3D"0" cellp=
+adding=3D"0" cellspacing=3D"0" style=3D"mso-table-lspace: 0pt; mso-table-rspa=
+ce: 0pt; width: 100%;" width=3D"100%">
+                                                      <tbody>
+                                                        <tr>
+                                                          <td class=3D"pc-fb-=
+font" style=3D"vertical-align: top; padding: 2px 0 0 0; line-height: 1.43; fo=
+nt-family: 'Fira Sans', Helvetica, Arial, sans-serif; font-size: 14px; font-w=
+eight: 500; color: #40BE65;" valign=3D"top"> <a style=3D"text-decoration: non=
+e; cursor: text; color: #40BE65;">3 November 2017</a> </td>
+                                                        </tr>
+                                                        <tr>
+                                                          <td class=3D"pc-fb-=
+font" style=3D"vertical-align: top; padding: 8px 0 0 0; line-height: 1.42; fo=
+nt-family: 'Fira Sans', Helvetica, Arial, sans-serif; font-size: 24px; font-w=
+eight: 700; letter-spacing: -0.4px; color: #151515;" valign=3D"top"> <a href=
+=3D"https://click.mailerlite.com/link/c/u_QPVjnMyJO5Q5UWjQiG9EV5GEeQD3ds-SfJz=
+6r6Typ7cJlr6NDmZkTxa2eZJlq-2EDXaHQRk3ks31_NmdQgU_3rZo6Bz1memcTYlCG5wxG_b-" st=
+yle=3D"text-decoration: none; color: #151515;">Five other great coastal spots=
+ for kids.</a> </td>
+                                                        </tr>
+                                                        <tr>
+                                                          <td class=3D"pc-fb-=
+font" style=3D"vertical-align: top; padding: 10px 0 0 0; line-height: 1.56; f=
+ont-family: 'Fira Sans', Helvetica, Arial, sans-serif; font-size: 18px; font-=
+weight: 300; letter-spacing: -0.2px; color: #9B9B9B;" valign=3D"top"> <a href=
+=3D"https://click.mailerlite.com/link/c/n1AJgruvVIJHPjRtOJKFtlWmOQLkg3zrmyX0u=
+pGBQXwtqEZE0yCjgY84l_kYejBxJIUoeaOoaJZWZXxIu2Mtpty1oTOCeV5R5Ullmjgrfdulgk" st=
+yle=3D"text-decoration: none; color: #9B9B9B;">
+                                                    We offer the best in fami=
+ly holidays, perfect for kids looking for adventure.
+                                                </a> </td>
+                                                        </tr>
+                                                      </tbody>
+                                                    </table>
+                                                  </td>
+                                                </tr>
+                                              </tbody>
+                                            </table>
+                                          </div>
+                                          <!--[if (gte mso 9)|(IE)]>
+                    </td></tr></table>
+                    <![endif]-->
+                                        </td>
+                                      </tr>
+                                    </tbody>
+                                  </table>
+                                </td>
+                              </tr>
+                            </tbody>
+                          </table>
+                          <!-- END MODULE: Content 18 -->
+                          <!-- START MODULE: Content 12 -->
+                          <table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%;" w=
+idth=3D"100%">
+                            <tbody>
+                              <tr>
+                                <td class=3D"pc-content-box-s1" style=3D"vert=
+ical-align: top; padding: 20px; background-color: #ffffff" valign=3D"top" bgc=
+olor=3D"#ffffff">
+                                  <table class=3D"pc-post-s2" border=3D"0" ce=
+llpadding=3D"0" cellspacing=3D"0" style=3D"mso-table-lspace: 0pt; mso-table-r=
+space: 0pt; width: 100%; font-size: 0;" width=3D"100%">
+                                    <tbody>
+                                      <tr>
+                                        <td style=3D"vertical-align: top;" va=
+lign=3D"top">
+                                          <!--[if (gte mso 9)|(IE)]>
+                    <table width=3D"100%" border=3D"0" cellspacing=3D"0" cell=
+padding=3D"0">
+                        <tr>
+                            <td width=3D"50%" valign=3D"top">
+                    <![endif]-->
+                                          <div class=3D"pc-post-col" style=3D=
+"display: inline-block; width: 100%; max-width: 280px; vertical-align: top;">
+                                            <table border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0p=
+t; width: 100%;" width=3D"100%">
+                                              <tbody>
+                                                <tr>
+                                                  <td class=3D"pc-post-col-in=
+ pc-m-img" style=3D"vertical-align: top; padding: 20px;" valign=3D"top"> <a h=
+ref=3D"https://click.mailerlite.com/link/c/5VyzlF1oyYtX02hvNdI35BKRrr5Gt8Y1EU=
+Ic5MpmR54Yy1woL4p9oj98-Qe1Z0W2OXWePtgo6H7TvqgthCwXMVc384AAKvFhO49uWwXAuwL-KG"=
+ style=3D"text-decoration: none;">
+                                        <img src=3D"images/content-12-image-1=
+.jpg" class=3D"pc-post-img" width=3D"240" height=3D"200" alt=3D"" style=3D"bo=
+rder: 0; line-height: 100%; outline: 0; -ms-interpolation-mode: bicubic; disp=
+lay: block; color: #151515; max-width: 100%; height: auto; font-family: 'Fira=
+ Sans', Helvetica, Arial, sans-serif; font-size: 14px; border-radius: 6px;">
+                                    </a> </td>
+                                                </tr>
+                                              </tbody>
+                                            </table>
+                                          </div>
+                                          <!--[if (gte mso 9)|(IE)]>
+                    </td>
+                    <td width=3D"50%" valign=3D"top">
+                    <![endif]-->
+                                          <div class=3D"pc-post-col" style=3D=
+"display: inline-block; width: 100%; max-width: 280px; vertical-align: top;">
+                                            <table border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0p=
+t; width: 100%;" width=3D"100%">
+                                              <tbody>
+                                                <tr>
+                                                  <td class=3D"pc-post-col-in=
+ pc-m-details" style=3D"vertical-align: top; padding: 20px;" valign=3D"top">
+                                                    <table border=3D"0" cellp=
+adding=3D"0" cellspacing=3D"0" style=3D"mso-table-lspace: 0pt; mso-table-rspa=
+ce: 0pt; width: 100%;" width=3D"100%">
+                                                      <tbody>
+                                                        <tr>
+                                                          <td class=3D"pc-fb-=
+font" style=3D"vertical-align: top; padding: 2px 0 0 0; line-height: 1.43; fo=
+nt-family: 'Fira Sans', Helvetica, Arial, sans-serif; font-size: 14px; font-w=
+eight: 500; color: #40BE65;" valign=3D"top"> <a style=3D"text-decoration: non=
+e; cursor: text; color: #40BE65;">7 November 2017</a> </td>
+                                                        </tr>
+                                                        <tr>
+                                                          <td class=3D"pc-fb-=
+font" style=3D"vertical-align: top; padding: 8px 0 0 0; line-height: 1.42; fo=
+nt-family: 'Fira Sans', Helvetica, Arial, sans-serif; font-size: 24px; font-w=
+eight: 700; letter-spacing: -0.4px; color: #151515;" valign=3D"top"> <a href=
+=3D"https://click.mailerlite.com/link/c/1KrZkWlU8fM8irMW7oVoCAmR9j8G6zNp-WyOq=
+ESxBwB6Y7saCGB8fvbLdHCPIb228bqXM8U6sTqGrLstJqA-hHXVxLLOXxuTGBhA1ijrFmoHb_" st=
+yle=3D"text-decoration: none; color: #151515;">Go tell it to the mountain.</a=
+> </td>
+                                                        </tr>
+                                                        <tr>
+                                                          <td class=3D"pc-fb-=
+font" style=3D"vertical-align: top; padding: 10px 0 0 0; line-height: 1.56; f=
+ont-family: 'Fira Sans', Helvetica, Arial, sans-serif; font-size: 18px; font-=
+weight: 300; letter-spacing: -0.2px; color: #9B9B9B;" valign=3D"top"> <a href=
+=3D"https://click.mailerlite.com/link/c/KVjPj0CD13F9u10ku7h-oh2k7KNoK5RCmJSSA=
+7W3g-rNRwVIcQUe6BHLEiEO3ORSa3Z_l7v8sFYAHAl9w6D-8dPvYVYRNtXmdJayXigxjXXF0N" st=
+yle=3D"text-decoration: none; color: #9B9B9B;">
+                                                    Join Liz Bird as she scal=
+es some of the world=E2=80=99s elevated escapes, from whitewater...
+                                                </a> </td>
+                                                        </tr>
+                                                      </tbody>
+                                                    </table>
+                                                  </td>
+                                                </tr>
+                                              </tbody>
+                                            </table>
+                                          </div>
+                                          <!--[if (gte mso 9)|(IE)]>
+                    </td></tr></table>
+                    <![endif]-->
+                                        </td>
+                                      </tr>
+                                    </tbody>
+                                  </table>
+                                </td>
+                              </tr>
+                            </tbody>
+                          </table>
+                          <!-- END MODULE: Content 12 -->
+                          <!-- START MODULE: Content 18 -->
+                          <table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%;" w=
+idth=3D"100%">
+                            <tbody>
+                              <tr>
+                                <td class=3D"pc-content-box-s1" style=3D"vert=
+ical-align: top; padding: 20px; background-color: #ffffff" valign=3D"top" bgc=
+olor=3D"#ffffff">
+                                  <table class=3D"pc-post-s2 pc-m-invert" dir=
+=3D"rtl" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" style=3D"mso-table-=
+lspace: 0pt; mso-table-rspace: 0pt; width: 100%; font-size: 0; direction: rtl=
+;" width=3D"100%">
+                                    <tbody>
+                                      <tr>
+                                        <td style=3D"vertical-align: top;" va=
+lign=3D"top">
+                                          <!--[if (gte mso 9)|(IE)]>
+                    <table width=3D"100%" border=3D"0" cellspacing=3D"0" cell=
+padding=3D"0">
+                        <tr>
+                            <td width=3D"50%" valign=3D"top">
+                    <![endif]-->
+                                          <div class=3D"pc-post-col" dir=3D"l=
+tr" style=3D"display: inline-block; width: 100%; max-width: 280px; vertical-a=
+lign: top; direction: ltr;">
+                                            <table border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0p=
+t; width: 100%;" width=3D"100%">
+                                              <tbody>
+                                                <tr>
+                                                  <td class=3D"pc-post-col-in=
+ pc-m-img" style=3D"vertical-align: top; padding: 20px;" valign=3D"top"> <a h=
+ref=3D"https://click.mailerlite.com/link/c/Wf3zDE-fiFJVTMvKIcZTqSXJLO0PtoiAKF=
+LmlSHw1VNKo32hgP2FBt7PHDZtLujgs2dFqpjFBl18o6UIINj_YgLFKAg6LybzDHEWnPP55OBzNE"=
+ style=3D"text-decoration: none;">
+                                        <img src=3D"images/content-18-image-1=
+.jpg" width=3D"240" height=3D"200" class=3D"pc-post-img" alt=3D"" style=3D"bo=
+rder: 0; line-height: 100%; outline: 0; -ms-interpolation-mode: bicubic; disp=
+lay: block; color: #151515; max-width: 100%; height: auto; font-family: 'Fira=
+ Sans', Helvetica, Arial, sans-serif; font-size: 14px; border-radius: 6px;">
+                                    </a> </td>
+                                                </tr>
+                                              </tbody>
+                                            </table>
+                                          </div>
+                                          <!--[if (gte mso 9)|(IE)]>
+                    </td>
+                    <td width=3D"50%" valign=3D"top">
+                    <![endif]-->
+                                          <div class=3D"pc-post-col" dir=3D"l=
+tr" style=3D"display: inline-block; width: 100%; max-width: 280px; vertical-a=
+lign: top; direction: ltr;">
+                                            <table border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0p=
+t; width: 100%;" width=3D"100%">
+                                              <tbody>
+                                                <tr>
+                                                  <td class=3D"pc-post-col-in=
+ pc-m-details" style=3D"vertical-align: top; padding: 20px;" valign=3D"top">
+                                                    <table border=3D"0" cellp=
+adding=3D"0" cellspacing=3D"0" style=3D"mso-table-lspace: 0pt; mso-table-rspa=
+ce: 0pt; width: 100%;" width=3D"100%">
+                                                      <tbody>
+                                                        <tr>
+                                                          <td class=3D"pc-fb-=
+font" style=3D"vertical-align: top; padding: 2px 0 0 0; line-height: 1.43; fo=
+nt-family: 'Fira Sans', Helvetica, Arial, sans-serif; font-size: 14px; font-w=
+eight: 500; color: #40BE65;" valign=3D"top"> <a style=3D"text-decoration: non=
+e; cursor: text; color: #40BE65;">3 November 2017</a> </td>
+                                                        </tr>
+                                                        <tr>
+                                                          <td class=3D"pc-fb-=
+font" style=3D"vertical-align: top; padding: 8px 0 0 0; line-height: 1.42; fo=
+nt-family: 'Fira Sans', Helvetica, Arial, sans-serif; font-size: 24px; font-w=
+eight: 700; letter-spacing: -0.4px; color: #151515;" valign=3D"top"> <a href=
+=3D"https://click.mailerlite.com/link/c/K-z0L7Sc3Y831TtKGiQ_H9wphY9HHExEjDDGY=
+aVfFH0gBOFAKo6Yd76ED9IvSGoU0DSeBLr28a1Xmg-AEcb200TBpCqLXmn3aOTZm-UGhB3TzN" st=
+yle=3D"text-decoration: none; color: #151515;">Five other great coastal spots=
+ for kids.</a> </td>
+                                                        </tr>
+                                                        <tr>
+                                                          <td class=3D"pc-fb-=
+font" style=3D"vertical-align: top; padding: 10px 0 0 0; line-height: 1.56; f=
+ont-family: 'Fira Sans', Helvetica, Arial, sans-serif; font-size: 18px; font-=
+weight: 300; letter-spacing: -0.2px; color: #9B9B9B;" valign=3D"top"> <a href=
+=3D"https://click.mailerlite.com/link/c/vJjcv6sokGYAfWqlpI8KSnPbXECIqo-eBxXzx=
+bhGMPA8q5--G30a6KEcgYg0QBhSSBGbOZSOUttt9sezkZocfZYo4sSdObON4HGA05g1vb3aud" st=
+yle=3D"text-decoration: none; color: #9B9B9B;">
+                                                    We offer the best in fami=
+ly holidays, perfect for kids looking for adventure.
+                                                </a> </td>
+                                                        </tr>
+                                                      </tbody>
+                                                    </table>
+                                                  </td>
+                                                </tr>
+                                              </tbody>
+                                            </table>
+                                          </div>
+                                          <!--[if (gte mso 9)|(IE)]>
+                    </td></tr></table>
+                    <![endif]-->
+                                        </td>
+                                      </tr>
+                                    </tbody>
+                                  </table>
+                                </td>
+                              </tr>
+                            </tbody>
+                          </table>
+                          <!-- END MODULE: Content 18 -->
+                          <!-- START MODULE: Call to action 1 -->
+                          <table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%;" w=
+idth=3D"100%">
+                            <tbody>
+                              <tr>
+                                <td class=3D"pc-cta-box-s1" style=3D"vertical=
+-align: top; padding: 40px 30px 32px; background-color: #ffffff" valign=3D"to=
+p" bgcolor=3D"#ffffff">
+                                  <table class=3D"pc-cta-s1" border=3D"0" cel=
+lpadding=3D"0" cellspacing=3D"0" style=3D"mso-table-lspace: 0pt; mso-table-rs=
+pace: 0pt; width: 100%;" width=3D"100%">
+                                    <tbody>
+                                      <tr>
+                                        <td class=3D"pc-cta-title pc-fb-font"=
+ style=3D"vertical-align: top; font-family: 'Fira Sans', Helvetica, Arial, sa=
+ns-serif; font-size: 36px; font-weight: 900; line-height: 1.28; letter-spacin=
+g: -0.6px; color: #151515; text-align: center;" valign=3D"top" align=3D"cente=
+r">Follow Us.</td>
+                                      </tr>
+                                      <tr>
+                                        <td style=3D"vertical-align: top; hei=
+ght: 10px; font-size: 10px; line-height: 10px;" valign=3D"top">&nbsp;</td>
+                                      </tr>
+                                      <tr>
+                                        <td class=3D"pc-cta-text pc-fb-font" =
+style=3D"vertical-align: top; font-family: 'Fira Sans', Helvetica, Arial, san=
+s-serif; font-size: 18px; font-weight: 300; line-height: 1.56; color: #9B9B9B=
+; text-align: center;" valign=3D"top" align=3D"center"> Co-ordinate campaigns=
+ and product launches, <br>with improved overall communication. </td>
+                                      </tr>
+                                      <tr>
+                                        <td style=3D"vertical-align: top; hei=
+ght: 11px; font-size: 11px; line-height: 11px;" valign=3D"top">&nbsp;</td>
+                                      </tr>
+                                      <tr>
+                                        <td style=3D"vertical-align: top; fon=
+t-size: 0; text-align: center;" valign=3D"top" align=3D"center">
+                                          <!--[if (gte mso 9)|(IE)]><table bo=
+rder=3D"0" cellspacing=3D"0" cellpadding=3D"0" align=3D"center"><tr><td valig=
+n=3D"top"><![endif]-->
+                                          <div style=3D"display: inline-block=
+; vertical-align: top;">
+                                            <table border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0p=
+t;">
+                                              <tbody>
+                                                <tr>
+                                                  <td style=3D"vertical-align=
+: top; padding: 8.5px;" valign=3D"top">
+                                                    <table border=3D"0" cellp=
+adding=3D"0" cellspacing=3D"0" style=3D"mso-table-lspace: 0pt; mso-table-rspa=
+ce: 0pt; width: auto">
+                                                      <tbody>
+                                                        <tr>
+                                                          <td style=3D"vertic=
+al-align: top; border-radius: 8px; text-align: center; background-color: #427=
+BDC;" valign=3D"top" bgcolor=3D"#427BDC" align=3D"center"> <a class=3D"pc-fb-=
+font" href=3D"https://click.mailerlite.com/link/c/HZfuIaWebvSvG1viWLYf0Qls34N=
+n4CzFFUs_J8NZm5B8PTjWizprahIO_bwSSJRxMPKfhyORa5vdE_4UU8GW0eUsChsDttBsSISJ5wbp=
+fN9eV3" style=3D"line-height: 1.5; text-decoration: none; margin: 0; padding:=
+ 13px 17px; white-space: nowrap; border-radius: 8px; font-weight: 500; displa=
+y: inline-block; font-family: 'Fira Sans', Helvetica, Arial, sans-serif; font=
+-size: 16px; cursor: pointer; color: #ffffff; background-color: #427BDC; bord=
+er: 1px solid #427BDC;"><img src=3D"images/facebook-white.png" alt=3D"" style=
+=3D"border: 0; line-height: 100%; outline: 0; -ms-interpolation-mode: bicubic=
+; vertical-align: middle; margin-top: -2px;" width=3D"15">&nbsp;<span>Like us=
+ on Facebook</span></a> </td>
+                                                        </tr>
+                                                      </tbody>
+                                                    </table>
+                                                  </td>
+                                                </tr>
+                                              </tbody>
+                                            </table>
+                                          </div>
+                                          <!--[if (gte mso 9)|(IE)]></td><td =
+valign=3D"top"><![endif]-->
+                                          <div style=3D"display: inline-block=
+; vertical-align: top;">
+                                            <table border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0p=
+t; width: 100%;" width=3D"100%">
+                                              <tbody>
+                                                <tr>
+                                                  <td style=3D"vertical-align=
+: top; padding: 8.5px;" valign=3D"top">
+                                                    <table border=3D"0" cellp=
+adding=3D"0" cellspacing=3D"0" style=3D"mso-table-lspace: 0pt; mso-table-rspa=
+ce: 0pt; width: 100%;" width=3D"100%">
+                                                      <tbody>
+                                                        <tr>
+                                                          <td align=3D"" styl=
+e=3D"vertical-align: top;" valign=3D"top">
+                                                            <table border=3D"=
+0" cellpadding=3D"0" cellspacing=3D"0" style=3D"mso-table-lspace: 0pt; mso-ta=
+ble-rspace: 0pt; width: auto">
+                                                              <tbody>
+                                                                <tr>
+                                                                  <td style=
+=3D"vertical-align: top; border-radius: 8px; text-align: center; background-c=
+olor: #36B0FF;" valign=3D"top" bgcolor=3D"#36B0FF" align=3D"center"> <a class=
+=3D"pc-fb-font" href=3D"https://click.mailerlite.com/link/c/GHdOvwszvOI-GdqgB=
+X9ix84em_QO0C_1YC0Zv_3rtCvFcpze2tc-1XKQJZ8o0s2JLe3Gru_8sWtUfXjEnKK9rZ10E0c5ih=
+StTlfwKWn7Ob4rEH" style=3D"line-height: 1.5; text-decoration: none; margin: 0=
+; padding: 13px 17px; white-space: nowrap; border-radius: 8px; font-weight: 5=
+00; display: inline-block; font-family: 'Fira Sans', Helvetica, Arial, sans-s=
+erif; font-size: 16px; cursor: pointer; color: #ffffff; background-color: #36=
+B0FF; border: 1px solid #36B0FF;"><img src=3D"images/twitter-white.png" alt=
+=3D"" style=3D"border: 0; line-height: 100%; outline: 0; -ms-interpolation-mo=
+de: bicubic; vertical-align: middle; margin-top: -2px;" width=3D"15">&nbsp;<s=
+pan>Follow us on Twitter</span></a> </td>
+                                                                </tr>
+                                                              </tbody>
+                                                            </table>
+                                                          </td>
+                                                        </tr>
+                                                      </tbody>
+                                                    </table>
+                                                  </td>
+                                                </tr>
+                                              </tbody>
+                                            </table>
+                                          </div>
+                                          <!--[if (gte mso 9)|(IE)]></td></tr=
+></table><![endif]-->
+                                        </td>
+                                      </tr>
+                                    </tbody>
+                                  </table>
+                                </td>
+                              </tr>
+                            </tbody>
+                          </table>
+                          <!-- END MODULE: Call to action 1 -->
+                          <!-- START MODULE: Footer 1 -->
+                          <table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%;" w=
+idth=3D"100%">
+                            <tbody>
+                              <tr>
+                                <td class=3D"pc-footer-box-s1" style=3D"verti=
+cal-align: top; padding: 21px 20px 14px; background-color: #1B1B1B" valign=3D=
+"top" bgcolor=3D"#1B1B1B">
+                                  <table border=3D"0" cellpadding=3D"0" cells=
+pacing=3D"0" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 10=
+0%;" width=3D"100%">
+                                    <tbody>
+                                      <tr>
+                                        <td class=3D"pc-footer-row-s1" style=
+=3D"vertical-align: top; font-size: 0; -webkit-text-size-adjust: 100%; -ms-te=
+xt-size-adjust: 100%;" valign=3D"top">
+                                          <!--[if (gte mso 9)|(IE)]>
+                        <table width=3D"100%" border=3D"0" cellspacing=3D"0" =
+cellpadding=3D"0">
+                            <tr>
+                                <td width=3D"280" style=3D"width:280px;" vali=
+gn=3D"top">
+                        <![endif]-->
+                                          <div class=3D"pc-footer-row-col" st=
+yle=3D"display: inline-block; width: 100%; max-width: 280px; vertical-align: =
+top;">
+                                            <table border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0p=
+t; width: 100%;" width=3D"100%">
+                                              <tbody>
+                                                <tr>
+                                                  <td style=3D"vertical-align=
+: top; padding: 20px;" valign=3D"top">
+                                                    <table border=3D"0" cellp=
+adding=3D"0" cellspacing=3D"0" class=3D"pc-footer-text-s1" style=3D"mso-table=
+-lspace: 0pt; mso-table-rspace: 0pt; width: 100%;" width=3D"100%">
+                                                      <tbody>
+                                                        <tr>
+                                                          <td class=3D"pc-fb-=
+font" style=3D"vertical-align: top; font-family: 'Fira Sans', Helvetica, Aria=
+l, sans-serif; font-size: 18px; font-weight: 500; line-height: 1.33; letter-s=
+pacing: -0.2px; color: #ffffff;" valign=3D"top">Follow Us.</td>
+                                                        </tr>
+                                                        <tr>
+                                                          <td class=3D"pc-fb-=
+font" style=3D"vertical-align: top; padding: 11px 0 0; font-family: 'Fira San=
+s', Helvetica, Arial, sans-serif; font-size: 14px; line-height: 1.43; letter-=
+spacing: -0.2px; color: #D8D8D8;" valign=3D"top"> We are always looking for n=
+ew exciting projects and collaborations. Feel free to contact us. </td>
+                                                        </tr>
+                                                      </tbody>
+                                                    </table>
+                                                    <table class=3D"pc-spacin=
+g pc-m-footer-h-57" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" style=3D=
+"mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%;" width=3D"100%">
+                                                      <tbody>
+                                                        <tr>
+                                                          <td style=3D"vertic=
+al-align: top; height: 57px; line-height: 57px; font-size: 57px;" valign=3D"t=
+op">&nbsp;</td>
+                                                        </tr>
+                                                      </tbody>
+                                                    </table>
+                                                    <table border=3D"0" cellp=
+adding=3D"0" cellspacing=3D"0" style=3D"mso-table-lspace: 0pt; mso-table-rspa=
+ce: 0pt; width: 100%;" width=3D"100%">
+                                                      <tbody>
+                                                        <tr>
+                                                          <td style=3D"vertic=
+al-align: top; line-height: 1.3; font-family: 'Fira Sans', Helvetica, Arial, =
+sans-serif; font-size: 19px;" valign=3D"top"> <a href=3D"https://click.mailer=
+lite.com/link/c/Cc0z-qcMIr3m6mqQEdOGN2QAaGAEysKpii6j-OHPtd554Ecxmc2wzpcqu9say=
+KNe2CQgBySKWVGxlEe7N3uA8aeggBUe3FBfT9AG2-hrlmiMR7" style=3D"text-decoration: =
+none;">
+                                                        <img src=3D"images/fa=
+cebook-dark-gray.png" width=3D"20" height=3D"20" alt=3D"" style=3D"border: 0;=
+ line-height: 100%; outline: 0; -ms-interpolation-mode: bicubic; font-size: 1=
+4px; color: #ffffff;">
+                                                    </a> <span>&nbsp;&nbsp;</=
+span> <a href=3D"https://click.mailerlite.com/link/c/GTe925XwqpDTj5YYpVmuudpR=
+NDszCw4sTjm5qbuMxOyeN4flMBHZr_Zde9Bbso8lNQH0Pa8-DRqJeYe0XuC3JksAHxm4EwBC-SFiq=
+ewR2_JAdU" style=3D"text-decoration: none;">
+                                                        <img src=3D"images/tw=
+itter-dark-gray.png" width=3D"21" height=3D"18" alt=3D"" style=3D"border: 0; =
+line-height: 100%; outline: 0; -ms-interpolation-mode: bicubic; font-size: 14=
+px; color: #ffffff;">
+                                                    </a> <span>&nbsp;&nbsp;</=
+span> <a href=3D"https://click.mailerlite.com/link/c/s51COIFWa7h1qlmQKDgnpT7Z=
+qaAnsxVT9PY_GJLE4Fz5UTeS-jIWJBHMEfBd98jmutN18hRaO3sjIMe4J_7Er-sevc4lhKkNttJV3=
+8ZvBon7Vf" style=3D"text-decoration: none;">
+                                                        <img src=3D"images/in=
+stagram-dark-gray.png" width=3D"21" height=3D"20" alt=3D"" style=3D"border: 0=
+; line-height: 100%; outline: 0; -ms-interpolation-mode: bicubic; font-size: =
+14px; color: #ffffff;">
+                                                    </a> <span>&nbsp;&nbsp;</=
+span> <a href=3D"https://click.mailerlite.com/link/c/VNoqp5JvSiOMZ8fsN00oAV9U=
+yq537N_YMyhG_VtDCyTHqmnAVsGBEBx1ZI3b1f0CO_qhsSIHN1HIJtCvcCR6etNOcI2XDTuzoI2mW=
+dbJ3On2HC" style=3D"text-decoration: none;">
+                                                        <img src=3D"images/pi=
+nterest-dark-gray.png" width=3D"20" height=3D"20" alt=3D"" style=3D"border: 0=
+; line-height: 100%; outline: 0; -ms-interpolation-mode: bicubic; font-size: =
+14px; color: #ffffff;">
+                                                    </a> </td>
+                                                        </tr>
+                                                      </tbody>
+                                                    </table>
+                                                  </td>
+                                                </tr>
+                                              </tbody>
+                                            </table>
+                                          </div>
+                                          <!--[if (gte mso 9)|(IE)]>
+                        </td>
+                        <td width=3D"280" style=3D"width:280px;" valign=3D"to=
+p">
+                        <![endif]-->
+                                          <div class=3D"pc-footer-row-col" st=
+yle=3D"display: inline-block; width: 100%; max-width: 280px; vertical-align: =
+top;">
+                                            <table border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" style=3D"mso-table-lspace: 0pt; mso-table-rspace: 0p=
+t; width: 100%;" width=3D"100%">
+                                              <tbody>
+                                                <tr>
+                                                  <td style=3D"vertical-align=
+: top; padding: 20px;" valign=3D"top">
+                                                    <table border=3D"0" cellp=
+adding=3D"0" cellspacing=3D"0" class=3D"pc-footer-text-s1" style=3D"mso-table=
+-lspace: 0pt; mso-table-rspace: 0pt; width: 100%;" width=3D"100%">
+                                                      <tbody>
+                                                        <tr>
+                                                          <td class=3D"pc-fb-=
+font" style=3D"vertical-align: top; font-family: 'Fira Sans', Helvetica, Aria=
+l, sans-serif; font-size: 18px; font-weight: 500; line-height: 1.33; letter-s=
+pacing: -0.2px; color: #ffffff;" valign=3D"top">Contact us.</td>
+                                                        </tr>
+                                                        <tr>
+                                                          <td class=3D"pc-fb-=
+font" style=3D"vertical-align: top; padding: 11px 0 0; font-family: 'Fira San=
+s', Helvetica, Arial, sans-serif; font-size: 14px; line-height: 1.43; letter-=
+spacing: -0.2px; color: #D8D8D8;" valign=3D"top"> <a style=3D"text-decoration=
+: none; cursor: text; color: #D8D8D8;">King street, 2901 Marmara road, Newyor=
+k, WA 98122-1090</a> </td>
+                                                        </tr>
+                                                      </tbody>
+                                                    </table>
+                                                    <table class=3D"pc-spacin=
+g pc-m-footer-h-46" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" style=3D=
+"mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%;" width=3D"100%">
+                                                      <tbody>
+                                                        <tr>
+                                                          <td style=3D"vertic=
+al-align: top; height: 46px; line-height: 46px; font-size: 46px;" valign=3D"t=
+op">&nbsp;</td>
+                                                        </tr>
+                                                      </tbody>
+                                                    </table>
+                                                    <table border=3D"0" cellp=
+adding=3D"0" cellspacing=3D"0" style=3D"mso-table-lspace: 0pt; mso-table-rspa=
+ce: 0pt; width: 100%;" width=3D"100%">
+                                                      <tbody>
+                                                        <tr>
+                                                          <td class=3D"pc-fb-=
+font" style=3D"vertical-align: top; font-family: 'Fira Sans', Helvetica, Aria=
+l, sans-serif; font-size: 18px; font-weight: 500; line-height: 1.33; letter-s=
+pacing: -0.2px;" valign=3D"top"> <a href=3D"tel:749-977-3440" style=3D"text-d=
+ecoration: none; color: #ffffff;">749-977-3440</a> </td>
+                                                        </tr>
+                                                        <tr>
+                                                          <td class=3D"pc-fb-=
+font" style=3D"vertical-align: top; padding: 9px 0 0; font-family: 'Fira Sans=
+', Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 500; line-heig=
+ht: 1.7;" valign=3D"top"> <a href=3D"mailto:bo.grady@nathen.biz" style=3D"tex=
+t-decoration: none; color: #1595E7;">bo.grady@nathen.biz</a> </td>
+                                                        </tr>
+                                                      </tbody>
+                                                    </table>
+                                                  </td>
+                                                </tr>
+                                              </tbody>
+                                            </table>
+                                          </div>
+                                          <!--[if (gte mso 9)|(IE)]>
+                        </td></tr></table>
+                        <![endif]-->
+                                        </td>
+                                      </tr>
+                                    </tbody>
+                                  </table>
+                                </td>
+                              </tr>
+                            </tbody>
+                          </table>
+                          <!-- END MODULE: Footer 1 -->
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                  <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" sty=
+le=3D"mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%;" width=3D"10=
+0%">
+                    <tbody>
+                      <tr>
+                        <td style=3D"vertical-align: top; padding: 0; height:=
+ 20px; font-size: 20px; line-height: 20px;" valign=3D"top">&nbsp;</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+          <!--[if (gte mso 9)|(IE)]>
+      </td></tr></table>
+      <![endif]-->
+        </td>
+      </tr>
+    </tbody>
+  </table>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" border=3D"0"><tr><td align=3D"center" style=3D"padding:20px;font-family:Ar=
+ial,sans-serif;font-size:11px;line-height:150%;color:#8a8a8a">You received th=
+is email because you subscribed to example.<br><a href=3D"https://click.maile=
+rlite.com/link/c/fbHF6p-zTwvhOnxHIW8Eb7xHdkv2sX3B9dux3QiQ4RGVeDcvYw4tEMeSKth5=
+pV0A56x5PLXqKiKh3s9ADMt9SnyEKIz5K2Zjkj757bpG_9MOS8" style=3D"color:#8a8a8a">U=
+nsubscribe</a> | <a href=3D"https://click.mailerlite.com/link/c/Bb4s-7H9FTwlF=
+-M4yHK40RTo840DiUpuTA3t1VpXuBxIILm-z0wOvvc4Mcbe5UXyhGNBX9lhhCxnZqYEGRn6Y_ciyf=
+-83-0zqQ0nl6l1HtxzyN" style=3D"color:#8a8a8a">Manage preferences</a></td></tr=
+></table><img src=3D"https://click.mailerlite.com/link/o/A_Idi368KHesuQC967ws=
+yAYFeJd8RbEUdbdZ737JlPHlxT3PTnZuwA7JV7Y_h516oNesNeacSLm1EXpyCOrGvMJ--pE3LbPZ1=
+-_9ZqKSeycSIK" width=3D"1" height=3D"1" border=3D"0" alt=3D"" style=3D"height=
+:1px !important;width:1px !important;border-width:0 !important;margin:0 !impo=
+rtant;padding:0 !important"></body>
+
+</html>

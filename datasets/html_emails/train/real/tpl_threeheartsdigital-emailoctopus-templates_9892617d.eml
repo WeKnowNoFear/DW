@@ -1,0 +1,1057 @@
+From: newsletter@raw.githubusercontent.com
+Subject: Wayfair Blog - a template from EmailOctopus
+X-Source-URL: =?utf-8?q?https=3A//raw=2Egithubusercontent=2Ecom/threeheartsd?=
+ =?utf-8?q?igital/emailoctopus-templates/1e9919d6558619b1f8ab3ea2e221d31913c?=
+ =?utf-8?q?8380f/wayfair/blog=2Ehtml?=
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3=
+.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns=3D"http://www.w3.org/1999/xhtml">
+
+<head>
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8" =
+/>
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width; initial-scale=3D=
+1.0; maximum-scale=3D1.0;">
+    <link href=3D"https://fonts.googleapis.com/css?family=3DLato" rel=3D"styl=
+esheet" type=3D"text/css">
+    <title>Wayfair Blog - a template from EmailOctopus</title>
+    <style type=3D"text/css">
+        html {
+            width: 100%;
+        }
+
+         ::-moz-selection {
+            background: #fefac7;
+            color: #4a4a4a;
+        }
+
+         ::selection {
+            background: #fefac7;
+            color: #4a4a4a;
+        }
+
+        body {
+            margin: 0;
+            width: 100%;
+            padding: 0;
+        }
+
+        .ReadMsgBody {
+            width: 100%;
+            background-color: #f1f1f1;
+        }
+
+        .ExternalClass {
+            width: 100%;
+            background-color: #f1f1f1;
+        }
+
+        a {
+            color: #ffcccc;
+            text-decoration: none;
+            font-weight: normal;
+            font-style: normal;
+        }
+
+        p,
+        div,
+        span {
+            margin: 0 !important;
+        }
+
+        table {
+            border-collapse: collapse;
+        }
+
+        @media only screen and (max-width: 599px) {
+            body {
+                width: auto !important;
+            }
+            table table {
+                width: 100% !important;
+            }
+            td.paddingOuter {
+                width: 100% !important;
+                padding-right: 20px !important;
+                padding-left: 20px !important;
+            }
+            td.fullWidth {
+                width: 100% !important;
+                display: block !important;
+                float: left;
+                margin-bottom: 30px !important;
+            }
+            td.fullWidthNM {
+                width: 100% !important;
+                display: block !important;
+                float: left;
+                margin-bottom: 0px !important;
+            }
+            td.center {
+                text-align: center !important;
+            }
+            td.right {
+                text-align: right !important;
+            }
+            td.spacer {
+                display: none !important;
+            }
+            img.scaleImg {
+                width: 100% !important;
+                height: auto;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+    <table width=3D"100%" border=3D"0" align=3D"center" cellpadding=3D"0" cel=
+lspacing=3D"0" bgcolor=3D"#eee7e7" style=3D"padding: 0; margin: 0;">
+        <tr>
+            <td align=3D"center" width=3D"700" valign=3D"top">
+                <!-- Pre header, display none if preferred - add view online =
+link here if required-->
+                <table width=3D"700" border=3D"0" align=3D"center" cellpaddin=
+g=3D"0" cellspacing=3D"0" bgcolor=3D"#f3f3f4" style=3D"padding: 0; margin: 0;=
+">
+                    <tr>
+                        <td class=3D"paddingOuter" valign=3D"top" align=3D"ce=
+nter" style=3D"padding: 10px 0px;">
+                            <table class=3D"tableWrap" width=3D"640" border=
+=3D"0" align=3D"center" cellpadding=3D"0" cellspacing=3D"0" style=3D"">
+                                <tr>
+                                    <td style=3D"padding: 0px;">
+                                        <table class=3D"tableInner" width=3D"=
+640" border=3D"0" align=3D"center" cellpadding=3D"0" cellspacing=3D"0">
+                                            <tr>
+                                                <td class=3D"fullWidthNM" wid=
+th=3D"640" align=3D"left" valign=3D"top" style=3D"padding: 0;">
+                                                    <table width=3D"100%" ali=
+gn=3D"left" border=3D"0" cellpadding=3D"0" cellspacing=3D"0">
+                                                        <tr>
+                                                            <td class=3D"cent=
+er" align=3D"center" valign=3D"top" style=3D"margin: 0; padding-bottom: 0; fo=
+nt-size:13px; font-weight: normal; color:#373737; font-family: Garamond, Bask=
+erville, 'Baskerville Old Face', 'Hoefler Text', 'Times New Roman', serif; li=
+ne-height: 23px;  mso-line-height-rule: exactly;">
+                                                                <span>
+                                                                This design w=
+orks great for keeping subscribers updated on your blog posts
+                                                            </span>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+                <!-- Pre-header End-->
+
+                <!--Header-->
+                <table width=3D"700" border=3D"0" align=3D"center" cellpaddin=
+g=3D"0" cellspacing=3D"0" bgcolor=3D"#ffffff" style=3D"padding: 0; margin: 0;=
+ ">
+                    <tr>
+                        <td class=3D"paddingOuter" valign=3D"top" align=3D"ce=
+nter" style=3D"padding: 40px 0px;">
+                            <table class=3D"tableWrap" width=3D"640" border=
+=3D"0" align=3D"center" cellpadding=3D"0" cellspacing=3D"0" style=3D"">
+                                <tr>
+                                    <td style=3D"padding: 0px;">
+                                        <table class=3D"tableInner" width=3D"=
+640" border=3D"0" align=3D"center" cellpadding=3D"0" cellspacing=3D"0">
+                                            <tr>
+                                                <!--Positioning of logo-->
+                                                <td class=3D"fullWidth" width=
+=3D"305" align=3D"left" valign=3D"top" style=3D"padding: 0;">
+                                                    <table width=3D"100%" ali=
+gn=3D"left" border=3D"0" cellpadding=3D"0" cellspacing=3D"0">
+                                                        <tr>
+                                                            <td class=3D"cent=
+er" align=3D"left" valign=3D"top" style=3D"margin: 0; padding-bottom: 0; font=
+-size:14px; font-weight: normal; color:#949494; font-family: Garamond, Basker=
+ville, 'Baskerville Old Face', 'Hoefler Text', 'Times New Roman', serif; line=
+-height: 100%; ">
+                                                                <span>
+                                                            <a href=3D"#" sty=
+le=3D"text-decoration: none; font-style: normal; font-weight: normal; color:#=
+ffffff;">
+                                                            <img src=3D"http:=
+//i.imgur.com/EPSxcky.jpg" alt=3D"logo" width=3D"286" height=3D"50" border=3D=
+"0" style=3D"display: inline-block;" />
+                                                            </a>
+                                                            </span>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <!--Logo end-->
+
+                                                <!--Spacer-->
+                                                <td class=3D"spacer" width=3D=
+"30" height=3D"0" align=3D"left" valign=3D"top" style=3D"font-size: 0; line-h=
+eight: 0;">
+                                                    &nbsp;
+                                                </td>
+                                                <!--Spacer end-->
+
+                                                <!-- Navigation links-->
+                                                <td class=3D"fullWidthNM" wid=
+th=3D"305" align=3D"left" valign=3D"middle" style=3D"padding: 0;">
+                                                    <table width=3D"100%" ali=
+gn=3D"left" border=3D"0" cellpadding=3D"0" cellspacing=3D"0">
+                                                        <tr>
+                                                            <td class=3D"cent=
+er" align=3D"right" valign=3D"middle" style=3D"margin: 0; padding-bottom: 0; =
+font-size:15px; font-weight: normal; color:#3a3a3a; font-family: Garamond, Ba=
+skerville, 'Baskerville Old Face', 'Hoefler Text', 'Times New Roman', serif; =
+line-height: 100%;  mso-line-height-rule: exactly;">
+                                                                <span>
+                                                            <a href=3D"#" sty=
+le=3D"text-decoration: none; font-style: normal; font-weight: normal; color:#=
+3a3a3a;">
+                                                            Home
+                                                            </a>
+                                                            &nbsp;&nbsp;
+                                                            <a href=3D"#" sty=
+le=3D"text-decoration: none; font-style: normal; font-weight: normal; color:#=
+3a3a3a;">
+                                                            Travel
+                                                            </a>
+                                                            &nbsp;&nbsp;
+                                                            <a href=3D"#" sty=
+le=3D"text-decoration: none; font-style: normal; font-weight: normal; color:#=
+3a3a3a;">
+                                                            Fashion
+                                                            </a>
+                              &nbsp;&nbsp;
+                              <a href=3D"#" style=3D"text-decoration: none; f=
+ont-style: normal; font-weight: normal; color:#3a3a3a;">
+                              Interiors
+                              </a>
+                                                        </span>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <!--Navigation links end-->
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+                <!--Header end-->
+                <!-- Hero Image start -->
+                <table width=3D"700" bgcolor=3D"#3a3a3a" background=3D"https:=
+//i.imgur.com/Xd0Ul3R.jpg" border=3D"0" align=3D"center" cellpadding=3D"0" ce=
+llspacing=3D"0" style=3D"background-image: url(https://i.imgur.com/Xd0Ul3R.jp=
+g); background-position: center center; -webkit-background-size: cover; -moz-=
+background-size: cover; -o-background-size: cover; background-size: cover; ba=
+ckground-repeat: repeat; ">
+                    <!--[if gte mso 9]>
+          <v:rect xmlns:v=3D"urn:schemas-microsoft-com:vml" fill=3D"true" str=
+oke=3D"false" style=3D"width:700px; ">
+          <v:fill type=3D"tile" src=3D"https://i.imgur.com/Xd0Ul3R.jpg" color=
+=3D"#3a3a3a" />
+          <v:textbox style=3D"mso-fit-shape-to-text:true" inset=3D"0,0,0,0">
+          <![endif]-->
+                    <tr>
+                        <td class=3D"paddingOuter" valign=3D"top" align=3D"ce=
+nter">
+                            <table class=3D"tableWrap" width=3D"640" border=
+=3D"0" align=3D"center" cellpadding=3D"0" cellspacing=3D"0">
+                                <tr>
+                                    <td style=3D"padding-top: 30px;padding-bo=
+ttom:30px;">
+                                        <table class=3D"tableInner" width=3D"=
+640" border=3D"0" align=3D"center" cellpadding=3D"0" cellspacing=3D"0">
+                                            <tr>
+                                                <td class=3D"fullWidthNM" wid=
+th=3D"640" align=3D"left" valign=3D"top" style=3D"padding: 0;">
+                                                    <table width=3D"100%" ali=
+gn=3D"left" border=3D"0" align=3D"center" cellpadding=3D"0" cellspacing=3D"0">
+                                                        <tr>
+                                                            <td align=3D"cent=
+er" valign=3D"top" style=3D"margin: 0; padding: 15px 0px 15px; text-transform=
+: uppercase; font-size:25px ; font-weight: normal; color:#ffffff; font-family=
+: Lato, Helvetica Neue, Helvetica, Arial, sans-serif; line-height: 40px;  mso=
+-line-height-rule: exactly;">
+                                                                <span>
+                                <a href=3D"#" style=3D"text-decoration: none;=
+ font-style: normal; font-weight: normal; color:#ffffff;">
+                                  New from the blog
+                                </a>
+                              </span>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    <!--[if gte mso 9]>
+        </v:textbox>
+        </v:rect>
+        <![endif]-->
+                </table>
+                <!-- Hero image end-->
+                <!--Spacer-->
+                <table width=3D"700" border=3D"0" align=3D"center" cellpaddin=
+g=3D"0" cellspacing=3D"0" bgcolor=3D"#ffffff" style=3D"padding: 0; margin: 0;=
+ ">
+                    <tr>
+                        <td class=3D"paddingOuter" align=3D"center" valign=3D=
+"top" align=3D"center">
+                            <table class=3D"tableWrap" width=3D"640" border=
+=3D"0" align=3D"center" cellpadding=3D"0" cellspacing=3D"0">
+                                <tr>
+                                    <td align=3D"center" height=3D"30" style=
+=3D"padding:0; line-height: 0;">
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+                <!-- Spacer end-->
+                <!-- Single column blog post-->
+                <table width=3D"700" border=3D"0" align=3D"center" cellpaddin=
+g=3D"0" cellspacing=3D"0" bgcolor=3D"#ffffff" style=3D"padding: 0; margin: 0;=
+ ">
+                    <tr>
+                        <td class=3D"paddingOuter" valign=3D"top" align=3D"ce=
+nter">
+                            <table class=3D"tableWrap" width=3D"640" border=
+=3D"0" align=3D"center" cellpadding=3D"0" cellspacing=3D"0" style=3D"">
+                                <tr>
+                                    <td style=3D"padding: 0px;">
+                                        <table class=3D"tableInner" width=3D"=
+640" border=3D"0" align=3D"center" cellpadding=3D"0" cellspacing=3D"0">
+                                            <tr>
+                                                <td class=3D"fullWidthNM" wid=
+th=3D"640" align=3D"left" valign=3D"top" style=3D"padding: 0;">
+                                                    <table width=3D"100%" ali=
+gn=3D"left" border=3D"0" align=3D"center" cellpadding=3D"0" cellspacing=3D"0">
+                                                        <!--Image section-->
+                                                        <tr>
+                                                            <td align=3D"left=
+" valign=3D"top" style=3D"margin: 0; padding-bottom: 15px; font-size:14px ; f=
+ont-weight: normal; color:#9a9a9a; font-family: Lato, Helvetica Neue, Helveti=
+ca, Arial, sans-serif; line-height: 100%;">
+                                                                <span>
+                                <a href=3D"#" style=3D"text-decoration: none;=
+ font-style: normal; font-weight: normal;">
+                                <img class=3D"scaleImg" src=3D"https://i.imgu=
+r.com/VGW7hCS.jpg" alt=3D"Graph" width=3D"640" height=3D"320" style=3D"displa=
+y: block;" />
+                                </a>
+                              </span>
+                                                            </td>
+                                                        </tr>
+                                                        <!--Image section end=
+-->
+
+                                                        <!--Blog heading-->
+                                                        <tr>
+                                                            <td align=3D"left=
+" valign=3D"top" style=3D"margin: 0; padding-bottom: 2px; font-size:18px ; fo=
+nt-weight: 500; color:#3a3a3a; font-family: Lato, Helvetica Neue, Helvetica, =
+Arial, sans-serif; line-height: 28px;  mso-line-height-rule: exactly;">
+                                                                <span>
+                                <a href=3D"https://emailoctopus.com/blog/the-=
+importance-of-email-send-time/" style=3D"text-decoration: none; font-style: n=
+ormal; font-weight: 500; color:#3a3a3a;">
+                                The importance of email send time
+                                </a>
+                              </span>
+                                                            </td>
+                                                        </tr>
+                                                        <!--Blog heading end-=
+->
+
+                                                        <!--Blog sub-heading-=
+->
+                                                        <tr>
+                                                            <td align=3D"left=
+" valign=3D"top" style=3D"margin: 0; padding-bottom: 10px; font-size:12px; fo=
+nt-weight: normal; color:#949494; font-family: Garamond, Baskerville, 'Basker=
+ville Old Face', 'Hoefler Text', 'Times New Roman', serif; line-height: 18px;=
+  mso-line-height-rule: exactly;">
+                                                                <span>
+                                May 21, 2016
+                              </span>
+                                                            </td>
+                                                        </tr>
+                                                        <!--Blog sub-heading =
+end-->
+
+                                                        <!--Blog body copy-->
+                                                        <tr>
+                                                            <td align=3D"left=
+" valign=3D"top" style=3D"margin: 0; padding-bottom: 0; font-size:14px; font-=
+weight: normal; color:#949494; font-family: Garamond, Baskerville, 'Baskervil=
+le Old Face', 'Hoefler Text', 'Times New Roman', serif; line-height: 24px;  m=
+so-line-height-rule: exactly;">
+                                                                <span>
+                                It=E2=80=99s been common knowledge in the ema=
+il marketing industry for a while, that email send time can have a huge effec=
+t on your open rates. We analysed the millions of emails sent through the Ema=
+ilOctopus platform and like many studies before us, found that email send day=
+ can have an impact as well as time.
+                              </span>
+                                                            </td>
+                                                        </tr>
+                                                        <!--Blog body end-->
+
+                                                        <!--Link to read more=
+-->
+                                                        <tr>
+                                                            <td align=3D"left=
+" valign=3D"middle" style=3D"padding-top: 15px; text-transform: uppercase; fo=
+nt-weight: 500; font-size: 14px; line-height: 100%; font-family: Lato, Helvet=
+ica Neue, Helvetica, Arial, sans-serif; color:#ffcccc; margin: 0 !important; =
+mso-line-height-rule: exactly;">
+                                                                <span>
+                                <a href=3D"#" style=3D"text-decoration: none;=
+ font-style: normal; font-weight: 500; color:#ffcccc;">
+                                Read more
+                                </a>
+                              </span>
+                                                            </td>
+                                                        </tr>
+                                                        <!--Link end-->
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+
+                                <!--Spacing-->
+                                <tr>
+                                    <td height=3D"60" style=3D"padding:0; lin=
+e-height: 0;">
+                                        &nbsp;
+                                    </td>
+                                </tr>
+                                <!--Spacing end-->
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+                <!-- Single column blog post end-->
+
+                <!-- Double column blog post-->
+                <table width=3D"700" border=3D"0" align=3D"center" cellpaddin=
+g=3D"0" cellspacing=3D"0" bgcolor=3D"#ffffff" style=3D"padding: 0; margin: 0;=
+ ">
+                    <tr>
+                        <td class=3D"paddingOuter" valign=3D"top" align=3D"ce=
+nter">
+                            <table class=3D"tableWrap" width=3D"640" border=
+=3D"0" align=3D"center" cellpadding=3D"0" cellspacing=3D"0" style=3D"">
+                                <tr>
+                                    <td style=3D"padding: 0px;">
+                                        <table class=3D"tableInner" width=3D"=
+640" border=3D"0" align=3D"center" cellpadding=3D"0" cellspacing=3D"0">
+                                            <tr>
+
+                                                <td class=3D"fullWidth" width=
+=3D"305" align=3D"left" valign=3D"top" style=3D"padding: 0;">
+                                                    <table width=3D"100%" ali=
+gn=3D"left" border=3D"0" align=3D"center" cellpadding=3D"0" cellspacing=3D"0">
+                                                        <!--Image section-->
+                                                        <tr>
+                                                            <td align=3D"left=
+" valign=3D"top" style=3D"margin: 0; padding-bottom: 15px; font-size:14px ; f=
+ont-weight: normal; color:#9a9a9a; font-family: Lato, Helvetica Neue, Helveti=
+ca, Arial, sans-serif; line-height: 100%;">
+                                                                <span>
+                                <a href=3D"#" style=3D"text-decoration: none;=
+ font-style: normal; font-weight: normal;">
+                                <img class=3D"scaleImg" src=3D"http://i.imgur=
+.com/dV2N0cP.jpg" alt=3D"Reiss image" width=3D"305" height=3D"190" style=3D"d=
+isplay: block;" />
+                                </a>
+                              </span>
+                                                            </td>
+                                                        </tr>
+                                                        <!--Image section end=
+-->
+
+                                                        <!--Blog heading-->
+                                                        <tr>
+                                                            <td align=3D"left=
+" valign=3D"top" style=3D"margin: 0; padding-bottom: 2px; font-size:18px ; fo=
+nt-weight: 500; color:#3a3a3a; font-family: Lato, Helvetica Neue, Helvetica, =
+Arial, sans-serif; line-height: 28px;  mso-line-height-rule: exactly;">
+                                                                <span>
+                                <a href=3D"#" style=3D"text-decoration: none;=
+ font-style: normal; font-weight: 500; color:#3a3a3a;">
+                                  AW16 Trends to watch out for
+                                </a>
+                              </span>
+                                                            </td>
+                                                        </tr>
+                                                        <!--Blog heading end-=
+->
+
+                                                        <!--Blog sub-heading-=
+->
+                                                        <tr>
+                                                            <td align=3D"left=
+" valign=3D"top" style=3D"margin: 0; padding-bottom: 10px; font-size:12px; fo=
+nt-weight: normal; color:#949494; font-family: Garamond, Baskerville, 'Basker=
+ville Old Face', 'Hoefler Text', 'Times New Roman', serif; line-height: 18px;=
+  mso-line-height-rule: exactly;">
+                                                                <span>
+                                July 25, 2016
+                              </span>
+                                                            </td>
+                                                        </tr>
+                                                        <!--Blog sub-heading =
+end-->
+
+                                                        <!--Blog body copy-->
+                                                        <tr>
+                                                            <td align=3D"left=
+" valign=3D"top" style=3D"margin: 0; padding-bottom: 0; font-size:14px; font-=
+weight: normal; color:#949494; font-family: Garamond, Baskerville, 'Baskervil=
+le Old Face', 'Hoefler Text', 'Times New Roman', serif; line-height: 24px;  m=
+so-line-height-rule: exactly;">
+                                                                <span>
+                                We round up the top trends from the catwalks =
+of London, Paris and Milan.
+                              </span>
+                                                            </td>
+                                                        </tr>
+                                                        <!--Blog body end-->
+
+                                                        <!--Link to read more=
+-->
+                                                        <tr>
+                                                            <td align=3D"left=
+" valign=3D"middle" style=3D"padding-top: 15px; text-transform: uppercase; fo=
+nt-weight: 500; font-size: 14px; line-height: 100%; font-family: Lato, Helvet=
+ica Neue, Helvetica, Arial, sans-serif; color:#ffcccc; margin: 0 !important; =
+mso-line-height-rule: exactly;">
+                                                                <span>
+                                <a href=3D"#" style=3D"text-decoration: none;=
+ font-style: normal; font-weight: 500; color:#ffcccc;">
+                                Read More
+                                </a>
+                              </span>
+                                                            </td>
+                                                        </tr>
+                                                        <!--Link end-->
+                                                    </table>
+                                                </td>
+
+
+                                                <!--Spacer-->
+                                                <td class=3D"spacer" width=3D=
+"30" height=3D"0" align=3D"left" valign=3D"top" style=3D"font-size: 0; line-h=
+eight: 0;">
+                                                    &nbsp;
+                                                </td>
+                                                <!--Spacer end-->
+
+
+                                                <td class=3D"fullWidthNM" wid=
+th=3D"305" align=3D"left" valign=3D"top" style=3D"padding: 0;">
+                                                    <table width=3D"100%" ali=
+gn=3D"left" border=3D"0" align=3D"center" cellpadding=3D"0" cellspacing=3D"0">
+                                                        <!--Image section-->
+                                                        <tr>
+                                                            <td align=3D"left=
+" valign=3D"top" style=3D"margin: 0; padding-bottom: 15px; font-size:14px ; f=
+ont-weight: normal; color:#9a9a9a; font-family: Lato, Helvetica Neue, Helveti=
+ca, Arial, sans-serif; line-height: 100%;">
+                                                                <span>
+                                <a href=3D"#" style=3D"text-decoration: none;=
+ font-style: normal; font-weight: normal;">
+                                <img class=3D"scaleImg" src=3D"http://i.imgur=
+.com/dV2N0cP.jpg" alt=3D"Reiss image" width=3D"305" height=3D"190" style=3D"d=
+isplay: block;" />
+                                </a>
+                              </span>
+                                                            </td>
+                                                        </tr>
+                                                        <!--Image section end=
+-->
+
+                                                        <!--Blog heading-->
+                                                        <tr>
+                                                            <td align=3D"left=
+" valign=3D"top" style=3D"margin: 0; padding-bottom: 2px; font-size:18px ; fo=
+nt-weight: 500; color:#3a3a3a; font-family: Lato, Helvetica Neue, Helvetica, =
+Arial, sans-serif; line-height: 28px;  mso-line-height-rule: exactly;">
+                                                                <span>
+                                <a href=3D"#" style=3D"text-decoration: none;=
+ font-style: normal; font-weight: 500; color:#3a3a3a;">
+                                  AW16 Trends to watch out for
+                                </a>
+                              </span>
+                                                            </td>
+                                                        </tr>
+                                                        <!--Blog heading end-=
+->
+
+                                                        <!--Blog sub-heading-=
+->
+                                                        <tr>
+                                                            <td align=3D"left=
+" valign=3D"top" style=3D"margin: 0; padding-bottom: 10px; font-size:12px; fo=
+nt-weight: normal; color:#949494; font-family: Garamond, Baskerville, 'Basker=
+ville Old Face', 'Hoefler Text', 'Times New Roman', serif; line-height: 18px;=
+  mso-line-height-rule: exactly;">
+                                                                <span>
+                                July 25, 2016
+                              </span>
+                                                            </td>
+                                                        </tr>
+                                                        <!--Blog sub-heading =
+end-->
+
+                                                        <!--Blog body copy-->
+                                                        <tr>
+                                                            <td align=3D"left=
+" valign=3D"top" style=3D"margin: 0; padding-bottom: 0; font-size:14px; font-=
+weight: normal; color:#949494; font-family: Garamond, Baskerville, 'Baskervil=
+le Old Face', 'Hoefler Text', 'Times New Roman', serif; line-height: 24px;  m=
+so-line-height-rule: exactly;">
+                                                                <span>
+                                We round up the top trends from the catwalks =
+of London, Paris and Milan.
+                              </span>
+                                                            </td>
+                                                        </tr>
+                                                        <!--Blog body end-->
+
+                                                        <!--Link to read more=
+-->
+                                                        <tr>
+                                                            <td align=3D"left=
+" valign=3D"middle" style=3D"padding-top: 15px; text-transform: uppercase; fo=
+nt-weight: 500; font-size: 14px; line-height: 100%; font-family: Lato, Helvet=
+ica Neue, Helvetica, Arial, sans-serif; color:#ffcccc; margin: 0 !important; =
+mso-line-height-rule: exactly;">
+                                                                <span>
+                                <a href=3D"#" style=3D"text-decoration: none;=
+ font-style: normal; font-weight: 500; color:#ffcccc;">
+                                Read More
+                                </a>
+                              </span>
+                                                            </td>
+                                                        </tr>
+                                                        <!--Link end-->
+                                                    </table>
+                                                </td>
+
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+
+                                <!--Spacing-->
+                                <tr>
+                                    <td height=3D"60" style=3D"padding:0; lin=
+e-height: 0;">
+                                        &nbsp;
+                                    </td>
+                                </tr>
+                                <!--Spacing end-->
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+                <!-- Double column blog post end-->
+
+                <!-- 3 column blog post-->
+                <table width=3D"700" border=3D"0" align=3D"center" cellpaddin=
+g=3D"0" cellspacing=3D"0" bgcolor=3D"#ffffff" style=3D"padding: 0; margin: 0;=
+ ">
+                    <tr>
+                        <td class=3D"paddingOuter" valign=3D"top" align=3D"ce=
+nter">
+                            <table class=3D"tableWrap" width=3D"640" border=
+=3D"0" align=3D"center" cellpadding=3D"0" cellspacing=3D"0" style=3D"">
+                                <tr>
+                                    <td style=3D"padding: 0px;">
+                                        <table class=3D"tableInner" width=3D"=
+640" border=3D"0" align=3D"center" cellpadding=3D"0" cellspacing=3D"0">
+                                            <tr>
+
+                                                <td class=3D"fullWidth" width=
+=3D"193" align=3D"left" valign=3D"top" style=3D"padding: 0;">
+                                                    <table width=3D"100%" ali=
+gn=3D"left" border=3D"0" align=3D"center" cellpadding=3D"0" cellspacing=3D"0">
+                                                        <!--Image section-->
+                                                        <tr>
+                                                            <td align=3D"left=
+" valign=3D"top" style=3D"margin: 0; padding-bottom: 15px; font-size:14px ; f=
+ont-weight: normal; color:#9a9a9a; font-family: Lato, Helvetica Neue, Helveti=
+ca, Arial, sans-serif; line-height: 100%;">
+                                                                <span>
+                                <a href=3D"#" style=3D"text-decoration: none;=
+ font-style: normal; font-weight: normal;">
+                                <img class=3D"scaleImg" src=3D"http://i.imgur=
+.com/oZWLCN6.jpg" alt=3D"Explorer" width=3D"193" height=3D"140" style=3D"disp=
+lay: block;" />
+                                </a>
+                              </span>
+                                                            </td>
+                                                        </tr>
+                                                        <!--Image section end=
+-->
+
+                                                        <!--Blog heading-->
+                                                        <tr>
+                                                            <td align=3D"left=
+" valign=3D"top" style=3D"margin: 0; padding-bottom: 2px; font-size:18px ; fo=
+nt-weight: 500; color:#3a3a3a; font-family: Lato, Helvetica Neue, Helvetica, =
+Arial, sans-serif; line-height: 28px;  mso-line-height-rule: exactly;">
+                                                                <span>
+                                <a href=3D"#" style=3D"text-decoration: none;=
+ font-style: normal; font-weight: 500; color:#3a3a3a;">
+                                Explore Australia
+                                </a>
+                              </span>
+                                                            </td>
+                                                        </tr>
+                                                        <!--Blog heading end-=
+->
+
+                                                        <!--Blog sub-heading-=
+->
+                                                        <tr>
+                                                            <td align=3D"left=
+" valign=3D"top" style=3D"margin: 0; padding-bottom: 10px; font-size:12px; fo=
+nt-weight: normal; color:#949494; font-family: Garamond, Baskerville, 'Basker=
+ville Old Face', 'Hoefler Text', 'Times New Roman', serif; line-height: 18px;=
+  mso-line-height-rule: exactly;">
+                                                                <span>
+                                August 15, 2015
+                              </span>
+                                                            </td>
+                                                        </tr>
+                                                        <!--Blog sub-heading =
+end-->
+
+                                                        <!--Blog body copy-->
+                                                        <tr>
+                                                            <td align=3D"left=
+" valign=3D"top" style=3D"margin: 0; padding-bottom: 0; font-size:14px; font-=
+weight: normal; color:#949494; font-family: Garamond, Baskerville, 'Baskervil=
+le Old Face', 'Hoefler Text', 'Times New Roman', serif; line-height: 24px;  m=
+so-line-height-rule: exactly;">
+                                                                <span>
+                                From unforgettable wildlife encounters and tr=
+opical rainforest.
+                              </span>
+                                                            </td>
+                                                        </tr>
+                                                        <!--Blog body end-->
+
+                                                        <!--Link to read more=
+-->
+                                                        <tr>
+                                                            <td align=3D"left=
+" valign=3D"middle" style=3D"padding-top: 15px; text-transform: uppercase; fo=
+nt-weight: 500; font-size: 14px; line-height: 100%; font-family: Lato, Helvet=
+ica Neue, Helvetica, Arial, sans-serif; color:#ffcccc; margin: 0 !important; =
+mso-line-height-rule: exactly;">
+                                                                <span>
+                                <a href=3D"#" style=3D"text-decoration: none;=
+ font-style: normal; font-weight: 500; color:#ffcccc;">
+                                Read More
+                                </a>
+                              </span>
+                                                            </td>
+                                                        </tr>
+                                                        <!--Link end-->
+                                                    </table>
+                                                </td>
+
+
+                                                <!--Spacer-->
+                                                <td class=3D"spacer" width=3D=
+"30" height=3D"0" align=3D"left" valign=3D"top" style=3D"font-size: 0; line-h=
+eight: 0;">
+                                                    &nbsp;
+                                                </td>
+                                                <!--Spacer end-->
+
+                                                <td class=3D"fullWidth" width=
+=3D"193" align=3D"left" valign=3D"top" style=3D"padding: 0;">
+                                                    <table width=3D"100%" ali=
+gn=3D"left" border=3D"0" align=3D"center" cellpadding=3D"0" cellspacing=3D"0">
+                                                        <!--Image section-->
+                                                        <tr>
+                                                            <td align=3D"left=
+" valign=3D"top" style=3D"margin: 0; padding-bottom: 15px; font-size:14px ; f=
+ont-weight: normal; color:#9a9a9a; font-family: Lato, Helvetica Neue, Helveti=
+ca, Arial, sans-serif; line-height: 100%;">
+                                                                <span>
+                                <a href=3D"#" style=3D"text-decoration: none;=
+ font-style: normal; font-weight: normal;">
+                                <img class=3D"scaleImg" src=3D"http://i.imgur=
+.com/oZWLCN6.jpg" alt=3D"Explorer" width=3D"193" height=3D"140" style=3D"disp=
+lay: block;" />
+                                </a>
+                              </span>
+                                                            </td>
+                                                        </tr>
+                                                        <!--Image section end=
+-->
+
+                                                        <!--Blog heading-->
+                                                        <tr>
+                                                            <td align=3D"left=
+" valign=3D"top" style=3D"margin: 0; padding-bottom: 2px; font-size:18px ; fo=
+nt-weight: 500; color:#3a3a3a; font-family: Lato, Helvetica Neue, Helvetica, =
+Arial, sans-serif; line-height: 28px;  mso-line-height-rule: exactly;">
+                                                                <span>
+                                <a href=3D"#" style=3D"text-decoration: none;=
+ font-style: normal; font-weight: 500; color:#3a3a3a;">
+                                Explore Australia
+                                </a>
+                              </span>
+                                                            </td>
+                                                        </tr>
+                                                        <!--Blog heading end-=
+->
+
+                                                        <!--Blog sub-heading-=
+->
+                                                        <tr>
+                                                            <td align=3D"left=
+" valign=3D"top" style=3D"margin: 0; padding-bottom: 10px; font-size:12px; fo=
+nt-weight: normal; color:#949494; font-family: Garamond, Baskerville, 'Basker=
+ville Old Face', 'Hoefler Text', 'Times New Roman', serif; line-height: 18px;=
+  mso-line-height-rule: exactly;">
+                                                                <span>
+                                August 15, 2015
+                              </span>
+                                                            </td>
+                                                        </tr>
+                                                        <!--Blog sub-heading =
+end-->
+
+                                                        <!--Blog body copy-->
+                                                        <tr>
+                                                            <td align=3D"left=
+" valign=3D"top" style=3D"margin: 0; padding-bottom: 0; font-size:14px; font-=
+weight: normal; color:#949494; font-family: Garamond, Baskerville, 'Baskervil=
+le Old Face', 'Hoefler Text', 'Times New Roman', serif; line-height: 24px;  m=
+so-line-height-rule: exactly;">
+                                                                <span>
+                                From unforgettable wildlife encounters and tr=
+opical rainforest.
+                              </span>
+                                                            </td>
+                                                        </tr>
+                                                        <!--Blog body end-->
+
+                                                        <!--Link to read more=
+-->
+                                                        <tr>
+                                                            <td align=3D"left=
+" valign=3D"middle" style=3D"padding-top: 15px; text-transform: uppercase; fo=
+nt-weight: 500; font-size: 14px; line-height: 100%; font-family: Lato, Helvet=
+ica Neue, Helvetica, Arial, sans-serif; color:#ffcccc; margin: 0 !important; =
+mso-line-height-rule: exactly;">
+                                                                <span>
+                                <a href=3D"#" style=3D"text-decoration: none;=
+ font-style: normal; font-weight: 500; color:#ffcccc;">
+                                Read More
+                                </a>
+                              </span>
+                                                            </td>
+                                                        </tr>
+                                                        <!--Link end-->
+                                                    </table>
+                                                </td>
+
+                                                <!--Spacer-->
+                                                <td class=3D"spacer" width=3D=
+"30" height=3D"0" align=3D"left" valign=3D"top" style=3D"font-size: 0; line-h=
+eight: 0;">
+                                                    &nbsp;
+                                                </td>
+                                                <!--Spacer end-->
+
+
+                                                <td class=3D"fullWidthNM" wid=
+th=3D"193" align=3D"left" valign=3D"top" style=3D"padding: 0;">
+                                                    <table width=3D"100%" ali=
+gn=3D"left" border=3D"0" align=3D"center" cellpadding=3D"0" cellspacing=3D"0">
+                                                        <!--Image section-->
+                                                        <tr>
+                                                            <td align=3D"left=
+" valign=3D"top" style=3D"margin: 0; padding-bottom: 15px; font-size:14px ; f=
+ont-weight: normal; color:#9a9a9a; font-family: Lato, Helvetica Neue, Helveti=
+ca, Arial, sans-serif; line-height: 100%;">
+                                                                <span>
+                                <a href=3D"#" style=3D"text-decoration: none;=
+ font-style: normal; font-weight: normal;">
+                                <img class=3D"scaleImg" src=3D"http://i.imgur=
+.com/oZWLCN6.jpg" alt=3D"Explorer" width=3D"193" height=3D"140" style=3D"disp=
+lay: block;" />
+                                </a>
+                              </span>
+                                                            </td>
+                                                        </tr>
+                                                        <!--Image section end=
+-->
+
+                                                        <!--Blog heading-->
+                                                        <tr>
+                                                            <td align=3D"left=
+" valign=3D"top" style=3D"margin: 0; padding-bottom: 2px; font-size:18px ; fo=
+nt-weight: 500; color:#3a3a3a; font-family: Lato, Helvetica Neue, Helvetica, =
+Arial, sans-serif; line-height: 28px;  mso-line-height-rule: exactly;">
+                                                                <span>
+                                <a href=3D"#" style=3D"text-decoration: none;=
+ font-style: normal; font-weight: 500; color:#3a3a3a;">
+                                Explore Australia
+                                </a>
+                              </span>
+                                                            </td>
+                                                        </tr>
+                                                        <!--Blog heading end-=
+->
+
+                                                        <!--Blog sub-heading-=
+->
+                                                        <tr>
+                                                            <td align=3D"left=
+" valign=3D"top" style=3D"margin: 0; padding-bottom: 10px; font-size:12px; fo=
+nt-weight: normal; color:#949494; font-family: Garamond, Baskerville, 'Basker=
+ville Old Face', 'Hoefler Text', 'Times New Roman', serif; line-height: 18px;=
+  mso-line-height-rule: exactly;">
+                                                                <span>
+                                August 15, 2015
+                              </span>
+                                                            </td>
+                                                        </tr>
+                                                        <!--Blog sub-heading =
+end-->
+
+                                                        <!--Blog body copy-->
+                                                        <tr>
+                                                            <td align=3D"left=
+" valign=3D"top" style=3D"margin: 0; padding-bottom: 0; font-size:14px; font-=
+weight: normal; color:#949494; font-family: Garamond, Baskerville, 'Baskervil=
+le Old Face', 'Hoefler Text', 'Times New Roman', serif; line-height: 24px;  m=
+so-line-height-rule: exactly;">
+                                                                <span>
+                                From unforgettable wildlife encounters and tr=
+opical rainforest.
+                              </span>
+                                                            </td>
+                                                        </tr>
+                                                        <!--Blog body end-->
+
+                                                        <!--Link to read more=
+-->
+                                                        <tr>
+                                                            <td align=3D"left=
+" valign=3D"middle" style=3D"padding-top: 15px; text-transform: uppercase; fo=
+nt-weight: 500; font-size: 14px; line-height: 100%; font-family: Lato, Helvet=
+ica Neue, Helvetica, Arial, sans-serif; color:#ffcccc; margin: 0 !important; =
+mso-line-height-rule: exactly;">
+                                                                <span>
+                                <a href=3D"#" style=3D"text-decoration: none;=
+ font-style: normal; font-weight: 500; color:#ffcccc;">
+                                Read More
+                                </a>
+                              </span>
+                                                            </td>
+                                                        </tr>
+                                                        <!--Link end-->
+                                                    </table>
+                                                </td>
+
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+
+                                <!--Spacing-->
+                                <tr>
+                                    <td height=3D"60" style=3D"padding:0; lin=
+e-height: 0;">
+                                        &nbsp;
+                                    </td>
+                                </tr>
+                                <!--Spacing end-->
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+                <!-- 3 column blog post end-->
+
+                <!-- Footer-->
+                <table width=3D"700" border=3D"0" align=3D"center" cellpaddin=
+g=3D"0" cellspacing=3D"0" bgcolor=3D"#3b3b3b" style=3D"padding: 0; margin: 0;=
+ ">
+                    <tr>
+                        <td class=3D"paddingOuter" valign=3D"top" align=3D"ce=
+nter" style=3D"padding: 0px;">
+                            <table class=3D"tableWrap" width=3D"640" border=
+=3D"0" align=3D"center" cellpadding=3D"0" cellspacing=3D"0" style=3D"">
+                                <tr>
+                                    <td style=3D"padding: 40px 0px; border-bo=
+ttom: 1px solid #585757;">
+                                        <table class=3D"tableInner" width=3D"=
+640" border=3D"0" align=3D"center" cellpadding=3D"0" cellspacing=3D"0" style=
+=3D"">
+                                            <tr>
+                                                <td class=3D"fullWidth" width=
+=3D"640" align=3D"center" valign=3D"top" style=3D"padding: 0;margin: 0; paddi=
+ng-top: 0; font-size:13px; font-weight: normal; color:#868686; font-family: G=
+aramond, Baskerville, 'Baskerville Old Face', 'Hoefler Text', 'Times New Roma=
+n', serif; line-height: 23px;  mso-line-height-rule: exactly;">
+                                                    <span>
+                                                    Email template by <a href=
+=3D"https://emailoctopus.com/?utm_source=3Dtemplates&utm_medium=3Demail&utm_c=
+ampaign=3Dtemplates" style=3D"text-decoration: underline; font-style: normal;=
+ font-weight: normal; color:#868686;">EmailOctopus</a> - email marketing for =
+next to nothing. <br /><a href=3D"https://www.mailservice.com/unsubscribeurl"=
+ style=3D"text-decoration: none; font-style: normal; font-weight: normal; col=
+or:#ffffff;">Unsubscribe</a>
+                                                </span>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+                <!-- Footer end-->
+            </td>
+        </tr>
+    </table>
+</body>
+
+</html>

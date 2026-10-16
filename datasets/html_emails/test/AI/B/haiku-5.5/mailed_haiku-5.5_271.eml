@@ -1,0 +1,140 @@
+From: Parkside Fitness <noreply@parksidefitness.com>
+To: customer@example.com
+Subject: Payment received - October receipt
+Date: Thu, 01 Oct 2026 08:02:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en">
+<head>
+<meta charset=3D"utf-8">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1">
+<title>Payment received</title>
+<style type=3D"text/css">
+body { margin: 0; padding: 0; background-color: #f2f2f2; }
+table, td { border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspac=
+e: 0pt; }
+img { border: 0; display: block; }
+@media only screen and (max-width: 480px) {
+  .container { width: 100% !important; }
+  .stack { display: block !important; width: 100% !important; }
+}
+</style>
+</head>
+<body style=3D"margin: 0; padding: 0; background-color: #f2f2f2; font-family:=
+ Arial, Helvetica, sans-serif;">
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" border=3D"0" style=3D"background-color: #f2f2f2;">
+<tr>
+<td align=3D"center" style=3D"padding: 20px 10px;">
+<table class=3D"container" role=3D"presentation" width=3D"600" cellpadding=3D=
+"0" cellspacing=3D"0" border=3D"0" style=3D"width: 600px; background-color: #=
+ffffff;">
+<tr>
+<td style=3D"padding: 22px 30px; background-color: #111827;">
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" border=3D"0">
+<tr>
+<td align=3D"left" style=3D"font-size: 20px; font-weight: bold; color: #fffff=
+f;">Parkside Fitness</td>
+<td align=3D"right" style=3D"font-size: 13px; color: #9ca3af;">Receipt</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td style=3D"padding: 30px 30px 10px 30px; font-size: 15px; line-height: 22px=
+; color: #374151;">
+<h1 style=3D"margin: 0 0 12px 0; font-size: 22px; color: #111827;">Thanks, yo=
+ur payment went through</h1>
+<p style=3D"margin: 0;">Hi Alex, we have received your monthly membership pay=
+ment. Your Parkside Plus membership is active through 31 October 2026.</p>
+</td>
+</tr>
+<tr>
+<td style=3D"padding: 16px 30px;">
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" border=3D"0" style=3D"border: 1px solid #e5e7eb;">
+<tr style=3D"background-color: #f9fafb;">
+<td style=3D"padding: 10px 14px; font-size: 13px; font-weight: bold; color: #=
+6b7280; border-bottom: 1px solid #e5e7eb;">Description</td>
+<td align=3D"right" style=3D"padding: 10px 14px; font-size: 13px; font-weight=
+: bold; color: #6b7280; border-bottom: 1px solid #e5e7eb;">Amount</td>
+</tr>
+<tr>
+<td style=3D"padding: 12px 14px; font-size: 14px; color: #111827; border-bott=
+om: 1px solid #e5e7eb;">Parkside Plus membership (October 2026)</td>
+<td align=3D"right" style=3D"padding: 12px 14px; font-size: 14px; color: #111=
+827; border-bottom: 1px solid #e5e7eb;">$49.00</td>
+</tr>
+<tr>
+<td style=3D"padding: 12px 14px; font-size: 14px; color: #111827; border-bott=
+om: 1px solid #e5e7eb;">Sales tax (8%)</td>
+<td align=3D"right" style=3D"padding: 12px 14px; font-size: 14px; color: #111=
+827; border-bottom: 1px solid #e5e7eb;">$3.92</td>
+</tr>
+<tr>
+<td style=3D"padding: 12px 14px; font-size: 15px; font-weight: bold; color: #=
+111827;">Total paid</td>
+<td align=3D"right" style=3D"padding: 12px 14px; font-size: 15px; font-weight=
+: bold; color: #111827;">$52.92</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td style=3D"padding: 0 30px 16px 30px; font-size: 14px; line-height: 20px; c=
+olor: #374151;">
+<p style=3D"margin: 0 0 6px 0;"><strong>Receipt no.:</strong> PF-2026-100481<=
+/p>
+<p style=3D"margin: 0 0 6px 0;"><strong>Date:</strong> 1 October 2026</p>
+<p style=3D"margin: 0;"><strong>Payment method:</strong> Visa ending in 4417<=
+/p>
+</td>
+</tr>
+<tr>
+<td align=3D"left" style=3D"padding: 8px 30px 28px 30px;">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"0">
+<tr>
+<td bgcolor=3D"#111827" style=3D"padding: 12px 22px;">
+<a href=3D"https://click.mailerlite.com/link/c/jQ5hBUO7bI2Qn0JYyzjEkIPL2W5Sds=
+GfXb7OGI7FyHs3DFNtRgQnK9lr97u96nr2bg_h7EMTwQJjiZG1ykTCMiKdW-fdjduNHhZ3KUpI1WJ=
+xjh" style=3D"font-size: 14px; font-weight: bold; color: #ffffff; text-decora=
+tion: none;">View full receipt</a>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td style=3D"padding: 18px 30px; background-color: #f9fafb; font-size: 12px; =
+line-height: 18px; color: #6b7280;">
+<p style=3D"margin: 0 0 6px 0;">Questions about this charge? Reply through th=
+e help center at parksidefitness.com/help.</p>
+<p style=3D"margin: 0;">Parkside Fitness Inc., 88 Mill Road, Austin, TX 78701=
+. <a href=3D"https://click.mailerlite.com/link/c/3VOL6qELtQNyn2ZCqKGUu7a6EZIH=
+z7VF59-tMMc-o1HGzWcSEILxZYQPfveUnKghQbMHxkILaAdnpoQ5LCUkkd_KaFvEhzID8iZ7DR8RV=
+xpnVr" style=3D"color: #6b7280;">Manage email preferences</a></p>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" border=3D"0"><tr><td align=3D"center" style=3D"padding:20px;font-family:Ar=
+ial,sans-serif;font-size:11px;line-height:150%;color:#8a8a8a">You received th=
+is email because you subscribed to parksidefitness.<br><a href=3D"https://cli=
+ck.mailerlite.com/link/c/NqsJttdVbv6hRaY8wSyXQLIgTfSYYBPT0yl2wCBohEGd6fwvlhHI=
+JDBjCB8MgjcTlfhLDyfRBzYAFcX2cXvV-Y2TuZdEG9rUL2x7cArm3z1XM0" style=3D"color:#8=
+a8a8a">Unsubscribe</a> | <a href=3D"https://click.mailerlite.com/link/c/Oiy6_=
+wffBiNSQAZi3oqGTSyeJq3zmtDYGm8IDwEKJNhaq6qHz09zn4SgTxZTruimqhTLWiyQ6M8T2u5LvV=
+Nkkyc_onQv9PqRtU5Vw1Xl1qwVPO" style=3D"color:#8a8a8a">Manage preferences</a><=
+/td></tr></table><img src=3D"https://click.mailerlite.com/link/o/OQYXLaXd1DFm=
+sda4oMnlwkxMEar84HVogYhDgwXsVzYNmd6KIdd1FcgxKAysa0BBRY1gyDHiRrG5Q7MTKV4cah4p1=
+_zpk4KOL4XSheoKtcpg0m" width=3D"1" height=3D"1" border=3D"0" alt=3D"" style=
+=3D"height:1px !important;width:1px !important;border-width:0 !important;marg=
+in:0 !important;padding:0 !important"></body>
+</html>

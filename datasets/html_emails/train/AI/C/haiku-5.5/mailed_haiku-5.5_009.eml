@@ -1,0 +1,88 @@
+From: Sira <noreply@sira.com>
+To: customer@example.com
+Subject: Your Sira password was changed
+Date: Sat, 10 Oct 2026 09:15:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en">
+<head>
+<meta charset=3D"utf-8">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1">
+<title>Your password was changed</title>
+<style>
+  body { margin: 0; padding: 0; background-color: #f5f7fa; }
+  table { border-collapse: collapse; }
+  @media only screen and (max-width: 620px) {
+    .container { width: 100% !important; }
+    .px { padding-left: 22px !important; padding-right: 22px !important; }
+  }
+</style>
+</head>
+<body>
+<div style=3D"display:none;max-height:0;overflow:hidden;">Your Sira password =
+was changed. If you did not do this, reset it now.</div>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" style=3D"background-color:#f5f7fa;">
+<tr><td align=3D"center" style=3D"padding:32px 12px;">
+<table role=3D"presentation" class=3D"container" width=3D"560" cellpadding=3D=
+"0" cellspacing=3D"0" style=3D"width:560px;max-width:560px;background-color:#=
+ffffff;border:1px solid #e2e8f0;border-radius:8px;">
+<tr><td class=3D"px" style=3D"padding:28px 36px 0 36px;font-family:Arial,Helv=
+etica,sans-serif;">
+<div style=3D"font-size:18px;font-weight:bold;color:#0b5cad;">Sira</div>
+</td></tr>
+<tr><td class=3D"px" style=3D"padding:24px 36px 8px 36px;font-family:Arial,He=
+lvetica,sans-serif;">
+<h1 style=3D"margin:0 0 16px 0;font-size:22px;line-height:28px;color:#0f172a;=
+">Your password was changed</h1>
+<p style=3D"margin:0 0 14px 0;font-size:15px;line-height:23px;color:#334155;"=
+>Hello Alex,</p>
+<p style=3D"margin:0 0 14px 0;font-size:15px;line-height:23px;color:#334155;"=
+>The password for your Sira account (customer@example.com) was changed on  at=
+  UTC.</p>
+<p style=3D"margin:0 0 14px 0;font-size:15px;line-height:23px;color:#334155;"=
+>If you made this change, you don't need to do anything else.</p>
+<p style=3D"margin:0 0 24px 0;font-size:15px;line-height:23px;color:#334155;"=
+><strong>If you did not change your password,</strong> reset it right away an=
+d contact our support team. We will help you secure your accounting data.</p>
+</td></tr>
+<tr><td class=3D"px" style=3D"padding:0 36px 32px 36px;font-family:Arial,Helv=
+etica,sans-serif;">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0"><tr><td styl=
+e=3D"border-radius:6px;background-color:#0b5cad;">
+<a href=3D"https://sira.us16.list-manage.com/track/click?u=3Dd107d46888493d0c=
+d8db6f107&amp;id=3D74af61a5e2&amp;e=3D6213517965" target=3D"_blank" style=3D"=
+display:inline-block;padding:12px 24px;font-size:15px;font-weight:bold;color:=
+#ffffff;text-decoration:none;border-radius:6px;">Reset password</a>
+</td></tr></table>
+</td></tr>
+<tr><td class=3D"px" style=3D"padding:18px 36px 24px 36px;border-top:1px soli=
+d #e2e8f0;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:1=
+8px;color:#64748b;">
+Sira &middot; Online accounting service &middot; <a href=3D"https://sira.us16=
+.list-manage.com/track/click?u=3Dd107d46888493d0cd8db6f107&amp;id=3D729866ce8=
+7&amp;e=3D6213517965" style=3D"color:#0b5cad;">sira.com</a><br>
+Support: <a href=3D"mailto:support@sira.com" style=3D"color:#0b5cad;">support=
+@sira.com</a><br>
+This is an automatic security notification. Please do not reply to this email.
+</td></tr>
+</table>
+</td></tr>
+</table>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" border=3D"0"><tr><td align=3D"center" style=3D"padding:20px;font-family:Ar=
+ial,sans-serif;font-size:11px;line-height:150%;color:#8a8a8a">You received th=
+is email because you subscribed to sira.<br><a href=3D"https://sira.us16.list=
+-manage.com/track/click?u=3Dd107d46888493d0cd8db6f107&amp;id=3D155952df4f&amp=
+;e=3D6213517965" style=3D"color:#8a8a8a">Unsubscribe</a> | <a href=3D"https:/=
+/sira.us16.list-manage.com/track/click?u=3Dd107d46888493d0cd8db6f107&amp;id=
+=3D384418f7ee&amp;e=3D6213517965" style=3D"color:#8a8a8a">Manage preferences<=
+/a></td></tr></table><img src=3D"https://sira.us16.list-manage.com/track/open=
+.php?u=3Dd107d46888493d0cd8db6f107&amp;id=3D4431ef920b&amp;e=3D6213517965" wi=
+dth=3D"1" height=3D"1" border=3D"0" alt=3D"" style=3D"height:1px !important;w=
+idth:1px !important;border-width:0 !important;margin:0 !important;padding:0 !=
+important"></body>
+</html>

@@ -1,0 +1,421 @@
+From: Veyra <noreply@veyra.com>
+To: customer@example.com
+Subject: We couldn't process your latest payment
+Date: Fri, 16 Oct 2026 11:20:56 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en" xmlns:o=3D"urn:schemas-microsoft-com:office:office" xmlns:v=
+=3D"urn:schemas-microsoft-com:vml" xmlns:w=3D"urn:schemas-microsoft-com:offic=
+e:word">
+
+<head>
+  <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8">
+  <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1.=
+0">
+  <meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge">
+  <meta name=3D"x-apple-disable-message-reformatting">
+  <meta name=3D"format-detection" content=3D"telephone=3Dno,address=3Dno,emai=
+l=3Dno,date=3Dno,url=3Dno">
+  <meta name=3D"color-scheme" content=3D"normal">
+  <meta name=3D"supported-color-schemes" content=3D"normal">
+  <title>We couldn't process your latest payment</title>
+  <!--[if mso]>
+    <noscript>
+      <xml>
+        <o:OfficeDocumentSettings>
+          <o:PixelsPerInch>96</o:PixelsPerInch>
+        </o:OfficeDocumentSettings>
+      </xml>
+    </noscript>
+  <![endif]-->
+
+  <style type=3D"text/css">
+    :root {
+      color-scheme: normal;
+      supported-color-schemes: normal;
+    }
+
+    /* Type scale (px): sm 14/18 | base 16/21 | medium 24/29 | large 32/35 | =
+display 48/48 */
+    /* Spacing tokens: xs 7 | sm 10 | md 16 | lg 21 | xl 32 | section 52 */
+    /* Radius: 8px | Card pad: 12px | Buttons: pill (100px radius, VML roundr=
+ect in Outlook) */
+    /* Palette: bg transparent | container transparent | text #000 | secondar=
+y #7D7C78 */
+    /* Borders: 5% #ECEBE8 | 10% #E0DFDD | 20% #C7C6C3 */
+
+    body, table, td, div, p, a {
+      -webkit-text-size-adjust: 100%;
+      -ms-text-size-adjust: 100%;
+      font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Robot=
+o,"Helvetica Neue",Arial,sans-serif;
+    }
+    p { margin: 0; mso-line-height-rule: exactly; }
+    table, td {
+      mso-table-lspace: 0pt;
+      mso-table-rspace: 0pt;
+      border-collapse: collapse;
+    }
+    img {
+      -ms-interpolation-mode: bicubic;
+      border: 0;
+      line-height: 100%;
+      outline: none;
+      text-decoration: none;
+      display: block;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      width: 100% !important;
+      height: 100% !important;
+      background: #fefefe;
+      color: #000000;
+    }
+
+    .body-link { color: #000000; text-decoration: underline; }
+
+    .wrapper {
+      width: 100%;
+      background: #fefefe;
+      padding: 21px 0;
+    }
+    .container {
+      width: 100% !important;
+      max-width: 620px !important;
+      margin: 0 auto;
+      background: #fefefe;
+    }
+    .px-base {
+      padding-left: 25px;
+      padding-right: 25px;
+    }
+
+    .text-base {
+      font-size: 16px;
+      line-height: 21px;
+      mso-line-height-rule: exactly;
+    }
+    .text-sm {
+      font-size: 14px;
+      line-height: 18px;
+      mso-line-height-rule: exactly;
+    }
+    .text-primary { color: #000000; }
+    .text-secondary { color: #7D7C78; }
+
+    .footer-link,
+    .footer-link span,
+    .footer-text,
+    .footer-text span {
+      color: #808080 !important;
+      -webkit-text-fill-color: #808080 !important;
+    }
+    .footer-link { text-decoration: none !important; }
+    .footer-address,
+    .footer-address span,
+    .footer-address a,
+    a[x-apple-data-detectors] {
+      color: #808080 !important;
+      -webkit-text-fill-color: #808080 !important;
+      text-decoration: none !important;
+      border-bottom: 0 !important;
+      font-size: inherit !important;
+      font-family: inherit !important;
+      font-weight: inherit !important;
+      line-height: inherit !important;
+    }
+
+    .card-cell, .metric-cell {
+      border-collapse: separate !important;
+      border-spacing: 0;
+    }
+    .list-marker { width: 21px; vertical-align: top; }
+
+    @media screen and (max-width: 620px) {
+      .px-base { padding-left: 20px !important; padding-right: 20px !importan=
+t; }
+    }
+    @media screen and (max-width: 520px) {
+      .px-base { padding-left: 16px !important; padding-right: 16px !importan=
+t; }
+    }
+    @media screen and (max-width: 479px) {
+      .wrapper { padding: 0; }
+      .container { width: 100% !important; max-width: 100% !important; min-wi=
+dth: 0 !important; }
+      .px-base { padding-left: 14px !important; padding-right: 14px !importan=
+t; }
+    }
+
+    [data-ogsc] .btn-primary-td, [data-ogsb] .btn-primary-td { background-col=
+or: #000000 !important; border-color: #EDEBE4 !important; }
+    [data-ogsc] .btn-primary-a, [data-ogsb] .btn-primary-a { background-color=
+: #000000 !important; color: #ffffff !important; }
+    [data-ogsc] .btn-primary-a span, [data-ogsb] .btn-primary-a span { color:=
+ #ffffff !important; }
+  </style>
+</head>
+
+<body class=3D"body" style=3D"background: #fefefe;">
+<div style=3D"color:transparent;visibility:hidden;opacity:0;font-size:0px;bor=
+der:0;max-height:1px;width:1px;margin:0px;padding:0px;border-width:0px!import=
+ant;display:none!important;line-height:0px!important;"><img border=3D"0" widt=
+h=3D"1" height=3D"1" src=3D"https://click.email.veyra.com/q/Ab3Cd8Ef1Gh6Ij0Kl=
+4Mn9w~~/AAQRxRA~/pW5qRt2yUs7Xv1ZnBe8LkHfTdIo3gCaJm6NiSuEw0YrDxKl9VbQhPzFcMtOj=
+4A~~" alt=3D""/></div>
+
+<div style=3D"display:none !important;visibility:hidden;mso-hide:all;font-siz=
+e:1px;color:#ffffff;line-height:1px;max-height:0px;max-width:0px;opacity:0;ov=
+erflow:hidden;">We were unable to charge your card. Update your payment metho=
+d to keep your plan active.</div>
+<div style=3D"display:none !important;visibility:hidden;mso-hide:all;font-siz=
+e:1px;color:#ffffff;line-height:1px;max-height:0px;max-width:0px;opacity:0;ov=
+erflow:hidden;">=CD=8F =E2=80=8C     =EF=BB=BF =CD=8F =E2=80=8C     =EF=BB=BF=
+ =CD=8F =E2=80=8C     =EF=BB=BF =CD=8F =E2=80=8C     =EF=BB=BF =CD=8F =E2=80=
+=8C     =EF=BB=BF =CD=8F =E2=80=8C     =EF=BB=BF =CD=8F =E2=80=8C     =EF=BB=
+=BF =CD=8F =E2=80=8C     =EF=BB=BF =CD=8F =E2=80=8C     =EF=BB=BF =CD=8F =E2=
+=80=8C     =EF=BB=BF =CD=8F =E2=80=8C     =EF=BB=BF =CD=8F =E2=80=8C     =EF=
+=BB=BF =CD=8F =E2=80=8C     =EF=BB=BF =CD=8F =E2=80=8C     =EF=BB=BF </div>
+  <table role=3D"presentation" width=3D"100%" class=3D"wrapper" cellpadding=
+=3D"0" cellspacing=3D"0" border=3D"0" bgcolor=3D"#fefefe" style=3D"width: 100=
+%;">
+    <tr>
+      <td align=3D"center" valign=3D"top">
+        <table role=3D"presentation" class=3D"container" align=3D"center" wid=
+th=3D"100%" style=3D"max-width: 620px; margin: 0 auto;" cellpadding=3D"0" cel=
+lspacing=3D"0" border=3D"0" bgcolor=3D"#fefefe">
+
+          <tr data-module=3D"header">
+  <td align=3D"left" valign=3D"middle" class=3D"px-base" height=3D"78" bgcolo=
+r=3D"#fefefe" style=3D"height:78px; mso-height-rule:exactly; background-color=
+:#fefefe; color:#000000;">
+    <a href=3D"https://u77475853.ct.sendgrid.net/ls/click?upn=3DJKc3wnmtEyGTI=
+YkVZ6FCMkelZWW8hbvk_3QmfDB8IfjJewOcAsYjMuEXQXrkSgm3DjRYPdI5-DTW3xWkLFjkItWtXO=
+UnlaN4UInqlx350ndlTlPXbL0XkFvWvrIMI_siv3J1M9jUGF_z6nrMaYQWQ4Q3rMPz9OwYOL-FPWJ=
+YUozxd7A4Li0_" target=3D"_blank" aria-label=3D"Veyra" style=3D"text-decoratio=
+n:none; display:block; font-size:0; line-height:0;">
+      <img src=3D"https://cdn.veyra.com/email/images/logo-dark.png" width=3D"=
+150" alt=3D"Veyra" style=3D"width:150px; height:auto; display:block; border:0=
+;">
+    </a>
+  </td>
+</tr>
+
+          <tr data-spacer=3D"lg"><td height=3D"21" style=3D"background-color:=
+transparent; height:21px; font-size:1px; line-height:1px; mso-line-height-rul=
+e:exactly;">&nbsp;</td></tr>
+
+          <tr data-module=3D"paragraph">
+            <td class=3D"px-base">
+              <div class=3D"text-base text-primary" style=3D"background:trans=
+parent;">Hi,</div>
+            </td>
+          </tr>
+
+          <tr data-spacer=3D"md"><td height=3D"16" style=3D"background-color:=
+transparent; height:16px; font-size:1px; line-height:1px; mso-line-height-rul=
+e:exactly;">&nbsp;</td></tr>
+
+          <tr data-module=3D"paragraph">
+            <td class=3D"px-base">
+              <div class=3D"text-base text-primary" style=3D"background:trans=
+parent;">We tried to renew your Veyra Pro subscription, but the payment was d=
+eclined. Your card ending in 0932 was not charged.</div>
+            </td>
+          </tr>
+
+          <tr data-spacer=3D"md"><td height=3D"16" style=3D"background-color:=
+transparent; height:16px; font-size:1px; line-height:1px; mso-line-height-rul=
+e:exactly;">&nbsp;</td></tr>
+
+          <tr data-module=3D"list.bullet">
+            <td class=3D"px-base">
+              <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" c=
+ellspacing=3D"0" border=3D"0">
+                <tr>
+                  <td class=3D"list-marker text-base text-primary" valign=3D"=
+top" style=3D"background-color:transparent; width:21px; font-size:16px; line-=
+height:21px; color:#000000; mso-line-height-rule:exactly;">=E2=80=A2</td>
+                  <td class=3D"text-base text-primary" valign=3D"top" style=
+=3D"background-color:transparent; font-size:16px; line-height:21px; color:#00=
+0000; mso-line-height-rule:exactly;">
+<strong>Reason:</strong> the card was declined by your bank. Please contact y=
+our bank or try a different card.</td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr data-spacer=3D"list"><td height=3D"5" style=3D"background-color=
+:transparent; height:5px; font-size:1px; line-height:1px; mso-line-height-rul=
+e:exactly;">&nbsp;</td></tr>
+          <tr data-module=3D"list.bullet">
+            <td class=3D"px-base">
+              <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" c=
+ellspacing=3D"0" border=3D"0">
+                <tr>
+                  <td class=3D"list-marker text-base text-primary" valign=3D"=
+top" style=3D"background-color:transparent; width:21px; font-size:16px; line-=
+height:21px; color:#000000; mso-line-height-rule:exactly;">=E2=80=A2</td>
+                  <td class=3D"text-base text-primary" valign=3D"top" style=
+=3D"background-color:transparent; font-size:16px; line-height:21px; color:#00=
+0000; mso-line-height-rule:exactly;">
+<strong>Grace period:</strong> your Pro features stay active until October 23=
+, 2026. After that, your account moves to the Free plan.</td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <tr data-spacer=3D"md"><td height=3D"16" style=3D"background-color:=
+transparent; height:16px; font-size:1px; line-height:1px; mso-line-height-rul=
+e:exactly;">&nbsp;</td></tr>
+
+          <tr data-module=3D"paragraph">
+            <td class=3D"px-base">
+              <div class=3D"text-base text-primary" style=3D"background:trans=
+parent;">To keep your plan, update your payment method in your billing settin=
+gs. Questions? Reply to this email or write to <a href=3D"mailto:billing@veyr=
+a.com" class=3D"body-link" style=3D"text-decoration:underline;color:#000000">=
+billing@veyra.com</a>.</div>
+            </td>
+          </tr>
+
+          <tr data-spacer=3D"md"><td height=3D"16" style=3D"background-color:=
+transparent; height:16px; font-size:1px; line-height:1px; mso-line-height-rul=
+e:exactly;">&nbsp;</td></tr>
+
+          <tr data-module=3D"paragraph">
+            <td class=3D"px-base">
+              <div class=3D"text-base text-primary" style=3D"background:trans=
+parent;">Thank you,<br>Veyra</div>
+            </td>
+          </tr>
+
+          <tr data-spacer=3D"xl"><td height=3D"32" style=3D"background-color:=
+transparent; height:32px; font-size:1px; line-height:1px; mso-line-height-rul=
+e:exactly;">&nbsp;</td></tr>
+
+          <tr data-module=3D"cta.primary">
+            <td class=3D"px-base">
+              <!--[if mso]>
+              <v:roundrect xmlns:v=3D"urn:schemas-microsoft-com:vml" xmlns:w=
+=3D"urn:schemas-microsoft-com:office:word" href=3D"https://click.email.veyra.=
+com/f/a/Ro6Tw1Ay4Zb9Xc2Dn7EmQv~~/AAQRxRA~/pW5qRt2yUs7Xv1ZnBe8LkHfTdIo3gCaJm6N=
+iSuEw0YrDxKl9VbQhPzFcMtOj4A~~" style=3D"height:43px; v-text-anchor:middle; wi=
+dth:164px;" arcsize=3D"50%" stroked=3D"t" strokecolor=3D"#FFFFFF" strokeweigh=
+t=3D"1px" fillcolor=3D"#000000">
+                <w:anchorlock/>
+                <center style=3D"color:#ffffff; mso-color-alt:auto; font-fami=
+ly:Arial, Helvetica, sans-serif; font-size:16px; line-height:19px;">Update pa=
+yment method</center>
+              </v:roundrect>
+              <![endif]-->
+              <!--[if !mso]><!-->
+              <table role=3D"presentation" border=3D"0" cellspacing=3D"0" cel=
+lpadding=3D"0" style=3D"border-collapse:separate; border-spacing:0;">
+                <tr>
+                  <td align=3D"left" bgcolor=3D"#000000" class=3D"btn-primary=
+-td" style=3D"background-color:#000000; border:1px solid #000000; border-radi=
+us:100px; padding:11px 18px;">
+                    <a href=3D"https://u77475853.ct.sendgrid.net/ls/click?upn=
+=3DrMEGt2Wj59Z1eUknFTvfZQ3nbmHCC5VY7tSd9nL1kosSNR6A9S8m45OiMfocRnvFwuQ27DZxx3=
+Ydz52XaBAJinxUPz6oH-OXYoST6wMkrOpENoxVsX1rX2x-wv-KrxO5gTb-ryX_0-14-vkdCLeJCKv=
+6_ooIUf4B2nFMe5HSl4pEAS2vrAAh" class=3D"btn-primary-a" style=3D"background-co=
+lor:#000000; color:#ffffff; display:inline-block; font-size:16px; line-height=
+:19px; text-decoration:none; mso-line-height-rule:exactly;">
+                      <span style=3D"color:#ffffff;">Update payment method</s=
+pan>
+                    </a>
+                  </td>
+                </tr>
+              </table>
+              <!--<![endif]-->
+              </td>
+          </tr>
+
+          <tr>
+    <td class=3D"px-base" style=3D"padding-top:52px;">
+      <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspaci=
+ng=3D"0" border=3D"0">
+        <tr>
+          <td class=3D"divider-cell" style=3D"border-top:1px solid #E0DFDD; f=
+ont-size:1px; line-height:1px;">&nbsp;</td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr>
+    <td class=3D"px-base" style=3D"padding-top:42px; padding-bottom:72px;">
+      <div class=3D"footer-text" style=3D"font-size:14px; line-height:21px; c=
+olor:#808080; -webkit-text-fill-color:#808080; mso-line-height-rule:exactly;">
+        <a href=3D"https://u77475853.ct.sendgrid.net/ls/click?upn=3DSJvPLLImr=
+0hJqqFsPFY-sI1W5jlZJV6-Pal6TiYB2B_IPKRq-Rgfm6cpu46a2zqMuJlUGkVvgYND2lmaB9jqC4=
+bbRp2q9jDXlnnOVMrWrsibv4SBt04BlmrpXS2OrFJkFKdMAyYLgE_XoE_jbUOqX1Uw8jcibHBfhYK=
+12ZktJkNkAtPYiN3E" class=3D"footer-link" style=3D"color:#808080; -webkit-text=
+-fill-color:#808080; text-decoration:none;"><span style=3D"color:#808080; -we=
+bkit-text-fill-color:#808080; text-decoration:underline;">Billing</span></a> =
+=C2=B7
+        <a href=3D"https://u77475853.ct.sendgrid.net/ls/click?upn=3DhFl3o6hNw=
+pbrbu_SHvVqIpdQ2IiHj_6Uh_vVuGnoDafbFf8UXtwe1CPF1OIjVpgwCfZi7KNPl6bVzLMF7V_zFt=
+a0dDSbQaWNnAE1-hsJlfD0V6kmrYjh3qELHOYPO5IDjzrntnv57O0pTA5N7HpluMfBPslFTYgMHwd=
+Z5Fm7nrpbhCqzZVkH" class=3D"footer-link" style=3D"color:#808080; -webkit-text=
+-fill-color:#808080; text-decoration:none;"><span style=3D"color:#808080; -we=
+bkit-text-fill-color:#808080; text-decoration:underline;">Plans</span></a> =
+=C2=B7
+        <a href=3D"https://u77475853.ct.sendgrid.net/ls/click?upn=3Djciz4qlQp=
+f7gv3Y_dW2wTBxJJ5teFL_09hlJXr1zFcWT9-SPXIxdOCdJh8TDumFEIhCXTwwEOTdTsy_Nw-elhD=
+Cc9aQzqRwPhcssoUjVYmRMPru3-OwTCwWNLqwaYexOCn_sQjESOvlQ5bHAFiSGnagX41v0_WSWm9C=
+u5jeLcOHnjRvWujlR" class=3D"footer-link" style=3D"color:#808080; -webkit-text=
+-fill-color:#808080; text-decoration:none;"><span style=3D"color:#808080; -we=
+bkit-text-fill-color:#808080; text-decoration:underline;">Help Center</span><=
+/a>
+      </div>
+      <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspaci=
+ng=3D"0" border=3D"0">
+        <tr><td height=3D"32" style=3D"font-size:1px; line-height:1px;">&nbsp=
+;</td></tr>
+      </table>
+      <div class=3D"footer-text" style=3D"font-size:14px; line-height:18px; c=
+olor:#808080; -webkit-text-fill-color:#808080; mso-line-height-rule:exactly;">
+        <span style=3D"color:#808080; -webkit-text-fill-color:#808080;">=C2=
+=A9 2026 Veyra Technologies Inc.</span><br>
+        <a class=3D"footer-address" href=3D"https://u77475853.ct.sendgrid.net=
+/ls/click?upn=3D9d3v3ugmQAy0HKMEmgY-tgUa2lL9zmdAvLk8oNY8-HlXxVWVx5fH47HCIhtmk=
+S0DhX18E8MkYesp5wvByqf2k3zsHOilXYPJ6b1o1tsmnmKS0HX-8ewJZsZeYQEg8IVcRMNJ-mDrM4=
+PI1ly4B0-VhuiNZrdwyzhFe6gUzJV7YpdEV-5w8SSu" style=3D"color:#808080; -webkit-t=
+ext-fill-color:#808080; text-decoration:none;" target=3D"_blank"><span style=
+=3D"color:#808080; -webkit-text-fill-color:#808080; text-decoration:none;">77=
+ Mercer Street, Suite 12, New York, NY 10012.</span></a>
+      </div>
+    </td>
+  </tr>
+
+        </table>
+      </td>
+    </tr>
+  </table>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" border=3D"0"><tr><td align=3D"center" style=3D"padding:20px;font-family:Ar=
+ial,sans-serif;font-size:11px;line-height:150%;color:#8a8a8a">You received th=
+is email because you subscribed to click.<br><a href=3D"https://u77475853.ct.=
+sendgrid.net/ls/click?upn=3DHlKdXguBCCAI0cb8qwbCGNJ2WS6GB7MYnaVKMn9iRJPJHMytE=
+hZOrd_LH1ZXeyRC8TMvxLm8qHxQlCTCN1QVHL7p8gj8ypWM0gtrzR06sOxk-QwOha5JAvu-lq32Z2=
+9XaezVbPycaFCSNqnXNvifML6R3rR-TyvZcDCqBcvpUeWGggncgo14" style=3D"color:#8a8a8=
+a">Unsubscribe</a> | <a href=3D"https://u77475853.ct.sendgrid.net/ls/click?up=
+n=3DWpG8tAbM1mIr1npKon_zzHzT0Luf_A9QEablo_tljmGD6LH7gmwfLUO2omfbrvQT4IlVRxoZZ=
+6IX91voqhun194xWTdq9-o04fiHObCRm3F9SXtgbu8_vj-PEQJgCWZEk645l_5Op_cnZ0ealMA6RU=
+gC6Q8U5omCaRTLVnfv_r0nGzypYB6y" style=3D"color:#8a8a8a">Manage preferences</a=
+></td></tr></table><img src=3D"https://u77475853.ct.sendgrid.net/wf/open?upn=
+=3DRn1fp56r_ag39wwqnXPX1FJYRL5rr0MOBzALSqwPoT91K2bndWsghzIuKGshLAeT5nCXEKgWX1=
+OgbGz4CVzyL5wjxwpWf2JHquGaQ7tftPgM-TjOCxiu1ZlSCBQQULB8boS5EFfPWoXGKdV5-fLyPkm=
+vaiAB2nA3jtd6QeljgwGjDH0X5Z3OcXpaifjTnLMlK4WYd8uCrYLsMVbspfaYkNASB0su" width=
+=3D"1" height=3D"1" border=3D"0" alt=3D"" style=3D"height:1px !important;widt=
+h:1px !important;border-width:0 !important;margin:0 !important;padding:0 !imp=
+ortant"></body>
+
+</html>

@@ -1,0 +1,165 @@
+Delivered-To: sasacuvahin@gmail.com
+Received: by 2002:a05:6a11:d481:b0:74f:a9a0:d7bb with SMTP id oa1csp4914137pxc;
+        Tue, 15 Sep 2026 02:01:45 -0700 (PDT)
+X-Received: by 2002:a05:6214:4b10:b0:90e:8d21:714 with SMTP id 6a1803df08f44-9122e4f58dbmr87250446d6.2.1789462904700;
+        Tue, 15 Sep 2026 02:01:44 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1789462904; cv=none;
+        d=google.com; s=arc-20260327;
+        b=c2T4GvCwPwd+Y6tKv29a1G8wtk4mCWA/FYtaw7Gxt2DUJAZiSwyDrBjpoACCrffEDG
+         sQYv33IMFFowet53ldi0pFBKoQNAyWXt4yWUy1kwRejstcVLPG/5f0DxNShEPk+0rMDZ
+         ZA8EGg+RIb+RQn10DHO0JPlKOrfx8snczHtV+1t/Uw4EM55g5K3n+NWP+N9oeeOiEXUP
+         O+c1Kwem84ZpwNkNEexxhxVcG2i85gLSh/nq7fWHeCU/YYE5kKdoNQJwvkK8bkAa4So3
+         EcSoPjkWrXCHK8gp+SiebOBa3bhmgJdf6ikJOlmI1SSSimQG8vOgHHt+HORbzfZxNJEZ
+         gFtw==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=destinations:list-unsubscribe-post:list-unsubscribe:list-post
+         :list-archive:list-id:precedence:content-transfer-encoding
+         :mime-version:subject:references:in-reply-to:message-id:cc:to
+         :reply-to:from:date:dkim-signature;
+        bh=0VME7XLFsLbyx7/fsgLJpQnsNMegQ3NwrXLLdkOwo4M=;
+        fh=QAlPxMEs7oLMb6MJ0In9V3jyFpz/8ZcmXIKuAQDokxg=;
+        b=Ituqj8tef6ISPr5ppxYp9VBsg5Zz45qXNsW6BVOv/UHwWVbBoB/q0pWdqtbHTT9PYB
+         aamHPPLQkPTN6CXTjDEgJieVgyEg0iW3yxSFfUZDGjW8wmIwz8dA2e63Myw8INobtY/O
+         uUzAVIL4Rapz8JWMHHcipAnDUX3BQOcQqa8pa4xIoh3ID0OH4DbuQQOknLkfZePIdHfK
+         InU4hcSOEyezDMvzYO8s5WOKLxA9rlHWBcKB0JO4sCWNFi6ciawBgi2+m7DG/NsVBW8I
+         Z+X9IgoMpFGboWQeHypvb7FXvsP9dQMCQfg5OZ8uZjtV9ANN3KL22nZata2DRuq1CPat
+         RuDw==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@github.com header.s=pf2023 header.b=bpbZuD43;
+       spf=pass (google.com: domain of noreply@github.com designates 192.30.252.200 as permitted sender) smtp.mailfrom=noreply@github.com;
+       dmarc=pass (p=QUARANTINE sp=REJECT dis=NONE) header.from=github.com
+Return-Path: <noreply@github.com>
+Received: from out-17.smtp.github.com (out-17.smtp.github.com. [192.30.252.200])
+        by mx.google.com with ESMTPS id 6a1803df08f44-9120fc8d931si167477646d6.517.2026.09.15.02.01.43
+        for <sasacuvahin@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
+        Tue, 15 Sep 2026 02:01:44 -0700 (PDT)
+Received-SPF: pass (google.com: domain of noreply@github.com designates 192.30.252.200 as permitted sender) client-ip=192.30.252.200;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@github.com header.s=pf2023 header.b=bpbZuD43;
+       spf=pass (google.com: domain of noreply@github.com designates 192.30.252.200 as permitted sender) smtp.mailfrom=noreply@github.com;
+       dmarc=pass (p=QUARANTINE sp=REJECT dis=NONE) header.from=github.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=github.com;
+	s=pf2023; t=1789462903;
+	bh=0VME7XLFsLbyx7/fsgLJpQnsNMegQ3NwrXLLdkOwo4M=;
+	h=Date:From:Reply-To:To:Cc:In-Reply-To:References:Subject:List-ID:
+	 List-Archive:List-Post:List-Unsubscribe:List-Unsubscribe-Post:
+	 From;
+	b=bpbZuD43DgKMRKmSKqYsspMURiHhnjQWcRl4WR9l/OEf39yOFkdm+j//yMiOaJ3Y0
+	 NySE4892U9ata1F/ky47yCOPA/VpOGCJq1BN+/uHD8+1QA3HvZhwRuzEZcn4+UV6nH
+	 +TrPmJm6CPl99yZLMyiowcd6XHrYjH1Cbjb8AzLU=
+Received: from github.com (hubbernetes-node-407c303.va3-iad.github.net [10.48.65.52])
+	by smtp.github.com (Postfix) with ESMTPA id DF275501A32
+	for <sasacuvahin@gmail.com>; Tue, 15 Sep 2026 02:01:43 -0700 (PDT)
+Date: Tue, 15 Sep 2026 02:01:43 -0700
+From: IgorKozulin <notifications@github.com>
+Reply-To: IgorKozulin/25949 <reply+BA46SV77FAXJPM7RRUGJWWDLEEA7PEVBNHHQAAAAAFCWVQIW@reply.github.com>
+To: IgorKozulin/25949 <25949@noreply.github.com>
+Cc: 57575755 <sasacuvahin@gmail.com>, 
+ Author <author@noreply.github.com>
+Message-ID: <IgorKozulin/25949/pull/8/issue_event/31160312690@github.com>
+In-Reply-To: <IgorKozulin/25949/pull/8@github.com>
+References: <IgorKozulin/25949/pull/8@github.com>
+Subject: Re: [IgorKozulin/25949] test task 0 (PR #8)
+Mime-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="--==_mimepart_6aa90977db457_13911b81095ac";
+ charset=UTF-8
+Content-Transfer-Encoding: 7bit
+Precedence: list
+X-GitHub-Sender: IgorKozulin
+X-GitHub-Recipient: 57575755
+X-GitHub-Reason: author
+List-ID: IgorKozulin/25949 <25949.IgorKozulin.github.com>
+List-Archive: https://github.com/IgorKozulin/25949
+List-Post: <mailto:reply+BA46SV77FAXJPM7RRUGJWWDLEEA7PEVBNHHQAAAAAFCWVQIW@reply.github.com>
+List-Unsubscribe: <mailto:unsub+BA46SV77FAXJPM7RRUGJWWDLEEA7PEVBNHHQAAAAAFCWVQIW@reply.github.com>,
+ <https://github.com/notifications/unsubscribe/one-click/BA46SVYYKKWL5QTVBG2MFZ35PEAPPAVCNFSNUABGKJSXA33TNF2G64TZHMYTGNRQGQZDGMJXGA5US43TOVSTWNJUGU4TKOJRGQ2DNILWAI>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+X-GitHub-Notify-Platform: newsies
+X-GitHub-Labels: 
+X-GitHub-Assignees: 
+X-GitHub-PullRequestStatus: merged
+X-Auto-Response-Suppress: All
+destinations: sasacuvahin@gmail.com
+X-GitHub-Recipient-Address: sasacuvahin@gmail.com
+
+
+----==_mimepart_6aa90977db457_13911b81095ac
+Content-Type: text/plain;
+ charset=UTF-8
+Content-Transfer-Encoding: 7bit
+
+Merged #8 into main.
+
+-- 
+Reply to this email directly or view it on GitHub:
+https://github.com/IgorKozulin/25949/pull/8#event-31160312690
+You are receiving this because you authored the thread.
+
+Message ID: <IgorKozulin/25949/pull/8/issue_event/31160312690@github.com>
+----==_mimepart_6aa90977db457_13911b81095ac
+Content-Type: text/html;
+ charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+
+<p></p>
+<div class=3D"email-fragment">Merged <a class=3D"issue-link js-issue-link=
+" data-error-text=3D"Failed to load title" data-id=3D"5459591446" data-pe=
+rmission-text=3D"Title is private" data-url=3D"https://github.com/IgorKoz=
+ulin/25949/issues/8" href=3D"https://github.com/IgorKozulin/25949/pull/8"=
+>#8</a> into main.</div>
+
+<p style=3D"font-size:small;-webkit-text-size-adjust:none;color:#666;">&m=
+dash;<br />Reply to this email directly, <a href=3D"https://github.com/Ig=
+orKozulin/25949/pull/8?email_source=3Dnotifications&amp;email_token=3DBA4=
+6SVY7FBXZD7GEQGMQ6SL5PEAPPA5CNFSNUABQM5UWIORPF5TWS5BNNB2WEL2JONZXKZKFOZSW=
+45CON52GSZTJMNQXI2LPNYXTGMJRGYYDGMJSGY4TBJTSMVQXG33OUZQXK5DIN5ZKKZLWMVXHJ=
+LDGN5XXIZLSL5RWY2LDNM#event-31160312690">view it on GitHub</a>, or <a hre=
+f=3D"https://github.com/notifications/unsubscribe-auth/BA46SVZNZVE7BQWWTD=
+25Q635PEAPPAVCNFSNUABGKJSXA33TNF2G64TZHMYTGNRQGQZDGMJXGA5US43TOVSTWNJUGU4=
+TKOJRGQ2DNILWAI">unsubscribe</a>.<br />Triage notifications, keep track o=
+f coding agent tasks and review pull requests on the go with GitHub Mobil=
+e for <a href=3D"https://github.com/notifications/mobile/ios/BA46SV7DP5ON=
+QCTN7JSP6M35PEAPPA5CNFSNUABQM5UWIORPF5TWS5BNNB2WEL2JONZXKZKFOZSW45CON52GS=
+ZTJMNQXI2LPNYXTGMJRGYYDGMJSGY4TBJTSMVQXG33OUZQXK5DIN5ZKKZLWMVXHJKTGN5XXIZ=
+LSL5UW64Y">iOS</a> and <a href=3D"https://github.com/notifications/mobile=
+/android/BA46SV3WD6EILPBAW3GCERD5PEAPPA5CNFSNUABQM5UWIORPF5TWS5BNNB2WEL2J=
+ONZXKZKFOZSW45CON52GSZTJMNQXI2LPNYXTGMJRGYYDGMJSGY4TBJTSMVQXG33OUZQXK5DIN=
+5ZKKZLWMVXHJLTGN5XXIZLSL5QW4ZDSN5UWI">Android</a>. Download it today!
+<br />You are receiving this because you authored the thread.<img src=3D"=
+https://github.com/notifications/beacon/BA46SV7DKJMAAD4EKTQGL2T5PEAPPBFCN=
+FSM6AAAAAC7U3VZF6WGG33NNVSW45C7OR4XAZNWJFZXG5LFIV3GK3TUJZXXI2LGNFRWC5DJN5=
+XKUY3PNVWWK3TUL5UWJTYAAAAAOQKMUNZKM4TFMFZW63VGMF2XI2DPOI.gif" height=3D"1=
+" width=3D"1" alt=3D"" /><span style=3D"color: transparent; font-size: 0;=
+ display: none; visibility: hidden; overflow: hidden; opacity: 0; width: =
+0; height: 0; max-width: 0; max-height: 0; mso-hide: all">Message ID: <sp=
+an>&lt;IgorKozulin/25949/pull/8/issue_event/31160312690</span><span>@</sp=
+an><span>github</span><span>.</span><span>com&gt;</span></span></p>
+<script type=3D"application/ld+json">[
+{
+"@context": "http://schema.org",
+"@type": "EmailMessage",
+"potentialAction": {
+"@type": "ViewAction",
+"target": "https://github.com/IgorKozulin/25949/pull/8?email_source=3Dnot=
+ifications\u0026email_token=3DBA46SV3TN26AVJ5THHHTZ2L5PEAPPA5CNFSNUABQM5U=
+WIORPF5TWS5BNNB2WEL2JONZXKZKFOZSW45CON52GSZTJMNQXI2LPNYXTGMJRGYYDGMJSGY4T=
+BJTSMVQXG33OUZQXK5DIN5ZKKZLWMVXHJK3HNVQWS3C7MNWGSY3L#event-31160312690",
+"url": "https://github.com/IgorKozulin/25949/pull/8?email_source=3Dnotifi=
+cations\u0026email_token=3DBA46SV3TN26AVJ5THHHTZ2L5PEAPPA5CNFSNUABQM5UWIO=
+RPF5TWS5BNNB2WEL2JONZXKZKFOZSW45CON52GSZTJMNQXI2LPNYXTGMJRGYYDGMJSGY4TBJT=
+SMVQXG33OUZQXK5DIN5ZKKZLWMVXHJK3HNVQWS3C7MNWGSY3L#event-31160312690",
+"name": "View Pull Request"
+},
+"description": "View this Pull Request on GitHub",
+"publisher": {
+"@type": "Organization",
+"name": "GitHub",
+"url": "https://github.com"
+}
+}
+]</script>=
+
+----==_mimepart_6aa90977db457_13911b81095ac--

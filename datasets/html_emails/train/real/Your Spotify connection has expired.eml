@@ -1,0 +1,249 @@
+Delivered-To: sasacuvahin@gmail.com
+Received: by 2002:a05:6a11:b78b:b0:74a:5d5c:f575 with SMTP id mc11csp4185269pxc;
+        Mon, 24 Aug 2026 02:30:20 -0700 (PDT)
+X-Received: by 2002:a05:6214:2e45:b0:907:bdb6:6534 with SMTP id 6a1803df08f44-90c80db0c10mr175770866d6.3.1787563820556;
+        Mon, 24 Aug 2026 02:30:20 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1787563820; cv=none;
+        d=google.com; s=arc-20260327;
+        b=a49Hzd7loTFvRhq+J5ul44bEkEDYK+yUoio0DSvaofOCodDJtia8zVDiOGTBMArOka
+         H7Q+O1AOwMuYEkQicZmvKYORPByCYPJ2O6p4yZDp4ww5pBe5t12CSUEktV56wUOoxQV7
+         YYVs90WLawdY0FChtX8Sz82A4eab/YKLefEb9qJws0AXtUwAWc6InMzp/vUAw/lUOSgl
+         XGIEghYkTiuliovKehP/Xj+JQjz49EFAy445OgcxJF79KbDkmkj3XXOT2jSUawdO0O35
+         wSCeXGkAxGooNQ36Wh0ddOLL1nvkdl2YjfMyOvkXWIZA1j9AspztwWUf+kMTJu4GuhYi
+         wdEQ==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=feedback-id:mime-version:date:message-id:subject:to:from
+         :dkim-signature:dkim-signature;
+        bh=iPqgZqNE3bppTStNYMySQqavPOC8HncSRMAjZIPDF+o=;
+        fh=F4FR988knycW6TVcWcVfQhGtjyXoN4OPttuW6CgDOnY=;
+        b=KvvySvCkczWlCv+itPitWe3Yqw7hgQwM1r7T4sspC1a+DsF+fx8HoYvoWQHgAAL9DB
+         eMaT4CCYhs6DXxeVZedAz2GAEKLE9Y/Wq9fMSFjXHMPBigheXOIWmo2h2gtFk+yxPnGv
+         a+NhJIIRV0rrDWHrCgkO7AD6emFLTi+wcqXhE6UwTuhLNWijLESvo6qg0kzMJ0dClQCR
+         DklSlG844H6L74o2rUdUjrTJKDwQ0Rufqwt4vkguZnizjpi6zGGY+zb2iFcpD+TL2IhN
+         O/ZtMncJAZP2tWhKDogU9wiNFkh3NPij8C4TaagJ6xXIh9qEKN6iOEs4b2xTBuU4S7cW
+         4P5w==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@volt.fm header.s=5vpiwn4fbrxmng4srxypixdpcxclsdmb header.b=jOgEgyEF;
+       dkim=pass header.i=@amazonses.com header.s=224i4yxa5dv7c2xz3womw6peuasteono header.b=k0aCsWN8;
+       spf=pass (google.com: domain of 010001a0331b444e-58878b7f-56c4-490d-93f5-d90b795b30bd-000000@mail.volt.fm designates 54.240.14.40 as permitted sender) smtp.mailfrom=010001a0331b444e-58878b7f-56c4-490d-93f5-d90b795b30bd-000000@mail.volt.fm;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=volt.fm
+Return-Path: <010001a0331b444e-58878b7f-56c4-490d-93f5-d90b795b30bd-000000@mail.volt.fm>
+Received: from a14-40.smtp-out.amazonses.com (a14-40.smtp-out.amazonses.com. [54.240.14.40])
+        by mx.google.com with ESMTPS id 6a1803df08f44-90c938ffdbbsi55576866d6.254.2026.08.24.02.30.20
+        for <sasacuvahin@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Mon, 24 Aug 2026 02:30:20 -0700 (PDT)
+Received-SPF: pass (google.com: domain of 010001a0331b444e-58878b7f-56c4-490d-93f5-d90b795b30bd-000000@mail.volt.fm designates 54.240.14.40 as permitted sender) client-ip=54.240.14.40;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@volt.fm header.s=5vpiwn4fbrxmng4srxypixdpcxclsdmb header.b=jOgEgyEF;
+       dkim=pass header.i=@amazonses.com header.s=224i4yxa5dv7c2xz3womw6peuasteono header.b=k0aCsWN8;
+       spf=pass (google.com: domain of 010001a0331b444e-58878b7f-56c4-490d-93f5-d90b795b30bd-000000@mail.volt.fm designates 54.240.14.40 as permitted sender) smtp.mailfrom=010001a0331b444e-58878b7f-56c4-490d-93f5-d90b795b30bd-000000@mail.volt.fm;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=volt.fm
+DKIM-Signature: v=1; a=rsa-sha256; q=dns/txt; c=relaxed/simple;
+	s=5vpiwn4fbrxmng4srxypixdpcxclsdmb; d=volt.fm; t=1787563820;
+	h=From:To:Subject:Message-ID:Date:MIME-Version:Content-Type;
+	bh=3qzV4DhsHSvovNTJQXXyGWFur+2o8l7l2eaJOGernEg=;
+	b=jOgEgyEFWmoTbbz/zV9+AeJCtBBvX3om+RV0HM5PEAwymZvA2G59hOWHKYKSxnlW
+	rJkbI44wjpFJZ6cZ+Dn/epxFnbVuJvu1mpDNwKyv6SAYUzKCaW2TBiGyOBBIjXcFsq6
+	JYNGSnHAj4jsQIsJCsalewF3mEZ7nMN9LM6shDh0=
+DKIM-Signature: v=1; a=rsa-sha256; q=dns/txt; c=relaxed/simple;
+	s=224i4yxa5dv7c2xz3womw6peuasteono; d=amazonses.com; t=1787563820;
+	h=From:To:Subject:Message-ID:Date:MIME-Version:Content-Type:Feedback-ID;
+	bh=3qzV4DhsHSvovNTJQXXyGWFur+2o8l7l2eaJOGernEg=;
+	b=k0aCsWN8rK34zEuWGD0+OcYlY7oRgiJan9TqMjnyppvNNp76ngAze5B0rpcWSVUD
+	aKTVIOdj1usDZb/9lMeTcjuWs3OsGS2UujdOIxTNU1ttO6bVx0gJyF7C/ssSFdn6qky
+	Xeq2Cay3etY12YM8JeUFjokxQrLoH8MJFesTmXpY=
+From: "volt.fm" <account@volt.fm>
+To: sasacuvahin@gmail.com
+Subject: Your Spotify connection has expired
+Message-ID: <010001a0331b444e-58878b7f-56c4-490d-93f5-d90b795b30bd-000000@email.amazonses.com>
+Date: Mon, 24 Aug 2026 09:30:20 +0000
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="--_NmP-638ea2b8a0106f22-Part_1"
+Feedback-ID: ::1.us-east-1.+ZjtE9+UfVhBhUlVA0vGe0SoNsgtKUKCVosIEDgQUjo=:AmazonSES
+X-SES-Outgoing: 2026.08.24-54.240.14.40
+
+----_NmP-638ea2b8a0106f22-Part_1
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+Hi,
+
+Because of a recent Spotify policy change, third-party apps must now be =
+reauthorized every six months.
+
+To keep your stats and playlists up to date, please reconnect your Spotify =
+account:
+https://volt.fm/login
+
+
+Thanks,
+Soheil from volt.fm
+
+
+---
+Join us on:
+- X (Twitter) ( https://volt.fm/go/x )
+
+https://volt.fm
+Unsubscribe: https://volt.fm/emails/unsubscribe?user_id=3D186748&type=3Dspo=
+tify-refresh-token-expired&signature=3D47017f07e42b1e5dc9d0d531ef4c6ad6e5ff=
+195d25cffe7ce2a992b14cacc7ba
+
+----_NmP-638ea2b8a0106f22-Part_1
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+
+      <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" =
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+      <html xmlns=3D"http://www.w3.org/1999/xhtml" style=3D"margin: 0; =
+padding: 0; box-sizing: border-box;">
+        <head>
+          <meta http-equiv=3D"Content-Type" content=3D"text/html; =
+charset=3DUTF-8">
+          <meta name=3D"viewport" =
+content=3D"width=3Ddevice-width"><meta name=3D"color-scheme" =
+content=3D"light"><meta name=3D"supported-color-schemes" =
+content=3D"light"><style media=3D"all" type=3D"text/css">
+@media only screen and (max-width: 640px) {
+  .container {
+    width: 100% !important;
+  }
+
+  .main {
+    padding: 30px !important;
+    border-radius: 0 !important;
+  }
+}
+@media only screen and (max-width: =
+640px) {
+  #pad-mobile {
+    display: block !important;
+  }
+
+  #pad-desktop {
+    display: none !important;
+  }
+}
+</style>
+        </head>
+        <body style=3D"margin: 0; padding: 0; box-sizing: =
+border-box; -webkit-font-smoothing: antialiased; -webkit-text-size-adjust: =
+none; height: 100%; background-color: #080c11; width: 100%;">
+          <table class=3D"body-wrap bg-gray-1000" cellpadding=3D"0" =
+cellspacing=3D"0" style=3D"margin: 0; padding: 0; box-sizing: border-box; =
+width: 100%; background-color: #080c11;" width=3D"100%" =
+bgcolor=3D"#080c11"><tr style=3D"margin: 0; padding: 0; box-sizing: =
+border-box;"><td style=3D"margin: 0; padding: 0; box-sizing: border-box; =
+vertical-align: top;" valign=3D"top"></td><td class=3D"container" =
+width=3D"600" style=3D"padding: 0; box-sizing: border-box; vertical-align: =
+top; display: block; max-width: 600px; margin: 0 auto; clear: both;" =
+valign=3D"top"><div class=3D"content" style=3D"padding: 0; box-sizing: =
+border-box; max-width: 600px; margin: 0 auto; display: block; padding-top: =
+40px; padding-bottom: 40px;"><div class=3D"mb-8" style=3D"margin: 0; =
+padding: 0; box-sizing: border-box; margin-bottom: 32px;"><table =
+width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" style=3D"margin: 0; =
+padding: 0; box-sizing: border-box;"><tr style=3D"margin: 0; padding: 0; =
+box-sizing: border-box;"><td class=3D"text-center" style=3D"margin: 0; =
+padding: 0; box-sizing: border-box; vertical-align: top; text-align: =
+center;" valign=3D"top" align=3D"center"><a href=3D"https://volt.fm" =
+style=3D"margin: 0; padding: 0; box-sizing: border-box; text-decoration: =
+none;"><img src=3D"https://volt.fm/assets/email/images/logo-light.png" =
+width=3D"140" height=3D"25" alt=3D"volt.fm" style=3D"margin: 0; padding: 0;=
+ box-sizing: border-box; max-width: 100%;"></a></td></tr></table></div><tab=
+le class=3D"main bg-gray-500" width=3D"100%" cellpadding=3D"0" =
+cellspacing=3D"0" style=3D"margin: 0; box-sizing: border-box; padding: =
+40px; border-radius: 10px; background-color: #171a20;" =
+bgcolor=3D"#171a20"><tr style=3D"margin: 0; padding: 0; box-sizing: =
+border-box;"><td class=3D"content-wrap" style=3D"margin: 0; padding: 0; =
+box-sizing: border-box; vertical-align: top;" valign=3D"top"><table =
+width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" style=3D"margin: 0; =
+padding: 0; box-sizing: border-box;"><tr style=3D"margin: 0; padding: 0; =
+box-sizing: border-box;"><td class=3D"content-block" style=3D"margin: 0; =
+padding: 0; box-sizing: border-box; vertical-align: top;" valign=3D"top"><p=
+ class=3D"text text-fg" style=3D"margin: 0; padding: 0; box-sizing: =
+border-box; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, =
+Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji'; =
+font-size: 16px; line-height: 22px; color: #fff;">Hi,</p><br =
+style=3D"margin: 0; padding: 0; box-sizing: border-box;"><p class=3D"text =
+text-fg" style=3D"margin: 0; padding: 0; box-sizing: border-box; =
+font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial=
+, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji'; font-size: 16px; =
+line-height: 22px; color: #fff;">Because of a recent Spotify policy change,=
+ third-party apps must now be reauthorized every six months.</p><br =
+style=3D"margin: 0; padding: 0; box-sizing: border-box;"><p class=3D"text =
+text-fg" style=3D"margin: 0; padding: 0; box-sizing: border-box; =
+font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial=
+, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji'; font-size: 16px; =
+line-height: 22px; color: #fff;">To keep your stats and playlists up to =
+date, please reconnect your Spotify account:</p><br style=3D"margin: 0; =
+padding: 0; box-sizing: border-box;"><p class=3D"text text-fg" =
+style=3D"margin: 0; padding: 0; box-sizing: border-box; font-family: =
+system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif,=
+ 'Apple Color Emoji', 'Segoe UI Emoji'; font-size: 16px; line-height: 22px;=
+ color: #fff;"><a href=3D"https://volt.fm/login" class=3D"text-primary =
+font-bold" style=3D"margin: 0; padding: 0; box-sizing: border-box; =
+text-decoration: none; font-weight: 700; color: #22c55e;">Reconnect =
+Spotify</a></p><br style=3D"margin: 0; padding: 0; box-sizing: =
+border-box;"><br style=3D"margin: 0; padding: 0; box-sizing: =
+border-box;"><br style=3D"margin: 0; padding: 0; box-sizing: =
+border-box;"><p class=3D"text text-fg" style=3D"margin: 0; padding: 0; =
+box-sizing: border-box; font-family: system-ui, -apple-system, 'Segoe UI', =
+Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI =
+Emoji'; font-size: 16px; line-height: 22px; color: #fff;">Thanks,</p><p =
+class=3D"text text-fg" style=3D"margin: 0; padding: 0; box-sizing: =
+border-box; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, =
+Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji'; =
+font-size: 16px; line-height: 22px; color: #fff;">Soheil from <a =
+href=3D"https://volt.fm" class=3D"text-fg" style=3D"margin: 0; padding: 0; =
+box-sizing: border-box; text-decoration: none; color: #fff;">volt.=
+fm</a></p></td></tr></table></td></tr></table><div class=3D"footer mt-6" =
+style=3D"margin: 0; padding: 0; box-sizing: border-box; width: 100%; clear:=
+ both; margin-top: 24px;"><table width=3D"100%" cellpadding=3D"0" =
+cellspacing=3D"0" style=3D"margin: 0; padding: 0; box-sizing: =
+border-box;"><tr style=3D"margin: 0; padding: 0; box-sizing: =
+border-box;"><td class=3D"text-center" style=3D"margin: 0; padding: 0; =
+box-sizing: border-box; vertical-align: top; text-align: center;" =
+valign=3D"top" align=3D"center"><p class=3D"text text-sm text-gray-100" =
+style=3D"margin: 0; padding: 0; box-sizing: border-box; font-family: =
+system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif,=
+ 'Apple Color Emoji', 'Segoe UI Emoji'; line-height: 22px; font-size: 14px;=
+ color: #63707f;"><span style=3D"margin: 0; padding: 0; box-sizing: =
+border-box;">Join us on</span>=C2=A0<a href=3D"https://volt.fm/go/x" =
+class=3D"text text-fg text-sm font-bold" style=3D"margin: 0; padding: 0; =
+box-sizing: border-box; text-decoration: none; font-family: system-ui, =
+-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple =
+Color Emoji', 'Segoe UI Emoji'; line-height: 22px; font-weight: 700; =
+font-size: 14px; color: #fff;">X (Twitter)</a></p></td></tr><tr =
+style=3D"margin: 0; padding: 0; box-sizing: border-box;"><td =
+class=3D"text-center" style=3D"margin: 0; padding: 0; box-sizing: =
+border-box; vertical-align: top; text-align: center;" valign=3D"top" =
+align=3D"center"><br style=3D"margin: 0; padding: 0; box-sizing: =
+border-box;"><br style=3D"margin: 0; padding: 0; box-sizing: =
+border-box;"></td></tr><tr style=3D"margin: 0; padding: 0; box-sizing: =
+border-box;"><td class=3D"text-center" style=3D"margin: 0; padding: 0; =
+box-sizing: border-box; vertical-align: top; text-align: center;" =
+valign=3D"top" align=3D"center"><a href=3D"https://volt.fm" class=3D"text =
+text-fg text-sm font-semibold" style=3D"margin: 0; padding: 0; box-sizing: =
+border-box; text-decoration: none; font-family: system-ui, -apple-system, =
+'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', =
+'Segoe UI Emoji'; line-height: 22px; font-weight: 600; font-size: 14px; =
+color: #fff;">volt.fm</a><span class=3D"mx-3 text-gray-100" =
+style=3D"margin: 0; padding: 0; box-sizing: border-box; margin-left: 12px; =
+margin-right: 12px; color: #63707f;">|</span><a href=3D"https://volt.=
+fm/emails/unsubscribe?user_id=3D186748&amp;type=3Dspotify-refresh-token-exp=
+ired&amp;signature=3D47017f07e42b1e5dc9d0d531ef4c6ad6e5ff195d25cffe7ce2a992=
+b14cacc7ba" class=3D"text text-fg text-sm font-semibold" style=3D"margin: =
+0; padding: 0; box-sizing: border-box; text-decoration: none; font-family: =
+system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif,=
+ 'Apple Color Emoji', 'Segoe UI Emoji'; line-height: 22px; font-weight: =
+600; font-size: 14px; color: #fff;">Unsubscribe</a></td></tr></table></div>=
+</div></td><td style=3D"margin: 0; padding: 0; box-sizing: border-box; =
+vertical-align: top;" valign=3D"top"></td></tr></table>
+        </body>
+      </html>
+   =20
+----_NmP-638ea2b8a0106f22-Part_1--

@@ -1,0 +1,91 @@
+From: Norsterzen <noreply@norsterzen.com>
+To: customer@example.com
+Subject: You're invited: free webinar on the future of car sharing
+Date: Sat, 10 Oct 2026 11:30:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="x-apple-disable-message-reformatting">
+  <title>Norsterzen webinar invitation</title>
+  <style>
+    @media only screen and (max-width: 480px) {
+      .container { width: 100% !important; }
+      .px { padding-left: 20px !important; padding-right: 20px !important; }
+      .btn a { display: block !important; }
+    }
+  </style>
+</head>
+<body style="margin:0; padding:0; background-color:#eef2f6; font-family:Arial, Helvetica, sans-serif;">
+  <div style="display:none; max-height:0; overflow:hidden; opacity:0;">Join our free live webinar: seats are limited.</div>
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#eef2f6;">
+    <tr>
+      <td align="center" style="padding:24px 12px;">
+        <table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px; max-width:600px; background-color:#ffffff; border-radius:8px;">
+          <tr>
+            <td class="px" style="padding:24px 40px; background-color:#0f4c81; border-radius:8px 8px 0 0;">
+              <span style="font-size:22px; font-weight:bold; color:#ffffff;">Norsterzen</span>
+              <span style="font-size:14px; color:#bfdbfe;">&nbsp;&nbsp;Car sharing</span>
+            </td>
+          </tr>
+          <tr>
+            <td class="px" style="padding:36px 40px 8px 40px; color:#102a43;">
+              <p style="margin:0 0 8px 0; font-size:13px; font-weight:bold; letter-spacing:1px; text-transform:uppercase; color:#0f4c81;">Free live webinar</p>
+              <h1 style="margin:0 0 16px 0; font-size:26px; line-height:1.3; color:#102a43;">The future of car sharing: how it works for cities and teams</h1>
+              <p style="margin:0 0 16px 0; font-size:16px; line-height:1.6; color:#486581;">Join our team for a 45-minute session on how shared cars are changing urban mobility. We will cover the latest market trends, real usage data, and time for your questions.</p>
+            </td>
+          </tr>
+          <tr>
+            <td class="px" style="padding:8px 40px 24px 40px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f0f4f8; border-radius:6px;">
+                <tr>
+                  <td style="padding:14px 16px; font-size:14px; color:#486581; width:30%;">Date and time</td>
+                  <td style="padding:14px 16px; font-size:14px; color:#102a43;">{{webinar_date}}, {{webinar_time}}</td>
+                </tr>
+                <tr>
+                  <td style="padding:14px 16px; font-size:14px; color:#486581; border-top:1px solid #d9e2ec;">Speaker</td>
+                  <td style="padding:14px 16px; font-size:14px; color:#102a43; border-top:1px solid #d9e2ec;">{{speaker_name}}, {{speaker_title}}</td>
+                </tr>
+                <tr>
+                  <td style="padding:14px 16px; font-size:14px; color:#486581; border-top:1px solid #d9e2ec;">Format</td>
+                  <td style="padding:14px 16px; font-size:14px; color:#102a43; border-top:1px solid #d9e2ec;">Online, free, recording sent to all registrants</td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td class="px" style="padding:0 40px 28px 40px;">
+              <table role="presentation" class="btn" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td align="center" style="background-color:#0f4c81; border-radius:6px;">
+                    <a href="https://norsterzen.com/webinar" style="display:inline-block; padding:14px 28px; font-size:16px; font-weight:bold; color:#ffffff; text-decoration:none;">Save my seat</a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td class="px" style="padding:20px 40px 28px 40px; border-top:1px solid #e4e7eb;">
+              <p style="margin:0 0 12px 0; font-size:15px; line-height:1.6; color:#486581;">Can't attend live? Register anyway and we will send you the recording.</p>
+              <p style="margin:0; font-size:15px; line-height:1.6; color:#486581;">See you there,<br>The Norsterzen team</p>
+            </td>
+          </tr>
+          <tr>
+            <td class="px" style="padding:20px 40px; background-color:#f0f4f8; border-radius:0 0 8px 8px; font-size:12px; line-height:1.6; color:#829ab1;">
+              <p style="margin:0 0 8px 0;">You receive this email because you subscribed to Norsterzen updates.</p>
+              <p style="margin:0 0 8px 0;"><a href="{{unsubscribe_url}}" style="color:#0f4c81;">Unsubscribe</a> &nbsp;|&nbsp; <a href="https://norsterzen.com" style="color:#0f4c81;">norsterzen.com</a></p>
+              <p style="margin:0;">&copy; 2026 Norsterzen. All rights reserved.</p>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

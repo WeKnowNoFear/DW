@@ -1,0 +1,125 @@
+From: Veldt Storage <noreply@veldtstorage.com>
+To: customer@example.com
+Subject: Security alert: your password was changed
+Date: Wed, 07 Oct 2026 14:03:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html>
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Veldt Storage: password changed</title>
+    <style type="text/css">
+      img { max-width: 600px; outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; }
+      a { border: 0; outline: none; }
+      a img { border: none; }
+      td, h1, h2, h3 { font-family: Helvetica, Arial, sans-serif; font-weight: 400; }
+      td { font-size: 13px; line-height: 150%; text-align: left; }
+      body { -webkit-font-smoothing: antialiased; -webkit-text-size-adjust: none; width: 100%; height: 100%; color: #37302d; background: #ffffff; }
+      table { border-collapse: collapse !important; }
+      h1, h2, h3 { padding: 0; margin: 0; color: #444444; font-weight: 400; line-height: 110%; }
+      h1 { font-size: 30px; }
+      h2 { font-size: 24px; }
+      .alert { color: #B3261E; font-weight: bold; }
+      .hide { display: none !important; }
+      @media only screen and (max-width: 600px) {
+        table[class="w320"] { width: 320px !important; }
+        td[class~="mobile-padding"] { padding-left: 14px !important; padding-right: 14px !important; }
+        td[class*="mobile-block"] { display: block !important; width: 100% !important; text-align: left !important; padding-bottom: 15px !important; }
+      }
+    </style>
+  </head>
+  <body class="body" style="padding:0; margin:0; display:block; background:#ffffff; -webkit-text-size-adjust:none" bgcolor="#ffffff">
+    <table align="center" cellpadding="0" cellspacing="0" width="100%" height="100%">
+      <tr>
+        <td align="center" valign="top" bgcolor="#ffffff" width="100%">
+          <table cellspacing="0" cellpadding="0" width="100%">
+            <tr>
+              <td style="background:#1b2430">
+                <center>
+                  <table cellspacing="0" cellpadding="0" width="600" class="w320">
+                    <tr>
+                      <td valign="top" class="mobile-block" width="270" style="background:#1b2430;padding:10px 10px 10px 20px;">
+                        <span style="font-family:Helvetica, Arial, sans-serif; font-size:20px; font-weight:bold; color:#FFFFFF;">VELDT <span style="color:#C9A227;">STORAGE</span></span>
+                      </td>
+                      <td valign="top" class="mobile-block" width="270" style="background:#1b2430;padding:10px 15px 10px 10px" align="right">
+                        <a href="https://veldtstorage.com/help" style="color:#C9A227; font-family:Helvetica, Arial, sans-serif; font-size:12px; text-decoration:none;">Help center</a>
+                      </td>
+                    </tr>
+                  </table>
+                </center>
+              </td>
+            </tr>
+            <tr>
+              <td style="border-bottom:1px solid #e7e7e7;">
+                <center>
+                  <table cellpadding="0" cellspacing="0" width="600" class="w320">
+                    <tr>
+                      <td align="left" class="mobile-padding" style="padding:24px 20px 10px 20px;">
+                        <h1>Your password was changed</h1>
+                        <p style="margin:12px 0; font-size:14px; line-height:150%;">Hello Daniel,</p>
+                        <p style="margin:12px 0; font-size:14px; line-height:150%;">The password for your Veldt Storage account was changed on <strong>October 7, 2026 at 14:01 UTC</strong> from a Chrome browser on Windows.</p>
+                        <p style="margin:12px 0; font-size:14px; line-height:150%;" class="alert">If this wasn't you, secure your account now.</p>
+                        <p style="margin:12px 0; font-size:14px; line-height:150%;">Use the button below to contact our security team. We will sign out all other sessions and help you recover access.</p>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td align="left" class="mobile-padding" style="padding:0 20px 24px 20px;">
+                        <table cellpadding="0" cellspacing="0" border="0">
+                          <tr>
+                            <td align="center" bgcolor="#1b2430" style="border-radius:3px;">
+                              <a href="https://veldtstorage.com/security/report" target="_blank" style="display:inline-block; padding:12px 24px; font-family:Helvetica, Arial, sans-serif; font-size:14px; color:#FFFFFF; text-decoration:none;">This wasn't me</a>
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+                    </tr>
+                  </table>
+                </center>
+              </td>
+            </tr>
+            <tr>
+              <td style="background-color:#f5f5f5; border-bottom:1px solid #e7e7e7;">
+                <center>
+                  <table border="0" cellpadding="0" cellspacing="0" width="600" class="w320">
+                    <tr>
+                      <td valign="top" class="mobile-padding" style="padding:18px 20px;">
+                        <table cellspacing="0" cellpadding="0" width="100%" style="font-size:13px; line-height:150%;">
+                          <tr><td width="40%" style="color:#777777;">Account</td><td>d.k***@mail.com</td></tr>
+                          <tr><td width="40%" style="color:#777777;">Time</td><td>Oct 7, 2026, 14:01 UTC</td></tr>
+                          <tr><td width="40%" style="color:#777777;">Device</td><td>Chrome on Windows</td></tr>
+                          <tr><td width="40%" style="color:#777777;">Location</td><td>Tallinn, Estonia (approx.)</td></tr>
+                        </table>
+                        <p style="margin:14px 0 0 0; font-size:13px; line-height:150%;">Thanks for keeping your storage safe,<br />The Veldt Storage team</p>
+                      </td>
+                    </tr>
+                  </table>
+                </center>
+              </td>
+            </tr>
+            <tr>
+              <td style="background-color:#1b2430;">
+                <center>
+                  <table border="0" cellpadding="0" cellspacing="0" width="600" class="w320" style="color:#ffffff">
+                    <tr>
+                      <td align="center" valign="middle" class="mobile-padding" style="font-size:12px;padding:20px; color:#ffffff; text-align:center;">
+                        <a style="color:#ffffff;" href="https://veldtstorage.com/privacy">Privacy</a>&nbsp;&nbsp;|&nbsp;&nbsp;
+                        <a style="color:#ffffff;" href="https://veldtstorage.com/terms">Terms</a>&nbsp;&nbsp;|&nbsp;&nbsp;
+                        <a style="color:#ffffff;" href="https://veldtstorage.com/help">Support</a>
+                        <br /><br />
+                        Veldt Storage Ltd., 12 Harbour Quay, Bristol BS1 5TT, United Kingdom
+                      </td>
+                    </tr>
+                  </table>
+                </center>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>

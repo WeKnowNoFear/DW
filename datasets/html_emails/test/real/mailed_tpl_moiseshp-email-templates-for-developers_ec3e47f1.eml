@@ -1,0 +1,597 @@
+From: newsletter@raw.githubusercontent.com
+Subject: Password Reset - Ac89 - Email Templates for developers
+X-Source-URL: =?utf-8?q?https=3A//raw=2Egithubusercontent=2Ecom/moiseshp/ema?=
+ =?utf-8?q?il-templates-for-developers/24186cec08543510a3ec1150d10c648bc8097?=
+ =?utf-8?q?197/templates/verification-code/At85=2Ehtml?=
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!doctype html>
+<html>
+  <head>
+		<meta charset=3D"utf-8" />
+		<meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge">
+		<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1,=
+ shrink-to-fit=3Dno">
+		<meta name=3D"description" content=3D"Password Reset - Ac89 - Email Templat=
+es for developers" />
+		<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8" />
+		<title>Password Reset - Ac89 - Email Templates for developers</title>
+		<style>
+			html,
+			body {
+				margin: 0 auto !important;
+				padding: 0 !important;
+				width: 100% !important;
+				font-family: sans-serif;
+				line-height: 1.4;
+				-webkit-font-smoothing: antialiased;
+				-ms-text-size-adjust: 100%;
+				-webkit-text-size-adjust: 100%;=20
+			}
+			* {
+				-ms-text-size-adjust: 100%;
+			}
+			table,
+			td {
+				mso-table-lspace: 0pt !important;
+				mso-table-rspace: 0pt !important;
+			}
+			img {
+				display: block;
+        border: none;
+        max-width: 100%;=20
+        -ms-interpolation-mode: bicubic;
+      }
+			a {
+				text-decoration: none;
+			}
+		</style>
+	</head>
+	<body
+		leftmargin=3D"0"=20
+		marginwidth=3D"0"=20
+		topmargin=3D"0"=20
+		marginheight=3D"0"=20
+		offset=3D"0"=20
+		bgcolor=3D"#F3F5F9"
+		width=3D"100%"
+		style=3D"margin: 0; padding: 0 !important; mso-line-height-rule: exactly; b=
+ackground: #F3F5F9;"
+	>
+		<!--=20
+			| email container
+		-->
+		<table
+			role=3D"presentation"
+			align=3D"center"=20
+			valign=3D"top"=20
+			border=3D"0"=20
+			cellpadding=3D"0"=20
+			cellspacing=3D"0"=20
+			height=3D"100%"=20
+			width=3D"100%"=20
+			bgcolor=3D"#F3F5F9"=20
+			style=3D"border-spacing: 0;=20
+				border-collapse: collapse;=20
+				vertical-align: top;=20
+				padding: 0;=20
+				margin: 0;=20
+				width: 100%;=20
+				background: #F3F5F9"
+		>
+			<tr>
+				<td height=3D"30" style=3D"height: 30px;">
+					<img=20
+						src=3D"https://moiseshp.github.io/email-templates-for-developers/storag=
+e/transparent.png"=20
+						width=3D"1"=20
+						height=3D"1"
+						border=3D"0"=20
+						style=3D"display: block; border: none"=20
+					/>
+				</td>
+			</tr>
+			<tr>
+				<td align=3D"center"  valign=3D"top">
+					<!--=20
+						| top header outside the wrapper
+					-->
+					<table=20
+						role=3D"presentation"
+						align=3D"center"=20
+						border=3D"0"=20
+						cellpadding=3D"0"=20
+						cellspacing=3D"0"=20
+						width=3D"600"
+						style=3D"max-width: 600px;=20
+							border-spacing: 0;=20
+							border-collapse: collapse;=20
+							vertical-align: top;=20
+							padding: 0;=20
+							margin: 0;=20
+							width: 100%"
+					>
+						<tr>
+							<td>
+								<p=20
+									style=3D"text-align: center;=20
+										font-family: Arial, Helvetica, sans-serif;=20
+										font-size: 12px;=20
+										color: #99A1B3;=20
+										margin: 0;=20
+										padding: 0;=20
+										line-height: 14px;=20
+										font-weight: bold;
+										padding: 0 20px;"
+								>
+									To ensure delivery, add <a href=3D"mailto:no-reply@company.com" styl=
+e=3D"color: #0069FF">no-reply@company.com</a> to your address book=09
+								</p>
+							</td>
+						</tr>
+					</table>
+					<!--=20
+						| END / top header outside the wrapper
+					-->
+				</td>=09
+			</tr>
+			<tr>
+				<td height=3D20" style=3D"height: 20px;">
+					<img=20
+						src=3D"https://moiseshp.github.io/email-templates-for-developers/storag=
+e/transparent.png"=20
+						width=3D"1"=20
+						height=3D"1"=20
+						border=3D"0"=20
+						style=3D"display: block; border: none"=20
+					/>
+				</td>
+			</tr>
+			<tr>
+				<td align=3D"center" valign=3D"top">
+					<!--=20
+						| email wrapper
+					-->
+					<table=20
+						role=3D"presentation"
+						align=3D"center"=20
+						border=3D"0"=20
+						cellpadding=3D"0"=20
+						cellspacing=3D"0"=20
+						width=3D"600"=20
+						bgcolor=3D"#ffffff"=20
+						style=3D"max-width: 600px;=20
+							border-spacing: 0;=20
+							border-collapse: collapse;=20
+							vertical-align: top;=20
+							padding: 0;=20
+							margin: 0;=20
+							width: 100%;
+							background: #ffffff;"
+					>
+						<tr>
+							<td=20
+								height=3D"5"=20
+								style=3D"height: 5px;=20
+									background-color: #0069FF;=20
+									background-image: linear-gradient(-45deg, #0248FF, #0069FF);"
+							>
+								<img=20
+									src=3D"https://moiseshp.github.io/email-templates-for-developers/sto=
+rage/transparent.png"=20
+									width=3D"1"=20
+									height=3D"1"=20
+									border=3D"0"=20
+									style=3D"display: block; border: none"=20
+								/>
+							</td>
+						</tr>
+						<tr>
+							<td height=3D40" style=3D"height:40px">
+								<img=20
+									src=3D"https://moiseshp.github.io/email-templates-for-developers/sto=
+rage/transparent.png"=20
+									width=3D"1"=20
+									height=3D"1"=20
+									border=3D"0"=20
+									style=3D"display: block; border: none"=20
+								/>
+							</td>
+						</tr>
+						<tr>
+							<td align=3D"center" valign=3D"top">
+								<!--=20
+									| content container=20
+								-->
+								<table=20
+									role=3D"presentation"
+									align=3D"center"=20
+									border=3D"0"=20
+									cellpadding=3D"0"=20
+									cellspacing=3D"0"=20
+									width=3D"440"=20
+									style=3D"max-width: 440px;
+										border-spacing: 0;=20
+										border-collapse: collapse;=20
+										vertical-align: top;=20
+										padding: 0;=20
+										margin: 0;
+										width: 100%;"
+								>
+									<tr>
+										<td align=3D"center">
+											<!--=20
+												| logotype=20
+											-->
+											<img=20
+												src=3D"https://moiseshp.github.io/email-templates-for-developers/=
+storage/dummylogo-v.png"=20
+												width=3D"170"
+												style=3D"border: none; display: block; max-width: 170px; width: 1=
+00%"
+											>
+										</td>
+									</tr>		=09
+									<tr>
+										<td height=3D"40" style=3D"height:40px">
+											<img=20
+												src=3D"https://moiseshp.github.io/email-templates-for-developers/=
+storage/transparent.png"=20
+												width=3D"1"=20
+												height=3D"1"=20
+												border=3D"0"=20
+												style=3D"display: block; border: none"=20
+											/>	=09
+										</td>
+									</tr>
+									<tr>
+										<td>
+											<h1=20
+												style=3D"font-family: Arial, Helvetica, sans-serif;=20
+													font-size: 24px;=20
+													color: #010E28;=20
+													font-weight: bold;=20
+													margin: 0;=20
+													margin-bottom: 5px;
+													padding: 0"
+											>
+												Hi, Yennifer Almeyda!
+											</h1>
+											<p=20
+												style=3D"font-family: Arial, Helvetica, sans-serif;=20
+													font-size: 16px;=20
+													color: #010E28; =20
+													margin: 0;=20
+													padding: 0"
+											>
+												Forgotten password request
+											</p>
+										</td>
+									</tr>
+									<tr>
+										<td height=3D"15" style=3D"height: 15px">
+											<img=20
+												src=3D"https://moiseshp.github.io/email-templates-for-developers/=
+storage/transparent.png"=20
+												width=3D"1"=20
+												height=3D"1"=20
+												border=3D"0"=20
+												style=3D"display: block; border: none"=20
+											/>=09
+										</td>
+									</tr>
+									<tr>
+										<td>
+											<p=20
+												style=3D"font-family: Arial, Helvetica, sans-serif;=20
+													font-size: 15px;=20
+													color: #5B6987;=20
+													margin: 0;=20
+													padding: 0;=20
+													line-height: 20px;"
+												>
+												It seems your forgot the password for your account. You can chang=
+e your password by clicking the button below:
+											</p>
+										</td>
+									</tr>
+									<tr>
+										<td height=3D"45" style=3D"height: 45px">
+											<img=20
+												src=3D"https://moiseshp.github.io/email-templates-for-developers/=
+storage/transparent.png"=20
+												width=3D"1"=20
+												height=3D"1"=20
+												border=3D"0"=20
+												style=3D"display: block; border: none"=20
+											/>
+										</td>
+									</tr>
+									<tr>
+										<td align=3D"center">
+											<table=20
+												role=3D"presentation"
+												border=3D"0"=20
+												cellpadding=3D"0"=20
+												cellspacing=3D"0"=20
+												width=3D"440"=20
+												style=3D"max-width: 440px;
+													border-spacing: 0;=20
+													border-collapse: collapse;=20
+													vertical-align: top;
+													margin: 0;
+													width: 100%;"
+											>
+												<tr>
+													<td width=3D"70" style=3D"width: 70px">
+														<img=20
+															src=3D"https://moiseshp.github.io/email-templates-for-develope=
+rs/storage/transparent.png"=20
+															width=3D"1"=20
+															height=3D"1"=20
+															border=3D"0"=20
+															style=3D"display: block; border: none"=20
+														/>
+													</td>
+													<td=20
+														style=3D"font-family: Arial, Helvetica, sans-serif;
+															width: 300px;=20
+															background-color: #0248FF;=20
+															background-image: linear-gradient(-45deg, #0248FF, #0069FF);=20
+															color: #FFF;=20
+															height: 55px;=20
+															line-height: 55px;=20
+															border-radius: 4px;=20
+															text-align: center;=20
+															font-weight: bold;"
+													>
+														<a=20
+															href=3D"#"
+															style=3D"font-family: Arial, Helvetica, sans-serif;
+																width: 100%;=20
+																background-color: #0248FF;=20
+																background-image: linear-gradient(-45deg, #0248FF, #0069FF); =
+
+																color: #FFF;=20
+																height: 55px;=20
+																line-height: 55px;=20
+																border-radius: 4px;=20
+																text-align: center;=20
+																font-weight: bold;=20
+																display: block;=20
+																text-decoration: none;
+																cursor: pointer;"
+														>
+															Change password
+														</a>
+													</td>
+													<td width=3D"70" style=3D"width: 70px">
+														<img=20
+															src=3D"https://moiseshp.github.io/email-templates-for-develope=
+rs/storage/transparent.png"=20
+															width=3D"1"=20
+															height=3D"1"=20
+															border=3D"0"=20
+															style=3D"display: block; border: none"=20
+														/>
+													</td>
+												</tr>
+											</table>=09
+										</td>
+									</tr>
+									<tr>
+										<td height=3D"45" style=3D"height: 45px">
+											<img=20
+												src=3D"https://moiseshp.github.io/email-templates-for-developers/=
+storage/transparent.png"=20
+												width=3D"1"=20
+												height=3D"1"=20
+												border=3D"0"=20
+												style=3D"display: block; border: none"=20
+											/>
+										</td>
+									</tr>
+									<tr>
+										<td>
+											<p=20
+												style=3D"font-family: Arial, Helvetica, sans-serif;=20
+													font-size: 15px;=20
+													color: #5B6987;=20
+													margin: 0;=20
+													padding: 0;=20
+													line-height: 20px;"
+											>
+												John and the <strong style=3D"font-weight: bold; color: #010E28">=
+Company Inc</strong> Team.
+											</p>
+										</td>
+									</tr>
+									<tr>
+										<td height=3D"30" style=3D"height: 30px">
+											<img=20
+												src=3D"https://moiseshp.github.io/email-templates-for-developers/=
+storage/transparent.png"=20
+												width=3D"1"=20
+												height=3D"1"=20
+												border=3D"0"=20
+												style=3D"display: block; border: none"=20
+											/>=09
+										</td>
+									</tr>
+									<tr>
+										<td>
+											<p=20
+												style=3D"font-family: Arial, Helvetica, sans-serif;=20
+													font-size: 12px;=20
+													color: #5B6987;=20
+													margin: 0;=20
+													padding: 0;=20
+													line-height: 20px;=20
+													text-align: left;"
+											>
+												If you're having trouble clicking the password reset button, copy=
+ and paste the URL below into your web browser:
+											</p>
+										</td>
+									</tr>
+									<tr>
+										<td height=3D"10" style=3D"height: 10px">
+											<img=20
+												src=3D"https://moiseshp.github.io/email-templates-for-developers/=
+storage/transparent.png"=20
+												width=3D"1"=20
+												height=3D"1"=20
+												border=3D"0"=20
+												style=3D"display: block; border: none"=20
+											/>=09
+										</td>
+									</tr>
+									<tr>
+										<td>
+											<p=20
+												style=3D"font-family: Arial, Helvetica, sans-serif;=20
+													font-size: 12px;=20
+													color: #5B6987;=20
+													margin: 0;=20
+													padding: 0;=20
+													line-height: 20px;=20
+													text-align: left;"
+											>
+												https://company.com/password-reset/AbCDeFGhIJKLm
+											</p>
+										</td>
+									</tr>
+								</table>=09
+								<!--=20
+									| END / content container=20
+								-->
+							</td>
+						</tr>
+						<tr>
+							<td height=3D"40" style=3D"height:40px">
+								<img=20
+									src=3D"https://moiseshp.github.io/email-templates-for-developers/sto=
+rage/transparent.png"=20
+									width=3D"1"=20
+									height=3D"1"=20
+									border=3D"0"=20
+									style=3D"display: block; border: none"=20
+								/>=09
+							</td>
+						</tr>
+					</table>=09
+					<!--=20
+						| END / email wrapper
+					-->
+
+					<!--=20
+						| footer legals
+					-->
+					<table=20
+						role=3D"presentation"
+						align=3D"center"=20
+						valign=3D"top"=20
+						border=3D"0"=20
+						cellpadding=3D"0"=20
+						cellspacing=3D"0"=20
+						width=3D"600"
+						style=3D"border-spacing: 0;=20
+							border-collapse: collapse;=20
+							vertical-align: top;=20
+							padding: 0;=20
+							margin: 0;"
+					>
+						<tr>
+							<td height=3D"30" style=3D"height:30px">
+								<img=20
+									src=3D"https://moiseshp.github.io/email-templates-for-developers/sto=
+rage/transparent.png"=20
+									width=3D"1"=20
+									height=3D"1"=20
+									border=3D"0"=20
+									style=3D"display: block; border: none"=20
+								/>=09
+							</td>
+						</tr>
+						<tr>
+							<td align=3D"center" valign=3D"top">
+								<table=20
+									border=3D"0"=20
+									cellpadding=3D"0"=20
+									cellspacing=3D"0"=20
+									width=3D"440"=20
+									style=3D"max-width: 440px;
+										border-spacing: 0;=20
+										border-collapse: collapse;=20
+										vertical-align: top;=20
+										padding: 0;=20
+										margin: 0;"
+								>
+									<tr>
+										<td>
+											<p=20
+												style=3D"font-family: Arial, Helvetica, sans-serif;=20
+													font-size: 12px;=20
+													color: #99A1B3;=20
+													margin: 0;=20
+													padding: 0;=20
+													line-height: 16px;=20
+													text-align: center"
+											>
+												Fermentum varius, <a href=3D"mailto:yennifer@mail.com" style=3D"c=
+olor: #0069FF">yennifer@mail.com</a>=20
+												<br />
+												214 Vestibulum 24th blandit fringilla Consectetur 1929.
+												<br />
+												<a href=3D"#" style=3D"font-weight: bold; color: #99A1B3">Terms</=
+a>
+												/
+												<a href=3D"#" style=3D"font-weight: bold; color: #99A1B3">Privacy=
+ Policy</a>
+											</p>
+										</td>
+									</tr>
+								</table>
+							</td>
+						</tr>
+					</table>
+					<!--=20
+						| END / footer legals
+					-->
+
+				</td>
+			</tr>
+			<tr>
+				<td height=3D"40">
+					<img=20
+						src=3D"https://moiseshp.github.io/email-templates-for-developers/storag=
+e/transparent.png"=20
+						width=3D"1"=20
+						height=3D"1"=20
+						border=3D"0"=20
+						style=3D"display: block; border: none"=20
+					/>=09
+				</td>
+			</tr>
+		</table>
+		<!--=20
+			| END / email container
+		-->
+
+  <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=
+=3D"0" border=3D"0"><tr><td align=3D"center" style=3D"padding:20px;font-famil=
+y:Arial,sans-serif;font-size:11px;line-height:150%;color:#8a8a8a">You receive=
+d this email because you subscribed to example.<br><a href=3D"https://click.m=
+ailerlite.com/link/c/lUTRk0Ri_Zh1YtlA5uoHDEhdgC9ffCDtrOPXYcL_d1ifzeAD-aSkVvYB=
+taKIVXuzGQzPHYpK5d5ZAxofXnAzMBMU7gDGBdNbBxQA_XP6Yv-9KF" style=3D"color:#8a8a8=
+a">Unsubscribe</a> | <a href=3D"https://click.mailerlite.com/link/c/jnadgbJaM=
+4WumgVBy2VjJ1cMepMsH6Apd8wbolE6IIc9itBiYWde_370wbfiJK9zIdIyE5af3-DgKUlV68uVVs=
+PS0wZV7SLs_0U3lGrQT75vfR" style=3D"color:#8a8a8a">Manage preferences</a></td>=
+</tr></table><img src=3D"https://click.mailerlite.com/link/o/sRurAYk1ofnaGvDQ=
+-oPVYYCS0nC6tyan_sjNEZMAmydcdLpAxjiG5p2TZbMRXVAM29f-e_OSdG8Xm2S-dWe-l8GlkFm6W=
+RE8ePN5B0mbqd4ix7" width=3D"1" height=3D"1" border=3D"0" alt=3D"" style=3D"he=
+ight:1px !important;width:1px !important;border-width:0 !important;margin:0 !=
+important;padding:0 !important"></body>
+</html>

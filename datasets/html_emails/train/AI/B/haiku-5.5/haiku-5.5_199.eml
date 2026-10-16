@@ -1,0 +1,136 @@
+From: Kestrel Studio <noreply@kestrelstudio.app>
+To: customer@example.com
+Subject: Payment received - your monthly receipt
+Date: Sat, 03 Oct 2026 14:22:08 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  <title>Payment received</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style type="text/css">
+  @media screen {
+    @font-face {
+      font-family: 'Source Sans Pro';
+      font-style: normal;
+      font-weight: 400;
+      src: local('Source Sans Pro Regular'), local('SourceSansPro-Regular'), url(https://fonts.gstatic.com/s/sourcesanspro/v10/ODelI1aHBYDBqgeIAH2zlBM0YzuT7MdOe03otPbuUS0.woff) format('woff');
+    }
+    @font-face {
+      font-family: 'Source Sans Pro';
+      font-style: normal;
+      font-weight: 700;
+      src: local('Source Sans Pro Bold'), local('SourceSansPro-Bold'), url(https://fonts.gstatic.com/s/sourcesanspro/v10/toadOcfmlt9b38dHJxOBGFkQc6VGVFSmCnC_l7QZG60.woff) format('woff');
+    }
+  }
+  body, table, td, a { -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; }
+  table, td { mso-table-rspace: 0pt; mso-table-lspace: 0pt; }
+  img { -ms-interpolation-mode: bicubic; }
+  a[x-apple-data-detectors] { color: inherit !important; text-decoration: none !important; }
+  body { width: 100% !important; height: 100% !important; padding: 0 !important; margin: 0 !important; }
+  table { border-collapse: collapse !important; }
+  a { color: #0f766e; }
+  @media only screen and (max-width: 480px) {
+    .stack { display: block !important; width: 100% !important; }
+    .pad { padding-left: 16px !important; padding-right: 16px !important; }
+  }
+  </style>
+</head>
+<body style="background-color: #f1f5f4;">
+
+  <div style="display: none; font-size: 1px; line-height: 1px; max-height: 0; max-width: 0; opacity: 0; overflow: hidden;">
+    Your payment for September was received. Receipt inside.
+  </div>
+
+  <table border="0" cellpadding="0" cellspacing="0" width="100%">
+    <tr>
+      <td align="center" style="padding: 32px 12px;">
+
+        <table border="0" cellpadding="0" cellspacing="0" width="600" style="max-width: 600px; width: 100%; background-color: #ffffff; border-radius: 10px;">
+
+          <tr>
+            <td class="pad" align="left" style="padding: 28px 36px; font-family: 'Source Sans Pro', Helvetica, Arial, sans-serif; border-bottom: 1px solid #e2ebe9;">
+              <span style="font-size: 22px; font-weight: 700; color: #134e4a;">Kestrel</span><span style="font-size: 22px; font-weight: 400; color: #134e4a;"> Studio</span>
+            </td>
+          </tr>
+
+          <tr>
+            <td class="pad" align="left" style="padding: 32px 36px 8px; font-family: 'Source Sans Pro', Helvetica, Arial, sans-serif;">
+              <h1 style="margin: 0 0 12px; font-size: 28px; font-weight: 700; line-height: 34px; color: #134e4a;">Payment received</h1>
+              <p style="margin: 0 0 16px; font-size: 16px; line-height: 24px; color: #334155;">
+                Hi Alex, thank you. We received your payment for the <strong>Pro plan</strong> for the period
+                <strong>Oct 3 - Nov 2, 2026</strong>. Your subscription is active and nothing else is needed from you.
+              </p>
+            </td>
+          </tr>
+
+          <tr>
+            <td class="pad" align="left" style="padding: 8px 36px 24px; font-family: 'Source Sans Pro', Helvetica, Arial, sans-serif;">
+              <table border="0" cellpadding="0" cellspacing="0" width="100%" style="font-size: 16px; line-height: 24px; color: #334155;">
+                <tr>
+                  <td align="left" bgcolor="#e6f2f0" style="padding: 12px 16px; font-weight: 700; color: #134e4a;">Receipt #</td>
+                  <td align="right" bgcolor="#e6f2f0" style="padding: 12px 16px; font-weight: 700; color: #134e4a;">KS-20261003-0417</td>
+                </tr>
+                <tr>
+                  <td align="left" style="padding: 10px 16px; border-bottom: 1px solid #e2ebe9;">Pro plan (monthly, 5 seats)</td>
+                  <td align="right" style="padding: 10px 16px; border-bottom: 1px solid #e2ebe9;">$39.00</td>
+                </tr>
+                <tr>
+                  <td align="left" style="padding: 10px 16px; border-bottom: 1px solid #e2ebe9;">Extra storage (10 GB)</td>
+                  <td align="right" style="padding: 10px 16px; border-bottom: 1px solid #e2ebe9;">$5.00</td>
+                </tr>
+                <tr>
+                  <td align="left" style="padding: 10px 16px; border-bottom: 1px solid #e2ebe9;">Tax (VAT 0%)</td>
+                  <td align="right" style="padding: 10px 16px; border-bottom: 1px solid #e2ebe9;">$0.00</td>
+                </tr>
+                <tr>
+                  <td align="left" style="padding: 14px 16px; font-weight: 700; color: #134e4a;">Total paid</td>
+                  <td align="right" style="padding: 14px 16px; font-weight: 700; color: #134e4a;">$44.00</td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <tr>
+            <td class="pad" align="left" style="padding: 0 36px 28px; font-family: 'Source Sans Pro', Helvetica, Arial, sans-serif; font-size: 15px; line-height: 22px; color: #475569;">
+              <p style="margin: 0 0 12px;"><strong style="color: #134e4a;">Paid with:</strong> Visa ending in 4821</p>
+              <p style="margin: 0 0 12px;"><strong style="color: #134e4a;">Billed to:</strong> Alex Carter, 1234 S. Broadway Ave, Unit 2, Denver, CO 80211</p>
+              <p style="margin: 0;"><strong style="color: #134e4a;">Next charge:</strong> November 3, 2026</p>
+            </td>
+          </tr>
+
+          <tr>
+            <td class="pad" align="left" style="padding: 0 36px 36px; font-family: 'Source Sans Pro', Helvetica, Arial, sans-serif;">
+              <table border="0" cellpadding="0" cellspacing="0">
+                <tr>
+                  <td align="center" bgcolor="#0f766e" style="border-radius: 6px;">
+                    <a href="https://kestrelstudio.app/billing/invoices/KS-20261003-0417" target="_blank" style="display: inline-block; padding: 12px 26px; font-size: 16px; font-weight: 700; color: #ffffff; text-decoration: none;">Download PDF receipt</a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+        </table>
+
+        <table border="0" cellpadding="0" cellspacing="0" width="600" style="max-width: 600px; width: 100%;">
+          <tr>
+            <td class="pad" align="center" style="padding: 24px 36px; font-family: 'Source Sans Pro', Helvetica, Arial, sans-serif; font-size: 13px; line-height: 20px; color: #64748b;">
+              <p style="margin: 0 0 8px;">You received this email because a payment was made on your Kestrel Studio account.</p>
+              <p style="margin: 0 0 8px;">Kestrel Studio LLC, 1234 S. Broadway Ave, Denver, CO 80211</p>
+              <p style="margin: 0;"><a href="https://kestrelstudio.app/account/billing" style="color: #64748b;">Manage billing</a> &nbsp;|&nbsp; <a href="https://kestrelstudio.app/account/emails" style="color: #64748b;">Email preferences</a></p>
+            </td>
+          </tr>
+        </table>
+
+      </td>
+    </tr>
+  </table>
+
+</body>
+</html>

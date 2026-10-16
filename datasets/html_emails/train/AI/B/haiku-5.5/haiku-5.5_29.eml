@@ -1,0 +1,251 @@
+From: Qorvi <noreply@qorvi.com>
+To: customer@example.com
+Subject: Your Qorvi sign-in code
+Date: Thu, 29 Oct 2026 14:02:38 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word">
+
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="x-apple-disable-message-reformatting">
+  <meta name="format-detection" content="telephone=no,address=no,email=no,date=no,url=no">
+  <meta name="color-scheme" content="normal">
+  <meta name="supported-color-schemes" content="normal">
+  <title>Your Qorvi sign-in code</title>
+  <!--[if mso]>
+    <noscript>
+      <xml>
+        <o:OfficeDocumentSettings>
+          <o:PixelsPerInch>96</o:PixelsPerInch>
+        </o:OfficeDocumentSettings>
+      </xml>
+    </noscript>
+  <![endif]-->
+
+  <style type="text/css">
+    :root {
+      color-scheme: normal;
+      supported-color-schemes: normal;
+    }
+
+    /* Type scale (px): sm 14/18 | base 16/21 | medium 24/29 | large 32/35 | display 48/48 */
+    /* Spacing tokens: xs 7 | sm 10 | md 16 | lg 21 | xl 32 | section 52 */
+    /* Radius: 8px | Card pad: 12px */
+    /* Palette: bg transparent | container transparent | text #000 | secondary #7D7C78 */
+    /* Borders: 5% #ECEBE8 | 10% #E0DFDD | 20% #C7C6C3 */
+
+    body, table, td, div, p, a {
+      -webkit-text-size-adjust: 100%;
+      -ms-text-size-adjust: 100%;
+      font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    }
+    p { margin: 0; mso-line-height-rule: exactly; }
+    table, td {
+      mso-table-lspace: 0pt;
+      mso-table-rspace: 0pt;
+      border-collapse: collapse;
+    }
+    img {
+      -ms-interpolation-mode: bicubic;
+      border: 0;
+      line-height: 100%;
+      outline: none;
+      text-decoration: none;
+      display: block;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      width: 100% !important;
+      height: 100% !important;
+      background: #fefefe;
+      color: #000000;
+    }
+
+    .body-link { color: #000000; text-decoration: underline; }
+
+    .wrapper {
+      width: 100%;
+      background: #fefefe;
+      padding: 21px 0;
+    }
+    .container {
+      width: 100% !important;
+      max-width: 620px !important;
+      margin: 0 auto;
+      background: #fefefe;
+    }
+    .px-base {
+      padding-left: 25px;
+      padding-right: 25px;
+    }
+
+    .text-base {
+      font-size: 16px;
+      line-height: 21px;
+      mso-line-height-rule: exactly;
+    }
+    .text-medium {
+      font-size: 24px;
+      line-height: 29px;
+      mso-line-height-rule: exactly;
+    }
+    .text-code {
+      font-size: 14px;
+      line-height: 18px;
+      font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+      mso-line-height-rule: exactly;
+    }
+    .font-semibold { font-weight: 600; }
+    .text-primary { color: #000000; }
+    .text-secondary { color: #7D7C78; }
+
+    .footer-link,
+    .footer-link span,
+    .footer-text,
+    .footer-text span {
+      color: #808080 !important;
+      -webkit-text-fill-color: #808080 !important;
+    }
+    .footer-link { text-decoration: none !important; }
+    .footer-address,
+    .footer-address span,
+    .footer-address a,
+    a[x-apple-data-detectors] {
+      color: #808080 !important;
+      -webkit-text-fill-color: #808080 !important;
+      text-decoration: none !important;
+      border-bottom: 0 !important;
+      font-size: inherit !important;
+      font-family: inherit !important;
+      font-weight: inherit !important;
+      line-height: inherit !important;
+    }
+
+    .list-marker { width: 21px; vertical-align: top; }
+
+    @media screen and (max-width: 620px) {
+      .px-base { padding-left: 20px !important; padding-right: 20px !important; }
+    }
+    @media screen and (max-width: 520px) {
+      .px-base { padding-left: 16px !important; padding-right: 16px !important; }
+    }
+    @media screen and (max-width: 479px) {
+      .wrapper { padding: 0; }
+      .container { width: 100% !important; max-width: 100% !important; min-width: 0 !important; }
+      .px-base { padding-left: 14px !important; padding-right: 14px !important; }
+      .text-medium { font-size: 22px !important; line-height: 28px !important; }
+    }
+  </style>
+</head>
+
+<body class="body" style="background: #fefefe;">
+<div style="display:none !important;visibility:hidden;mso-hide:all;font-size:1px;color:#ffffff;line-height:1px;max-height:0px;max-width:0px;opacity:0;overflow:hidden;">Use this code to finish signing in. It expires in 10 minutes.</div>
+<div style="display:none !important;visibility:hidden;mso-hide:all;font-size:1px;color:#ffffff;line-height:1px;max-height:0px;max-width:0px;opacity:0;overflow:hidden;">͏ ‌     ﻿ ͏ ‌     ﻿ ͏ ‌     ﻿ ͏ ‌     ﻿ ͏ ‌     ﻿ ͏ ‌     ﻿ ͏ ‌     ﻿ ͏ ‌     ﻿ ͏ ‌     ﻿ ͏ ‌     ﻿ ͏ ‌     ﻿ ͏ ‌     ﻿ ͏ ‌     ﻿ ͏ ‌     ﻿ </div>
+  <table role="presentation" width="100%" class="wrapper" cellpadding="0" cellspacing="0" border="0" bgcolor="#fefefe" style="width: 100%;">
+    <tr>
+      <td align="center" valign="top">
+        <table role="presentation" class="container" align="center" width="100%" style="max-width: 620px; margin: 0 auto;" cellpadding="0" cellspacing="0" border="0" bgcolor="#fefefe">
+
+          <tr data-module="header">
+  <td align="left" valign="middle" class="px-base" height="78" bgcolor="#fefefe" style="height:78px; mso-height-rule:exactly; background-color:#fefefe; color:#000000;">
+    <a href="https://qorvi.com" target="_blank" aria-label="Qorvi" style="text-decoration:none; display:block; font-size:0; line-height:0;">
+      <img src="https://cdn.qorvi.com/email/images/wordmark-dark.png" width="140" alt="Qorvi" style="width:140px; height:auto; display:block; border:0;">
+    </a>
+  </td>
+</tr>
+
+          <tr data-spacer="lg"><td height="21" style="background-color:transparent; height:21px; font-size:1px; line-height:1px; mso-line-height-rule:exactly;">&nbsp;</td></tr>
+
+          <tr data-module="paragraph">
+            <td class="px-base">
+              <div class="text-base text-primary" style="background:transparent;">Hi,</div>
+            </td>
+          </tr>
+
+          <tr data-spacer="md"><td height="16" style="background-color:transparent; height:16px; font-size:1px; line-height:1px; mso-line-height-rule:exactly;">&nbsp;</td></tr>
+
+          <tr data-module="paragraph">
+            <td class="px-base">
+              <div class="text-base text-primary" style="background:transparent;">Someone is trying to sign in to your Qorvi account. Enter this code on the sign-in page to continue:</div>
+            </td>
+          </tr>
+
+          <tr data-spacer="xl"><td height="32" style="background-color:transparent; height:32px; font-size:1px; line-height:1px; mso-line-height-rule:exactly;">&nbsp;</td></tr>
+
+          <tr data-module="code">
+            <td class="px-base" align="left">
+              <table role="presentation" border="0" cellspacing="0" cellpadding="0" style="border-collapse:separate; border-spacing:0;">
+                <tr>
+                  <td align="center" bgcolor="#f4f3f0" style="background-color:#f4f3f0; border:1px solid #E0DFDD; border-radius:8px; padding:16px 24px;">
+                    <span class="text-medium font-semibold text-primary" style="font-size:24px; line-height:29px; font-weight:600; color:#000000; letter-spacing:6px; mso-line-height-rule:exactly;">482 917</span>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <tr data-spacer="lg"><td height="21" style="background-color:transparent; height:21px; font-size:1px; line-height:1px; mso-line-height-rule:exactly;">&nbsp;</td></tr>
+
+          <tr data-module="paragraph">
+            <td class="px-base">
+              <div class="text-base text-primary" style="background:transparent;">The code expires in 10 minutes. Do not share it with anyone, including people who say they work at Qorvi.</div>
+            </td>
+          </tr>
+
+          <tr data-spacer="md"><td height="16" style="background-color:transparent; height:16px; font-size:1px; line-height:1px; mso-line-height-rule:exactly;">&nbsp;</td></tr>
+
+          <tr data-module="paragraph">
+            <td class="px-base">
+              <div class="text-base text-primary" style="background:transparent;">If you did not try to sign in, you can ignore this email or <a href="https://click.email.qorvi.com/f/a/Yt6Ck1Sn8Wd3Pm5Ja0QvGg~~/AAQRxRA~/rB9xLw2eTo4Uz7HkMq1ap0VnCsIyJd6FbRgWtNl3OhXu5Ee8KiZvAmYcDjSP4Q~~" class="body-link" target="_blank" style="text-decoration:underline;color:#000000">review your recent sign-in activity</a>.</div>
+            </td>
+          </tr>
+
+          <tr data-spacer="md"><td height="16" style="background-color:transparent; height:16px; font-size:1px; line-height:1px; mso-line-height-rule:exactly;">&nbsp;</td></tr>
+
+          <tr data-module="paragraph">
+            <td class="px-base">
+              <div class="text-base text-primary" style="background:transparent;">Thanks,<br>The Qorvi Security Team</div>
+            </td>
+          </tr>
+
+          <tr>
+    <td class="px-base" style="padding-top:52px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+          <td class="divider-cell" style="border-top:1px solid #E0DFDD; font-size:1px; line-height:1px;">&nbsp;</td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr>
+    <td class="px-base" style="padding-top:42px; padding-bottom:72px;">
+      <div class="footer-text" style="font-size:14px; line-height:21px; color:#808080; -webkit-text-fill-color:#808080; mso-line-height-rule:exactly;">
+        <a href="https://click.email.qorvi.com/f/a/Pe2Hq9Vx4Ts1Ab7LkWdNcA~~/AAQRxRA~/rB9xLw2eTo4Uz7HkMq1ap0VnCsIyJd6FbRgWtNl3OhXu5Ee8KiZvAmYcDjSP4Q~~" class="footer-link" style="color:#808080; -webkit-text-fill-color:#808080; text-decoration:none;"><span style="color:#808080; -webkit-text-fill-color:#808080; text-decoration:underline;">Account</span></a> ·
+        <a href="https://click.email.qorvi.com/f/a/Gn8Rj3Ks0Yw5Dc2Mv9TfEQ~~/AAQRxRA~/rB9xLw2eTo4Uz7HkMq1ap0VnCsIyJd6FbRgWtNl3OhXu5Ee8KiZvAmYcDjSP4Q~~" class="footer-link" style="color:#808080; -webkit-text-fill-color:#808080; text-decoration:none;"><span style="color:#808080; -webkit-text-fill-color:#808080; text-decoration:underline;">Security Center</span></a> ·
+        <a href="https://click.email.qorvi.com/f/a/Ul1Wb6Xp7Ni4Qa9Ter0HhA~~/AAQRxRA~/rB9xLw2eTo4Uz7HkMq1ap0VnCsIyJd6FbRgWtNl3OhXu5Ee8KiZvAmYcDjSP4Q~~" class="footer-link" style="color:#808080; -webkit-text-fill-color:#808080; text-decoration:none;"><span style="color:#808080; -webkit-text-fill-color:#808080; text-decoration:underline;">Help Center</span></a>
+      </div>
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+        <tr><td height="32" style="font-size:1px; line-height:1px;">&nbsp;</td></tr>
+      </table>
+      <div class="footer-text" style="font-size:14px; line-height:18px; color:#808080; -webkit-text-fill-color:#808080; mso-line-height-rule:exactly;">
+        <span style="color:#808080; -webkit-text-fill-color:#808080;">© 2026 Qorvi Systems Ltd.</span><br>
+        <a class="footer-address" href="https://click.email.qorvi.com/f/a/Ks5Dv0Mo2Bz8Lf6Xe3QwIA~~/AAQRxRA~/rB9xLw2eTo4Uz7HkMq1ap0VnCsIyJd6FbRgWtNl3OhXu5Ee8KiZvAmYcDjSP4Q~~" style="color:#808080; -webkit-text-fill-color:#808080; text-decoration:none;" target="_blank"><span style="color:#808080; -webkit-text-fill-color:#808080; text-decoration:none;">48 Canal Street, Floor 6, Boston, MA 02114.</span></a>
+      </div>
+    </td>
+  </tr>
+
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+
+</html>

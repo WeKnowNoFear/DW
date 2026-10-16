@@ -1,0 +1,285 @@
+Return-Path: <user-return-4491-archive-asf-public=cust-asf.ponee.io@syncope.apache.org>
+X-Original-To: archive-asf-public@cust-asf.ponee.io
+Delivered-To: archive-asf-public@cust-asf.ponee.io
+Received: from mxout1-he-de.apache.org (mxout1-he-de.apache.org [95.216.194.37])
+	by mx-eu-03.ponee.io (Postfix) with ESMTPS id EA8243E8F8
+	for <archive-asf-public@cust-asf.ponee.io>; Tue, 12 Dec 2023 17:41:42 +0100 (CET)
+Received: from mail.apache.org (mailgw-he-de.apache.org [IPv6:2a01:4f8:c2c:d4aa::1])
+	(using TLSv1.3 with cipher TLS_AES_256_GCM_SHA384 (256/256 bits)
+	 key-exchange X25519 server-signature RSA-PSS (4096 bits) server-digest SHA256)
+	(No client certificate requested)
+	by mxout1-he-de.apache.org (ASF Mail Server at mxout1-he-de.apache.org) with ESMTPS id EF30268151
+	for <archive-asf-public@cust-asf.ponee.io>; Tue, 12 Dec 2023 16:39:31 +0000 (UTC)
+Received: (qmail 3255034 invoked by uid 998); 12 Dec 2023 16:39:31 -0000
+Mailing-List: contact user-help@syncope.apache.org; run by ezmlm
+Precedence: bulk
+List-Help: <mailto:user-help@syncope.apache.org>
+List-Unsubscribe: <mailto:user-unsubscribe@syncope.apache.org>
+List-Post: <mailto:user@syncope.apache.org>
+List-Id: <user.syncope.apache.org>
+Reply-To: user@syncope.apache.org
+Delivered-To: mailing list user@syncope.apache.org
+Received: (qmail 3255023 invoked by uid 116); 12 Dec 2023 16:39:31 -0000
+Received: from spamproc1-he-de.apache.org (HELO spamproc1-he-de.apache.org) (116.203.196.100)
+ by apache.org (qpsmtpd/0.94) with ESMTP; Tue, 12 Dec 2023 16:39:31 +0000
+Authentication-Results: apache.org; auth=none
+Received: from localhost (localhost [127.0.0.1])
+	by spamproc1-he-de.apache.org (ASF Mail Server at spamproc1-he-de.apache.org) with ESMTP id 0F28A1FFB2E
+	for <user@syncope.apache.org>; Tue, 12 Dec 2023 16:39:31 +0000 (UTC)
+X-Virus-Scanned: Debian amavisd-new at spamproc1-he-de.apache.org
+X-Spam-Flag: NO
+X-Spam-Score: 0.19
+X-Spam-Level:
+X-Spam-Status: No, score=0.19 tagged_above=-999 required=6.31
+	tests=[HTML_MESSAGE=0.2, RCVD_IN_DNSWL_BLOCKED=0.001, SPF_PASS=-0.001,
+	T_SCC_BODY_TEXT_LINE=-0.01] autolearn=disabled
+Received: from mx1-he-de.apache.org ([116.203.227.195])
+	by localhost (spamproc1-he-de.apache.org [116.203.196.100]) (amavisd-new, port 10024)
+	with ESMTP id YvmtUxVBQ6aq for <user@syncope.apache.org>;
+	Tue, 12 Dec 2023 16:39:30 +0000 (UTC)
+Received-SPF: Pass (mailfrom) identity=mailfrom; client-ip=134.158.66.142; helo=cczrelay02.in2p3.fr; envelope-from=schwarz@cc.in2p3.fr; receiver=<UNKNOWN> 
+Received: from cczrelay02.in2p3.fr (cczrelay02.in2p3.fr [134.158.66.142])
+	by mx1-he-de.apache.org (ASF Mail Server at mx1-he-de.apache.org) with ESMTPS id 79AF37E248
+	for <user@syncope.apache.org>; Tue, 12 Dec 2023 16:39:30 +0000 (UTC)
+Received: from cczmbox08.in2p3.fr (cczmbox08.in2p3.fr [134.158.66.138])
+	by cczrelay02.in2p3.fr (8.14.4/8.14.4) with ESMTP id 3BCGdJk3017548
+	for <user@syncope.apache.org>; Tue, 12 Dec 2023 17:39:24 +0100
+Date: Tue, 12 Dec 2023 17:39:18 +0100 (CET)
+From: Lionel SCHWARZ <lionel.schwarz@in2p3.fr>
+To: user@syncope.apache.org
+Message-ID: <524624463.46263399.1702399158603.JavaMail.zimbra@cc.in2p3.fr>
+In-Reply-To: <19313e24-f3f6-4710-853c-81b5800caf97@apache.org>
+References: <729347868.22273900.1700574618384.JavaMail.zimbra@cc.in2p3.fr> <CAJaXeQUbDvEoBFD1wUCD=sSjkn5732WHwWAWgyZHSBJKGBib-A@mail.gmail.com> <2026768277.24649688.1700728754320.JavaMail.zimbra@cc.in2p3.fr> <1435622949.28257562.1701073534778.JavaMail.zimbra@cc.in2p3.fr> <CAJaXeQWU4yY__pK_4s5f=Z3nVCJpMVzO8ZOO2+Mp-1qhZ2V2Vg@mail.gmail.com> <681548166.29124333.1701097284131.JavaMail.zimbra@cc.in2p3.fr> <19313e24-f3f6-4710-853c-81b5800caf97@apache.org>
+Subject: Re: CUSTOM events in Audit
+MIME-Version: 1.0
+Content-Type: multipart/signed; protocol="application/pkcs7-signature"; micalg=sha-256; 
+	boundary="----=_Part_46263401_1116700955.1702399158678"
+X-Originating-IP: [134.158.231.220]
+X-Mailer: Zimbra 8.8.15_GA_4562 (ZimbraWebClient - FF120 (Linux)/8.8.15_GA_4570)
+Thread-Topic: CUSTOM events in Audit
+Thread-Index: n5Ke5Z54COkmijh9JMeP2QPutFCJWA==
+
+------=_Part_46263401_1116700955.1702399158678
+Date: Tue, 12 Dec 2023 17:39:18 +0100 (CET)
+From: Lionel SCHWARZ <lionel.schwarz@in2p3.fr>
+To: user@syncope.apache.org
+Message-ID: <524624463.46263399.1702399158603.JavaMail.zimbra@cc.in2p3.fr>
+In-Reply-To: <19313e24-f3f6-4710-853c-81b5800caf97@apache.org>
+References: <729347868.22273900.1700574618384.JavaMail.zimbra@cc.in2p3.fr> <CAJaXeQUbDvEoBFD1wUCD=sSjkn5732WHwWAWgyZHSBJKGBib-A@mail.gmail.com> <2026768277.24649688.1700728754320.JavaMail.zimbra@cc.in2p3.fr> <1435622949.28257562.1701073534778.JavaMail.zimbra@cc.in2p3.fr> <CAJaXeQWU4yY__pK_4s5f=Z3nVCJpMVzO8ZOO2+Mp-1qhZ2V2Vg@mail.gmail.com> <681548166.29124333.1701097284131.JavaMail.zimbra@cc.in2p3.fr> <19313e24-f3f6-4710-853c-81b5800caf97@apache.org>
+Subject: Re: CUSTOM events in Audit
+MIME-Version: 1.0
+Content-Type: multipart/alternative; 
+	boundary="=_b4bcc96b-49ef-46ef-9da1-0c6a0cb1529b"
+X-Originating-IP: [134.158.231.220]
+X-Mailer: Zimbra 8.8.15_GA_4562 (ZimbraWebClient - FF120 (Linux)/8.8.15_GA_4570)
+Thread-Topic: CUSTOM events in Audit
+Thread-Index: n5Ke5Z54COkmijh9JMeP2QPutFCJWA==
+
+--=_b4bcc96b-49ef-46ef-9da1-0c6a0cb1529b
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+----- Le 12 D=C3=A9c 23, =C3=A0 17:25, Francesco Chicchiricc=C3=B2 <ilgross=
+o@apache.org> a =C3=A9crit :=20
+
+> On 27/11/23 16:01, Lionel SCHWARZ wrote:
+
+>> ----- Le 27 Nov 23, =C3=A0 14:43, Lorenzo Di Cola [ mailto:loredicola@ap=
+ache.org |
+>> <loredicola@apache.org> ] a =C3=A9crit :
+
+>>> Hi Linonel,
+>>> yes, using PostgreSQL JSONB means you're storing audit on db, as you sa=
+id about
+>>> "auditentry" table.
+>>> You can take care about AnySearchDAO bean, you should use the one of ty=
+pe
+>>> PGJPAJSONAnySearchDAO in order to use PostgreSQL feature.
+
+>> Sorry Lorenzo, I don't get your point at all, I have no idea what to do =
+with
+>> this PGJPAJSONAnySearchDAO bean...
+
+>> As I explained in my first message, basically what I did is:
+>> 1. activated audit for "syncope.audit.[CUSTOM]:[]:[]:[MY_EVENT]:[SUCCESS=
+]"
+>> 2. triggered the event "MY_EVENT" somewhere in my code
+>> 3. got empty list when requesting "/syncope/rest/audit/entries?type=3DCU=
+STOM"
+
+>> So my question is: is it normal that audit for CUSTOM events are not sto=
+red ?
+>> (audit is fine for non-custom event type)
+
+> We have added a dedicated integration test case to check this condition:
+
+> [
+> https://github.com/apache/syncope/blob/3_0_X/fit/core-reference/src/test/=
+java/org/apache/syncope/fit/core/AuditITCase.java#L667
+> |
+> https://github.com/apache/syncope/blob/3_0_X/fit/core-reference/src/test/=
+java/org/apache/syncope/fit/core/AuditITCase.java#L667
+> ]
+
+> You might also want to have a look at the class that is actually triggeri=
+ng a
+> custom audit event, for reference:
+
+> [
+> https://github.com/apache/syncope/blob/3_0_X/fit/core-reference/src/test/=
+resources/CustomAuditLogicActions.groovy
+> |
+> https://github.com/apache/syncope/blob/3_0_X/fit/core-reference/src/test/=
+resources/CustomAuditLogicActions.groovy
+> ]
+Hi Francesco,=20
+That's exactly what I did afterward: trigger the audit event with the Audit=
+ Manager, and this works fine.=20
+Actually In the first place, I thought that triggering a Notification would=
+ trigger automatically an audit event...=20
+Thanks anyway=20
+Lionel=20
+
+--=_b4bcc96b-49ef-46ef-9da1-0c6a0cb1529b
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><body><div style=3D"font-family: arial, helvetica, sans-serif; font-s=
+ize: 12pt; color: #000000"><div><br data-mce-bogus=3D"1"></div><div><span i=
+d=3D"zwchr" data-marker=3D"__DIVIDER__">----- Le 12 D=C3=A9c 23, =C3=A0 17:=
+25, Francesco Chicchiricc=C3=B2 &lt;ilgrosso@apache.org&gt; a =C3=A9crit :<=
+br></span></div><div data-marker=3D"__QUOTED_TEXT__"><blockquote style=3D"b=
+order-left:2px solid #1010FF;margin-left:5px;padding-left:5px;color:#000;fo=
+nt-weight:normal;font-style:normal;text-decoration:none;font-family:Helveti=
+ca,Arial,sans-serif;font-size:12pt;"><div class=3D"moz-cite-prefix">On 27/1=
+1/23 16:01, Lionel SCHWARZ
+      wrote:<br>
+    </div>
+    <blockquote>
+     =20
+      <div style=3D"font-family:'arial' , 'helvetica' , sans-serif;font-siz=
+e:12pt;color:#000000">
+        <div><span id=3D"zwchr">----- Le 27 Nov
+            23, =C3=A0 14:43, Lorenzo Di Cola <a href=3D"mailto:loredicola@=
+apache.org" target=3D"_blank" rel=3D"nofollow noopener noreferrer">&lt;lore=
+dicola@apache.org&gt;</a> a
+            =C3=A9crit :<br></span></div>
+        <div>
+          <blockquote style=3D"border-left:2px solid #1010ff;margin-left:5p=
+x;padding-left:5px;color:#000;font-weight:normal;font-style:normal;text-dec=
+oration:none;font-family:'helvetica' , 'arial' , sans-serif;font-size:12pt"=
+>
+            <div dir=3D"ltr">Hi Linonel,
+              <div>yes, using PostgreSQL JSONB means you're storing
+                audit on db, as you said about "auditentry" table.</div>
+              <div>You can take care about&nbsp;<span style=3D"font-family:=
+'jetbrains mono' , monospace;background-color:rgb( 43 , 43 , 43 );color:rgb=
+( 169 , 183 , 198 )">AnySearchDAO</span>&nbsp;bean,
+                you should use the one of type&nbsp;<span style=3D"font-fam=
+ily:'jetbrains mono' , monospace;background-color:rgb( 43 , 43 , 43 );color=
+:rgb( 169 , 183 , 198 )">PGJPAJSONAnySearchDAO</span>&nbsp;in
+                order to use PostgreSQL feature.</div>
+            </div>
+          </blockquote>
+          Sorry Lorenzo, I don't get your point at all, I have no idea
+          what to do with this <span style=3D"font-family:'jetbrains mono' =
+, monospace;background-color:#2b2b2b;color:#a9b7c6">PGJPAJSONAnySearchDAO</=
+span>
+          bean...<br>
+          <div><br>
+          </div>
+        </div>
+        <div>As I explained in my first
+          message, basically what I did is:<br>
+        </div>
+        <div>1. activated audit for
+          "syncope.audit.[CUSTOM]:[]:[]:[MY_EVENT]:[SUCCESS]"<br>
+        </div>
+        <div>2. triggered the event
+          "MY_EVENT" somewhere in my code<br>
+        </div>
+        <div>3. got empty list when
+          requesting&nbsp; "/syncope/rest/audit/entries?type=3DCUSTOM"<br>
+        </div>
+        <div><br>
+        </div>
+        <div>So my question is: is it
+          normal that audit for CUSTOM events are not stored ? (audit is
+          fine for non-custom event type)<br>
+        </div>
+      </div>
+    </blockquote>
+    We have added a dedicated integration test case to check this
+    condition:<br>
+    <br>
+<a href=3D"https://github.com/apache/syncope/blob/3_0_X/fit/core-reference/=
+src/test/java/org/apache/syncope/fit/core/AuditITCase.java#L667" target=3D"=
+_blank" rel=3D"nofollow noopener noreferrer">https://github.com/apache/sync=
+ope/blob/3_0_X/fit/core-reference/src/test/java/org/apache/syncope/fit/core=
+/AuditITCase.java#L667</a><br>
+    <br>
+    You might also want to have a look at the class that is actually
+    triggering a custom audit event, for reference:<br>
+    <br>
+<a href=3D"https://github.com/apache/syncope/blob/3_0_X/fit/core-reference/=
+src/test/resources/CustomAuditLogicActions.groovy" target=3D"_blank" rel=3D=
+"nofollow noopener noreferrer">https://github.com/apache/syncope/blob/3_0_X=
+/fit/core-reference/src/test/resources/CustomAuditLogicActions.groovy</a></=
+blockquote>Hi Francesco,</div><div data-marker=3D"__QUOTED_TEXT__">That's e=
+xactly what I did afterward: trigger the audit event with the Audit Manager=
+, and this works fine. </div><div data-marker=3D"__QUOTED_TEXT__">Actually =
+In the first place, I thought that triggering a Notification would trigger =
+automatically an audit event...<br data-mce-bogus=3D"1"></div><div data-mar=
+ker=3D"__QUOTED_TEXT__">Thanks anyway<br data-mce-bogus=3D"1"></div><div da=
+ta-marker=3D"__QUOTED_TEXT__">Lionel<br data-mce-bogus=3D"1"></div></div></=
+body></html>
+--=_b4bcc96b-49ef-46ef-9da1-0c6a0cb1529b--
+
+------=_Part_46263401_1116700955.1702399158678
+Content-Type: application/pkcs7-signature; name=smime.p7s; smime-type=signed-data
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="smime.p7s"
+Content-Description: S/MIME Cryptographic Signature
+
+MIAGCSqGSIb3DQEHAqCAMIACAQExDzANBglghkgBZQMEAgEFADCABgkqhkiG9w0BBwEAAKCAMIIG
+QjCCBCqgAwIBAgIQJy9rzjXu+JJhYGd1Q2x2TzANBgkqhkiG9w0BAQwFADBGMQswCQYDVQQGEwJO
+TDEZMBcGA1UEChMQR0VBTlQgVmVyZW5pZ2luZzEcMBoGA1UEAxMTR0VBTlQgUGVyc29uYWwgQ0Eg
+NDAeFw0yMzAxMjQwMDAwMDBaFw0yNDAxMjQyMzU5NTlaMIHLMQ4wDAYDVQQREwU3NTAxNjE1MDMG
+A1UEChMsQ2VudHJlIG5hdGlvbmFsIGRlIGxhIHJlY2hlcmNoZSBzY2llbnRpZmlxdWUxGzAZBgNV
+BAkTEjMsIHJ1ZSBNaWNoZWwtQW5nZTEXMBUGA1UECAwOw45sZS1kZS1GcmFuY2UxCzAJBgNVBAYT
+AkZSMRcwFQYDVQQDEw5TQ0hXQVJaIExpb25lbDEmMCQGCSqGSIb3DQEJARYXbGlvbmVsLnNjaHdh
+cnpAaW4ycDMuZnIwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQCGgWw+A2alYPSK+mov
+j+kHjEVAfId2PinVKc/7vi+HufCtCDdgW8ExRIB7r7Yqi9/00wDO+uLMMD22Vv9zIC28xb/+4uFF
+vclp4wnSg9KhiAAZ/JycJZPA0WupaGulk70l5jGP7DuHt9ElCF9L6UAtJRBRDwa1gZ4ez/yQABo9
+bLxs8Qxc8vbAofrbdDB/en/CpAyPPz3BJtVNEj0FG0lbYclcSsQ8kAY1DCsRZn4Ryfo9o2bx5R7B
+eUwSovoATVPbJK511AdCb+mFAQO4gvfr71LUXw7+OK6a69L8Ga4anVkkozZpHNBVXwRKjUI2qAvO
+w21coQPp/3RpHqUkI5HRAgMBAAGjggGkMIIBoDAfBgNVHSMEGDAWgBRpAKHHIVj44MUbILAK3adR
+vxPZ5DAdBgNVHQ4EFgQUaMyVrtcTzlMaXBKeC3fiGXxCm4UwDgYDVR0PAQH/BAQDAgWgMAwGA1Ud
+EwEB/wQCMAAwHQYDVR0lBBYwFAYIKwYBBQUHAwQGCCsGAQUFBwMCMD8GA1UdIAQ4MDYwNAYLKwYB
+BAGyMQECAk8wJTAjBggrBgEFBQcCARYXaHR0cHM6Ly9zZWN0aWdvLmNvbS9DUFMwQgYDVR0fBDsw
+OTA3oDWgM4YxaHR0cDovL0dFQU5ULmNybC5zZWN0aWdvLmNvbS9HRUFOVFBlcnNvbmFsQ0E0LmNy
+bDB4BggrBgEFBQcBAQRsMGowPQYIKwYBBQUHMAKGMWh0dHA6Ly9HRUFOVC5jcnQuc2VjdGlnby5j
+b20vR0VBTlRQZXJzb25hbENBNC5jcnQwKQYIKwYBBQUHMAGGHWh0dHA6Ly9HRUFOVC5vY3NwLnNl
+Y3RpZ28uY29tMCIGA1UdEQQbMBmBF2xpb25lbC5zY2h3YXJ6QGluMnAzLmZyMA0GCSqGSIb3DQEB
+DAUAA4ICAQASEEDTFvxwW1bYAIb5mecckRpCHrtDEhklSEkXQ2OQMlJsWNA0MlciUxW76f+SJm+R
+XomxS+k+sb96B3xDchpjzd1hsoQ1XuClY78KATNHXoJZ2Dogvug1o5a0PmjdpL1sJBt0uypLcQiR
+cSou6LNpt5gJw0GKVjNrCbRl/e92rGwDswnl/qNjlQuOWiqlfsJsrdhY6l3o6YF2hK7O4ZM+btDm
+auKyK186hMdeXOjjhxQj2ZH0gQMwVj1+uf3x6DxwIDjvm+sguzZPt1FaUalDIctUkhPnXswhpgvM
+Grfp58H2Bw+BfNLa1sIpvINu5pFIyj1/fqzS93/vyhonvhMFurDzZ3PjNeZBddZLrs/wctsVyxF4
+GUvUErGE5oV6MkTSjScyVpy8hNL0adEAdaOe282DlRvtTqTKYskpCPcgF2OyugUBDH6wiS2G91HF
+rtjG3Le0R0VlUiGm88wbvJKTOWtKSs6L3TFsZJxfp0bKW+zNbCgYeqLmTqFF76tdLHhm4KcayyeL
+usI+hfaK2AvjIFyNDq/PKYdX29B1h2P3F82GyfXWVGjH1l1RkTQbVEI0ywcRd8zTK6ZnywmawMdU
+DzHXeklJevKIAfrp/jumLb/tupRydUZ7dHQTpe6+i9OyzcR15iHNtnYxcYwwemkPCCxGsQHII6IE
+ah672Wg1VQAAMYICVjCCAlICAQEwWjBGMQswCQYDVQQGEwJOTDEZMBcGA1UEChMQR0VBTlQgVmVy
+ZW5pZ2luZzEcMBoGA1UEAxMTR0VBTlQgUGVyc29uYWwgQ0EgNAIQJy9rzjXu+JJhYGd1Q2x2TzAN
+BglghkgBZQMEAgEFAKCBzjAYBgkqhkiG9w0BCQMxCwYJKoZIhvcNAQcBMBwGCSqGSIb3DQEJBTEP
+Fw0yMzEyMTIxNjM5MjRaMC0GCSqGSIb3DQEJNDEgMB4wDQYJYIZIAWUDBAIBBQChDQYJKoZIhvcN
+AQELBQAwLwYJKoZIhvcNAQkEMSIEIACSwY42ayDnDNsP0/vr2sYu92OXjSv9xWN/tdlcaWi2MDQG
+CSqGSIb3DQEJDzEnMCUwCgYIKoZIhvcNAwcwDgYIKoZIhvcNAwICAgCAMAcGBSsOAwIHMA0GCSqG
+SIb3DQEBCwUABIIBAEoIW8XvbJFUaTHJkuGm3SNwq2ceQH2HuxVoI8BQ+qRQGDkedCu0pmS/aUBI
+y2Zx27LRWH5nhxg3b/FxBfMN9KEylkgPzM1sRMlMer8zGoMx7InAs+rREWOOQjHbmJpwoHJMDHrw
+jc8/9KfZMsoul4UZ8LxgZhzyvK2zmTBVsFsJp+zzThilZ0axD8PuUdx6S4bKAI5DgIhzb7p9iKKH
+IcYWR856G/JgoxP3LapfH/vHV5+rwcqnxtwdnuH//pDUDljwE2B5JW2NcUK6JLZxIU8ISErziR9Z
+EpA4t8jEDBfHnHOctIX0uG3todF2vq0wrumAWfUehXpjfm2UlF5XXY0AAAAAAAA=
+------=_Part_46263401_1116700955.1702399158678--
+

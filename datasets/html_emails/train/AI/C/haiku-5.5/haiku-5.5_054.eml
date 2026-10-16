@@ -1,0 +1,74 @@
+From: Risolster <noreply@risolster.co>
+To: customer@example.com
+Subject: Your Risolster account will be deleted in 30 days
+Date: Wed, 14 Oct 2026 08:30:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>Your account will be deleted</title>
+</head>
+<body style="margin:0;padding:0;background-color:#F1F5F9;">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;">Your Risolster account has been inactive for a while. Log in before {{deletion_date}} to keep your files.</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#F1F5F9;">
+<tr>
+<td align="center" style="padding:24px 12px;">
+<table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:600px;background-color:#FFFFFF;border-radius:8px;">
+<tr>
+<td style="padding:28px 32px 0 32px;font-family:Arial,Helvetica,sans-serif;font-size:20px;font-weight:bold;color:#0E7490;">Risolster</td>
+</tr>
+<tr>
+<td style="padding:20px 32px 0 32px;font-family:Arial,Helvetica,sans-serif;font-size:24px;line-height:30px;font-weight:bold;color:#111827;">Your account will be deleted in 30 days</td>
+</tr>
+<tr>
+<td style="padding:14px 32px 0 32px;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:24px;color:#4B5563;">
+Hi {{first_name}}, we have not seen you sign in to Risolster since {{last_login_date}}. To keep your storage tidy, accounts that stay inactive are deleted automatically.
+</td>
+</tr>
+<tr>
+<td style="padding:20px 32px 0 32px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#ECFEFF;border-left:4px solid #0E7490;border-radius:4px;">
+<tr>
+<td style="padding:14px 16px;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:22px;color:#164E63;">
+<strong>Scheduled deletion:</strong> {{deletion_date}}<br>
+After this date your files and shared links cannot be recovered.
+</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td align="left" style="padding:24px 32px 0 32px;">
+<table role="presentation" cellpadding="0" cellspacing="0" border="0">
+<tr>
+<td align="center" bgcolor="#0E7490" style="border-radius:6px;">
+<a href="https://risolster.co/keep-account" target="_blank" style="display:inline-block;padding:13px 26px;font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:#FFFFFF;text-decoration:none;">Keep my account</a>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td style="padding:24px 32px 28px 32px;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:21px;color:#4B5563;">
+Want to keep a copy first? You can <a href="https://risolster.co/export" style="color:#0E7490;">download all your files</a> from the settings page at any time before the deletion date.
+</td>
+</tr>
+<tr>
+<td style="padding:20px 32px;background-color:#F8FAFC;border-radius:0 0 8px 8px;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:18px;color:#64748B;">
+You are receiving this email because your Risolster account is scheduled for deletion.<br>
+{{company_address}}<br>
+<a href="https://risolster.co/help" style="color:#64748B;">Help center</a>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</body>
+</html>

@@ -1,0 +1,109 @@
+From: Pixel & Pine <billing@pixelandpine.studio>
+To: accounts@northwindcafe.example.com
+Subject: Invoice INV-2026-031 from Pixel & Pine ($2,400.00 due in 14 days)
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en">
+<head>
+<meta charset=3D"utf-8">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1">
+<title>Invoice INV-2026-031</title>
+<style>
+  body { margin:0; padding:0; background:#f1f3f2; font-family: 'Helvetica Neu=
+e', Arial, sans-serif; color:#1f2a26; }
+  .wrap { max-width:600px; margin:0 auto; background:#ffffff; }
+  .header { padding:28px 30px; border-bottom:4px solid #1f5c4a; }
+  .logo { font-size:22px; font-weight:bold; color:#1f5c4a; }
+  .logo span { color:#8aa399; font-weight:normal; }
+  .content { padding:30px; }
+  h1 { font-size:22px; margin:0 0 8px; }
+  p { font-size:15px; line-height:1.6; margin:0 0 16px; }
+  .meta { background:#f5f8f6; border-radius:6px; padding:16px 20px; margin:20=
+px 0; }
+  .meta td { font-size:14px; padding:4px 0; }
+  .meta .k { color:#6a7b74; width:120px; }
+  table.lines { width:100%; border-collapse:collapse; margin:10px 0; }
+  table.lines th { text-align:left; font-size:12px; text-transform:uppercase;=
+ color:#6a7b74; border-bottom:2px solid #dfe6e2; padding:8px 0; }
+  table.lines td { padding:14px 0; border-bottom:1px solid #e8eeea; font-size=
+:15px; vertical-align:top; }
+  .r { text-align:right; }
+  .total td { padding-top:16px; font-size:20px; font-weight:bold; color:#1f5c=
+4a; }
+  .btn { display:inline-block; background:#1f5c4a; color:#fff !important; tex=
+t-decoration:none; padding:15px 38px; border-radius:6px; font-weight:bold; fo=
+nt-size:16px; }
+  .small { font-size:13px; color:#6a7b74; }
+  .footer { background:#f5f8f6; padding:22px 30px; text-align:center; font-si=
+ze:12px; color:#6a7b74; line-height:1.7; }
+  .footer a { color:#1f5c4a; }
+</style>
+</head>
+<body>
+<div class=3D"wrap">
+  <div class=3D"header"><div class=3D"logo">Pixel &amp; Pine <span>web design=
+ studio</span></div></div>
+  <div class=3D"content">
+    <h1>Invoice INV-2026-031</h1>
+    <p>Hi team at Northwind Cafe, thank you for working with us. Here is your=
+ invoice for the website redesign.</p>
+
+    <div class=3D"meta">
+      <table role=3D"presentation" width=3D"100%">
+        <tr><td class=3D"k">Invoice no.</td><td>INV-2026-031</td></tr>
+        <tr><td class=3D"k">Issued</td><td>October 1, 2026</td></tr>
+        <tr><td class=3D"k">Due date</td><td><strong>October 15, 2026</strong=
+> (14 days)</td></tr>
+        <tr><td class=3D"k">Billed to</td><td>Northwind Cafe</td></tr>
+      </table>
+    </div>
+
+    <table class=3D"lines" role=3D"presentation">
+      <tr><th>Description</th><th class=3D"r">Amount</th></tr>
+      <tr>
+        <td>Website redesign<br><span class=3D"small">Design, development and=
+ launch of the new northwindcafe.example.com</span></td>
+        <td class=3D"r">$2,400.00</td>
+      </tr>
+      <tr class=3D"total"><td>Total due</td><td class=3D"r">$2,400.00</td></t=
+r>
+    </table>
+
+    <p style=3D"text-align:center;margin:28px 0 12px;"><a class=3D"btn" href=
+=3D"https://pixelandpine.us2.list-manage.com/track/click?u=3Dae322ad9aa8fd538=
+c52b77602&amp;id=3D96057f13da&amp;e=3D63675106fc">Pay online</a></p>
+    <p class=3D"small" style=3D"text-align:center;">Pay securely by card or b=
+ank transfer. A PDF copy is available <a href=3D"https://pixelandpine.us2.lis=
+t-manage.com/track/click?u=3Dae322ad9aa8fd538c52b77602&amp;id=3Dbb4108da08&am=
+p;e=3D63675106fc" style=3D"color:#1f5c4a;">here</a>.</p>
+
+    <p>Questions about this invoice? Just reply to this email and we'll be ha=
+ppy to help.</p>
+    <p style=3D"margin-bottom:0;">Thank you,<br>Hannah Pine<br>Pixel &amp; Pi=
+ne</p>
+  </div>
+  <div class=3D"footer">
+    Pixel &amp; Pine &middot; 31 Cedar Court, Portland, ME 04101<br>
+    <a href=3D"https://pixelandpine.us2.list-manage.com/track/click?u=3Dae322=
+ad9aa8fd538c52b77602&amp;id=3D2fddf6d0ee&amp;e=3D63675106fc">pixelandpine.stu=
+dio</a>
+  </div>
+</div>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" border=3D"0"><tr><td align=3D"center" style=3D"padding:20px;font-family:Ar=
+ial,sans-serif;font-size:11px;line-height:150%;color:#8a8a8a">You received th=
+is email because you subscribed to pixelandpine.<br><a href=3D"https://pixela=
+ndpine.us2.list-manage.com/track/click?u=3Dae322ad9aa8fd538c52b77602&amp;id=
+=3De2d6ecae48&amp;e=3D63675106fc" style=3D"color:#8a8a8a">Unsubscribe</a> | <=
+a href=3D"https://pixelandpine.us2.list-manage.com/track/click?u=3Dae322ad9aa=
+8fd538c52b77602&amp;id=3D413d67141c&amp;e=3D63675106fc" style=3D"color:#8a8a8=
+a">Manage preferences</a></td></tr></table><img src=3D"https://pixelandpine.u=
+s2.list-manage.com/track/open.php?u=3Dae322ad9aa8fd538c52b77602&amp;id=3D561f=
+b8717c&amp;e=3D63675106fc" width=3D"1" height=3D"1" border=3D"0" alt=3D"" sty=
+le=3D"height:1px !important;width:1px !important;border-width:0 !important;ma=
+rgin:0 !important;padding:0 !important"></body>
+</html>

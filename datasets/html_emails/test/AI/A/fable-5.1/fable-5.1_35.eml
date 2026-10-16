@@ -1,0 +1,94 @@
+From: Hope River Foundation <events@hoperiver.org>
+To: customer@example.com
+Subject: You're invited: The Hope River Gala Dinner, Saturday, December 6
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hope River Gala Dinner Invitation</title>
+<style>
+  body { margin: 0; padding: 0; background-color: #0e1a2b; font-family: Georgia, "Times New Roman", serif; color: #2a2a2a; }
+  .container { max-width: 600px; margin: 0 auto; background-color: #fdfbf6; border: 1px solid #c8a96a; }
+  .inner { border: 1px solid #c8a96a; margin: 10px; }
+  .header { padding: 40px 32px 20px; text-align: center; }
+  .org { font-size: 14px; letter-spacing: 4px; text-transform: uppercase; color: #8a6d36; text-decoration: none; }
+  .ornament { color: #c8a96a; font-size: 20px; letter-spacing: 8px; margin: 18px 0; }
+  .intro { font-size: 16px; font-style: italic; color: #555555; margin: 0 0 10px; }
+  h1 { font-size: 36px; font-weight: normal; color: #0e1a2b; margin: 0 0 6px; line-height: 1.2; }
+  .subtitle { font-size: 15px; letter-spacing: 3px; text-transform: uppercase; color: #8a6d36; margin: 0; }
+  .content { padding: 10px 44px 30px; text-align: center; }
+  p { font-size: 16px; line-height: 1.7; margin: 0 0 18px; }
+  .details { border-top: 1px solid #e4d6b4; border-bottom: 1px solid #e4d6b4; padding: 22px 0; margin: 22px 0 28px; }
+  .details p { margin: 0 0 8px; font-size: 16px; }
+  .label { font-size: 12px; letter-spacing: 3px; text-transform: uppercase; color: #8a6d36; display: block; margin-bottom: 2px; }
+  .btn { display: inline-block; background-color: #0e1a2b; color: #f3e6c4 !important; padding: 15px 40px; font-size: 14px; letter-spacing: 3px; text-transform: uppercase; text-decoration: none; border: 1px solid #c8a96a; }
+  .donate { color: #8a6d36 !important; text-decoration: underline; }
+  .signature { font-style: italic; margin-top: 28px; }
+  .footer { padding: 22px 32px; text-align: center; font-family: Arial, sans-serif; font-size: 11px; color: #8c8c8c; line-height: 1.7; }
+  .footer a { color: #8c8c8c; }
+</style>
+</head>
+<body>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#0e1a2b; padding: 30px 0;">
+  <tr>
+    <td align="center">
+      <table role="presentation" class="container" width="100%" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+          <td>
+            <div class="inner">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td class="header">
+                    <a href="https://hoperiver.org" class="org">The Hope River Foundation</a>
+                    <div class="ornament">&#10022; &#10022; &#10022;</div>
+                    <p class="intro">requests the pleasure of your company at</p>
+                    <h1>The Annual Hope River Gala Dinner</h1>
+                    <p class="subtitle">An Evening of Giving</p>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="content">
+                    <div class="details">
+                      <p><span class="label">Date</span>Saturday, the sixth of December</p>
+                      <p><span class="label">Time</span>Cocktail reception at seven o'clock<br>Dinner at eight o'clock</p>
+                      <p><span class="label">Venue</span>The Grand Riverside Ballroom</p>
+                      <p style="margin-bottom: 0;"><span class="label">Attire</span>Black Tie</p>
+                    </div>
+
+                    <p>Join us for an elegant evening of fine dining, live music, and a silent auction in support of the Hope River Foundation's mission to bring clean water, education, and opportunity to communities in need.</p>
+                    <p>Your presence will help us continue this vital work in the year ahead.</p>
+
+                    <p style="margin: 30px 0 10px;">
+                      <a href="https://hoperiver.org/gala/rsvp" class="btn">RSVP</a>
+                    </p>
+                    <p style="font-size: 14px; color: #666666;">Kindly respond by Friday, November 20.</p>
+
+                    <p style="font-size: 15px; margin-top: 26px;">Unable to attend? You can still be part of the evening by <a href="https://hoperiver.org/donate" class="donate">making a donation</a> to the Foundation.</p>
+
+                    <p class="signature">With gratitude,<br>The Board of Trustees<br>Hope River Foundation</p>
+                  </td>
+                </tr>
+              </table>
+            </div>
+          </td>
+        </tr>
+      </table>
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:600px;">
+        <tr>
+          <td class="footer">
+            Hope River Foundation is a registered nonprofit organization. Donations are tax-deductible to the extent permitted by law.<br>
+            <a href="https://hoperiver.org">hoperiver.org</a> &middot; <a href="https://hoperiver.org/privacy">Privacy Policy</a> &middot; <a href="https://hoperiver.org/unsubscribe">Unsubscribe</a>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+</body>
+</html>

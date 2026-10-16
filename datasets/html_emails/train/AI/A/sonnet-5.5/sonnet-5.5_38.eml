@@ -1,0 +1,95 @@
+From: Quantra Recruiting <recruiting@quantra.ai>
+To: dana.whitaker@example.com
+Subject: Next step at Quantra: technical interview for Machine Learning Engineer
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Technical interview invitation</title>
+<style>
+  body { margin:0; padding:0; background-color:#F3F4F6; font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; color:#1F2937; }
+  .container { width:600px; max-width:100%; background-color:#FFFFFF; border-radius:8px; }
+  .btn { display:inline-block; background-color:#0EA5A4; color:#FFFFFF !important; text-decoration:none; padding:14px 30px; font-size:16px; font-weight:600; border-radius:6px; }
+  @media only screen and (max-width:620px) {
+    .container { width:100% !important; border-radius:0 !important; }
+    .pad { padding-left:20px !important; padding-right:20px !important; }
+  }
+</style>
+</head>
+<body>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#F3F4F6;padding:24px 0;">
+<tr><td align="center">
+<table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" border="0">
+
+  <tr>
+    <td class="pad" style="padding:28px 40px 20px 40px;border-bottom:3px solid #0EA5A4;">
+      <span style="font-size:22px;font-weight:700;color:#0B1F3A;letter-spacing:1px;">QUANTRA</span>
+      <span style="font-size:12px;color:#6B7280;margin-left:8px;">Recruiting</span>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="pad" style="padding:32px 40px 8px 40px;">
+      <h1 style="margin:0 0 16px 0;font-size:24px;line-height:30px;color:#0B1F3A;">We'd like to invite you to a technical interview</h1>
+      <p style="margin:0 0 14px 0;font-size:15px;line-height:24px;color:#374151;">Hi Dana,</p>
+      <p style="margin:0 0 14px 0;font-size:15px;line-height:24px;color:#374151;">Thank you for speaking with Priya last week. The team enjoyed learning about your work on large-scale ranking systems, and we would like to move you forward to a technical interview for the <strong>Machine Learning Engineer</strong> role.</p>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="pad" style="padding:6px 40px;">
+      <div style="font-size:14px;font-weight:700;color:#0B1F3A;margin-bottom:10px;">Format</div>
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="font-size:15px;line-height:22px;background-color:#F0FDFA;border-radius:6px;">
+        <tr><td style="padding:16px 18px;color:#374151;">
+          90 minutes over video call (Google Meet)<br>
+          Part 1: ML system design discussion (45 min)<br>
+          Part 2: Live coding in Python, with your own editor if you prefer (45 min)<br>
+          No take-home work or preparation beyond a stable internet connection
+        </td></tr>
+      </table>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="pad" style="padding:22px 40px 6px 40px;">
+      <div style="font-size:14px;font-weight:700;color:#0B1F3A;margin-bottom:10px;">Date options (all times Eastern)</div>
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="font-size:15px;line-height:22px;border:1px solid #E5E7EB;border-radius:6px;">
+        <tr><td style="padding:12px 16px;border-bottom:1px solid #E5E7EB;"><strong>Tue, Oct 13</strong> &middot; 11:00 AM</td><td style="padding:12px 16px;border-bottom:1px solid #E5E7EB;color:#6B7280;">Interviewers: Marcus Lindqvist, Aiko Tanaka</td></tr>
+        <tr><td style="padding:12px 16px;border-bottom:1px solid #E5E7EB;"><strong>Wed, Oct 14</strong> &middot; 2:00 PM</td><td style="padding:12px 16px;border-bottom:1px solid #E5E7EB;color:#6B7280;">Interviewers: Marcus Lindqvist, Rohan Desai</td></tr>
+        <tr><td style="padding:12px 16px;"><strong>Fri, Oct 16</strong> &middot; 10:30 AM</td><td style="padding:12px 16px;color:#6B7280;">Interviewers: Aiko Tanaka, Rohan Desai</td></tr>
+      </table>
+      <p style="margin:12px 0 0 0;font-size:13px;line-height:20px;color:#6B7280;">Marcus is a Staff ML Engineer on our Search team, Aiko leads Applied Research and Rohan is a Senior Engineer on Platform.</p>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="pad" align="center" style="padding:28px 40px 10px 40px;">
+      <a href="https://quantra.ai/careers/interview/schedule?token=dw-7f3a91c2" class="btn">Choose a time</a>
+      <p style="margin:14px 0 0 0;font-size:13px;color:#6B7280;">Please pick a slot by Friday, October 9. None of these work? Reply to this email and we will find another.</p>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="pad" style="padding:22px 40px 32px 40px;">
+      <p style="margin:0 0 14px 0;font-size:15px;line-height:24px;color:#374151;">Looking forward to it. Feel free to ask any questions about the process, the team or the role.</p>
+      <p style="margin:0;font-size:15px;line-height:24px;color:#374151;">Best regards,<br><strong>Elena Brooks</strong><br><span style="color:#6B7280;font-size:13px;">Technical Recruiter, Quantra<br><a href="mailto:recruiting@quantra.ai" style="color:#0EA5A4;">recruiting@quantra.ai</a></span></p>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="pad" style="padding:18px 40px;background-color:#F9FAFB;border-top:1px solid #E5E7EB;border-radius:0 0 8px 8px;">
+      <p style="margin:0;font-size:12px;line-height:18px;color:#9CA3AF;">Quantra, Inc., 1 Kendall Square, Cambridge, MA 02139. You received this email because you applied for a position at <a href="https://quantra.ai/careers" style="color:#6B7280;">quantra.ai/careers</a>.</p>
+    </td>
+  </tr>
+
+</table>
+</td></tr>
+</table>
+</body>
+</html>

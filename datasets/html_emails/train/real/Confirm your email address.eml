@@ -1,0 +1,136 @@
+Delivered-To: sasacuvahin@gmail.com
+Received: by 2002:a05:6021:8b87:b0:292:38a7:c2a0 with SMTP id eo7csp179722wdc;
+        Fri, 7 Jul 2023 10:31:11 -0700 (PDT)
+X-Google-Smtp-Source: APBJJlG41S6597YRnGEl07dUKQfCoieAfO4VoQKGEfE+cpzWBqu2bNAGASV5xKq1xzQ0OUux0BEV
+X-Received: by 2002:a05:6512:2309:b0:4fb:740a:81ae with SMTP id o9-20020a056512230900b004fb740a81aemr5049922lfu.16.1688751070978;
+        Fri, 07 Jul 2023 10:31:10 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1688751070; cv=none;
+        d=google.com; s=arc-20160816;
+        b=Cym4QUOaXYlS39KlxVWNB59mk4y1mZIzH0Lx7lSSxiK5xxZcjyrPMJR9STqS4Fyfk4
+         vdDhySH+ZEa9Y2qWZ/vyz2aBtA0wmr1Q/HSDgg1aQQW0xIq2KcMv7GlkgxYydh5B017O
+         AmZEwQtxdw2lkkqVhYdoA6VKFuAWPcNkgk28wmb9M+lVI4MK/B8u0PmbCauLd2peZlDh
+         pdwvP5QSdYee/fEHJ42Qy8KFhXmIqPToww1wJbdE7IM5UwMl9TKDx53nzA8Appxj5Kvv
+         A937bQ3l3IfkXIa7xAlZkXv4qsACsSTVQW8ICbPmgJL1pVdnn6UBIbCUxP2lZN7LKZqA
+         qtrg==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20160816;
+        h=message-id:reply-to:date:to:from:subject:content-transfer-encoding
+         :mime-version:dkim-signature;
+        bh=jWyf6BCtvDm4/3ApAWR65dVRxck8DqOpOpjaIJRQqx4=;
+        fh=l5hAtRgTqJ6ZAhgvCmhltzyN1BFLlAx3UWfcL4O+9L0=;
+        b=XQ4IN2Dbwjf5HQg1vB3K4hDRtWO3ah9jMavR7tCXhxoc+EPMOfUBkaI11KqnNFG6G4
+         +pGVjaz592al1lMfIGY3HWF2fvLhqmO+toK8H0vCfd7N4BZU3uDsKPOgP14TWgVg0x/G
+         ZoLf4V7S3D3VKbVvfJssgIPRlbqCODI6F5HMgYkI9btsNf164Fcrdl5FXD+zTrjbqmCe
+         4DjvFSQ168QM3mVBXbKRvKpb+pfJewU/UEfLD9P683Tm0trrT5VI9jPF6USlw2HU+iBt
+         sdl/IpvKwm6nGQNcysliBgy//2xHd1RKvaTUpGOkLG24ELdB3yW1I1igVChwGqAaykkP
+         MH1w==
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@id.yandex.com header.s=mail header.b=uSPZYgaU;
+       spf=pass (google.com: domain of noreply@id.yandex.com designates 2a02:6b8:c0e:500:1:45:d181:d301 as permitted sender) smtp.mailfrom=noreply@id.yandex.com;
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=yandex.com
+Return-Path: <noreply@id.yandex.com>
+Received: from forward301a.mail.yandex.net (forward301a.mail.yandex.net. [2a02:6b8:c0e:500:1:45:d181:d301])
+        by mx.google.com with ESMTPS id h7-20020ac25967000000b004fb9d7b991esi1388686lfp.272.2023.07.07.10.31.10
+        for <sasacuvahin@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
+        Fri, 07 Jul 2023 10:31:10 -0700 (PDT)
+Received-SPF: pass (google.com: domain of noreply@id.yandex.com designates 2a02:6b8:c0e:500:1:45:d181:d301 as permitted sender) client-ip=2a02:6b8:c0e:500:1:45:d181:d301;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@id.yandex.com header.s=mail header.b=uSPZYgaU;
+       spf=pass (google.com: domain of noreply@id.yandex.com designates 2a02:6b8:c0e:500:1:45:d181:d301 as permitted sender) smtp.mailfrom=noreply@id.yandex.com;
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=yandex.com
+Received: from mail-nwsmtp-yaback-production-main-71.vla.yp-c.yandex.net (mail-nwsmtp-yaback-production-main-71.vla.yp-c.yandex.net [IPv6:2a02:6b8:c0d:1605:0:640:499:0])
+	by forward301a.mail.yandex.net (Yandex) with ESMTP id AEBA262160
+	for <sasacuvahin@gmail.com>; Fri,  7 Jul 2023 20:31:10 +0300 (MSK)
+Received: from passport-v9.passport.yandex.net (passport-v9.passport.yandex.net [2a02:6b8:c0e:a16:8000:635:0:a])
+	by mail-nwsmtp-yaback-production-main-71.vla.yp-c.yandex.net (yaback/Yandex) with ESMTPS id AVZOp029a4Y0-W5k8e6Kl;
+	Fri, 07 Jul 2023 20:31:10 +0300
+X-Yandex-Fwd: 1
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=id.yandex.com; s=mail; t=1688751070;
+	bh=jWyf6BCtvDm4/3ApAWR65dVRxck8DqOpOpjaIJRQqx4=;
+	h=Message-Id:Reply-To:Date:Subject:To:From;
+	b=uSPZYgaUoxBDSiRLJNNQh+p3AGuA0RFDcM2+OMi0Pu0cXBXDX8EIGsPKUOOmBymXU
+	 Wp0ZCmIcG3N4Lnr/GN5k0EFtaWcvVigZOSrqfctb9tLZf1jJaGIKs1QjRvrdDm8gnV
+	 N1TvUcM1VN1uMSDy5N4KN+NTDORIhGhmROZ+lSr4=
+Authentication-Results: mail-nwsmtp-yaback-production-main-71.vla.yp-c.yandex.net; dkim=pass header.i=@id.yandex.com
+Received: by passport-v9.passport.yandex.net (Postfix, from userid 33)
+	id 681ED200063; Fri,  7 Jul 2023 20:31:10 +0300 (MSK)
+Content-Type: text/html; charset="utf-8"
+MIME-Version: 1.0
+Content-Transfer-Encoding: base64
+Subject: Confirm your email address
+From: Yandex ID  <noreply@id.yandex.com>
+To: sasacuvahin@gmail.com
+Date: Fri, 07 Jul 2023 17:31:10 -0000
+Reply-To: noreply@id.yandex.com
+Message-Id: <20230707173110.681ED200063@passport-v9.passport.yandex.net>
+
+CgoKPCFkb2N0eXBlIGh0bWw+CjxodG1sPgo8aGVhZD4KICAgIDxtZXRhIGh0dHAtZXF1aXY9IkNv
+bnRlbnQtVHlwZSIgY29udGVudD0idGV4dC9odG1sOyBjaGFyc2V0PVVURi04IiAvPgogICAgPHRp
+dGxlPjwvdGl0bGU+CiAgICA8c3R5bGU+CiAgICAgICAgLm1haWwtYWRkcmVzcyBhLAogICAgICAg
+IC5tYWlsLWFkZHJlc3MgYVtocmVmXSB7CiAgICAgICAgICAgIHRleHQtZGVjb3JhdGlvbjogbm9u
+ZSAhaW1wb3J0YW50OwogICAgICAgICAgICBjb2xvcjogIzAwMDAwMCAhaW1wb3J0YW50OwogICAg
+ICAgIH0KICAgIDwvc3R5bGU+CjwvaGVhZD4KPGJvZHk+CiAgICA8dGFibGUgY2VsbHBhZGRpbmc9
+IjAiIGNlbGxzcGFjaW5nPSIwIiBhbGlnbj0iY2VudGVyIiB3aWR0aD0iNzcwcHgiCiAgICAgICAg
+ICAgc3R5bGU9ImZvbnQtZmFtaWx5OiBBcmlhbCwgc2Fucy1zZXJpZjsgY29sb3I6ICMwMDAwMDA7
+IGJhY2tncm91bmQtY29sb3I6ICNmOGY4Zjg7IGZvbnQtc2l6ZTogMTRweDsKICAgICAgICAgICAg
+ICAgICAgYmFja2dyb3VuZC1pbWFnZTogdXJsKCdodHRwczovL3lhc3RhdGljLm5ldC9wYXNzcG9y
+dC9fL1Z1RVV3Y1NvWm92TTdRRUxpc2pUSENZa0VOay5wbmcnKSByZXBlYXQ7Ij4KICAgICAgICA8
+dHI+CiAgICAgICAgICAgIDx0ZCBzdHlsZT0icGFkZGluZy10b3A6IDYwcHg7IHBhZGRpbmctcmln
+aHQ6IDcwcHg7IHBhZGRpbmctYm90dG9tOiA2MHB4OyBwYWRkaW5nLWxlZnQ6IDcwcHg7Ij4KICAg
+ICAgICAgICAgICAgIDxpbWcgc3JjPSJodHRwczovL3lhc3RhdGljLm5ldC9zMy9wYXNzcG9ydC1z
+dGF0aWMvY29yZS9fL0M1WjBDclE3bnlIMFdJWWRvRnZibjJOTWZ5Yy5wbmciIGFsdD0iIiB3aWR0
+aD0iNjgiIGhlaWdodD0iMzYiIHN0eWxlPSJtYXJnaW4tbGVmdDogMzBweDsgbWFyZ2luLWJvdHRv
+bTogMTVweDsiPgogICAgICAgICAgICAgICAgPHRhYmxlIHdpZHRoPSIxMDAlIiBjZWxscGFkZGlu
+Zz0iMCIgY2VsbHNwYWNpbmc9IjAiIGFsaWduPSJjZW50ZXIiCiAgICAgICAgICAgICAgICAgICAg
+ICAgc3R5bGU9ImJvcmRlci1jb2xvcjogI2U2ZTZlNjsgYm9yZGVyLXdpZHRoOiAxcHg7IGJvcmRl
+ci1zdHlsZTogc29saWQ7IGJhY2tncm91bmQtY29sb3I6ICNmZmY7CiAgICAgICAgICAgICAgICAg
+ICAgICAgICAgICAgIHBhZGRpbmctdG9wOiAyNXB4OyBwYWRkaW5nLXJpZ2h0OiAwOyBwYWRkaW5n
+LWJvdHRvbTogNTBweDsgcGFkZGluZy1sZWZ0OiAzMHB4OyI+CiAgICAgICAgICAgICAgICAgICAg
+PHRyPgogICAgICAgICAgICAgICAgICAgICAgICA8dGQgc3R5bGU9InBhZGRpbmc6IDAgMzBweCAz
+MHB4OyI+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICA8cCBzdHlsZT0iZm9udC1mYW1pbHk6
+IEFyaWFsLCBzYW5zLXNlcmlmOyBjb2xvcjogIzAwMDAwMDsgZm9udC1zaXplOiAxOXB4OyBtYXJn
+aW4tdG9wOiAxNHB4OwogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIG1hcmdpbi1ib3R0
+b206IDA7Ij4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBIZWxsbywgCiAgICAgICAg
+ICAgICAgICAgICAgICAgICAgICA8L3A+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAg
+IAogICAgPHAgc3R5bGU9ImZvbnQtZmFtaWx5OiBBcmlhbCwgc2Fucy1zZXJpZjsgY29sb3I6ICMw
+MDAwMDA7IGZvbnQtc2l6ZTogMTRweDsgbGluZS1oZWlnaHQ6IDE3cHg7CiAgICAgICAgbWFyZ2lu
+LXRvcDogMzBweDsgbWFyZ2luLWJvdHRvbTogMDsiPgogICAgICAgIFlvdSByZWNlbnRseSBlbnRl
+cmVkIHRoZSBlbWFpbCBhZGRyZXNzIDxiPnNhc2FjdXZhaGluQGdtYWlsLmNvbTwvYj4gdG8gYmUg
+dXNlZCBhcyBhIFlhbmRleCBsb2dpbi4KVG8gY29uZmlybSB0aGlzIGVtYWlsIGFkZHJlc3MsIHBs
+ZWFzZSBlbnRlciB0aGlzIGNvZGUgb24gWWFuZGV4IElEOgogICAgPC9wPgoKICAgIDxwIHN0eWxl
+PSJmb250LWZhbWlseTogQXJpYWwsIHNhbnMtc2VyaWY7IGNvbG9yOiAjMDAwMDAwOyBmb250LXNp
+emU6IDIzcHg7IGxpbmUtaGVpZ2h0OiAxNnB4OwogICAgICAgIG1hcmdpbi10b3A6IDIwcHg7IG1h
+cmdpbi1ib3R0b206IDE2cHg7IGZvbnQtd2VpZ2h0OiA2MDA7Ij4KICAgICAgICA8Yj40NzU2NzQ8
+L2I+CiAgICA8L3A+CgogICAgPHAgc3R5bGU9ImZvbnQtZmFtaWx5OiBBcmlhbCwgc2Fucy1zZXJp
+ZjsgY29sb3I6ICMwMDAwMDA7IGZvbnQtc2l6ZTogMTRweDsgbGluZS1oZWlnaHQ6IDE3cHg7CiAg
+ICAgICAgbWFyZ2luLXRvcDogMzBweDsgbWFyZ2luLWJvdHRvbTogMDsiPgogICAgICAgIFRoaXMg
+Y29kZSB3aWxsIHJlbWFpbiBhY3RpdmUgZm9yIHRocmVlIGhvdXJzLgogICAgPC9wPgoKICAgIDxw
+IHN0eWxlPSJmb250LWZhbWlseTogQXJpYWwsIHNhbnMtc2VyaWY7IGNvbG9yOiAjMDAwMDAwOyBm
+b250LXNpemU6IDE0cHg7IGxpbmUtaGVpZ2h0OiAxN3B4OwogICAgICAgIG1hcmdpbi10b3A6IDMw
+cHg7IG1hcmdpbi1ib3R0b206IDA7Ij4KICAgICAgICBJZiB0aGlzIGlzIG5vdCB5b3UgYW5kIHlv
+dSBhcmUgbm90IGEgWWFuZGV4IHVzZXIsIHBsZWFzZSBkbyBub3QgcGF5IGFueSBhdHRlbnRpb24g
+dGhpcyBlbWFpbC4gSXQgaXMgbGlrZWx5IHRoYXQgc29tZW9uZSBlbnRlcmVkIHlvdXIgZW1haWwg
+YWRkcmVzcyBieSBtaXN0YWtlLgogICAgPC9wPgogICAgCgogICAgICAgICAgICAgICAgICAgICAg
+ICAgICAgPHAgc3R5bGU9ImZvbnQtZmFtaWx5OiBBcmlhbCwgc2Fucy1zZXJpZjsgY29sb3I6ICMw
+MDAwMDA7IGZvbnQtc2l6ZTogMTVweDsgZm9udC1zdHlsZTogaXRhbGljOyBtYXJnaW4tdG9wOiAz
+MHB4OyBtYXJnaW4tYm90dG9tOiAwOyI+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAg
+ICAgICAgICAgICAgICAgICAgICAgICAgIFdlIGNhcmUgYWJvdXQgdGhlIHNhZmV0eSBvZiB5b3Vy
+IGFjY291bnQuPGJyPjxicj4gU2luY2VyZWx5LDxicj4gWWFuZGV4IElEIHRlYW0KICAgICAgICAg
+ICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9wPgogICAg
+ICAgICAgICAgICAgICAgICAgICA8L3RkPgogICAgICAgICAgICAgICAgICAgIDwvdHI+CiAgICAg
+ICAgICAgICAgICA8L3RhYmxlPgogICAgICAgICAgICAgICAgPHRhYmxlIHdpZHRoPSIxMDAlIiBj
+ZWxscGFkZGluZz0iMCIgY2VsbHNwYWNpbmc9IjAiIGFsaWduPSJjZW50ZXIiPgogICAgICAgICAg
+ICAgICAgICAgIDx0cj4KICAgICAgICAgICAgICAgICAgICAgICAgPHRkIHN0eWxlPSJwYWRkaW5n
+LXRvcDogMTJweDsgYmFja2dyb3VuZC1pbWFnZTogdXJsKCdodHRwczovL3lhc3RhdGljLm5ldC9w
+YXNzcG9ydC9fL0dpQ3Y1ek1ueXZtU1dTa2hBSmZmNDctaDdway5wbmcnKTsiPjwvdGQ+CiAgICAg
+ICAgICAgICAgICAgICAgPC90cj4KICAgICAgICAgICAgICAgICAgICA8dHI+CiAgICAgICAgICAg
+ICAgICAgICAgICAgIDx0ZCBzdHlsZT0iZm9udC1mYW1pbHk6IEFyaWFsLCBzYW5zLXNlcmlmOyBm
+b250LXNpemU6IDEycHg7IGNvbG9yOiAjODg4ODg4OyBwYWRkaW5nLXJpZ2h0OiAzMHB4OwogICAg
+ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHBhZGRpbmctbGVmdDogMzBweDsiPgogICAg
+ICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBQbGVh
+c2UgZG8gbm90IHJlc3BvbmQgdG8gdGhpcyBtZXNzYWdlLiBZb3UgY2FuIGNvbnRhY3QgWWFuZGV4
+J3Mgc3VwcG9ydCBzZXJ2aWNlIHVzaW5nIHRoZSA8YSBocmVmPSdodHRwczovL3lhbmRleC5jb20v
+c3VwcG9ydC9pZC9mZWVkYmFjay5odG1sJz5jb250YWN0IGZvcm08L2E+LgogICAgICAgICAgICAg
+ICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgIDwvdGQ+CiAgICAgICAgICAg
+ICAgICAgICAgPC90cj4KICAgICAgICAgICAgICAgIDwvdGFibGU+CiAgICAgICAgICAgIDwvdGQ+
+CiAgICAgICAgPC90cj4KICAgIDwvdGFibGU+CjwvYm9keT4KPC9odG1sPg==

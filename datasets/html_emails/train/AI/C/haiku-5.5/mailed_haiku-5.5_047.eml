@@ -1,0 +1,118 @@
+From: Pixberdar <noreply@pixberdar.com>
+To: customer@example.com
+Subject: Your Pixberdar subscription has expired - renew with 20% off
+Date: Sat, 10 Oct 2026 10:47:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en" xmlns=3D"http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset=3D"utf-8">
+  <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1">
+  <meta name=3D"x-apple-disable-message-reformatting">
+  <title>Your Pixberdar subscription has expired</title>
+  <style type=3D"text/css">
+    body { margin: 0; padding: 0; width: 100% !important; -webkit-text-size-a=
+djust: 100%; -ms-text-size-adjust: 100%; }
+    table { border-collapse: collapse; }
+    img { border: 0; display: block; }
+    a { color: #1f6feb; }
+    @media only screen and (max-width: 600px) {
+      .container { width: 100% !important; }
+      .content { padding: 24px 20px !important; }
+      .button a { display: block !important; }
+    }
+  </style>
+</head>
+<body style=3D"margin:0; padding:0; background-color:#eef2f7; font-family: He=
+lvetica, Arial, sans-serif; color:#1d2433;">
+  <div style=3D"display:none; max-height:0; overflow:hidden; opacity:0; font-=
+size:1px; line-height:1px; color:#eef2f7;">
+    Your subscription has ended. Renew now and get 20% off for the next year.
+  </div>
+  <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=
+=3D"0" border=3D"0" style=3D"background-color:#eef2f7;">
+    <tr>
+      <td align=3D"center" style=3D"padding: 32px 12px;">
+        <table role=3D"presentation" class=3D"container" width=3D"600" cellpa=
+dding=3D"0" cellspacing=3D"0" border=3D"0" style=3D"width:600px; max-width:60=
+0px; background-color:#ffffff; border-radius:8px;">
+          <tr>
+            <td style=3D"padding: 24px 32px; border-bottom: 1px solid #e3e8f0=
+;">
+              <span style=3D"font-size:20px; font-weight:bold; color:#1f6feb;=
+">Pixberdar</span>
+            </td>
+          </tr>
+          <tr>
+            <td class=3D"content" style=3D"padding: 32px;">
+              <h1 style=3D"margin:0 0 16px 0; font-size:22px; line-height:30p=
+x; color:#1d2433;">Your subscription has expired</h1>
+              <p style=3D"margin:0 0 16px 0; font-size:16px; line-height:24px=
+;">Hi there,</p>
+              <p style=3D"margin:0 0 16px 0; font-size:16px; line-height:24px=
+;">Your Pixberdar subscription ended on October 9, 2026. Your saved bookings =
+are safe, but you won't be able to book new stays or access member rates unti=
+l you renew.</p>
+              <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" c=
+ellspacing=3D"0" border=3D"0" style=3D"background-color:#f0f6ff; border:2px d=
+ashed #1f6feb; border-radius:8px; margin:24px 0;">
+                <tr>
+                  <td align=3D"center" style=3D"padding: 24px;">
+                    <p style=3D"margin:0 0 8px 0; font-size:14px; color:#1d24=
+33;">Renew this week and save</p>
+                    <p style=3D"margin:0 0 12px 0; font-size:32px; font-weigh=
+t:bold; color:#1f6feb;">20% OFF</p>
+                    <p style=3D"margin:0 0 12px 0; font-size:15px; color:#1d2=
+433;">Use code <strong style=3D"letter-spacing:1px;">RENEW20</strong> at chec=
+kout. Valid until October 31, 2026.</p>
+                  </td>
+                </tr>
+              </table>
+              <table role=3D"presentation" class=3D"button" cellpadding=3D"0"=
+ cellspacing=3D"0" border=3D"0" style=3D"margin:0 0 24px 0;">
+                <tr>
+                  <td align=3D"center" bgcolor=3D"#1f6feb" style=3D"border-ra=
+dius:6px;">
+                    <a href=3D"https://click.mailerlite.com/link/c/IvG9LRo7js=
+CYUlYbHp6VHWVnD8dPCi7M0orfeM_omErX6V1t1m-0JeVB44EUmVThYJyp6lBcgQFqAiABDQsaJsq=
+GwodqbTEPcwHgq1oi85Un5C" target=3D"_blank" style=3D"display:inline-block; pad=
+ding:14px 28px; font-size:16px; font-weight:bold; color:#ffffff; text-decorat=
+ion:none; border-radius:6px;">Renew my subscription</a>
+                  </td>
+                </tr>
+              </table>
+              <p style=3D"margin:0 0 16px 0; font-size:15px; line-height:24px=
+; color:#4a5568;">Questions about your plan? Just reply to this email or visi=
+t our <a href=3D"https://click.mailerlite.com/link/c/fM6dh9Z2n-4jkPsiqJPWL63m=
+oB35D0R6Z1mO2OGVt8ilkl3mVqhQp0T2gKNTnBt9CnSVoJC2dIdxINRSaxsZisdlBW16RuVNPkgtu=
+gkI42-41I" style=3D"color:#1f6feb;">help center</a>.</p>
+            </td>
+          </tr>
+          <tr>
+            <td style=3D"padding: 24px 32px; background-color:#eef2f7; border=
+-radius:0 0 8px 8px; font-size:13px; line-height:20px; color:#6b7280; text-al=
+ign:center;">
+              <p style=3D"margin:0 0 8px 0;">You're receiving this email beca=
+use your Pixberdar subscription has expired.</p>
+              <p style=3D"margin:0 0 8px 0;">Pixberdar, pixberdar.com</p>
+              <p style=3D"margin:0;"><a href=3D"https://click.mailerlite.com/=
+link/c/BoS3oK-NfCYhaAMBrGLPpa_3wqWDTjYf3c6jO2Z1LoZcPv6Ul3nF3ZkYNRCQvjoySSsEns=
+Gzwtjw_75POt4i84MJhTjN75ehVKjlX7f5yP8th5" style=3D"color:#6b7280;">Email pref=
+erences</a> &middot; <a href=3D"https://click.mailerlite.com/link/c/nRkwfF44u=
+UVKX0RgQiQmXKGtQksSNYqkNWQql2UcUNxBR-yCrtjLmeRqWtuxv4f0UE4K5DEN8yV47KW1uzrGg9=
+VnpKkuI5s3lC5Sd1gYVEXkVC" style=3D"color:#6b7280;">Unsubscribe</a></p>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+<img src=3D"https://click.mailerlite.com/link/o/dOmQsreK8r85akcGBt2oKEMpgE16i=
+o_cEsL2aTE1xkUicX8fXVGcTiSEnQrfTRw79xri6eLzfzfONY8GeyKTgQIpV3Z4XRx__VIk2k3xLP=
+nkPL" width=3D"1" height=3D"1" border=3D"0" alt=3D"" style=3D"height:1px !imp=
+ortant;width:1px !important;border-width:0 !important;margin:0 !important;pad=
+ding:0 !important"></body>
+</html>

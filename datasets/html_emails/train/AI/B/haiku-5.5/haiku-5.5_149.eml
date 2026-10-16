@@ -1,0 +1,111 @@
+From: Берёзка Маркет <noreply@berezka-market.ru>
+To: customer@example.com
+Subject: Задайте новый пароль для вашего аккаунта
+Date: Fri, 16 Oct 2026 09:12:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="referrer" content="origin">
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <title>Восстановление доступа к аккаунту</title>
+    <link href="https://fonts.googleapis.com/css?family=Ubuntu:300,400,700&display=swap" rel="stylesheet">
+    <style type="text/css">
+      body { -webkit-font-smoothing: antialiased; -webkit-text-size-adjust: none; width: 100% !important; height: 100%; margin: 0; padding: 0; font-family: 'Ubuntu', sans-serif; background-color: #f7f5f0; }
+      img { border: none; text-decoration: none; max-width: 100%; }
+      a { text-decoration: none; color: #3d7a4a; }
+      p { color: #4a4a4a; font-size: 14px; line-height: 21px; font-family: 'Ubuntu', sans-serif; }
+      .container { display: block !important; max-width: 700px !important; margin: 0 auto !important; clear: both !important; background: #ffffff; }
+      .content { padding: 0; max-width: 700px; margin: 0 auto; display: block; }
+      .col-nav { max-width: 73%; }
+      .nav-item { color: #585858; font-weight: bold; font-size: 12px; text-transform: uppercase; text-decoration: none; }
+      @media only screen and (max-width: 700px) {
+        .col-nav { width: 100% !important; max-width: 100% !important; float: none !important; padding-top: 12px; }
+      }
+      @media only screen and (max-width: 600px) {
+        .btn-link { display: block !important; margin-bottom: 10px !important; }
+      }
+    </style>
+  </head>
+  <body style="background-color: #f7f5f0; margin: 0; padding: 0;">
+    <!-- PREHEADER -->
+    <table border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #f7f5f0;">
+      <tr>
+        <td align="center" style="padding: 0;">
+          <div style="display: none; max-height: 0; overflow: hidden; color: #f7f5f0; font-size: 1px; line-height: 1px;">Ссылка для сброса пароля действительна 24 часа.</div>
+          <table class="container" width="700" border="0" cellpadding="0" cellspacing="0" style="max-width: 700px; background: #ffffff; margin: 0 auto;">
+            <!-- HEADER -->
+            <tr>
+              <td style="padding: 22px 28px 14px 28px; border-bottom: 1px solid #ebe6d9;">
+                <table width="100%" border="0" cellpadding="0" cellspacing="0">
+                  <tr valign="bottom">
+                    <td width="50%" valign="bottom">
+                      <a href="https://berezka-market.ru/" target="_blank" title="Берёзка Маркет" style="text-decoration: none;">
+                        <span style="font-family: 'Ubuntu', sans-serif; font-size: 26px; font-weight: bold; color: #2e5b3a;">Берёзка</span><span style="font-family: 'Ubuntu', sans-serif; font-size: 26px; font-weight: 300; color: #c28b3a;"> Маркет</span>
+                      </a>
+                    </td>
+                    <td width="50%" align="right" valign="bottom" class="col-nav">
+                      <a href="https://berezka-market.ru/catalog/" target="_blank" class="nav-item" style="color: #585858; font-weight: bold; font-size: 12px; text-transform: uppercase; text-decoration: none; padding-left: 10px;">Каталог</a>
+                      <a href="https://berezka-market.ru/delivery/" target="_blank" class="nav-item" style="color: #585858; font-weight: bold; font-size: 12px; text-transform: uppercase; text-decoration: none; padding-left: 10px;">Доставка</a>
+                      <a href="https://berezka-market.ru/help/" target="_blank" class="nav-item" style="color: #585858; font-weight: bold; font-size: 12px; text-transform: uppercase; text-decoration: none; padding-left: 10px;">Помощь</a>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- HERO -->
+            <tr>
+              <td bgcolor="#2e5b3a" style="background-color: #2e5b3a; padding: 36px 40px 34px 40px;">
+                <h2 style="font-family: 'Ubuntu', sans-serif; font-size: 30px; font-weight: bold; color: #ffffff; margin: 0 0 12px 0; line-height: 1.2;">Восстановление доступа</h2>
+                <p style="font-family: 'Ubuntu', sans-serif; font-size: 15px; line-height: 22px; color: #e6efe7; margin: 0;">Мы получили запрос на смену пароля для аккаунта, привязанного к этому адресу.</p>
+              </td>
+            </tr>
+
+            <!-- BODY -->
+            <tr>
+              <td style="padding: 32px 40px 8px 40px;">
+                <p style="font-size: 15px; line-height: 22px; color: #333333; margin: 0 0 16px 0;">Здравствуйте, Анна!</p>
+                <p style="font-size: 15px; line-height: 22px; color: #333333; margin: 0 0 24px 0;">Чтобы задать новый пароль, нажмите на кнопку ниже. Ссылка действует 24 часа и работает только один раз.</p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" style="padding: 0 40px 28px 40px;">
+                <table class="btn-link" border="0" cellpadding="0" cellspacing="0" role="presentation" style="margin: 0 auto;">
+                  <tr>
+                    <td align="center" bgcolor="#c28b3a" style="background-color: #c28b3a; border-radius: 4px;">
+                      <a href="https://berezka-market.ru/account/reset?token=d41f8a0c9e" target="_blank" style="display: inline-block; padding: 14px 36px; font-family: 'Ubuntu', sans-serif; font-size: 15px; font-weight: bold; color: #ffffff; text-decoration: none;">Задать новый пароль</a>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+            <tr>
+              <td style="padding: 0 40px 28px 40px;">
+                <p style="font-size: 13px; line-height: 20px; color: #7b7b7b; margin: 0 0 10px 0;">Если кнопка не работает, скопируйте эту ссылку в браузер:</p>
+                <p style="font-size: 13px; line-height: 20px; color: #3d7a4a; margin: 0; word-break: break-all;">https://berezka-market.ru/account/reset?token=d41f8a0c9e</p>
+              </td>
+            </tr>
+            <tr>
+              <td style="padding: 22px 40px; background-color: #f7f5f0;">
+                <p style="font-size: 13px; line-height: 20px; color: #5a5a5a; margin: 0;"><strong>Не запрашивали смену пароля?</strong> Просто проигнорируйте это письмо: ваш пароль останется прежним. Если вы беспокоитесь за безопасность аккаунта, <a href="https://berezka-market.ru/help/security" target="_blank" style="color: #3d7a4a; text-decoration: underline;">свяжитесь с поддержкой</a>.</p>
+              </td>
+            </tr>
+
+            <!-- FOOTER -->
+            <tr>
+              <td align="center" style="padding: 26px 40px 30px 40px; border-top: 1px solid #ebe6d9;">
+                <p style="font-size: 12px; line-height: 18px; color: #8a8a8a; margin: 0 0 8px 0;">Берёзка Маркет, ООО «Берёзка Трейд», 127000, Москва, ул. Садовая, 14, стр. 2</p>
+                <p style="font-size: 12px; line-height: 18px; color: #8a8a8a; margin: 0;">Вы получили это письмо, потому что запросили восстановление доступа. <a href="https://berezka-market.ru/account/settings" target="_blank" style="color: #3d7a4a; text-decoration: underline;">Настройки уведомлений</a></p>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>

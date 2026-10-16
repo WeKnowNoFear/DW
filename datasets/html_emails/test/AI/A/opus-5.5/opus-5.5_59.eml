@@ -1,0 +1,170 @@
+From: Фонд «Тёплый дом» <news@teplydom.org>
+To: customer@example.com
+Subject: Отчёт за сентябрь: вместе мы собрали 1 284 600 ₽
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Тёплый дом — отчёт за сентябрь</title>
+<style>
+  body { margin: 0; padding: 0; background: #faf3ec; }
+  a { text-decoration: none; }
+  img { border: 0; display: block; }
+  @media only screen and (max-width: 620px) {
+    .container { width: 100% !important; }
+    .px { padding-left: 20px !important; padding-right: 20px !important; }
+    .stat { display: block !important; width: 100% !important; box-sizing: border-box; padding: 0 0 10px 0 !important; }
+    .big { font-size: 36px !important; line-height: 42px !important; }
+  }
+</style>
+</head>
+<body style="margin:0;padding:0;background:#faf3ec;">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;mso-hide:all;">Спасибо, что вы с нами! Рассказываем, сколько удалось собрать в сентябре и кому мы помогли благодаря вам.</div>
+
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#faf3ec;">
+  <tr>
+    <td align="center" style="padding:24px 12px;">
+
+      <table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:600px;background:#ffffff;border-radius:14px;overflow:hidden;font-family:Arial,Helvetica,sans-serif;color:#3a2e28;">
+
+        <!-- Шапка -->
+        <tr>
+          <td align="center" style="padding:26px 30px 20px;">
+            <a href="https://teplydom.org" style="font-size:22px;font-weight:bold;color:#c8553d;">&#127969; Тёплый дом</a>
+            <div style="font-size:12px;color:#9b8b80;margin-top:4px;">благотворительный фонд помощи семьям и пожилым людям</div>
+          </td>
+        </tr>
+
+        <!-- Hero -->
+        <tr>
+          <td class="px" align="center" style="padding:34px 40px;background-color:#f4a259;background-image:linear-gradient(135deg,#e07a5f 0%,#f4a259 100%);color:#ffffff;">
+            <div style="font-size:13px;letter-spacing:2px;text-transform:uppercase;color:#fff1e6;font-weight:bold;">Отчёт за сентябрь 2026</div>
+            <h1 style="margin:12px 0 6px;font-size:18px;font-weight:normal;color:#ffffff;">Вместе мы собрали</h1>
+            <div class="big" style="font-size:46px;line-height:52px;font-weight:bold;color:#ffffff;">1 284 600 ₽</div>
+            <p style="margin:10px 0 0;font-size:15px;line-height:22px;color:#fff6ee;">Спасибо каждому из 1 873 человек, кто поддержал фонд в этом месяце!</p>
+          </td>
+        </tr>
+
+        <!-- Статистика -->
+        <tr>
+          <td class="px" style="padding:28px 40px 6px;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td class="stat" width="33%" style="padding:0 5px 0 0;">
+                  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#fdf1e8;border-radius:10px;">
+                    <tr><td align="center" style="padding:18px 8px;"><div style="font-size:28px;font-weight:bold;color:#c8553d;">38</div><div style="font-size:13px;color:#6f5e54;">семей получили продукты</div></td></tr>
+                  </table>
+                </td>
+                <td class="stat" width="34%" style="padding:0 5px;">
+                  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#fdf1e8;border-radius:10px;">
+                    <tr><td align="center" style="padding:18px 8px;"><div style="font-size:28px;font-weight:bold;color:#c8553d;">71</div><div style="font-size:13px;color:#6f5e54;">ребёнок получил помощь</div></td></tr>
+                  </table>
+                </td>
+                <td class="stat" width="33%" style="padding:0 0 0 5px;">
+                  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#fdf1e8;border-radius:10px;">
+                    <tr><td align="center" style="padding:18px 8px;"><div style="font-size:28px;font-weight:bold;color:#c8553d;">24</div><div style="font-size:13px;color:#6f5e54;">пожилых готовы к зиме</div></td></tr>
+                  </table>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <!-- На что направлены средства -->
+        <tr>
+          <td class="px" style="padding:28px 40px 6px;">
+            <h2 style="margin:0 0 16px;font-size:20px;color:#3a2e28;">Кому мы помогли</h2>
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="font-size:14px;line-height:20px;">
+              <tr>
+                <td style="padding:10px 0 4px;"><strong>Лечение и реабилитация детей</strong><br><span style="color:#8a776b;font-size:13px;">7 детей: курсы реабилитации, лекарства, слуховой аппарат</span></td>
+                <td align="right" valign="top" style="padding:10px 0 4px;white-space:nowrap;font-weight:bold;">516 000 ₽</td>
+              </tr>
+              <tr><td colspan="2" style="padding:0 0 8px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#f3e7de;border-radius:4px;"><tr><td width="40%" style="height:6px;line-height:6px;font-size:0;background:#e07a5f;border-radius:4px;">&nbsp;</td><td style="font-size:0;">&nbsp;</td></tr></table></td></tr>
+
+              <tr>
+                <td style="padding:10px 0 4px;"><strong>Продуктовые наборы для многодетных семей</strong><br><span style="color:#8a776b;font-size:13px;">38 семей в Тверской и Ярославской областях</span></td>
+                <td align="right" valign="top" style="padding:10px 0 4px;white-space:nowrap;font-weight:bold;">412 300 ₽</td>
+              </tr>
+              <tr><td colspan="2" style="padding:0 0 8px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#f3e7de;border-radius:4px;"><tr><td width="32%" style="height:6px;line-height:6px;font-size:0;background:#e07a5f;border-radius:4px;">&nbsp;</td><td style="font-size:0;">&nbsp;</td></tr></table></td></tr>
+
+              <tr>
+                <td style="padding:10px 0 4px;"><strong>Подготовка к зиме для одиноких пожилых</strong><br><span style="color:#8a776b;font-size:13px;">24 человека: дрова, ремонт печей, тёплая одежда</span></td>
+                <td align="right" valign="top" style="padding:10px 0 4px;white-space:nowrap;font-weight:bold;">238 800 ₽</td>
+              </tr>
+              <tr><td colspan="2" style="padding:0 0 8px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#f3e7de;border-radius:4px;"><tr><td width="19%" style="height:6px;line-height:6px;font-size:0;background:#e07a5f;border-radius:4px;">&nbsp;</td><td style="font-size:0;">&nbsp;</td></tr></table></td></tr>
+
+              <tr>
+                <td style="padding:10px 0 4px;"><strong>Школьные наборы</strong><br><span style="color:#8a776b;font-size:13px;">64 ребёнка пошли в школу с новыми рюкзаками</span></td>
+                <td align="right" valign="top" style="padding:10px 0 4px;white-space:nowrap;font-weight:bold;">117 500 ₽</td>
+              </tr>
+              <tr><td colspan="2" style="padding:0 0 8px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#f3e7de;border-radius:4px;"><tr><td width="9%" style="height:6px;line-height:6px;font-size:0;background:#e07a5f;border-radius:4px;">&nbsp;</td><td style="font-size:0;">&nbsp;</td></tr></table></td></tr>
+            </table>
+            <p style="margin:10px 0 0;font-size:13px;line-height:20px;color:#8a776b;">Подробный финансовый отчёт с документами опубликован <a href="https://teplydom.org/reports/2026-09" style="color:#c8553d;text-decoration:underline;">на нашем сайте</a>.</p>
+          </td>
+        </tr>
+
+        <!-- История -->
+        <tr>
+          <td class="px" style="padding:30px 40px 6px;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#fbf7f3;border-radius:12px;">
+              <tr>
+                <td style="padding:0;">
+                  <img src="https://teplydom.org/img/stories/nina-petrovna.jpg" width="520" alt="Нина Петровна у отремонтированной печи" style="width:100%;max-width:520px;height:auto;border-radius:12px 12px 0 0;background:#f3e7de;">
+                </td>
+              </tr>
+              <tr>
+                <td style="padding:20px 22px;font-size:15px;line-height:23px;color:#4f4038;">
+                  <div style="font-size:12px;text-transform:uppercase;letter-spacing:1px;color:#c8553d;font-weight:bold;margin-bottom:6px;">История месяца</div>
+                  <strong style="font-size:17px;color:#3a2e28;">«Теперь в доме снова тепло»</strong><br>
+                  Нине Петровне 82 года, она живёт одна в деревне под Торжком. Прошлой зимой печь в её доме начала дымить, и топить её стало опасно. В сентябре наши волонтёры привезли машину дров, а мастер полностью переложил печь. «Думала, не переживу ещё одну такую зиму. Спасибо вам, добрые люди», — говорит Нина Петровна.
+                  <br><a href="https://teplydom.org/stories/nina-petrovna" style="color:#c8553d;font-weight:bold;">Читать историю полностью &rarr;</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <!-- CTA -->
+        <tr>
+          <td class="px" align="center" style="padding:32px 40px 10px;">
+            <h2 style="margin:0 0 10px;font-size:21px;color:#3a2e28;">Впереди зима — помощь нужна многим</h2>
+            <p style="margin:0 0 20px;font-size:15px;line-height:23px;color:#6f5e54;">В октябре мы хотим подготовить к холодам ещё 40 домов одиноких пожилых людей. Даже 300 ₽ — это мешок дров или тёплые носки для бабушки.</p>
+            <a href="https://teplydom.org/donate?utm_source=email&amp;utm_medium=report&amp;utm_campaign=sep2026" style="display:inline-block;background:#c8553d;color:#ffffff;font-size:17px;font-weight:bold;padding:15px 50px;border-radius:30px;">Помочь</a>
+            <p style="margin:12px 0 0;font-size:13px;color:#9b8b80;">Можно сделать разовое пожертвование или оформить ежемесячную поддержку</p>
+          </td>
+        </tr>
+
+        <!-- Благодарность -->
+        <tr>
+          <td class="px" style="padding:24px 40px 30px;font-size:15px;line-height:23px;color:#4f4038;">
+            С благодарностью,<br>
+            <strong>Ольга Миронова</strong>, директор фонда «Тёплый дом»
+          </td>
+        </tr>
+
+        <!-- Подвал -->
+        <tr>
+          <td class="px" align="center" style="padding:22px 40px 28px;background:#3a2e28;font-size:12px;line-height:19px;color:#c9b8ab;">
+            <p style="margin:0 0 8px;">
+              <a href="https://teplydom.org/about" style="color:#ffffff;">О фонде</a> &nbsp;&middot;&nbsp;
+              <a href="https://teplydom.org/reports" style="color:#ffffff;">Отчёты</a> &nbsp;&middot;&nbsp;
+              <a href="https://teplydom.org/volunteer" style="color:#ffffff;">Стать волонтёром</a>
+            </p>
+            <p style="margin:0 0 8px;">Благотворительный фонд «Тёплый дом» &middot; <a href="mailto:info@teplydom.org" style="color:#c9b8ab;">info@teplydom.org</a></p>
+            <p style="margin:0;">Вы получили это письмо, потому что поддерживаете фонд или подписались на наши новости.<br><a href="https://teplydom.org/unsubscribe" style="color:#c9b8ab;text-decoration:underline;">Отписаться от рассылки</a></p>
+          </td>
+        </tr>
+
+      </table>
+
+    </td>
+  </tr>
+</table>
+</body>
+</html>

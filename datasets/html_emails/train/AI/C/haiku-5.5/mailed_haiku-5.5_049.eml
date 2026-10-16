@@ -1,0 +1,114 @@
+From: Nodar <noreply@nodar.net>
+To: customer@example.com
+Subject: Reset your Nodar password
+Date: Sat, 10 Oct 2026 10:49:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en" xmlns=3D"http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset=3D"utf-8">
+  <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1">
+  <meta name=3D"x-apple-disable-message-reformatting">
+  <title>Reset your Nodar password</title>
+  <style type=3D"text/css">
+    body { margin: 0; padding: 0; width: 100% !important; -webkit-text-size-a=
+djust: 100%; -ms-text-size-adjust: 100%; }
+    table { border-collapse: collapse; }
+    img { border: 0; display: block; }
+    a { color: #0b6bcb; }
+    @media only screen and (max-width: 600px) {
+      .container { width: 100% !important; }
+      .content { padding: 24px 20px !important; }
+      .button a { display: block !important; }
+    }
+  </style>
+</head>
+<body style=3D"margin:0; padding:0; background-color:#f2f4f7; font-family: He=
+lvetica, Arial, sans-serif; color:#101828;">
+  <div style=3D"display:none; max-height:0; overflow:hidden; opacity:0; font-=
+size:1px; line-height:1px; color:#f2f4f7;">
+    We received a request to reset your Nodar password. The link expires in 1=
+ hour.
+  </div>
+  <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=
+=3D"0" border=3D"0" style=3D"background-color:#f2f4f7;">
+    <tr>
+      <td align=3D"center" style=3D"padding: 32px 12px;">
+        <table role=3D"presentation" class=3D"container" width=3D"600" cellpa=
+dding=3D"0" cellspacing=3D"0" border=3D"0" style=3D"width:600px; max-width:60=
+0px; background-color:#ffffff; border-radius:8px;">
+          <tr>
+            <td style=3D"padding: 24px 32px; border-bottom: 1px solid #e4e7ec=
+;">
+              <span style=3D"font-size:20px; font-weight:bold; color:#0b6bcb;=
+">Nodar</span>
+            </td>
+          </tr>
+          <tr>
+            <td class=3D"content" style=3D"padding: 32px;">
+              <h1 style=3D"margin:0 0 16px 0; font-size:22px; line-height:30p=
+x; color:#101828;">Reset your password</h1>
+              <p style=3D"margin:0 0 16px 0; font-size:16px; line-height:24px=
+;">Hi there,</p>
+              <p style=3D"margin:0 0 24px 0; font-size:16px; line-height:24px=
+;">We received a request to reset the password for your Nodar account. Click =
+the button below to choose a new one. This link will expire in 1 hour.</p>
+              <table role=3D"presentation" class=3D"button" cellpadding=3D"0"=
+ cellspacing=3D"0" border=3D"0" style=3D"margin:0 0 24px 0;">
+                <tr>
+                  <td align=3D"center" bgcolor=3D"#0b6bcb" style=3D"border-ra=
+dius:6px;">
+                    <a href=3D"https://u36451109.ct.sendgrid.net/ls/click?upn=
+=3DCfIyeqdkemo7lEVduuLlNcFRhMPD-AWLzLXWke5oCQX72ctp3FpIXxZaXSbDg6VpcjL8eRaeLs=
+iTwdcGhjnz3w1Y-BllE56neH_N6JQZgnmqO01PZx8EmrMHTumpcincZbe3xxcra5rH13g3BRpHQzN=
+BSgRgTOjw2TOwDk6ATJAozI2mqQ3X" target=3D"_blank" style=3D"display:inline-bloc=
+k; padding:14px 28px; font-size:16px; font-weight:bold; color:#ffffff; text-d=
+ecoration:none; border-radius:6px;">Reset password</a>
+                  </td>
+                </tr>
+              </table>
+              <p style=3D"margin:0 0 16px 0; font-size:14px; line-height:22px=
+; color:#475467;">If the button doesn't work, copy and paste this link into y=
+our browser:<br>
+                <a href=3D"https://u36451109.ct.sendgrid.net/ls/click?upn=3DG=
+FeY1Nx1543r51BsuIg-fALvpurd9hcTe1EGLpS6Vghm5l_7DaWOFePl-iak_uKnhxliexU2vwIThY=
+I7CEVuZegEoVREc9d3uxx0hfO6iwYrnNyrLEze7simNT4og6xbZlIEQrDWgGPfE8fflPGsSudG2Gp=
+uJMrcEYST7mAE2VwKyINcr09m" style=3D"color:#0b6bcb; word-break:break-all;">htt=
+ps://nodar.net/password/reset?token=3DREPLACE_WITH_TOKEN</a>
+              </p>
+              <p style=3D"margin:0 0 16px 0; font-size:15px; line-height:24px=
+; color:#475467;">If you didn't request a password reset, you can safely igno=
+re this email. Your password will not change.</p>
+            </td>
+          </tr>
+          <tr>
+            <td style=3D"padding: 24px 32px; background-color:#f2f4f7; border=
+-radius:0 0 8px 8px; font-size:13px; line-height:20px; color:#667085; text-al=
+ign:center;">
+              <p style=3D"margin:0 0 8px 0;">Nodar Internet Provider, nodar.n=
+et</p>
+              <p style=3D"margin:0;"><a href=3D"https://u36451109.ct.sendgrid=
+.net/ls/click?upn=3D7_H2TxNJHj8pYS04AKG_WBHfruT7uaeS9X39djqBil2SOxXlHBQ7jOioF=
+3FUgNDQWe2ncvr76YTN1RlTyAfe2WH-QEmAby4bnbkSAHfQqYWwbqd9RKk3Fray4z2pe4LOmuRtWh=
+EF7hVCF5tXcaU-x3UHQSG7Ti9I00KwQuVTzCRxTcf_ENDJ" style=3D"color:#667085;">Cont=
+act support</a> &middot; <a href=3D"https://u36451109.ct.sendgrid.net/ls/clic=
+k?upn=3DHcroWwPQHayycWjUf8cQ0SgHwGB0FGKeHKtz_2yredZvgBIDeWl6_JKSMVd_fy17Q1zTH=
+e2LwLlLrcDskuByAMMPaLYyB780ZzHTU9J2Z4fI_DMeD44QQy-J3MabaU1YgJ_zRW-ZUAI4WV5oO6=
+PylstjLAD8my3l3SYw7qJlyxI76UuG2ae-" style=3D"color:#667085;">Unsubscribe</a><=
+/p>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+<img src=3D"https://u36451109.ct.sendgrid.net/wf/open?upn=3DnWfgZb2ZsQbROevK9=
+kg37dMA5jQWqY-pF7rb6YR1RXZP3Pv1ve7xGz_FvR0B-0BrhW0kQCOgrssaydlNT09OeB--LxFNMX=
+QDoEDNfWzIGRhMz0vJKIPHGYAXh302dRfFAMH8cZd_oX_td9nDjhkEqQCLej1Bu-wLk6b6VzQ3HCK=
+3LXjP2xZwzWx6RtPwUi96_LnZa9sPRa9LkDLxrueAwdvW_FSf" width=3D"1" height=3D"1" b=
+order=3D"0" alt=3D"" style=3D"height:1px !important;width:1px !important;bord=
+er-width:0 !important;margin:0 !important;padding:0 !important"></body>
+</html>

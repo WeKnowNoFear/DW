@@ -1,0 +1,174 @@
+From: Brightmoss <noreply@brightmoss.com>
+To: customer@example.com
+Subject: Восстановление доступа к Brightmoss ID
+Date: Sat, 10 Oct 2026 08:27:51 +0300
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="ru" xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="x-apple-disable-message-reformatting">
+    <title>Восстановление доступа к Brightmoss ID</title>
+
+    <!--[if !mso]><!-->
+    <link href="https://fonts.googleapis.com/css?family=Roboto:300,500" rel="stylesheet">
+    <!--<![endif]-->
+
+    <style>
+        html,
+        body {
+            margin: 0 auto !important;
+            padding: 0 !important;
+            height: 100% !important;
+            width: 100% !important;
+        }
+        * {
+            -ms-text-size-adjust: 100%;
+            -webkit-text-size-adjust: 100%;
+        }
+        table,
+        td {
+            mso-table-lspace: 0pt !important;
+            mso-table-rspace: 0pt !important;
+        }
+        table {
+            border-spacing: 0 !important;
+            border-collapse: collapse !important;
+            table-layout: fixed !important;
+            margin: 0 auto !important;
+        }
+        table table table {
+            table-layout: auto;
+        }
+        img {
+            -ms-interpolation-mode:bicubic;
+        }
+        *[x-apple-data-detectors],
+        .x-gmail-data-detectors,
+        .x-gmail-data-detectors *,
+        .aBn {
+            border-bottom: 0 !important;
+            cursor: default !important;
+            color: inherit !important;
+            text-decoration: none !important;
+            font-size: inherit !important;
+            font-family: inherit !important;
+            font-weight: inherit !important;
+            line-height: inherit !important;
+        }
+        .button-link {
+            text-decoration: none !important;
+        }
+        .button-td,
+        .button-a {
+            transition: all 100ms ease-in;
+        }
+        .button-td:hover,
+        .button-a:hover {
+            background: #1F55B0 !important;
+            border-color: #1F55B0 !important;
+        }
+        @media screen and (max-width: 480px) {
+            .fluid {
+                width: 100% !important;
+                max-width: 100% !important;
+                height: auto !important;
+                margin-left: auto !important;
+                margin-right: auto !important;
+            }
+            .email-container p {
+                font-size: 17px !important;
+                line-height: 22px !important;
+            }
+        }
+    </style>
+</head>
+<body width="100%" bgcolor="#F1F1F1" style="margin: 0; mso-line-height-rule: exactly;">
+<center style="width: 100%; background: #F1F1F1; text-align: left;">
+
+    <div style="max-width: 600px; margin: auto;" class="email-container">
+
+        <table role="presentation" cellspacing="0" cellpadding="0" border="0" align="center" width="100%" style="max-width: 600px;" class="email-container">
+
+            <tr>
+                <td bgcolor="#0B1E3F" align="center" valign="top" style="text-align: center;">
+                    <table role="presentation" border="0" cellpadding="0" cellspacing="0" align="center" width="100%" style="max-width:600px; margin: auto;">
+                        <tr>
+                            <td valign="middle" style="text-align: center; padding: 0;">
+                                <img src="https://cdn.brightmoss.com/id-email/v2/header.png" width="100%" alt="Brightmoss ID" border="0" style="display: block; height: auto; font-family: 'Roboto', sans-serif; font-size: 15px; line-height: 20px; color: #FFF;">
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+
+            <tr>
+                <td bgcolor="#FFFFFF">
+                    <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" align="center" bgcolor="#FFFFFF">
+                        <tr>
+                            <td style="padding: 40px 40px 20px 40px; text-align: center;">
+                                <img src="https://cdn.brightmoss.com/id-email/v3/password-reset.png" width="100%" alt="Password reset" border="0" style="display: block; height: auto; font-family: 'Roboto', sans-serif; font-size: 15px; line-height: 20px; color: #FFF; max-width: 408px; margin: 0 auto;">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 20px 40px 20px 40px; text-align: center;">
+                                <h1 dir="ltr" style="margin: 0; font-family: 'Roboto', sans-serif; font-size: 34px; line-height: 40px; color: #1B1B1B; font-weight: bold;">Здравствуйте!</h1>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 0px 40px 20px 40px; font-family: 'Roboto', sans-serif; font-size: 15px; line-height: 20px; color: #555555; text-align: center; font-weight:300;">
+                                <p dir="ltr" style="margin: 0 0 25px 0;">Мы получили запрос на восстановление доступа к вашему аккаунту Brightmoss ID. Чтобы задать новый пароль, нажмите кнопку ниже.</p>
+                                <p dir="ltr" style="margin: 0 0 25px 0;">
+                                    <strong>Ссылка действительна 1 час</strong><br />
+                                    После истечения срока запросите восстановление доступа заново.
+                                </p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align="center" style="padding: 10px 40px 40px 40px;">
+                                <table role="presentation" cellspacing="0" cellpadding="0" border="0" align="center">
+                                    <tr>
+                                        <td class="button-td button-td-primary" style="border-radius: 4px; background: #2A6BD6; padding: 14px 28px;">
+                                            <a class="button-a button-a-primary" href="https://click.mail.brightmoss.com/ls/click?upn=Tn8Xc3LdQw0ZbVy5RkEa2HsJu7FoGi4PmCe1WtYqNx9KzBr6UlDhSj-2Bv0Mf8Ap-3D-3DGe2i_9mRcT2hVb0EaXnYqKdJg8sFpLoUe7NwHzMi4Crb5Dt6AjSyPgQ1kVlW3vXfBh9ZoRuGnIaEd" style="font-family: 'Roboto', sans-serif; font-size: 15px; line-height: 20px; color: #FFFFFF; text-decoration: none; font-weight: 500; display: inline-block;">Задать новый пароль</a>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 0px 40px 30px 40px; font-family: 'Roboto', sans-serif; font-size: 13px; line-height: 20px; color: #888888; text-align: center; font-weight:300;">
+                                <p dir="ltr" style="margin: 0;">Если вы не запрашивали восстановление, просто проигнорируйте это письмо. Ваш текущий пароль останется прежним.</p>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+
+            <tr>
+                <td bgcolor="#000000">
+                    <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                        <tr>
+                            <td align="left" style="padding: 40px 10px 40px 40px; font-family: 'Roboto', sans-serif; font-size: 14px; line-height: 20px; color: #FFFFFF; text-align: left; font-weight:300;">
+                                <p dir="ltr" style="margin: 0 0 10px 0;"><a href="https://click.mail.brightmoss.com/ls/click?upn=Ry4Jb8Wm1QeXo3LpZt6NaKvSc9HdUf2GiYr5EwBl0TxMj7CqPnFsDh-2Bk4Vg1Oz-3D-3DHb6s_9mRcT2hVb0EaXnYqKdJg8sFpLoUe7NwHzMi4Crb5Dt6AjSyPgQ1kVlW3vXfBh9ZoRuGnIaEd" style="color: #ffffff; font-size: 12px; font-weight: bold; text-decoration: none;">Условия использования</a></p>
+                                <p dir="ltr" style="margin: 0;"><a href="https://click.mail.brightmoss.com/ls/click?upn=Ao7Vk2Ds9ZjPw0Ie5LbYhNq3GxUr6TtMf1CaSpWz4KnRe8BmQu2Ol-2Bd6Xi7Fc-3D-3DWq0n_9mRcT2hVb0EaXnYqKdJg8sFpLoUe7NwHzMi4Crb5Dt6AjSyPgQ1kVlW3vXfBh9ZoRuGnIaEd" style="color: #ffffff; font-size: 12px; font-weight: bold; text-decoration: none;">Политика конфиденциальности</a></p>
+                            </td>
+                            <td align="right" style="padding: 40px 40px 40px 10px; text-align: right;">
+                                <img src="https://cdn.brightmoss.com/id-email/v2/brightmoss-logo.png" alt="Brightmoss" width="80" height="70" />
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+
+        </table>
+    </div>
+
+</center>
+<a href='https://click.mail.brightmoss.com/asm/unsubscribe/?user_id=5182904&amp;data=Fe9Qp1Ym4Wv7Lr0Nb3HzSk6XdTg2UaJi8CoEtRw5VsKlPh1GnBuMc-Oq4Zy0Dx9IfAj7eWs3TaNbLk2RrYo8Qd' target='_blank'>Отписаться от рассылки</a> | <a href='https://click.mail.brightmoss.com/asm/?user_id=5182904&amp;data=Hk2Lo8Vt5Ew0Xq3Ms7CyPb9RfJa1ZgDiUn4TuSd6WrNcOj8BeKx-Yh3Ap2Ql5Gm0IvFz' target='_blank'>Управление подпиской</a><img src="https://click.mail.brightmoss.com/wf/open?upn=Xc6Rm0Ta3Wq9Zd2LyNb7Ke4Hv1JpSo8FgUi5OtEw0CrQlBy6DnMj-2Ks9Ph3Ve-2Fa1Zg8Tx2Ib4Wd" alt="" width="1" height="1" border="0" style="height:1px !important;width:1px !important;border-width:0 !important;"/>
+</body>
+</html>

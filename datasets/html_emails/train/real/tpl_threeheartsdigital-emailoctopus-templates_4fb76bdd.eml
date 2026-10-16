@@ -1,0 +1,448 @@
+From: newsletter@raw.githubusercontent.com
+Subject: Karakol Transactional - a template from EmailOctopus
+X-Source-URL: =?utf-8?q?https=3A//raw=2Egithubusercontent=2Ecom/threeheartsd?=
+ =?utf-8?q?igital/emailoctopus-templates/1e9919d6558619b1f8ab3ea2e221d31913c?=
+ =?utf-8?q?8380f/karakol/transactional=2Ehtml?=
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3=
+.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns:v=3D"urn:schemas-microsoft-com:vml">
+
+<head>
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8" =
+/>
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width; initial-scale=3D=
+1.0; maximum-scale=3D1.0;" />
+    <meta name=3D"viewport" content=3D"width=3D600,initial-scale =3D 2.3,user=
+-scalable=3Dno">
+    <!--[if !mso]><!-- -->
+    <link href=3D"https://fonts.googleapis.com/css?family=3DTitillium+Web" re=
+l=3D"stylesheet">
+    <link href=3D"https://fonts.googleapis.com/css?family=3DSource+Sans+Pro" =
+rel=3D"stylesheet">
+    <!--<![endif]-->
+
+    <title>Karakol Transactional - a template from EmailOctopus</title>
+
+    <style type=3D"text/css">
+        html,
+        body {
+            -webkit-font-smoothing: antialiased;
+            width: 100%;
+            padding: 0;
+            margin: 0;
+        }
+
+        @media only screen and (max-width: 640px) {
+            /*------ top header ------ */
+            .header-main {
+                font-size: 22px !important;
+            }
+            .main-section-header {
+                font-size: 28px !important;
+            }
+            .show {
+                display: block !important;
+            }
+            .hide {
+                display: none !important;
+            }
+            .align-center {
+                text-align: center !important;
+            }
+            .main-image img {
+                width: 440px !important;
+                height: auto !important;
+            }
+            .container590 {
+                width: 440px !important;
+            }
+            .half-container {
+                width: 220px !important;
+            }
+            .main-button {
+                width: 220px !important;
+            }
+            .section-img img {
+                width: 320px !important;
+                height: auto !important;
+            }
+        }
+
+        @media only screen and (max-width: 479px) {
+            .header-main {
+                font-size: 20px !important;
+            }
+            .main-section-header {
+                font-size: 26px !important;
+            }
+            .container590 {
+                width: 280px !important;
+            }
+            .container590 {
+                width: 280px !important;
+            }
+            .half-container {
+                width: 130px !important;
+            }
+            .section-img img {
+                width: 280px !important;
+                height: auto !important;
+            }
+        }
+    </style>
+    <!--[if gte mso 9]><style type=3D=E2=80=9Dtext/css=E2=80=9D>
+        .outlook-font {
+        font-family: arial, sans-serif!important;
+        }
+        </style>
+    <![endif]-->
+
+
+
+</head>
+
+
+<body leftmargin=3D"0" topmargin=3D"0" marginwidth=3D"0" marginheight=3D"0">
+    <!-- Pre-header  -->
+    <table style=3D"display:none!important;">
+        <tr>
+            <td>
+                <div style=3D"overflow:hidden;display:none;font-size:1px;colo=
+r:#ffffff;line-height:1px;font-family:Arial;maxheight:0px;max-width:0px;opaci=
+ty:0;">
+                    Pre-header for the password template. Make sure it's long=
+ enough for iOS.
+                </div>
+            </td>
+        </tr>
+    </table>
+    <!-- Pre-header end  -->
+
+    <!-- Header  -->
+
+
+    <table border=3D"0" width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" bg=
+color=3D"5c9085">
+
+        <tr>
+            <td align=3D"center" style=3D"background-image: url(http://i.imgu=
+r.com/ymD1KR0.jpg); background-size: cover; background-position: top center; =
+background-repeat: no-repeat;" background=3D"http://i.imgur.com/ymD1KR0.jpg">
+
+                <table border=3D"0" align=3D"center" width=3D"590" cellpaddin=
+g=3D"0" cellspacing=3D"0" class=3D"container590">
+
+                    <tr>
+                        <td height=3D"25" style=3D"font-size: 25px; line-heig=
+ht: 25px;">&nbsp;</td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <table border=3D"0" align=3D"left" cellpadding=3D=
+"0" cellspacing=3D"0" style=3D"border-collapse:collapse; mso-table-lspace:0pt=
+; mso-table-rspace:0pt;" class=3D"container590">
+
+                                <tr>
+                                    <td align=3D"center">
+                                        <table border=3D"0" cellpadding=3D"0"=
+ cellspacing=3D"0" align=3D"center">
+
+                                            <tr>
+                                                <td align=3D"center">
+                                                    <a href=3D"https://templa=
+tes.emailoctopus.com" style=3D"display: block; border-style: none !important;=
+ border: 0 !important;"><img width=3D"200" border=3D"0" style=3D"display: blo=
+ck; width: 200px;" src=3D"http://i.imgur.com/zsjieJb.png" alt=3D"" /></a>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+
+                            </table>
+
+                            <table border=3D"0" align=3D"left" width=3D"5" ce=
+llpadding=3D"0" cellspacing=3D"0" style=3D"border-collapse:collapse; mso-tabl=
+e-lspace:0pt; mso-table-rspace:0pt;" class=3D"container590">
+                                <tr>
+                                    <td width=3D"5" height=3D"10" style=3D"fo=
+nt-size: 10px; line-height: 10px;">&nbsp;</td>
+                                </tr>
+                            </table>
+
+                            <table border=3D"0" align=3D"right" cellpadding=
+=3D"0" width=3D"360" cellspacing=3D"0" style=3D"border-collapse:collapse; mso=
+-table-lspace:0pt; mso-table-rspace:0pt;" class=3D"hide">
+                                <tr>
+                                    <td align=3D"center" class=3D"outlook-fon=
+t" style=3D"color: #ddefff; font-size: 14px; font-family: 'Titillium Web', He=
+lvetica Neue, Calibri, sans-serif; line-height: 24px;">
+                                        <div style=3D" line-height: 24px;">
+
+                                            <a href=3D"" style=3D"color: #dde=
+fff; text-decoration: none;">Features</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=
+&nbsp;&nbsp;&nbsp;&nbsp;<a href=3D"" style=3D"color: #ddefff; text-decoration=
+: none;">Testimonials</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbs=
+p;&nbsp;<a
+                                                href=3D"" style=3D"color: #dd=
+efff; text-decoration: none;">Contact</a>
+
+                                        </div>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    <tr class=3D"hide">
+                        <td height=3D"35" style=3D"font-size: 35px; line-heig=
+ht: 35px;">&nbsp;</td>
+                    </tr>
+                    <tr>
+                        <td height=3D"50" style=3D"font-size: 50px; line-heig=
+ht: 50px;">&nbsp;</td>
+                    </tr>
+
+                    <tr>
+                        <td align=3D"center">
+                            <table border=3D"0" width=3D"500" align=3D"center=
+" cellpadding=3D"0" cellspacing=3D"0" style=3D"border-collapse:collapse; mso-=
+table-lspace:0pt; mso-table-rspace:0pt;" class=3D"container590">
+
+                                <tr>
+                                    <td align=3D"center" style=3D"color: #fff=
+fff; font-size: 35px; font-family: 'Titillium Web', Helvetica Neue, Calibri, =
+sans-serif; line-height: 35px;" class=3D"main-section-header outlook-font">
+                                        <div style=3D"line-height: 35px">
+
+                                            PASSWORD RESET
+
+                                        </div>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td height=3D"20" style=3D"font-size: 20p=
+x; line-height: 20px;">&nbsp;</td>
+                                </tr>
+
+
+
+                            </table>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td height=3D"40" style=3D"font-size: 40px; line-heig=
+ht: 40px;">&nbsp;</td>
+                    </tr>
+
+
+                </table>
+            </td>
+        </tr>
+
+    </table>
+
+    <!-- Header End  -->
+
+    <!-- Password reset  -->
+    <table border=3D"0" width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" bg=
+color=3D"ffffff">
+
+        <tbody>
+            <tr>
+                <td height=3D"50" style=3D"font-size: 50px; line-height: 50px=
+;">&nbsp;</td>
+            </tr>
+
+            <tr>
+                <td align=3D"center">
+                    <table border=3D"0" align=3D"center" width=3D"590" cellpa=
+dding=3D"0" cellspacing=3D"0" class=3D"container590">
+
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <table border=3D"0" width=3D"590" align=
+=3D"left" cellpadding=3D"0" cellspacing=3D"0" style=3D"border-collapse:collap=
+se; mso-table-lspace:0pt; mso-table-rspace:0pt;" class=3D"container590">
+
+                                        <tr>
+                                            <td align=3D"left" style=3D"color=
+: #212a2e; font-size: 18px; font-family: 'Source Sans Pro', Helvetica, Calibr=
+i, sans-serif; font-weight: 500; line-height: 24px;" class=3D"align-center ou=
+tlook-font">
+                                                Hi Alex,
+                                            </td>
+                                        </tr>
+
+                                        <tr>
+                                            <td height=3D"15" style=3D"font-s=
+ize: 15px; line-height: 15px;">&nbsp;</td>
+                                        </tr>
+
+                                        <tr>
+                                            <td align=3D"left">
+
+                                                <div style=3D"line-height: 21=
+px">
+
+                                                    <p style=3D"color: #83838=
+3; font-family: 'Source Sans Pro', Helvetica, Calibri, sans-serif; line-heigh=
+t: 21px;font-size:15px;" class=3D"align-center outlook-font">You recently req=
+uested to reset your password for your EmailOctopus account. Use the button b=
+elow to reset it. </p>
+                                                </div>
+                                            </td>
+                                            <tr>
+                                                <td align=3D"center">
+                                                    <table border=3D"0" align=
+=3D"center" width=3D"200" cellpadding=3D"0" cellspacing=3D"0" style=3D"border=
+: 1px solid #5c9085; border-radius: 50px;">
+
+                                                        <tbody>
+                                                            <tr>
+                                                                <td height=3D=
+"10" style=3D"font-size: 10px; line-height: 10px;">&nbsp;</td>
+                                                            </tr>
+
+                                                            <tr>
+                                                                <td align=3D"=
+center" style=3D"color: #5c9085; font-size: 13px; font-family: 'Titillium Web=
+', Helvetica Neue, Calibri, sans-serif; font-weight: 700; line-height: 13px;">
+                                                                    <div clas=
+s=3D"text_container outlook-font" style=3D"line-height: 24px;">
+                                                                        <a hr=
+ef=3D"https://templates.emailoctopus.com" style=3D"ine-height: 24px;color: #5=
+c9085; text-decoration: none;">RESET PASSWORD</a>
+                                                                    </div>
+                                                                </td>
+                                                            </tr>
+
+                                                            <tr>
+                                                                <td height=3D=
+"10" style=3D"font-size: 10px; line-height: 10px;">&nbsp;</td>
+                                                            </tr>
+
+                                                        </tbody>
+                                                    </table>
+
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td height=3D"10" style=3D"fo=
+nt-size: 10px; line-height: 10px;">&nbsp;</td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    <div style=3D"line-height=
+: 21px">
+
+                                                        <p style=3D"color: #8=
+38383; font-family: 'Source Sans Pro', Helvetica, Calibri, sans-serif; line-h=
+eight: 21px;font-size:15px;" class=3D"align-center outlook-font">For security=
+, this request was received from a laptop device using MacOS. If you did not =
+request a password reset, please ignore this email or
+                                                            <a href=3D"https:=
+//emailoctopus.com/?utm_source=3Dtemplates&utm_medium=3Demail&utm_campaign=3D=
+templates"
+                                                                style=3D"box-=
+sizing: border-box; color: #838383; font-family: 'Source Sans Pro', Helvetica=
+, Calibri, sans-serif">contact support</a> if you have questions</p>
+
+                                                        <p style=3D"color: #8=
+38383; font-family: 'Source Sans Pro', Helvetica, Calibri, sans-serif; line-h=
+eight: 21px;font-size:15px;" class=3D"align-center outlook-font">Thanks,</p>
+
+                                                        <p style=3D"color: #8=
+38383; font-family: 'Source Sans Pro', Helvetica, Calibri, sans-serif; line-h=
+eight: 21px;font-size:15px;" class=3D"align-center outlook-font">The EmailOct=
+opus Team</p>
+
+                                                    </div>
+                                                </td>
+                                            </tr>
+
+                                            <tr>
+                                                <td height=3D"55" style=3D"fo=
+nt-size: 55px; line-height: 55px;">&nbsp;</td>
+                                            </tr>
+
+
+
+                        </tbody>
+                        </table>
+
+                        </td>
+                        </tr>
+
+        </tbody>
+        </table>
+        </td>
+        </tr>
+
+        </tbody>
+    </table>
+
+    <!-- End Blog 1 Section  -->
+
+
+
+    <!-- Footer =3D=3D=3D=3D=3D=3D -->
+    <table border=3D"0" width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" bg=
+color=3D"f8f9fa">
+
+        <tr>
+            <td height=3D"25" style=3D"font-size: 25px; line-height: 25px;">&=
+nbsp;</td>
+        </tr>
+
+        <tr>
+            <td align=3D"center">
+
+                <table border=3D"0" align=3D"center" width=3D"590" cellpaddin=
+g=3D"0" cellspacing=3D"0" class=3D"container590">
+                    <tr>
+                        <td align=3D"center" style=3D"color: #9c9c9c; font-si=
+ze: 13px; font-family: 'Titillium Web', Helvetica Neue, Calibri, sans-serif; =
+line-height: 24px;" class=3D"outlook-font align-center">
+                            Address Line 1,</br>
+                            Address Line 2,</br>
+                            Zip Code
+                        </td>
+                    </tr>
+                    <tr>
+                        <td height=3D"30" style=3D"font-size: 30px; line-heig=
+ht: 30px;">&nbsp;</td>
+                    </tr>
+                    <tr>
+                        <td align=3D"center" style=3D"color: #9c9c9c; font-si=
+ze: 13px; font-family: 'Titillium Web', Helvetica Neue, Calibri, sans-serif; =
+line-height: 24px;" class=3D"outlook-font align-center">
+                            You're receiving this email because you've reques=
+ted a password reset. You can access your account <a href=3D"#" style=3D"colo=
+r:#9c9c9c;">here. </a>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+
+        <tr>
+            <td height=3D"25" style=3D"font-size: 25px; line-height: 25px;">&=
+nbsp;</td>
+        </tr>
+
+    </table>
+    <!-- Footer End =3D=3D=3D=3D=3D=3D -->
+
+
+</body>
+
+</html>

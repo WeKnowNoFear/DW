@@ -1,0 +1,180 @@
+From: LearnLoop Course Team <courses@learnloop.com>
+To: david.carter@email.com
+Subject: New Course: Intro to Machine Learning Starts Monday!
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset=3D"utf-8">
+    <title>New Course Announcement</title>
+</head>
+<body style=3D"margin: 0; padding: 0; font-family: 'Inter', -apple-system, Bl=
+inkMacSystemFont, sans-serif; background-color: #f8fafb;">
+    <div style=3D"max-width: 600px; margin: 0 auto; background-color: #ffffff=
+;">
+        <!-- Header -->
+        <div style=3D"background: linear-gradient(135deg, #6366f1 0%, #a855f7=
+ 100%); padding: 35px 20px; text-align: center;">
+            <h1 style=3D"color: #ffffff; margin: 0; font-size: 28px; font-wei=
+ght: 700;">LearnLoop</h1>
+            <p style=3D"color: #e9d5ff; margin: 8px 0 0 0; font-size: 14px;">=
+Learn. Grow. Succeed.</p>
+        </div>
+
+        <!-- Main Content -->
+        <div style=3D"padding: 40px 30px;">
+            <h2 style=3D"color: #6366f1; font-size: 24px; margin: 0 0 15px 0;=
+">Intro to Machine Learning</h2>
+            <p style=3D"color: #333; line-height: 1.6; font-size: 15px; margi=
+n: 0 0 10px 0;"><strong>Starts Monday, October 6th</strong></p>
+            <p style=3D"color: #666; line-height: 1.6; font-size: 15px; margi=
+n: 0 0 25px 0;">Master the fundamentals of machine learning with our comprehe=
+nsive course designed for beginners and intermediate learners.</p>
+
+            <!-- Instructor -->
+            <div style=3D"background-color: #f8f5ff; border-radius: 8px; padd=
+ing: 20px; margin: 25px 0; text-align: center;">
+                <p style=3D"color: #6366f1; font-size: 12px; font-weight: 600=
+; text-transform: uppercase; margin: 0 0 15px 0; letter-spacing: 0.5px;">Your=
+ Instructor</p>
+                <div style=3D"width: 80px; height: 80px; margin: 0 auto 12px =
+auto; background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%); border-r=
+adius: 50%; display: flex; align-items: center; justify-content: center;">
+                    <img src=3D"data:image/svg+xml,%3Csvg xmlns=3D'http://www=
+.w3.org/2000/svg' viewBox=3D'0 0 100 100'%3E%3Ccircle cx=3D'50' cy=3D'35' r=
+=3D'20' fill=3D'%23fff'/%3E%3Cellipse cx=3D'50' cy=3D'70' rx=3D'25' ry=3D'20'=
+ fill=3D'%23fff'/%3E%3C/svg%3E" alt=3D"Dr. Elena Rodriguez" style=3D"width: 8=
+0px; height: 80px; border-radius: 50%;">
+                </div>
+                <h3 style=3D"color: #333; margin: 0 0 5px 0; font-size: 16px;=
+ font-weight: 600;">Dr. Elena Rodriguez</h3>
+                <p style=3D"color: #666; margin: 0; font-size: 13px; line-hei=
+ght: 1.5;">PhD in Machine Learning | 12+ years industry experience | Formerly=
+ at Google AI</p>
+            </div>
+
+            <!-- Course Modules -->
+            <h3 style=3D"color: #333; font-size: 18px; margin: 30px 0 20px 0;=
+ font-weight: 600;">Course Modules</h3>
+            <div style=3D"background-color: #fafbfc; border-radius: 6px; over=
+flow: hidden;">
+                <div style=3D"border-bottom: 1px solid #e5e7eb; padding: 15px=
+ 18px;">
+                    <p style=3D"color: #6366f1; margin: 0 0 5px 0; font-weigh=
+t: 600; font-size: 14px;">Module 1: Foundations</p>
+                    <p style=3D"color: #666; margin: 0; font-size: 13px;">His=
+tory of ML, supervised vs unsupervised learning, key concepts</p>
+                </div>
+                <div style=3D"border-bottom: 1px solid #e5e7eb; padding: 15px=
+ 18px;">
+                    <p style=3D"color: #6366f1; margin: 0 0 5px 0; font-weigh=
+t: 600; font-size: 14px;">Module 2: Data Preprocessing</p>
+                    <p style=3D"color: #666; margin: 0; font-size: 13px;">Dat=
+a cleaning, feature engineering, normalization techniques</p>
+                </div>
+                <div style=3D"border-bottom: 1px solid #e5e7eb; padding: 15px=
+ 18px;">
+                    <p style=3D"color: #6366f1; margin: 0 0 5px 0; font-weigh=
+t: 600; font-size: 14px;">Module 3: Model Building</p>
+                    <p style=3D"color: #666; margin: 0; font-size: 13px;">Alg=
+orithms, training, validation, hyperparameter tuning</p>
+                </div>
+                <div style=3D"border-bottom: 1px solid #e5e7eb; padding: 15px=
+ 18px;">
+                    <p style=3D"color: #6366f1; margin: 0 0 5px 0; font-weigh=
+t: 600; font-size: 14px;">Module 4: Evaluation & Optimization</p>
+                    <p style=3D"color: #666; margin: 0; font-size: 13px;">Met=
+rics, cross-validation, preventing overfitting</p>
+                </div>
+                <div style=3D"padding: 15px 18px;">
+                    <p style=3D"color: #6366f1; margin: 0 0 5px 0; font-weigh=
+t: 600; font-size: 14px;">Module 5: Real-World Projects</p>
+                    <p style=3D"color: #666; margin: 0; font-size: 13px;">Han=
+ds-on projects using scikit-learn and TensorFlow</p>
+                </div>
+            </div>
+
+            <!-- Course Highlights -->
+            <div style=3D"margin: 25px 0;">
+                <h3 style=3D"color: #333; font-size: 16px; margin: 0 0 15px 0=
+; font-weight: 600;">What You'll Learn</h3>
+                <ul style=3D"color: #333; margin: 0; padding-left: 20px; font=
+-size: 14px; line-height: 1.7;">
+                    <li style=3D"margin-bottom: 8px;">Build and train machine=
+ learning models from scratch</li>
+                    <li style=3D"margin-bottom: 8px;">Understand algorithms: =
+regression, classification, clustering</li>
+                    <li style=3D"margin-bottom: 8px;">Work with real datasets=
+ and production-ready code</li>
+                    <li>Deploy models and evaluate performance metrics</li>
+                </ul>
+            </div>
+
+            <!-- Course Details -->
+            <div style=3D"background-color: #f0f9ff; border-left: 4px solid #=
+0284c7; padding: 15px; margin: 25px 0;">
+                <p style=3D"color: #0c4a6e; margin: 0 0 8px 0; font-weight: 6=
+00;">Course Details</p>
+                <p style=3D"color: #0c4a6e; font-size: 13px; margin: 0 0 4px =
+0;"><strong>Duration:</strong> 8 weeks | 40 hours</p>
+                <p style=3D"color: #0c4a6e; font-size: 13px; margin: 0 0 4px =
+0;"><strong>Format:</strong> Video lessons, quizzes, hands-on labs</p>
+                <p style=3D"color: #0c4a6e; font-size: 13px; margin: 0;"><str=
+ong>Certificate:</strong> Completion certificate included</p>
+            </div>
+
+            <!-- CTA Button -->
+            <div style=3D"text-align: center; margin: 35px 0;">
+                <a href=3D"https://ad501a785b.r.eu-west-1.d.sendibm13.com/mk/=
+cl/f/FFqWSh1HB31Tl_YxRL87ty0lpQKLwQ3l3xcOlre9jRDj-uDgN1S0gI0v5XI4ho_J2-ft9PnV=
+iEQoaUXTBM3J8kpeM97k3lEBTW5rB93Y1cTPJ6BifCxRRtvx6Vd_9XwdkXi0Oy_xqeeP" style=
+=3D"background-color: #6366f1; color: #ffffff; padding: 14px 45px; text-decor=
+ation: none; border-radius: 6px; font-weight: 600; display: inline-block; fon=
+t-size: 16px;">ENROLL NOW</a>
+            </div>
+
+            <p style=3D"color: #666; font-size: 13px; line-height: 1.6; margi=
+n: 0;">Early enrollment closes October 3rd. Spaces are limited to maintain co=
+urse quality.</p>
+        </div>
+
+        <!-- Footer -->
+        <div style=3D"background-color: #f8fafb; padding: 20px 30px; text-ali=
+gn: center; border-top: 1px solid #e5e7eb;">
+            <p style=3D"color: #666; font-size: 12px; margin: 0 0 8px 0;">Lea=
+rnLoop | Learn at Your Own Pace</p>
+            <p style=3D"color: #999; font-size: 11px; margin: 0;">=C2=A9 2026=
+ LearnLoop, Inc. | <a href=3D"https://ad501a785b.r.eu-west-1.d.sendibm13.com/=
+mk/cl/f/1iZQ5DSeWScIAysqUhjmjkz_CXePFHKIVoCIpVjMusVqrSP27-FCWVc_yK-cABNlrGR4X=
+seDqCEKasHc_yh4q0PtgozC6JsBwaJqKJQRvpOH7ImG0nHgyQuLrqVyjA6TvVCT0mX74GvC" styl=
+e=3D"color: #6366f1; text-decoration: none;">Privacy</a> | <a href=3D"https:/=
+/ad501a785b.r.eu-west-1.d.sendibm13.com/mk/cl/f/sfxgrDN0YGYHHJAMd0CdMxfpil7Uj=
+YBf2MGdheozQ-6UM7bO-Ms0qtPzc5afLJKdfR4ORuptroSocZlqiLI3OcoVzo0Y74zd2WdPFjllCZ=
+kij-RHgwvakORGXq8JZ8rb9Ce5HYqmuiSJ" style=3D"color: #6366f1; text-decoration:=
+ none;">Terms</a> | <a href=3D"https://ad501a785b.r.eu-west-1.d.sendibm13.com=
+/mk/cl/f/GXxP42RSITCCQdjGaGQoM3cyk7ynsNPjikotlCpdPDadeCm85VyTRoKvR_rox8D4nZD7=
+WCO58akbNCL9RQa2Aib6avapsYbiDhElVGiTgP6iu0CRlb3xkLusxsnhBaeVHMhaH_nHLgy3" sty=
+le=3D"color: #6366f1; text-decoration: none;">Contact</a></p>
+        </div>
+    </div>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" border=3D"0"><tr><td align=3D"center" style=3D"padding:20px;font-family:Ar=
+ial,sans-serif;font-size:11px;line-height:150%;color:#8a8a8a">You received th=
+is email because you subscribed to learnloop.<br><a href=3D"https://ad501a785=
+b.r.eu-west-1.d.sendibm13.com/mk/cl/f/djPfxLaaxJ2mqxSUd97PEgcbC1vVVMQVn5PxT7S=
+4brw04-PphlR5jam2gokN9PVeENpMifLJgLWWS2NHemVBDmO7RZJ-I4CF5tTpA3Sstdi2Jtj4d2WW=
+EZB5YCQCm3il4GHWCT3jgSCh" style=3D"color:#8a8a8a">Unsubscribe</a> | <a href=
+=3D"https://ad501a785b.r.eu-west-1.d.sendibm13.com/mk/cl/f/L9cduEo2-m28JQCFEw=
+86wvdTqmfNRJSMtRlwceBYwRy6mSIkxFR5L3jSIf7-1psBV78_a--1b4x3il4B_CPn7ObWmIGNVcK=
+eK1WnWSLH1VPwQfuBJ33JC2W2mABp2ZBhDmot4V9eyWx1" style=3D"color:#8a8a8a">Manage=
+ preferences</a></td></tr></table><img src=3D"https://ad501a785b.r.eu-west-1.=
+d.sendibm13.com/mk/op/kye8Csw9G990Yq3Hza29w4twdbSE-gN_K7Pr3wAEKPP-9xsASkiyjKe=
+zhgE25kgHhTjAp5lA3EHvbhmf-4g884hFD6vBvE5yku91XHR6P1mAFK" width=3D"1" height=
+=3D"1" border=3D"0" alt=3D"" style=3D"height:1px !important;width:1px !import=
+ant;border-width:0 !important;margin:0 !important;padding:0 !important"></bod=
+y>
+</html>

@@ -1,0 +1,55 @@
+From: Lumen Relay Systems <noreply@lumenrelay.dev>
+To: customer@example.com
+Subject: Reset your password
+Date: Mon, 05 Oct 2026 10:12:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<html xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="Generator" content="Microsoft Word 15 (filtered medium)">
+<style><!--
+@font-face
+	{font-family:Calibri;
+	panose-1:2 15 5 2 2 2 4 3 2 4;}
+p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin:0cm;
+	margin-bottom:.0001pt;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;
+	mso-fareast-language:EN-US;}
+a:link, span.MsoHyperlink
+	{mso-style-priority:99;
+	color:#0563C1;
+	text-decoration:underline;}
+@page WordSection1
+	{size:612.0pt 792.0pt;
+	margin:72.0pt 72.0pt 72.0pt 72.0pt;}
+div.WordSection1
+	{page:WordSection1;}
+--></style>
+</head>
+<body lang="EN-GB" link="#0563C1" vlink="#954F72">
+<div class="WordSection1">
+<p class="MsoNormal">Hi,<o:p></o:p></p>
+<p class="MsoNormal"><o:p>&nbsp;</o:p></p>
+<p class="MsoNormal">We received a request to reset the password for your Lumen Relay account (<i>customer@example.com</i>). To choose a new password, open the link below:<o:p></o:p></p>
+<p class="MsoNormal"><o:p>&nbsp;</o:p></p>
+<p class="MsoNormal"><a href="https://lumenrelay.dev/account/reset?token=REDACTED">https://lumenrelay.dev/account/reset?token=REDACTED</a><o:p></o:p></p>
+<p class="MsoNormal"><o:p>&nbsp;</o:p></p>
+<p class="MsoNormal">For your security, this link can be used only once and expires in 24 hours. If it expires, you can request a new one from the sign-in page.<o:p></o:p></p>
+<p class="MsoNormal"><o:p>&nbsp;</o:p></p>
+<p class="MsoNormal">If you did not request a password reset, you can ignore this message. Your password will not change.<o:p></o:p></p>
+<p class="MsoNormal"><o:p>&nbsp;</o:p></p>
+<p class="MsoNormal">Many thanks<o:p></o:p></p>
+<p class="MsoNormal"><br>
+Lumen Relay Support Team<o:p></o:p></p>
+<p class="MsoNormal"><o:p>&nbsp;</o:p></p>
+<p class="MsoNormal">--<o:p></o:p></p>
+<p class="MsoNormal">Lumen Relay Systems, 14 Cobalt Row, Riverside Park, CA 94021<o:p></o:p></p>
+<p class="MsoNormal">Support: <a href="mailto:support@lumenrelay.dev">support@lumenrelay.dev</a> | <a href="https://lumenrelay.dev">lumenrelay.dev</a><o:p></o:p></p>
+</div>
+</body>
+</html>

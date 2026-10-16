@@ -1,0 +1,182 @@
+From: Crumb & Co <hello@crumbandco.com>
+To: customer@example.com
+Subject: Pumpkin bread is back + new Sunday hours
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>Crumb &amp; Co &mdash; This Week at the Bakery</title>
+  <style>
+    body, table, td, a { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
+    table, td { mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
+    img { border: 0; height: auto; line-height: 100%; outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; }
+    body { margin: 0 !important; padding: 0 !important; width: 100% !important; background-color: #f6efe6; }
+    a { color: #c8692a; }
+    @media screen and (max-width: 600px) {
+      .container { width: 100% !important; }
+      .px { padding-left: 24px !important; padding-right: 24px !important; }
+      .stack { display: block !important; width: 100% !important; }
+      .hero-title { font-size: 30px !important; line-height: 36px !important; }
+    }
+  </style>
+</head>
+<body style="margin:0; padding:0; background-color:#f6efe6;">
+
+  <!-- Preheader (hidden preview text) -->
+  <div style="display:none; font-size:1px; color:#f6efe6; line-height:1px; max-height:0; max-width:0; opacity:0; overflow:hidden;">
+    Our pumpkin bread is back, Sundays are now 8&ndash;2, and pre-orders are 10% off with code FALL10.
+  </div>
+
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f6efe6;">
+    <tr>
+      <td align="center" style="padding:24px 12px;">
+
+        <table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px; max-width:600px; background-color:#fffdf9; border-radius:12px; overflow:hidden;">
+
+          <!-- Header -->
+          <tr>
+            <td align="center" class="px" style="padding:32px 40px 24px 40px; border-bottom:1px solid #efe4d6;">
+              <a href="https://crumbandco.com" style="text-decoration:none;">
+                <span style="font-family:Georgia, 'Times New Roman', serif; font-size:30px; font-weight:bold; color:#4a2f1d; letter-spacing:1px;">Crumb &amp; Co</span>
+              </a>
+              <div style="font-family:Arial, Helvetica, sans-serif; font-size:12px; color:#9a7f69; letter-spacing:3px; text-transform:uppercase; padding-top:6px;">
+                Neighborhood Bakery &middot; Weekly Notes
+              </div>
+            </td>
+          </tr>
+
+          <!-- Hero -->
+          <tr>
+            <td align="center" style="background-color:#e9a15b; background-image:linear-gradient(135deg, #e9a15b 0%, #c8692a 100%); padding:48px 40px;" class="px">
+              <div style="font-family:Arial, Helvetica, sans-serif; font-size:13px; font-weight:bold; color:#fff4e8; letter-spacing:2px; text-transform:uppercase; padding-bottom:12px;">
+                It&rsquo;s officially fall
+              </div>
+              <h1 class="hero-title" style="margin:0; font-family:Georgia, 'Times New Roman', serif; font-size:38px; line-height:44px; color:#ffffff; font-weight:bold;">
+                Pumpkin bread is back!
+              </h1>
+              <p style="margin:16px 0 0 0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:24px; color:#fff4e8;">
+                Warm spices, roasted pumpkin and a crackly sugar top &mdash;<br>your favorite seasonal loaf has returned to the case.
+              </p>
+            </td>
+          </tr>
+
+          <!-- Intro -->
+          <tr>
+            <td class="px" style="padding:36px 40px 8px 40px; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:26px; color:#4a3b30;">
+              <p style="margin:0 0 16px 0;">Hi friend,</p>
+              <p style="margin:0 0 16px 0;">
+                The ovens have been busy this week. Our pumpkin bread is baked fresh every morning with real roasted pumpkin, cinnamon, nutmeg and a touch of brown butter. It tends to sell out by noon, so come early &mdash; or skip the line and pre-order (more on that below).
+              </p>
+            </td>
+          </tr>
+
+          <!-- CTA -->
+          <tr>
+            <td align="center" style="padding:8px 40px 36px 40px;" class="px">
+              <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td align="center" bgcolor="#4a2f1d" style="border-radius:8px;">
+                    <a href="https://crumbandco.com/menu/pumpkin-bread" target="_blank" style="display:inline-block; padding:14px 32px; font-family:Arial, Helvetica, sans-serif; font-size:16px; font-weight:bold; color:#ffffff; text-decoration:none; border-radius:8px;">
+                      See the Fall Menu
+                    </a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Two columns: Hours + Code -->
+          <tr>
+            <td class="px" style="padding:0 28px 32px 28px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <!-- Sunday hours -->
+                  <td class="stack" width="50%" valign="top" style="padding:12px;">
+                    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f6efe6; border-radius:10px;">
+                      <tr>
+                        <td style="padding:24px; font-family:Arial, Helvetica, sans-serif; color:#4a3b30;">
+                          <div style="font-size:12px; font-weight:bold; letter-spacing:2px; text-transform:uppercase; color:#c8692a; padding-bottom:8px;">New Sunday Hours</div>
+                          <div style="font-family:Georgia, 'Times New Roman', serif; font-size:28px; font-weight:bold; color:#4a2f1d; padding-bottom:8px;">8am &ndash; 2pm</div>
+                          <div style="font-size:14px; line-height:22px;">
+                            Sundays just got longer! Starting this week we&rsquo;re open from 8 to 2, so there&rsquo;s plenty of time for a lazy brunch run.
+                          </div>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                  <!-- Promo code -->
+                  <td class="stack" width="50%" valign="top" style="padding:12px;">
+                    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#fff4e8; border:2px dashed #e9a15b; border-radius:10px;">
+                      <tr>
+                        <td style="padding:22px; font-family:Arial, Helvetica, sans-serif; color:#4a3b30;">
+                          <div style="font-size:12px; font-weight:bold; letter-spacing:2px; text-transform:uppercase; color:#c8692a; padding-bottom:8px;">10% Off Pre-Orders</div>
+                          <div style="font-family:'Courier New', Courier, monospace; font-size:28px; font-weight:bold; color:#4a2f1d; letter-spacing:3px; padding-bottom:8px;">FALL10</div>
+                          <div style="font-size:14px; line-height:22px;">
+                            Use this code when you pre-order online and your goodies will be boxed and waiting for you.
+                          </div>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Pre-order CTA -->
+          <tr>
+            <td align="center" class="px" style="padding:0 40px 40px 40px; font-family:Arial, Helvetica, sans-serif; font-size:15px; line-height:24px; color:#4a3b30;">
+              <p style="margin:0 0 20px 0;">Whole loaves, pastry boxes, cakes for the weekend &mdash; pre-order anything on our menu and save.</p>
+              <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td align="center" bgcolor="#c8692a" style="border-radius:8px;">
+                    <a href="https://crumbandco.com/pre-order?code=FALL10" target="_blank" style="display:inline-block; padding:14px 32px; font-family:Arial, Helvetica, sans-serif; font-size:16px; font-weight:bold; color:#ffffff; text-decoration:none; border-radius:8px;">
+                      Pre-Order Now &amp; Save 10%
+                    </a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Sign-off -->
+          <tr>
+            <td class="px" style="padding:0 40px 36px 40px; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:26px; color:#4a3b30; border-top:1px solid #efe4d6;">
+              <p style="margin:28px 0 0 0;">See you at the counter,<br><strong style="color:#4a2f1d;">The Crumb &amp; Co team</strong></p>
+            </td>
+          </tr>
+
+          <!-- Footer -->
+          <tr>
+            <td align="center" class="px" style="background-color:#4a2f1d; padding:28px 40px; font-family:Arial, Helvetica, sans-serif; font-size:12px; line-height:20px; color:#d9c7b5;">
+              <p style="margin:0 0 8px 0;">
+                <strong style="color:#ffffff;">Crumb &amp; Co Bakery</strong><br>
+                Mon&ndash;Sat 7am&ndash;6pm &middot; Sun 8am&ndash;2pm
+              </p>
+              <p style="margin:0 0 12px 0;">
+                <a href="https://crumbandco.com" style="color:#f2c08f; text-decoration:underline;">crumbandco.com</a> &nbsp;&middot;&nbsp;
+                <a href="https://crumbandco.com/visit" style="color:#f2c08f; text-decoration:underline;">Directions</a> &nbsp;&middot;&nbsp;
+                <a href="https://crumbandco.com/contact" style="color:#f2c08f; text-decoration:underline;">Contact</a>
+              </p>
+              <p style="margin:0; color:#a88f7a;">
+                You&rsquo;re receiving this because you signed up for Crumb &amp; Co news.<br>
+                <a href="https://crumbandco.com/email/preferences" style="color:#a88f7a; text-decoration:underline;">Update preferences</a> &nbsp;|&nbsp;
+                <a href="https://crumbandco.com/email/unsubscribe" style="color:#a88f7a; text-decoration:underline;">Unsubscribe</a>
+              </p>
+            </td>
+          </tr>
+
+        </table>
+
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

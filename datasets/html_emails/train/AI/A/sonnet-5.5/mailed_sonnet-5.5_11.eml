@@ -1,0 +1,126 @@
+From: BeanBox <hello@beanbox.co>
+To: jamie.carter@example.com
+Subject: Got 2 minutes? Tell us how your beans are doing
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en">
+<head>
+<meta charset=3D"utf-8">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1">
+<title>Tell us how your beans are doing</title>
+<style>
+  body { margin:0; padding:0; background:#f5efe6; font-family: Georgia, 'Time=
+s New Roman', serif; color:#3b2a20; }
+  .wrap { max-width:600px; margin:0 auto; background:#ffffff; }
+  .stars a { display:inline-block; width:48px; height:48px; line-height:48px;=
+ font-size:34px; text-decoration:none; color:#d99a2b; text-align:center; }
+  .stars .n { display:block; font-family: Arial, Helvetica, sans-serif; font-=
+size:12px; color:#8a7566; line-height:16px; }
+  @media only screen and (max-width:480px) {
+    .pad { padding:24px 20px !important; }
+    .stars a { width:44px !important; }
+    h1 { font-size:24px !important; }
+  }
+</style>
+</head>
+<body>
+<div style=3D"display:none;max-height:0;overflow:hidden;">A quick 2-minute su=
+rvey, and a free bag of beans as a thank-you.</div>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" border=3D"0" style=3D"background:#f5efe6;">
+<tr><td align=3D"center" style=3D"padding:24px 12px;">
+  <table role=3D"presentation" class=3D"wrap" width=3D"600" cellpadding=3D"0"=
+ cellspacing=3D"0" border=3D"0" style=3D"max-width:600px;background:#ffffff;b=
+order-radius:8px;">
+    <tr><td align=3D"center" style=3D"background:#3b2a20;padding:24px;border-=
+radius:8px 8px 0 0;">
+      <a href=3D"https://click.mailerlite.com/link/c/vOk2Vehu9Z45NWHEuYO9S27X=
+Z40aVD-F3DvBGMbuDMejymKxNIRDF8Ebc5WpdxcnA5rAyLbIiqH4rZfQcNbf3joAk1nfmoCN1wXc_=
+yRioTjkd2" style=3D"color:#f5efe6;text-decoration:none;font-size:26px;letter-=
+spacing:3px;font-family:Georgia,serif;">BEANBOX</a>
+    </td></tr>
+    <tr><td class=3D"pad" style=3D"padding:40px 44px 16px 44px;">
+      <h1 style=3D"margin:0 0 16px 0;font-size:28px;line-height:1.25;color:#3=
+b2a20;font-weight:normal;">How are we brewing, Jamie?</h1>
+      <p style=3D"margin:0 0 16px 0;font-size:16px;line-height:1.6;">Every mo=
+nth we roast, pack and ship a little box of joy to your door. We'd love to kn=
+ow how it's landing in your cup.</p>
+      <p style=3D"margin:0;font-size:16px;line-height:1.6;">The survey takes =
+about <strong>2 minutes</strong>, and your answers directly shape which roast=
+ers and origins we pick next.</p>
+    </td></tr>
+    <tr><td class=3D"pad" align=3D"center" style=3D"padding:16px 44px 8px 44p=
+x;">
+      <p style=3D"margin:0 0 12px 0;font-family:Arial,Helvetica,sans-serif;fo=
+nt-size:15px;font-weight:bold;color:#3b2a20;">How would you rate your latest =
+box?</p>
+      <table role=3D"presentation" class=3D"stars" cellpadding=3D"0" cellspac=
+ing=3D"0" border=3D"0" align=3D"center">
+        <tr>
+          <td align=3D"center"><a href=3D"https://click.mailerlite.com/link/c=
+/jkDhB0TZPioUbb_BDyKu9xQlI0I0JApmV17ohqA4AG6IHEX8U9XLkKowIynDw8umw38Nc1xGj-W_=
+g6vlexYAp4pNvEYKnN1sDrQUe3cLbKrFk6">&#9733;<span class=3D"n">Poor</span></a><=
+/td>
+          <td align=3D"center"><a href=3D"https://click.mailerlite.com/link/c=
+/jqSWCrPBwuX3BNrvtQaJ3zW1biLAa3tSv2Yx6e3TyP86F9y_kSvd9ZrfDVhD8Ki6bhAlCSXGl27J=
+ScswK75B_GlIseARfFUEZGV6W3IVvul9h8">&#9733;<span class=3D"n">Fair</span></a><=
+/td>
+          <td align=3D"center"><a href=3D"https://click.mailerlite.com/link/c=
+/QGsM-rpf7SXlwoQJLSVUPO_vsTlMcRd87C7K-05C4s5YKsijBssO5HNq6c9xS973MpEfoIvvSLwG=
+N91UeVEhQJboWZo57VXwm3nOPOv9qa5JxQ">&#9733;<span class=3D"n">Good</span></a><=
+/td>
+          <td align=3D"center"><a href=3D"https://click.mailerlite.com/link/c=
+/beFl5kPHr1ngivMokpx7ojmXs5Hn74f1XnvYh_CRYpVekEPUq4QTlYYd22sLbq-TsVsbKzMfx0UA=
+2UpnSgLrHNVLKt8B4iHqFhUtq7WNzEd86G">&#9733;<span class=3D"n">Great</span></a>=
+</td>
+          <td align=3D"center"><a href=3D"https://click.mailerlite.com/link/c=
+/8xDLQyJ5UCydqJst8WMefkM5qGDbhJ8g4BYRKwRmftGcTXJzXjS9TURlLFxhYBmiduiAMSrY5m2E=
+orteVGsCzKmm21d3fju9f7EEjTHCqXkhG5">&#9733;<span class=3D"n">Amazing</span></=
+a></td>
+        </tr>
+      </table>
+      <p style=3D"margin:12px 0 0 0;font-family:Arial,Helvetica,sans-serif;fo=
+nt-size:12px;color:#8a7566;">Click a star to rate (1 =3D poor, 5 =3D amazing)=
+.</p>
+    </td></tr>
+    <tr><td align=3D"center" style=3D"padding:24px 44px 12px 44px;">
+      <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=
+=3D"0"><tr>
+        <td align=3D"center" bgcolor=3D"#b5651d" style=3D"border-radius:6px;">
+          <a href=3D"https://click.mailerlite.com/link/c/88ve3MfsrxJg-sDDPwlE=
+KMTmNUEarYpLlzYF3jew_rPgPxXwSxqL0MGSwCbDERYgTBEyZPu6vZcFMHXz0KQZCQ7J-0xeWsUM-=
+WhQgaLBXmAGvT" style=3D"display:inline-block;padding:15px 34px;font-family:Ar=
+ial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:#ffffff;text-d=
+ecoration:none;border-radius:6px;">Take the full survey</a>
+        </td>
+      </tr></table>
+    </td></tr>
+    <tr><td class=3D"pad" align=3D"center" style=3D"padding:8px 44px 36px 44p=
+x;">
+      <p style=3D"margin:0;font-size:14px;line-height:1.6;color:#6b5748;">Fin=
+ish the survey and we'll add a free 250g bag to your next box.</p>
+    </td></tr>
+    <tr><td style=3D"background:#f5efe6;padding:24px 44px;border-radius:0 0 8=
+px 8px;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:1.6;=
+color:#8a7566;" align=3D"center">
+      BeanBox Coffee Co., 214 Roaster Lane, Portland, OR 97209<br>
+      <a href=3D"https://click.mailerlite.com/link/c/EbN_v_pmylrKm0RmqoGD7t3E=
+E_8zPWWP4-dV41i9HY8QrPen8ZRnNn5INVdHuBDaxpGW8nQfPgrgfli38LPwCrIIgPOmhj_icbTY_=
+7fHEhdcEx" style=3D"color:#8a7566;">Manage subscription</a> &nbsp;|&nbsp;
+      <a href=3D"https://click.mailerlite.com/link/c/fq23ZlDRphNMEbYuImTOL03h=
+Kfd1ym2WKZRKkH4bBvJHKB8o_5Jo-AGz_EqoxGmCH5k7XAT7hYBSLebUP_H2UlrmEDXxMZy-QA9Mq=
+xojjllBzJ" style=3D"color:#8a7566;">Unsubscribe</a>
+    </td></tr>
+  </table>
+</td></tr>
+</table>
+<img src=3D"https://click.mailerlite.com/link/o/3IxZd1IBaVrpFQ_WiY5DZm5lWNXdm=
+HFqyfY02Cac1x_zH_NRaP1zDTcz5FQ32tp-pvumkD69lsBGBS1m_jqTN8fz1amyS_OC-N9vZaTaLf=
+Xhmu" width=3D"1" height=3D"1" border=3D"0" alt=3D"" style=3D"height:1px !imp=
+ortant;width:1px !important;border-width:0 !important;margin:0 !important;pad=
+ding:0 !important"></body>
+</html>

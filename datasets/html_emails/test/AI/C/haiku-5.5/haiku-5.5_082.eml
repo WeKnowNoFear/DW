@@ -1,0 +1,96 @@
+From: Sizenpix <noreply@sizenpix.net>
+To: customer@example.com
+Subject: Your Sizenpix email address was changed
+Date: Sat, 10 Oct 2026 10:02:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="x-apple-disable-message-reformatting">
+<title>Your Sizenpix email address was changed</title>
+<style type="text/css">
+body { margin: 0; padding: 0; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
+table, td { mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
+table { border-collapse: collapse; }
+img { border: 0; outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; }
+@media only screen and (max-width: 620px) {
+  .container { width: 100% !important; }
+  .px { padding-left: 20px !important; padding-right: 20px !important; }
+  .stack { display: block !important; width: 100% !important; }
+}
+</style>
+</head>
+<body style="margin: 0; padding: 0; background-color: #f4f6f5;">
+<div style="display: none; max-height: 0; overflow: hidden; mso-hide: all;">The email address on your Sizenpix account has been changed. If this wasn't you, contact us right away.</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color: #f4f6f5;">
+  <tr>
+    <td align="center" style="padding: 24px 12px;">
+      <!--[if mso]><table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0"><tr><td><![endif]-->
+      <table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" border="0" style="width: 600px; max-width: 600px; background-color: #ffffff; border-radius: 8px;">
+        <tr>
+          <td class="px" style="padding: 28px 40px; border-bottom: 4px solid #00a86b; font-family: Arial, Helvetica, sans-serif; font-size: 24px; font-weight: bold; color: #111827;">
+            Sizenpix
+          </td>
+        </tr>
+        <tr>
+          <td class="px" style="padding: 36px 40px 8px 40px; font-family: Arial, Helvetica, sans-serif; font-size: 16px; line-height: 24px; color: #111827;">
+            <p style="margin: 0 0 16px 0;">Hi,</p>
+            <p style="margin: 0 0 20px 0;">The email address on your Sizenpix account was changed on <strong>October 10, 2026 at 10:02 UTC</strong>.</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="px" style="padding: 0 40px 24px 40px;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color: #f9fafb; border-radius: 6px; font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22px;">
+              <tr>
+                <td class="px" style="padding: 16px 20px; color: #6b7280; width: 140px;">Previous email</td>
+                <td class="px" style="padding: 16px 20px 16px 0; color: #111827;">j.doe@example.com</td>
+              </tr>
+              <tr>
+                <td class="px" style="padding: 0 20px 16px 20px; color: #6b7280; width: 140px;">New email</td>
+                <td class="px" style="padding: 0 20px 16px 0; color: #111827;">john.doe@example.net</td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td class="px" style="padding: 0 40px 12px 40px; font-family: Arial, Helvetica, sans-serif; font-size: 16px; line-height: 24px; color: #111827;">
+            <p style="margin: 0 0 16px 0;">Future booking confirmations and account notices will be sent to the new address.</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="px" style="padding: 0 40px 32px 40px; font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22px; color: #4b5563;">
+            <p style="margin: 0;"><strong>Didn't make this change?</strong> Your account may be compromised. Contact our support team immediately so we can secure your account and restore your previous email address.</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="px" align="center" style="padding: 0 40px 36px 40px;">
+            <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td align="center" bgcolor="#00a86b" style="border-radius: 6px;">
+                  <a href="https://sizenpix.net/support" style="display: inline-block; padding: 14px 28px; font-family: Arial, Helvetica, sans-serif; font-size: 16px; font-weight: bold; color: #ffffff; text-decoration: none; border-radius: 6px;">Contact support</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td class="px" style="padding: 20px 40px; background-color: #f9fafb; border-radius: 0 0 8px 8px; font-family: Arial, Helvetica, sans-serif; font-size: 12px; line-height: 18px; color: #6b7280;">
+            Sizenpix car sharing<br>
+            <a href="https://sizenpix.net" style="color: #00a86b; text-decoration: none;">sizenpix.net</a>
+            &nbsp;&middot;&nbsp;
+            <a href="https://sizenpix.net/account" style="color: #6b7280; text-decoration: underline;">Manage account</a>
+          </td>
+        </tr>
+      </table>
+      <!--[if mso]></td></tr></table><![endif]-->
+    </td>
+  </tr>
+</table>
+</body>
+</html>

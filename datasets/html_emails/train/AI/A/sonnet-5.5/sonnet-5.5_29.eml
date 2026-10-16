@@ -1,0 +1,97 @@
+From: SkyTrail Travel <bookings@skytrail.travel>
+To: customer@example.com
+Subject: Booking confirmed: Lisbon to Prague, Nov 3 (Ref K7XQ2M)
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your booking is confirmed</title>
+<style>
+  body { margin:0; padding:0; background:#eef2f7; font-family:'Segoe UI',Helvetica,Arial,sans-serif; color:#1b2a3a; }
+  .container { width:600px; max-width:100%; background:#ffffff; }
+  h1 { margin:0 0 6px; font-size:26px; color:#ffffff; }
+  h2 { margin:0 0 12px; font-size:16px; text-transform:uppercase; letter-spacing:1px; color:#0b5ed7; }
+  p { margin:0 0 12px; font-size:15px; line-height:1.6; color:#445468; }
+  .lbl { font-size:11px; text-transform:uppercase; letter-spacing:1px; color:#7a8a9c; }
+  .val { font-size:15px; font-weight:600; color:#1b2a3a; }
+  .city { font-size:28px; font-weight:700; color:#1b2a3a; }
+  .btn { display:inline-block; padding:14px 30px; background:#0b5ed7; color:#ffffff !important; text-decoration:none; font-weight:600; font-size:15px; border-radius:6px; }
+  @media (max-width:620px) { .pad { padding:22px 18px !important; } .city { font-size:22px !important; } }
+</style>
+</head>
+<body>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#eef2f7;">
+<tr><td align="center" style="padding:20px 10px;">
+<table class="container" role="presentation" width="600" cellpadding="0" cellspacing="0" border="0">
+
+  <tr><td class="pad" style="background:#0b2a4a;padding:28px 36px;">
+    <a href="https://skytrail.travel" style="text-decoration:none;color:#9cc4f5;font-weight:700;font-size:15px;letter-spacing:3px;text-transform:uppercase;">SkyTrail Travel</a>
+    <h1 style="margin-top:14px;">Your booking is confirmed</h1>
+    <div style="color:#c8dcf5;font-size:14px;">Thank you for booking with us. Your e-ticket is attached to this booking.</div>
+  </td></tr>
+
+  <tr><td class="pad" align="center" style="padding:24px 36px 8px;">
+    <div class="lbl">Booking reference</div>
+    <div style="font-family:Consolas,Menlo,monospace;font-size:34px;font-weight:700;letter-spacing:6px;color:#0b5ed7;">K7XQ2M</div>
+  </td></tr>
+
+  <tr><td class="pad" style="padding:20px 36px 8px;">
+    <h2>Flight details</h2>
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:1px solid #dbe3ed;border-radius:8px;">
+      <tr><td style="padding:12px 20px;background:#f5f8fc;border-bottom:1px solid #dbe3ed;font-size:13px;color:#445468;">Tuesday, November 3, 2026 &middot; Flight ST 2418 &middot; Direct</td></tr>
+      <tr><td style="padding:20px;">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+          <tr>
+            <td width="38%"><div class="city">LIS</div><div class="val">07:45</div><div class="lbl">Lisbon Humberto Delgado</div></td>
+            <td width="24%" align="center" style="color:#7a8a9c;font-size:13px;">&#9992;<br>2h 55m</td>
+            <td width="38%" align="right"><div class="city">PRG</div><div class="val">12:40</div><div class="lbl">Prague V&aacute;clav Havel</div></td>
+          </tr>
+        </table>
+      </td></tr>
+    </table>
+  </td></tr>
+
+  <tr><td class="pad" style="padding:20px 36px 8px;">
+    <h2>Passenger</h2>
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+      <tr>
+        <td width="50%" style="padding-bottom:12px;"><div class="lbl">Name</div><div class="val">Alex Morgan</div></td>
+        <td width="50%" style="padding-bottom:12px;"><div class="lbl">Ticket number</div><div class="val">724-5518203946</div></td>
+      </tr>
+      <tr>
+        <td><div class="lbl">Seat</div><div class="val">14C (Aisle)</div></td>
+        <td><div class="lbl">Fare</div><div class="val">Economy Standard</div></td>
+      </tr>
+    </table>
+  </td></tr>
+
+  <tr><td class="pad" style="padding:20px 36px 8px;">
+    <h2>Baggage allowance</h2>
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="font-size:14px;color:#445468;">
+      <tr><td style="padding:8px 0;border-bottom:1px solid #e6ecf3;">Personal item (under the seat)</td><td align="right" style="border-bottom:1px solid #e6ecf3;"><strong>1 x up to 8 kg</strong></td></tr>
+      <tr><td style="padding:8px 0;border-bottom:1px solid #e6ecf3;">Cabin bag</td><td align="right" style="border-bottom:1px solid #e6ecf3;"><strong>1 x up to 10 kg</strong></td></tr>
+      <tr><td style="padding:8px 0;">Checked baggage</td><td align="right"><strong>1 x up to 23 kg</strong></td></tr>
+    </table>
+  </td></tr>
+
+  <tr><td class="pad" align="center" style="padding:28px 36px;">
+    <a class="btn" href="https://skytrail.travel/manage-booking?ref=K7XQ2M">Manage booking</a>
+    <p style="font-size:13px;margin:16px 0 0;">Online check-in opens 24 hours before departure. Please arrive at the airport at least 2 hours before your flight and carry a valid passport or ID.</p>
+  </td></tr>
+
+  <tr><td class="pad" style="padding:20px 36px 28px;background:#f5f8fc;font-size:12px;line-height:1.7;color:#7a8a9c;">
+    Need help? Visit our <a href="https://skytrail.travel/help" style="color:#0b5ed7;">help center</a> or call +351 21 555 0190.<br>
+    SkyTrail Travel Lda., Avenida da Liberdade 100, 1250-144 Lisbon, Portugal<br>
+    This is a transactional email about your booking. <a href="https://skytrail.travel/privacy" style="color:#7a8a9c;">Privacy policy</a>
+  </td></tr>
+</table>
+</td></tr>
+</table>
+</body>
+</html>

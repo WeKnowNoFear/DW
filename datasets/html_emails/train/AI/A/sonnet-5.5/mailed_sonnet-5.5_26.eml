@@ -1,0 +1,108 @@
+From: Habitly <support@habitly.app>
+To: customer@example.com
+Subject: We received your account deletion request
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en">
+<head>
+<meta charset=3D"utf-8">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1">
+<title>Account deletion request received</title>
+<style>
+  body { margin:0; padding:0; background:#f5f7f6; font-family:-apple-system,'=
+Segoe UI',Helvetica,Arial,sans-serif; color:#1f2a27; }
+  .container { width:560px; max-width:100%; background:#ffffff; border-radius=
+:12px; }
+  h1 { margin:0 0 12px; font-size:24px; line-height:1.3; color:#14201c; }
+  p { margin:0 0 16px; font-size:15px; line-height:1.6; color:#3d4a45; }
+  .btn { display:inline-block; padding:13px 26px; background:#1f8a63; color:#=
+ffffff !important; text-decoration:none; font-weight:600; font-size:15px; bor=
+der-radius:8px; }
+  a { color:#1f8a63; }
+  @media (max-width:580px) { .pad { padding:24px 20px !important; } }
+</style>
+</head>
+<body>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" border=3D"0" style=3D"background:#f5f7f6;">
+<tr><td align=3D"center" style=3D"padding:32px 12px;">
+<table class=3D"container" role=3D"presentation" width=3D"560" cellpadding=3D=
+"0" cellspacing=3D"0" border=3D"0">
+
+  <tr><td class=3D"pad" style=3D"padding:28px 40px 0;">
+    <a href=3D"https://habitly.us19.list-manage.com/track/click?u=3D0051933bf=
+e37dd865625121f8&amp;id=3D352c7ec3c4&amp;e=3Def8e94270f" style=3D"text-decora=
+tion:none;font-size:20px;font-weight:700;color:#1f8a63;">Habitly</a>
+  </td></tr>
+
+  <tr><td class=3D"pad" style=3D"padding:24px 40px 8px;">
+    <h1>We have received your request to delete your account</h1>
+    <p>Hi there,</p>
+    <p>We received a request to permanently delete the Habitly account associ=
+ated with <strong>customer@example.com</strong> on October 1, 2026.</p>
+  </td></tr>
+
+  <tr><td class=3D"pad" style=3D"padding:0 40px 8px;">
+    <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=
+=3D"0" border=3D"0" style=3D"background:#f2f8f5;border-left:4px solid #1f8a63=
+;border-radius:4px;">
+      <tr><td style=3D"padding:16px 20px;font-size:14px;line-height:1.6;color=
+:#2b3a35;">
+        <strong>Scheduled deletion date: October 31, 2026</strong><br>
+        Your account stays inactive for 30 days. After that, your habits, str=
+eaks, notes and history will be permanently deleted and cannot be recovered.
+      </td></tr>
+    </table>
+  </td></tr>
+
+  <tr><td class=3D"pad" style=3D"padding:24px 40px 8px;">
+    <p><strong>Changed your mind?</strong> You can cancel the request at any =
+time before October 31 and keep everything exactly as it is.</p>
+    <a class=3D"btn" href=3D"https://habitly.us19.list-manage.com/track/click=
+?u=3D0051933bfe37dd865625121f8&amp;id=3D669925ab68&amp;e=3Def8e94270f">Cancel=
+ deletion request</a>
+  </td></tr>
+
+  <tr><td class=3D"pad" style=3D"padding:24px 40px 8px;">
+    <p style=3D"font-size:14px;margin-bottom:8px;"><strong>What happens next<=
+/strong></p>
+    <ul style=3D"margin:0 0 16px;padding-left:20px;font-size:14px;line-height=
+:1.7;color:#3d4a45;">
+      <li>You have been signed out of all devices.</li>
+      <li>Reminders and notifications are paused.</li>
+      <li>If you have a Habitly Plus subscription, it will be cancelled and y=
+ou will not be charged again.</li>
+      <li>You can export your data until the deletion date from <a href=3D"ht=
+tps://habitly.us19.list-manage.com/track/click?u=3D0051933bfe37dd865625121f8&=
+amp;id=3Dd663173577&amp;e=3Def8e94270f">your account settings</a>.</li>
+    </ul>
+    <p style=3D"font-size:14px;">If you did not make this request, <a href=3D=
+"https://habitly.us19.list-manage.com/track/click?u=3D0051933bfe37dd865625121=
+f8&amp;id=3Dd7be8ef5a1&amp;e=3Def8e94270f">cancel it now</a> and <a href=3D"h=
+ttps://habitly.us19.list-manage.com/track/click?u=3D0051933bfe37dd865625121f8=
+&amp;id=3D0412e0176e&amp;e=3Def8e94270f">contact our support team</a> so we c=
+an secure your account.</p>
+  </td></tr>
+
+  <tr><td class=3D"pad" style=3D"padding:20px 40px 32px;border-top:1px solid =
+#e6ebe8;font-size:12px;line-height:1.6;color:#8a9691;">
+    This is a transactional message about your account, so you will receive i=
+t even if you have unsubscribed from product updates.<br>
+    Habitly Inc., 200 Market Street, Suite 12, Denver, CO 80202 &middot; <a h=
+ref=3D"https://habitly.us19.list-manage.com/track/click?u=3D0051933bfe37dd865=
+625121f8&amp;id=3Dc032a093d3&amp;e=3Def8e94270f" style=3D"color:#8a9691;">Hel=
+p center</a>
+  </td></tr>
+</table>
+</td></tr>
+</table>
+<img src=3D"https://habitly.us19.list-manage.com/track/open.php?u=3D0051933bf=
+e37dd865625121f8&amp;id=3D15d5252298&amp;e=3Def8e94270f" width=3D"1" height=
+=3D"1" border=3D"0" alt=3D"" style=3D"height:1px !important;width:1px !import=
+ant;border-width:0 !important;margin:0 !important;padding:0 !important"></bod=
+y>
+</html>

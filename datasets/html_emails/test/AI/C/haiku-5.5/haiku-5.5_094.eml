@@ -1,0 +1,78 @@
+From: Solri <noreply@solri.io>
+To: customer@example.com
+Subject: Action needed: your Solri account will be deleted in 30 days
+Date: Sat, 10 Oct 2026 09:15:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="x-ua-compatible" content="IE=edge">
+<title>Your Solri account will be deleted in 30 days</title>
+<style>
+@media only screen and (max-width:620px) {
+  .container { width:100% !important; }
+  .px { padding-left:20px !important; padding-right:20px !important; }
+  .btn a { display:block !important; }
+}
+</style>
+</head>
+<body style="margin:0; padding:0; background-color:#f5f7fa; -webkit-text-size-adjust:100%;">
+<div style="display:none; max-height:0; overflow:hidden; opacity:0; font-size:1px; line-height:1px; color:#f5f7fa;">You have 30 days to sign in and keep your account and bookings.</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f5f7fa;">
+  <tr>
+    <td align="center" style="padding:24px 12px;">
+      <table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px; max-width:600px; background-color:#ffffff; border-radius:8px;">
+        <tr>
+          <td class="px" style="padding:28px 32px 8px 32px; font-family:Arial,Helvetica,sans-serif; font-size:20px; font-weight:bold; color:#1e3a5f;">
+            Solri
+          </td>
+        </tr>
+        <tr>
+          <td class="px" style="padding:12px 32px 0 32px; font-family:Arial,Helvetica,sans-serif; font-size:24px; font-weight:bold; line-height:30px; color:#1f2937;">
+            Your account will be deleted in 30 days
+          </td>
+        </tr>
+        <tr>
+          <td class="px" style="padding:16px 32px; font-family:Arial,Helvetica,sans-serif; font-size:16px; line-height:24px; color:#4b5563;">
+            <p style="margin:0 0 16px 0;">Hello,</p>
+            <p style="margin:0 0 16px 0;">We noticed you have not signed in to Solri for a while. To protect inactive accounts, we will permanently delete accounts that remain inactive. If nothing changes, your account and saved details will be removed on <strong style="color:#1f2937;">November 9, 2026</strong>.</p>
+            <p style="margin:0 0 16px 0;">Your upcoming bookings are not affected until that date, but they cannot be changed once the account is deleted.</p>
+            <p style="margin:0;">Keep your account by signing in before the deadline. That is all it takes.</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="px" align="center" style="padding:8px 32px 28px 32px;">
+            <table role="presentation" class="btn" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td align="center" style="background-color:#1e3a5f; border-radius:6px;">
+                  <a href="https://solri.io/keep-account" style="display:inline-block; padding:14px 28px; font-family:Arial,Helvetica,sans-serif; font-size:16px; font-weight:bold; color:#ffffff; text-decoration:none;">Keep my account</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td class="px" style="padding:0 32px 28px 32px; font-family:Arial,Helvetica,sans-serif; font-size:14px; line-height:22px; color:#4b5563; border-top:1px solid #e5e7eb;">
+            <p style="margin:20px 0 0 0;">Want to leave? You do not need to do anything. If you have questions, reply to this email or visit <a href="https://solri.io/help" style="color:#1e3a5f;">our help center</a>.</p>
+          </td>
+        </tr>
+      </table>
+      <table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px; max-width:600px;">
+        <tr>
+          <td align="center" style="padding:20px 16px; font-family:Arial,Helvetica,sans-serif; font-size:12px; line-height:18px; color:#9aa5b1;">
+            You are receiving this email because you have a Solri account.<br>
+            <a href="https://solri.io/privacy" style="color:#9aa5b1;">Privacy policy</a> &nbsp;|&nbsp; <a href="https://solri.io/account/notifications" style="color:#9aa5b1;">Notification settings</a><br>
+            &copy; 2026 Solri
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+</body>
+</html>

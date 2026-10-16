@@ -1,0 +1,540 @@
+From: newsletter@raw.githubusercontent.com
+Subject: Your Newsletter or Organization Name Goes Here
+X-Source-URL: =?utf-8?q?https=3A//raw=2Egithubusercontent=2Ecom/yellowbrim/n?=
+ =?utf-8?q?ewsletter-guide-templates/1d0c7547b48af3aa5f9c580fba242ec8d0814e2?=
+ =?utf-8?q?c/single-column-editorial=2Ehtml?=
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<!DOCTYPE html>
+<html lang=3D"en" xmlns=3D"http://www.w3.org/1999/xhtml" xmlns:v=3D"urn:schem=
+as-microsoft-com:vml" xmlns:o=3D"urn:schemas-microsoft-com:office:office">
+<head>
+    <meta charset=3D"utf-8">
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width">
+    <meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge">
+    <meta name=3D"x-apple-disable-message-reformatting">
+    <title>Your Newsletter or Organization Name Goes Here</title> <!-- ### th=
+is shows up in the browser as the title of the page and not in the email itse=
+lf. -->
+    <!-- Web Font / @font-face : BEGIN -->
+    <!-- NOTE: If you don't want to use a web font you can remove lines 10 - =
+27 -->
+
+    <!-- Desktop Outlook does not support web fonts and will default to Times=
+ New Roman. Specify what font [not a web font] you want Outlook to use as a f=
+allback font. -->
+    <!--[if mso]>
+        <style>
+            * {
+                font-family: sans-serif !important;
+            }
+        </style>
+    <![endif]-->
+
+    <!-- Beyond Outlook, other email clients will either dispaly your web fon=
+t, or they will display a fallback font. Read more here on what email clients=
+ support web fonts and which will default to fallback fonts here: http://styl=
+ecampaign.com/blog/2015/02/webfont-support-in-email/ -->
+    <!--[if !mso]><!-->
+    <!-- insert web font reference, eg: <link href=3D'https://fonts.googleapi=
+s.com/css?family=3DRoboto:400,700' rel=3D'stylesheet' type=3D'text/css'> -->
+    <!--<![endif]-->
+
+    <!-- Web Font / @font-face : END -->
+
+    <!-- CSS Reset : BEGIN -->
+    <style>
+        /* What it does: Remove spaces around the email design added by some =
+email clients. */
+        /* Beware: It can remove the padding / margin and add a background co=
+lor to the compose a reply window. */
+        html,
+        body {
+            margin: 0 auto !important;
+            padding: 0 !important;
+            height: 100% !important;
+            width: 100% !important;
+        }
+        * {
+            -ms-text-size-adjust: 100%;
+            -webkit-text-size-adjust: 100%;
+        }
+        div[style*=3D"margin: 16px 0"] {
+            margin: 0 !important;
+        }
+        table,
+        td {
+            mso-table-lspace: 0pt !important;
+            mso-table-rspace: 0pt !important;
+        }
+        /* What it does: Fixes webkit padding issue. Fix for Yahoo mail table=
+ alignment bug. Applies table-layout to the first 2 tables then removes for a=
+nything nested deeper. */
+        table {
+            border-spacing: 0 !important;
+            border-collapse: collapse !important;
+            table-layout: fixed !important;
+            margin: 0 auto !important;
+        }
+        table table table {
+            table-layout: auto;
+        }
+        img {
+            -ms-interpolation-mode:bicubic;
+        }
+        a {
+            text-decoration: none;
+            color:#c70820 !important;
+            /* font-weight: bold; */
+            /* text-decoration: underline; */
+        }
+        *[x-apple-data-detectors],  /* iOS */
+        .unstyle-auto-detected-links *,
+        .aBn {
+            border-bottom: 0 !important;
+            cursor: default !important;
+            color: inherit !important;
+            text-decoration: none !important;
+            font-size: inherit !important;
+            font-family: inherit !important;
+            font-weight: inherit !important;
+            line-height: inherit !important;
+        }
+        .im {
+            color: inherit !important;
+        }
+        .a6S {
+            display: none !important;
+            opacity: 0.01 !important;
+        }
+        img.g-img + div {
+            display: none !important;
+            max-width:100% !important;
+      			height:auto !important;
+        }
+        /* What it does: Removes right gutter in Gmail iOS app: https://githu=
+b.com/TedGoas/Cerberus/issues/89  */
+        /* Create one of these media queries for each additional viewport siz=
+e you'd like to fix */
+        /* iPhone 4, 4S, 5, 5S, 5C, and 5SE */
+        @media only screen and (min-device-width: 320px) and (max-device-widt=
+h: 374px) {
+            u ~ div .email-container {
+                min-width: 320px !important;
+            }
+        }
+        /* iPhone 6, 6S, 7, 8, and X */
+        @media only screen and (min-device-width: 375px) and (max-device-widt=
+h: 413px) {
+            u ~ div .email-container {
+                min-width: 375px !important;
+            }
+        }
+        /* iPhone 6+, 7+, and 8+ */
+        @media only screen and (min-device-width: 414px) {
+            u ~ div .email-container {
+                min-width: 414px !important;
+            }
+        }
+    </style>
+    <!-- CSS Reset : END -->
+	<!-- Reset list spacing because Outlook ignores much of our inline CSS. Belo=
+w are outlook specific styles-->
+	<!--[if mso]>
+	<style type=3D"text/css">
+		ul,
+		ol {
+			margin: 0 !important;
+		}
+		li {
+			margin-left: 30px !important;
+		}
+		li.list-item-first {
+			margin-top: 0 !important;
+		}
+		li.list-item-last {
+			margin-bottom: 10px !important;
+		}
+	</style>
+	<![endif]-->
+
+<!-- Progressive Enhancements : BEGIN -->
+    <style>
+	    /* What it does: Hover styles for buttons */
+	    .button-td,
+	    .button-a {
+	        transition: all 100ms ease-in;
+	    }
+	    .button-td-primary:hover,
+	    .button-a-primary:hover {
+	        background: #555555 !important;
+	        border-color: #555555 !important;
+	    }
+	    /* Media Queries */
+	    @media screen and (max-width: 480px) {
+	        /* What it does: Forces elements to resize to the full width of thei=
+r container. Useful for resizing images beyond their max-width. */
+	        .fluid {
+	            width: 100% !important;
+	            max-width: 100% !important;
+	            height: auto !important;
+	            margin-left: auto !important;
+	            margin-right: auto !important;
+	        }
+	        /* What it does: Forces table cells into full-width rows. */
+	        .stack-column,
+	        .stack-column-center {
+	            display: block !important;
+	            width: 100% !important;
+	            max-width: 100% !important;
+	            direction: ltr !important;
+	        }
+	        /* And center justify these ones. */
+	        .stack-column-center {
+	            text-align: center !important;
+	        }
+	        /* What it does: Generic utility class for centering. Useful for ima=
+ges, buttons, and nested tables. */
+	        .center-on-narrow {
+	            text-align: center !important;
+	            display: block !important;
+	            margin-left: auto !important;
+	            margin-right: auto !important;
+	            float: none !important;
+	        }
+	        table.center-on-narrow {
+	            display: inline-block !important;
+	        }
+	        /* What it does: Adjust typography on small screens to improve reada=
+bility */
+	        .email-container p {
+	            font-size: 17px !important;
+	        }
+	    }
+    </style>
+<!-- Progressive Enhancements : END -->
+
+    <!-- What it does: Makes background images in 72ppi Outlook render at cor=
+rect size. -->
+    <!--[if gte mso 9]>
+    <xml>
+        <o:OfficeDocumentSettings>
+            <o:AllowPNG/>
+            <o:PixelsPerInch>96</o:PixelsPerInch>
+        </o:OfficeDocumentSettings>
+    </xml>
+    <![endif]-->
+
+</head>
+<body width=3D"100%" style=3D"margin: 0; padding: 0 !important; mso-line-heig=
+ht-rule: exactly; background-color: #FFFFFF;">
+  <!-- ### update your background color in ln 218, 220 and 222 all with the s=
+ame color -->
+  <center style=3D"width: 100%; background-color: #FFFFFF;">
+    <!--[if mso | IE]>
+    <table role=3D"presentation" border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" width=3D"100%" style=3D"background-color: #ffffff;">
+    <tr>
+    <td>
+    <![endif]-->
+
+<!-- Visually Hidden Preheader Text : BEGIN -->
+      <div style=3D"display: none; font-size: 1px; line-height: 1px; max-heig=
+ht: 0px; max-width: 0px; opacity: 0; overflow: hidden; mso-hide: all; font-fa=
+mily: Helvetica, sans-serif;">
+          ### (Optional) This text will appear in the inbox preview, but not =
+the email body. It can be used to supplement the email subject line or even s=
+ummarize the email's contents. Extended text preheaders (~490 characters) see=
+ms like a better UX for anyone using a screenreader or voice-command apps lik=
+e Siri to dictate the contents of an email. If this text is not included, ema=
+il clients will automatically populate it using the text (including image alt=
+ text) at the start of the email's body.
+      </div>
+<!-- Visually Hidden Preheader Text : END -->
+
+      <!-- Create white space after the desired preview text so email clients=
+ don=E2=80=99t pull other distracting text into the inbox preview. Extend as =
+necessary. -->
+<!-- Preview Text Spacing Hack : BEGIN -->
+      <div style=3D"display: none; font-size: 1px; line-height: 1px; max-heig=
+ht: 0px; max-width: 0px; opacity: 0; overflow: hidden; mso-hide: all; font-fa=
+mily: Helvetica, sans-serif;">
+        &zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nb=
+sp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&z=
+wnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;
+      </div>
+<!-- Preview Text Spacing Hack : END -->
+
+      <div style=3D"max-width: 680px; margin: 0 auto;" class=3D"email-contain=
+er">
+          <!--[if mso]>
+          <table align=3D"center" role=3D"presentation" cellspacing=3D"0" cel=
+lpadding=3D"0" border=3D"0" width=3D"680">
+          <tr>
+          <td>
+          <![endif]-->
+
+<!-- Email Body : BEGIN -->
+  	        <table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" b=
+order=3D"0" width=3D"100%" style=3D"margin: 0 auto; background-color: #FFFFFF=
+;" bgcolor=3D=E2=80=9D#FFFFFF=E2=80=9D>
+              <!-- if you want the 680 pixels to have a differen background c=
+olor from the rest of your surrounding template, specify that color in ln 248=
+. NOTE: more on coding background colors here: https://litmus.com/blog/backgr=
+ound-colors-html-email -->
+<!-- Email Header : BEGIN -->
+  	            <tr>
+  	                <td style=3D"padding: 20px 0; text-align: center">
+  	                    <img src=3D"https://via.placeholder.com/300x250" width=
+=3D"200" height=3D"" alt=3D"alt_text" border=3D"0" style=3D"height: auto; bac=
+kground: #ffffff; font-family: Helvetica, sans-serif; font-size: 15px; line-h=
+eight: 15px; color: #555555;">
+                        <!-- ### update with a link to a of your logo in line=
+ 251. NOTE: it's best to leave the height blank in the code so your image is =
+not smooshed weirdly. you need to specify width AND use the full source URL f=
+or your image e.g. https://yourlogourl.com -->
+                        <p style=3D"margin: 0 0 10px;font-family: Helvetica, =
+sans-serif; color:#cccccc; padding-top:2px;font-size:12px;">### Byline or New=
+sletter Name or Date</p>
+  	                </td>
+  	            </tr>
+<!-- Email Header : END -->
+
+<!-- 1 Column Intro Text : BEGIN -->
+                <tr>
+                    <td style=3D"background-color: #ffffff;">
+                        <table role=3D"presentation" cellspacing=3D"0" cellpa=
+dding=3D"0" border=3D"0" width=3D"100%">
+                            <tr>
+                                <td style=3D"padding: 20px; font-family: Helv=
+etica, sans-serif; font-size: 15px; line-height: 20px; color: #555555;">
+                                    <p style=3D"margin: 0 0 10px;">Intro text=
+ goes here.Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce at =
+tortor sit amet nulla suscipit cursus ac ac diam. Etiam in fringilla diam, eu=
+ sollicitudin dolor. Donec molestie eget leo vel placerat. Donec venenatis du=
+i id tempor congue. Proin ut posuere ante. Vivamus luctus et arcu sit amet ph=
+aretra. In hac habitasse platea dictumst. Nam facilisis neque at dapibus elei=
+fend. Ut tincidunt malesuada sem ac mollis.</p>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+<!-- 1 Column Intro Text : END -->
+
+<!--First Divider-->
+                <tr>
+                  <td style=3D"background-color: #ffffff;padding-top:0px !imp=
+ortant;">
+                      <table role=3D"presentation" cellspacing=3D"0" cellpadd=
+ing=3D"0" border=3D"0" width=3D"100%">
+                          <tr>
+                              <td style=3D"padding-right: 0px; padding-left: =
+0px;padding-top: 0px; padding-bottom:10px; font-size: 14px; line-height: 1px;=
+ color: #cccccc;">
+                                  <p style=3D"border-top:solid 1px #cccccc;fo=
+nt-size:1;margin:0px;">
+                                  </p>
+                              </td>
+                          </tr>
+                      </table>
+                  </td>
+                </tr>
+<!--First Divider-->
+
+
+<!-- 1 Column Intro Text : BEGIN -->
+                <tr>
+                    <td style=3D"background-color: #ffffff;">
+                        <table role=3D"presentation" cellspacing=3D"0" cellpa=
+dding=3D"0" border=3D"0" width=3D"100%">
+                            <tr>
+                                <td style=3D"padding: 20px; font-family: Helv=
+etica, sans-serif; font-size: 15px; line-height: 20px; color: #555555;">
+                                  <span style=3D"color:#ffffff; background-co=
+lor:#c70820;">&nbsp;&nbsp;Section Example&nbsp;&nbsp;</span>
+                                  <br><br>
+                                  <h1 style=3D"margin: 0 0 10px; font-size: 2=
+5px; line-height: 30px; color: #333333; font-weight: normal;">Title</h1>
+                                  <p style=3D"margin: 0 0 10px;">Maecenas sed=
+ ante pellentesque, posuere leo id, eleifend dolor. Class aptent taciti socio=
+squ ad litora torquent per conubia nostra, per inceptos himenaeos. Praesent l=
+aoreet malesuada cursus. Maecenas scelerisque congue eros eu posuere. Praesen=
+t in felis ut velit pretium lobortis rhoncus ut&nbsp;erat.</p>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+<!-- 1 Column Intro Text : END -->
+
+
+<!-- 1 Column Intro Text : BEGIN -->
+                <tr>
+                    <td style=3D"background-color: #ffffff;">
+                        <table role=3D"presentation" cellspacing=3D"0" cellpa=
+dding=3D"0" border=3D"0" width=3D"100%">
+                            <tr>
+                                <td style=3D"padding: 20px; font-family: Helv=
+etica, sans-serif; font-size: 15px; line-height: 20px; color: #555555;">
+                                    <span style=3D"color:#ffffff; background-=
+color:#c70820;display:block">&nbsp;&nbsp;Section Example Block&nbsp;&nbsp;</s=
+pan>
+                                    <!-- see style display block if you want =
+the highlight to strech across the column and omit that if you want it highli=
+ght the words similar to above in ln -->
+                                    <br>
+                                    <h1 style=3D"margin: 0 0 10px; font-size:=
+ 25px; line-height: 30px; color: #333333; font-weight: normal;">Title</h1>
+                                    <p style=3D"margin: 0 0 10px;">Maecenas s=
+ed ante pellentesque, posuere leo id, eleifend dolor. Class aptent taciti soc=
+iosqu ad litora torquent per conubia nostra, <a href=3D"">example link</a> pe=
+r inceptos himenaeos. Praesent laoreet malesuada cursus. Maecenas scelerisque=
+ congue eros eu posuere. Praesent in felis ut velit pretium lobortis rhoncus =
+ut&nbsp;erat.</p>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+<!-- 1 Column Intro Text : END -->
+
+
+<!-- Image, Flush : BEGIN -->
+                <tr>
+                    <td style=3D"background-color: #ffffff;padding-bottom:0px=
+;">
+                        <img src=3D"https://via.placeholder.com/1360x600" wid=
+th=3D"680" height=3D"" alt=3D"alt_text" border=3D"0" style=3D"width: 100%; ma=
+x-width: 680px; height: auto; background: #dddddd; font-family: Helvetica, sa=
+ns-serif; font-size: 15px; line-height: 15px; color: #555555; margin: auto;" =
+class=3D"fluid g-img">
+                        <p style=3D"font-size:12px; color:#cccccc;padding-lef=
+t:10px;">Image Caption / Source</p>
+                    </td>
+                </tr>
+<!--  Image, Flush : END -->
+
+<!-- 1 Column Intro Text 10px padding not 20 like the others: BEGIN -->
+                <tr>
+                    <td style=3D"background-color: #ffffff;">
+                        <table role=3D"presentation" cellspacing=3D"0" cellpa=
+dding=3D"0" border=3D"0" width=3D"100%">
+                            <tr>
+                                <td style=3D"padding-left: 10px; padding-righ=
+t:10px; padding-top:0px; padding-bottom:10px; font-family: Helvetica, sans-se=
+rif; font-size: 15px; line-height: 20px; color: #555555;">
+                                    <p style=3D"margin: 0 0 10px;">Maecenas s=
+ed ante pellentesque, posuere leo id, eleifend dolor. Class aptent taciti soc=
+iosqu ad litora torquent per conubia nostra, <a href=3D"">example link</a> pe=
+r inceptos himenaeos. Praesent laoreet malesuada cursus. Maecenas scelerisque=
+ congue eros eu posuere. Praesent in felis ut velit pretium lobortis rhoncus =
+ut&nbsp;erat.</p>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+<!-- 1 Column Intro Text : END -->
+
+<!-- + Button : BEGIN -->
+               <tr>
+                   <td style=3D"background-color: #ffffff;">
+                       <table role=3D"presentation" cellspacing=3D"0" cellpad=
+ding=3D"0" border=3D"0" width=3D"100%">
+
+                           <tr>
+                               <td style=3D"padding: 0 20px 20px;">
+                                   <!-- Button : BEGIN -->
+                                   <table align=3D"center" role=3D"presentati=
+on" cellspacing=3D"0" cellpadding=3D"0" border=3D"0" style=3D"margin: auto;">
+                                       <tr>
+                                           <td class=3D"button-td button-td-p=
+rimary" style=3D"border-radius: 4px; background: #c70820;">
+                                              <a class=3D"button-a button-a-p=
+rimary" href=3D"https://google.com/" style=3D"background: #c70820; border: 1p=
+x solid #cccccc; font-family: sans-serif; font-size: 15px; line-height: 15px;=
+ text-decoration: none; padding: 13px 17px; color: #ffffff !important; displa=
+y: block; border-radius: 2px;">Read More</a>
+                                           </td>
+                                       </tr>
+                                   </table>
+                                   <!-- Button : END -->
+                               </td>
+                           </tr>
+
+                       </table>
+                   </td>
+               </tr>
+<!--  Button : END -->
+
+<!--Second Divider-->
+                <tr>
+                  <td style=3D"background-color: #ffffff;padding-top:0px !imp=
+ortant;">
+                      <table role=3D"presentation" cellspacing=3D"0" cellpadd=
+ing=3D"0" border=3D"0" width=3D"100%">
+                          <tr>
+                              <td style=3D"padding-right: 0px; padding-left: =
+0px;padding-top: 0px; padding-bottom:10px; font-size: 14px; line-height: 1px;=
+ color: #cccccc;">
+                                  <p style=3D"border-top:solid 1px #cccccc;fo=
+nt-size:1;margin:0px;">
+                                  </p>
+                              </td>
+                          </tr>
+                      </table>
+                  </td>
+                </tr>
+<!-- Second Divider-->
+
+
+
+<!-- Clear Spacer : BEGIN -->
+                <tr>
+                    <td aria-hidden=3D"true" height=3D"40" style=3D"font-size=
+: 0px; line-height: 0px;">
+                        &nbsp;
+                    </td>
+                </tr>
+<!-- Clear Spacer : END -->
+
+
+            </table>
+<!-- Email Body : END -->
+
+<!-- Email Footer : BEGIN -->
+            <table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" =
+border=3D"0" width=3D"100%" style=3D"max-width: 680px;">
+                <tr>
+                    <td style=3D"padding: 20px; font-family: Helvetica, sans-=
+serif; font-size: 12px; line-height: 15px; text-align: center; color: #000000=
+;">
+                        <br><br>
+		                ###Company Name<br><span class=3D"unstyle-auto-detected-lin=
+ks">###123 Fake Street, SpringField, OR, 97477 US<br>(123) 456-7890</span>
+                        <br><br>
+                        <a href=3D"###" style=3D"color: #000000; text-decorat=
+ion: underline;">unsubscribe</unsubscribe>
+                    </td>
+                </tr>
+            </table>
+<!-- Email Footer : END -->
+
+            <!--[if mso]>
+            </td>
+            </tr>
+            </table>
+            <![endif]-->
+        </div>
+
+    <!--[if mso | IE]>
+    </td>
+    </tr>
+    </table>
+    <![endif]-->
+    </center>
+</body>
+</html>

@@ -1,0 +1,158 @@
+From: EcoNest <hello@econest.store>
+To: jamie.carter@example.com
+Subject: Autumn at EcoNest: new refills, bamboo basics and how to start composting
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EcoNest October Newsletter</title>
+<style>
+  body { margin:0; padding:0; background-color:#F3EEE0; font-family: Georgia, 'Times New Roman', serif; color:#2B2B2B; }
+  a { color:#2F5D50; }
+  .wrapper { width:100%; background-color:#F3EEE0; padding:24px 0; }
+  .container { width:600px; max-width:100%; margin:0 auto; background-color:#FBF8EF; }
+  .sans { font-family: Helvetica, Arial, sans-serif; }
+  .btn { display:inline-block; background-color:#2F5D50; color:#FBF8EF !important; text-decoration:none; padding:14px 28px; font-family:Helvetica, Arial, sans-serif; font-size:15px; font-weight:bold; border-radius:4px; }
+  .btn-outline { display:inline-block; border:2px solid #2F5D50; color:#2F5D50 !important; text-decoration:none; padding:10px 22px; font-family:Helvetica, Arial, sans-serif; font-size:14px; font-weight:bold; border-radius:4px; }
+  @media only screen and (max-width:620px) {
+    .container { width:100% !important; }
+    .col { display:block !important; width:100% !important; padding:0 0 24px 0 !important; }
+    .hero-title { font-size:30px !important; line-height:36px !important; }
+    .pad { padding-left:20px !important; padding-right:20px !important; }
+  }
+</style>
+</head>
+<body>
+<div style="display:none;max-height:0;overflow:hidden;color:#F3EEE0;">New refill pouches, plastic-free kitchen picks and a beginner's guide to composting.</div>
+<table role="presentation" class="wrapper" width="100%" cellpadding="0" cellspacing="0" border="0">
+<tr><td align="center">
+<table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" border="0">
+
+  <!-- Header -->
+  <tr>
+    <td align="center" style="padding:28px 30px 20px 30px;background-color:#FBF8EF;">
+      <a href="https://econest.store" style="text-decoration:none;">
+        <span class="sans" style="font-size:26px;font-weight:bold;letter-spacing:3px;color:#2F5D50;">ECO<span style="font-weight:normal;">NEST</span></span>
+      </a>
+      <div class="sans" style="font-size:12px;letter-spacing:2px;color:#7A7A6B;margin-top:6px;text-transform:uppercase;">Live lighter. Live well.</div>
+    </td>
+  </tr>
+
+  <!-- Hero -->
+  <tr>
+    <td align="center" style="background-color:#2F5D50;padding:56px 40px;" class="pad">
+      <div class="sans" style="font-size:12px;letter-spacing:3px;color:#CFE0D3;text-transform:uppercase;margin-bottom:14px;">The October Edit</div>
+      <h1 class="hero-title" style="margin:0 0 16px 0;font-size:40px;line-height:46px;font-weight:normal;color:#FBF8EF;">A home with less waste,<br>and more warmth</h1>
+      <p class="sans" style="margin:0 0 28px 0;font-size:16px;line-height:24px;color:#E4EDE4;">Swap a few everyday items this autumn and keep hundreds of single-use plastics out of the bin.</p>
+      <a href="https://econest.store/collections/autumn-edit?utm_source=newsletter&utm_medium=email&utm_campaign=oct2026" class="btn" style="background-color:#F3EEE0;color:#2F5D50 !important;">Shop the Autumn Edit</a>
+    </td>
+  </tr>
+
+  <!-- Intro -->
+  <tr>
+    <td class="pad" style="padding:40px 40px 10px 40px;">
+      <h2 style="margin:0 0 12px 0;font-size:24px;font-weight:normal;color:#2F5D50;">Hi Jamie,</h2>
+      <p class="sans" style="margin:0;font-size:15px;line-height:24px;color:#444;">The days are getting shorter and the kitchen is getting busier. Here are three of our most-loved zero-waste picks this month, plus a simple way to turn your food scraps into something useful.</p>
+    </td>
+  </tr>
+
+  <!-- Products -->
+  <tr>
+    <td class="pad" style="padding:24px 40px 10px 40px;">
+      <div class="sans" style="font-size:12px;letter-spacing:2px;color:#7A7A6B;text-transform:uppercase;border-bottom:1px solid #DDD6C0;padding-bottom:10px;margin-bottom:20px;">Featured this month</div>
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+          <td class="col" width="33%" valign="top" style="padding-right:10px;">
+            <a href="https://econest.store/products/bamboo-dish-brush"><img src="https://econest.store/cdn/email/bamboo-dish-brush.jpg" alt="Bamboo dish brush" width="160" style="display:block;width:100%;height:auto;border-radius:4px;background-color:#E6E0CC;"></a>
+            <div style="font-size:16px;margin:12px 0 4px 0;color:#2B2B2B;">Bamboo Dish Brush</div>
+            <div class="sans" style="font-size:13px;color:#7A7A6B;margin-bottom:6px;">Replaceable head</div>
+            <div class="sans" style="font-size:16px;font-weight:bold;color:#2F5D50;margin-bottom:12px;">$9.50</div>
+            <a href="https://econest.store/products/bamboo-dish-brush" class="btn-outline">Shop</a>
+          </td>
+          <td class="col" width="33%" valign="top" style="padding:0 5px;">
+            <a href="https://econest.store/products/beeswax-wraps"><img src="https://econest.store/cdn/email/beeswax-wraps.jpg" alt="Set of three beeswax food wraps" width="160" style="display:block;width:100%;height:auto;border-radius:4px;background-color:#E6E0CC;"></a>
+            <div style="font-size:16px;margin:12px 0 4px 0;color:#2B2B2B;">Beeswax Wraps, Set of 3</div>
+            <div class="sans" style="font-size:13px;color:#7A7A6B;margin-bottom:6px;">Reusable for a year</div>
+            <div class="sans" style="font-size:16px;font-weight:bold;color:#2F5D50;margin-bottom:12px;">$18.00</div>
+            <a href="https://econest.store/products/beeswax-wraps" class="btn-outline">Shop</a>
+          </td>
+          <td class="col" width="33%" valign="top" style="padding-left:10px;">
+            <a href="https://econest.store/products/steel-lunch-tin"><img src="https://econest.store/cdn/email/steel-lunch-tin.jpg" alt="Stainless steel lunch tin" width="160" style="display:block;width:100%;height:auto;border-radius:4px;background-color:#E6E0CC;"></a>
+            <div style="font-size:16px;margin:12px 0 4px 0;color:#2B2B2B;">Steel Lunch Tin</div>
+            <div class="sans" style="font-size:13px;color:#7A7A6B;margin-bottom:6px;">Leak-resistant, 2 tiers</div>
+            <div class="sans" style="font-size:16px;font-weight:bold;color:#2F5D50;margin-bottom:12px;">$32.00</div>
+            <a href="https://econest.store/products/steel-lunch-tin" class="btn-outline">Shop</a>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+
+  <!-- Blog teaser -->
+  <tr>
+    <td class="pad" style="padding:30px 40px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#EAE3CF;border-radius:6px;">
+        <tr>
+          <td style="padding:32px;">
+            <div class="sans" style="font-size:12px;letter-spacing:2px;color:#2F5D50;text-transform:uppercase;margin-bottom:10px;">From the EcoNest Journal</div>
+            <h2 style="margin:0 0 12px 0;font-size:26px;line-height:32px;font-weight:normal;color:#2B2B2B;">How to start composting</h2>
+            <p class="sans" style="margin:0 0 20px 0;font-size:15px;line-height:24px;color:#444;">No garden? No problem. Whether you have a balcony bin or a backyard heap, all you need is a good mix of greens, browns and a little patience. We break down what to add, what to skip and how to avoid the dreaded smell.</p>
+            <a href="https://econest.store/blogs/journal/how-to-start-composting" class="btn">Read the guide</a>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+
+  <!-- Testimonial -->
+  <tr>
+    <td class="pad" align="center" style="padding:10px 50px 36px 50px;">
+      <div style="font-size:48px;line-height:40px;color:#2F5D50;">&ldquo;</div>
+      <p style="margin:0 0 16px 0;font-size:19px;line-height:30px;font-style:italic;color:#2B2B2B;">I replaced my whole kitchen routine with EcoNest basics in one weekend. Everything feels better made, and our weekly trash has shrunk to half a bag.</p>
+      <div class="sans" style="font-size:14px;color:#2F5D50;font-weight:bold;">Priya M.</div>
+      <div class="sans" style="font-size:12px;color:#7A7A6B;">Verified customer, Portland OR</div>
+      <div style="font-size:18px;color:#C99A2E;margin-top:8px;letter-spacing:2px;">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+    </td>
+  </tr>
+
+  <!-- Social -->
+  <tr>
+    <td align="center" style="background-color:#2F5D50;padding:30px 30px 10px 30px;">
+      <div class="sans" style="font-size:13px;letter-spacing:2px;color:#CFE0D3;text-transform:uppercase;margin-bottom:16px;">Follow along</div>
+      <table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center">
+        <tr>
+          <td style="padding:0 6px;"><a href="https://instagram.com/econest.store" style="display:inline-block;width:40px;height:40px;line-height:40px;border-radius:20px;background-color:#F3EEE0;color:#2F5D50;text-align:center;text-decoration:none;font-family:Helvetica,Arial,sans-serif;font-weight:bold;font-size:16px;" title="Instagram">Ig</a></td>
+          <td style="padding:0 6px;"><a href="https://facebook.com/econeststore" style="display:inline-block;width:40px;height:40px;line-height:40px;border-radius:20px;background-color:#F3EEE0;color:#2F5D50;text-align:center;text-decoration:none;font-family:Helvetica,Arial,sans-serif;font-weight:bold;font-size:18px;" title="Facebook">f</a></td>
+          <td style="padding:0 6px;"><a href="https://pinterest.com/econeststore" style="display:inline-block;width:40px;height:40px;line-height:40px;border-radius:20px;background-color:#F3EEE0;color:#2F5D50;text-align:center;text-decoration:none;font-family:Helvetica,Arial,sans-serif;font-weight:bold;font-size:18px;" title="Pinterest">P</a></td>
+          <td style="padding:0 6px;"><a href="https://youtube.com/@econeststore" style="display:inline-block;width:40px;height:40px;line-height:40px;border-radius:20px;background-color:#F3EEE0;color:#2F5D50;text-align:center;text-decoration:none;font-family:Helvetica,Arial,sans-serif;font-weight:bold;font-size:14px;" title="YouTube">&#9654;</a></td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+
+  <!-- Footer -->
+  <tr>
+    <td align="center" style="background-color:#2F5D50;padding:20px 40px 36px 40px;">
+      <p class="sans" style="margin:0 0 10px 0;font-size:13px;line-height:20px;color:#CFE0D3;">EcoNest Home Goods, 418 Alder Street, Suite 2, Portland, OR 97205, USA</p>
+      <p class="sans" style="margin:0 0 10px 0;font-size:12px;line-height:20px;color:#A9C3B3;">You are receiving this email because you signed up at econest.store.</p>
+      <p class="sans" style="margin:0;font-size:12px;line-height:20px;color:#A9C3B3;">
+        <a href="https://econest.store/account/preferences" style="color:#F3EEE0;text-decoration:underline;">Manage preferences</a>
+        &nbsp;|&nbsp;
+        <a href="https://econest.store/unsubscribe?u=jamie.carter%40example.com" style="color:#F3EEE0;text-decoration:underline;">Unsubscribe</a>
+        &nbsp;|&nbsp;
+        <a href="https://econest.store/privacy" style="color:#F3EEE0;text-decoration:underline;">Privacy</a>
+      </p>
+    </td>
+  </tr>
+
+</table>
+</td></tr>
+</table>
+</body>
+</html>

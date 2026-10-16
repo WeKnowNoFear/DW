@@ -1,0 +1,147 @@
+From: Founder <james@notably.so>
+To: earlyuser@example.com
+Subject: let's chat
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset=3D"utf-8">
+  <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1.=
+0">
+  <title>Chat</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, =
+Arial, sans-serif;
+      background-color: #fafafa;
+      color: #333;
+    }
+    .container {
+      max-width: 500px;
+      margin: 0 auto;
+      padding: 40px 20px;
+      background-color: #ffffff;
+    }
+    .logo {
+      font-size: 16px;
+      font-weight: 600;
+      color: #000;
+      margin-bottom: 40px;
+      letter-spacing: -0.5px;
+    }
+    .greeting {
+      font-size: 24px;
+      font-weight: 600;
+      line-height: 1.3;
+      color: #000;
+      margin-bottom: 20px;
+    }
+    .body-text {
+      font-size: 16px;
+      line-height: 1.6;
+      color: #555;
+      margin: 20px 0;
+    }
+    .link-button {
+      display: inline-block;
+      background-color: #000;
+      color: #fff;
+      padding: 12px 24px;
+      text-decoration: none;
+      border-radius: 4px;
+      font-weight: 500;
+      font-size: 14px;
+      margin: 30px 0;
+    }
+    .link-button:hover {
+      background-color: #222;
+    }
+    .signature {
+      margin-top: 40px;
+      padding-top: 30px;
+      border-top: 1px solid #e0e0e0;
+    }
+    .signature-name {
+      font-weight: 600;
+      color: #000;
+      font-size: 14px;
+      margin-bottom: 4px;
+    }
+    .signature-title {
+      font-size: 13px;
+      color: #888;
+    }
+    .footer {
+      margin-top: 40px;
+      font-size: 12px;
+      color: #999;
+    }
+  </style>
+</head>
+<body>
+  <div class=3D"container">
+    <div class=3D"logo">notably</div>
+
+    <p class=3D"greeting">hey,</p>
+
+    <p class=3D"body-text">
+      I wanted to reach out directly. We've been building Notably for early u=
+sers like you, and I'd love to get your thoughts on what you think could make=
+ it better.
+    </p>
+
+    <p class=3D"body-text">
+      Would you be up for a quick 15-minute call sometime soon? No pressure a=
+t all=E2=80=94just want to hear your experience so far.
+    </p>
+
+    <div style=3D"text-align: center;">
+      <a href=3D"https://u93308061.ct.sendgrid.net/ls/click?upn=3DYf8-R_rPeWK=
+LjHA5Ap-AnetKjywh3-T7SazzIZB_QHUEY2m8L-x8qQf_kGxOAbasZQlmB5ar5mb738bNHu3vYiTh=
+wArpf5xFytB0FSIWJCFVeaR6parKYqhFqXzZXBc8lSwfDD9PX3hLOI06VjBdWxlrKW3ZBrVI26GMs=
+nnqA_nbWUOSkNqF" class=3D"link-button">Pick a time on Calendly</a>
+    </div>
+
+    <p class=3D"body-text">
+      Looking forward to chatting.
+    </p>
+
+    <div class=3D"signature">
+      <div class=3D"signature-name">James Chen</div>
+      <div class=3D"signature-title">Founder, Notably</div>
+    </div>
+
+    <div class=3D"footer">
+      <p>=C2=A9 2026 Notably. Built for thinking clearly.<br>
+      <a href=3D"https://u93308061.ct.sendgrid.net/ls/click?upn=3DLh19BUdgqIy=
+iwpHZdFMLuTY5wOhICgyt20jDcoJyOPbDaDumhMNjz1v8Dmo98VKxu3HSEWOFBGEV55teSMk1MtaC=
+_ewpJ9fBgbLfXjTg8QOYm3-di2ieeXLRWRDgF4R72z9jGvjSnK_Ce5WbLHerM0kxigtddWL34eSm3=
+3Z_ooizDYSSZaPb" style=3D"color: #0066cc; text-decoration: none;">notably.so<=
+/a></p>
+    </div>
+  </div>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" border=3D"0"><tr><td align=3D"center" style=3D"padding:20px;font-family:Ar=
+ial,sans-serif;font-size:11px;line-height:150%;color:#8a8a8a">You received th=
+is email because you subscribed to calendly.<br><a href=3D"https://u93308061.=
+ct.sendgrid.net/ls/click?upn=3D05VQILztOa_bycRMy8WyCPVnkWZFFGLKGRo9v2uvr6GVv5=
+mxMvjZ6Yltx-6045yyDqK8wjhczGeGlcs-hokC2sOAjpye7WQmyTMKGY3RtJu6RJe85U-aIYHMd1m=
+25xMQY7H5mA7uduiFevYQAKmzh9fxSvHvn15rs21s6UJ8Pmoo65Egm9qH" style=3D"color:#8a=
+8a8a">Unsubscribe</a> | <a href=3D"https://u93308061.ct.sendgrid.net/ls/click=
+?upn=3DVI_ILcvKwTH9rxJBH5AD6hh6N6FfZguc4rRJT_Avwv--YWL9NXpkU9vKXfu47hjORvmO8m=
+xUMlORbNLh2erapW_GyxBnc8PigzM31thXi5KZ9HvW9Ux7l_7aa07xKWTCOc6L6__o9mjhXPf_GVy=
+ExuC731WYT-t2mUDPrJlhJMVbBmZy8EGD" style=3D"color:#8a8a8a">Manage preferences=
+</a></td></tr></table><img src=3D"https://u93308061.ct.sendgrid.net/wf/open?u=
+pn=3DfzWCrizLlsYkjAvDxAXu3X_EUpoliuPjJvRRuSAyTCakaLTp1ToQePJ1g9NvRwgsZjXFTACA=
+7xCo5-Zc9hhqTwB-n9IymaY1MRbp8IT56ge2VvkyBTKZ2pM2x4xC7jsz8kOGzRSmG_66HK6_Wq9hy=
+4TqqQwSAVJKCzLthedIhpAzMFuA5UiVYOiScFYEc3S7RZ8dCv-McOcz_ys7F7xtzPE68vhN" widt=
+h=3D"1" height=3D"1" border=3D"0" alt=3D"" style=3D"height:1px !important;wid=
+th:1px !important;border-width:0 !important;margin:0 !important;padding:0 !im=
+portant"></body>
+</html>

@@ -1,0 +1,76 @@
+From: Coinly <hello@coinly.com>
+To: customer@example.com
+Subject: Give $20, get $20 - invite your friends to Coinly
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Give $20, get $20</title>
+<style>
+  body { margin:0; padding:0; background:#f1f5f4; font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif; color:#10231f; }
+  .container { width:560px; max-width:100%; background:#ffffff; border-radius:14px; }
+  h1 { margin:0 0 10px; font-size:32px; line-height:1.2; color:#ffffff; }
+  h2 { margin:0 0 16px; font-size:20px; color:#10231f; }
+  p { margin:0 0 14px; font-size:15px; line-height:1.6; color:#42554f; }
+  .btn { display:inline-block; padding:15px 32px; background:#00c389; color:#04241a !important; text-decoration:none; font-weight:700; font-size:16px; border-radius:10px; }
+  .step td { padding:10px 0; vertical-align:top; font-size:14px; line-height:1.55; color:#42554f; }
+  .step .n { width:44px; }
+  .circle { width:32px; height:32px; line-height:32px; text-align:center; border-radius:16px; background:#e0f8ef; color:#00875e; font-weight:700; font-size:15px; }
+  @media (max-width:580px) { .pad { padding:24px 20px !important; } h1 { font-size:26px !important; } }
+</style>
+</head>
+<body>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#f1f5f4;">
+<tr><td align="center" style="padding:24px 10px;">
+<table class="container" role="presentation" width="560" cellpadding="0" cellspacing="0" border="0">
+
+  <tr><td class="pad" style="padding:26px 36px 18px;">
+    <a href="https://coinly.com" style="text-decoration:none;font-size:22px;font-weight:800;color:#00875e;">coinly</a>
+  </td></tr>
+
+  <tr><td class="pad" align="center" style="background:#0a3d31;padding:40px 36px;border-radius:0;">
+    <div style="font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#7ee8c4;font-weight:700;margin-bottom:10px;">Refer a friend</div>
+    <h1>Give $20, get $20</h1>
+    <p style="color:#c5eadd;font-size:16px;margin-bottom:24px;">Invite a friend to Coinly. When they sign up and make their first deposit, you both get $20.</p>
+    <a class="btn" href="https://coinly.com/refer?code=ALEX20">Invite friends</a>
+  </td></tr>
+
+  <tr><td class="pad" style="padding:30px 36px 8px;">
+    <h2>How it works</h2>
+    <table class="step" role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+      <tr><td class="n"><div class="circle">1</div></td><td><strong style="color:#10231f;">Share your link</strong><br>Send your personal referral link by message, email or social.</td></tr>
+      <tr><td class="n"><div class="circle">2</div></td><td><strong style="color:#10231f;">Your friend joins</strong><br>They open a Coinly account and verify their identity in minutes.</td></tr>
+      <tr><td class="n"><div class="circle">3</div></td><td><strong style="color:#10231f;">You both get $20</strong><br>Once they deposit $50 or more, $20 lands in each of your accounts.</td></tr>
+    </table>
+  </td></tr>
+
+  <tr><td class="pad" style="padding:20px 36px 8px;">
+    <p style="font-size:13px;color:#6a7d77;margin-bottom:8px;">Your personal referral link</p>
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#f1f5f4;border:1px dashed #b7c9c3;border-radius:8px;">
+      <tr><td align="center" style="padding:14px;font-family:Consolas,Menlo,monospace;font-size:15px;">
+        <a href="https://coinly.com/refer?code=ALEX20" style="color:#00875e;text-decoration:none;">coinly.com/refer?code=ALEX20</a>
+      </td></tr>
+    </table>
+  </td></tr>
+
+  <tr><td class="pad" align="center" style="padding:24px 36px 32px;">
+    <a class="btn" href="https://coinly.com/refer?code=ALEX20">Start inviting</a>
+    <p style="font-size:12px;color:#8a9a95;margin:18px 0 0;line-height:1.6;">There is no limit to how many friends you can refer. Rewards are credited within 3 business days after the qualifying deposit. See the <a href="https://coinly.com/legal/referral-terms" style="color:#8a9a95;">referral terms</a>.</p>
+  </td></tr>
+
+  <tr><td class="pad" align="center" style="padding:22px 36px;border-top:1px solid #e3ebe8;font-size:12px;line-height:1.7;color:#8a9a95;">
+    Coinly Financial Inc., 300 Mission Street, San Francisco, CA 94105<br>
+    <a href="https://coinly.com/preferences" style="color:#8a9a95;">Email preferences</a> &middot;
+    <a href="https://coinly.com/unsubscribe" style="color:#8a9a95;">Unsubscribe</a>
+  </td></tr>
+</table>
+</td></tr>
+</table>
+</body>
+</html>

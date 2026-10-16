@@ -1,0 +1,142 @@
+From: Bright Smile Dental <appointments@brightsmiledental.com>
+To: sarah.mitchell@email.com
+Subject: Appointment Reminder - Tuesday, October 14 at 10:30 AM
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset=3D"utf-8">
+    <title>Appointment Reminder</title>
+</head>
+<body style=3D"margin: 0; padding: 0; font-family: 'Segoe UI', Roboto, sans-s=
+erif; background-color: #f5f7fa;">
+    <div style=3D"max-width: 600px; margin: 0 auto; background-color: #ffffff=
+;">
+        <!-- Header -->
+        <div style=3D"background: linear-gradient(135deg, #4facfe 0%, #00f2fe=
+ 100%); padding: 35px 20px; text-align: center;">
+            <h1 style=3D"color: #ffffff; margin: 0; font-size: 28px; font-wei=
+ght: 700;">Bright Smile Dental</h1>
+            <p style=3D"color: #e0f7ff; margin: 5px 0 0 0; font-size: 14px;">=
+Your Dental Health Matters</p>
+        </div>
+
+        <!-- Main Content -->
+        <div style=3D"padding: 40px 30px;">
+            <h2 style=3D"color: #0066cc; font-size: 22px; margin: 0 0 10px 0;=
+">Appointment Reminder</h2>
+            <p style=3D"color: #666; font-size: 13px; margin: 0 0 25px 0;">We=
+ look forward to seeing you soon!</p>
+
+            <!-- Appointment Details Card -->
+            <div style=3D"background: linear-gradient(135deg, #f0f9ff 0%, #e0=
+f7ff 100%); border: 1px solid #b3e5fc; border-radius: 8px; padding: 25px; mar=
+gin: 25px 0;">
+                <h3 style=3D"color: #0066cc; margin: 0 0 20px 0; font-size: 1=
+6px; font-weight: 600;">Your Appointment Details</h3>
+
+                <div style=3D"margin-bottom: 18px;">
+                    <p style=3D"color: #0066cc; margin: 0 0 5px 0; font-weigh=
+t: 600; font-size: 13px;">DATE & TIME</p>
+                    <p style=3D"color: #333; margin: 0; font-size: 16px; font=
+-weight: 500;">Tuesday, October 14, 2026</p>
+                    <p style=3D"color: #333; margin: 5px 0 0 0; font-size: 16=
+px; font-weight: 500;">10:30 AM</p>
+                </div>
+
+                <div style=3D"margin-bottom: 18px;">
+                    <p style=3D"color: #0066cc; margin: 0 0 5px 0; font-weigh=
+t: 600; font-size: 13px;">PROVIDER</p>
+                    <p style=3D"color: #333; margin: 0; font-size: 16px; font=
+-weight: 500;">Dr. Raj Patel, DDS</p>
+                </div>
+
+                <div style=3D"margin-bottom: 18px;">
+                    <p style=3D"color: #0066cc; margin: 0 0 5px 0; font-weigh=
+t: 600; font-size: 13px;">VISIT TYPE</p>
+                    <p style=3D"color: #333; margin: 0; font-size: 16px; font=
+-weight: 500;">Routine Cleaning & Exam</p>
+                </div>
+
+                <div>
+                    <p style=3D"color: #0066cc; margin: 0 0 5px 0; font-weigh=
+t: 600; font-size: 13px;">LOCATION</p>
+                    <p style=3D"color: #333; margin: 0; font-size: 15px;">Bri=
+ght Smile Dental<br>4521 Oak Avenue, Suite 100<br>Portland, OR 97214</p>
+                </div>
+            </div>
+
+            <!-- Reminders -->
+            <div style=3D"background-color: #fffbf0; border-left: 4px solid #=
+ff9800; padding: 15px; margin: 25px 0;">
+                <h3 style=3D"color: #e65100; margin: 0 0 10px 0; font-size: 1=
+4px; font-weight: 600;">Please Remember:</h3>
+                <ul style=3D"color: #333; margin: 0; padding-left: 20px; font=
+-size: 14px;">
+                    <li style=3D"margin-bottom: 6px;">Arrive 10 minutes early=
+ to check in</li>
+                    <li style=3D"margin-bottom: 6px;">Bring your insurance ca=
+rd and photo ID</li>
+                    <li>Inform our staff of any new allergies or medications<=
+/li>
+                </ul>
+            </div>
+
+            <!-- Action Buttons -->
+            <div style=3D"margin: 30px 0; text-align: center;">
+                <a href=3D"https://f81dcdeb2a.r.eu-west-1.d.sendibm5.com/mk/c=
+l/f/-mk2MT3fSUZAMFlg4AscerSS2QBE899EczmW_9nu1nVK9tbnsHhrVLRPdhRLeeA_Z6E9rNWmY=
+BbzKFChddkLCOuNCc-Jn40OI0Xt_yTmWusRt5PZhavqFeqCKeVW75nxUkVfHnvbRi0Z" style=3D=
+"background-color: #00b300; color: #ffffff; padding: 12px 30px; text-decorati=
+on: none; border-radius: 4px; font-weight: 600; display: inline-block; font-s=
+ize: 15px; margin-right: 12px; margin-bottom: 10px;">CONFIRM APPOINTMENT</a>
+                <a href=3D"https://f81dcdeb2a.r.eu-west-1.d.sendibm5.com/mk/c=
+l/f/3foxBq-LJ-eWy1kPr8YPKMMtbsuHtGYyjF7E7jMUfCjoetWWpHpF0aXkdH6lpnqOWsM-0BLif=
+CHkJlzinonNbRkDuOo4aNN5eU1aJgX6mL6BicznHTXIO8qt6P8Ig6IdCB5HH5aDFnDY" style=3D=
+"background-color: #0066cc; color: #ffffff; padding: 12px 30px; text-decorati=
+on: none; border-radius: 4px; font-weight: 600; display: inline-block; font-s=
+ize: 15px; margin-bottom: 10px;">RESCHEDULE</a>
+            </div>
+
+            <p style=3D"color: #666; font-size: 13px; line-height: 1.6; margi=
+n: 25px 0 0 0;">Need to cancel? Call us at <strong>(503) 555-0147</strong> or=
+ reply to this email. We require at least 24 hours notice for cancellations.<=
+/p>
+        </div>
+
+        <!-- Footer -->
+        <div style=3D"background-color: #f5f7fa; padding: 20px 30px; text-ali=
+gn: center; border-top: 1px solid #e0e0e0;">
+            <p style=3D"color: #666; font-size: 13px; margin: 0 0 8px 0;">Bri=
+ght Smile Dental</p>
+            <p style=3D"color: #999; font-size: 12px; margin: 0;">4521 Oak Av=
+enue, Suite 100 | Portland, OR 97214</p>
+            <p style=3D"color: #999; font-size: 12px; margin: 5px 0 0 0;"><a =
+href=3D"tel:+15035550147" style=3D"color: #0066cc; text-decoration: none;">(5=
+03) 555-0147</a> | <a href=3D"https://f81dcdeb2a.r.eu-west-1.d.sendibm5.com/m=
+k/cl/f/KlxZMjaXcCv25SDifS-YElekdZQL0mvPCYeXKchJ4LZ7MWIGi7bFZndg67aj4-C9ONzze4=
+noj4n2geJdvlIKLlTQ25JDDDM0RVuDn9dBDUFahNxXZSBXo96En6BM2tI_tzSWQFt9X6lH" style=
+=3D"color: #0066cc; text-decoration: none;">brightsmiledental.com</a></p>
+        </div>
+    </div>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" border=3D"0"><tr><td align=3D"center" style=3D"padding:20px;font-family:Ar=
+ial,sans-serif;font-size:11px;line-height:150%;color:#8a8a8a">You received th=
+is email because you subscribed to brightsmiledental.<br><a href=3D"https://f=
+81dcdeb2a.r.eu-west-1.d.sendibm5.com/mk/cl/f/kEJzp9X4e3aUUm9DO7qppXrRdYyVHYMZ=
+A5bnLPU-aDEGq8mYYtUPqhQdwXgagkohkP2j1j6yHGkrlDagryMWgZ9qzBjhHHp_7F0UO1irqjrrc=
+0BkYKp9XiCdty0Ho3E2yOi073JbFsCi" style=3D"color:#8a8a8a">Unsubscribe</a> | <a=
+ href=3D"https://f81dcdeb2a.r.eu-west-1.d.sendibm5.com/mk/cl/f/DwRrtZ6nwWE7HP=
+vxOx1GHMJF23oojNCCf2GddP_9kQOShXv99gvTmtcIXE7vo0wYYcBsyPMjawOS-7D6zT-OSisG5Ik=
+ji9BY6bB2sTY73nnuULuAAdbfUYFesvGr7Cvof8zkv4D2TLSt" style=3D"color:#8a8a8a">Ma=
+nage preferences</a></td></tr></table><img src=3D"https://f81dcdeb2a.r.eu-wes=
+t-1.d.sendibm5.com/mk/op/xa8rai5cLr8Gi3u-3AYPiuPTQlccUkeoMGqq2wAgbA1b5rqEPetD=
+ayIsJz6QAo3sdo1YCp22X8NbFAaGVJGicXm3YH7adKLQdmQm-0Ms0vaqLm" width=3D"1" heigh=
+t=3D"1" border=3D"0" alt=3D"" style=3D"height:1px !important;width:1px !impor=
+tant;border-width:0 !important;margin:0 !important;padding:0 !important"></bo=
+dy>
+</html>

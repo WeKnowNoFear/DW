@@ -1,0 +1,79 @@
+From: Harbor Lane Media <noreply@harborlane.example>
+To: customer@example.com
+Subject: A new phone number was added to your Harbor Lane account
+Date: Sat, 10 Oct 2026 14:22:37 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A new phone number was added to your account</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; padding: 0; background: #141414; font-family: Helvetica, Arial, sans-serif; color: #e6e6e6; -webkit-font-smoothing: antialiased; }
+  table { border-collapse: collapse; }
+  img { border: 0; display: block; max-width: 100%; }
+  a { color: #f5b82e; text-decoration: none; }
+  .wrap { width: 100%; background: #141414; }
+  .card { width: 100%; max-width: 600px; margin: 0 auto; background: #1f1f1f; border-radius: 6px; }
+  .pad { padding: 28px 32px; }
+  .h1 { font-size: 24px; font-weight: 400; color: #ffffff; margin: 0 0 12px 0; }
+  .muted { color: #9a9a9a; font-size: 14px; line-height: 1.6; margin: 0; }
+  .detail { font-size: 14px; color: #cfcfcf; padding: 8px 0; border-bottom: 1px solid #2c2c2c; }
+  .detail b { color: #ffffff; font-weight: 600; }
+  .btn { display: inline-block; background: #f5b82e; color: #141414 !important; font-weight: 700; font-size: 15px; padding: 12px 22px; border-radius: 4px; }
+  .footer { font-size: 12px; color: #6f6f6f; line-height: 1.6; text-align: center; padding: 20px 32px 0 32px; }
+  .footer a { color: #8a8a8a; text-decoration: underline; }
+  @media only screen and (max-width: 620px) {
+    .pad { padding: 22px 18px !important; }
+    .h1 { font-size: 21px !important; }
+  }
+</style>
+</head>
+<body>
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;">A new phone number was linked to your Harbor Lane account on 10 Oct 2026.</div>
+<table role="presentation" class="wrap" width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr>
+    <td style="padding: 24px 12px;">
+      <table role="presentation" class="card" width="100%" cellpadding="0" cellspacing="0" border="0" align="center">
+        <tr>
+          <td style="padding: 22px 32px; border-bottom: 1px solid #2c2c2c; text-align: center;">
+            <span style="font-size: 22px; font-weight: 700; letter-spacing: 1px; color: #ffffff;">HARBOR LANE</span>
+            <span style="display: block; font-size: 11px; color: #8a8a8a; letter-spacing: 3px; margin-top: 4px;">MEDIA</span>
+          </td>
+        </tr>
+        <tr>
+          <td class="pad">
+            <h1 class="h1">A new phone number was added to your account</h1>
+            <p class="muted" style="margin-bottom: 20px;">Hi there,</p>
+            <p class="muted" style="margin-bottom: 20px;">A phone number was linked to your Harbor Lane account. Your phone number is used for sign-in confirmation and account recovery. Here are the details of the change:</p>
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-bottom: 24px;">
+              <tr><td class="detail">Phone number added <br><b>+1 (•••) •••-4821</b></td></tr>
+              <tr><td class="detail">Date and time <br><b>10 Oct 2026, 14:22 UTC</b></td></tr>
+              <tr><td class="detail" style="border-bottom: 0;">Approximate location <br><b>Portland, Oregon, USA</b></td></tr>
+            </table>
+            <p class="muted" style="margin-bottom: 24px;">If you made this change, no action is needed. If you did not add this number, please secure your account now so nobody else can access your profile or payment details.</p>
+            <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td style="border-radius: 4px; background: #f5b82e;">
+                  <a href="https://harborlane.example/account/security" class="btn" target="_blank">Review account security</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+      <div class="footer">
+        <p style="margin: 0 0 8px 0;">You are receiving this notice because a security change was made to your Harbor Lane account.</p>
+        <p style="margin: 0 0 8px 0;">Harbor Lane Media, 880 Pier Street, Portland, OR 97209, USA</p>
+        <p style="margin: 0;"><a href="https://harborlane.example/account/notifications">Notification settings</a> &nbsp;|&nbsp; <a href="https://harborlane.example/help">Help center</a></p>
+      </div>
+    </td>
+  </tr>
+</table>
+</body>
+</html>

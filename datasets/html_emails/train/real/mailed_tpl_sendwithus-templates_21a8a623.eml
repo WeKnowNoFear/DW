@@ -1,0 +1,660 @@
+From: newsletter@raw.githubusercontent.com
+Subject: Email Template
+X-Source-URL: =?utf-8?q?https=3A//raw=2Egithubusercontent=2Ecom/sendwithus/t?=
+ =?utf-8?q?emplates/5b250273e8344328fe3062f5cc254067858b6ba0/templates/golds?=
+ =?utf-8?q?tar/survey=2Ehtml?=
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3=
+.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns=3D"http://www.w3.org/1999/xhtml"
+ xmlns:v=3D"urn:schemas-microsoft-com:vml"
+ xmlns:o=3D"urn:schemas-microsoft-com:office:office">
+<head>
+	<!--[if gte mso 9]><xml>
+	<o:OfficeDocumentSettings>
+	<o:AllowPNG/>
+	<o:PixelsPerInch>96</o:PixelsPerInch>
+	</o:OfficeDocumentSettings>
+	</xml><![endif]-->
+	<meta http-equiv=3D"Content-type" content=3D"text/html; charset=3Dutf-8" />
+	<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1, =
+maximum-scale=3D1" />
+    <meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge" />
+	<meta name=3D"format-detection" content=3D"date=3Dno" />
+	<meta name=3D"format-detection" content=3D"address=3Dno" />
+	<meta name=3D"format-detection" content=3D"telephone=3Dno" />
+	<title>Email Template</title>
+=09
+
+	<style type=3D"text/css" media=3D"screen">
+		/* Linked Styles */
+		body { padding:0 !important; margin:0 !important; display:block !important;=
+ background:#1e1e1e; -webkit-text-size-adjust:none }
+		a { color:#a88123; text-decoration:none }
+		p { padding:0 !important; margin:0 !important }=20
+
+		/* Mobile styles */
+		</style>
+		<style media=3D"only screen and (max-device-width: 480px), only screen and =
+(max-width: 480px)" type=3D"text/css">
+		@media only screen and (max-device-width: 480px), only screen and (max-widt=
+h: 480px) {=20
+			div[class=3D'mobile-br-5'] { height: 5px !important; }
+			div[class=3D'mobile-br-10'] { height: 10px !important; }
+			div[class=3D'mobile-br-15'] { height: 15px !important; }
+			div[class=3D'mobile-br-20'] { height: 20px !important; }
+			div[class=3D'mobile-br-25'] { height: 25px !important; }
+			div[class=3D'mobile-br-30'] { height: 30px !important; }
+
+			th[class=3D'm-td'],=20
+			td[class=3D'm-td'],=20
+			div[class=3D'hide-for-mobile'],=20
+			span[class=3D'hide-for-mobile'] { display: none !important; width: 0 !impo=
+rtant; height: 0 !important; font-size: 0 !important; line-height: 0 !importa=
+nt; min-height: 0 !important; }
+
+			span[class=3D'mobile-block'] { display: block !important; }
+
+			div[class=3D'wgmail'] img { min-width: 320px !important; width: 320px !imp=
+ortant; }
+
+			div[class=3D'img-m-center'] { text-align: center !important; }
+
+			div[class=3D'fluid-img'] img,
+			td[class=3D'fluid-img'] img { width: 100% !important; max-width: 100% !imp=
+ortant; height: auto !important; }
+
+			table[class=3D'mobile-shell'] { width: 100% !important; min-width: 100% !i=
+mportant; }
+			td[class=3D'td'] { width: 100% !important; min-width: 100% !important; }
+		=09
+			table[class=3D'center'] { margin: 0 auto; }
+		=09
+			td[class=3D'column-top'],
+			th[class=3D'column-top'],
+			td[class=3D'column'],
+			th[class=3D'column'] { float: left !important; width: 100% !important; dis=
+play: block !important; }
+
+			td[class=3D'content-spacing'] { width: 15px !important; }
+
+			div[class=3D'h2'] { font-size: 44px !important; line-height: 48px !importa=
+nt; }
+		}=20
+	</style>
+</head>
+<body class=3D"body" style=3D"padding:0 !important; margin:0 !important; disp=
+lay:block !important; background:#1e1e1e; -webkit-text-size-adjust:none">
+	<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" bgcol=
+or=3D"#1e1e1e">
+		<tr>
+			<td align=3D"center" valign=3D"top">
+				<!-- Top -->
+				<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" bg=
+color=3D"#161616">
+					<tr>
+						<td align=3D"center" valign=3D"top">
+							<table width=3D"600" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" =
+class=3D"mobile-shell">
+								<tr>
+									<td class=3D"td" style=3D"font-size:0pt; line-height:0pt; padding:0;=
+ margin:0; font-weight:normal; width:600px; min-width:600px; Margin:0" width=
+=3D"600">
+										<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D=
+"0">
+											<tr>
+												<td class=3D"content-spacing" style=3D"font-size:0pt; line-height=
+:0pt; text-align:left" width=3D"20"></td>
+												<td>
+													<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=
+=3D"0" class=3D"spacer" style=3D"font-size:0pt; line-height:0pt; text-align:c=
+enter; width:100%; min-width:100%"><tr><td height=3D"10" class=3D"spacer" sty=
+le=3D"font-size:0pt; line-height:0pt; text-align:center; width:100%; min-widt=
+h:100%">&nbsp;</td></tr></table>
+
+													<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=
+=3D"0">
+														<tr>
+															<td>
+																<div class=3D"text-header" style=3D"color:#666666; font-famil=
+y:Arial, sans-serif; min-width:auto !important; font-size:12px; line-height:1=
+6px; text-align:left">
+																	<a href=3D"#" target=3D"_blank" class=3D"link-1" style=3D"co=
+lor:#666666; text-decoration:none"><span class=3D"link-1" style=3D"color:#666=
+666; text-decoration:none"><img src=3D"https://d1pgqke3goo8l6.cloudfront.net/=
+ZBZBRNHoQoCRD4F8SSN0_ico_webversion.jpg" border=3D"0" width=3D"14" height=3D"=
+16" alt=3D"" style=3D"vertical-align: middle;" />&nbsp; Web Version</span></a>
+																</div>
+															</td>
+															<td>
+																<div class=3D"text-header-1" style=3D"color:#666666; font-fam=
+ily:Arial, sans-serif; min-width:auto !important; font-size:12px; line-height=
+:16px; text-align:right">
+																	<a href=3D"#" target=3D"_blank" class=3D"link-1" style=3D"co=
+lor:#666666; text-decoration:none"><span class=3D"link-1" style=3D"color:#666=
+666; text-decoration:none"><img src=3D"https://d1pgqke3goo8l6.cloudfront.net/=
+PyQZkzxDTBOmTLdM4C3S_ico_forward.jpg" border=3D"0" width=3D"14" height=3D"16"=
+ alt=3D"" style=3D"vertical-align: middle;" />&nbsp; Forward</span></a>
+																</div>
+															</td>
+														</tr>
+													</table>
+													<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=
+=3D"0" class=3D"spacer" style=3D"font-size:0pt; line-height:0pt; text-align:c=
+enter; width:100%; min-width:100%"><tr><td height=3D"10" class=3D"spacer" sty=
+le=3D"font-size:0pt; line-height:0pt; text-align:center; width:100%; min-widt=
+h:100%">&nbsp;</td></tr></table>
+
+												</td>
+												<td class=3D"content-spacing" style=3D"font-size:0pt; line-height=
+:0pt; text-align:left" width=3D"20"></td>
+											</tr>
+										</table>
+									</td>
+								</tr>
+							</table>
+						</td>
+					</tr>
+				</table>
+				<!-- END Top -->
+
+				<table width=3D"600" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" cla=
+ss=3D"mobile-shell">
+					<tr>
+						<td class=3D"td" style=3D"font-size:0pt; line-height:0pt; padding:0; ma=
+rgin:0; font-weight:normal; width:600px; min-width:600px; Margin:0" width=3D"=
+600">
+							<!-- Header -->
+							<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0">
+								<tr>
+									<td class=3D"content-spacing" style=3D"font-size:0pt; line-height:0p=
+t; text-align:left" width=3D"20"></td>
+									<td>
+										<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D=
+"0" class=3D"spacer" style=3D"font-size:0pt; line-height:0pt; text-align:cent=
+er; width:100%; min-width:100%"><tr><td height=3D"30" class=3D"spacer" style=
+=3D"font-size:0pt; line-height:0pt; text-align:center; width:100%; min-width:=
+100%">&nbsp;</td></tr></table>
+
+										<div class=3D"img-center" style=3D"font-size:0pt; line-height:0pt; =
+text-align:center"><a href=3D"#" target=3D"_blank"><img src=3D"https://d1pgqk=
+e3goo8l6.cloudfront.net/3Bvp1prkTtGdFMgsCg6p_logo.jpg" border=3D"0" width=3D"=
+203" height=3D"27" alt=3D"" /></a></div>
+										<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D=
+"0" class=3D"spacer" style=3D"font-size:0pt; line-height:0pt; text-align:cent=
+er; width:100%; min-width:100%"><tr><td height=3D"30" class=3D"spacer" style=
+=3D"font-size:0pt; line-height:0pt; text-align:center; width:100%; min-width:=
+100%">&nbsp;</td></tr></table>
+
+
+										<div class=3D"hide-for-mobile">
+											<div class=3D"text-nav" style=3D"color:#ffffff; font-family:Arial,=
+ sans-serif; min-width:auto !important; font-size:12px; line-height:22px; tex=
+t-align:center">
+												<a href=3D"#" target=3D"_blank" class=3D"link-white" style=3D"col=
+or:#ffffff; text-decoration:none"><span class=3D"link-white" style=3D"color:#=
+ffffff; text-decoration:none">HOME</span></a>
+												&nbsp;&nbsp;|&nbsp;&nbsp;
+												<a href=3D"#" target=3D"_blank" class=3D"link-white" style=3D"col=
+or:#ffffff; text-decoration:none"><span class=3D"link-white" style=3D"color:#=
+ffffff; text-decoration:none">NEW PRODUCTS</span></a>
+												&nbsp;&nbsp;|&nbsp;&nbsp;
+												<a href=3D"#" target=3D"_blank" class=3D"link-white" style=3D"col=
+or:#ffffff; text-decoration:none"><span class=3D"link-white" style=3D"color:#=
+ffffff; text-decoration:none">CATALOGUE</span></a>
+												&nbsp;&nbsp;|&nbsp;&nbsp;
+												<a href=3D"#" target=3D"_blank" class=3D"link-white" style=3D"col=
+or:#ffffff; text-decoration:none"><span class=3D"link-white" style=3D"color:#=
+ffffff; text-decoration:none">CONTACT US</span></a>
+											</div>
+											<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=
+=3D"0" class=3D"spacer" style=3D"font-size:0pt; line-height:0pt; text-align:c=
+enter; width:100%; min-width:100%"><tr><td height=3D"20" class=3D"spacer" sty=
+le=3D"font-size:0pt; line-height:0pt; text-align:center; width:100%; min-widt=
+h:100%">&nbsp;</td></tr></table>
+
+										</div>
+									</td>
+									<td class=3D"content-spacing" style=3D"font-size:0pt; line-height:0p=
+t; text-align:left" width=3D"20"></td>
+								</tr>
+							</table>
+							<!-- END Header -->
+
+							<!-- Main -->
+							<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0">
+								<tr>
+									<td>
+										<!-- Head -->
+										<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D=
+"0" bgcolor=3D"#d2973b">
+											<tr>
+												<td>
+													<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=
+=3D"0">
+														<tr>
+															<td class=3D"img" style=3D"font-size:0pt; line-height:0pt; tex=
+t-align:left" width=3D"27"><img src=3D"https://d1pgqke3goo8l6.cloudfront.net/=
+JJxrFRyVRr20CJD3pOx9_top_left.jpg" border=3D"0" width=3D"27" height=3D"27" al=
+t=3D"" /></td>
+															<td>
+																<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadd=
+ing=3D"0">
+																	<tr>
+																		<td class=3D"img" style=3D"font-size:0pt; line-height:0pt; =
+text-align:left" height=3D"3" bgcolor=3D"#e6ae57">&nbsp;</td>
+																	</tr>
+																</table>
+																<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadd=
+ing=3D"0" class=3D"spacer" style=3D"font-size:0pt; line-height:0pt; text-alig=
+n:center; width:100%; min-width:100%"><tr><td height=3D"24" class=3D"spacer" =
+style=3D"font-size:0pt; line-height:0pt; text-align:center; width:100%; min-w=
+idth:100%">&nbsp;</td></tr></table>
+
+															</td>
+															<td class=3D"img" style=3D"font-size:0pt; line-height:0pt; tex=
+t-align:left" width=3D"27"><img src=3D"https://d1pgqke3goo8l6.cloudfront.net/=
+SNcoUN5kSfCDagqSBEZ4_top_right.jpg" border=3D"0" width=3D"27" height=3D"27" a=
+lt=3D"" /></td>
+														</tr>
+													</table>
+													<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=
+=3D"0">
+														<tr>
+															<td class=3D"img" style=3D"font-size:0pt; line-height:0pt; tex=
+t-align:left" width=3D"3" bgcolor=3D"#e6ae57"></td>
+															<td class=3D"img" style=3D"font-size:0pt; line-height:0pt; tex=
+t-align:left" width=3D"10"></td>
+															<td>
+																<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadd=
+ing=3D"0" class=3D"spacer" style=3D"font-size:0pt; line-height:0pt; text-alig=
+n:center; width:100%; min-width:100%"><tr><td height=3D"15" class=3D"spacer" =
+style=3D"font-size:0pt; line-height:0pt; text-align:center; width:100%; min-w=
+idth:100%">&nbsp;</td></tr></table>
+
+																<div class=3D"h3-2-center" style=3D"color:#1e1e1e; font-famil=
+y:Arial, sans-serif; min-width:auto !important; font-size:20px; line-height:2=
+6px; text-align:center; letter-spacing:5px">LET US KNOW</div>
+																<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadd=
+ing=3D"0" class=3D"spacer" style=3D"font-size:0pt; line-height:0pt; text-alig=
+n:center; width:100%; min-width:100%"><tr><td height=3D"5" class=3D"spacer" s=
+tyle=3D"font-size:0pt; line-height:0pt; text-align:center; width:100%; min-wi=
+dth:100%">&nbsp;</td></tr></table>
+
+
+																<div class=3D"h2" style=3D"color:#ffffff; font-family:Georgia=
+, serif; min-width:auto !important; font-size:60px; line-height:64px; text-al=
+ign:center">
+																	<em>what you think!</em>
+																</div>
+																<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadd=
+ing=3D"0" class=3D"spacer" style=3D"font-size:0pt; line-height:0pt; text-alig=
+n:center; width:100%; min-width:100%"><tr><td height=3D"35" class=3D"spacer" =
+style=3D"font-size:0pt; line-height:0pt; text-align:center; width:100%; min-w=
+idth:100%">&nbsp;</td></tr></table>
+
+															</td>
+															<td class=3D"img" style=3D"font-size:0pt; line-height:0pt; tex=
+t-align:left" width=3D"10"></td>
+															<td class=3D"img" style=3D"font-size:0pt; line-height:0pt; tex=
+t-align:left" width=3D"3" bgcolor=3D"#e6ae57"></td>
+														</tr>
+													</table>
+												</td>
+											</tr>
+										</table>
+										<!-- END Head -->
+
+										<!-- Body -->
+										<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D=
+"0" bgcolor=3D"#ffffff">
+											<tr>
+												<td class=3D"content-spacing" style=3D"font-size:0pt; line-height=
+:0pt; text-align:left" width=3D"20"></td>
+												<td>
+													<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=
+=3D"0" class=3D"spacer" style=3D"font-size:0pt; line-height:0pt; text-align:c=
+enter; width:100%; min-width:100%"><tr><td height=3D"35" class=3D"spacer" sty=
+le=3D"font-size:0pt; line-height:0pt; text-align:center; width:100%; min-widt=
+h:100%">&nbsp;</td></tr></table>
+
+													<div class=3D"text-center" style=3D"color:#1e1e1e; font-family:A=
+rial, sans-serif; min-width:auto !important; font-size:14px; line-height:20px=
+; text-align:center">
+														Your opinion is very important to us and can help us improve ou=
+r services.=20
+														<br />
+														Please take a moment and let us know how satisfied you are with=
+ our services.
+													</div>
+													<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=
+=3D"0" class=3D"spacer" style=3D"font-size:0pt; line-height:0pt; text-align:c=
+enter; width:100%; min-width:100%"><tr><td height=3D"40" class=3D"spacer" sty=
+le=3D"font-size:0pt; line-height:0pt; text-align:center; width:100%; min-widt=
+h:100%">&nbsp;</td></tr></table>
+
+
+													<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=
+=3D"0" bgcolor=3D"#fafafa">
+														<tr>
+															<td class=3D"content-spacing" style=3D"font-size:0pt; line-hei=
+ght:0pt; text-align:left" width=3D"20"></td>
+															<td>
+																<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadd=
+ing=3D"0" class=3D"spacer" style=3D"font-size:0pt; line-height:0pt; text-alig=
+n:center; width:100%; min-width:100%"><tr><td height=3D"40" class=3D"spacer" =
+style=3D"font-size:0pt; line-height:0pt; text-align:center; width:100%; min-w=
+idth:100%">&nbsp;</td></tr></table>
+
+																<div class=3D"h3-1-center" style=3D"color:#1e1e1e; font-famil=
+y:Georgia, serif; min-width:auto !important; font-size:20px; line-height:26px=
+; text-align:center">Click a star to rate our services</div>
+																<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadd=
+ing=3D"0" class=3D"spacer" style=3D"font-size:0pt; line-height:0pt; text-alig=
+n:center; width:100%; min-width:100%"><tr><td height=3D"35" class=3D"spacer" =
+style=3D"font-size:0pt; line-height:0pt; text-align:center; width:100%; min-w=
+idth:100%">&nbsp;</td></tr></table>
+
+
+																<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadd=
+ing=3D"0">
+																	<tr>
+																		<td align=3D"center">
+																			<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0">
+																				<tr>
+																					<td valign=3D"top">
+																						<div class=3D"img-center" style=3D"font-size:0pt; line-=
+height:0pt; text-align:center"><a href=3D"#" target=3D"_blank"><img src=3D"im=
+ages/ico_star.png" border=3D"0" width=3D"46" height=3D"45" alt=3D"" /></a></d=
+iv>
+																						<table width=3D"100%" border=3D"0" cellspacing=3D"0" ce=
+llpadding=3D"0" class=3D"spacer" style=3D"font-size:0pt; line-height:0pt; tex=
+t-align:center; width:100%; min-width:100%"><tr><td height=3D"15" class=3D"sp=
+acer" style=3D"font-size:0pt; line-height:0pt; text-align:center; width:100%;=
+ min-width:100%">&nbsp;</td></tr></table>
+
+
+																						<div class=3D"text-5-center" style=3D"color:#1e1e1e; fo=
+nt-family:Arial, sans-serif; min-width:auto !important; font-size:12px; line-=
+height:18px; text-align:center">UNSATISFIED</div>
+																					</td>
+																					<td class=3D"content-spacing" style=3D"font-size:0pt; li=
+ne-height:0pt; text-align:left" width=3D"45"></td>
+																					<td valign=3D"top">
+																						<div class=3D"img-center" style=3D"font-size:0pt; line-=
+height:0pt; text-align:center"><a href=3D"#" target=3D"_blank"><img src=3D"ht=
+tps://d1pgqke3goo8l6.cloudfront.net/d7ZkRHqQSCiJcaP6WbFS_ico_star.png" border=
+=3D"0" width=3D"46" height=3D"45" alt=3D"" /></a></div>
+																					</td>
+																					<td class=3D"content-spacing" style=3D"font-size:0pt; li=
+ne-height:0pt; text-align:left" width=3D"45"></td>
+																					<td valign=3D"top">
+																						<div class=3D"img-center" style=3D"font-size:0pt; line-=
+height:0pt; text-align:center"><a href=3D"#" target=3D"_blank"><img src=3D"ht=
+tps://d1pgqke3goo8l6.cloudfront.net/d7ZkRHqQSCiJcaP6WbFS_ico_star.png" border=
+=3D"0" width=3D"46" height=3D"45" alt=3D"" /></a></div>
+																						<table width=3D"100%" border=3D"0" cellspacing=3D"0" ce=
+llpadding=3D"0" class=3D"spacer" style=3D"font-size:0pt; line-height:0pt; tex=
+t-align:center; width:100%; min-width:100%"><tr><td height=3D"15" class=3D"sp=
+acer" style=3D"font-size:0pt; line-height:0pt; text-align:center; width:100%;=
+ min-width:100%">&nbsp;</td></tr></table>
+
+
+																						<div class=3D"text-5-center" style=3D"color:#1e1e1e; fo=
+nt-family:Arial, sans-serif; min-width:auto !important; font-size:12px; line-=
+height:18px; text-align:center">NEUTRAL</div>
+																					</td>
+																					<td class=3D"content-spacing" style=3D"font-size:0pt; li=
+ne-height:0pt; text-align:left" width=3D"45"></td>
+																					<td valign=3D"top">
+																						<div class=3D"img-center" style=3D"font-size:0pt; line-=
+height:0pt; text-align:center"><a href=3D"#" target=3D"_blank"><img src=3D"ht=
+tps://d1pgqke3goo8l6.cloudfront.net/d7ZkRHqQSCiJcaP6WbFS_ico_star.png" border=
+=3D"0" width=3D"46" height=3D"45" alt=3D"" /></a></div>
+																					</td>
+																					<td class=3D"content-spacing" style=3D"font-size:0pt; li=
+ne-height:0pt; text-align:left" width=3D"45"></td>
+																					<td valign=3D"top">
+																						<div class=3D"img-center" style=3D"font-size:0pt; line-=
+height:0pt; text-align:center"><a href=3D"#" target=3D"_blank"><img src=3D"ht=
+tps://d1pgqke3goo8l6.cloudfront.net/d7ZkRHqQSCiJcaP6WbFS_ico_star.png" border=
+=3D"0" width=3D"46" height=3D"45" alt=3D"" /></a></div>
+																						<table width=3D"100%" border=3D"0" cellspacing=3D"0" ce=
+llpadding=3D"0" class=3D"spacer" style=3D"font-size:0pt; line-height:0pt; tex=
+t-align:center; width:100%; min-width:100%"><tr><td height=3D"15" class=3D"sp=
+acer" style=3D"font-size:0pt; line-height:0pt; text-align:center; width:100%;=
+ min-width:100%">&nbsp;</td></tr></table>
+
+
+																						<div class=3D"text-5-center" style=3D"color:#1e1e1e; fo=
+nt-family:Arial, sans-serif; min-width:auto !important; font-size:12px; line-=
+height:18px; text-align:center">SATISFIED</div>
+																					</td>
+																				</tr>
+																			</table>
+																		</td>
+																	</tr>
+																</table>
+																<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadd=
+ing=3D"0" class=3D"spacer" style=3D"font-size:0pt; line-height:0pt; text-alig=
+n:center; width:100%; min-width:100%"><tr><td height=3D"35" class=3D"spacer" =
+style=3D"font-size:0pt; line-height:0pt; text-align:center; width:100%; min-w=
+idth:100%">&nbsp;</td></tr></table>
+
+															</td>
+															<td class=3D"content-spacing" style=3D"font-size:0pt; line-hei=
+ght:0pt; text-align:left" width=3D"20"></td>
+														</tr>
+													</table>
+													<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=
+=3D"0" class=3D"spacer" style=3D"font-size:0pt; line-height:0pt; text-align:c=
+enter; width:100%; min-width:100%"><tr><td height=3D"35" class=3D"spacer" sty=
+le=3D"font-size:0pt; line-height:0pt; text-align:center; width:100%; min-widt=
+h:100%">&nbsp;</td></tr></table>
+
+
+													<div class=3D"text-2" style=3D"color:#1e1e1e; font-family:Georgi=
+a, serif; min-width:auto !important; font-size:14px; line-height:22px; text-a=
+lign:left">
+														<em>
+															Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed =
+do eiusmod tempor incididunt ut labore et dolore magna aliqua.=20
+														</em>
+													</div>
+													<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=
+=3D"0" class=3D"spacer" style=3D"font-size:0pt; line-height:0pt; text-align:c=
+enter; width:100%; min-width:100%"><tr><td height=3D"35" class=3D"spacer" sty=
+le=3D"font-size:0pt; line-height:0pt; text-align:center; width:100%; min-widt=
+h:100%">&nbsp;</td></tr></table>
+
+												</td>
+												<td class=3D"content-spacing" style=3D"font-size:0pt; line-height=
+:0pt; text-align:left" width=3D"20"></td>
+											</tr>
+										</table>
+										<!-- END Body -->
+
+										<!-- Foot -->
+										<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D=
+"0" bgcolor=3D"#d2973b">
+											<tr>
+												<td>
+													<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=
+=3D"0">
+														<tr>
+															<td class=3D"img" style=3D"font-size:0pt; line-height:0pt; tex=
+t-align:left" width=3D"3" bgcolor=3D"#e6ae57"></td>
+															<td>
+																<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadd=
+ing=3D"0" class=3D"spacer" style=3D"font-size:0pt; line-height:0pt; text-alig=
+n:center; width:100%; min-width:100%"><tr><td height=3D"30" class=3D"spacer" =
+style=3D"font-size:0pt; line-height:0pt; text-align:center; width:100%; min-w=
+idth:100%">&nbsp;</td></tr></table>
+
+																<div class=3D"h3-1-center" style=3D"color:#1e1e1e; font-famil=
+y:Georgia, serif; min-width:auto !important; font-size:20px; line-height:26px=
+; text-align:center">
+																	<em>Follow Us</em>
+																</div>
+																<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadd=
+ing=3D"0" class=3D"spacer" style=3D"font-size:0pt; line-height:0pt; text-alig=
+n:center; width:100%; min-width:100%"><tr><td height=3D"15" class=3D"spacer" =
+style=3D"font-size:0pt; line-height:0pt; text-align:center; width:100%; min-w=
+idth:100%">&nbsp;</td></tr></table>
+
+
+																<!-- Socials -->
+																<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadd=
+ing=3D"0">
+																	<tr>
+																		<td align=3D"center">
+																			<table border=3D"0" cellspacing=3D"0" cellpadding=3D"0">
+																				<tr>
+																					<td class=3D"img-center" style=3D"font-size:0pt; line-he=
+ight:0pt; text-align:center" width=3D"38"><a href=3D"#" target=3D"_blank"><im=
+g src=3D"https://d1pgqke3goo8l6.cloudfront.net/PZeWpIm2TkSqtS6i07xE_ico_faceb=
+ook.jpg" border=3D"0" width=3D"28" height=3D"28" alt=3D"" /></a></td>
+																					<td class=3D"img-center" style=3D"font-size:0pt; line-he=
+ight:0pt; text-align:center" width=3D"38"><a href=3D"#" target=3D"_blank"><im=
+g src=3D"https://d1pgqke3goo8l6.cloudfront.net/hAIPhWl2SB2cL0Atc4lB_ico_twitt=
+er.jpg" border=3D"0" width=3D"28" height=3D"28" alt=3D"" /></a></td>
+																					<td class=3D"img-center" style=3D"font-size:0pt; line-he=
+ight:0pt; text-align:center" width=3D"38"><a href=3D"#" target=3D"_blank"><im=
+g src=3D"https://d1pgqke3goo8l6.cloudfront.net/NrXUpqcRQwKnJKzLkqS1_ico_insta=
+gram.jpg" border=3D"0" width=3D"28" height=3D"28" alt=3D"" /></a></td>
+																					<td class=3D"img-center" style=3D"font-size:0pt; line-he=
+ight:0pt; text-align:center" width=3D"38"><a href=3D"#" target=3D"_blank"><im=
+g src=3D"https://d1pgqke3goo8l6.cloudfront.net/VaewiS8gT5ClCCR9vAO1_ico_pinte=
+rest.jpg" border=3D"0" width=3D"28" height=3D"28" alt=3D"" /></a></td>
+																				</tr>
+																			</table>
+																		</td>
+																	</tr>
+																</table>
+																<!-- END Socials -->
+																<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadd=
+ing=3D"0" class=3D"spacer" style=3D"font-size:0pt; line-height:0pt; text-alig=
+n:center; width:100%; min-width:100%"><tr><td height=3D"15" class=3D"spacer" =
+style=3D"font-size:0pt; line-height:0pt; text-align:center; width:100%; min-w=
+idth:100%">&nbsp;</td></tr></table>
+
+															</td>
+															<td class=3D"img" style=3D"font-size:0pt; line-height:0pt; tex=
+t-align:left" width=3D"3" bgcolor=3D"#e6ae57"></td>
+														</tr>
+													</table>
+													<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=
+=3D"0">
+														<tr>
+															<td class=3D"img" style=3D"font-size:0pt; line-height:0pt; tex=
+t-align:left" width=3D"27"><img src=3D"https://d1pgqke3goo8l6.cloudfront.net/=
+nK8bYazcQWGAQt8sAH2g_bot_left.jpg" border=3D"0" width=3D"27" height=3D"27" al=
+t=3D"" /></td>
+															<td>
+																<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadd=
+ing=3D"0" class=3D"spacer" style=3D"font-size:0pt; line-height:0pt; text-alig=
+n:center; width:100%; min-width:100%"><tr><td height=3D"24" class=3D"spacer" =
+style=3D"font-size:0pt; line-height:0pt; text-align:center; width:100%; min-w=
+idth:100%">&nbsp;</td></tr></table>
+
+																<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadd=
+ing=3D"0">
+																	<tr>
+																		<td class=3D"img" style=3D"font-size:0pt; line-height:0pt; =
+text-align:left" height=3D"3" bgcolor=3D"#e6ae57">&nbsp;</td>
+																	</tr>
+																</table>
+															</td>
+															<td class=3D"img" style=3D"font-size:0pt; line-height:0pt; tex=
+t-align:left" width=3D"27"><img src=3D"https://d1pgqke3goo8l6.cloudfront.net/=
+v9RanaDRM2FzjQNT9PwV_bot_right.jpg" border=3D"0" width=3D"27" height=3D"27" a=
+lt=3D"" /></td>
+														</tr>
+													</table>
+												</td>
+											</tr>
+										</table>
+										<!-- END Foot -->
+									</td>
+								</tr>
+							</table>
+							<!-- END Main -->
+						=09
+							<!-- Footer -->
+							<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0">
+								<tr>
+									<td class=3D"content-spacing" style=3D"font-size:0pt; line-height:0p=
+t; text-align:left" width=3D"20"></td>
+									<td>
+										<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D=
+"0" class=3D"spacer" style=3D"font-size:0pt; line-height:0pt; text-align:cent=
+er; width:100%; min-width:100%"><tr><td height=3D"30" class=3D"spacer" style=
+=3D"font-size:0pt; line-height:0pt; text-align:center; width:100%; min-width:=
+100%">&nbsp;</td></tr></table>
+
+										<div class=3D"text-footer" style=3D"color:#666666; font-family:Aria=
+l, sans-serif; min-width:auto !important; font-size:12px; line-height:18px; t=
+ext-align:center">
+											East Pixel Bld. 99,<span class=3D"mobile-block"></span> Creative C=
+ity 9000,<span class=3D"mobile-block"></span> Republic of Design
+											<br />
+											<a href=3D"https://8521abb9d2.r.eu-west-1.d.sendibm10.com/mk/cl/f/=
+-aeTfJeIEpafgZtvUGMN0lgyhF-cZAq-3lVc-yuWVHeDP7yQ8sskXRa3AmCea_0EDE1nm9V66zuo3=
+l2N3r2QI1T-r4gvYEEyys1WhV1Yq6QbQBkJk4GHv41Ry39sYUle8gF8Vdiyr9NJ" target=3D"_b=
+lank" class=3D"link-1" style=3D"color:#666666; text-decoration:none"><span cl=
+ass=3D"link-1" style=3D"color:#666666; text-decoration:none">www.YourSiteName=
+.com</span></a>
+											<span class=3D"mobile-block"><span class=3D"hide-for-mobile">|</sp=
+an></span>
+											<a href=3D"mailto:email@yoursitename.com" target=3D"_blank" class=
+=3D"link-1" style=3D"color:#666666; text-decoration:none"><span class=3D"link=
+-1" style=3D"color:#666666; text-decoration:none">email@yoursitename.com</spa=
+n></a>
+											<span class=3D"mobile-block"><span class=3D"hide-for-mobile">|</sp=
+an></span>
+											Phone: <a href=3D"tel:+1655606605" target=3D"_blank" class=3D"link=
+-1" style=3D"color:#666666; text-decoration:none"><span class=3D"link-1" styl=
+e=3D"color:#666666; text-decoration:none">+1 (655) 606-605</span></a>
+										</div>
+										<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D=
+"0" class=3D"spacer" style=3D"font-size:0pt; line-height:0pt; text-align:cent=
+er; width:100%; min-width:100%"><tr><td height=3D"30" class=3D"spacer" style=
+=3D"font-size:0pt; line-height:0pt; text-align:center; width:100%; min-width:=
+100%">&nbsp;</td></tr></table>
+
+									</td>
+									<td class=3D"content-spacing" style=3D"font-size:0pt; line-height:0p=
+t; text-align:left" width=3D"20"></td>
+								</tr>
+							</table>
+							<!-- END Footer -->
+						</td>
+					</tr>
+				</table>
+				<div class=3D"wgmail" style=3D"font-size:0pt; line-height:0pt; text-align=
+:center"><img src=3D"https://d1pgqke3goo8l6.cloudfront.net/oD2XPM6QQiajFKLdeP=
+kw_gmail_fix.gif" width=3D"600" height=3D"1" style=3D"min-width:600px" alt=3D=
+"" border=3D"0" /></div>
+			</td>
+		</tr>
+	</table>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" border=3D"0"><tr><td align=3D"center" style=3D"padding:20px;font-family:Ar=
+ial,sans-serif;font-size:11px;line-height:150%;color:#8a8a8a">You received th=
+is email because you subscribed to yoursitename.<br><a href=3D"https://8521ab=
+b9d2.r.eu-west-1.d.sendibm10.com/mk/cl/f/7QAHyBEHlYcvTpSlgTu9luu20p1L6krBwI5u=
+UUnVVV0wvFPt4viW57r2aQkIN0cxrpcvBiHfLxcfDKJiExJ3Jwa2iX8ECqRy4QAZhR7_y_2DufmQO=
+80eOo4zxQLEueTJT08ea_WvpkZq" style=3D"color:#8a8a8a">Unsubscribe</a> | <a hre=
+f=3D"https://8521abb9d2.r.eu-west-1.d.sendibm10.com/mk/cl/f/vmpnSjPi6zvNCvlsQ=
+fhjDn9o4jnlxfPUVZE_XVi1sAxLgVZkeHDCo7LAIzos8abrA0t3saz2umFt25b19zWlcbe0KA-HbG=
+lSz5NoZ1yS98Fz-_sLHx7zpshqmFj6UTDpZHzGfV5MBvOW" style=3D"color:#8a8a8a">Manag=
+e preferences</a></td></tr></table><img src=3D"https://8521abb9d2.r.eu-west-1=
+.d.sendibm10.com/mk/op/kNvn-_KLWZ2iT6gvV6AZ2Uw5H8MHMpVsnNnVfJ4gfZHxa3CPyY73-e=
+1Zt-W-3wSdQThqtr9EwHO0rf3WoNpxJWQPloQqar_HeYZ_4Pqx6DyQrI" width=3D"1" height=
+=3D"1" border=3D"0" alt=3D"" style=3D"height:1px !important;width:1px !import=
+ant;border-width:0 !important;margin:0 !important;padding:0 !important"></bod=
+y>
+</html>

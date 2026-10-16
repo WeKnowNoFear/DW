@@ -1,0 +1,98 @@
+From: Harbor & Oak Realty <listings@harborandoak.com>
+To: customer@example.com
+Subject: 3 new listings this week + October market update
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harbor &amp; Oak Realty - New Listings</title>
+<style>
+  body { margin:0; padding:0; background:#f4f1ec; font-family:'Helvetica Neue',Helvetica,Arial,sans-serif; color:#2b2b2b; }
+  .container { width:620px; max-width:100%; background:#ffffff; }
+  h1 { font-family:Georgia,serif; font-weight:normal; font-size:28px; margin:0 0 10px; color:#1d3b3a; }
+  h2 { font-family:Georgia,serif; font-weight:normal; font-size:22px; margin:0 0 6px; color:#1d3b3a; }
+  p { margin:0 0 14px; font-size:15px; line-height:1.65; color:#4a4a4a; }
+  .price { font-family:Georgia,serif; font-size:24px; color:#b5722f; }
+  .meta { font-size:13px; color:#6b6b6b; letter-spacing:.3px; }
+  .btn { display:inline-block; padding:11px 22px; background:#1d3b3a; color:#ffffff !important; text-decoration:none; font-size:13px; letter-spacing:1px; text-transform:uppercase; }
+  .col img { display:block; width:100%; height:auto; border:0; }
+  @media (max-width:640px) { .pad { padding:24px 20px !important; } }
+</style>
+</head>
+<body>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#f4f1ec;">
+<tr><td align="center" style="padding:20px 10px;">
+<table class="container" role="presentation" width="620" cellpadding="0" cellspacing="0" border="0">
+
+  <tr><td align="center" style="padding:28px 30px 20px;border-bottom:3px solid #b5722f;">
+    <a href="https://harborandoak.com" style="text-decoration:none;font-family:Georgia,serif;font-size:26px;color:#1d3b3a;letter-spacing:1px;">Harbor &amp; Oak</a>
+    <div style="font-size:11px;letter-spacing:4px;text-transform:uppercase;color:#8a8a8a;margin-top:4px;">Realty</div>
+  </td></tr>
+
+  <tr><td class="pad" style="padding:32px 36px 12px;">
+    <h1>Fresh on the market</h1>
+    <p>Three homes we think are worth a look this week. Each one is available for private showings, so reply to this email or call us at (503) 555-0142.</p>
+  </td></tr>
+
+  <!-- Listing 1 -->
+  <tr><td class="pad" style="padding:12px 36px 28px;">
+    <a href="https://harborandoak.com/listings/418-willow-creek"><img src="https://harborandoak.com/images/listings/418-willow-creek.jpg" width="548" alt="Craftsman home at 418 Willow Creek Drive" style="display:block;width:100%;height:auto;border:0;"></a>
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:14px;">
+      <tr>
+        <td><h2>418 Willow Creek Drive</h2><div class="meta">Maple Heights &middot; 3 beds &middot; 2 baths &middot; 1,840 sq ft</div></td>
+        <td align="right" class="price" valign="top">$615,000</td>
+      </tr>
+    </table>
+    <p style="margin-top:10px;">A sun-filled craftsman with an updated kitchen, original hardwood floors and a fenced backyard.</p>
+    <a class="btn" href="https://harborandoak.com/listings/418-willow-creek">View details</a>
+  </td></tr>
+
+  <!-- Listing 2 -->
+  <tr><td class="pad" style="padding:12px 36px 28px;border-top:1px solid #e8e3da;">
+    <a href="https://harborandoak.com/listings/72-pier-street-unit-5b"><img src="https://harborandoak.com/images/listings/72-pier-street-5b.jpg" width="548" alt="Waterfront condo at 72 Pier Street, Unit 5B" style="display:block;width:100%;height:auto;border:0;margin-top:16px;"></a>
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:14px;">
+      <tr>
+        <td><h2>72 Pier Street, Unit 5B</h2><div class="meta">Harbor District &middot; 2 beds &middot; 2 baths &middot; 1,120 sq ft</div></td>
+        <td align="right" class="price" valign="top">$489,000</td>
+      </tr>
+    </table>
+    <p style="margin-top:10px;">Top-floor condo with floor-to-ceiling windows, a private balcony and views over the marina.</p>
+    <a class="btn" href="https://harborandoak.com/listings/72-pier-street-unit-5b">View details</a>
+  </td></tr>
+
+  <!-- Listing 3 -->
+  <tr><td class="pad" style="padding:12px 36px 28px;border-top:1px solid #e8e3da;">
+    <a href="https://harborandoak.com/listings/9-orchard-lane"><img src="https://harborandoak.com/images/listings/9-orchard-lane.jpg" width="548" alt="Family home at 9 Orchard Lane" style="display:block;width:100%;height:auto;border:0;margin-top:16px;"></a>
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:14px;">
+      <tr>
+        <td><h2>9 Orchard Lane</h2><div class="meta">Oakridge &middot; 4 beds &middot; 3 baths &middot; 2,650 sq ft</div></td>
+        <td align="right" class="price" valign="top">$779,000</td>
+      </tr>
+    </table>
+    <p style="margin-top:10px;">Spacious family home on a quiet cul-de-sac with a finished basement, three-car garage and mature oak trees.</p>
+    <a class="btn" href="https://harborandoak.com/listings/9-orchard-lane">View details</a>
+  </td></tr>
+
+  <!-- Market update -->
+  <tr><td class="pad" style="padding:28px 36px;background:#eef3f1;">
+    <h2>October market update</h2>
+    <p>The median sale price in our area rose 2.4% over the past quarter to $538,000, while homes spent an average of 21 days on the market, three days longer than in the summer. Inventory is slowly improving, giving buyers more choice than at any point this year. Mortgage rates have eased slightly, which has brought some hesitant buyers back. If you are thinking of selling, autumn remains a strong window, as well-presented homes are still attracting multiple offers.</p>
+    <a href="https://harborandoak.com/market-report" style="color:#1d3b3a;font-size:14px;font-weight:bold;">Read the full market report &rarr;</a>
+  </td></tr>
+
+  <tr><td align="center" style="padding:24px 36px;font-size:12px;line-height:1.7;color:#888888;">
+    Harbor &amp; Oak Realty &middot; 150 Harbor Avenue, Suite 200, Portland, OR 97204<br>
+    <a href="https://harborandoak.com/preferences" style="color:#888888;">Manage preferences</a> &middot;
+    <a href="https://harborandoak.com/unsubscribe" style="color:#888888;">Unsubscribe</a>
+  </td></tr>
+</table>
+</td></tr>
+</table>
+</body>
+</html>

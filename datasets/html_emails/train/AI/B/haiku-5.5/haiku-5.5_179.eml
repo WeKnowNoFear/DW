@@ -1,0 +1,100 @@
+From: Ortega Fitness <noreply@ortegafit.app>
+To: customer@example.com
+Subject: Payment received - receipt for October
+Date: Fri, 09 Oct 2026 11:03:27 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Payment received - receipt for October</title>
+<style type="text/css">
+body { margin:0; padding:0; -webkit-text-size-adjust:100%; }
+table, td { border-collapse:collapse; }
+a { color:#E4572E; }
+@media only screen and (max-width:480px) {
+  .container { width:100% !important; }
+  .pad { padding-left:16px !important; padding-right:16px !important; }
+}
+</style>
+</head>
+<body style="margin:0; padding:0; background-color:#F2F2F2; font-family:Helvetica,Arial,sans-serif; color:#2D2D2D;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#F2F2F2;">
+  <tr>
+    <td align="center" style="padding:24px 8px;">
+      <table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px; background-color:#ffffff;">
+        <tr>
+          <td class="pad" style="padding:26px 32px; background-color:#2D2D2D;">
+            <span style="font-size:22px; font-weight:bold; color:#ffffff; letter-spacing:1px;">ORTEGA<span style="color:#E4572E;">FIT</span></span>
+          </td>
+        </tr>
+        <tr>
+          <td class="pad" style="padding:30px 32px 10px 32px;">
+            <h1 style="margin:0 0 10px 0; font-size:22px; color:#2D2D2D;">Thanks, your payment went through</h1>
+            <p style="margin:0; font-size:15px; line-height:23px; color:#555555;">Your monthly Club membership has been renewed. Here is your receipt for the period.</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="pad" style="padding:18px 32px;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="font-size:14px; line-height:21px;">
+              <tr>
+                <td style="padding:6px 0; color:#777777;">Receipt number</td>
+                <td align="right" style="padding:6px 0;">OF-2026-100842</td>
+              </tr>
+              <tr>
+                <td style="padding:6px 0; color:#777777;">Date</td>
+                <td align="right" style="padding:6px 0;">9 October 2026</td>
+              </tr>
+              <tr>
+                <td style="padding:6px 0; color:#777777;">Plan</td>
+                <td align="right" style="padding:6px 0;">Club Unlimited (monthly)</td>
+              </tr>
+              <tr>
+                <td style="padding:6px 0; color:#777777;">Billing period</td>
+                <td align="right" style="padding:6px 0;">9 Oct 2026 &ndash; 8 Nov 2026</td>
+              </tr>
+            </table>
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:14px; border-top:1px solid #E6E6E6; font-size:14px; line-height:21px;">
+              <tr>
+                <td style="padding:12px 0; color:#2D2D2D;">Club Unlimited, monthly</td>
+                <td align="right" style="padding:12px 0; color:#2D2D2D;">$39.00</td>
+              </tr>
+              <tr>
+                <td style="padding:0 0 12px 0; color:#777777;">Tax (VAT 0%)</td>
+                <td align="right" style="padding:0 0 12px 0; color:#777777;">$0.00</td>
+              </tr>
+              <tr>
+                <td style="padding:12px 0; border-top:2px solid #2D2D2D; font-weight:bold;">Total paid</td>
+                <td align="right" style="padding:12px 0; border-top:2px solid #2D2D2D; font-weight:bold;">$39.00</td>
+              </tr>
+            </table>
+            <p style="margin:12px 0 0 0; font-size:13px; line-height:20px; color:#777777;">Paid with Visa ending in 4417.</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="pad" align="center" style="padding:10px 32px 30px 32px;">
+            <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td bgcolor="#E4572E" style="border-radius:3px;">
+                  <a href="https://ortegafit.app/account/billing" style="display:inline-block; padding:12px 24px; font-size:14px; font-weight:bold; color:#ffffff; text-decoration:none;">View invoices</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td class="pad" bgcolor="#F7F7F7" style="padding:20px 32px;">
+            <p style="margin:0 0 8px 0; font-size:12px; line-height:18px; color:#888888;">Questions about this charge? Reply through the <a href="https://ortegafit.app/help" style="color:#E4572E;">help center</a>. This email is a receipt, not a request for payment details.</p>
+            <p style="margin:0; font-size:12px; line-height:18px; color:#888888;">Ortega Fitness S.A., Av. da Liberdade 110, 1250-146 Lisboa, Portugal</p>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+</body>
+</html>

@@ -1,0 +1,107 @@
+From: Ветка Софт <noreply@vetka-soft.ru>
+To: customer@example.com
+Subject: Итоги месяца и планы на следующий период
+Date: Wed, 14 Oct 2026 08:30:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="x-apple-disable-message-reformatting">
+  <title>Итоги месяца и планы</title>
+  <style>
+    html, body { margin: 0 auto !important; padding: 0 !important; height: 100% !important; width: 100% !important; background: #f1f1f1; }
+    * { -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; }
+    table, td { mso-table-lspace: 0pt !important; mso-table-rspace: 0pt !important; }
+    table { border-spacing: 0 !important; border-collapse: collapse !important; margin: 0 auto !important; }
+    img { -ms-interpolation-mode: bicubic; }
+    a { text-decoration: none; }
+    @media only screen and (max-width: 500px) {
+      .email-section { padding: 1.5em !important; }
+      .stack { display: block !important; width: 100% !important; }
+    }
+  </style>
+</head>
+<body style="margin: 0; padding: 0 !important; mso-line-height-rule: exactly; background-color: #f1f1f1;">
+  <center style="width: 100%; background-color: #f1f1f1;">
+    <div style="max-width: 600px; margin: 0 auto;" class="email-container">
+      <table align="center" role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="margin: auto;">
+        <tr>
+          <td valign="top" style="background: #ffffff; padding: 1em 2.5em 0 2.5em;">
+            <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%">
+              <tr>
+                <td style="text-align: center; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;">
+                  <h1 style="margin: 0; font-size: 24px; font-weight: 700; color: #0E7C86;">ВЕТКА СОФТ</h1>
+                  <p style="margin: 6px 0 0 0; font-size: 13px; color: #888888;">Дайджест за октябрь 2026</p>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td valign="middle" style="background: #ffffff; padding: 2em 0 1em 0;">
+            <div style="padding: 0 2.5em; text-align: center; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;">
+              <h2 style="margin: 0 0 8px 0; font-size: 28px; font-weight: 400; color: #000000; line-height: 1.4;">Итоги месяца и планы</h2>
+              <p style="margin: 0; font-size: 15px; color: #777777;">Что мы сделали за последние четыре недели и что будет дальше</p>
+            </div>
+          </td>
+        </tr>
+      </table>
+
+      <table align="center" role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="margin: auto; background: #ffffff;">
+        <tr>
+          <td class="email-section" style="padding: 2.5em; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 15px; line-height: 1.8; color: #666666;">
+            <p style="margin: 0 0 14px 0;">Здравствуйте, Мария!</p>
+            <p style="margin: 0 0 14px 0;">Октябрь выдался насыщенным. Мы выпустили обновление модуля учёта заявок, сократили время ответа службы поддержки почти вдвое и подключили новые интеграции с банковскими сервисами.</p>
+            <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="margin: 18px 0;">
+              <tr>
+                <td class="stack" width="33%" align="center" style="padding: 14px 6px; background: #F3FAFA; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;">
+                  <div style="font-size: 26px; font-weight: 700; color: #0E7C86;">1 240</div>
+                  <div style="font-size: 12px; color: #777777;">закрытых заявок</div>
+                </td>
+                <td class="stack" width="33%" align="center" style="padding: 14px 6px; background: #F3FAFA; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;">
+                  <div style="font-size: 26px; font-weight: 700; color: #0E7C86;">3,4 ч</div>
+                  <div style="font-size: 12px; color: #777777;">среднее время ответа</div>
+                </td>
+                <td class="stack" width="33%" align="center" style="padding: 14px 6px; background: #F3FAFA; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;">
+                  <div style="font-size: 26px; font-weight: 700; color: #0E7C86;">97%</div>
+                  <div style="font-size: 12px; color: #777777;">довольных клиентов</div>
+                </td>
+              </tr>
+            </table>
+            <p style="margin: 0 0 14px 0;"><strong style="color: #000000;">Планы на ноябрь:</strong></p>
+            <ul style="margin: 0 0 14px 18px; padding: 0;">
+              <li style="margin-bottom: 6px;">мобильная версия личного кабинета;</li>
+              <li style="margin-bottom: 6px;">экспорт отчётов в формате Excel;</li>
+              <li style="margin-bottom: 6px;">расширенные права для руководителей отделов.</li>
+            </ul>
+            <p style="margin: 0 0 22px 0;">Полный список изменений доступен в журнале обновлений.</p>
+            <table role="presentation" border="0" cellpadding="0" cellspacing="0" align="center">
+              <tr>
+                <td align="center" style="border-radius: 5px; background: #0E7C86;">
+                  <a href="https://vetka-soft.ru/changelog" target="_blank" style="display: inline-block; padding: 12px 26px; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 15px; color: #ffffff; font-weight: bold; text-decoration: none;">Открыть журнал обновлений</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+
+      <table align="center" role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="margin: auto;">
+        <tr>
+          <td class="email-section" style="background: #fafafa; padding: 2em 2.5em; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12px; line-height: 1.6; color: #888888; text-align: center;">
+            <p style="margin: 0 0 8px 0;">ООО «Ветка Софт», 420097, г. Казань, ул. Садовая, 14, оф. 302</p>
+            <p style="margin: 0 0 8px 0;">Вы получили это письмо, потому что подписаны на новости Ветки Софт.</p>
+            <p style="margin: 0;"><a href="https://vetka-soft.ru/settings" style="color: #0E7C86;">Настроить подписку</a> &middot; <a href="https://vetka-soft.ru/unsubscribe" style="color: #888888;">Отписаться</a></p>
+          </td>
+        </tr>
+      </table>
+    </div>
+  </center>
+</body>
+</html>

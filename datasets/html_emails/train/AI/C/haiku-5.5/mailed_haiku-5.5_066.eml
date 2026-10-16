@@ -1,0 +1,136 @@
+From: Vara <noreply@vara.app>
+To: customer@example.com
+Subject: New sign-in to your Vara account
+Date: Sat, 10 Oct 2026 10:15:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en">
+<head>
+  <meta charset=3D"utf-8">
+  <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1">
+  <meta name=3D"color-scheme" content=3D"light dark">
+  <title>New sign-in to your Vara account</title>
+  <style>
+    @media only screen and (max-width: 600px) {
+      .container { width: 100% !important; }
+      .px { padding-left: 20px !important; padding-right: 20px !important; }
+      .btn { width: 100% !important; box-sizing: border-box; }
+    }
+    @media (prefers-color-scheme: dark) {
+      .bg { background-color: #14161a !important; }
+      .card { background-color: #1f2228 !important; }
+      .text { color: #e6e8eb !important; }
+      .muted { color: #9aa0a6 !important; }
+    }
+  </style>
+</head>
+<body style=3D"margin:0; padding:0; background-color:#f3f4f6;">
+  <div style=3D"display:none; max-height:0; overflow:hidden; opacity:0;">A ne=
+w device signed in to your Vara account. Check the details.</div>
+  <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=
+=3D"0" border=3D"0" class=3D"bg" style=3D"background-color:#f3f4f6;">
+    <tr>
+      <td align=3D"center" style=3D"padding:24px 12px;">
+        <table role=3D"presentation" width=3D"600" cellpadding=3D"0" cellspac=
+ing=3D"0" border=3D"0" class=3D"container card" style=3D"width:600px; max-wid=
+th:600px; background-color:#ffffff; border-radius:8px;">
+          <tr>
+            <td class=3D"px" style=3D"padding:24px 32px; border-bottom:1px so=
+lid #e5e7eb;">
+              <span class=3D"text" style=3D"font-family:Arial,Helvetica,sans-=
+serif; font-size:20px; font-weight:bold; color:#0f766e;">Vara</span>
+            </td>
+          </tr>
+          <tr>
+            <td class=3D"px" style=3D"padding:32px;">
+              <h1 class=3D"text" style=3D"margin:0 0 16px 0; font-family:Aria=
+l,Helvetica,sans-serif; font-size:22px; line-height:1.3; color:#111827;">New =
+sign-in to your account</h1>
+              <p class=3D"text" style=3D"margin:0 0 16px 0; font-family:Arial=
+,Helvetica,sans-serif; font-size:16px; line-height:1.5; color:#374151;">Hi th=
+ere,</p>
+              <p class=3D"text" style=3D"margin:0 0 20px 0; font-family:Arial=
+,Helvetica,sans-serif; font-size:16px; line-height:1.5; color:#374151;">We no=
+ticed a new sign-in to your Vara account from a device we don't recognize. If=
+ this was you, you can ignore this email.</p>
+
+              <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" c=
+ellspacing=3D"0" border=3D"0" style=3D"background-color:#f9fafb; border-radiu=
+s:6px; margin:0 0 24px 0;">
+                <tr>
+                  <td style=3D"padding:16px 20px; font-family:Arial,Helvetica=
+,sans-serif; font-size:14px; line-height:1.8; color:#374151;">
+                    <strong>Date:</strong> Oct 10, 2026, 1:15 PM (GMT+3)<br>
+                    <strong>Device:</strong> Chrome on Windows<br>
+                    <strong>Location:</strong> Moscow, Russia<br>
+                    <strong>IP address:</strong> 185.12.34.56
+                  </td>
+                </tr>
+              </table>
+
+              <p class=3D"text" style=3D"margin:0 0 24px 0; font-family:Arial=
+,Helvetica,sans-serif; font-size:16px; line-height:1.5; color:#374151;">If th=
+is wasn't you, secure your account now by changing your password and signing =
+out of all sessions.</p>
+
+              <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0=
+" border=3D"0" style=3D"margin:0 auto 8px auto;">
+                <tr>
+                  <td align=3D"center" style=3D"border-radius:6px; background=
+-color:#0f766e;">
+                    <a class=3D"btn" href=3D"https://u99189421.ct.sendgrid.ne=
+t/ls/click?upn=3D7C-s2yuDAGBz-TV5C_RlDzjnXQBos1GSWW4T4eT9n9lUlCDCDUYvVRcpAQNo=
+hFHkjD4yrdqqek6Dwq3fYY01Da9c0K0D5O2mvQklcqNAyObFs4VyqXLYyqhkFbYPzzvEYjmWWNojR=
+lXLG0Qsy1V8t3cgbaK6azxu1fbNykzI6FpcUBCmubNI" target=3D"_blank" style=3D"displ=
+ay:inline-block; padding:14px 28px; font-family:Arial,Helvetica,sans-serif; f=
+ont-size:16px; font-weight:bold; color:#ffffff; text-decoration:none; border-=
+radius:6px;">Secure my account</a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td class=3D"px muted" style=3D"padding:24px 32px; border-top:1px=
+ solid #e5e7eb; font-family:Arial,Helvetica,sans-serif; font-size:13px; line-=
+height:1.6; color:#6b7280;">
+              Need help? Reply to this email or visit <a href=3D"https://u991=
+89421.ct.sendgrid.net/ls/click?upn=3DusE1p3ekc-sAviqmfmUma1g-M9dKte46Z2EnegNQ=
+zjJrrBXPEv8kH9wSb9WtzDq6VfINHCk_KB1bjYk38XCd-z7utO9VHEZAp4enBnasP4qwADR2rBJsq=
+DLqs1MjcpHJsyaUWXR451bZntTp-HEMwpdNEzdFm30HX3btY8LSon522osJ-WP6" style=3D"col=
+or:#0f766e;">vara.app/help</a>.<br><br>
+              Vara Inc. &middot; 1 Fitness Way, Suite 200, San Francisco, CA =
+94107<br>
+              <a href=3D"https://u99189421.ct.sendgrid.net/ls/click?upn=3DW2M=
+2u3Vfxu86M0JxQLO7WFLL5vfgny-XFUujE-qHwfK1UDOui_hR8rW_6yfgsgyeIyzg-7cdlqlUyxFN=
+hRVRb2u-ppgXzjUKJg3X5WI3re1PiZSkqZOG8z9eIviMpUsE54_hdaRISh0AR8ZEAoxyPMyB3fYta=
+A_0hqe_e5F8EY1fEl343c5b" style=3D"color:#6b7280;">Manage notification setting=
+s</a>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" border=3D"0"><tr><td align=3D"center" style=3D"padding:20px;font-family:Ar=
+ial,sans-serif;font-size:11px;line-height:150%;color:#8a8a8a">You received th=
+is email because you subscribed to vara.<br><a href=3D"https://u99189421.ct.s=
+endgrid.net/ls/click?upn=3DIX3cfRQEiJyJIiXkUfx4t1wrPRQ5MnHSfe3XdD1DIblWk1BpFz=
+FWzLPwdICywXGJIVmZMI1mQu0oPnU07Mc-Gm4d2cmrS4hYdtvsH4iN8g0-SYQeccxo551M4aN0dkZ=
+RYisN30rQ0SisVi2rdwWnJwtL_KX-SpA2jJcJIWDRefr5rl5nIpnr" style=3D"color:#8a8a8a=
+">Unsubscribe</a> | <a href=3D"https://u99189421.ct.sendgrid.net/ls/click?upn=
+=3DnxfSLizYvWAlCMG2d7iuRqnERurvBpiNxCkkUN95bGDkwcWeODRNFvJSjqA6Izja4LkH51Jw4B=
+aavgm-h1zssIhkoWwcl1e7Evn7Ue6-tjc31ShQ2UVDJcgt3_k0i6r64ODQHAl2mj0oJwoVxEgdLJs=
+uI07Zn00poV7eglcuh8D43ZPT8oRQ" style=3D"color:#8a8a8a">Manage preferences</a>=
+</td></tr></table><img src=3D"https://u99189421.ct.sendgrid.net/wf/open?upn=
+=3D9vfyHiD1Oj7X_D9t-vSdYySCpupUjfdnwxI3mBkmayPd67khlvhGRD8UWCMPFPJYo1Xwygby4D=
+Yz7S9eiQib6_CB2x0iLMYHTU5SCihfr024Nx8O4jIiwVSqmZSz_GJ5GbiQ01Kv4uUGQvytJdryejr=
+uKy4nOengtFMoNqhhMfp49HmwzrLVmoa25dwLij1CM6571s8IX4Aa7sp-wjr9dhZGYLw_" width=
+=3D"1" height=3D"1" border=3D"0" alt=3D"" style=3D"height:1px !important;widt=
+h:1px !important;border-width:0 !important;margin:0 !important;padding:0 !imp=
+ortant"></body>
+</html>

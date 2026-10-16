@@ -1,0 +1,150 @@
+From: "ДомТехника" <orders@domtehnika.ru>
+To: customer@example.com
+Subject: Ваш заказ №10457 отправлен!
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Заказ отправлен</title>
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; background-color: #f5f5f5; margin: 0; padding: 0; }
+        .container { max-width: 600px; margin: 0 auto; background-color: #ffffff; }
+        .header { background: linear-gradient(135deg, #ef4444 0%, #f87171 100%); padding: 30px; text-align: center; color: white; }
+        .header h1 { margin: 0; font-size: 28px; }
+        .status-badge { display: inline-block; background-color: rgba(255,255,255,0.2); padding: 8px 16px; border-radius: 20px; font-size: 14px; margin-top: 10px; }
+        .content { padding: 30px; }
+        .order-number { background-color: #fee2e2; border-left: 4px solid #ef4444; padding: 15px; margin: 20px 0; border-radius: 4px; }
+        .order-number .num { font-size: 20px; font-weight: bold; color: #dc2626; }
+        .tracking-box { background-color: #f3f4f6; padding: 20px; border-radius: 8px; margin: 20px 0; }
+        .tracking-number { font-size: 16px; font-weight: bold; color: #111827; }
+        .tracking-label { color: #6b7280; font-size: 12px; }
+        .item { border-bottom: 1px solid #e5e7eb; padding: 15px 0; display: flex; justify-content: space-between; }
+        .item:last-child { border-bottom: none; }
+        .item-info { flex: 1; }
+        .item-name { font-weight: bold; color: #111827; }
+        .item-qty { color: #6b7280; font-size: 14px; }
+        .item-price { font-weight: bold; color: #dc2626; font-size: 16px; text-align: right; }
+        .summary { background-color: #f3f4f6; padding: 15px; border-radius: 4px; margin: 20px 0; }
+        .summary-row { display: flex; justify-content: space-between; padding: 8px 0; }
+        .summary-row.total { font-weight: bold; font-size: 18px; border-top: 1px solid #d1d5db; padding-top: 12px; color: #dc2626; }
+        .delivery-info { background-color: #fef2f2; padding: 15px; border-radius: 4px; margin: 20px 0; }
+        .delivery-info p { margin: 8px 0; }
+        .button { display: inline-block; background-color: #ef4444; color: white; padding: 12px 25px; text-decoration: none; border-radius: 4px; margin: 10px 0; }
+        .button-secondary { background-color: #e5e7eb; color: #111827; }
+        .timeline { margin: 20px 0; }
+        .timeline-step { margin: 12px 0; padding-left: 30px; position: relative; }
+        .timeline-step::before { content: ''; position: absolute; left: 0; top: 0; width: 16px; height: 16px; background-color: #fca5a5; border-radius: 50%; border: 2px solid #ef4444; }
+        .timeline-step.active::before { background-color: #ef4444; }
+        .step-label { font-weight: bold; color: #111827; }
+        .step-time { color: #6b7280; font-size: 13px; }
+        .footer { background-color: #f9fafb; padding: 20px; text-align: center; font-size: 12px; color: #666; border-top: 1px solid #e5e7eb; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📦 ДомТехника</h1>
+            <p>Ваш заказ в пути!</p>
+            <div class="status-badge">✓ Передан в доставку</div>
+        </div>
+
+        <div class="content">
+            <p>Здравствуйте, Елена!</p>
+            <p>Отличная новость — ваш заказ уже в пути к вам!</p>
+
+            <div class="order-number">
+                <div class="tracking-label">Номер заказа</div>
+                <div class="num">#10457</div>
+            </div>
+
+            <div class="tracking-box">
+                <div class="tracking-label">Номер для отслеживания</div>
+                <div class="tracking-number">DT-2026-1045700154</div>
+                <p style="margin-top: 10px; color: #6b7280;">Отправлено 1 октября 2026 г., доставляется компанией CDEK</p>
+            </div>
+
+            <h3 style="color: #111827; margin: 20px 0 15px 0;">Состав заказа:</h3>
+            <div class="item">
+                <div class="item-info">
+                    <div class="item-name">Микроволновая печь LG MW-25G80</div>
+                    <div class="item-qty">Кол-во: 1</div>
+                </div>
+                <div class="item-price">8 990 ₽</div>
+            </div>
+            <div class="item">
+                <div class="item-info">
+                    <div class="item-name">Посуда керамическая (набор 12 предметов)</div>
+                    <div class="item-qty">Кол-во: 2</div>
+                </div>
+                <div class="item-price">2 990 ₽</div>
+            </div>
+            <div class="item">
+                <div class="item-info">
+                    <div class="item-name">Силиконовая лопатка (6 шт.)</div>
+                    <div class="item-qty">Кол-во: 1</div>
+                </div>
+                <div class="item-price">510 ₽</div>
+            </div>
+
+            <div class="summary">
+                <div class="summary-row">
+                    <span>Сумма товаров:</span>
+                    <span>12 490 ₽</span>
+                </div>
+                <div class="summary-row">
+                    <span>Доставка:</span>
+                    <span>Бесплатно</span>
+                </div>
+                <div class="summary-row total">
+                    <span>Итого:</span>
+                    <span>12 490 ₽</span>
+                </div>
+            </div>
+
+            <div class="delivery-info">
+                <p><strong>📍 Доставка в:</strong></p>
+                <p>Россия, Новосибирск<br>ул. Ленина, д. 50, кв. 125</p>
+                <p><strong>📅 Ожидаемая доставка:</strong> 5–7 октября 2026</p>
+            </div>
+
+            <h3 style="color: #111827; margin: 20px 0 15px 0;">Статус доставки:</h3>
+            <div class="timeline">
+                <div class="timeline-step active">
+                    <div class="step-label">Принято в обработку</div>
+                    <div class="step-time">1 октября, 12:30</div>
+                </div>
+                <div class="timeline-step active">
+                    <div class="step-label">Передано в доставку</div>
+                    <div class="step-time">1 октября, 18:45</div>
+                </div>
+                <div class="timeline-step">
+                    <div class="step-label">В пути</div>
+                    <div class="step-time">ожидается</div>
+                </div>
+                <div class="timeline-step">
+                    <div class="step-label">Доставлено</div>
+                    <div class="step-time">ожидается</div>
+                </div>
+            </div>
+
+            <center>
+                <a href="https://domtehnika.ru/track/DT-2026-1045700154" class="button">🔍 Отследить доставку</a>
+                <a href="https://domtehnika.ru/orders/10457" class="button button-secondary">Подробности заказа</a>
+            </center>
+
+            <p style="color: #666; font-size: 13px; margin-top: 20px;">Если у вас есть вопросы, свяжитесь с нашей службой поддержки: <a href="mailto:support@domtehnika.ru" style="color: #ef4444;">support@domtehnika.ru</a> или позвоните <a href="tel:+73833334455" style="color: #ef4444;">+7 (383) 333-44-55</a></p>
+        </div>
+
+        <div class="footer">
+            <p>© 2026 ДомТехника. Все права защищены.</p>
+            <p><a href="https://domtehnika.ru" style="color: #ef4444;">domtehnika.ru</a></p>
+        </div>
+    </div>
+</body>
+</html>

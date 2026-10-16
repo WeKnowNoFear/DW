@@ -1,0 +1,86 @@
+From: Minex <noreply@minex.ru>
+To: customer@example.com
+Subject: Ваша подписка Minex заканчивается через 3 дня
+Date: Sat, 10 Oct 2026 09:20:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="ru" xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="x-apple-disable-message-reformatting">
+<title>Подписка Minex заканчивается через 3 дня</title>
+<style>
+table { border-collapse: collapse; }
+img { border: 0; display: block; }
+a { text-decoration: none; }
+@media only screen and (max-width: 620px) {
+  .container { width: 100% !important; max-width: 100% !important; }
+  .px { padding-left: 20px !important; padding-right: 20px !important; }
+}
+</style>
+</head>
+<body style="margin:0; padding:0; background-color:#f2f4f8; font-family:Arial, Helvetica, sans-serif; color:#1e2433;">
+<div style="display:none; max-height:0; overflow:hidden; opacity:0; mso-hide:all;">Через 3 дня подписка закончится. Продлите её, чтобы сайты продолжили работать.</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f2f4f8;">
+  <tr>
+    <td align="center" style="padding:24px 12px;">
+      <table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px; max-width:600px; background-color:#ffffff; border-radius:8px;">
+        <tr>
+          <td class="px" style="padding:24px 40px; background-color:#3d5afe; border-radius:8px 8px 0 0;">
+            <span style="font-size:22px; font-weight:bold; color:#ffffff;">Minex</span>
+            <span style="font-size:13px; color:#dfe4ff;">&nbsp;&nbsp;Конструктор сайтов</span>
+          </td>
+        </tr>
+        <tr>
+          <td class="px" style="padding:36px 40px 8px 40px;">
+            <h1 style="margin:0 0 16px 0; font-size:24px; line-height:1.3; color:#1e2433;">Подписка заканчивается через 3 дня</h1>
+            <p style="margin:0 0 16px 0; font-size:16px; line-height:1.6; color:#4b5468;">Здравствуйте!</p>
+            <p style="margin:0 0 20px 0; font-size:16px; line-height:1.6; color:#4b5468;">Напоминаем, что срок вашей подписки Minex истекает <strong style="color:#1e2433;">13 октября 2026 года</strong>. Продлите подписку заранее, чтобы ваши сайты продолжили работать без перерыва и сохранили все изменения.</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="px" style="padding:0 40px 28px 40px;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f5f7fc; border-radius:6px;">
+              <tr>
+                <td style="padding:18px 22px; font-size:14px; line-height:1.7; color:#4b5468;">
+                  <strong style="color:#1e2433;">Подписка действует до:</strong> 13 октября 2026<br>
+                  <strong style="color:#1e2433;">Что будет после:</strong> сайты перейдут в режим только для просмотра<br>
+                  <strong style="color:#1e2433;">Сохранность данных:</strong> все страницы и файлы сохранятся
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td class="px" align="center" style="padding:0 40px 36px 40px;">
+            <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td align="center" style="background-color:#3d5afe; border-radius:6px;">
+                  <a href="https://minex.ru/billing" target="_blank" style="display:inline-block; padding:14px 36px; font-size:16px; font-weight:bold; color:#ffffff;">Продлить подписку</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td class="px" style="padding:0 40px 32px 40px;">
+            <p style="margin:0; font-size:15px; line-height:1.6; color:#4b5468;">Если подписка уже продлена, просто проигнорируйте это письмо. Вопросы можно задать в поддержке.<br><br>Команда Minex</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="px" align="center" style="padding:20px 40px; background-color:#f5f7fc; border-radius:0 0 8px 8px; font-size:12px; line-height:1.6; color:#6b7280;">
+            <a href="https://minex.ru" style="color:#3d5afe;">minex.ru</a> &middot; <a href="https://minex.ru/help" style="color:#3d5afe;">Поддержка</a><br>
+            Вы получили это письмо, потому что у вас есть аккаунт Minex.
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+</body>
+</html>

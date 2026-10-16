@@ -1,0 +1,137 @@
+From: Maple Grove Public Library <newsletter@maplegrovelibrary.org>
+To: member@example.com
+Subject: October Newsletter: New Arrivals & Upcoming Events
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Newsletter</title>
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; margin: 0; padding: 0; background: #fffbf5; }
+        .container { max-width: 700px; margin: 0 auto; background: #ffffff; }
+        .header { background: linear-gradient(135deg, #2d5016 0%, #1f3a0b 100%); color: #f5f5f5; padding: 40px 30px; text-align: center; }
+        .header h1 { margin: 0; font-size: 36px; font-weight: 300; }
+        .header p { margin: 8px 0 0 0; font-size: 14px; opacity: 0.9; }
+        .content { padding: 30px; }
+        .section-title { color: #2d5016; font-size: 20px; font-weight: 600; margin: 25px 0 15px 0; border-bottom: 3px solid #8fb339; padding-bottom: 10px; }
+        .book-card { background: #f9f7f4; padding: 15px; margin-bottom: 15px; border-left: 4px solid #8fb339; border-radius: 4px; }
+        .book-title { font-size: 15px; font-weight: 600; color: #2d5016; margin: 0 0 5px 0; }
+        .book-author { font-size: 13px; color: #666; margin: 0 0 5px 0; }
+        .book-desc { font-size: 13px; color: #555; margin: 0; line-height: 1.5; }
+        .event-box { background: #e8f3d1; border-left: 4px solid #8fb339; padding: 18px; margin: 15px 0; border-radius: 4px; }
+        .event-title { font-size: 15px; font-weight: 600; color: #2d5016; margin: 0 0 8px 0; }
+        .event-time { font-size: 13px; color: #333; margin: 3px 0; }
+        .event-detail { font-size: 13px; color: #555; margin: 3px 0; }
+        .story-time { background: #fff5e6; border-left: 4px solid #ff9a00; padding: 18px; margin: 15px 0; border-radius: 4px; }
+        .story-time-title { font-size: 15px; font-weight: 600; color: #cc7700; margin: 0 0 8px 0; }
+        .schedule-list { margin: 10px 0; }
+        .schedule-item { font-size: 13px; color: #333; margin: 5px 0; }
+        .book-club { background: #f0e6ff; border-left: 4px solid #8b5cf6; padding: 18px; margin: 15px 0; border-radius: 4px; }
+        .book-club-title { font-size: 15px; font-weight: 600; color: #6d28d9; margin: 0 0 8px 0; }
+        .book-club-detail { font-size: 13px; color: #333; margin: 5px 0; }
+        .holiday-notice { background: #ffe5e5; border-left: 4px solid #dc2626; padding: 18px; margin: 15px 0; border-radius: 4px; }
+        .holiday-notice-title { font-size: 15px; font-weight: 600; color: #991b1b; margin: 0 0 8px 0; }
+        .holiday-list { margin: 10px 0; }
+        .holiday-item { font-size: 13px; color: #333; margin: 5px 0; }
+        .cta-button { background: #2d5016; color: #f5f5f5; padding: 12px 28px; text-decoration: none; display: inline-block; border-radius: 4px; font-weight: 600; font-size: 14px; }
+        .cta-button:hover { background: #1f3a0b; }
+        .footer { background: #2d5016; color: #f5f5f5; padding: 25px 30px; text-align: center; font-size: 12px; }
+        .footer a { color: #8fb339; text-decoration: none; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Maple Grove Public Library</h1>
+            <p>October 2026 Newsletter</p>
+        </div>
+
+        <div class="content">
+            <p style="font-size: 15px; color: #333; margin: 0 0 20px 0;">
+                Welcome to October! As we settle into fall, we're excited to share this month's new arrivals, upcoming events, and important library updates.
+            </p>
+
+            <h2 class="section-title">📚 New Arrivals</h2>
+
+            <div class="book-card">
+                <p class="book-title">The Lighthouse Between Worlds</p>
+                <p class="book-author">by Maya Thornton</p>
+                <p class="book-desc">A captivating literary fiction debut about a keeper of an impossible lighthouse, now available in hardcover and audiobook formats.</p>
+            </div>
+
+            <div class="book-card">
+                <p class="book-title">Quantum Leaps: Understanding Modern Physics</p>
+                <p class="book-author">by Dr. James Patterson</p>
+                <p class="book-desc">Make sense of quantum mechanics with this accessible guide perfect for curious readers of all backgrounds.</p>
+            </div>
+
+            <div class="book-card">
+                <p class="book-title">The Garden Chronicles: A Year in Growth</p>
+                <p class="book-author">by Sophie Winters</p>
+                <p class="book-desc">Beautiful illustrations accompany practical gardening tips for every season. Great for beginners and experienced gardeners alike.</p>
+            </div>
+
+            <h2 class="section-title">🎉 Upcoming Events</h2>
+
+            <div class="story-time">
+                <p class="story-time-title">Kids Story Time & Craft Hour</p>
+                <p style="margin: 8px 0 0 0; font-size: 13px; color: #333;">
+                    Join us for interactive storytelling and hands-on crafts perfect for ages 3-7.
+                </p>
+                <div class="schedule-list" style="margin-top: 10px;">
+                    <div class="schedule-item">🕒 Saturdays at 10:30 AM</div>
+                    <div class="schedule-item">📍 Children's Wing, Community Room A</div>
+                </div>
+            </div>
+
+            <div class="event-box">
+                <p class="event-title">Adult Book Discussion Group</p>
+                <p class="event-time">📅 October 15 at 6:30 PM</p>
+                <p class="event-detail">Join fellow readers for lively discussions. No registration required!</p>
+            </div>
+
+            <h2 class="section-title">📖 Book Club Pick of the Month</h2>
+
+            <div class="book-club">
+                <p class="book-club-title">The Lighthouse Between Worlds</p>
+                <p class="book-club-detail"><strong>Author:</strong> Maya Thornton</p>
+                <p class="book-club-detail"><strong>Next Meeting:</strong> October 22 at 2:00 PM</p>
+                <p class="book-club-detail">Open to all readers. Come prepared to share your thoughts and enjoy refreshments!</p>
+            </div>
+
+            <h2 class="section-title">⚠ Holiday Closures</h2>
+
+            <div class="holiday-notice">
+                <p class="holiday-notice-title">Library Hours for the Holidays</p>
+                <div class="holiday-list">
+                    <div class="holiday-item">🎃 Closed: Tuesday, October 31 (Halloween)</div>
+                    <div class="holiday-item">🦃 Hours: 10 AM - 2 PM on Thursday, November 27 (Thanksgiving)</div>
+                    <div class="holiday-item">🎄 Closed: December 24 & 25 (Christmas Holiday)</div>
+                    <div class="holiday-item">🎆 Closed: December 31 & January 1 (New Year)</div>
+                </div>
+            </div>
+
+            <p style="text-align: center; margin-top: 30px;">
+                <a href="https://maplegrovelibrary.org/events" class="cta-button">See All Events & Programs</a>
+            </p>
+
+            <p style="font-size: 12px; color: #999; margin-top: 25px; text-align: center;">
+                Have questions? Visit us at 123 Oak Street or call 555-0147.
+            </p>
+        </div>
+
+        <div class="footer">
+            <p>Maple Grove Public Library | maplegrovelibrary.org</p>
+            <p style="margin-top: 10px;">
+                <a href="https://maplegrovelibrary.org">Visit our website</a> | <a href="https://maplegrovelibrary.org/unsubscribe">Unsubscribe</a>
+            </p>
+        </div>
+    </div>
+</body>
+</html>

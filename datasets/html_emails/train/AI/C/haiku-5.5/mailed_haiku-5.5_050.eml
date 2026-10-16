@@ -1,0 +1,134 @@
+From: Vavel <noreply@vavel.io>
+To: customer@example.com
+Subject: Your Vavel account email was changed
+Date: Sat, 10 Oct 2026 10:50:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en" xmlns=3D"http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset=3D"utf-8">
+  <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1">
+  <meta name=3D"x-apple-disable-message-reformatting">
+  <title>Your Vavel account email was changed</title>
+  <style type=3D"text/css">
+    body { margin: 0; padding: 0; width: 100% !important; -webkit-text-size-a=
+djust: 100%; -ms-text-size-adjust: 100%; }
+    table { border-collapse: collapse; }
+    img { border: 0; display: block; }
+    a { color: #5a4fcf; }
+    @media only screen and (max-width: 600px) {
+      .container { width: 100% !important; }
+      .content { padding: 24px 20px !important; }
+      .button a { display: block !important; }
+    }
+  </style>
+</head>
+<body style=3D"margin:0; padding:0; background-color:#f3f2fb; font-family: He=
+lvetica, Arial, sans-serif; color:#1c1b2e;">
+  <div style=3D"display:none; max-height:0; overflow:hidden; opacity:0; font-=
+size:1px; line-height:1px; color:#f3f2fb;">
+    The email address on your Vavel account was changed. If this wasn't you, =
+act now.
+  </div>
+  <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=
+=3D"0" border=3D"0" style=3D"background-color:#f3f2fb;">
+    <tr>
+      <td align=3D"center" style=3D"padding: 32px 12px;">
+        <table role=3D"presentation" class=3D"container" width=3D"600" cellpa=
+dding=3D"0" cellspacing=3D"0" border=3D"0" style=3D"width:600px; max-width:60=
+0px; background-color:#ffffff; border-radius:8px;">
+          <tr>
+            <td style=3D"padding: 24px 32px; border-bottom: 1px solid #e8e6f5=
+;">
+              <span style=3D"font-size:20px; font-weight:bold; color:#5a4fcf;=
+">Vavel</span>
+            </td>
+          </tr>
+          <tr>
+            <td class=3D"content" style=3D"padding: 32px;">
+              <h1 style=3D"margin:0 0 16px 0; font-size:22px; line-height:30p=
+x; color:#1c1b2e;">Your account email was changed</h1>
+              <p style=3D"margin:0 0 16px 0; font-size:16px; line-height:24px=
+;">Hi there,</p>
+              <p style=3D"margin:0 0 16px 0; font-size:16px; line-height:24px=
+;">The email address for your Vavel account was changed on October 10, 2026 a=
+t 10:50 UTC.</p>
+              <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" c=
+ellspacing=3D"0" border=3D"0" style=3D"background-color:#f7f6fd; border-radiu=
+s:6px; margin:16px 0 24px 0;">
+                <tr>
+                  <td style=3D"padding: 16px 20px; font-size:15px; line-heigh=
+t:24px;">
+                    <strong>Previous email:</strong> old.address@example.com<=
+br>
+                    <strong>New email:</strong> new.address@example.com
+                  </td>
+                </tr>
+              </table>
+              <p style=3D"margin:0 0 24px 0; font-size:16px; line-height:24px=
+;">From now on, sign-in emails and account notices will be sent to the new ad=
+dress.</p>
+              <p style=3D"margin:0 0 16px 0; font-size:16px; line-height:24px=
+;"><strong>If you didn't make this change</strong>, your account may be at ri=
+sk. Click the button below to restore your previous email and secure your acc=
+ount.</p>
+              <table role=3D"presentation" class=3D"button" cellpadding=3D"0"=
+ cellspacing=3D"0" border=3D"0" style=3D"margin:0 0 24px 0;">
+                <tr>
+                  <td align=3D"center" bgcolor=3D"#5a4fcf" style=3D"border-ra=
+dius:6px;">
+                    <a href=3D"https://u98431868.ct.sendgrid.net/ls/click?upn=
+=3DZGnCRI-NmYQV7BOtEsUVScS-M-Um0ZftHpy0vEBM4aMc7nGZ4mG_-FLpSORfB_KVZep7dyXmcj=
+6Sdfn4eX6Ie-3wOOmYtoUE24ZFTz2-EVT0f-h6qrBIkBDSnyajIyg7Nv_ND3ZCO904iIczbg6DU3U=
+tXdwRx1E8HisX2nlqqzvjHvPuWkn-" target=3D"_blank" style=3D"display:inline-bloc=
+k; padding:14px 28px; font-size:16px; font-weight:bold; color:#ffffff; text-d=
+ecoration:none; border-radius:6px;">Secure my account</a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td style=3D"padding: 24px 32px; background-color:#f3f2fb; border=
+-radius:0 0 8px 8px; font-size:13px; line-height:20px; color:#6e6a8c; text-al=
+ign:center;">
+              <p style=3D"margin:0 0 8px 0;">You're receiving this email beca=
+use the email address on your Vavel account was changed.</p>
+              <p style=3D"margin:0 0 8px 0;">Vavel, vavel.io</p>
+              <p style=3D"margin:0;"><a href=3D"https://u98431868.ct.sendgrid=
+.net/ls/click?upn=3DsQNYO5HIWVBxVOJKjomRkBW5ycRshAmB42MmJ_kHWrvdjHFzFPIhmox4v=
+AXbza9YL79fb193nE7WsVa919i1xm_sfKYgMnXCfCuXMQZG27MnkZePDcXGe-bDMqRo5gpiVmyYsY=
+7b7JwpQFiFYrRvZarwo2d6UJbsDzVDMyka0U5EPk9NRGWB" style=3D"color:#6e6a8c;">Help=
+ center</a> &middot; <a href=3D"https://u98431868.ct.sendgrid.net/ls/click?up=
+n=3DSpdukMgltFylQV9bCR6m__k-dyeS05hMjqGWaQlYGDPAE5XHo6Z673hbXJCNP6Dk8EfDCwH15=
+Q_HRoaMJfM4BolSXcRLu9g6UM90pnng98YN5ULS1R7t6tvXALRIdAbHWS1b3Wx0iBq08e4464V7fA=
+0sWC_7x4ikh4ETpq1wxe0vKzuDyEgs" style=3D"color:#6e6a8c;">Notification setting=
+s</a></p>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" border=3D"0"><tr><td align=3D"center" style=3D"padding:20px;font-family:Ar=
+ial,sans-serif;font-size:11px;line-height:150%;color:#8a8a8a">You received th=
+is email because you subscribed to vavel.<br><a href=3D"https://u98431868.ct.=
+sendgrid.net/ls/click?upn=3DBDGJWcZdWHDaZSqyR4YPrNlrRF9geWHGRK9RFnobGvUSNsaPF=
+40MqUQd925YdxfDqvpFj9elPZ1Aq89u_zjGuNU0wo8YNMo2bEyxa8acPkfw-NRktcsuak-UMUIiYJ=
+_rihIZ1q7OcmTvZ5GJvgDYh9RLyzbV_sEBYb2glHQ5tDrZ-jIRm6am" style=3D"color:#8a8a8=
+a">Unsubscribe</a> | <a href=3D"https://u98431868.ct.sendgrid.net/ls/click?up=
+n=3DUfn3_9qdqSjqfptTqEDt5aIz9RunRVPpj2B4kKvc7Q6MoNxM7E0uXqSkEiwM85E379vHMyNzR=
+M7_vWU8oRZNCfugCIcLqL81gdgKbi1T9D91qKvZWrqUHteC0DgkIhmQs7Eno6xxYNiH-Q1bbiIqCB=
+QI5NuuFP1199kTFcvv3uM7EZPbfzsc" style=3D"color:#8a8a8a">Manage preferences</a=
+></td></tr></table><img src=3D"https://u98431868.ct.sendgrid.net/wf/open?upn=
+=3Deh3M60iNMs5-FPOHgKwFpZ_sh34UICzNDZcJOBxSw8CQ6zFmCFc9DJRFAgxD2NmwtL8GcVy6uh=
+EDSfPjZgqFqPmd-lUTP_gIgIttMRYNjkuVVlqPDe-jlFScSCNGi8oQ_OT_pY3DwqJ0Fc3p0rjU3EO=
+qba63jOfLthOXT156jNyB2dfenfkK1mgBt-mAeJYoXFo08TlT1fSeWQZuW9web9t-uaoL" width=
+=3D"1" height=3D"1" border=3D"0" alt=3D"" style=3D"height:1px !important;widt=
+h:1px !important;border-width:0 !important;margin:0 !important;padding:0 !imp=
+ortant"></body>
+</html>

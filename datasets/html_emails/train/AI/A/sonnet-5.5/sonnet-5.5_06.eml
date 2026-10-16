@@ -1,0 +1,82 @@
+From: StillPoint <hello@stillpoint.app>
+To: noor.patel@example.com
+Subject: Welcome to StillPoint, let's take a breath together
+Date: Thu, 01 Oct 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Welcome to StillPoint</title>
+<style>
+  body { margin:0; padding:0; background:#eef1f6; font-family: 'Helvetica Neue', Arial, sans-serif; color:#2b2f45; }
+  .wrap { max-width:600px; margin:0 auto; background:#ffffff; }
+  .hero { background:linear-gradient(160deg,#6c7ae0,#9f8be8); text-align:center; padding:44px 30px; color:#fff; }
+  .hero .logo { font-size:15px; letter-spacing:3px; text-transform:uppercase; opacity:.9; }
+  .hero h1 { font-size:32px; margin:14px 0 10px; font-weight:600; }
+  .hero p { margin:0; font-size:16px; line-height:1.6; opacity:.95; }
+  .content { padding:32px 30px 10px; }
+  .content p { font-size:15px; line-height:1.7; margin:0 0 16px; }
+  h2 { font-size:20px; margin:8px 0 18px; color:#4a52b5; }
+  .step td { vertical-align:top; padding-bottom:18px; }
+  .num { width:36px; height:36px; border-radius:50%; background:#e7e9fb; color:#4a52b5; text-align:center; line-height:36px; font-weight:bold; }
+  .step h3 { margin:0 0 4px; font-size:16px; }
+  .step p { margin:0; font-size:14px; line-height:1.6; color:#555a72; }
+  .btn { display:inline-block; background:#4a52b5; color:#fff !important; text-decoration:none; padding:14px 30px; border-radius:30px; font-weight:bold; font-size:15px; }
+  .apps { background:#f5f6fb; text-align:center; padding:28px 30px; margin-top:10px; }
+  .apps p { margin:0 0 14px; font-size:14px; color:#555a72; }
+  .store { display:inline-block; background:#1f2335; color:#fff !important; text-decoration:none; padding:11px 20px; border-radius:8px; font-size:14px; font-weight:bold; margin:4px; }
+  .footer { padding:22px 30px; text-align:center; font-size:12px; color:#8a8fa6; line-height:1.7; }
+  .footer a { color:#8a8fa6; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero">
+    <div class="logo">StillPoint</div>
+    <h1>Welcome, Noor</h1>
+    <p>We're so glad you're here. A calmer moment is only a few minutes away.</p>
+  </div>
+
+  <div class="content">
+    <p>Starting a meditation habit doesn't need to be complicated. Here are three easy steps to begin.</p>
+    <h2>Get started in 3 steps</h2>
+
+    <table class="step" role="presentation" width="100%">
+      <tr>
+        <td width="52"><div class="num">1</div></td>
+        <td><h3>Take your first session</h3><p>Try "Arrive", a gentle 3-minute breathing exercise made for beginners.</p></td>
+      </tr>
+      <tr>
+        <td width="52"><div class="num">2</div></td>
+        <td><h3>Pick a daily reminder</h3><p>Choose a time that feels natural, like your morning coffee or just before bed.</p></td>
+      </tr>
+      <tr>
+        <td width="52"><div class="num">3</div></td>
+        <td><h3>Explore the library</h3><p>Browse sleep stories, focus sounds and guided sessions for stress and anxiety.</p></td>
+      </tr>
+    </table>
+
+    <p style="text-align:center;margin:10px 0 24px;"><a class="btn" href="https://stillpoint.app/start">Start your first session</a></p>
+  </div>
+
+  <div class="apps">
+    <p>Take StillPoint with you</p>
+    <a class="store" href="https://apps.apple.com/app/stillpoint/id1650000000">Download on the App Store</a>
+    <a class="store" href="https://play.google.com/store/apps/details?id=app.stillpoint">Get it on Google Play</a>
+  </div>
+
+  <div class="footer">
+    With care, the StillPoint team<br>
+    <a href="https://stillpoint.app/help">Help</a> &middot;
+    <a href="https://stillpoint.app/settings/email">Email settings</a> &middot;
+    <a href="https://stillpoint.app/unsubscribe">Unsubscribe</a><br>
+    StillPoint Labs, 77 Harbor Way, Vancouver, BC V6B 1A1
+  </div>
+</div>
+</body>
+</html>

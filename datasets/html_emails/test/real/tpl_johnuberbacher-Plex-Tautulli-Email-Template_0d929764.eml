@@ -1,0 +1,1821 @@
+From: newsletter@raw.githubusercontent.com
+Subject: Weekly Plex Newsletter - ${subject}
+X-Source-URL: =?utf-8?q?https=3A//raw=2Egithubusercontent=2Ecom/johnuberbach?=
+ =?utf-8?q?er/Plex-Tautulli-Email-Template/870a44ab0715f1622835aa766e734fd71?=
+ =?utf-8?q?0eea606/custom-newsletters/recently=5Fadded=2Ehtml?=
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+=EF=BB=BF% if data:
+<%
+    import plexpy
+    from plexpy.helpers import grouper, get_img_service
+
+    recently_added =3D data['recently_added']
+    if plexpy.CONFIG.NEWSLETTER_SELF_HOSTED and plexpy.CONFIG.HTTP_BASE_URL:
+        base_url =3D plexpy.CONFIG.HTTP_BASE_URL + plexpy.HTTP_ROOT + 'newsle=
+tter/'
+    elif preview:
+        base_url =3D 'newsletter/'
+    else:
+        base_url =3D ''
+
+    service =3D get_img_service(include_self=3DTrue)
+    if service =3D=3D 'self-hosted' and plexpy.CONFIG.HTTP_BASE_URL:
+        base_url_image =3D plexpy.CONFIG.HTTP_BASE_URL + plexpy.HTTP_ROOT + '=
+image/'
+    elif preview and service and service !=3D 'self-hosted':
+        base_url_image =3D 'image/'
+    else:
+        base_url_image =3D ''
+
+%>
+<!doctype html>
+<html>
+<head>
+	<meta name=3D"viewport" content=3D"width=3Ddevice-width" />
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8">
+    <title>Weekly Plex Newsletter - ${subject}</title>
+    <link rel=3D"shortcut icon" href=3D"${base_url_image + 'images/favicon/fa=
+vicon.ico' if base_url_image else 'https://tautulli.com/images/favicon.ico'}">
+    <style>
+        /* -------------------------------------
+            GLOBAL RESETS
+        ------------------------------------- */
+        img {
+            border: none;
+            -ms-interpolation-mode: bicubic;
+            max-width: 100%;
+        }
+
+        body {
+            font-family: 'Open Sans', Helvetica, Arial, sans-serif;
+            -webkit-font-smoothing: antialiased;
+            font-size: 16px;
+            line-height: 1.4;
+            margin: 0;
+            padding: 0;
+            -ms-text-size-adjust: 100%;
+            -webkit-text-size-adjust: 100%;
+        }
+
+        table {
+            border-collapse: separate;
+            mso-table-lspace: 0pt;
+            mso-table-rspace: 0pt;
+            width: 100%;
+        }
+
+        table td {
+            font-family: 'Open Sans', Helvetica, Arial, sans-serif;
+            font-size: 14px;
+            vertical-align: top;
+        }
+
+        /* -------------------------------------
+            BODY & CONTAINER
+        ------------------------------------- */
+
+        .body {
+            width: 100%;
+        }
+
+        .container {
+            display: block;
+            margin: 0 auto !important;
+            max-width: 100%;
+            padding: 10px;
+            width: 100%;
+        }
+
+        .content {
+            box-sizing: border-box;
+            display: block;
+            margin: 0 auto;
+            max-width: 600px;
+            padding: 10px;
+        }
+
+        /* -------------------------------------
+            HEADER, FOOTER, MAIN
+        ------------------------------------- */
+        .local-preview-note {
+            text-align: center;
+            padding-top: 10px;
+        }
+        .local-preview-note p {
+            color: #282A2D;
+            font-size: 12px;
+        }
+        .main {
+            background: #282A2D;
+            border-radius: 3px;
+            width: 100%;
+            color: #ffffff;
+        }
+
+        .wrapper {
+            box-sizing: border-box;
+            padding: 5px;
+            overflow: auto;
+        }
+
+        .content-block {
+            padding-bottom: 10px;
+            padding-top: 10px;
+        }
+
+        .footer {
+            clear: both;
+            margin-top: 10px;
+            text-align: center;
+            width: 100%;
+            font-size: 12px;
+        }
+        .footer-bar {
+            margin-left: auto;
+            margin-right: auto;
+            width: 200px;
+            border-top: 1px solid #E5A00D;
+            margin-top: 25px;
+        }
+
+        .footer td,
+        .footer p,
+        .footer span,
+        .footer a {
+            color: #fff;
+            font-size: 12px;
+            text-align: center;
+        }
+
+        /* -------------------------------------
+            TYPOGRAPHY
+        ------------------------------------- */
+        h1,
+        h2,
+        h3,
+        h4 {
+            color: #ffffff;
+            font-family: 'Open Sans', Helvetica, Arial, sans-serif;
+            font-weight: 400;
+            margin: 0;
+        }
+
+        p,
+        ul,
+        ol {
+            font-family: 'Open Sans', Helvetica, Arial, sans-serif;
+            font-weight: 400;
+            margin: 0;
+        }
+
+        p li,
+        ul li,
+        ol li {
+            list-style-position: inside;
+            margin-left: 5px;
+        }
+
+        a {
+            text-decoration: underline;
+        }
+
+        /* -------------------------------------
+            OTHER STYLES THAT MIGHT BE USEFUL
+        ------------------------------------- */
+        .mb5 {
+            margin-bottom: 5px;
+        }
+
+        .nowrap {
+            white-space: nowrap;
+            text-overflow: ellipsis;
+            overflow: hidden;
+        }
+
+        .preheader {
+            color: transparent;
+            display: none;
+            height: 0;
+            max-height: 0;
+            max-width: 0;
+            opacity: 0;
+            overflow: hidden;
+            mso-hide: all;
+            visibility: hidden;
+            width: 0;
+        }
+        .view-full {
+            clear: both;
+            color: #282A2D;
+            font-size: 12px;
+            margin-bottom: 10px;
+            text-align: center;
+            width: 100%;
+        }
+        .view-full a {
+            color: #282A2D;
+        }
+
+        .powered-by a {
+            text-decoration: underline;
+        }
+
+        /* -------------------------------------
+            HEADER
+        ------------------------------------- */
+        .header {
+            width: 100%;
+            height: 90px;
+            text-align: center;
+        }
+        .header-img {
+            width: 492px;
+            height: 90px;
+            margin-left: -35px;
+        }
+        .server-name {
+            font-size: 30px;
+            text-align: center;
+        }
+        .dates {
+            color: #aaaaaa;
+            font-size: 20px;
+            text-align: center;
+        }
+        .body-message {
+            font-size: 20px;
+            text-align: center;
+            width: 80%;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* -------------------------------------
+            MEDIA SECTIONS
+        ------------------------------------- */
+        h2 {
+            font-size: 30px;
+            font-weight: 300;
+            margin: 20px 10px 0 10px;
+            text-align: center;
+        }
+
+        h3 {
+            font-size: 25px;
+            font-weight: 300;
+            margin: 0 0 10px 0;
+        }
+
+        .sub-header-icon {
+            height: 30px;
+            width: 30px;
+            vertical-align: middle;
+            margin-right: 5px;
+            margin-bottom: 5px;
+        }
+        .sub-header-bar {
+            margin-left: auto;
+            margin-right: auto;
+            font-size: 30px;
+            text-align: center;
+            width: 200px;
+            border-top: 1px solid #E5A00D;
+            margin-top: 15px;
+            margin-bottom: 25px;
+        }
+        .sub-header-title {
+            margin-left: auto;
+            margin-right: auto;
+            font-size: 30px;
+            text-align: center;
+            font-weight: lighter;
+        }
+        .sub-header-count {
+            margin-left: auto;
+            margin-right: auto;
+            font-size: 30px;
+            text-align: center;
+        }
+        .sub-header-count .count {
+            color: #E5A00D;
+        }
+        .sub-header-count .count-units {
+            color: #aaaaaa;
+            font-size: 20px;
+            text-transform: uppercase;
+        }
+
+        /* -------------------------------------
+            MEDIA CARDS
+        ------------------------------------- */
+        .card-instance {
+            font-size: 12px;
+            overflow: hidden;
+            padding: 3px;
+            width: 502px;
+            min-width: 502px;
+            max-width: 502px;
+        }
+        .card-instance.pad {
+            padding: 0 !important;
+            width: 251px !important;
+            min-width: 251px !important;
+            max-width: 251px !important;
+        }
+        .card-instance.movie,
+        .card-instance.show {
+            height: 233px;
+        }
+        .card-instance.album {
+            height: 158px;
+        }
+        .card-background {
+            background-color: #282828;
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-clip: padding-box;
+            border: 1px solid rgba(255,255,255,.1);
+        }
+        .card-poster-container {
+            width: 152px;
+            min-width: 152px;
+        }
+        .card-instance.movie .card-poster-container,
+        .card-instance.show .card-poster-container{
+            height: 227px;
+        }
+        .card-instance.album .card-poster-container {
+            height: 152px;
+        }
+        .card-poster {
+            background-color: #3F4245;
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-clip: padding-box;
+            border: 1px solid rgba(255,255,255,.1);
+        }
+        .card-poster-overlay {
+            display: block;
+        }
+        .card-info-container {
+            padding-left: 4px;
+            text-align: left;
+        }
+        .card-instance.movie .card-info-container,
+        .card-instance.show .card-info-container{
+            height: 227px;
+        }
+        .card-instance.album .card-info-container {
+            height: 152px;
+        }
+        .card-info-container .card-info-container-table {
+            height: 100%;
+        }
+        .card-info-title {
+            border-bottom: 1px solid rgba(255, 255, 255, .1);
+            line-height: 1.2rem;
+            font-size: 0.9rem;
+            padding: 5px;
+            max-width: 320px;
+        }
+        .card-info-title a {
+            text-decoration: none;
+            color: #ffffff;
+        }
+        .card-info-body {
+            font-size: 0.75rem;
+            padding: 5px;
+            height: 100%;
+        }
+        .card-info-body > p {
+            max-width: 325px;
+            color: #ffffff;
+        }
+        .card-instance.movie .card-info-body,
+        .card-instance.show .card-info-body {
+        }
+        .card-instance.album .card-info-body {
+            height: 82px;
+            min-height: 82px;
+        }
+        .card-info-footer {
+            font-size: 0.6rem;
+            padding-top: 0px;
+            padding-right: 5px;
+            padding-bottom: 5px;
+            padding-left: 5px;
+        }
+        .card-info-footer .badge-container {
+            max-width: 260px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .card-info-footer .star-rating-container {
+            width: 65px;
+        }
+        .card-info-footer .star-rating {
+            margin-left: 4px;
+            font-size: 0.8rem;
+            line-height: 1rem;
+            width: 0.5rem;
+            display: inline-block;
+            vertical-align: bottom;
+        }
+        .star-rating.full {
+            color: #E5A00D;
+        }
+        .star-rating.empty {
+            color: #aaaaaa;
+        }
+        .badge {
+            display: inline-block;
+            min-width: 10px;
+            margin-right: 4px;
+            padding: 3px 7px;
+            font-size: 11px;
+            line-height: 1;
+            text-align: center;
+            white-space: nowrap;
+            vertical-align: middle;
+            background-color: rgba(0, 0, 0, .25);
+            border-radius: 2px;
+            text-overflow: ellipsis;
+            overflow: hidden;
+            color: #ffffff;
+        }
+
+        /* -------------------------------------
+            RESPONSIVE AND MOBILE FRIENDLY STYLES
+        ------------------------------------- */
+        @media only screen and (max-width: 1040px) {
+            .card-instance {
+                display: block !important;
+                margin-top: 0 !important;
+                margin-right: auto !important;
+                margin-bottom: 0 !important;
+                margin-left: auto !important;
+            }
+
+            //table[class=3Dbody] .header {
+            //    height: 75px !important;
+            //}
+            table[class=3Dbody] .header-img {
+                width: 410px;
+                height: 75px;
+                margin-left: -30px;
+            }
+
+            table[class=3Dbody] h1 {
+                font-size: 28px !important;
+                margin-bottom: 10px !important;
+            }
+
+            table[class=3Dbody] .server-name {
+                font-size: 20px !important;
+            }
+            table[class=3Dbody] .dates,
+            table[class=3Dbody] .body-message {
+                font-size: 14px !important;
+            }
+            table[class=3Dbody] .sub-header > div {
+                font-size: 20px !important;
+            }
+            table[class=3Dbody] .sub-header-title {
+                font-size: 20px !important;
+            }
+            table[class=3Dbody] .sub-header-icon {
+                height: 20px !important;
+                width: 20px !important;
+            }
+            table[class=3Dbody] .count {
+                font-size: 20px !important;
+            }
+            table[class=3Dbody] .count-units {
+                font-size: 14px !important;
+            }
+
+            table[class=3Dbody] .content {
+                padding: 0 !important;
+            }
+
+            table[class=3Dbody] .container {
+                padding: 0 !important;
+                width: 100% !important;
+				max-width: 600px !important;
+            }
+
+            table[class=3Dbody] .main {
+                border-left-width: 0 !important;
+                border-radius: 0 !important;
+                border-right-width: 0 !important;
+            }
+        }
+
+        /* -------------------------------------
+            PRESERVE THESE STYLES IN THE HEAD
+        ------------------------------------- */
+        @media all {
+            .ExternalClass {
+                width: 100%;
+            }
+
+            .ExternalClass,
+            .ExternalClass p,
+            .ExternalClass span,
+            .ExternalClass font,
+            .ExternalClass td,
+            .ExternalClass div {
+                line-height: 100%;
+            }
+
+            .apple-link a {
+                color: inherit !important;
+                font-family: inherit !important;
+                font-size: inherit !important;
+                font-weight: inherit !important;
+                line-height: inherit !important;
+                text-decoration: none !important;
+            }
+        }
+
+    </style>
+</head>
+<body style=3D"font-family: 'Open Sans', Helvetica, Arial, sans-serif;-webkit=
+-font-smoothing: antialiased;font-size: 14px;line-height: 1.4;margin: 0;paddi=
+ng: 0;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;">
+% if preview and service and service !=3D 'self-hosted':
+<div class=3D"local-preview-note" style=3D"text-align: center;padding-top: 10=
+px;"><p style=3D"font-family: 'Open Sans', Helvetica, Arial, sans-serif;font-=
+weight: 400;margin: 0;color: #282A2D;font-size: 12px;">Note: Local preview im=
+ages only - images will be uploaded to ${service.capitalize()} when the newsl=
+etter is sent.</p></div>  <!-- IGNORE SAVE -->
+% elif preview and not service:
+<div class=3D"local-preview-note" style=3D"text-align: center;padding-top: 10=
+px;"><p style=3D"font-family: 'Open Sans', Helvetica, Arial, sans-serif;font-=
+weight: 400;margin: 0;color: #282A2D;font-size: 12px;">Warning: The Image Hos=
+ting setting must be enabled for images to display on the newsletter.</p></di=
+v>  <!-- IGNORE SAVE -->
+% endif
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=3D"body" style=
+=3D"background: #282A2D;border-collapse: separate;mso-table-lspace: 0pt;mso-t=
+able-rspace: 0pt;width: 100%;">
+    <tr>
+        <td class=3D"container" style=3D"font-family: 'Open Sans', Helvetica,=
+ Arial, sans-serif;font-size: 14px;vertical-align: top;display: block;max-wid=
+th: 100%;padding: 0px;max-width: 600px !important;width: 100%;margin: 0 auto =
+!important;">
+            <div class=3D"content" style=3D"box-sizing: border-box;display: b=
+lock;margin: 0 auto;max-width: 600px;padding: 0px;">
+                <span class=3D"preheader" style=3D"color: transparent;display=
+: none;height: 0;max-height: 0;max-width: 0;opacity: 0;overflow: hidden;mso-h=
+ide: all;visibility: hidden;width: 0;">Weekly Plex Newsletter - ${subject}</s=
+pan>
+                % if base_url and not preview:
+                <div class=3D"view-full" style=3D"clear: both;color: #282A2D;=
+font-size: 12px;margin-bottom: 10px;text-align: center;width: 100%;">  <!-- I=
+GNORE SAVE -->
+                    <a href=3D"${base_url + uuid}" title=3D"View full newslet=
+ter" target=3D"_blank" style=3D"text-decoration: underline;color: #282A2D;">C=
+lick here to view the full newsletter.</a>  <!-- IGNORE SAVE -->
+                </div>  <!-- IGNORE SAVE -->
+                % endif
+                <table border=3D"0" cellpadding=3D"3" cellspacing=3D"0" class=
+=3D"main" style=3D"border-collapse: separate;mso-table-lspace: 0pt;mso-table-=
+rspace: 0pt;width: 100%;background: #282A2D;color: #ffffff;">
+                    <tr>
+                        <td class=3D"wrapper" style=3D"font-family: 'Open San=
+s', Helvetica, Arial, sans-serif;font-size: 14px;vertical-align: top;box-sizi=
+ng: border-box;padding: 5px;overflow: auto;">
+                            <div class=3D"header" style=3D"width: 100%;height=
+: 90px;text-align: center;">
+                                <img src=3D"${base_url_image + 'images/newsle=
+tter/newsletter-header.png' if base_url_image else 'https://i.imgur.com/fE0Eo=
+HD.png'}" class=3D"header-img" width=3D"492" height=3D"90" style=3D"border: n=
+one;-ms-interpolation-mode: bicubic;max-width: 100%;width: 492px;height: 90px=
+;margin-top: 5px; margin-left: -35px;">
+                            </div>
+                            <div class=3D"dates" style=3D"color: #aaaaaa;font=
+-size: 20px;text-align: center;padding-top: 10px;">${parameters['start_date']=
+} - ${parameters['end_date']}</div>
+                        </td>
+                    </tr>
+                    % if message:
+                    <tr>
+                        <td class=3D"wrapper" style=3D"font-family: 'Open San=
+s', Helvetica, Arial, sans-serif;font-size: 14px;vertical-align: top;box-sizi=
+ng: border-box;padding: 5px;overflow: auto;">
+                            <div class=3D"sub-header-bar" style=3D"margin-lef=
+t: auto;margin-right: auto;font-size: 30px;text-align: center;width: 200px;bo=
+rder-top: 1px solid #E5A00D;margin-top: 15px;margin-bottom: 25px;"></div>
+                            <div class=3D"body-message" style=3D"font-size: 2=
+0px;text-align: center;width: 80%;margin-left: auto;margin-right: auto;">${'<=
+br>'.join(l for l in message.splitlines()) | n}</div>
+                        </td>
+                    </tr>
+                    % endif
+                    % if recently_added.get('movie'):
+                    <tr>
+                        <td class=3D"wrapper" style=3D"font-family: 'Open San=
+s', Helvetica, Arial, sans-serif;font-size: 14px;vertical-align: top;box-sizi=
+ng: border-box;padding: 5px;overflow: auto;">
+                            <div class=3D"sub-header-bar" style=3D"margin-lef=
+t: auto;margin-right: auto;font-size: 30px;text-align: center;width: 200px;bo=
+rder-top: 1px solid #E5A00D;margin-top: 15px;margin-bottom: 25px;"></div>
+                            <div class=3D"sub-header-title" style=3D"margin-l=
+eft: auto;margin-right: auto;font-size: 30px;text-align: center;font-weight: =
+lighter;">
+                                <img src=3D"${(base_url_image + 'images/libra=
+ries/movie.png') if base_url_image else 'https://tautulli.com/images/librarie=
+s/movie.png'}" class=3D"sub-header-icon" width=3D"30" height=3D"30" style=3D"=
+border: none;-ms-interpolation-mode: bicubic;max-width: 100%;height: 30px;wid=
+th: 30px;vertical-align: middle;margin-right: 5px;margin-bottom: 5px;"> Recen=
+tly Added Movies
+                            </div>
+                            <div class=3D"sub-header-count" style=3D"margin-l=
+eft: auto;margin-right: auto;font-size: 30px;text-align: center;">
+                                <span class=3D"count" style=3D"color: #E5A00D=
+;">${len(recently_added['movie'])}</span> <span class=3D"count-units" style=
+=3D"color: #aaaaaa;font-size: 20px;text-transform: uppercase;">movie${'s' if =
+len(recently_added['movie']) > 1 else ''}</span>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style=3D"font-family: 'Open Sans', Helvetica, Ari=
+al, sans-serif;font-size: 14px;vertical-align: top;">
+                            <table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"border-collapse: separate;mso-table-lspace: 0pt;mso-table-rsp=
+ace: 0pt;width: 100%;">
+                                % for movie_a, movie_b in grouper(recently_ad=
+ded['movie'], 2):
+                                <tr>
+                                    <td style=3D"font-family: 'Open Sans', He=
+lvetica, Arial, sans-serif;font-size: 14px;vertical-align: top;">
+                                        <table border=3D"0" cellpadding=3D"0"=
+ cellspacing=3D"0" width=3D"100%" style=3D"border-collapse: separate;mso-tabl=
+e-lspace: 0pt;mso-table-rspace: 0pt;width: 100%;">
+                                            <tr>
+                                                % for movie in (movie_a, movi=
+e_b):
+                                                % if movie:
+                                                % if not movie_b:
+                                                <td align=3D"center" valign=
+=3D"top" class=3D"card-instance pad" style=3D"display: none!important;font-fa=
+mily: 'Open Sans', Helvetica, Arial, sans-serif;font-size: 12px;vertical-alig=
+n: top;overflow: hidden;padding: 0 !important;width: 251px !important;min-wid=
+th: 251px !important;max-width: 251px !important;"></td>
+                                                % endif
+                                                <td align=3D"center" valign=
+=3D"top" class=3D"card-instance movie" style=3D"font-family: 'Open Sans', Hel=
+vetica, Arial, sans-serif;font-size: 12px;vertical-align: top;overflow: hidde=
+n;padding: 3px;width: 502px;min-width: 502px;max-width: 502px;height: 233px;d=
+isplay: block; margin: 0 auto;">
+                                                    <table border=3D"0" cellp=
+adding=3D"0" cellspacing=3D"3" width=3D"100%" class=3D"card-background" style=
+=3D"background-image: url(${(base_url_image + movie['art_hash']) if base_url_=
+image else movie['art_url']});border-collapse: separate;mso-table-lspace: 0pt=
+;mso-table-rspace: 0pt;width: 100%;background-color: #282828;background-posit=
+ion: center;background-size: cover;background-repeat: no-repeat;background-cl=
+ip: padding-box;border: 1px solid rgba(255,255,255,.1);">
+                                                        <tr>
+                                                            <td class=3D"card=
+-poster-container" style=3D"font-family: 'Open Sans', Helvetica, Arial, sans-=
+serif;font-size: 14px;vertical-align: top;width: 152px;min-width: 152px;heigh=
+t: 227px;">
+                                                                <table border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=3D"card-poster" style=3D"bac=
+kground-image: url(${(base_url_image + movie['thumb_hash']) if base_url_image=
+ else movie['thumb_url']});border-collapse: separate;mso-table-lspace: 0pt;ms=
+o-table-rspace: 0pt;width: 100%;background-color: #3F4245;background-position=
+: center;background-size: cover;background-repeat: no-repeat;background-clip:=
+ padding-box;border: 1px solid rgba(255,255,255,.1);">
+                                                                    <tr>
+                                                                        <td s=
+tyle=3D"font-family: 'Open Sans', Helvetica, Arial, sans-serif;font-size: 14p=
+x;vertical-align: top;">
+                                                                            <=
+a href=3D"${parameters['pms_web_url']}#!/server/${parameters['pms_identifier'=
+]}/details?key=3D%2Flibrary%2Fmetadata%2F${movie['rating_key']}" title=3D"${m=
+ovie['title']}" target=3D"_blank" style=3D"text-decoration: underline;">
+                                                                             =
+   <img class=3D"card-poster-overlay" src=3D"${base_url_image + 'images/newsl=
+etter/view-on-plex-poster.png' if base_url_image else 'https://tautulli.com/i=
+mages/newsletter/view-on-plex-poster.png'}" width=3D"150" height=3D"225" styl=
+e=3D"border: none;-ms-interpolation-mode: bicubic;max-width: 100%;display: bl=
+ock;">
+                                                                            <=
+/a>
+                                                                        </td>
+                                                                    </tr>
+                                                                </table>
+                                                            </td>
+                                                            <td class=3D"card=
+-info-container" style=3D"font-family: 'Open Sans', Helvetica, Arial, sans-se=
+rif;font-size: 14px;vertical-align: top;padding-left: 4px;text-align: left;he=
+ight: 227px;">
+                                                                <table border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=3D"card-info-container-table=
+" style=3D"border-collapse: separate;mso-table-lspace: 0pt;mso-table-rspace: =
+0pt;width: 100%;height: 100%;">
+                                                                    <tr>
+                                                                        <td c=
+lass=3D"card-info-title nowrap" style=3D"font-family: 'Open Sans', Helvetica,=
+ Arial, sans-serif;font-size: 0.9rem;vertical-align: top;white-space: nowrap;=
+text-overflow: ellipsis;overflow: hidden;border-bottom: 1px solid rgba(255, 2=
+55, 255, .1);line-height: 1.2rem;padding: 5px;max-width: 320px;">
+                                                                            <=
+a href=3D"${parameters['pms_web_url']}#!/server/${parameters['pms_identifier'=
+]}/details?key=3D%2Flibrary%2Fmetadata%2F${movie['rating_key']}" title=3D"${m=
+ovie['title']}" target=3D"_blank" style=3D"text-decoration: none;color: #ffff=
+ff;">${movie['title']}</a>
+                                                                        </td>
+                                                                    </tr>
+                                                                    <tr>
+                                                                        <td c=
+lass=3D"card-info-body" style=3D"font-family: 'Open Sans', Helvetica, Arial, =
+sans-serif;font-size: 0.75rem;vertical-align: top;padding: 5px;height: 100%;">
+                                                                            %=
+ if movie['tagline']:
+                                                                            <=
+p class=3D"nowrap mb5" style=3D"font-family: 'Open Sans', Helvetica, Arial, s=
+ans-serif;font-weight: 400;margin: 0;margin-bottom: 5px;white-space: nowrap;t=
+ext-overflow: ellipsis;overflow: hidden;max-width: 325px;color: #ffffff;">
+                                                                             =
+   <em>${movie['tagline']}</em>
+                                                                            <=
+/p>
+                                                                            %=
+ endif
+                                                                            <=
+p style=3D"font-family: 'Open Sans', Helvetica, Arial, sans-serif;font-weight=
+: 400;margin: 0;max-width: 325px;color: #ffffff;">
+                                                                             =
+   ${movie['summary'][:450] + (movie['summary'][450:] and '...')}
+                                                                            <=
+/p>
+                                                                        </td>
+                                                                    </tr>
+                                                                    <tr>
+                                                                        <td c=
+lass=3D"card-info-footer nowrap" style=3D"font-family: 'Open Sans', Helvetica=
+, Arial, sans-serif;font-size: 0.6rem;vertical-align: top;white-space: nowrap=
+;text-overflow: ellipsis;overflow: hidden;padding-top: 0px;padding-right: 5px=
+;padding-bottom: 5px;padding-left: 5px;">
+                                                                            <=
+table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" style=3D"border-collap=
+se: separate;mso-table-lspace: 0pt;mso-table-rspace: 0pt;width: 100%;">
+                                                                             =
+   <tr>
+                                                                             =
+       <td class=3D"badge-container" style=3D"font-family: 'Open Sans', Helve=
+tica, Arial, sans-serif;font-size: 14px;vertical-align: top;max-width: 260px;=
+white-space: nowrap;overflow: hidden;text-overflow: ellipsis;">
+                                                                             =
+           <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" style=3D"b=
+order-collapse: separate;mso-table-lspace: 0pt;mso-table-rspace: 0pt;width: 1=
+00%;">
+                                                                             =
+               <tr>
+                                                                             =
+                   % if movie['year']:
+                                                                             =
+                   <td class=3D"badge" title=3D"${movie['year']}" style=3D"fo=
+nt-family: 'Open Sans', Helvetica, Arial, sans-serif;font-size: 11px;vertical=
+-align: middle;display: inline-block;min-width: 10px;margin-right: 4px;paddin=
+g: 3px 7px;line-height: 1;text-align: center;white-space: nowrap;background-c=
+olor: rgba(0, 0, 0, .25);border-radius: 2px;text-overflow: ellipsis;overflow:=
+ hidden;color: #ffffff;">${movie['year']}</td>
+                                                                             =
+                   % endif
+                                                                             =
+                   % if movie['duration']:
+                                                                             =
+                   <% duration =3D int(int(movie['duration'])/60000) %>
+                                                                             =
+                   <td class=3D"badge" title=3D"${duration} mins" style=3D"fo=
+nt-family: 'Open Sans', Helvetica, Arial, sans-serif;font-size: 11px;vertical=
+-align: middle;display: inline-block;min-width: 10px;margin-right: 4px;paddin=
+g: 3px 7px;line-height: 1;text-align: center;white-space: nowrap;background-c=
+olor: rgba(0, 0, 0, .25);border-radius: 2px;text-overflow: ellipsis;overflow:=
+ hidden;color: #ffffff;">${duration} mins</td>
+                                                                             =
+                   % endif
+                                                                             =
+                   % if movie['genres']:
+                                                                             =
+                   % for genre in movie['genres'][:]:
+                                                                             =
+                   <td class=3D"badge" title=3D"${genre}" style=3D"font-famil=
+y: 'Open Sans', Helvetica, Arial, sans-serif;font-size: 11px;vertical-align: =
+middle;display: inline-block;min-width: 10px;margin-right: 4px;padding: 3px 7=
+px;line-height: 1;text-align: center;white-space: nowrap;background-color: rg=
+ba(0, 0, 0, .25);border-radius: 2px;text-overflow: ellipsis;overflow: hidden;=
+color: #ffffff;">${genre}</td>
+                                                                             =
+                   % endfor
+                                                                             =
+                   % endif
+                                                                             =
+               </tr>
+                                                                             =
+           </table>
+                                                                             =
+       </td>
+                                                                             =
+       % if movie['rating']:
+                                                                             =
+       <% rating =3D int(round(float(movie['rating']) / 2)) %>
+                                                                             =
+       <td class=3D"star-rating-container" title=3D"${int(float(movie['rating=
+'])/0.1)}%" align=3D"right" style=3D"font-family: 'Open Sans', Helvetica, Ari=
+al, sans-serif;font-size: 14px;vertical-align: top;width: 65px;">
+                                                                             =
+           <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" style=3D"b=
+order-collapse: separate;mso-table-lspace: 0pt;mso-table-rspace: 0pt;width: 1=
+00%;">
+                                                                             =
+               <tr>
+                                                                             =
+                   % for _ in range(rating):
+                                                                             =
+                   <td class=3D"star-rating full" style=3D"font-family: 'Open=
+ Sans', Helvetica, Arial, sans-serif;font-size: 0.8rem;vertical-align: bottom=
+;margin-left: 4px;line-height: 1rem;width: 0.5rem;display: inline-block;color=
+: #E5A00D;">&#9733;</td>
+                                                                             =
+                   % endfor
+                                                                             =
+                   % for _ in range(5-rating):
+                                                                             =
+                   <td class=3D"star-rating empty" style=3D"font-family: 'Ope=
+n Sans', Helvetica, Arial, sans-serif;font-size: 0.8rem;vertical-align: botto=
+m;margin-left: 4px;line-height: 1rem;width: 0.5rem;display: inline-block;colo=
+r: #aaaaaa;">&#9734;</td>
+                                                                             =
+                   % endfor
+                                                                             =
+               </tr>
+                                                                             =
+           </table>
+                                                                             =
+       </td>
+                                                                             =
+       % endif
+                                                                             =
+   </tr>
+                                                                            <=
+/table>
+                                                                        </td>
+                                                                    </tr>
+                                                                </table>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                % if not movie_b:
+                                                <td align=3D"center" valign=
+=3D"top" class=3D"card-instance pad" style=3D"display: none!important;font-fa=
+mily: 'Open Sans', Helvetica, Arial, sans-serif;font-size: 12px;vertical-alig=
+n: top;overflow: hidden;padding: 0 !important;width: 251px !important;min-wid=
+th: 251px !important;max-width: 251px !important;"></td>
+                                                % endif
+                                                % endif
+                                                % endfor
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                                % endfor
+                            </table>
+                        </td>
+                    </tr>
+                    % endif
+                    % if recently_added.get('show'):
+                    <tr>
+                        <td class=3D"wrapper" style=3D"font-family: 'Open San=
+s', Helvetica, Arial, sans-serif;font-size: 14px;vertical-align: top;box-sizi=
+ng: border-box;padding: 5px;overflow: auto;">
+                            <div class=3D"sub-header-bar" style=3D"margin-lef=
+t: auto;margin-right: auto;font-size: 30px;text-align: center;width: 200px;bo=
+rder-top: 1px solid #E5A00D;margin-top: 15px;margin-bottom: 25px;"></div>
+                            <div class=3D"sub-header-title" style=3D"margin-l=
+eft: auto;margin-right: auto;font-size: 30px;text-align: center;font-weight: =
+lighter;">
+                                <img src=3D"${(base_url_image + 'images/libra=
+ries/show.png') if base_url_image else 'https://tautulli.com/images/libraries=
+/show.png'}" class=3D"sub-header-icon" width=3D"30" height=3D"30" style=3D"bo=
+rder: none;-ms-interpolation-mode: bicubic;max-width: 100%;height: 30px;width=
+: 30px;vertical-align: middle;margin-right: 5px;margin-bottom: 5px;"> Recentl=
+y Added TV Shows
+                            </div>
+                            <div class=3D"sub-header-count" style=3D"margin-l=
+eft: auto;margin-right: auto;font-size: 30px;text-align: center;">
+                                <span class=3D"count" style=3D"color: #E5A00D=
+;">${len(recently_added['show'])}</span> <span class=3D"count-units" style=3D=
+"color: #aaaaaa;font-size: 20px;text-transform: uppercase;">show${'s' if len(=
+recently_added['show']) > 1 else ''}</span>&nbsp;/&nbsp;
+                                <% total_episodes =3D sum(season['episode_cou=
+nt'] for show in recently_added['show'] for season in show['season']) %>
+                                <span class=3D"count" style=3D"color: #E5A00D=
+;">${total_episodes}</span> <span class=3D"count-units" style=3D"color: #aaaa=
+aa;font-size: 20px;text-transform: uppercase;">episode${'s' if total_episodes=
+ > 1 else ''}</span>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style=3D"font-family: 'Open Sans', Helvetica, Ari=
+al, sans-serif;font-size: 14px;vertical-align: top;">
+                            <table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"border-collapse: separate;mso-table-lspace: 0pt;mso-table-rsp=
+ace: 0pt;width: 100%;">
+                                % for show_a, show_b in grouper(recently_adde=
+d['show'], 2):
+                                <tr>
+                                    <td style=3D"font-family: 'Open Sans', He=
+lvetica, Arial, sans-serif;font-size: 14px;vertical-align: top;">
+                                        <table border=3D"0" cellpadding=3D"0"=
+ cellspacing=3D"0" width=3D"100%" style=3D"border-collapse: separate;mso-tabl=
+e-lspace: 0pt;mso-table-rspace: 0pt;width: 100%;">
+                                            <tr>
+                                                % for show in (show_a, show_b=
+):
+                                                % if show:
+                                                % if not show_b:
+                                                <td align=3D"center" valign=
+=3D"top" class=3D"card-instance pad" style=3D"display: none!important;font-fa=
+mily: 'Open Sans', Helvetica, Arial, sans-serif;font-size: 12px;vertical-alig=
+n: top;overflow: hidden;padding: 0 !important;width: 251px !important;min-wid=
+th: 251px !important;max-width: 251px !important;"></td>
+                                                % endif
+                                                <%
+                                                    if show['season_count'] =
+=3D=3D 1:
+                                                        if show['season'][0][=
+'episode_count'] =3D=3D 1:
+                                                            link_rating_key =
+=3D show['season'][0]['episode'][0]['rating_key']
+                                                        else:
+                                                            link_rating_key =
+=3D show['season'][0]['episode'][0]['parent_rating_key']
+                                                    else:
+                                                        link_rating_key =3D s=
+how['rating_key']
+                                                %>
+                                                <td align=3D"center" valign=
+=3D"top" class=3D"card-instance show" style=3D"font-family: 'Open Sans', Helv=
+etica, Arial, sans-serif;font-size: 12px;vertical-align: top;overflow: hidden=
+;padding: 3px;width: 502px;min-width: 502px;max-width: 502px;height: 233px;di=
+splay: block; margin: 0 auto;">
+                                                    <table border=3D"0" cellp=
+adding=3D"0" cellspacing=3D"3" width=3D"100%" class=3D"card-background" style=
+=3D"background-image: url(${(base_url_image + show['art_hash']) if base_url_i=
+mage else show['art_url']});border-collapse: separate;mso-table-lspace: 0pt;m=
+so-table-rspace: 0pt;width: 100%;background-color: #282828;background-positio=
+n: center;background-size: cover;background-repeat: no-repeat;background-clip=
+: padding-box;border: 1px solid rgba(255,255,255,.1);">
+                                                        <tr>
+                                                            <td class=3D"card=
+-poster-container" style=3D"font-family: 'Open Sans', Helvetica, Arial, sans-=
+serif;font-size: 14px;vertical-align: top;width: 152px;min-width: 152px;heigh=
+t: 227px;">
+                                                                <table border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=3D"card-poster" style=3D"bac=
+kground-image: url(${(base_url_image + show['thumb_hash']) if base_url_image =
+else show['thumb_url']});border-collapse: separate;mso-table-lspace: 0pt;mso-=
+table-rspace: 0pt;width: 100%;background-color: #3F4245;background-position: =
+center;background-size: cover;background-repeat: no-repeat;background-clip: p=
+adding-box;border: 1px solid rgba(255,255,255,.1);">
+                                                                    <tr>
+                                                                        <td s=
+tyle=3D"font-family: 'Open Sans', Helvetica, Arial, sans-serif;font-size: 14p=
+x;vertical-align: top;">
+                                                                            <=
+a href=3D"${parameters['pms_web_url']}#!/server/${parameters['pms_identifier'=
+]}/details?key=3D%2Flibrary%2Fmetadata%2F${link_rating_key}" title=3D"${show[=
+'title']}" target=3D"_blank" style=3D"text-decoration: underline;">
+                                                                             =
+   <img class=3D"card-poster-overlay" src=3D"${base_url_image + 'images/newsl=
+etter/view-on-plex-poster.png' if base_url_image else 'https://tautulli.com/i=
+mages/newsletter/view-on-plex-poster.png'}" width=3D"150" height=3D"225" styl=
+e=3D"border: none;-ms-interpolation-mode: bicubic;max-width: 100%;display: bl=
+ock;">
+                                                                            <=
+/a>
+                                                                        </td>
+                                                                    </tr>
+                                                                </table>
+                                                            </td>
+                                                            <td class=3D"card=
+-info-container" style=3D"font-family: 'Open Sans', Helvetica, Arial, sans-se=
+rif;font-size: 14px;vertical-align: top;padding-left: 4px;text-align: left;he=
+ight: 227px;">
+                                                                <table border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=3D"card-info-container-table=
+" style=3D"border-collapse: separate;mso-table-lspace: 0pt;mso-table-rspace: =
+0pt;width: 100%;height: 100%;">
+                                                                    <tr>
+                                                                        <td c=
+lass=3D"card-info-title nowrap" style=3D"font-family: 'Open Sans', Helvetica,=
+ Arial, sans-serif;font-size: 0.9rem;vertical-align: top;white-space: nowrap;=
+text-overflow: ellipsis;overflow: hidden;border-bottom: 1px solid rgba(255, 2=
+55, 255, .1);line-height: 1.2rem;padding: 5px;max-width: 320px;">
+                                                                            <=
+a href=3D"${parameters['pms_web_url']}#!/server/${parameters['pms_identifier'=
+]}/details?key=3D%2Flibrary%2Fmetadata%2F${link_rating_key}" title=3D"${show[=
+'title']}" target=3D"_blank" style=3D"text-decoration: none;color: #ffffff;">=
+${show['title']}</a>
+                                                                        </td>
+                                                                    </tr>
+                                                                    <tr>
+                                                                        <td c=
+lass=3D"card-info-body" style=3D"font-family: 'Open Sans', Helvetica, Arial, =
+sans-serif;font-size: 0.75rem;vertical-align: top;padding: 5px;height: 100%;">
+                                                                            <=
+p class=3D"nowrap mb5" style=3D"font-family: 'Open Sans', Helvetica, Arial, s=
+ans-serif;font-weight: 400;margin: 0;margin-bottom: 5px;white-space: nowrap;t=
+ext-overflow: ellipsis;overflow: hidden;max-width: 325px;color: #ffffff;">
+                                                                             =
+   % if show['season_count'] > 1:
+                                                                             =
+       <em>${show['season_count']} seasons&nbsp;/&nbsp;</em>
+                                                                             =
+   % endif
+                                                                             =
+   <% total_show_episodes =3D sum(s['episode_count'] for s in show['season'])=
+ %>
+                                                                             =
+   <em>${total_show_episodes} episode${'s' if total_show_episodes > 1 else ''=
+}</em>
+                                                                            <=
+/p>
+                                                                            <=
+p class=3D"nowrap mb5" style=3D"font-family: 'Open Sans', Helvetica, Arial, s=
+ans-serif;font-weight: 400;margin: 0;margin-bottom: 5px;white-space: nowrap;t=
+ext-overflow: ellipsis;overflow: hidden;max-width: 325px;color: #ffffff;">
+                                                                             =
+   % for i, season in enumerate(show['season'][:8]):
+                                                                             =
+       % if season['episode_count'] =3D=3D 1:
+                                                                             =
+           Season ${season['media_index']} &middot; Episode ${season['episode=
+'][0]['media_index']} - ${season['episode'][0]['title']}
+                                                                             =
+       % else:
+                                                                             =
+           Season ${season['media_index']} &middot; Episodes ${season['episod=
+e_range']}
+                                                                             =
+       % endif
+                                                                             =
+       % if i < min(show['season_count'], 7):
+                                                                             =
+           <br>
+                                                                             =
+       % elif i =3D=3D 7 and show['season_count'] > 8:
+                                                                             =
+           <% remaining_seasons =3D show['season_count'] - 8 %>
+                                                                             =
+           ...plus ${remaining_seasons} more season${'s' if remaining_seasons=
+ > 1 else ''}!
+                                                                             =
+       % endif
+                                                                             =
+   % endfor
+                                                                            <=
+/p>
+                                                                            <=
+p style=3D"font-family: 'Open Sans', Helvetica, Arial, sans-serif;font-weight=
+: 400;margin: 0;max-width: 325px;color: #ffffff;">
+                                                                             =
+   % if show['season_count'] =3D=3D 1 and show['season'][0]['episode_count'] =
+=3D=3D 1:
+                                                                             =
+   ${show['season'][0]['episode'][0]['summary'][:350] + (show['season'][0]['e=
+pisode'][0]['summary'][350:] and '...')}
+                                                                             =
+   % else:
+                                                                             =
+   <% length =3D max(0, 350 - 50 * (show['season_count'] - 1)) %>
+                                                                             =
+       % if length:
+                                                                             =
+       ${show['summary'][:length] + (show['summary'][length:] and '...')}
+                                                                             =
+       % endif
+                                                                             =
+   % endif
+                                                                            <=
+/p>
+                                                                        </td>
+                                                                    </tr>
+                                                                    <tr>
+                                                                        <td c=
+lass=3D"card-info-footer nowrap" style=3D"font-family: 'Open Sans', Helvetica=
+, Arial, sans-serif;font-size: 0.6rem;vertical-align: top;white-space: nowrap=
+;text-overflow: ellipsis;overflow: hidden;padding-top: 0px;padding-right: 5px=
+;padding-bottom: 5px;padding-left: 5px;">
+                                                                            <=
+table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" style=3D"border-collap=
+se: separate;mso-table-lspace: 0pt;mso-table-rspace: 0pt;width: 100%;">
+                                                                             =
+   <tr>
+                                                                             =
+       <td class=3D"badge-container" style=3D"font-family: 'Open Sans', Helve=
+tica, Arial, sans-serif;font-size: 14px;vertical-align: top;max-width: 260px;=
+white-space: nowrap;overflow: hidden;text-overflow: ellipsis;">
+                                                                             =
+           <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" style=3D"b=
+order-collapse: separate;mso-table-lspace: 0pt;mso-table-rspace: 0pt;width: 1=
+00%;">
+                                                                             =
+               <tr>
+                                                                             =
+                   % if show['year']:
+                                                                             =
+                   <td class=3D"badge" title=3D"${show['year']}" style=3D"fon=
+t-family: 'Open Sans', Helvetica, Arial, sans-serif;font-size: 11px;vertical-=
+align: middle;display: inline-block;min-width: 10px;margin-right: 4px;padding=
+: 3px 7px;line-height: 1;text-align: center;white-space: nowrap;background-co=
+lor: rgba(0, 0, 0, .25);border-radius: 2px;text-overflow: ellipsis;overflow: =
+hidden;color: #ffffff;">${show['year']}</td>
+                                                                             =
+                   % endif
+                                                                             =
+                   % if show['duration']:
+                                                                             =
+                   <% duration =3D int(int(show['duration'])/60000) %>
+                                                                             =
+                   <td class=3D"badge" title=3D"${duration} mins" style=3D"fo=
+nt-family: 'Open Sans', Helvetica, Arial, sans-serif;font-size: 11px;vertical=
+-align: middle;display: inline-block;min-width: 10px;margin-right: 4px;paddin=
+g: 3px 7px;line-height: 1;text-align: center;white-space: nowrap;background-c=
+olor: rgba(0, 0, 0, .25);border-radius: 2px;text-overflow: ellipsis;overflow:=
+ hidden;color: #ffffff;">${duration} mins</td>
+                                                                             =
+                   % endif
+                                                                             =
+                   % if show['genres']:
+                                                                             =
+                   % for genre in show['genres'][:2]:
+                                                                             =
+                   <td class=3D"badge" title=3D"${genre}" style=3D"font-famil=
+y: 'Open Sans', Helvetica, Arial, sans-serif;font-size: 11px;vertical-align: =
+middle;display: inline-block;min-width: 10px;margin-right: 4px;padding: 3px 7=
+px;line-height: 1;text-align: center;white-space: nowrap;background-color: rg=
+ba(0, 0, 0, .25);border-radius: 2px;text-overflow: ellipsis;overflow: hidden;=
+color: #ffffff;">${genre}</td>
+                                                                             =
+                   % endfor
+                                                                             =
+                   % endif
+                                                                             =
+               </tr>
+                                                                             =
+           </table>
+                                                                             =
+       </td>
+                                                                             =
+       % if show['rating']:
+                                                                             =
+       <% rating =3D int(round(float(show['rating']) / 2)) %>
+                                                                             =
+       <td class=3D"star-rating-container" title=3D"${int(float(show['rating'=
+])/0.1)}%" align=3D"right" style=3D"font-family: 'Open Sans', Helvetica, Aria=
+l, sans-serif;font-size: 14px;vertical-align: top;width: 65px;">
+                                                                             =
+           <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" style=3D"b=
+order-collapse: separate;mso-table-lspace: 0pt;mso-table-rspace: 0pt;width: 1=
+00%;">
+                                                                             =
+               <tr>
+                                                                             =
+                   % for _ in range(rating):
+                                                                             =
+                   <td class=3D"star-rating full" style=3D"font-family: 'Open=
+ Sans', Helvetica, Arial, sans-serif;font-size: 0.8rem;vertical-align: bottom=
+;margin-left: 4px;line-height: 1rem;width: 0.5rem;display: inline-block;color=
+: #E5A00D;">&#9733;</td>
+                                                                             =
+                   % endfor
+                                                                             =
+                   % for _ in range(5-rating):
+                                                                             =
+                   <td class=3D"star-rating empty" style=3D"font-family: 'Ope=
+n Sans', Helvetica, Arial, sans-serif;font-size: 0.8rem;vertical-align: botto=
+m;margin-left: 4px;line-height: 1rem;width: 0.5rem;display: inline-block;colo=
+r: #aaaaaa;">&#9734;</td>
+                                                                             =
+                   % endfor
+                                                                             =
+               </tr>
+                                                                             =
+           </table>
+                                                                             =
+       </td>
+                                                                             =
+       % endif
+                                                                             =
+   </tr>
+                                                                            <=
+/table>
+                                                                        </td>
+                                                                    </tr>
+                                                                </table>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                % if not show_b:
+                                                <td align=3D"center" valign=
+=3D"top" class=3D"card-instance pad" style=3D"display: none!important;font-fa=
+mily: 'Open Sans', Helvetica, Arial, sans-serif;font-size: 12px;vertical-alig=
+n: top;overflow: hidden;padding: 0 !important;width: 251px !important;min-wid=
+th: 251px !important;max-width: 251px !important;"></td>
+                                                % endif
+                                                % endif
+                                                % endfor
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                                % endfor
+                            </table>
+                        </td>
+                    </tr>
+                    % endif
+                    % if recently_added.get('artist'):
+                    <tr>
+                        <td class=3D"wrapper" style=3D"font-family: 'Open San=
+s', Helvetica, Arial, sans-serif;font-size: 14px;vertical-align: top;box-sizi=
+ng: border-box;padding: 5px;overflow: auto;">
+                            <div class=3D"sub-header-bar" style=3D"margin-lef=
+t: auto;margin-right: auto;font-size: 30px;text-align: center;width: 200px;bo=
+rder-top: 1px solid #E5A00D;margin-top: 15px;margin-bottom: 25px;"></div>
+                            <div class=3D"sub-header-title" style=3D"margin-l=
+eft: auto;margin-right: auto;font-size: 30px;text-align: center;font-weight: =
+lighter;">
+                                <img src=3D"${(base_url_image + 'images/libra=
+ries/artist.png') if base_url_image else 'https://tautulli.com/images/librari=
+es/artist.png'}" class=3D"sub-header-icon" width=3D"30" height=3D"30" style=
+=3D"border: none;-ms-interpolation-mode: bicubic;max-width: 100%;height: 30px=
+;width: 30px;vertical-align: middle;margin-right: 5px;margin-bottom: 5px;"> R=
+ecently Added Music
+                            </div>
+                            <div class=3D"sub-header-count" style=3D"margin-l=
+eft: auto;margin-right: auto;font-size: 30px;text-align: center;">
+                                <span class=3D"count" style=3D"color: #E5A00D=
+;">${len(recently_added['artist'])}</span> <span class=3D"count-units" style=
+=3D"color: #aaaaaa;font-size: 20px;text-transform: uppercase;">artist${'s' if=
+ len(recently_added['artist']) > 1 else ''}</span> /
+                                <% total_albums =3D sum(artist['album_count']=
+ for artist in recently_added['artist']) %>
+                                <span class=3D"count" style=3D"color: #E5A00D=
+;">${total_albums}</span> <span class=3D"count-units" style=3D"color: #aaaaaa=
+;font-size: 20px;text-transform: uppercase;">album${'s' if total_albums > 1 e=
+lse ''}</span>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style=3D"font-family: 'Open Sans', Helvetica, Ari=
+al, sans-serif;font-size: 14px;vertical-align: top;">
+                            <table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"border-collapse: separate;mso-table-lspace: 0pt;mso-table-rsp=
+ace: 0pt;width: 100%;">
+                                % for album_a, album_b in grouper([a for arti=
+st in recently_added['artist'] for a in artist['album']], 2):
+                                <tr>
+                                    <td style=3D"font-family: 'Open Sans', He=
+lvetica, Arial, sans-serif;font-size: 14px;vertical-align: top;">
+                                        <table border=3D"0" cellpadding=3D"0"=
+ cellspacing=3D"0" width=3D"100%" style=3D"border-collapse: separate;mso-tabl=
+e-lspace: 0pt;mso-table-rspace: 0pt;width: 100%;">
+                                            <tr>
+                                                % for album in (album_a, albu=
+m_b):
+                                                % if album:
+                                                % if not album_b:
+                                                <td align=3D"center" valign=
+=3D"top" class=3D"card-instance pad" style=3D"display: none!important;font-fa=
+mily: 'Open Sans', Helvetica, Arial, sans-serif;font-size: 12px;vertical-alig=
+n: top;overflow: hidden;padding: 0 !important;width: 251px !important;min-wid=
+th: 251px !important;max-width: 251px !important;"></td>
+                                                % endif
+                                                <td align=3D"center" valign=
+=3D"top" class=3D"card-instance album" style=3D"font-family: 'Open Sans', Hel=
+vetica, Arial, sans-serif;font-size: 12px;vertical-align: top;overflow: hidde=
+n;padding: 3px;width: 502px;min-width: 502px;max-width: 502px;height: 158px;">
+                                                    <table border=3D"0" cellp=
+adding=3D"0" cellspacing=3D"3" width=3D"100%" class=3D"card-background" style=
+=3D"background-image: url(${(base_url_image + album['art_hash']) if base_url_=
+image else album['art_url']});border-collapse: separate;mso-table-lspace: 0pt=
+;mso-table-rspace: 0pt;width: 100%;background-color: #282828;background-posit=
+ion: center;background-size: cover;background-repeat: no-repeat;background-cl=
+ip: padding-box;border: 1px solid rgba(255,255,255,.1);">
+                                                        <tr>
+                                                            <td class=3D"card=
+-poster-container" style=3D"font-family: 'Open Sans', Helvetica, Arial, sans-=
+serif;font-size: 14px;vertical-align: top;width: 152px;min-width: 152px;heigh=
+t: 152px;">
+                                                                <table border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=3D"card-poster" style=3D"bac=
+kground-image: url(${(base_url_image + album['thumb_hash']) if base_url_image=
+ else album['thumb_url']});border-collapse: separate;mso-table-lspace: 0pt;ms=
+o-table-rspace: 0pt;width: 100%;background-color: #3F4245;background-position=
+: center;background-size: cover;background-repeat: no-repeat;background-clip:=
+ padding-box;border: 1px solid rgba(255,255,255,.1);">
+                                                                    <tr>
+                                                                        <td s=
+tyle=3D"font-family: 'Open Sans', Helvetica, Arial, sans-serif;font-size: 14p=
+x;vertical-align: top;">
+                                                                            <=
+a href=3D"${parameters['pms_web_url']}#!/server/${parameters['pms_identifier'=
+]}/details?key=3D%2Flibrary%2Fmetadata%2F${album['rating_key']}" title=3D"${a=
+lbum['title']}" target=3D"_blank" style=3D"text-decoration: underline;">
+                                                                             =
+   <img class=3D"card-poster-overlay" src=3D"${base_url_image + 'images/newsl=
+etter/view-on-plex-cover.png' if base_url_image else 'https://tautulli.com/im=
+ages/newsletter/view-on-plex-cover.png'}" width=3D"150" height=3D"150" style=
+=3D"border: none;-ms-interpolation-mode: bicubic;max-width: 100%;display: blo=
+ck;">
+                                                                            <=
+/a>
+                                                                        </td>
+                                                                    </tr>
+                                                                </table>
+                                                            </td>
+                                                            <td class=3D"card=
+-info-container" style=3D"font-family: 'Open Sans', Helvetica, Arial, sans-se=
+rif;font-size: 14px;vertical-align: top;padding-left: 4px;text-align: left;he=
+ight: 152px;">
+                                                                <table border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=3D"card-info-container-table=
+" style=3D"border-collapse: separate;mso-table-lspace: 0pt;mso-table-rspace: =
+0pt;width: 100%;height: 100%;">
+                                                                    <tr>
+                                                                        <td c=
+lass=3D"card-info-title nowrap" style=3D"font-family: 'Open Sans', Helvetica,=
+ Arial, sans-serif;font-size: 0.9rem;vertical-align: top;white-space: nowrap;=
+text-overflow: ellipsis;overflow: hidden;border-bottom: 1px solid rgba(255, 2=
+55, 255, .1);line-height: 1.2rem;padding: 5px;max-width: 320px;">
+                                                                            <=
+a href=3D"${parameters['pms_web_url']}#!/server/${parameters['pms_identifier'=
+]}/details?key=3D%2Flibrary%2Fmetadata%2F${album['rating_key']}" title=3D"${a=
+lbum['title']}" target=3D"_blank" style=3D"text-decoration: none;color: #ffff=
+ff;">${album['title']}</a>
+                                                                        </td>
+                                                                    </tr>
+                                                                    <tr>
+                                                                        <td c=
+lass=3D"card-info-body" style=3D"font-family: 'Open Sans', Helvetica, Arial, =
+sans-serif;font-size: 0.75rem;vertical-align: top;padding: 5px;height: 82px;m=
+in-height: 82px;">
+                                                                            <=
+p class=3D"nowrap mb5" style=3D"font-family: 'Open Sans', Helvetica, Arial, s=
+ans-serif;font-weight: 400;margin: 0;margin-bottom: 5px;white-space: nowrap;t=
+ext-overflow: ellipsis;overflow: hidden;max-width: 325px;color: #ffffff;">
+                                                                             =
+   <em>${album['parent_title']} &middot; ${album['track_count']} track${'s' i=
+f album['track_count'] > 1 else ''}</em>
+                                                                            <=
+/p>
+                                                                            %=
+ if album['parent_title'].lower() !=3D 'various artists':
+                                                                            <=
+p style=3D"font-family: 'Open Sans', Helvetica, Arial, sans-serif;font-weight=
+: 400;margin: 0;max-width: 325px;color: #ffffff;">
+                                                                             =
+   ${album['summary'][:200] + (album['summary'][200:] and '...')}
+                                                                            <=
+/p>
+                                                                            %=
+ endif
+                                                                        </td>
+                                                                    </tr>
+                                                                    <tr>
+                                                                        <td c=
+lass=3D"card-info-footer nowrap" style=3D"font-family: 'Open Sans', Helvetica=
+, Arial, sans-serif;font-size: 0.6rem;vertical-align: top;white-space: nowrap=
+;text-overflow: ellipsis;overflow: hidden;padding-top: 0px;padding-right: 5px=
+;padding-bottom: 5px;padding-left: 5px;">
+                                                                            <=
+table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" style=3D"border-collap=
+se: separate;mso-table-lspace: 0pt;mso-table-rspace: 0pt;width: 100%;">
+                                                                             =
+   <tr>
+                                                                             =
+       <td class=3D"badge-container" style=3D"font-family: 'Open Sans', Helve=
+tica, Arial, sans-serif;font-size: 14px;vertical-align: top;max-width: 260px;=
+white-space: nowrap;overflow: hidden;text-overflow: ellipsis;">
+                                                                             =
+           <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" style=3D"b=
+order-collapse: separate;mso-table-lspace: 0pt;mso-table-rspace: 0pt;width: 1=
+00%;">
+                                                                             =
+               <tr>
+                                                                             =
+                   % if album['year']:
+                                                                             =
+                   <td class=3D"badge" title=3D"${album['year']}" style=3D"fo=
+nt-family: 'Open Sans', Helvetica, Arial, sans-serif;font-size: 11px;vertical=
+-align: middle;display: inline-block;min-width: 10px;margin-right: 4px;paddin=
+g: 3px 7px;line-height: 1;text-align: center;white-space: nowrap;background-c=
+olor: rgba(0, 0, 0, .25);border-radius: 2px;text-overflow: ellipsis;overflow:=
+ hidden;color: #ffffff;">${album['year']}</td>
+                                                                             =
+                   % endif
+                                                                             =
+                   % if album['genres']:
+                                                                             =
+                   % for genre in album['genres'][:2]:
+                                                                             =
+                   <td class=3D"badge" title=3D"${genre}" style=3D"font-famil=
+y: 'Open Sans', Helvetica, Arial, sans-serif;font-size: 11px;vertical-align: =
+middle;display: inline-block;min-width: 10px;margin-right: 4px;padding: 3px 7=
+px;line-height: 1;text-align: center;white-space: nowrap;background-color: rg=
+ba(0, 0, 0, .25);border-radius: 2px;text-overflow: ellipsis;overflow: hidden;=
+color: #ffffff;">${genre}</td>
+                                                                             =
+                   % endfor
+                                                                             =
+                   % endif
+                                                                             =
+               </tr>
+                                                                             =
+           </table>
+                                                                             =
+       </td>
+                                                                             =
+       % if album['rating']:
+                                                                             =
+       <% rating =3D int(round(float(album['rating']) / 2)) %>
+                                                                             =
+       <td class=3D"star-rating-container" title=3D"${int(float(album['rating=
+'])/0.1)}%" align=3D"right" style=3D"font-family: 'Open Sans', Helvetica, Ari=
+al, sans-serif;font-size: 14px;vertical-align: top;width: 65px;">
+                                                                             =
+           <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" style=3D"b=
+order-collapse: separate;mso-table-lspace: 0pt;mso-table-rspace: 0pt;width: 1=
+00%;">
+                                                                             =
+               <tr>
+                                                                             =
+                   % for _ in range(rating):
+                                                                             =
+                   <td class=3D"star-rating full" style=3D"font-family: 'Open=
+ Sans', Helvetica, Arial, sans-serif;font-size: 0.8rem;vertical-align: bottom=
+;margin-left: 4px;line-height: 1rem;width: 0.5rem;display: inline-block;color=
+: #E5A00D;">&#9733;</td>
+                                                                             =
+                   % endfor
+                                                                             =
+                   % for _ in range(5-rating):
+                                                                             =
+                   <td class=3D"star-rating empty" style=3D"font-family: 'Ope=
+n Sans', Helvetica, Arial, sans-serif;font-size: 0.8rem;vertical-align: botto=
+m;margin-left: 4px;line-height: 1rem;width: 0.5rem;display: inline-block;colo=
+r: #aaaaaa;">&#9734;</td>
+                                                                             =
+                   % endfor
+                                                                             =
+               </tr>
+                                                                             =
+           </table>
+                                                                             =
+       </td>
+                                                                             =
+       % endif
+                                                                             =
+   </tr>
+                                                                            <=
+/table>
+                                                                        </td>
+                                                                    </tr>
+                                                                </table>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                % if not album_b:
+                                                <td align=3D"center" valign=
+=3D"top" class=3D"card-instance pad" style=3D"display: none!important;font-fa=
+mily: 'Open Sans', Helvetica, Arial, sans-serif;font-size: 12px;vertical-alig=
+n: top;overflow: hidden;padding: 0 !important;width: 251px !important;min-wid=
+th: 251px !important;max-width: 251px !important;"></td>
+                                                % endif
+                                                % endif
+                                                % endfor
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                                % endfor
+                            </table>
+                        </td>
+                    </tr>
+                    % endif
+                    % if recently_added.get('other_video'):
+                    <tr>
+                        <td class=3D"wrapper" style=3D"font-family: 'Open San=
+s', Helvetica, Arial, sans-serif;font-size: 14px;vertical-align: top;box-sizi=
+ng: border-box;padding: 5px;overflow: auto;">
+                            <div class=3D"sub-header-bar" style=3D"margin-lef=
+t: auto;margin-right: auto;font-size: 30px;text-align: center;width: 200px;bo=
+rder-top: 1px solid #E5A00D;margin-top: 15px;margin-bottom: 25px;"></div>
+                            <div class=3D"sub-header-title" style=3D"margin-l=
+eft: auto;margin-right: auto;font-size: 30px;text-align: center;font-weight: =
+lighter;">
+                                <img src=3D"${(base_url_image + 'images/libra=
+ries/video.png') if base_url_image else 'https://tautulli.com/images/librarie=
+s/video.png'}" class=3D"sub-header-icon" width=3D"30" height=3D"30" style=3D"=
+border: none;-ms-interpolation-mode: bicubic;max-width: 100%;height: 30px;wid=
+th: 30px;vertical-align: middle;margin-right: 5px;margin-bottom: 5px;"> Recen=
+tly Added Videos
+                            </div>
+                            <div class=3D"sub-header-count" style=3D"margin-l=
+eft: auto;margin-right: auto;font-size: 30px;text-align: center;">
+                                <span class=3D"count" style=3D"color: #E5A00D=
+;">${len(recently_added['other_video'])}</span> <span class=3D"count-units" s=
+tyle=3D"color: #aaaaaa;font-size: 20px;text-transform: uppercase;">video${'s'=
+ if len(recently_added['other_video']) > 1 else ''}</span>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style=3D"font-family: 'Open Sans', Helvetica, Ari=
+al, sans-serif;font-size: 14px;vertical-align: top;">
+                            <table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"border-collapse: separate;mso-table-lspace: 0pt;mso-table-rsp=
+ace: 0pt;width: 100%;">
+                                % for video_a, video_b in grouper(recently_ad=
+ded['other_video'], 2):
+                                <tr>
+                                    <td style=3D"font-family: 'Open Sans', He=
+lvetica, Arial, sans-serif;font-size: 14px;vertical-align: top;">
+                                        <table border=3D"0" cellpadding=3D"0"=
+ cellspacing=3D"0" width=3D"100%" style=3D"border-collapse: separate;mso-tabl=
+e-lspace: 0pt;mso-table-rspace: 0pt;width: 100%;">
+                                            <tr>
+                                                % for video in (video_a, vide=
+o_b):
+                                                % if video:
+                                                % if not video_b:
+                                                <td align=3D"center" valign=
+=3D"top" class=3D"card-instance pad" style=3D"display: none!important;font-fa=
+mily: 'Open Sans', Helvetica, Arial, sans-serif;font-size: 12px;vertical-alig=
+n: top;overflow: hidden;padding: 0 !important;width: 251px !important;min-wid=
+th: 251px !important;max-width: 251px !important;"></td>
+                                                % endif
+                                                <td align=3D"center" valign=
+=3D"top" class=3D"card-instance movie" style=3D"font-family: 'Open Sans', Hel=
+vetica, Arial, sans-serif;font-size: 12px;vertical-align: top;overflow: hidde=
+n;padding: 3px;width: 502px;min-width: 502px;max-width: 502px;height: 233px;d=
+isplay: block; margin: 0 auto;">
+                                                    <table border=3D"0" cellp=
+adding=3D"0" cellspacing=3D"3" width=3D"100%" class=3D"card-background" style=
+=3D"background-image: url(${(base_url_image + video['art_hash']) if base_url_=
+image else video['art_url']});border-collapse: separate;mso-table-lspace: 0pt=
+;mso-table-rspace: 0pt;width: 100%;background-color: #282828;background-posit=
+ion: center;background-size: cover;background-repeat: no-repeat;background-cl=
+ip: padding-box;border: 1px solid rgba(255,255,255,.1);">
+                                                        <tr>
+                                                            <td class=3D"card=
+-poster-container" style=3D"font-family: 'Open Sans', Helvetica, Arial, sans-=
+serif;font-size: 14px;vertical-align: top;width: 152px;min-width: 152px;heigh=
+t: 227px;">
+                                                                <table border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=3D"card-poster" style=3D"bac=
+kground-image: url(${(base_url_image + video['thumb_hash']) if base_url_image=
+ else video['thumb_url']});border-collapse: separate;mso-table-lspace: 0pt;ms=
+o-table-rspace: 0pt;width: 100%;background-color: #3F4245;background-position=
+: center;background-size: cover;background-repeat: no-repeat;background-clip:=
+ padding-box;border: 1px solid rgba(255,255,255,.1);">
+                                                                    <tr>
+                                                                        <td s=
+tyle=3D"font-family: 'Open Sans', Helvetica, Arial, sans-serif;font-size: 14p=
+x;vertical-align: top;">
+                                                                            <=
+a href=3D"${parameters['pms_web_url']}#!/server/${parameters['pms_identifier'=
+]}/details?key=3D%2Flibrary%2Fmetadata%2F${video['rating_key']}" title=3D"${v=
+ideo['title']}" target=3D"_blank" style=3D"text-decoration: underline;">
+                                                                             =
+   <img class=3D"card-poster-overlay" src=3D"${base_url_image + 'images/newsl=
+etter/view-on-plex-poster.png' if base_url_image else 'https://tautulli.com/i=
+mages/newsletter/view-on-plex-poster.png'}" width=3D"150" height=3D"225" styl=
+e=3D"border: none;-ms-interpolation-mode: bicubic;max-width: 100%;display: bl=
+ock;">
+                                                                            <=
+/a>
+                                                                        </td>
+                                                                    </tr>
+                                                                </table>
+                                                            </td>
+                                                            <td class=3D"card=
+-info-container" style=3D"font-family: 'Open Sans', Helvetica, Arial, sans-se=
+rif;font-size: 14px;vertical-align: top;padding-left: 4px;text-align: left;he=
+ight: 227px;">
+                                                                <table border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=3D"card-info-container-table=
+" style=3D"border-collapse: separate;mso-table-lspace: 0pt;mso-table-rspace: =
+0pt;width: 100%;height: 100%;">
+                                                                    <tr>
+                                                                        <td c=
+lass=3D"card-info-title nowrap" style=3D"font-family: 'Open Sans', Helvetica,=
+ Arial, sans-serif;font-size: 0.9rem;vertical-align: top;white-space: nowrap;=
+text-overflow: ellipsis;overflow: hidden;border-bottom: 1px solid rgba(255, 2=
+55, 255, .1);line-height: 1.2rem;padding: 5px;max-width: 320px;">
+                                                                            <=
+a href=3D"${parameters['pms_web_url']}#!/server/${parameters['pms_identifier'=
+]}/details?key=3D%2Flibrary%2Fmetadata%2F${video['rating_key']}" title=3D"${v=
+ideo['title']}" target=3D"_blank" style=3D"text-decoration: none;color: #ffff=
+ff;">${video['title']}</a>
+                                                                        </td>
+                                                                    </tr>
+                                                                    <tr>
+                                                                        <td c=
+lass=3D"card-info-body" style=3D"font-family: 'Open Sans', Helvetica, Arial, =
+sans-serif;font-size: 0.75rem;vertical-align: top;padding: 5px;height: 100%;">
+                                                                            %=
+ if video['tagline']:
+                                                                            <=
+p class=3D"nowrap mb5" style=3D"font-family: 'Open Sans', Helvetica, Arial, s=
+ans-serif;font-weight: 400;margin: 0;margin-bottom: 5px;white-space: nowrap;t=
+ext-overflow: ellipsis;overflow: hidden;max-width: 325px;color: #ffffff;">
+                                                                             =
+   <em>${video['tagline']}</em>
+                                                                            <=
+/p>
+                                                                            %=
+ endif
+                                                                            <=
+p style=3D"font-family: 'Open Sans', Helvetica, Arial, sans-serif;font-weight=
+: 400;margin: 0;max-width: 325px;color: #ffffff;">
+                                                                             =
+   ${video['summary'][:450] + (video['summary'][450:] and '...')}
+                                                                            <=
+/p>
+                                                                        </td>
+                                                                    </tr>
+                                                                    <tr>
+                                                                        <td c=
+lass=3D"card-info-footer nowrap" style=3D"font-family: 'Open Sans', Helvetica=
+, Arial, sans-serif;font-size: 0.6rem;vertical-align: top;white-space: nowrap=
+;text-overflow: ellipsis;overflow: hidden;padding-top: 0px;padding-right: 5px=
+;padding-bottom: 5px;padding-left: 5px;">
+                                                                            <=
+table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" style=3D"border-collap=
+se: separate;mso-table-lspace: 0pt;mso-table-rspace: 0pt;width: 100%;">
+                                                                             =
+   <tr>
+                                                                             =
+       <td class=3D"badge-container" style=3D"font-family: 'Open Sans', Helve=
+tica, Arial, sans-serif;font-size: 14px;vertical-align: top;max-width: 260px;=
+white-space: nowrap;overflow: hidden;text-overflow: ellipsis;">
+                                                                             =
+           <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" style=3D"b=
+order-collapse: separate;mso-table-lspace: 0pt;mso-table-rspace: 0pt;width: 1=
+00%;">
+                                                                             =
+               <tr>
+                                                                             =
+                   % if video['year']:
+                                                                             =
+                   <td class=3D"badge" title=3D"${video['year']}" style=3D"fo=
+nt-family: 'Open Sans', Helvetica, Arial, sans-serif;font-size: 11px;vertical=
+-align: middle;display: inline-block;min-width: 10px;margin-right: 4px;paddin=
+g: 3px 7px;line-height: 1;text-align: center;white-space: nowrap;background-c=
+olor: rgba(0, 0, 0, .25);border-radius: 2px;text-overflow: ellipsis;overflow:=
+ hidden;color: #ffffff;">${video['year']}</td>
+                                                                             =
+                   % endif
+                                                                             =
+                   % if video['duration']:
+                                                                             =
+                   <% duration =3D int(int(video['duration'])/60000) %>
+                                                                             =
+                   <td class=3D"badge" title=3D"${duration} mins" style=3D"fo=
+nt-family: 'Open Sans', Helvetica, Arial, sans-serif;font-size: 11px;vertical=
+-align: middle;display: inline-block;min-width: 10px;margin-right: 4px;paddin=
+g: 3px 7px;line-height: 1;text-align: center;white-space: nowrap;background-c=
+olor: rgba(0, 0, 0, .25);border-radius: 2px;text-overflow: ellipsis;overflow:=
+ hidden;color: #ffffff;">${duration} mins</td>
+                                                                             =
+                   % endif
+                                                                             =
+                   % if video['genres']:
+                                                                             =
+                   % for genre in video['genres'][:]:
+                                                                             =
+                   <td class=3D"badge" title=3D"${genre}" style=3D"font-famil=
+y: 'Open Sans', Helvetica, Arial, sans-serif;font-size: 11px;vertical-align: =
+middle;display: inline-block;min-width: 10px;margin-right: 4px;padding: 3px 7=
+px;line-height: 1;text-align: center;white-space: nowrap;background-color: rg=
+ba(0, 0, 0, .25);border-radius: 2px;text-overflow: ellipsis;overflow: hidden;=
+color: #ffffff;">${genre}</td>
+                                                                             =
+                   % endfor
+                                                                             =
+                   % endif
+                                                                             =
+               </tr>
+                                                                             =
+           </table>
+                                                                             =
+       </td>
+                                                                             =
+       % if video['rating']:
+                                                                             =
+       <% rating =3D int(round(float(video['rating']) / 2)) %>
+                                                                             =
+       <td class=3D"star-rating-container" title=3D"${int(float(video['rating=
+'])/0.1)}%" align=3D"right" style=3D"font-family: 'Open Sans', Helvetica, Ari=
+al, sans-serif;font-size: 14px;vertical-align: top;width: 65px;">
+                                                                             =
+           <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" style=3D"b=
+order-collapse: separate;mso-table-lspace: 0pt;mso-table-rspace: 0pt;width: 1=
+00%;">
+                                                                             =
+               <tr>
+                                                                             =
+                   % for _ in range(rating):
+                                                                             =
+                   <td class=3D"star-rating full" style=3D"font-family: 'Open=
+ Sans', Helvetica, Arial, sans-serif;font-size: 0.8rem;vertical-align: bottom=
+;margin-left: 4px;line-height: 1rem;width: 0.5rem;display: inline-block;color=
+: #E5A00D;">&#9733;</td>
+                                                                             =
+                   % endfor
+                                                                             =
+                   % for _ in range(5-rating):
+                                                                             =
+                   <td class=3D"star-rating empty" style=3D"font-family: 'Ope=
+n Sans', Helvetica, Arial, sans-serif;font-size: 0.8rem;vertical-align: botto=
+m;margin-left: 4px;line-height: 1rem;width: 0.5rem;display: inline-block;colo=
+r: #aaaaaa;">&#9734;</td>
+                                                                             =
+                   % endfor
+                                                                             =
+               </tr>
+                                                                             =
+           </table>
+                                                                             =
+       </td>
+                                                                             =
+       % endif
+                                                                             =
+   </tr>
+                                                                            <=
+/table>
+                                                                        </td>
+                                                                    </tr>
+                                                                </table>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                % if not video_b:
+                                                <td align=3D"center" valign=
+=3D"top" class=3D"card-instance pad" style=3D"display: none!important;font-fa=
+mily: 'Open Sans', Helvetica, Arial, sans-serif;font-size: 12px;vertical-alig=
+n: top;overflow: hidden;padding: 0 !important;width: 251px !important;min-wid=
+th: 251px !important;max-width: 251px !important;"></td>
+                                                % endif
+                                                % endif
+                                                % endfor
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                                % endfor
+                            </table>
+                        </td>
+                    </tr>
+                    % endif
+                    <tr>
+                        <td class=3D"footer" style=3D"font-family: 'Open Sans=
+', Helvetica, Arial, sans-serif;font-size: 12px;display: none;vertical-align:=
+ top;clear: both;margin-top: 10px;text-align: center;width: 100%;">
+                            <div class=3D"footer-bar" style=3D"margin-left: a=
+uto;margin-right: auto;width: 200px;border-top: 1px solid #E5A00D;margin-top:=
+ 25px;"></div>
+                            <div class=3D"content-block powered-by" style=3D"=
+padding-bottom: 10px;padding-top: 10px;">
+                                <!-- FOOTER MESSAGE - DO NOT REMOVE -->
+                            </div>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+        </td>
+    </tr>
+</table>
+</body>
+</html>
+% endif
