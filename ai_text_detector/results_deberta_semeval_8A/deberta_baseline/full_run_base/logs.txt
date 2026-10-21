@@ -1,0 +1,221 @@
+================================================================================
+FULL DATASET (NO SAMPLING)
+================================================================================
+
+Columns: ['id', 'source', 'task', 'split', 'text', 'phishing_label', 'ai_label', 'features', 'meta']
+
+Train size: 119757
+Dev size: 5000
+Test size: 34272
+
+Domain column detected: source
+
+Train domain distribution:
+source
+semeval2024_task8_A    119757
+Name: count, dtype: int64
+
+Dev domain distribution:
+source
+semeval2024_task8_A    5000
+Name: count, dtype: int64
+
+Train label distribution:
+ai_label
+0    63351
+1    56406
+Name: count, dtype: Int64
+
+Dev label distribution:
+ai_label
+0    2500
+1    2500
+Name: count, dtype: Int64
+
+Test label distribution:
+ai_label
+0    16272
+1    18000
+Name: count, dtype: Int64
+
+================================================================================
+LOADING TOKENIZER
+================================================================================
+Tokenizer loaded: microsoft/deberta-v3-base
+
+================================================================================
+TOKENIZATION
+================================================================================
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Tokenization time: 79.09 sec
+
+Train examples: 119757
+Dev examples: 5000
+Test examples: 34272
+
+================================================================================
+LOADING DEBERTA
+================================================================================
+[transformers] DebertaV2ForSequenceClassification LOAD REPORT from: microsoft/deberta-v3-base
+Key                                     | Status     |
+----------------------------------------+------------+-
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |
+mask_predictions.classifier.weight      | UNEXPECTED |
+mask_predictions.dense.weight           | UNEXPECTED |
+mask_predictions.LayerNorm.bias         | UNEXPECTED |
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |
+mask_predictions.dense.bias             | UNEXPECTED |
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |
+lm_predictions.lm_head.bias             | UNEXPECTED |
+mask_predictions.classifier.bias        | UNEXPECTED |
+mask_predictions.LayerNorm.weight       | UNEXPECTED |
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |
+pooler.dense.bias                       | MISSING    |
+classifier.weight                       | MISSING    |
+classifier.bias                         | MISSING    |
+pooler.dense.weight                     | MISSING    |
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+Model loaded: microsoft/deberta-v3-base
+Model dtype: torch.float32
+
+================================================================================
+CHECKING MODEL PARAMETERS: BEFORE TRAINING
+================================================================================
+Model dtype: torch.float32
+Classifier dtype: torch.float32
+Model device: cpu
+Total parameters: 184423682
+Parameters with NaN/Inf: 0
+All model parameters are finite.
+
+================================================================================
+CHECKING LOGITS: BEFORE TRAINING
+================================================================================
+Logits dtype: torch.float32
+Logits device: cpu
+Logits: [[-0.05960803  0.00178765]]
+Logits finite: True
+Probabilities: [[0.48465586 0.5153441 ]]
+Probabilities finite: True
+
+================================================================================
+TRAINING CONFIGURATION
+================================================================================
+
+================================================================================
+TRAINING CONFIGURATION (RUN A)
+================================================================================
+MAX_LENGTH: 256
+BATCH_SIZE: 4
+GRADIENT_ACCUMULATION_STEPS: 4
+EPOCHS: 1
+LEARNING_RATE: 5e-06
+WARMUP_STEPS: 500
+EVAL_STEPS: 500
+THRESHOLD: 0.8
+CLASS_WEIGHT (human, ai): 1.0 1.0
+[transformers] The tokenizer has new PAD/BOS/EOS tokens that differ from the model config and generation config. The model config and generation config were aligned accordingly, being updated with the tokenizer's values. Updated tokens: {'eos_token_id': 2, 'bos_token_id': 1}.
+================================================================================
+TRAINING
+================================================================================
+ [3743/3743 1:44:37, Epoch 1/1]
+Step	Training Loss	Validation Loss	Accuracy	Precision	Recall	F1	Roc Auc	Matthews Corrcoef
+500	1.032754	0.744586	0.715600	0.676953	0.824800	0.743599	0.792568	0.441867
+1000	0.577967	0.629317	0.756400	0.814216	0.664400	0.731718	0.850691	0.521708
+1500	0.593016	0.509413	0.801000	0.863702	0.714800	0.782228	0.892938	0.611151
+2000	0.459250	0.533810	0.820600	0.831884	0.803600	0.817497	0.901380	0.641571
+2500	0.427526	0.601700	0.784800	0.895556	0.644800	0.749767	0.895507	0.593333
+3000	0.406972	0.560577	0.816400	0.868937	0.745200	0.802326	0.903456	0.639315
+3500	0.403936	0.607407	0.804200	0.862315	0.724000	0.787128	0.892875	0.616381
+3743	0.368748	0.599541	0.809000	0.854520	0.744800	0.795897	0.895951	0.623158
+Training time: 6281.83 sec
+
+================================================================================
+CHECKING MODEL PARAMETERS: AFTER TRAINING
+================================================================================
+Model dtype: torch.float32
+Classifier dtype: torch.float32
+Model device: cuda:0
+Total parameters: 184423682
+Parameters with NaN/Inf: 0
+All model parameters are finite.
+
+================================================================================
+CHECKING LOGITS: AFTER TRAINING
+================================================================================
+Logits dtype: torch.float32
+Logits device: cuda:0
+Logits: [[-4.17437   3.877971]]
+Logits finite: True
+Probabilities: [[3.182546e-04 9.996817e-01]]
+Probabilities finite: True
+
+================================================================================
+OPTIMIZER STATE
+================================================================================
+Current learning rate: 0.0
+
+================================================================================
+DEV EVALUATION
+================================================================================
+ [313/313 01:10]
+Training Loss	Validation Loss	Step	Accuracy	Precision	Recall	F1	Roc Auc	Matthews Corrcoef
+0.368748	0.560577	3743	0.816400	0.868937	0.745200	0.802326	0.903456	0.639315
+eval_loss: 0.5605772733688354
+eval_accuracy: 0.8164
+eval_precision: 0.8689365671641791
+eval_recall: 0.7452
+eval_f1: 0.8023255813953488
+eval_roc_auc: 0.9034559999999999
+eval_matthews_corrcoef: 0.6393151367011563
+================================================================================
+PREDICTION ANALYSIS: DEV
+================================================================================
+Logits shape: (5000, 2)
+Logits finite: True
+
+Predicted class distribution:
+Class 0: 2856
+Class 1: 2144
+
+True class distribution:
+Class 0: 2500
+Class 1: 2500
+
+Mean P(AI): 0.48425164818763733
+Min P(AI): 0.0006920062587596476
+Max P(AI): 0.999648928642273
+Std P(AI): 0.4512166976928711
+
+================================================================================
+TEST EVALUATION
+================================================================================
+accuracy: 0.7598039215686274
+precision: 0.6899945538006691
+recall: 0.9853888888888889
+f1: 0.8116505742918593
+roc_auc: 0.9527611216950727
+matthews_corrcoef: 0.5716460728397079
+
+================================================================================
+PREDICTION ANALYSIS: TEST
+================================================================================
+Logits shape: (34272, 2)
+Logits finite: True
+
+Predicted class distribution:
+Class 0: 8566
+Class 1: 25706
+
+True class distribution:
+Class 0: 16272
+Class 1: 18000
+
+Mean P(AI): 0.784785270690918
+Min P(AI): 0.0009219205239787698
+Max P(AI): 0.9997071623802185
+Std P(AI): 0.37586966156959534
+
