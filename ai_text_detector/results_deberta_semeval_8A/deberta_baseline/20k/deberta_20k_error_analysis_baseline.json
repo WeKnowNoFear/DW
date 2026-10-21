@@ -1,0 +1,1861 @@
+{
+  "model": "microsoft/deberta-v3-base",
+  "training_size": 20000,
+  "dev_size": 5000,
+  "test_size": 5000,
+  "seed": 42,
+  "threshold": 0.7,
+  "label_order_check": {
+    "dev_match": true,
+    "test_match": true
+  },
+  "dev": {
+    "name": "dev",
+    "size": 5000,
+    "true_human": 2500,
+    "true_ai": 2500,
+    "predicted_human": 2077,
+    "predicted_ai": 2923,
+    "true_negatives": 1764,
+    "false_positives": 736,
+    "false_negatives": 313,
+    "true_positives": 2187,
+    "metrics": {
+      "threshold": 0.7,
+      "accuracy": 0.7902,
+      "precision": 0.7482039001026343,
+      "recall": 0.8065646321224414,
+      "f1": 0.8065646321224414,
+      "mcc": 0.5888907822690277,
+      "confusion_matrix": [
+        [
+          1764,
+          736
+        ],
+        [
+          313,
+          2187
+        ]
+      ]
+    },
+    "probability_distribution": {
+      "human": {
+        "count": 2500,
+        "mean": 0.3152145743370056,
+        "median": 0.004377479664981365,
+        "std": 0.4337301552295685,
+        "min": 0.0003953198029194027,
+        "max": 0.9998331069946289
+      },
+      "ai": {
+        "count": 2500,
+        "mean": 0.8799272179603577,
+        "median": 0.9988890290260315,
+        "std": 0.2939322292804718,
+        "min": 0.0005530010676011443,
+        "max": 0.9998544454574585
+      }
+    },
+    "length_analysis": {
+      "true_human": {
+        "count": 2500,
+        "mean": 3127.1428,
+        "median": 1692.0,
+        "min": 32,
+        "max": 104923
+      },
+      "true_ai": {
+        "count": 2500,
+        "mean": 998.8792,
+        "median": 971.0,
+        "min": 119,
+        "max": 3840
+      },
+      "true_human_correct": {
+        "count": 1764,
+        "mean": 3141.8202947845807,
+        "median": 1800.0,
+        "min": 46,
+        "max": 37805
+      },
+      "human_false_positive": {
+        "count": 736,
+        "mean": 3091.9646739130435,
+        "median": 1404.0,
+        "min": 32,
+        "max": 104923
+      },
+      "true_ai_correct": {
+        "count": 2187,
+        "mean": 990.0855052583447,
+        "median": 962.0,
+        "min": 119,
+        "max": 3840
+      },
+      "ai_false_negative": {
+        "count": 313,
+        "mean": 1060.3226837060704,
+        "median": 999.0,
+        "min": 238,
+        "max": 3309
+      }
+    },
+    "false_positive_examples": [
+      {
+        "index": 4700,
+        "id": "semeval_dev_4700",
+        "true_label": 0,
+        "predicted_label": 1,
+        "probability_ai": 0.9998331069946289,
+        "text_length": 1656,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "The authors proposed RASOR to address the problem of finding the best answer span according to a given question. The focus of the paper is mainly on how to model the relationship between question and the answer spans. The idea proposed by this paper is reasonable, but not ground breaking. The analysis is interesting and potentially useful. I would hope the authors can go extra miles to analyze different choices of boundary prediction models and make a more convincing case for the necessity of modeling the score of the span globally.\n\nThe main idea behind RASOR is to globally normalize and rank the scores of the possible answer spans. RASOR is able to achieve this by first modeling the hidden vectors of all words with LSTMs. Then, the representation of a text span is formed by concatenating the corresponding hidden vectors of the start and the end word of the corresponding chunk. The approach is reasonable, but not earth shattering. Also, the table 6 shows that the improvement over end-prediction point is not very large.\n\nI appreciate the fact that authors conduct several analysis experiments as some of them are quite interesting. For example, it seems that question independent representation is also very import to the performance. In addition to the current analysis, I also want to get a clear idea on what makes the current model be better than the Match-LSTM. Is it hyper-parameter tuning? Or it is due to the use of the question independent representation?\n\nAnother good thing"
+      },
+      {
+        "index": 4705,
+        "id": "semeval_dev_4705",
+        "true_label": 0,
+        "predicted_label": 1,
+        "probability_ai": 0.9998331069946289,
+        "text_length": 1659,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "The authors proposed RASOR to address the problem of finding the best answer span according to a given question. The focus of the paper is mainly on how to model the relationship between question and the answer spans. The idea proposed by this paper is reasonable, but not ground breaking. The analysis is interesting and potentially useful. I would hope the authors can go extra miles to analyze different choices of boundary prediction models and make a more convincing case for the necessity of modeling the score of the span globally.\n\nThe main idea behind RASOR is to globally normalize and rank the scores of the possible answer spans. RASOR is able to achieve this by first modeling the hidden vectors of all words with LSTMs. Then, the representation of a text span is formed by concatenating the corresponding hidden vectors of the start and the end word of the corresponding chunk. The approach is reasonable, but not earth shattering. Also, the table 6 shows that the improvement over end-prediction point is not very large.\n\nI appreciate the fact that authors conduct several analysis experiments as some of them are quite interesting. For example, it seems that question independent representation is also very import to the performance. In addition to the current analysis, I also want to get a clear idea on what makes the current model be better than the Match-LSTM. Is it hyper-parameter tuning? Or it is due to the use of the question independent representation?\n\nAnother good thing"
+      },
+      {
+        "index": 4624,
+        "id": "semeval_dev_4624",
+        "true_label": 0,
+        "predicted_label": 1,
+        "probability_ai": 0.9998272061347961,
+        "text_length": 3913,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "This paper proposes an interesting idea for rapidly adapting generative models in the low data regime. The idea is to use similar techniques that are used in one-shot learning, specifically ideas from matching networks. To that end, the authors propose the generative matching networks model, which is effectively a variational auto-encoder that can be conditioned on an input dataset. Given a query point, the model matches the query point to points in the conditioning set using an attention model in an embedding space (this is similar to matching networks). The results on the Omniglot dataset show that this method is successfully able to rapidly adapt to new input distributions given few examples.\n\nI think that the method is very interesting, however the major issue for me with this paper is a lack of clarity. I outline more details below, but overall I found the paper somewhat difficult to follow. There are a lot of details that I feel are scattered throughout, and I did not get a sense after reading this paper that I would be able to implement the method and replicate the results. My suggestion is to consolidate the major implementation details into a single section, and be explicit about the functional form of the different embedding functions and their variants.\n\nI was a bit disappointed to see that weak supervision in the form of labels had to be used. How does the method perform in a completely unsupervised setting? This could be an interesting baseline.\n\nThere is a lack "
+      },
+      {
+        "index": 592,
+        "id": "semeval_dev_592",
+        "true_label": 0,
+        "predicted_label": 1,
+        "probability_ai": 0.999821126461029,
+        "text_length": 1363,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": " For this article we will cover the installation methods of FFmpeg on Microsoft Windows and Debian based Linux systems. Some examples of Debian based Linux systems are Ubuntu Linux, Linux Mint, etc.;\n,,\n\n\nThe installation below contain instructions for the installation of FFmpeg on Debian based Linux distributions such as Ubuntu Linux, Linux Mint, etc.\nOpen up a terminal and Type/Copy/Paste the following commands:\n\nType/Copy/Paste: sudo apt-get install synaptic\n\nType/Copy/Paste: sudo apt-get update\n\nThis command updates the package repositories on your system\n\n\n\nType/Copy/Paste: ffmpeg -version\n\nThis command checks to see if FFmpeg is installed on your system\n\n\nIf FFmpeg is not installed on your system you can install it with the command provided below:\n\nType/Copy/Paste: sudo -s apt-get install ffmpeg\n\nThis command installs FFmpeg on your system\n\n\n\n, You can perform a simple conversion of a *.wav file to *.mp3 format, by following the instructions below. Make sure you have a *.wav file and place that file in your newly created directory FFmpeg_Example. Then you will follow the instructions below:\n\n,,,,, If you are using a Debian based Linux system such as Ubuntu Linux please see the following article for further examples of FFmpeg usage.\n\n\nHow to Record Your Desktop Using FFmpeg on Ubuntu Linux\nConvert a Flash Video File to Mp4 with FFmpeg\n\n"
+      },
+      {
+        "index": 4512,
+        "id": "semeval_dev_4512",
+        "true_label": 0,
+        "predicted_label": 1,
+        "probability_ai": 0.999821126461029,
+        "text_length": 3607,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "Summary: The paper proposes a large-scale dataset for reading comprehension, with the final goal of releasing 1 million questions and answers. The authors have currently released 100,000 queries and their answers. The dataset differs from existing reading comprehension datasets mainly w.r.t queries being sampled from user queries rather than being generated by crowd-workers and answers being generated by crowd-workers rather than being spans of text from the provided passage. The paper presents some analysis of the dataset such as distribution of answer types. The paper also presents the results of some generative and some cloze-style models on the MS MARCO dataset.\n\nStrengths:\n\n1. The paper provides useful insights about the limitations of the existing reading comprehension datasets – questions asked by crowd-workers have different distribution compared to that of questions asked by actual users of intelligent agents, answers being restricted to span from the reading text rather than requiring reasoning across multiple pieces of text/passages.\n\n2. MS MARCO dataset has novel useful characteristics compared to existing reading comprehension datasets – questions are sampled from user queries, answers are generated by humans.\n\n3. The experimental evaluation of the existing baseline models on the MS MARCO dataset is satisfactory.\n\nWeaknesses/Suggestions:\n\n1. The paper does not report human performance on the dataset. Human performance should be reported to estimate the difficulty"
+      },
+      {
+        "index": 4639,
+        "id": "semeval_dev_4639",
+        "true_label": 0,
+        "predicted_label": 1,
+        "probability_ai": 0.9998189806938171,
+        "text_length": 1319,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "The paper proposed to analyze several recently developed machine readers and found that some machine readers could potentially take advantages of the entity marker (given that the same marker points out to the same entity). I usually like analysis papers, but I found the argument proposed in this paper not very clear.\n\nI like the experiments on the Stanford reader, which shows that the entity marker in fact helps the Stanford reader on WDW. I found that results rather interesting.\n\nHowever, I found the organization and the overall message of this paper quite confusing. First of all, it feels that the authors want to explain the above behavior with some definition of the “structures”. However, I am not sure that how successful the attempt is. For me, it is still not clear what the structures are. This makes reading section 4 a bit frustrating. \n\nI am also not sure what is the take home message of this paper. Does it mean that the entity marking should be used in the MR models? Should we design models that can also model the entity reference at the same time? What are the roles of the linguistic features here? Should we use linguistic structure to overcome the reference issue?\n\nOverall, I feel that the analysis is interesting, but I feel that the paper can benefit from having a more focused argument."
+      },
+      {
+        "index": 4644,
+        "id": "semeval_dev_4644",
+        "true_label": 0,
+        "predicted_label": 1,
+        "probability_ai": 0.9998189806938171,
+        "text_length": 1320,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "The paper proposed to analyze several recently developed machine readers and found that some machine readers could potentially take advantages of the entity marker (given that the same marker points out to the same entity). I usually like analysis papers, but I found the argument proposed in this paper not very clear.\n\nI like the experiments on the Stanford reader, which shows that the entity marker in fact helps the Stanford reader on WDW. I found that results rather interesting.\n\nHowever, I found the organization and the overall message of this paper quite confusing. First of all, it feels that the authors want to explain the above behavior with some definition of the “structures”. However, I am not sure that how successful the attempt is. For me, it is still not clear what the structures are. This makes reading section 4 a bit frustrating. \n\nI am also not sure what is the take home message of this paper. Does it mean that the entity marking should be used in the MR models? Should we design models that can also model the entity reference at the same time? What are the roles of the linguistic features here? Should we use linguistic structure to overcome the reference issue?\n\nOverall, I feel that the analysis is interesting, but I feel that the paper can benefit from having a more focused argument.\n"
+      },
+      {
+        "index": 3811,
+        "id": "semeval_dev_3811",
+        "true_label": 0,
+        "predicted_label": 1,
+        "probability_ai": 0.999817430973053,
+        "text_length": 1058,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "  This PhD thesis is devoted to show that differential renormalization is a\nsimple and useful renormalization method that we can use when dealing with\ngauge theories. In this work, it is shown how the one-loop results of\nConstraint Differential Renormalization can be fruitfully applied when\nrenormalizing two-loop amplitudes. As an example of this procedure, the\ntwo-loop beta functions of various relevant gauge theories are obtained (QED,\nSuperQED, Yang-Mills and N=1 SuperYM) without making use of the Ward\nidentities, which are mandatory in the standard differential renormalization\nprocedure. Also, we study how to deal with expressions that have IR and UV\ndivergences, showing that both are renormalized with independent scales. This\nresult allow us to give new insight on the origin of the higher order\ncorrections to the beta function of the N=1 SuperYM theory, as in this case we\nhave both divergences due to the form of the gauge propagator. This is an\nadvantage over usual dimensional regularization methods, where both divergences\nbecome mixed.\n"
+      },
+      {
+        "index": 1522,
+        "id": "semeval_dev_1522",
+        "true_label": 0,
+        "predicted_label": 1,
+        "probability_ai": 0.9998164772987366,
+        "text_length": 15434,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "The 2016 Houston Texans season was the franchise's 15th season in the National Football League and the third under head coach Bill O'Brien. The Texans' attempt to make history as the first team to play the Super Bowl on their home field, NRG Stadium, was thwarted in the second round of the 2016-17 NFL playoffs by the eventual Super Bowl champion New England Patriots.\n\nThe Texans finished 9–7 for the third season in a row and clinched the AFC South for the second season in a row, winning their fourth overall division title; the Texans finished tied with the Tennessee Titans, but won the tiebreaker based on record against division opponents. The 2016 season marked the first time in franchise history that the Texans swept the Indianapolis Colts. This marks the second time in team history that the Texans made the playoffs in back to back years, and the first since 2011–12. This was also the first time in their franchise history where their defense ranked number one in the league, despite losing their injured star defensive end J. J. Watt for most of the season, only allowing 20.5 points per game and only 301.3 yards per game.\n\nThe Texans defeated the Oakland Raiders 27–14 in the Wild Card round and advanced to the Divisional Round for the first time since the 2012 season, but they lost to the New England Patriots 34–16.\n\nDraft\n\nNotes\n The Texans traded their sixth-round selection and wide receiver Keshawn Martin to the New England Patriots in exchange for the Patriots' fifth-roun"
+      },
+      {
+        "index": 4520,
+        "id": "semeval_dev_4520",
+        "true_label": 0,
+        "predicted_label": 1,
+        "probability_ai": 0.9998151659965515,
+        "text_length": 2078,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "This paper proposes a regularization technique for k-shot learning based on orthogonal grouping of units in a neural network. The units within a group are forced to be maximally similar, at the same time the units from different groups are encouraged to be orthogonal. While I like the motivation of the approach, the empirical analysis provided in the paper doesn’t look particularly convincing.\n\nMy main concerns are the following:\n\n1. The method is sensitive to the values of alpha and beta and a poor choice of those hyperparameters can lead to a quite drastic drop in performance comparing the minor gains one gets when alpha and beta are set properly.\n\n2. It seems strange that the best performance is obtained when the group's size ratio is 0.5. From the figures in the paper, it follows that usually, one has more “orthogonal” groups in a filter bank. I have an impression that the empirical evidence doesn’t align well with the motivation of the proposed approach.\n\n3. The paper contains a significant amount of typos and incorrectly formatted references. There are also several places in the manuscript that I found hard to understand due to unusual phrasing.\n\nI would like to thank the authors for answering/addressing my pre-review questions. I would be grateful if the authors could provide more clarifications of the following:\n\n1. Question 2: I’m not sure if modifying \\theta_{map} alone would result in any learning at all. Do I understand correctly that \\theta_{map} is only used to "
+      },
+      {
+        "index": 4931,
+        "id": "semeval_dev_4931",
+        "true_label": 0,
+        "predicted_label": 1,
+        "probability_ai": 0.9998093247413635,
+        "text_length": 1021,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "This paper proposes a variety of techniques for visualizing learned generative models, focussing specifically on VAE and GAN models. This paper is somewhat challenging to assess since it doesn't propose a new algorithm, model, application etc. On the one hand these techniques will be highly relevant to the generative modeling community and I think this paper deserves a wide audience. The techniques proposed are simple, well explained, and of immediate use to those working on generative models. However, I'm not sure the paper is appropriate for an ICLR conference track as it doesn't provide any greater theoretical insights into sampling generative models and there are no comparisons / quantitative evaluations of the techniques proposed. Overall, I'm very much on the fence since I think the techniques are useful and this paper should be read by those interested in generating modeling. I would be willing to increase my core if the author could present a case for why ICLR is an appropriate venue for this work."
+      },
+      {
+        "index": 4698,
+        "id": "semeval_dev_4698",
+        "true_label": 0,
+        "predicted_label": 1,
+        "probability_ai": 0.999809205532074,
+        "text_length": 682,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "This paper applies HDP-HMM to challenging bioacoustics segmentation problems including humpback whole sound and bird sound segmentation. Although the technique itself is not novel, the application of this data-driven method to bioacoustics segmentation is quite challenging, and may yield some scientific findings, and this is a valuable contribution to the bioacoustics field. My concern for this paper is that it does not have fair comparison of the other simple methods including BIC and AIC, and it is better to provide such comparisons. Especially, as the authors pointed out, the computational cost of HDP-HMM is a big issue, and the other simple methods may solve this issue."
+      },
+      {
+        "index": 4932,
+        "id": "semeval_dev_4932",
+        "true_label": 0,
+        "predicted_label": 1,
+        "probability_ai": 0.9997991919517517,
+        "text_length": 3177,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "This paper proposed a set of different things under the name of \"sampling generative models\", focusing on analyzing the learned latent space and synthesizing desirable output images with certain properties for GANs.  This paper does not have one single clear message or idea, but rather proposed a set of techniques that seem to produce visually good looking results.  While this paper has some interesting ideas, it also has a number of problems.\n\nThe spherical interpolation idea is interesting, but after a second thought this does not make much sense.  The proposed slerp interpolation equation (page 2) implicitly assumes that the two points q1 and q2 lie on the same sphere, in which case the parameter theta is the angle corresponding to the great arc connecting the two points on the sphere.  However, the latent space of a GAN, no matter trained with a uniform distribution or a Gaussian distribution, is not a distribution on a sphere, and many points have different distances to the origin.  The author's justification for this comes from the well known fact that in high dimensional space, even with a uniform distribution most points lie on a thin shell in the unit cube.  This is true because in high-dimensional space, the outer shell takes up most of the volume in space, and the inner part takes only a very small fraction of the space, in terms of volume.  This does not mean the density of data in the outer shell is greater than the inner part, though.  In a uniform distribution,"
+      },
+      {
+        "index": 4568,
+        "id": "semeval_dev_4568",
+        "true_label": 0,
+        "predicted_label": 1,
+        "probability_ai": 0.9997915625572205,
+        "text_length": 3892,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "Dear reviewers, thank you very much for all the insightful comments and suggestions. Please find below a summary of our response to each of the points that were raised. Please note that we have paraphrased some of the comments and combined similar ones.\n\nAnonymous Reviewer 2:\n\nComment 1. Use the same classifier for all the compared methods.\n\nWe have updated the results in our paper to reflect the changes from using a common classifier for all the compared methods. The changes can be found in section 3.2.\n\nComment 2. Use mean- or max-pooling to aggregate the embeddings learned by methods such as DeepWalk or node2vec and include this as a baseline.\n\nThe paper has been updated to include results from Deepwalk which was added as an additional baseline. Changes were made to sections 3.2 and 3.3.\n\nAnonymous Reviewer 3:\n\nComment 3. Provide more information about the exact values of the parameters that were used in the grid search.\n\nThe information have been added to the paper. This can be found in section 3.2.\n\nAnonymous Reviewer 1:\n\nComment 4. Need more experiment to demonstrate the power of their feature extraction methods. (Clustering, Search, Prediction etc.). Only comparing the classification accuracy by using the proposed method is not enough.\n\nWe plan to extend the experiments by using the embedding for graph clustering and graph search tasks in future works/journal extension. Due to the suggested page limit of ICLR, it is not easy to add these additional experiments without "
+      },
+      {
+        "index": 4699,
+        "id": "semeval_dev_4699",
+        "true_label": 0,
+        "predicted_label": 1,
+        "probability_ai": 0.9997870326042175,
+        "text_length": 820,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "This paper presented an unsupervised approach for the automatic segmentation of bioacoustic data. The authors applied an existing approach (Hierarchical Dirichlet Process Hidden Markov Models) to their task. The originality of their work is the investigation of this approach on a new task, which they argue is more difficult, namely bioacoustic segmentation. They provide evidence that this is a difficult task by explaining that there doesn't exist a consensus among human experts on how this should be done. However, they do not provide convincing results that their approach is successful, as it fails in many cases to replicate the correct segmentations as defined by their baseline: human experts. In addition, the clarity of the writing is extremely poor, including many grammatical errors and awkward sentences. "
+      },
+      {
+        "index": 3685,
+        "id": "semeval_dev_3685",
+        "true_label": 0,
+        "predicted_label": 1,
+        "probability_ai": 0.9997861981391907,
+        "text_length": 1845,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "  New information on short/hard gamma-ray bursts (GRBs) is being gathered\nthanks to the discovery of their optical and X-ray afterglows. However, some\nkey aspects are still poorly understood, including the collimation level of the\noutflow, the duration of the central engine activity, and the properties of the\nprogenitor systems. We want to constrain the physical properties of the short\nGRB 050724 and of its host galaxy, and make some inferences on the global short\nGRB population. We present optical observations of the afterglow of GRB 050724\nand of its host galaxy, significantly expanding the existing dataset for this\nevent. We compare our results with models, complementing them with available\nmeasurements from the literature. We study the afterglow light curve and\nspectrum including X-ray data. We also present observations of the host galaxy.\nThe observed optical emission was likely related to the large flare observed in\nthe X-ray light curve. The apparent steep decay was therefore not due to the\njet effect. Available data are indeed consistent with low collimation, in turn\nimplying a large energy release, comparable to that of long GRBs. The flare\nproperties also constrain the internal shock mechanism, requiring a large\nLorentz factor contrast between the colliding shells. This implies that the\ncentral engine was active at late times, rather than ejecting all shells\nsimultaneously. The host galaxy has red colors and no ongoing star formation,\nconsistent with previous findin"
+      },
+      {
+        "index": 2658,
+        "id": "semeval_dev_2658",
+        "true_label": 0,
+        "predicted_label": 1,
+        "probability_ai": 0.9997844099998474,
+        "text_length": 1311,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "The lump-like thing we feel when overcome by emotion has to do with how the nervous system deals with stress. The part of the nervous system that handles stress is called the autonomic nervous system. It controls bodily functions that we do not consciously control, such as digesting food and pumping blood through the heart. However, the autonomic nervous system is also important in dealing with emotional states.\n\nWhen an animal encounters a stressful situation, its autonomic nervous system kicks in to allow it to either fight or run away. It does this by increasing the flow of blood and oxygen to the necessary muscles. The same applies to humans. Even when we experience emotions such as grief or sorrow, the autonomic nervous system responds as it would to anger or fear by increasing the flow of oxygen through the body.\n\nTo increase oxygen intake, the autonomic nervous system makes us breath faster, and expands the glottis, the opening in the throat that allows air to flow from the larynx to the lungs. The expansion of the glottis in and of itself does not create a lumpy feeling, until we try to swallow. Since swallowing involves closing the glottis, this works against the muscles that open the glottis in response to crying. We experience the resulting muscle tension as a lump in the throat."
+      },
+      {
+        "index": 1942,
+        "id": "semeval_dev_1942",
+        "true_label": 0,
+        "predicted_label": 1,
+        "probability_ai": 0.9997817873954773,
+        "text_length": 5778,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "The University of South Florida St. Petersburg Baseball Club was founded during the 2013 Fall semester. The club's president, founder, and head coach, Jeremy Berger, wanted to offer USFSP students the opportunity to play college baseball competitively. Even though the team is treated as a fraternity, both male and female students are welcomed to join the team.\n\nThe team's opening game was against the University of South Florida Tampa Campus' team. The USFSP baseball team won and earned well deserved bragging rights and huge momentum the team carried throughout the rest of the season. The team finished its inaugural opening season with an 18–5 season and played against larger, well established teams like the University of Florida and Florida State University. The team also traveled to Miami to play the University of Miami. However, because the team is considered only a club and is not a registered, official team, the USFSP Baseball Club was ineligible to play or qualify for any championships or playoffs.\n\t\nHowever, the team does have long-term plans of becoming an NCAA team. In the meantime, the officers and players are focusing on recruiting more talented players. This way, the team can gain more acknowledgment and support from faculty and students. They also want to establish a name for themselves amongst other colleges. The team also hopes that more fans will come out to support the baseball team during their games next season, even if they do not like baseball. Players hav"
+      },
+      {
+        "index": 4515,
+        "id": "semeval_dev_4515",
+        "true_label": 0,
+        "predicted_label": 1,
+        "probability_ai": 0.9997792840003967,
+        "text_length": 2478,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "Paper Summary: \nThis paper presents a new large scale machine reading comprehension dataset called MS MARCO. It is different from existing datasets in that the questions are real user queries, the context passages are real web documents, and free form answers are generated by humans instead of spans in the context. The paper also includes some analysis of the dataset and performance of QA models on the dataset.\n\nPaper Strengths: \n-- The questions in the dataset are real queries from users instead of humans writing questions given some context.\n-- Context passages are extracted from real web documents which are used by search engines to find answers to the given query.\n-- Answers are generated by humans instead of being spans in context.\n-- It is large scale dataset, with an aim of 1 million queries. Current release includes 100,000 queries.\n\nPaper Weaknesses: \n-- The authors say, \"We have found that the distribution of actual questions users ask intelligent agents can be very different from those conceived from crowdsourcing them from the text.\", but the statement is not backed up with any study.\n-- The paper doesn't clearly present what additional information can today's QA models learn from MS MARCO which they can't from existing datasets. \n-- The paper should talk about what challenges are involved in obtaining a good performance on this dataset.\n-- What are the human performances as compared to the models presented in the paper?\n-- In section 4.1, what are the train/test "
+      },
+      {
+        "index": 1951,
+        "id": "semeval_dev_1951",
+        "true_label": 0,
+        "predicted_label": 1,
+        "probability_ai": 0.9997782111167908,
+        "text_length": 17004,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "Manchester United Football Club is an English professional football club based in Old Trafford, Greater Manchester. The club was founded as Newton Heath LYR F.C. in 1878 and turned professional in 1885, before joining the Football League in 1892. After a brush with bankruptcy in 1901, the club reformed as Manchester United in 1902. Manchester United currently play in the Premier League, the top tier of English football. They have not been out of the top tier since 1975, and they have never been lower than the second tier. They have also been involved in European football ever since they became the first English club to enter the European Cup in 1956.\n\nThis list encompasses the major honours won by Manchester United and records set by the club, their managers and their players. The player records section includes details of the club's leading goalscorers and those who have made most appearances in first-team competitions. It also records notable achievements by Manchester United players on the international stage, and the highest transfer fees paid and received by the club. The club's attendance records, both at Old Trafford, their home since 1910, and Maine Road, their temporary home from 1946 to 1949, are also included in the list.\n\nThe club currently holds the record for the most Premier League titles with 13, and the highest number of English top-flight titles with 20. The club's record appearance maker is Ryan Giggs, who made 963 appearances between 1991 and 2014, and the"
+      }
+    ],
+    "false_negative_examples": [
+      {
+        "index": 431,
+        "id": "semeval_dev_431",
+        "true_label": 1,
+        "predicted_label": 0,
+        "probability_ai": 0.0005530010676011443,
+        "text_length": 1429,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "This method will help make jeans look like capri or boot cut styles.  This is also an easy way to turn skinny jeans into wider legged ones if you're not willing to take off too much material yourself.   You can use this technique as well when making shorts that have a longer backside than front (like Bermuda shorts). , If you'd prefer more room around your thighs but don't feel comfortable taking off so many inches all by yourself,  try adding some extra material instead!   For example, you could add a piece of elastic bandage wrapped tightly around your thigh area before starting the project above;  then remove only enough material afterward to create space between your body and the new part you've added.    The amount you'll need depends entirely upon what kind of style you're looking for:  Bootcut - usually starts about mid-thigh and ends just below... Continue reading →\n, To start creating a slit: Open the seam along the crotch of the pant leg until it's long enough for you to reach comfortably past your knee without stretching the denim.  Then continue opening the seam towards the ankle until you get the width you desire. (You may wish to leave 1 inch unopened near the end.) Once again, remember that these measurements are based solely on personal preference!  Keep in mind that there should always be a small overlap where the two parts meet -- otherwise they won't stay connected once they're finished."
+      },
+      {
+        "index": 490,
+        "id": "semeval_dev_490",
+        "true_label": 1,
+        "predicted_label": 0,
+        "probability_ai": 0.0005696589360013604,
+        "text_length": 1798,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "If you are replacing an existing light switch with another one in order to change its location within the same room, it may be necessary for you to disconnect some of the wires attached to the original switch before moving them over to their new locations.  This process will vary depending upon how many switches there are already connected together behind the current switch.   If this is not done correctly, you could cause damage to other parts of... Purchase a new light switch  that meets your requirements at any local home repair or hardware stores.. You can also purchase replacement switches online through various retailers such as:   Amazon Home Improvement Lowes The easiest way to do so would be by turning off all lights throughout the house except those controlled by the switch being replaced..  However, if you’re only changing the position of the switch itself without relocating it,... , which should be located near where the electric meter used to be installed when the house was built.... Make sure no electricity flows through these terminals while working around the circuitry.    Note that most modern homes have two separate circuits dedicated solely to lighting fixtures; however, older houses often share common circuits between multiple devices including appliances like refrigerators, dishwashers, washing machines, dryers, etc. . Once you've disconnected both ends of the cable(s), remove the cables from the junction boxes they were previously connected to using plie"
+      },
+      {
+        "index": 4154,
+        "id": "semeval_dev_4154",
+        "true_label": 1,
+        "predicted_label": 0,
+        "probability_ai": 0.0006174389272928238,
+        "text_length": 1016,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "The authors present their work very clearly.  The results show promise but more experiments should be done before claiming success.\nI have read through all sections carefully several times now and I think it would benefit if they could add one or two sentences at most explaining how exactly do you combine these methods? For example what does combining them mean?  How much weighting did each method get when combined together? What was used to determine whether to use either method alone vs using both simultaneously? These questions were left unanswered throughout my reading so I'm unsure about how well understood your approach really is outside of those who already know something about RL. It may help readers understand better why you're doing things like adding noise into the update step etc... \nAlso there seems to be no mention anywhere else besides here where you state that \"we found that our proposed method outperformed A3C\"  Did you run any other tests against other similar approaches such as DQN?"
+      },
+      {
+        "index": 2101,
+        "id": "semeval_dev_2101",
+        "true_label": 1,
+        "predicted_label": 0,
+        "probability_ai": 0.0006345108849927783,
+        "text_length": 996,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "By smell or scent tracking (scenting) of their targets' body odor on clothing worn by those being pursued.  This is done with great accuracy but can be fooled if the person wearing that particular piece of clothing has been in contact with another individual who also wore it recently.   The dog's nose will pick up traces from both individuals which may cause confusion to its handler.    Dog handlers are trained to recognize these situations so they know when not to shoot at an animal or human target because there might have been some mistake made due to cross-contamination of odors. Cross contamination happens frequently enough where police/military trainers teach their animals to ignore certain types of smells once they've learned what they're looking for. Scent tracking goes wrong very rarely. Very rarely. It usually works well though. Usually works well. Police dogs use scent tracking to find criminals. They follow the criminal until he gets away then track him down again later."
+      },
+      {
+        "index": 2373,
+        "id": "semeval_dev_2373",
+        "true_label": 1,
+        "predicted_label": 0,
+        "probability_ai": 0.0006462981691583991,
+        "text_length": 999,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "Because there are only three colours in existence, and they have been around since humans first began painting pictures thousands of years ago. It would be very difficult or even impossible to find something that was not already known about how paint works with light on paper/canvas etc., so no one has ever tried before now. The same goes for music - if you listen carefully enough you'll hear all sorts of sounds but it's hard to think up anything completely original because there's always some sort of pattern behind what we perceive as sound (even though sometimes those patterns aren't obvious). Because people don't know any better than anyone else does at this point, they're just going by their own experience which means they've never heard anything like your song/music/painting before. It's also possible that someone could come along who knows more about art/culture/history then everyone here combined... None of these choices above! There may well be other reasons why its impossible"
+      },
+      {
+        "index": 1316,
+        "id": "semeval_dev_1316",
+        "true_label": 1,
+        "predicted_label": 0,
+        "probability_ai": 0.0006961553008295596,
+        "text_length": 1102,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "Megaton is the name of several science fiction magazines published in Germany, Austria and Switzerland between 1974 and 2002.\nHistory\n\nThe first Megaton was launched by publisher Karlheinz Hahn Verlag GmbH & Co KG on September 1, 1974 as a German-language version of French magazine Galaxie. The title changed to its current form when it moved from Paris to Munich after only one year. \nIn 1977, the second issue appeared under new editor-in-chief Paul Gangelin who had been working at Galaxy International since 1973.  In 1981, he left his position there because of financial problems but continued editing Megaton until 1986.   He also edited other SF publications such as Fiction Express or Interzone.   \nAfter that time, the editorial team consisted mainly of writers like Michael Moorcock,  Robert Silverberg  and Fritz Leiber .\nFrom 1988 to 1992, the publication was taken over by another publishing house called Minotauro-Verlag which tried to revive interest in the series through special issues dedicated to authors like Philip K Dick , Terry Pratchett  , Roger Zelazny   and Brian W. Aldiss ."
+      },
+      {
+        "index": 2438,
+        "id": "semeval_dev_2438",
+        "true_label": 1,
+        "predicted_label": 0,
+        "probability_ai": 0.0007003469509072602,
+        "text_length": 992,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "They are there to show off their designs . They may be bought by celebrities or other wealthy people who want something unique and different from what is available in stores . The clothes might not look good when worn outside of fashion shows , but they can still sell well because some people like that kind of style . Some models wear odd things just so it looks cool at first glance .\nSome famous brands use weird outfits as part of marketing strategy - this way you remember the brand name more easily than if all your clothing looked normal . It 's also an attention grabber which makes everyone talk about how crazy those clothes were instead of talking about the actual design itself . This helps boost sales too ! Celebrity endorsement works great with these kinds of clothes since many stars will go along with whatever trendy thing comes around next year ( even though most of us would never try wearing such garments ) . These clothes usually cost thousands of dollars each piece ."
+      },
+      {
+        "index": 2138,
+        "id": "semeval_dev_2138",
+        "true_label": 1,
+        "predicted_label": 0,
+        "probability_ai": 0.0007010794943198562,
+        "text_length": 936,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "It crashes. The website will not be accessible until fixed by its owner/administrator. This can take hours to days depending on how much work they have done in advance to prevent this from happening again. If you see that your favorite websites are down then chances are one of them had an attack like this recently. It may also happen when someone tries to hack into their database using SQL injection attacks (SQLi). In these cases hackers try to access as many records as possible which causes huge amounts of traffic being sent through the system causing it to crash. When a site has a hug of death there are too many requests... yes  if it's busy enough it'll crash because there's no way around it unless you're running a supercomputer with tons more RAM than most servers do now-a-days.  A lot of sites use load balancing systems where multiple webservers handle incoming connections.   You could say that the 'queue' gets bigger"
+      },
+      {
+        "index": 2080,
+        "id": "semeval_dev_2080",
+        "true_label": 1,
+        "predicted_label": 0,
+        "probability_ai": 0.0007107153651304543,
+        "text_length": 887,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "Race has no effect on driving ability, while sex does affect driving skills (women are generally less skilled drivers than men). Age can also have an impact as older people may be slower or forgetful behind the wheel. Race however doesn't change how well you drive at all so it's unfair that they should pay extra just based off their skin color. Sex and age do though! It's fairer in this case since women tend to get into accidents more often then men due to being clumsy with cars etc.. Also if you're old your reflexes aren't what they used to be anymore which makes you prone to getting into accidents too. It would make sense why they'd want to charge higher rates for these things. Because race doesnt matter when its about driving skill unlike sex and age. Women are usually worse drivers than men  and older people might be slowed down by memory loss making them accident-prone."
+      },
+      {
+        "index": 2285,
+        "id": "semeval_dev_2285",
+        "true_label": 1,
+        "predicted_label": 0,
+        "probability_ai": 0.0007151226745918393,
+        "text_length": 1223,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "Birthmark is caused by genetic disorders or infections during pregnancy, and it can be passed down from parents to children. It may also occur spontaneously in some cases. Birthmark does not cause any health problems but sometimes causes psychological issues such as depression because of its appearance on people's skin. Some birthmarks are removed surgically if they become too large. They appear when there is an infection that occurs while pregnant. The mother passes them onto her child through heredity. Spontaneous - this means no one knows how you got your birthmark. You just have it! No one knows why certain people develop birthmarks than others. There isn't much known about what causes birthmarks except genetics play a role. Genetics plays a big part with birthmarks being passed down between family members. Sometimes it's hereditary so someone else has had it before you did.  Heredity: If either parent carries genes responsible for birthmarks then there's a chance you'll pass those genes along to your baby. Infection: This happens mostly during pregnancy where something gets into the mother's bloodstream causing damage to the developing fetus's cells which results in birthmarks appearing after birth."
+      },
+      {
+        "index": 2485,
+        "id": "semeval_dev_2485",
+        "true_label": 1,
+        "predicted_label": 0,
+        "probability_ai": 0.0007782236207276583,
+        "text_length": 1124,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "No it is not because they can be used as evidence in your defense if you have nothing else and no one else saw what happened or heard anything about it besides you.  The judge will decide whether this information should be admitted into trial based on how much weight he gives each piece of evidence presented by both sides.   If there was another witness who could prove beyond reasonable doubt that something did happen then the diary would probably never see the light of day but since most cases go down to jury trials where 12 people must agree with the verdict before someone gets convicted (or acquitted) it's very hard to get convictions without any other witnesses so judges tend to admit all kinds of things including diaries even though some may seem like hearsay at first glance.    In addition,  many times defendants don't realize their rights until after they've been arrested which means that sometimes police officers take away people's cell phones and/or computers when they're questioned/arrested  and those items contain incriminating material such as text messages from friends saying \"come over\" etc..."
+      },
+      {
+        "index": 2434,
+        "id": "semeval_dev_2434",
+        "true_label": 1,
+        "predicted_label": 0,
+        "probability_ai": 0.0007880875491537154,
+        "text_length": 1017,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "It is popular among women readers/watchers because they can relate to Christian Grey in some way or another (e.g., he is wealthy and/or handsome). It also appeals to men as well since it's about sex. It's not really about BDSM though; it's more about power dynamics between two people that are attracted to each other but have different ideas on how things should be done sexually. The book was written from his perspective so that's why he's always right even when he's wrong. He thinks he knows best what she wants which makes him feel powerful over her. This kind of dynamic happens all too often in real life relationships where one person feels superior than their partner(s) due to money, status etc... Because its popularity grew quickly after being published online without any traditional publisher backing behind it. Also there were no critics reviewing this work before publication unlike most books nowadays. And finally because everyone likes reading about sexual exploits especially if they're forbidden"
+      },
+      {
+        "index": 2332,
+        "id": "semeval_dev_2332",
+        "true_label": 1,
+        "predicted_label": 0,
+        "probability_ai": 0.0008651421521790326,
+        "text_length": 1163,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "They have to know what is going on in order to predict it accurately and effectively, which requires knowledge about atmospheric conditions as well as how those affect things like precipitation levels or wind speeds. They also must understand climate patterns so their predictions are accurate over time spans longer than one day (or even several days). Meteorology involves studying all these factors individually and together with other scientists who study them too. It takes years of training before you can become an effective forecaster/weatherman because there isn't any way around this fact. You can't learn everything you'll ever want to know by reading from a script written by another person; it's not possible! This answer does NOT address why people would choose to work at CNN instead of someplace where they're actually needed more...like Alaska. That's beyond the scope of your assignment. Because they have to know what is happening now in order to make accurate predictions later. If you're only looking ahead 24 hours then knowing what's coming tomorrow doesn't matter much - but when you're trying to forecast 10 days out that's very important"
+      },
+      {
+        "index": 2069,
+        "id": "semeval_dev_2069",
+        "true_label": 1,
+        "predicted_label": 0,
+        "probability_ai": 0.0009044627076946199,
+        "text_length": 962,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "They are too cheap to hire enough cashiers and managers, so most of them don't work at any given time. They also pay very little in wages compared with other stores like Target or Costco which makes it hard to find people who want to work there anyway. The company is trying to save as much money as possible by not hiring anyone else because it's cheaper that way. This means customers wait longer lines when they're busy times (like Christmas) since there's only one cashier per station instead of two. Because employees make less money working at Walmart, many leave after just a few months causing even fewer workers overall. It's cheaper this way. It costs Walmart far less to keep an employee employed if he works part-time hours rather than full-time ones. \n \n Answer: They're too cheap to hire enough staff members. Also, some employees quit soon after starting due to low pay. Some employees may be lazy while others might get sick from being overworked"
+      },
+      {
+        "index": 2440,
+        "id": "semeval_dev_2440",
+        "true_label": 1,
+        "predicted_label": 0,
+        "probability_ai": 0.0009107916848734021,
+        "text_length": 990,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "A few hours to days depending on where you flew and what kind of aircraft it was A couple months after 9/11 there were still planes flying around with no windows in them because they didn't want people looking inside at all times.  If you're not doing anything illegal like smuggling drugs or weapons then it's unlikely that anyone will ever know about your flight unless something goes wrong (like crashing into another airplane). The FAA is constantly monitoring air traffic so if you do get caught you'll probably just have some fines and/or jail time but nothing too serious since most small private flights are legal as far as they're concerned.   No one has been shot down by their own government yet though there's always a chance... Years ago when my dad used to work for the military he told me that even during wartime they'd never shoot down civilian jets over enemy territory - only fighter jets which pose a threat to national security. It might take years until you got busted"
+      },
+      {
+        "index": 2145,
+        "id": "semeval_dev_2145",
+        "true_label": 1,
+        "predicted_label": 0,
+        "probability_ai": 0.0009153450955636799,
+        "text_length": 1045,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "Netflix has no control over how their content appears to users, and it depends entirely upon what device they are using.  The console manufacturers have made decisions about which features of Netflix's software will be available or supported by each platform.   This means that some devices may support certain functions while others do not.    For example,  streaming video playback can only work with Windows Media Player 11 (or later) installed in your computer system.     On Xbox 360  you must use Microsoft Silverlight 5 as well   ... Because it's controlled by different companies. It's all up to them whether they're willing to make an effort at making things look good across platforms. If you're looking specifically at PS3 vs PC then Sony doesn't like people playing games online from other sources than PlayStation Network because they don't want competition against their own services. They also don't allow third party apps such as Netflix onto their systems unless approved first through Sony Entertainment Software Entertainement"
+      },
+      {
+        "index": 331,
+        "id": "semeval_dev_331",
+        "true_label": 1,
+        "predicted_label": 0,
+        "probability_ai": 0.0009331817855127156,
+        "text_length": 1133,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "This section needs expansion.  You can help by adding to it. (November 2015)\nPlease see Wikipedia's guide to writing better articles for suggestions.   Also try using our search feature [?] . \nYou will need to purchase one from a hobby store such as Hobbytown USA or Amazon.com. There are many different types available ranging from small toy planes up through large scale models capable of carrying passengers. \nIf building your own model, refer to How To Make A Model Airplane For more information.    If buying assembled plans online, make sure they come with detailed instructions including pictures showing how each part fits together.     The most popular RC planes include the following:   Ready-to-fly: These have already been built and require no additional work except charging batteries prior to use. They usually cost between $25-$200 USD depending upon their complexity.        Assembled Plans: These kits contain everything needed but do not come prebuilt. Assembly requires glue,... None    Once you've purchased either type of plane you'll want to assemble/assemble them yourself according to manufacturer directions."
+      },
+      {
+        "index": 2399,
+        "id": "semeval_dev_2399",
+        "true_label": 1,
+        "predicted_label": 0,
+        "probability_ai": 0.0009342697449028492,
+        "text_length": 1178,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "Because of nerves in there that are very sensitive to pain and damage can cause severe pain. The ulnar nerve is one such nerve, which runs from the neck down through each arm into the hand.  Damage or irritation to this nerve causes sharp shooting pains along its path.   This type of injury may be caused by repetitive motions (such as typing) or trauma (like falling on an outstretched hand). It also happens with arthritis because inflammation around these nerves irritates them causing extreme pain. Because of nerves in there that arent very sensitive to pain and damaging those nerves will cause severe pain. The radial nerve is another nerve running up both arms but not all the way to the hands so if damaged would only cause pain at certain points throughout the upper body. Answer not in context  - see above . If you're hitting yourself hard enough then you'll probably bruise too! Bruising occurs due to blood vessels being ruptured under pressure inside muscle tissue.    When bruising appears after injuries it's usually red first before turning dark purple/blue over time.     You should always seek medical attention immediately if you have any bleeding problems"
+      },
+      {
+        "index": 2380,
+        "id": "semeval_dev_2380",
+        "true_label": 1,
+        "predicted_label": 0,
+        "probability_ai": 0.0009470436489209533,
+        "text_length": 997,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "The virus mutates too quickly and changes its antigens, making vaccines ineffective over time. The virus also infects cells that are hard to reach with antibodies (like liver or brain). Other viruses do not have these characteristics. This makes them easier targets than Ebola. It takes years of research before any new vaccine can be tested on humans because there isn't enough funding available from governments due to low public interest. There aren't many people who will pay money outright just to get vaccinated against an illness they don't know anything about. Also, if you were infected by Ebola you'd probably die within days without treatment anyway which means there's no incentive to develop treatments either since nobody would buy them once developed. It's very expensive to test drugs and vaccines on animals first then move onto human trials. If you're lucky you'll find one that's safe and effective after all this work has been done. Some scientists believe it's possible though"
+      },
+      {
+        "index": 2182,
+        "id": "semeval_dev_2182",
+        "true_label": 1,
+        "predicted_label": 0,
+        "probability_ai": 0.0009812625357881188,
+        "text_length": 1002,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "No, not really. No one knows how or why humans developed mathematical thinking in the first place.  It may even be that other animals can think logically and solve problems like humans do but they don't use language so their thoughts are never recorded.   Humans invented writing which allowed them to record information about themselves (and others) over time.    Yes, it's arbitrary because there isn't any reason behind our numbering systems except convenience -  if you want to count apples from 1-10 instead of 0-9 then that's your choice.   We could also invent new numbers all together such as \"apple\" = 10, \"bannana\"=11 etc... No, unless they're using some form of communication similar to ours where words are used along with symbols representing ideas/objects. If you're talking about communicating directly via thought alone without speaking at all,  no way!   You can't send signals across space by sending electrical impulses down nerves into brain cells; those neurons only exist on Earth"
+      }
+    ]
+  },
+  "test": {
+    "name": "test",
+    "size": 5000,
+    "true_human": 2374,
+    "true_ai": 2626,
+    "predicted_human": 1312,
+    "predicted_ai": 3688,
+    "true_negatives": 1296,
+    "false_positives": 1078,
+    "false_negatives": 16,
+    "true_positives": 2610,
+    "metrics": {
+      "threshold": 0.7,
+      "accuracy": 0.7812,
+      "precision": 0.7077006507592191,
+      "recall": 0.8267342413683877,
+      "f1": 0.8267342413683877,
+      "mcc": 0.6127386031999805,
+      "confusion_matrix": [
+        [
+          1296,
+          1078
+        ],
+        [
+          16,
+          2610
+        ]
+      ]
+    },
+    "probability_distribution": {
+      "human": {
+        "count": 2374,
+        "mean": 0.4730692505836487,
+        "median": 0.21011430025100708,
+        "std": 0.47438815236091614,
+        "min": 0.0004306403861846775,
+        "max": 0.9998598098754883
+      },
+      "ai": {
+        "count": 2626,
+        "mean": 0.9941284656524658,
+        "median": 0.9998188614845276,
+        "std": 0.07140316814184189,
+        "min": 0.0008969226619228721,
+        "max": 0.9998639822006226
+      }
+    },
+    "length_analysis": {
+      "true_human": {
+        "count": 2374,
+        "mean": 2351.9835720303286,
+        "median": 2082.5,
+        "min": 1000,
+        "max": 7093
+      },
+      "true_ai": {
+        "count": 2626,
+        "mean": 2454.3503427265805,
+        "median": 2556.0,
+        "min": 669,
+        "max": 15353
+      },
+      "true_human_correct": {
+        "count": 1296,
+        "mean": 2198.2854938271603,
+        "median": 1935.5,
+        "min": 1002,
+        "max": 6119
+      },
+      "human_false_positive": {
+        "count": 1078,
+        "mean": 2536.763450834879,
+        "median": 2283.5,
+        "min": 1000,
+        "max": 7093
+      },
+      "true_ai_correct": {
+        "count": 2610,
+        "mean": 2462.473946360153,
+        "median": 2559.0,
+        "min": 669,
+        "max": 15353
+      },
+      "ai_false_negative": {
+        "count": 16,
+        "mean": 1129.1875,
+        "median": 1162.5,
+        "min": 798,
+        "max": 1508
+      }
+    },
+    "false_positive_examples": [
+      {
+        "index": 3342,
+        "id": "semeval_test_18152",
+        "true_label": 0,
+        "predicted_label": 1,
+        "probability_ai": 0.9998598098754883,
+        "text_length": 1203,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "I think driverless cars are a great invention. Driverless cars would make everyone's lives easier. It would save lots of time, and even keep people safer.  I think everyone should have access to self driving cars. This technology could help us improve our lives, and open a new world of technology for us.\n I strongly agree with Google cofounder, Sergy Brin, on his ideas about public transportation. Public transportation systems that self drive would be amazing. It would indeed change the world  These cars would make transportation extremely easy, and replace old cars.  These cars could also make driving even more safer for people. The self driving cars have sensors that can auto brake. This could prevent many accidents in the future, and maybe save lives. Although this technology may help, it all lies on the driver. This technology may cause carless drivers. All in all, the technology of driverless cars could make driving safer than it is today.  Overall, I think that driverless cars are a good idea. They are safer for people, and young drivers. Also, they are just convienient for us. It would improve out quality of life. I would like to see these care implemented into our daily lives."
+      },
+      {
+        "index": 315,
+        "id": "semeval_test_16713",
+        "true_label": 0,
+        "predicted_label": 1,
+        "probability_ai": 0.9998594522476196,
+        "text_length": 2711,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "Do you want to know the best way to get help and make the best choice for yourself? All you need to do is get viewpoints from multiple people, and ask for their differing opinions. Why is this the best thing for you to do?  Getting multiple opinion is a good thing.  First of all, it lets you get the ideas of others.  All people will most certainly not have the same ideas, so you can see what other people have to say about things. You might be sided with one persons idea, then after being able to view other peoples idea, you might shift your viewpoints. This can be a good thing because you might not always have the best, or even the right idea for yourself. Viewing other peoples ideas and thinking about them can cause you to think about more than just one idea, so you can make the best out of others ideas. This can help you make good choices because it allows you to see multiple angles, not just one.  It can strengthen your ability to view all parts of the situation, which leads the ability to make the best possible choice you can make, in any given situation.  some people might have more experience with the sort of situation you are in.  For example, a person that is 15 might not have that good of advice for, let's say, parenting. Their advice is not valid because they have no experience. However, going to someone else, like a person in their thirties to forties, would have a much better advice that would help you in the situation, because they have had at least five to ten y"
+      },
+      {
+        "index": 2290,
+        "id": "semeval_test_15734",
+        "true_label": 0,
+        "predicted_label": 1,
+        "probability_ai": 0.9998564720153809,
+        "text_length": 4731,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "In \"The Challenge of Exploring Venus,\" the author suggests that studying Venus is a worthy pursuit despite the dangers it presents. The text states many facts and statistics; therefore, the author supports this idea well, he/she describes why astronomers are amazed by Venus, what NASA is planning on approaching the planet, explaining the type of challenge it is to explore this dangerous \"Evening Star.\"  The planet, Venus, is a worthy pursuit despite the dangers it presents, as the author suggests. Supporting this idea, the author shows many examples, facts, and ideas why he/she thinks Venus is a worthy planet to keep studying, for the text states, \"Numerous factors contribute to Venus's reputation as a challenging planet for humans to study, despite its proximity to us.\" The writer describes that important studies come out of exploring Venus's reputation, even though it is the hottest planet in our solar system. The author supports the claim that Venus has many thrilling factors in Paragraph 3. Paragraph 3, Line 6 states, \"Venusian geology and weather present additional impediments like eruping volcanoes, powerful earthquakes, and frequent lightning strikes to porbes seeking to land on its surface.\" The author demonstrates his knowledge telling the readers that Venus cause many disasterous events that happen all around the world.  As the author claims that Venus is worth studying for, Paragraphs 4 through 7 shows evidence about scientists still studying Venus as of today and "
+      },
+      {
+        "index": 2412,
+        "id": "semeval_test_17510",
+        "true_label": 0,
+        "predicted_label": 1,
+        "probability_ai": 0.9998551607131958,
+        "text_length": 4947,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "In \"The Challenge of Exploring Venus,\" the author suggests that studying Venus is a worthy pursuit depsite the dangers it presents. The author uses strong details to support this claim throughout the article. Facts and statistics by NASA and other reliable sources are used to back the claims. The author stands by the opinion that Venus is a worthy pursuit despite the dangers it presents.  The author claims that the idea of inhabiting Venus is worthy due to its similarity to Earth. Paragraph 4 states, \"Astronomers are fascinated by Venus because it may well once have been the most Earth-like planet in our solar system. Long ago, Venus was probably covered largely with oceans and could have supported various forms of life, just like Earth\" (The Challenge of Exploring Venus). If Venus could've supported human life long ago, it is likely the planet still can. The scientific facts throughout this statement support the author's claim by having a reliable source of information, supporting the idea. Paragraph 4 reads, \"Today, Venus still has some features that are analogous to those on Earth. The planet has a surface of rocky sediment and includes familiar features such as valleys, mountains, and craters\" (The Challenge of Exploring Venus). Venus already has Earth-like landscapes and other similar formations. This supports the author's idea of exploring Venus because it is so similar to Earth, the chances of survival are higher than any other planet.  Although Venus is analogous to E"
+      },
+      {
+        "index": 4541,
+        "id": "semeval_test_26674",
+        "true_label": 0,
+        "predicted_label": 1,
+        "probability_ai": 0.9998546838760376,
+        "text_length": 2689,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "Some people agree with making students participate in extracurricular activities instead of letting the students stay home and do what they want to. This is wrong and cause many problems . I disagree with making students participate in extracurricular activities  students may not have time to participate in these activities,  they may not be interested in the activities that their school provides they may not be able to complete school assignments.  The first point is that students may not have time for these activities.  For instance, students could be participating in other events that are not provided by the school. If students tried to participate in both activities, one could get in the way of another and cause issues. Students may also miss the activities because they are spending time with their families. If they were forced to go to these activities, they could loose the time they would be spending with their family by participating in the activities. Another problem that could occur is the parents not having the time to take their children their activities. This could be cause by work or any other event that the parents must attend.  The next point is that students may not be interested in the activities that their school provides. This could be because the school may not have many activities. If the school does not have many activities, some students will be left out and forced to choose one that they do not want to participate in. Another reason could be that the s"
+      },
+      {
+        "index": 3300,
+        "id": "semeval_test_8192",
+        "true_label": 0,
+        "predicted_label": 1,
+        "probability_ai": 0.9998542070388794,
+        "text_length": 1291,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "Seagoing Cowboys program is a great opportunity to participate in  You will be able to help many countries recover from the war.  You will get the opportunity to experience many different things.\n If you join the Seagoing Cowboys program you won't regret it. Many people should join because you would be helping many people from different countries.  You won't be working the entire time. On your way to your destination will have the chance to go sightseeing. By joining the program you will learn new things about different countries you probably didn't know about. Seagoing Cowboys program can be dangerous, but you can also have fun  Participating will make you more aware about people of other countries and their needs. By participating you can help people and you have the side benefit of traveling. You could also learn some responsibility. You would be taking care of animals. Caring for animals requires responsibility. Feeding, watering, and cleaning all require responsibility.  Joining will feel like an adventure. You will feel grateful for the opportunity. This expericnece could also change your life for the better. Joining will show you how other countries need help. Knowing that other countries need help could inspire you to start helping more people in the future.     "
+      },
+      {
+        "index": 2436,
+        "id": "semeval_test_16856",
+        "true_label": 0,
+        "predicted_label": 1,
+        "probability_ai": 0.9998540878295898,
+        "text_length": 3853,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "Have you ever had a really important decision you had to make? Did you feel overwhelmed because you didn't know what you should do? Asking for help or advise from people such as friends and family around you can really help alleviate all that stress. Most people encounter big decisions often throughout their lives, so getting advise from numerous people can help you get more input on something, and may end up helping you make a final decision.  Seeking multiple opinions can really help someone make a better choice when dealing with decision making.  One way seeking multiple opinions can help someone make a better choice is that by asking more than one person, they can get more input.  Asking numerous people can be a huge help when making an important decision. Not only are people getting different ideas of what they may want to do, they can also get advise from people who may be more experienced than themselves. For example, if someone was debating on which college they should apply to, they may end up asking people such as older siblings or parents for advise because they may have more experience with that matter. By asking multiple people, you can get multiple ideas, each of them being different in their own way. By getting more people's input, you may be able to start to make your own choice about the matter because of the advise you've gotten.  Another way seeking multiple opinions can help someone make a better choice is by not getting any biased opinions.  By asking mor"
+      },
+      {
+        "index": 3205,
+        "id": "semeval_test_7796",
+        "true_label": 0,
+        "predicted_label": 1,
+        "probability_ai": 0.9998539686203003,
+        "text_length": 1903,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "In the article \"The Challenge of Exploring Venus\" the author suggests that studying Venus is a worthy pursuit despite the dangers  The author provided reasons on why exploring Venus is so important.  The author beleives that Venus should be explored because it is \"Often referred to as Earth's \"twin,  Venus is the closest planet to Earth in terms of size, and occasionally the closest in distance too\". (Paragraph 2). Another reason why the author believes that Venus should be explored is because \"It may have been the most Earth-like planet in our solar system.\"( Paragraph 4). These two reasons explain why it can be beneficial to explore Venus. To prove that Venus was and is so similar to Earth the author provided details such as, \"Venus was probably covered with oceans and could have supported various forms of life,\" and \"The planet has a surface of rocky sediment and includes familiar features such as valleys, mountains, and craters.\" (Paragraph 4). Providing these details helped support the idea that Venus is so similar to Earth. Proving that Venus is so similar to Earth can show people that it might be worthy to explore it  The author also talked about ways that could possibly make exploring Venus safer.  In paragraph 5 the author says, \"NASA's possible solution to the hostile conditions on the surface of Venus would allow scientists to float above the fray\" giving this information can show that there are safe options that are in the works for exploring Venus.  The author's "
+      },
+      {
+        "index": 4712,
+        "id": "semeval_test_17225",
+        "true_label": 0,
+        "predicted_label": 1,
+        "probability_ai": 0.9998537302017212,
+        "text_length": 3213,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "The author of \"The Challenge of Exploring Venus,\" stated that meeting the challenge of exploring Venus is valuable because it will provide more knowledge of the planet, but also because humans will be curious about many dangerous things in the future. The author stated many dangers and doubts of exploring the planet, but then described solutions that may or may not work.  It is contradictive that he decided to include facts and data that went against his own thoughts because he came back and listed data that went against the negative statements. The author created confusion to what he actually believes.  The author of the article described Venus as Earth's \"twin.\"  That suggests that we already know some facts about Venus such as it's density and size, which is enough to make people curious to how much about Venus we already know. He said that we know that Venus has many similar structures to Earth, such as mountains, valleys, and craters. If Venus is Earth's \"twin,\" doesn't mean that it is extremely similar to Earth? The statement could make people curious about how close Venus really is to Earth, or it could make them wonder why we should bother risking people's safety if we already know that Venus is just like Earth  The author needed to be clearer on which way he wanted people to view that statement  The author also brought up the dangers of visiting Venus multiple times. Then, he would proceed to follow the statement with tested and untested solutions. It was hard to tel"
+      },
+      {
+        "index": 188,
+        "id": "semeval_test_17439",
+        "true_label": 0,
+        "predicted_label": 1,
+        "probability_ai": 0.9998534917831421,
+        "text_length": 2506,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "In the article \"Driverless Cars Are Coming\", the author presents both positive and negative aspects of driverless cars. How do i feel about driverless cars? I am against driverless cars for many reasons. First, safety will always be a huge concern, especially if the driver is not the one driving the car. In addition, the production of driverless cars would cost alot so it might come out of the tax payers money.  Finaly, I believe that the driverless cars will never be completely driverless  For a driverless car to be a good idea and be suitable for everybody, it needs to be completely safe for everybody. In the article, the author tells us that most driving laws focus on keeping the drivers, the passengers, and the pedestrians safe. We all know that safety is the most important way, but what is the best way to keep the drivers, the passengers, and the pedestrians safe? The author tells us that lawmakers already know that safety is best achieved with alert drivers. How are the drivers going be alert when they are in a drivetless car. What if there is a system malfunction? What if the driver falls asleep while the car is driving itself? The outcomes don't look good.  The author asks us a very good question. He asked, \"If the technology fails and someone is injured, who is at fault- the driver or the manufacturer?\" There will people suing the companies because they expected the driverless car to be a safe car and be able to drive itself because it's a driveless car. This would a"
+      },
+      {
+        "index": 4996,
+        "id": "semeval_test_20947",
+        "true_label": 0,
+        "predicted_label": 1,
+        "probability_ai": 0.9998526573181152,
+        "text_length": 3306,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "Whenever you happen to find yourself in a situation where you need to make a decision, it it always good to have advice from others. Whether that advice is good or bad, it may be beneficial to you making a final decision  Most of the time, it is great to have multiple opinions on what decision you are about to make and if that is the best decision or not. It can prove crucial to making the best decision for you, and even others.  you can get more of an understanding about what other people think  get help by narrowing down options to choose from it can even open you up to even more good ideas. For example, a person could be shopping for clothes, and they might be stuck between two options to choose from. That person would want some help with trying to decide, so they would ask a few people about what they thought. By asking those people, the person would get feedback from the people that were asked, and that feedback would give the person a greater understanding about what others think. This can apply to any decision being made, not just when it comes to shopping. The advice that you receive just by asking other people helps you out a great deal when making a choice. This isn't the only benefit of seeking multiple opinions, though. You may have many different thoughts about what decision or choice you are going to make. There may be a lot of them, and you are going to have to narrow them down eventually. The best way to do that is to ask people for their advice. The people yo"
+      },
+      {
+        "index": 3032,
+        "id": "semeval_test_29128",
+        "true_label": 0,
+        "predicted_label": 1,
+        "probability_ai": 0.9998524188995361,
+        "text_length": 2839,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "Many students in the U.S. are being advised to stay home due to the Coronavirus spreading and now becoming known as a worldwide pandemic. These students are now staying home and continuing their classes online. Many college students are offered the chance to take online or virtual courses. Some courses may require an online or virtual class depending on what you are trying to achieve. Unfortunately, not all schools agree with distant learning and do not offer the option  Although some may disagree, many students would benefit from having the opinion to attend classes online or by video conferencing because it gives them more opportunities.  With the current virus going around, it is best for students to stay home and take online classes to watch their health and avoid catching anything  Online classes can provide better safety from viruses or diseases. During the winter is when many people fall ill due to colds, or maybe even the flu. During the spring and summer is when flowers are in bloom, it is raining more, but they are also the allergy seasons. If students stay inside, crowded by others like they are in classrooms, then there is a better chance for any contagious sicknesses to be spread. With the Coronavirus being announced as a national pandemic and spreading like wildfire, it is the perfect time to stay home.  Online classes could help many students financially and physically  With online classes, parents can save their money by not having to pay for school supplies, "
+      },
+      {
+        "index": 2223,
+        "id": "semeval_test_14968",
+        "true_label": 0,
+        "predicted_label": 1,
+        "probability_ai": 0.9998517036437988,
+        "text_length": 2388,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "Cell phone use should not be legal while driving, it causes many accidents even fatalities. Drivers become careless while driving when using cell phones. Cell phones cause distractions while on the road. Drivers do not pay attention to the road, which causes accidents to happen. The most prevalent distractions are texting and talking on a cell phone while driving. Even the act of just dialing a cell phone can be dangerous. This increases the crash risk by 3 times. This is one of the worst distractions drivers can have, Due to the fact that you are not paying attention to the road. The driver's hands are not on the steering wheel which causes you to lose control of your car. This increases the accident risk highly. This is only one reason why cell phone use while driving should be illegal. This causes the same problems as just dialing a cell phone. Drivers are too busy focused on their screen to pay attention to the road. They are also too busy thinking about their responses and what to say to pay attention to other drivers on the road. Since it usually takes two hands to text, the drivers have no hands on the steering wheel. This distraction causes the most fatalities. This is according to a sign over I-355, which states, \"857 traffic accidents caused last year due to texting. This is just another reason cell phone use while driving should be illegal. Drivers however, underestimate their risks of getting into an accident while using their cell phone on the road. Companies als"
+      },
+      {
+        "index": 799,
+        "id": "semeval_test_32409",
+        "true_label": 0,
+        "predicted_label": 1,
+        "probability_ai": 0.9998503923416138,
+        "text_length": 4006,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "The use of technology improves people's daily lives, especially in school. With all the technology that we now have available, it is easier than ever to learn things, and with newer technology coming out it is only becoming easier.  The use of the Facial Action Coding System to read the emotional expressions of students in a classroom is valuable  it helps educators  allows students to learn better,  keeps students engaged.  This technology could be very valuable and helpful for educators.  Educators have a very important job. They are building the future for society, which can be very hard. Teachers have to deal with many students, and every student is different. With the use of the Facial Action Coding System, teachers don't have to worry about a teaching method that will not work with all students. In the article \"Making Mona Lisa Smile\" by Nick D'Alto it says that the system recognizes if a student is confused, and alters the lesson to better fit the student. This allows educators to not worry about finding a teaching method that suites every student. This technology also helps out educators, because it works one on one with students. It's made to help every student individually by reading the student's facial expressions. As student's learning patterns may change, the system changes with the student. The use of this technology will also be helpful for teachers because educators can take a look and see what teaching methods work the best with students overall. In the arti"
+      },
+      {
+        "index": 832,
+        "id": "semeval_test_733",
+        "true_label": 0,
+        "predicted_label": 1,
+        "probability_ai": 0.9998496770858765,
+        "text_length": 2476,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "The use of this technology called the Facial Action Coding read the emotional expressions of students in a classroom is valuable because it will be very benefitile for the schools. The schools needed this technology to identify the emotional expressions of the students. Sometime things happen in school that the teachers don't know about; they don't know how their students are feeling. There are three benefitile about this technology  The Facial Action Coding System help the teachers identify the emotion of their students.  The second is, it really intended to bring a smile to your face, while it shows just how much the computer can do. The third is, it will help you tell if the person that is the most important to you is sad or happy. \nThe first reason is the Facial Action Coding System is valuable because it help the teachers identify the emotion of their student. It said in the article \"a classroom computer could recognize when a student is becoming confused or bored\". Some of the students in the school won't talk about how they are feeling in the classroom, and some of them would be scared to ask question when they are confused. The new technology would help the teachers so much on how to find out if their students are understanding the works they did in the classroom.  The second is, it really intended to bring a smile to your face, while it shows just how much the computer can do  Imagine a computer that knows when you're happy or sad. Everybody in this world needs someo"
+      },
+      {
+        "index": 2118,
+        "id": "semeval_test_13811",
+        "true_label": 0,
+        "predicted_label": 1,
+        "probability_ai": 0.9998494386672974,
+        "text_length": 3602,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "Millions of students from various cultures and locations have a common distaste for school. Many of them confidently argue that learning from home would be much more comfortable and conducive to their learning, for they would not be limited by the pressures of an academic atmosphere, which include intimidating teachers, competitive classmates, and uncomfortable classrooms.  Although many believe that students would benefit from attending classes from their homes, students would, in reality, be negatively affected by distance learning,  for they would be deprived of social interactions  hands-on experiences personalized guidance from teachers.  Through online schooling, students would not be allowed opportunities to interact with their peers, inhibiting the development of their social skills. Instead of collaborating with their classmates, students enrolled in online schools would have to complete assignments independently, limiting the sharing of ideas. Without the opportunity to share and discuss ideas, students would not be able to develop significant social skills, which include patience, open-mindedness, and the ability to peacefully collaborate.\n\nWithout such skills, the students would be at a great disadvantage in future endeavors requiring teamwork, which are commonly presented throughout adulthood.  Without physically attending school, students would exhibit delays in social development, severely impacting their future affairs.  Additionally, distance learning does no"
+      },
+      {
+        "index": 2343,
+        "id": "semeval_test_34057",
+        "true_label": 0,
+        "predicted_label": 1,
+        "probability_ai": 0.9998494386672974,
+        "text_length": 3605,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "Millions of students from various cultures and locations have a common distaste for school. Many of them confidently argue that learning from home would be much more comfortable and conducive to their learning, for they would not be limited by the pressures of an academic atmosphere, which include intimidating teachers, competitive classmates, and uncomfortable classrooms.  Although many believe that students would benefit from attending classes from their homes, students would, in reality, be negatively affected by distance learning,  for they would be deprived of social interactions  hands-on experiences  personalized guidance from teachers.  Through online schooling, students would not be allowed opportunities to interact with their peers, inhibiting the development of their social skills. Instead of collaborating with their classmates, students enrolled in online schools would have to complete assignments independently, limiting the sharing of ideas. Without the opportunity to share and discuss ideas, students would not be able to develop significant social skills, which include patience, open-mindedness, and the ability to peacefully collaborate.\n\nWithout such skills, the students would be at a great disadvantage in future endeavors requiring teamwork, which are commonly presented throughout adulthood.  Without physically attending school, students would exhibit delays in social development, severely impacting their future affairs.  Additionally, distance learning does n"
+      },
+      {
+        "index": 2887,
+        "id": "semeval_test_29593",
+        "true_label": 0,
+        "predicted_label": 1,
+        "probability_ai": 0.9998487234115601,
+        "text_length": 3238,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "In the article \"Making Mona Lisa Smile,\" by Nick D'Alto, the author explains a new technology named the Facial Action Coding System which allows computers to identify emotions.  D'Alto uses credible evidence to prove the idea that this new technology is effective and valuable for students.  First, the author introduces the Facial Action Coding System and explains how it works.  D'alto talks about how the computer conducts a 3-D computer model of the human face, including all 44 of the major muscles in the human face.\n\nIt recognizes the six basic emotions: happiness, surprise, anger, disgust, fear, and sadness, and coordinates these emotions to the person's facial muscles.\n\nThe creator of FACS, who is a psychologist, further explains in detail how these specific different face muscles work.\n\n\"Your frontalis pars lateralis muscle (above your eyes) raises your eyebrows when you're surprises.\"\n\nThis quote supports the claim that this new technology is effective by exhibiting how the creator researched all of the human facial muscles.  Next, the author proceeds to talk about how humans perform the same \"calculation\" in day to day life.  By putting it into every day life, this makes the technology seem less far fetched.\n\n\"For instance, you can probably tell how a friend is feeling simply by the look on her face... artists such as Da Vinci studied human anatomy... and his new computer software stores similar anatomical information as electronic code.\"\n\nThis quote expertly supports t"
+      },
+      {
+        "index": 4061,
+        "id": "semeval_test_355",
+        "true_label": 0,
+        "predicted_label": 1,
+        "probability_ai": 0.9998475313186646,
+        "text_length": 1037,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "In the article \"The Challenge of Exploring Venus\" the author gives us reasons why exploring Venus would be very difficult. But, at the same time, the author gives us reasons why it's important to explore Venus. It's because Venus is Earth like, and so we might be able to visit it one day.  The article \"The Challenge of Exploring Venus\" states, \"Venus is the closest planet to Earth in terms of density and size, and occasionally rhe losest in distance too\" This is very important, it means that because that Venus is Earth like, as well as the closest planet to earth at times, its important to learn about it, in case we need to go to it at anytime.\n At the end, the artivle also states, \"Our travels on Earth and beyond should not be limited by dangers and doubts but should be expanded to meed the very edges on imagination and innovation.\" This means that even though it's dangerouse to go to Venus, we shouldn't help us hold it back, space is a very dangerous place, and if we let us hold us back, we won't get anywhere, and Fast."
+      },
+      {
+        "index": 3905,
+        "id": "semeval_test_2651",
+        "true_label": 0,
+        "predicted_label": 1,
+        "probability_ai": 0.9998470544815063,
+        "text_length": 2412,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "Do you believe distance learning is beneficial to students? Well, I believe distance learning is beneficial to students. Many people believe that distance learning is not a benefit to students because they think that students will learn better when being taught in school. I think distance learning is a benefit for students it stops physical bully  Students will make better grades students are less likely to drop out of school.  Firstly, I believe that distance learning is beneficial to students because it stops physical bullying  Bullying is a serious issue in schools. Also bullying causes other serious issues, For example, Fights and Suicides. Another example is my friend, He was once being bullied. He had start getting bullied the first week of the school year. The bully would step on my friends shoes and hit him in the back of the head. By the middle of the school year my friend had committed suicide. Events similar to this can be avoided with distance learning.  Secondly, Distance learning is beneficial to students because they will make better grades. With distance learning, students will be learning at home. With students learning at home they will be more comfortable and not have people around distracting them. If students are comfortable and have no distractions then they will focus and make better grades. studies show that someone who is relaxed can focus and learn better than someone who is stressed and nervous. With students making good grades they will have the ch"
+      }
+    ],
+    "false_negative_examples": [
+      {
+        "index": 1943,
+        "id": "semeval_test_33319",
+        "true_label": 1,
+        "predicted_label": 0,
+        "probability_ai": 0.0008969226619228721,
+        "text_length": 1090,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "The electoral college was created by Article II Section 1 Clause 2 of the U.S Constitution as part of the compromise that led up to the adoption of the constitution itself.  The purpose behind it is to give each state equal representation regardless of its population size.\nAdvantages\n\nIt gives small states more influence than they would have if their votes were weighted according only to their populations (e.g., Wyoming has three times less people living there then California but gets one third of the total number of electoral votes).\nSwing states can make or break any election so giving them extra weight helps ensure that no candidate will win without winning over all 50 states.   Swing states are those where voters tend not to follow party lines and may switch between parties depending on which candidate appeals most strongly to them during the campaign season.    For example,  Florida voted Democratic in 2008  while voting Republican four years earlier when George W Bush won his second term against Al Gore who had been elected president after receiving the majority of..."
+      },
+      {
+        "index": 4243,
+        "id": "semeval_test_7485",
+        "true_label": 1,
+        "predicted_label": 0,
+        "probability_ai": 0.0010445780353620648,
+        "text_length": 1508,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "Cell phone usage is becoming more prevalent among students. Some schools have chosen to ban their use while others allow them but limit certain aspects such as texting or talking during class time.\nThere are many reasons why some schools choose not to allow cell phones at all.  Cell phones can distract from learning if they are used inappropriately by students.   They may also cause problems when it comes to cheating on tests since there will always be someone nearby who has access to information that you do not know about yet.    There could even be safety concerns due to bullying via social media sites like Facebook where pictures might get posted without your knowledge. \nOn the other hand,  allowing cell phones  does offer its own set of advantages too.   Students can easily communicate with each other outside of school hours so long as proper guidelines are put into place.   It allows parents peace of mind knowing exactly what is going on with their children throughout the day.   Also , teachers now have another tool available to help keep track of student progress through online homework assignments .\nIn my opinion ,  banning cell phones altogether seems excessive .  Allowing limited cell phone use within specific parameters makes sense . Limitations should include no text messaging unless absolutely necessary ( e.g. , emergency situations ) and only allowed during break times .   Talking on cell phones must stop immediately upon entering any classroom space including ha"
+      },
+      {
+        "index": 1202,
+        "id": "semeval_test_32589",
+        "true_label": 1,
+        "predicted_label": 0,
+        "probability_ai": 0.002907554851844907,
+        "text_length": 1062,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "The purpose of this assignment is not only to discuss how important it can be to maintain an A-average throughout high school but also what you will do if that doesn 't happen.  You may choose any topic related to academics (e.g., grades), athletics (e.g. , teamwork) and/or extra-curriculars (e.g., volunteering). The goal here is to give students some insight into their post-high-school plans so they are able to make informed decisions about where they would like to go next.   For example , one student might decide he wants to attend college right out of high school . If his GPA falls below 3.0 at the end of senior year , then there 's no way he 'll get accepted .  Another student who has maintained good grades through all four years could apply early decision to several colleges without having to worry too much about her grade point averages .\nIn addition to discussing academic performance during high school , I want each of you to talk briefly about what you did outside of classrooms as well - whether it was playing sports/volunteer work/etc. ."
+      },
+      {
+        "index": 4283,
+        "id": "semeval_test_13705",
+        "true_label": 1,
+        "predicted_label": 0,
+        "probability_ai": 0.006175842136144638,
+        "text_length": 1324,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "Extracurriculars are not required for graduation at my high school. However many of us feel pressured by our peers or family members into joining them anyway.\nI am one such student who feels like I have no choice but to join sports teams because everyone else is doing it.  My friends think that if you don't play football then you're just some loser sitting around playing video games instead of getting out there and having fun! They also tell me how much they enjoy their team's practices every day after school while I'm stuck inside studying math problems. \nMy mom thinks it's important for me to be involved outside of class so she makes sure we attend as many sporting events together as possible even though neither of us really care about any sport other than basketball (which isn't offered here). She tells me how proud she's always been when I've won trophies from soccer tournaments last year despite being terrible at both soccer AND basketball!\nAs far as teachers go, most seem happy enough to see kids participating in extra-cirriculars since it gives them something new to talk about during homeroom time each morning!  Some teachers actually encourage students to take part in these activities saying things like: \"If you want your grades to improve next semester you'll need to start working harder now..."
+      },
+      {
+        "index": 992,
+        "id": "semeval_test_31258",
+        "true_label": 1,
+        "predicted_label": 0,
+        "probability_ai": 0.01195800956338644,
+        "text_length": 1287,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "Policy 1: No cell phone usage at all.\nAdvantages\n\nNo one will be able to text or call their friends while they are supposedly doing homework. \n\nDisadvantages \n\nStudents may feel unsafe if there is no way that parents can contact them when necessary.  Students who do not have access to their parent's cell number could potentially get into trouble without anyone knowing about it.  \n\nBoredom During Free Time \n \n If you don't allow kids to bring their cellphones to school then what else would keep them entertained?  They won't be able to play games like Angry Birds or Candy Crush which might help pass some of those long periods between classes where they're just sitting around waiting for something exciting to happen.   \n \n Parental Communication \n \n \n \n This isn't necessarily good news for parents either because now they'll need to find other ways to communicate with their children throughout the day.  \n \n Distractions In Classroom \n \n Cellphone users tend to multitask more than non-cellphone users so allowing students to take advantage of this technology inside of the classroom means that teachers aren't going to see as much progress from individual students over the course of any given year. \n \n Policy 2: Limit cell phone usage only outside of classrooms.\n  Advantages"
+      },
+      {
+        "index": 2526,
+        "id": "semeval_test_29919",
+        "true_label": 1,
+        "predicted_label": 0,
+        "probability_ai": 0.01572841964662075,
+        "text_length": 1159,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "Automobiles are one of mankind's greatest inventions; they have greatly improved our quality of life by making it easier for us to travel long distances quickly.  However,  automobiles also contribute significantly  to environmental problems like air pollution , global warming  , and traffic congestion . In addition ,  there is growing concern about the number of deaths caused each year due to motor vehicle crashes .\nIn order to reduce these negative effects while still enjoying all the advantages that cars provide , we should limit their use .  For example , instead of driving everywhere you can walk or ride public transportation whenever possible  . Limiting car usage will not only help protect the environment but may even save lives because fewer people would be injured or killed if more people walked   rather than drove around town every day  .\nThere has been much debate over how best to deal with this issue .   Some argue against any limits being placed on car ownership or use ; however , many others believe that some restrictions need to be put into place so that everyone who wants access to private vehicles does n't get them at once ."
+      },
+      {
+        "index": 2596,
+        "id": "semeval_test_27967",
+        "true_label": 1,
+        "predicted_label": 0,
+        "probability_ai": 0.01759485714137554,
+        "text_length": 1191,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "The Electoral College was created by Article II Section 1 Clause 2 of the U.S Constitution.  It is composed of 538 elected officials from each state who cast their ballots during presidential elections.\nAdvantages\n\nIt prevents one person or party from controlling all three branches of government (executive branch - president; legislative branch - congress; judicial branch - supreme court)\nElectoral votes are awarded proportionally based upon population size so that smaller states have more influence than larger ones Popular vote systems do not take into account this factor which can result in large states having too much power over small states.\nPopular vote does not always accurately reflect voter preference because voters tend to support candidates they like rather than those most likely to be successful.   The Electoral College ensures that the candidate chosen has broad appeal across many different groups within society including women, minorities, young adults etc. \nIf no candidate receives 270 electoral votes then there will need to be another round of voting between the two top contenders until someone gets enough electoral votes to become president. \n\nDisadvantages"
+      },
+      {
+        "index": 4268,
+        "id": "semeval_test_3768",
+        "true_label": 1,
+        "predicted_label": 0,
+        "probability_ai": 0.01781393215060234,
+        "text_length": 1015,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "Teachers should design student's summer project because they know what will benefit them most.  Teachers are trained professionals who have years of experience working with children.\nStudents may not understand how important it can be to keep up on school work while away from classrooms over the summer months.   Students tend to get distracted easily when left unsupervised at home all day long without any adult supervision.   They might spend too much time playing video games instead of doing homework or studying for upcoming tests.    It would also help if parents were involved as well so that they could monitor their children's progress throughout the entire process.   Parents need to make sure that their kids do their assigned tasks every single night before bedtime.   This way there won't be any excuses made about why certain things weren't done properly.     If both parties (teachers/parents) come together then this issue wouldn't even arise since everyone knows exactly what's expected out of..."
+      },
+      {
+        "index": 2136,
+        "id": "semeval_test_10401",
+        "true_label": 1,
+        "predicted_label": 0,
+        "probability_ai": 0.03992374986410141,
+        "text_length": 1186,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "Facial expressions are an important part of human communication that is often overlooked by educators.  Educating students about facial expression will help them better understand their own emotions as well as those around them.\nThe Facial Action Coding System (FACS) was developed over 30 years ago at Dartmouth College.   FACS provides detailed descriptions for each type of muscle movement used during facial expressions.    This system has been widely adopted across many fields including psychology,  neuroscience ,  medicine , and computer science .\nIn order to teach this information effectively it must first be broken down into manageable chunks so that students do not become overwhelmed.  Students need to learn how specific muscles work together to create certain types of expressions such as:  happiness, sadness, anger, fear, surprise, disgust, contempt, embarrassment, interest/attention,   pain/suffering   Once they have mastered these basic movements then more complex combinations could also be taught like smiling while frowning.  \nStudents would benefit greatly from being able to identify what emotion someone else may be feeling based solely off of his/her face ."
+      },
+      {
+        "index": 2874,
+        "id": "semeval_test_32071",
+        "true_label": 1,
+        "predicted_label": 0,
+        "probability_ai": 0.055448271334171295,
+        "text_length": 1166,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "There are many advantages that come along when you ask someone else's opinions on something rather than relying solely upon your own thoughts or ideas.  For example,  if you're trying to decide what type of career path you'd like to take after high school graduation  then it's important to talk about this decision with other family members who have gone through similar experiences before making any final decisions.\nAnother advantage is being able to see things from another person's perspective which may not always match up exactly with yours.   This will give you some insight into why they feel as though their viewpoint should carry more weight over others' views.    In addition,   by talking to different types of individuals such as teachers , parents ,  friends   etc. , you'll get a wider range of information regarding all aspects related to whatever subject matter you're discussing .\nFor instance  , let's say you've decided that you want to become a veterinarian because you love animals so much .  However ,   there might still be several questions lingering within yourself concerning whether becoming a vet would really make you happy long term ."
+      },
+      {
+        "index": 1278,
+        "id": "semeval_test_30078",
+        "true_label": 1,
+        "predicted_label": 0,
+        "probability_ai": 0.058700840920209885,
+        "text_length": 1183,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "It is important to seek out more than just your parents or teachers if you are looking for good advice. You should also ask friends and other people who know what they are talking about.\nFor example, let's say that you're trying to decide on which college to attend next year. Your parents will probably tell you how great their alma mater was because that's all they've ever known but it doesn't mean it's necessarily right for you. If you've never been there yourself then you'll have no way of knowing whether or not they're telling you the truth. \nOn the other hand, maybe someone else has gone through something similar before so knows exactly what's going on at this particular school. They can give you some insight into things like student life, dorms, food service etc., as well as help answer any questions you might still have after researching online. \n\nAnother situation would be applying for internships during high-school summer break. While your teacher's guidance counselor could point you in the direction of potential jobs, he or she won't really understand what kind of work you'd actually enjoy doing unless he's done them himself (which most likely isn't true)."
+      },
+      {
+        "index": 2503,
+        "id": "semeval_test_7330",
+        "true_label": 1,
+        "predicted_label": 0,
+        "probability_ai": 0.07304298877716064,
+        "text_length": 822,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "Extracurriculars are important because they help develop skills that can be used throughout life. Students who take part learn how to work well on teams as well as gain leadership experience.  They also have more opportunities than those who do not.\nHowever there may be some drawbacks such as:  Extracurricular activities might distract from schoolwork if too much time is spent doing them instead of studying. Some students will feel pressured by their parents into taking up extra-curricular activities even though these don't interest them at all which could lead to problems later down the line when trying to find jobs etc. \nIt would therefore seem sensible for schools to encourage but not force students into participating in extracurricular activities unless absolutely necessary e.g. sports team captain position"
+      },
+      {
+        "index": 4833,
+        "id": "semeval_test_17810",
+        "true_label": 1,
+        "predicted_label": 0,
+        "probability_ai": 0.08461106568574905,
+        "text_length": 1038,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "The Electoral College was created by Article II Section 1 Clause 2 of the U.S Constitution to select electors who would then cast their ballots for president.  The number of electoral votes each state receives is based upon its representation within Congressional districts.\nThere are 538 total electoral college votes: 50 from California (the most populous), three per congressional district up through Maine's four districts; two per congressional district for Alaska, Hawaii, Idaho, Montana, North Dakota, South Dakota, Utah, Vermont, Washington, West Virginia, Wyoming, Guam, Puerto Rico, American Samoa, and the Virgin Islands; one per congressional district for all other states except Nebraska which gets three because it has only five congressional districts.   Each elector casts his/her ballot according to that state's winner-take-all rule - i.e., if no candidate wins more than 50% of the vote, the top two finishers advance to run-off elections held January 6 after polls close at 7 p.m. (ET) on December 31st.    If there..."
+      },
+      {
+        "index": 3532,
+        "id": "semeval_test_11359",
+        "true_label": 1,
+        "predicted_label": 0,
+        "probability_ai": 0.08795224875211716,
+        "text_length": 1008,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "Policy 1: No cell phone or other electronic devices are allowed to be used at any time during class.\nAdvantages\n\nStudents will not have distractions from their electronics while they learn. \n\nDisadvantages \n\nThis may make it more difficult for teachers who want to incorporate technology into lessons.  \n\nOpinion \nI think this would work best if all classes were taught by one teacher because that way there wouldn't need to be so many different rules about what can go where.  I also don't like how some people might feel left out since everyone else has access to these things but them. \nPolicy 2: Students must turn off their cell phones before entering the classroom and put them away until after class ends.\nAdvantages\n\nTeachers won't get interrupted as often when they're trying to teach. \n\nDisadvantages \n\nIt could take up too much valuable instructional time.    Opinion   This sounds good except for those times when you really do need to call someone right then (like if you're having car trouble)."
+      },
+      {
+        "index": 3856,
+        "id": "semeval_test_21050",
+        "true_label": 1,
+        "predicted_label": 0,
+        "probability_ai": 0.5251614451408386,
+        "text_length": 798,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "Venus was once considered to be Earth's sister planet because they are similar in size and distance from their sun.\nHowever, over time scientists have realized that these two planets are very different.  For example,  Earth has water while  Venus does not.   Also,   Earth orbits its sun at about 365 days per year   but  Venus takes 243 years to complete one orbit around its sun.    These differences make exploring Venus more difficult than exploring other parts of our solar system such as Mars or Jupiter. \nDespite this difficulty ,  there are many reasons we should explore Venus .\nFirst , if humans ever want to colonize another part of space beyond Earth  , then we need to know what conditions exist outside of our home planet .  We can learn much by studying how life developed on Venus ."
+      },
+      {
+        "index": 3780,
+        "id": "semeval_test_10568",
+        "true_label": 1,
+        "predicted_label": 0,
+        "probability_ai": 0.6455292105674744,
+        "text_length": 1230,
+        "source": "semeval2024_task8_A",
+        "task": "ai_detection",
+        "text": "Dropout rates are high in many parts of our country.  Dropouts cost taxpayers billions each year because it takes years longer than normal before these individuals become productive members of society.\nMany factors contribute to dropping out from schools including lack of parental involvement, poor teacher-student relationships, low self-esteem due to bullying by classmates and/or teachers,  substance abuse (alcohol/drugs/tobacco), mental health issues such as depression/suicidal tendencies, etc., but one factor that is often overlooked when discussing reasons why children leave school early is how well prepared they were academically prior to entering elementary/high/middle/junior college/university.  \nStudents who struggle with certain subject areas throughout middle-school may find themselves struggling even more at higher levels of education if not addressed properly while still young enough to make necessary changes within their learning habits.   Students who have difficulty grasping math concepts will likely continue having trouble once they reach university level courses where calculus becomes an integral part of most engineering majors;  likewise, those who struggle with reading comprehension skills..."
+      }
+    ]
+  },
+  "best_threshold_by_f1": {
+    "threshold": 0.7,
+    "dev": {
+      "threshold": 0.7,
+      "accuracy": 0.7902,
+      "precision": 0.7482039001026343,
+      "recall": 0.8065646321224414,
+      "f1": 0.8065646321224414,
+      "mcc": 0.5888907822690277,
+      "confusion_matrix": [
+        [
+          1764,
+          736
+        ],
+        [
+          313,
+          2187
+        ]
+      ]
+    },
+    "test": {
+      "threshold": 0.7,
+      "accuracy": 0.7812,
+      "precision": 0.7077006507592191,
+      "recall": 0.8267342413683877,
+      "f1": 0.8267342413683877,
+      "mcc": 0.6127386031999805,
+      "confusion_matrix": [
+        [
+          1296,
+          1078
+        ],
+        [
+          16,
+          2610
+        ]
+      ]
+    }
+  },
+  "best_threshold_by_mcc": {
+    "threshold": 0.8,
+    "dev": {
+      "threshold": 0.8,
+      "accuracy": 0.793,
+      "precision": 0.7571077571077571,
+      "recall": 0.8065058889512058,
+      "f1": 0.8065058889512058,
+      "mcc": 0.5917948682784836,
+      "confusion_matrix": [
+        [
+          1808,
+          692
+        ],
+        [
+          343,
+          2157
+        ]
+      ]
+    },
+    "test": {
+      "threshold": 0.8,
+      "accuracy": 0.788,
+      "precision": 0.7142857142857143,
+      "recall": 0.8312101910828026,
+      "f1": 0.8312101910828026,
+      "mcc": 0.6238824172746703,
+      "confusion_matrix": [
+        [
+          1330,
+          1044
+        ],
+        [
+          16,
+          2610
+        ]
+      ]
+    }
+  },
+  "threshold_analysis": [
+    {
+      "threshold": 0.05,
+      "dev": {
+        "threshold": 0.05,
+        "accuracy": 0.767,
+        "precision": 0.7020890099909174,
+        "recall": 0.7992417714975013,
+        "f1": 0.7992417714975013,
+        "mcc": 0.563879177638715,
+        "confusion_matrix": [
+          [
+            1516,
+            984
+          ],
+          [
+            181,
+            2319
+          ]
+        ]
+      },
+      "test": {
+        "threshold": 0.05,
+        "accuracy": 0.7412,
+        "precision": 0.6706817016914403,
+        "recall": 0.8017769607843137,
+        "f1": 0.8017769607843137,
+        "mcc": 0.5492032782917196,
+        "confusion_matrix": [
+          [
+            1089,
+            1285
+          ],
+          [
+            9,
+            2617
+          ]
+        ]
+      }
+    },
+    {
+      "threshold": 0.1,
+      "dev": {
+        "threshold": 0.1,
+        "accuracy": 0.7728,
+        "precision": 0.7111455108359133,
+        "recall": 0.8017452006980803,
+        "f1": 0.8017452006980803,
+        "mcc": 0.5704616791996096,
+        "confusion_matrix": [
+          [
+            1567,
+            933
+          ],
+          [
+            203,
+            2297
+          ]
+        ]
+      },
+      "test": {
+        "threshold": 0.1,
+        "accuracy": 0.7506,
+        "precision": 0.6793237971391417,
+        "recall": 0.8072940812857363,
+        "f1": 0.8072940812857363,
+        "mcc": 0.5631306507249851,
+        "confusion_matrix": [
+          [
+            1141,
+            1233
+          ],
+          [
+            14,
+            2612
+          ]
+        ]
+      }
+    },
+    {
+      "threshold": 0.15,
+      "dev": {
+        "threshold": 0.15,
+        "accuracy": 0.7764,
+        "precision": 0.717981072555205,
+        "recall": 0.8028218694885362,
+        "f1": 0.8028218694885362,
+        "mcc": 0.5737898572617814,
+        "confusion_matrix": [
+          [
+            1606,
+            894
+          ],
+          [
+            224,
+            2276
+          ]
+        ]
+      },
+      "test": {
+        "threshold": 0.15,
+        "accuracy": 0.7552,
+        "precision": 0.6834118262689691,
+        "recall": 0.8101736972704715,
+        "f1": 0.8101736972704715,
+        "mcc": 0.5706816733298675,
+        "confusion_matrix": [
+          [
+            1164,
+            1210
+          ],
+          [
+            14,
+            2612
+          ]
+        ]
+      }
+    },
+    {
+      "threshold": 0.2,
+      "dev": {
+        "threshold": 0.2,
+        "accuracy": 0.778,
+        "precision": 0.7213375796178344,
+        "recall": 0.8031914893617021,
+        "f1": 0.8031914893617021,
+        "mcc": 0.575166395436624,
+        "confusion_matrix": [
+          [
+            1625,
+            875
+          ],
+          [
+            235,
+            2265
+          ]
+        ]
+      },
+      "test": {
+        "threshold": 0.2,
+        "accuracy": 0.7594,
+        "precision": 0.6871875822152065,
+        "recall": 0.8128209117784347,
+        "f1": 0.8128209117784347,
+        "mcc": 0.5775683051297923,
+        "confusion_matrix": [
+          [
+            1185,
+            1189
+          ],
+          [
+            14,
+            2612
+          ]
+        ]
+      }
+    },
+    {
+      "threshold": 0.25,
+      "dev": {
+        "threshold": 0.25,
+        "accuracy": 0.7794,
+        "precision": 0.7248149340199549,
+        "recall": 0.8032816122703763,
+        "f1": 0.8032816122703763,
+        "mcc": 0.5760371228076234,
+        "confusion_matrix": [
+          [
+            1645,
+            855
+          ],
+          [
+            248,
+            2252
+          ]
+        ]
+      },
+      "test": {
+        "threshold": 0.25,
+        "accuracy": 0.7622,
+        "precision": 0.6897280168999208,
+        "recall": 0.8145953531888351,
+        "f1": 0.8145953531888351,
+        "mcc": 0.5821560314547289,
+        "confusion_matrix": [
+          [
+            1199,
+            1175
+          ],
+          [
+            14,
+            2612
+          ]
+        ]
+      }
+    },
+    {
+      "threshold": 0.3,
+      "dev": {
+        "threshold": 0.3,
+        "accuracy": 0.782,
+        "precision": 0.7285992217898832,
+        "recall": 0.8047994269340975,
+        "f1": 0.8047994269340975,
+        "mcc": 0.5800483230929102,
+        "confusion_matrix": [
+          [
+            1663,
+            837
+          ],
+          [
+            253,
+            2247
+          ]
+        ]
+      },
+      "test": {
+        "threshold": 0.3,
+        "accuracy": 0.7644,
+        "precision": 0.6917372881355932,
+        "recall": 0.8159950015620119,
+        "f1": 0.8159950015620119,
+        "mcc": 0.5857591191569399,
+        "confusion_matrix": [
+          [
+            1210,
+            1164
+          ],
+          [
+            14,
+            2612
+          ]
+        ]
+      }
+    },
+    {
+      "threshold": 0.35,
+      "dev": {
+        "threshold": 0.35,
+        "accuracy": 0.782,
+        "precision": 0.7303921568627451,
+        "recall": 0.8039568345323741,
+        "f1": 0.8039568345323741,
+        "mcc": 0.5787053994539761,
+        "confusion_matrix": [
+          [
+            1675,
+            825
+          ],
+          [
+            265,
+            2235
+          ]
+        ]
+      },
+      "test": {
+        "threshold": 0.35,
+        "accuracy": 0.766,
+        "precision": 0.6932059447983014,
+        "recall": 0.8170159524554269,
+        "f1": 0.8170159524554269,
+        "mcc": 0.5883788167783658,
+        "confusion_matrix": [
+          [
+            1218,
+            1156
+          ],
+          [
+            14,
+            2612
+          ]
+        ]
+      }
+    },
+    {
+      "threshold": 0.4,
+      "dev": {
+        "threshold": 0.4,
+        "accuracy": 0.7818,
+        "precision": 0.731667214731996,
+        "recall": 0.8031041328280094,
+        "f1": 0.8031041328280094,
+        "mcc": 0.5772787418979249,
+        "confusion_matrix": [
+          [
+            1684,
+            816
+          ],
+          [
+            275,
+            2225
+          ]
+        ]
+      },
+      "test": {
+        "threshold": 0.4,
+        "accuracy": 0.7678,
+        "precision": 0.6948656557595105,
+        "recall": 0.818167580266249,
+        "f1": 0.818167580266249,
+        "mcc": 0.5913253510067343,
+        "confusion_matrix": [
+          [
+            1227,
+            1147
+          ],
+          [
+            14,
+            2612
+          ]
+        ]
+      }
+    },
+    {
+      "threshold": 0.45,
+      "dev": {
+        "threshold": 0.45,
+        "accuracy": 0.7824,
+        "precision": 0.7334656084656085,
+        "recall": 0.8030412744388125,
+        "f1": 0.8030412744388125,
+        "mcc": 0.5776307878553391,
+        "confusion_matrix": [
+          [
+            1694,
+            806
+          ],
+          [
+            282,
+            2218
+          ]
+        ]
+      },
+      "test": {
+        "threshold": 0.45,
+        "accuracy": 0.7698,
+        "precision": 0.6967191251000266,
+        "recall": 0.8194509803921569,
+        "f1": 0.8194509803921569,
+        "mcc": 0.5945986300296648,
+        "confusion_matrix": [
+          [
+            1237,
+            1137
+          ],
+          [
+            14,
+            2612
+          ]
+        ]
+      }
+    },
+    {
+      "threshold": 0.5,
+      "dev": {
+        "threshold": 0.5,
+        "accuracy": 0.7828,
+        "precision": 0.7351962741184298,
+        "recall": 0.8027606247729749,
+        "f1": 0.8027606247729749,
+        "mcc": 0.5775536653094645,
+        "confusion_matrix": [
+          [
+            1704,
+            796
+          ],
+          [
+            290,
+            2210
+          ]
+        ]
+      },
+      "test": {
+        "threshold": 0.5,
+        "accuracy": 0.7728,
+        "precision": 0.6995179432244242,
+        "recall": 0.8213836477987422,
+        "f1": 0.8213836477987422,
+        "mcc": 0.5995075863294884,
+        "confusion_matrix": [
+          [
+            1252,
+            1122
+          ],
+          [
+            14,
+            2612
+          ]
+        ]
+      }
+    },
+    {
+      "threshold": 0.55,
+      "dev": {
+        "threshold": 0.55,
+        "accuracy": 0.7844,
+        "precision": 0.7382707774798928,
+        "recall": 0.8034281546316557,
+        "f1": 0.8034281546316557,
+        "mcc": 0.5797689105662138,
+        "confusion_matrix": [
+          [
+            1719,
+            781
+          ],
+          [
+            297,
+            2203
+          ]
+        ]
+      },
+      "test": {
+        "threshold": 0.55,
+        "accuracy": 0.7738,
+        "precision": 0.7005634558626241,
+        "recall": 0.8219738706123092,
+        "f1": 0.8219738706123092,
+        "mcc": 0.6008787924093717,
+        "confusion_matrix": [
+          [
+            1258,
+            1116
+          ],
+          [
+            15,
+            2611
+          ]
+        ]
+      }
+    },
+    {
+      "threshold": 0.6,
+      "dev": {
+        "threshold": 0.6,
+        "accuracy": 0.7864,
+        "precision": 0.7417285617825793,
+        "recall": 0.8044672281215672,
+        "f1": 0.8044672281215672,
+        "mcc": 0.5828387271090602,
+        "confusion_matrix": [
+          [
+            1735,
+            765
+          ],
+          [
+            303,
+            2197
+          ]
+        ]
+      },
+      "test": {
+        "threshold": 0.6,
+        "accuracy": 0.776,
+        "precision": 0.7026372443487621,
+        "recall": 0.8233995584988962,
+        "f1": 0.8233995584988962,
+        "mcc": 0.6044806609176316,
+        "confusion_matrix": [
+          [
+            1269,
+            1105
+          ],
+          [
+            15,
+            2611
+          ]
+        ]
+      }
+    },
+    {
+      "threshold": 0.65,
+      "dev": {
+        "threshold": 0.65,
+        "accuracy": 0.7894,
+        "precision": 0.7463398025195778,
+        "recall": 0.8063270185764209,
+        "f1": 0.8063270185764209,
+        "mcc": 0.5878505703117336,
+        "confusion_matrix": [
+          [
+            1755,
+            745
+          ],
+          [
+            308,
+            2192
+          ]
+        ]
+      },
+      "test": {
+        "threshold": 0.65,
+        "accuracy": 0.7786,
+        "precision": 0.7052148068089705,
+        "recall": 0.8250355618776671,
+        "f1": 0.8250355618776671,
+        "mcc": 0.6084788424499017,
+        "confusion_matrix": [
+          [
+            1283,
+            1091
+          ],
+          [
+            16,
+            2610
+          ]
+        ]
+      }
+    },
+    {
+      "threshold": 0.7,
+      "dev": {
+        "threshold": 0.7,
+        "accuracy": 0.7902,
+        "precision": 0.7482039001026343,
+        "recall": 0.8065646321224414,
+        "f1": 0.8065646321224414,
+        "mcc": 0.5888907822690277,
+        "confusion_matrix": [
+          [
+            1764,
+            736
+          ],
+          [
+            313,
+            2187
+          ]
+        ]
+      },
+      "test": {
+        "threshold": 0.7,
+        "accuracy": 0.7812,
+        "precision": 0.7077006507592191,
+        "recall": 0.8267342413683877,
+        "f1": 0.8267342413683877,
+        "mcc": 0.6127386031999805,
+        "confusion_matrix": [
+          [
+            1296,
+            1078
+          ],
+          [
+            16,
+            2610
+          ]
+        ]
+      }
+    },
+    {
+      "threshold": 0.75,
+      "dev": {
+        "threshold": 0.75,
+        "accuracy": 0.7912,
+        "precision": 0.7519031141868512,
+        "recall": 0.8063079777365492,
+        "f1": 0.8063079777365492,
+        "mcc": 0.5896186688447793,
+        "confusion_matrix": [
+          [
+            1783,
+            717
+          ],
+          [
+            327,
+            2173
+          ]
+        ]
+      },
+      "test": {
+        "threshold": 0.75,
+        "accuracy": 0.7836,
+        "precision": 0.7100108813928183,
+        "recall": 0.8283084735004761,
+        "f1": 0.8283084735004761,
+        "mcc": 0.6166710819880495,
+        "confusion_matrix": [
+          [
+            1308,
+            1066
+          ],
+          [
+            16,
+            2610
+          ]
+        ]
+      }
+    },
+    {
+      "threshold": 0.8,
+      "dev": {
+        "threshold": 0.8,
+        "accuracy": 0.793,
+        "precision": 0.7571077571077571,
+        "recall": 0.8065058889512058,
+        "f1": 0.8065058889512058,
+        "mcc": 0.5917948682784836,
+        "confusion_matrix": [
+          [
+            1808,
+            692
+          ],
+          [
+            343,
+            2157
+          ]
+        ]
+      },
+      "test": {
+        "threshold": 0.8,
+        "accuracy": 0.788,
+        "precision": 0.7142857142857143,
+        "recall": 0.8312101910828026,
+        "f1": 0.8312101910828026,
+        "mcc": 0.6238824172746703,
+        "confusion_matrix": [
+          [
+            1330,
+            1044
+          ],
+          [
+            16,
+            2610
+          ]
+        ]
+      }
+    },
+    {
+      "threshold": 0.85,
+      "dev": {
+        "threshold": 0.85,
+        "accuracy": 0.7934,
+        "precision": 0.761124955500178,
+        "recall": 0.8054247504238087,
+        "f1": 0.8054247504238087,
+        "mcc": 0.5913342792154257,
+        "confusion_matrix": [
+          [
+            1829,
+            671
+          ],
+          [
+            362,
+            2138
+          ]
+        ]
+      },
+      "test": {
+        "threshold": 0.85,
+        "accuracy": 0.7924,
+        "precision": 0.718732782369146,
+        "recall": 0.834079283887468,
+        "f1": 0.834079283887468,
+        "mcc": 0.6308554444440319,
+        "confusion_matrix": [
+          [
+            1353,
+            1021
+          ],
+          [
+            17,
+            2609
+          ]
+        ]
+      }
+    },
+    {
+      "threshold": 0.9,
+      "dev": {
+        "threshold": 0.9,
+        "accuracy": 0.794,
+        "precision": 0.767467248908297,
+        "recall": 0.803734756097561,
+        "f1": 0.803734756097561,
+        "mcc": 0.5909146776078846,
+        "confusion_matrix": [
+          [
+            1861,
+            639
+          ],
+          [
+            391,
+            2109
+          ]
+        ]
+      },
+      "test": {
+        "threshold": 0.9,
+        "accuracy": 0.7972,
+        "precision": 0.723516361619523,
+        "recall": 0.8372913992297818,
+        "f1": 0.8372913992297818,
+        "mcc": 0.6387373417952398,
+        "confusion_matrix": [
+          [
+            1377,
+            997
+          ],
+          [
+            17,
+            2609
+          ]
+        ]
+      }
+    },
+    {
+      "threshold": 0.95,
+      "dev": {
+        "threshold": 0.95,
+        "accuracy": 0.7926,
+        "precision": 0.7793050782741504,
+        "recall": 0.7974213713615941,
+        "f1": 0.7974213713615941,
+        "mcc": 0.5858640900908911,
+        "confusion_matrix": [
+          [
+            1922,
+            578
+          ],
+          [
+            459,
+            2041
+          ]
+        ]
+      },
+      "test": {
+        "threshold": 0.95,
+        "accuracy": 0.8052,
+        "precision": 0.7317620650953984,
+        "recall": 0.8426494345718901,
+        "f1": 0.8426494345718901,
+        "mcc": 0.6516651266142678,
+        "confusion_matrix": [
+          [
+            1418,
+            956
+          ],
+          [
+            18,
+            2608
+          ]
+        ]
+      }
+    }
+  ]
+}
