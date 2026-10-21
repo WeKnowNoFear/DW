@@ -1,0 +1,36 @@
+{
+  "model": "microsoft/deberta-v3-base",
+  "dataset": "/kaggle/input/datasets/ilyanikitin333/texts-for-ai-generated-and-human/semeval_task8_A.parquet",
+  "max_length": 256,
+  "batch_size": 4,
+  "gradient_accumulation_steps": 4,
+  "epochs": 1,
+  "learning_rate": 5e-06,
+  "warmup_steps": 500,
+  "treshold": 0.5,
+  "seeds": [
+    42
+  ],
+  "class_weights": [
+    1.0,
+    1.0
+  ],
+  "metric_for_best_model": "roc_auc",
+  "train_size": 119757,
+  "dev_size": 5000,
+  "test_size": 34272,
+  "per_seed_test": {
+    "42": {
+      "accuracy": 0.7574112978524743,
+      "precision": 0.684495238095238,
+      "recall": 0.9982222222222222,
+      "f1": 0.8121129943502825,
+      "roc_auc": 0.987708493799847,
+      "matthews_corrcoef": 0.5770073612581778
+    }
+  },
+  "ensemble_mean_prob_ai_test": 0.743859052658081,
+  "ensemble_std_prob_ai_test": 0.35167500376701355,
+  "ensemble_best_mcc": 0.8898468021410547,
+  "ensemble_best_threshold": 0.9600000000000004
+}
