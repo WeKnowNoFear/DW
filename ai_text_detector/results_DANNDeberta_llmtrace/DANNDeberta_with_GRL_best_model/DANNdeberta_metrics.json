@@ -1,0 +1,41 @@
+{
+  "model": "microsoft/mdeberta-v3-base",
+  "dataset": {
+    "train": "/kaggle/input/datasets/ilyanikitin333/llmtrace/train.parquet",
+    "valid": "/kaggle/input/datasets/ilyanikitin333/llmtrace/valid.parquet",
+    "test": "/kaggle/input/datasets/ilyanikitin333/llmtrace/test.parquet"
+  },
+  "max_length": 256,
+  "batch_size": 8,
+  "gradient_accumulation_steps": 2,
+  "epochs": 1,
+  "learning_rate": 5e-06,
+  "warmup_steps": 500,
+  "treshold": 0.96,
+  "domain_weight": 0.5,
+  "seeds": [
+    42
+  ],
+  "class_weights": [
+    1.0,
+    1.0
+  ],
+  "metric_for_best_model": "roc_auc",
+  "train_size": 411440,
+  "dev_size": 15000,
+  "test_size": 90950,
+  "per_seed_test": {
+    "42": {
+      "accuracy": 0.9420120945574492,
+      "precision": 0.9707289075951788,
+      "recall": 0.9312825783716321,
+      "f1": 0.9505966989527325,
+      "roc_auc": 0.9796597737507672,
+      "matthews_corrcoef": 0.8815966063536012
+    }
+  },
+  "ensemble_mean_prob_ai_test": 0.688690721988678,
+  "ensemble_std_prob_ai_test": 0.4018177390098572,
+  "validation_best_mcc": 0.8863399655593708,
+  "validation_best_threshold": 0.9550000000000004
+}
