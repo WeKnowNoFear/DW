@@ -21,19 +21,19 @@ from transformers import (
 )
 
 # ============================================================
-# PATHS — НАСТРОЙ САМ
+# PATHS
 # ============================================================
 
 DATA_PATH = "data/semeval_task8_A.parquet"
 
-# Путь именно к checkpoint-2500
+
 CHECKPOINT_PATH = "results/deberta_checkpoints_20k/checkpoint-2500"
 
 RESULTS_DIR = "results"
 
 METRICS_PATH = os.path.join(
     RESULTS_DIR,
-    "deberta_20k_threshold_analysis.json"
+    "deberta_20k_threshold_analysis_baseline.json"
 )
 
 PREDICTIONS_PATH = os.path.join(
@@ -66,7 +66,6 @@ def set_seed(seed):
 
 # ============================================================
 # STRATIFIED SAMPLE
-# ТА ЖЕ ЛОГИКА, ЧТО И В TRAINING CODE
 # ============================================================
 
 def stratified_sample(df, size):
@@ -87,14 +86,12 @@ def stratified_sample(df, size):
 
     result = pd.concat(parts)
 
-    # Если получилось больше нужного количества
     if len(result) > size:
         result = result.sample(
             n=size,
             random_state=SEED
         )
 
-    # Если получилось меньше
     elif len(result) < size:
         selected_ids = set(result["id"])
 
@@ -109,7 +106,6 @@ def stratified_sample(df, size):
 
         result = pd.concat([result, extra])
 
-    # Финальное перемешивание
     result = result.sample(
         frac=1.0,
         random_state=SEED
