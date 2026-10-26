@@ -1,0 +1,202 @@
+================================================================================
+LOADING DATASET
+================================================================================
+
+================================================================================
+FULL DATASET (NO SAMPLING)
+================================================================================
+
+Columns: ['id', 'source', 'task', 'split', 'text', 'phishing_label', 'ai_label', 'features', 'meta']
+
+Sample meta:
+  {"orig_id": 0, "source": "wikihow", "domain": null, "model": "chatGPT", "text_source": "wikihow"}
+  {"orig_id": 1, "source": "wikihow", "domain": null, "model": "chatGPT", "text_source": "wikihow"}
+  {"orig_id": 2, "source": "wikihow", "domain": null, "model": "chatGPT", "text_source": "wikihow"}
+  {"orig_id": 3, "source": "wikihow", "domain": null, "model": "chatGPT", "text_source": "wikihow"}
+  {"orig_id": 4, "source": "wikihow", "domain": null, "model": "chatGPT", "text_source": "wikihow"}
+Sample features:
+  None
+Train size: 119757
+Dev size: 5000
+Test size: 34272
+
+Domain column detected: source
+
+Train domain distribution:
+source
+semeval2024_task8_A    119757
+Name: count, dtype: int64
+
+Dev domain distribution:
+source
+semeval2024_task8_A    5000
+Name: count, dtype: int64
+
+Train label distribution:
+ai_label
+0    63351
+1    56406
+Name: count, dtype: Int64
+
+Dev label distribution:
+ai_label
+0    2500
+1    2500
+Name: count, dtype: Int64
+
+Test label distribution:
+ai_label
+0    16272
+1    18000
+Name: count, dtype: Int64
+
+Generators found in train+dev (0 = UNKNOWN):
+{'bloomz': 1, 'chatGPT': 2, 'cohere': 3, 'davinci': 4, 'dolly': 5}
+
+Train domain label distribution:
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+-100    63351
+ 2      14339
+ 3      13678
+ 4      14343
+ 5      14046
+Name: count, dtype: int64
+
+Dev domain label distribution:
+-100    2500
+ 1      2500
+Name: count, dtype: int64
+
+================================================================================
+LOADING TOKENIZER
+================================================================================
+Tokenizer loaded: microsoft/deberta-v3-base
+
+================================================================================
+TOKENIZATION
+================================================================================
+Tokenization time: 80.67 sec
+
+Train examples: 119757
+Dev examples: 5000
+Test examples: 34272
+
+
+================================================================================
+SEED 42 / [42] — START
+================================================================================
+[transformers] DANNDeberta LOAD REPORT from: microsoft/deberta-v3-base
+Key                                     | Status     |
+----------------------------------------+------------+-
+lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |
+mask_predictions.classifier.bias        | UNEXPECTED |
+mask_predictions.LayerNorm.bias         | UNEXPECTED |
+mask_predictions.dense.bias             | UNEXPECTED |
+mask_predictions.classifier.weight      | UNEXPECTED |
+lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |
+mask_predictions.dense.weight           | UNEXPECTED |
+lm_predictions.lm_head.dense.bias       | UNEXPECTED |
+lm_predictions.lm_head.bias             | UNEXPECTED |
+mask_predictions.LayerNorm.weight       | UNEXPECTED |
+lm_predictions.lm_head.dense.weight     | UNEXPECTED |
+domain_head.bias                        | MISSING    |
+domain_head.weight                      | MISSING    |
+classifier.weight                       | MISSING    |
+pooler.dense.weight                     | MISSING    |
+pooler.dense.bias                       | MISSING    |
+classifier.bias                         | MISSING    |
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+Model loaded for seed 42.
+[transformers] The tokenizer has new PAD/BOS/EOS tokens that differ from the model config and generation config. The model config and generation config were aligned accordingly, being updated with the tokenizer's values. Updated tokens: {'eos_token_id': 2, 'bos_token_id': 1}.
+ [3743/3743 1:58:42, Epoch 1/1]
+Step	Training Loss	Validation Loss	Accuracy	Precision	Recall	F1	Roc Auc	Matthews Corrcoef
+500	11.581394	0.596713	0.714600	0.652980	0.916000	0.762444	0.803204	0.468923
+1000	23.830505	0.544539	0.742800	0.684836	0.899600	0.777663	0.843325	0.511397
+1500	24.783928	0.518270	0.764800	0.703943	0.914000	0.795336	0.863191	0.554880
+2000	22.583262	0.489275	0.794600	0.749407	0.885200	0.811663	0.881948	0.599118
+2500	20.499612	0.532265	0.782000	0.725962	0.906000	0.806050	0.877138	0.582188
+3000	18.862113	0.619665	0.769600	0.712618	0.903600	0.796825	0.868181	0.559673
+3500	18.003502	0.543348	0.794800	0.749492	0.885600	0.811881	0.881175	0.599569
+3743	17.960746	0.548319	0.794600	0.746568	0.892000	0.812830	0.881358	0.600708
+Seed 42 training time: 7128 sec
+ [313/313 01:18]
+Training Loss	Validation Loss	Step	Accuracy	Precision	Recall	F1	Roc Auc	Matthews Corrcoef
+17.960746	0.489275	3743	0.794600	0.749407	0.885200	0.811663	0.881948	0.599118
+Seed 42 dev_roc_auc: 0.8819
+================================================================================
+CONFUSION MATRIX: DEV — seed 42 (threshold = 0.50)
+================================================================================
+                        pred=0 (human)   pred=1 (AI)
+        true=0 (human)           1760           740
+           true=1 (AI)            287          2213
+
+TP=2213  FP=740  FN=287  TN=1760
+Precision = 0.7494   Recall = 0.8852
+FPR       = 0.2960    FNR    = 0.1148
+FP — людей, признанных AI: 740 из 2500 (29.6%)
+================================================================================
+CONFUSION MATRIX: TEST — seed 42 (threshold = 0.50)
+================================================================================
+                        pred=0 (human)   pred=1 (AI)
+        true=0 (human)           7990          8282
+           true=1 (AI)             32         17968
+
+TP=17968  FP=8282  FN=32  TN=7990
+Precision = 0.6845   Recall = 0.9982
+FPR       = 0.5090    FNR    = 0.0018
+FP — людей, признанных AI: 8282 из 16272 (50.9%)
+Seed 42 test AUC: 0.9877  MCC@0.80: 0.5770
+Seed 42 model saved to: /kaggle/working/results/seed42_final
+SEED 42 / [42] — DONE
+
+================================================================================
+ENSEMBLE (1 models)
+================================================================================
+Ensemble predictions saved.
+
+================================================================================
+CONFUSION MATRIX: ENSEMBLE — TEST (threshold = 0.50)
+================================================================================
+                        pred=0 (human)   pred=1 (AI)
+        true=0 (human)           7990          8282
+           true=1 (AI)             32         17968
+
+TP=17968  FP=8282  FN=32  TN=7990
+Precision = 0.6845   Recall = 0.9982
+FPR       = 0.5090    FNR    = 0.0018
+FP — людей, признанных AI: 8282 из 16272 (50.9%)
+
+================================================================================
+CONFUSION MATRIX: ENSEMBLE — DEV (threshold = 0.50)
+================================================================================
+                        pred=0 (human)   pred=1 (AI)
+        true=0 (human)           1760           740
+           true=1 (AI)            287          2213
+
+TP=2213  FP=740  FN=287  TN=1760
+Precision = 0.7494   Recall = 0.8852
+FPR       = 0.2960    FNR    = 0.1148
+FP — людей, признанных AI: 740 из 2500 (29.6%)
+Ensemble Mean P(AI) test: 0.7439
+Ensemble Std  P(AI) test: 0.3517
+Ensemble Mean P(AI) dev:  0.5671
+
+================================================================================
+ENSEMBLE THRESHOLD SCAN (test)
+================================================================================
+     t      acc     prec      rec      mcc      FPR      FNR
+ 0.600   0.7801   0.7056   0.9977   0.6135   0.4605   0.0023
+ 0.700   0.8055   0.7308   0.9968   0.6544   0.4061   0.0032
+ 0.750   0.8202   0.7466   0.9958   0.6780   0.3740   0.0042
+ 0.800   0.8364   0.7647   0.9944   0.7040   0.3385   0.0056
+ 0.850   0.8610   0.7944   0.9922   0.7444   0.2840   0.0078
+ 0.900   0.8912   0.8358   0.9867   0.7946   0.2144   0.0133
+ 0.950   0.9400   0.9294   0.9586   0.8801   0.0805   0.0414
+ 0.970   0.9209   0.9884   0.8594   0.8504   0.0112   0.1406
+ 0.990   0.4748   0.0000   0.0000   0.0000   0.0000   1.0000
+ 0.995   0.4748   0.0000   0.0000   0.0000   0.0000   1.0000
+
+Best MCC on test: 0.8898 at t=0.960

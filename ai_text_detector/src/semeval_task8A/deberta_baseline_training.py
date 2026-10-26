@@ -22,7 +22,7 @@ from transformers import (
 
 DATA_PATH = "data/semeval_task8_A.parquet"
 
-RESULTS_PATH = "results/deberta_20k_metrics.json"
+RESULTS_PATH = "results/deberta_20k_metrics_baseline.json"
 
 CHECKPOINT_DIR = "results/deberta_checkpoints_20k"
 
