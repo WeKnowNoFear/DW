@@ -1,0 +1,28 @@
+[
+  {
+    "name": "window_384_overlap_96_full_5000",
+    "max_length": 384,
+    "content_length": 382,
+    "window_overlap": 96,
+    "window_step": 286,
+    "learning_rate": 5e-06,
+    "domain_weight": 0.5,
+    "doc_aux_weight": 0.25,
+    "bio_class_weights": [
+      1.0,
+      3.0,
+      1.0
+    ],
+    "grl_gamma": 10.0,
+    "max_steps": 7500,
+    "best_checkpoint_step": 7500,
+    "selected_threshold": 0.9,
+    "selection_score": 0.6446190689703539,
+    "mixed_boundary_f1_macro": 0.5474109783812464,
+    "mixed_ai_char_f1_macro": 0.6884968011505816,
+    "clean_ai_char_recall_macro": 0.9392232406245541,
+    "human_false_positive_document_rate": 0.15449202350965574,
+    "validation_metrics_file": "/kaggle/working/DANNDeberta_hparam_search_20261029_032936/experiments/window_384_overlap_96_full_5000/validation_metrics.json",
+    "threshold_scan_file": "/kaggle/working/DANNDeberta_hparam_search_20261029_032936/experiments/window_384_overlap_96_full_5000/threshold_scan.json"
+  }
+]
