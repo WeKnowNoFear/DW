@@ -1,0 +1,5 @@
+{
+  "selection_score": 0.7187138340456097,
+  "experiment": "bigru_crf_sentence_aux_llmtrace_heterogeneous_full_union_window384_overlap96",
+  "checkpoint_step": 20000
+}
