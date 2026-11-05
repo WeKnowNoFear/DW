@@ -1,0 +1,42 @@
+[
+  {
+    "name": "bigru_crf_sentence_aux_window384_overlap96",
+    "architecture": "DANN_mDeBERTa_BiGRU_CRF_sentence_aux",
+    "max_length": 384,
+    "content_length": 382,
+    "window_overlap": 96,
+    "window_step": 286,
+    "num_epochs": 3,
+    "steps_per_epoch": 5935,
+    "max_steps": 17805,
+    "best_checkpoint_step": 17805,
+    "bigru_hidden_size": 256,
+    "bigru_num_layers": 2,
+    "bigru_dropout": 0.1,
+    "crf_constrain_o_to_i": true,
+    "batch_size": 8,
+    "gradient_accumulation_steps": 2,
+    "effective_batch_size": 16,
+    "bio_ce_aux_weight": 0.25,
+    "sentence_aux_weight": 0.15,
+    "learning_rate": 5e-06,
+    "new_head_learning_rate": 0.0001,
+    "domain_weight": 0.5,
+    "doc_aux_weight": 0.25,
+    "bio_class_weights": [
+      1.0,
+      3.0,
+      1.0
+    ],
+    "grl_gamma": 10.0,
+    "selected_threshold": 0.8,
+    "selection_score": 0.6852489035967899,
+    "mixed_boundary_f1_macro": 0.6230153216200011,
+    "mixed_ai_char_f1_macro": 0.7782889063086517,
+    "clean_ai_char_recall_macro": 0.952235750389615,
+    "human_false_positive_document_rate": 0.39441645675902604,
+    "validation_metrics_file": "/kaggle/working/DANNDeberta_BiGRU_CRF_SentenceAux_20261101_073515/experiments/bigru_crf_sentence_aux_window384_overlap96/validation_metrics.json",
+    "threshold_scan_file": "/kaggle/working/DANNDeberta_BiGRU_CRF_SentenceAux_20261101_073515/experiments/bigru_crf_sentence_aux_window384_overlap96/threshold_scan.json",
+    "checkpoint_comparison_file": "/kaggle/working/DANNDeberta_BiGRU_CRF_SentenceAux_20261101_073515/experiments/bigru_crf_sentence_aux_window384_overlap96/checkpoint_comparison.json"
+  }
+]
