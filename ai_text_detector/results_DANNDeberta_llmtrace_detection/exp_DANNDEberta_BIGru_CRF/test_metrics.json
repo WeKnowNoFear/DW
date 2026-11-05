@@ -1,0 +1,61 @@
+{
+  "threshold": 0.9,
+  "n_documents": 13585,
+  "n_human": 5269,
+  "n_clean_ai": 3603,
+  "n_mixed": 4713,
+  "n_boundary_eligible_mixed": 2225,
+  "mixed_ai_char_precision_macro": 0.7038424831141132,
+  "mixed_ai_char_recall_macro": 0.7823359710626213,
+  "mixed_ai_char_f1_macro": 0.7204898640289278,
+  "mixed_boundary_precision_macro": 0.6083058837080617,
+  "mixed_boundary_recall_macro": 0.588851390494269,
+  "mixed_boundary_f1_macro": 0.5756583892042569,
+  "clean_ai_char_precision_macro": 0.961421038023869,
+  "clean_ai_char_f1_macro": 0.9374881215614116,
+  "clean_ai_char_recall_macro": 0.9263930139184184,
+  "human_false_positive_document_rate": 0.3302334408806225,
+  "human_predicted_ai_char_fraction": 0.07806044124820599,
+  "by_language": {
+    "eng": {
+      "n_human": 2604,
+      "n_clean_ai": 1746,
+      "n_mixed": 2662,
+      "human_false_positive_document_rate": 0.40360983102918585,
+      "human_predicted_ai_char_fraction": 0.14511444737297693,
+      "clean_ai_char_f1_macro": 0.9538996825125008,
+      "clean_ai_char_recall_macro": 0.9468161967779346,
+      "mixed_ai_char_precision_macro": 0.6592985494623236,
+      "mixed_ai_char_recall_macro": 0.7319117104777794,
+      "mixed_ai_char_f1_macro": 0.6708474895240183,
+      "mixed_boundary_precision_macro": 0.6102244403681846,
+      "mixed_boundary_recall_macro": 0.6131701875479328,
+      "mixed_boundary_f1_macro": 0.5885753152937817
+    },
+    "ru": {
+      "n_human": 2665,
+      "n_clean_ai": 1857,
+      "n_mixed": 2051,
+      "human_false_positive_document_rate": 0.25853658536585367,
+      "human_predicted_ai_char_fraction": 0.052525850238117566,
+      "clean_ai_char_f1_macro": 0.9220575424442324,
+      "clean_ai_char_recall_macro": 0.9071906028938006,
+      "mixed_ai_char_precision_macro": 0.7616562087996636,
+      "mixed_ai_char_recall_macro": 0.8477817934306608,
+      "mixed_ai_char_f1_macro": 0.7849208737471477,
+      "mixed_boundary_precision_macro": 0.6052549542578548,
+      "mixed_boundary_recall_macro": 0.5501791241667897,
+      "mixed_boundary_f1_macro": 0.555117619660263
+    }
+  },
+  "selection_score": 0.6491089636321193,
+  "selected_experiment": "mdeberta_bigru_crf_window384_overlap96",
+  "selected_checkpoint_step": 9000,
+  "selected_threshold_from_validation": 0.9,
+  "test_split_path": "/kaggle/input/datasets/ilyanikitin333/llmtrace-detection/test.parquet",
+  "postprocessing": {
+    "merge_gap_chars": 0,
+    "min_span_length_chars": 30,
+    "selected_on": "validation"
+  }
+}

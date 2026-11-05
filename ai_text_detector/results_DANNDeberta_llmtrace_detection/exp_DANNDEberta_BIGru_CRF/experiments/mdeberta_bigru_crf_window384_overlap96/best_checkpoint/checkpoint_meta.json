@@ -1,0 +1,8 @@
+{
+  "step": 9000,
+  "epoch": 2,
+  "max_steps": 11870,
+  "num_epochs": 2,
+  "experiment": "mdeberta_bigru_crf_window384_overlap96",
+  "architecture": "mDeBERTa + BiGRU + 3-label linear-chain CRF + DANN auxiliary heads"
+}
