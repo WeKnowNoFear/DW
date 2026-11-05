@@ -1,0 +1,5 @@
+{
+  "selection_score": 0.6594979501513745,
+  "experiment": "mdeberta_bigru_crf_window384_overlap96",
+  "checkpoint_step": 9000
+}
