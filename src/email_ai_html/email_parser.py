@@ -6,7 +6,7 @@ from email.parser import BytesParser
 
 from bs4 import BeautifulSoup
 
-from .models import Address, Attachment, Email, Image, Link
+from .email_types import Address, Attachment, Email, Image, Link
 
 _URL_RE = re.compile(r"(?:https?://|www\.)[^\s<>\"'`]*[^\s<>\"'`.,;:!?)\]}]", re.I)
 _LINE_TAGS = ["br", "p", "div", "tr", "td", "th", "li", "table", "blockquote", "hr", "h1", "h2", "h3", "h4", "h5", "h6"]
