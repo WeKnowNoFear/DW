@@ -5,8 +5,8 @@ from datetime import datetime
 
 @dataclass
 class Address:
-    name: str  # отображаемое имя ("" если нет)
-    address: str  # user@domain в нижнем регистре ("" если адреса нет)
+    name: str  # отображаемое имя 
+    address: str  # user@domain в нижнем регистре
 
     @property
     def domain(self) -> str:
@@ -16,7 +16,7 @@ class Address:
 @dataclass
 class Link:
     url: str
-    text: str  # видимый текст ссылки <a>; у ссылок из текста письма ""
+    text: str  # видимый текст ссылки <a>
     source: str  # text | html_a
 
     @property
@@ -30,15 +30,15 @@ class Attachment:
 
     filename: str
     content_type: str
-    disposition: str  # attachment | inline | ""
+    disposition: str 
     content_id: str
     data: bytes = field(repr=False)
 
 
 @dataclass
 class Image:
-    """kind: attached — часть письма (data заполнена); data_uri — вшита в HTML (data заполнена);
-    remote — <img src="http...">, только url (ничего не скачиваем)."""
+    """картинка одного из трёх видов: attached (вложение),
+     data_uri (вшита в HTML base64), remote (только адрес, ничего не скачивается)"""
 
     kind: str
     content_type: str = ""
@@ -50,6 +50,7 @@ class Image:
 
 @dataclass
 class Email:
+    """Всё письмо целиком"""
     sender: Address | None
     reply_to: list[Address]
     to: list[Address]
@@ -57,18 +58,18 @@ class Email:
     subject: str
     date: datetime | None
     message_id: str
-    headers: dict[str, list[str]]  # все заголовки, имена в нижнем регистре
-    text: str  # text/plain части
-    html: str  # text/html части (сырой HTML)
-    html_text: str  # видимый текст из html
+    headers: dict[str, list[str]]  
+    text: str  
+    html: str  
+    html_text: str  
     links: list[Link]
     attachments: list[Attachment]
     images: list[Image]
-    warnings: list[str]  # дефекты MIME, найденные при разборе
+    warnings: list[str] 
 
     @property
     def body_text(self) -> str:
-        """text/plain, а если его нет — текст из HTML."""
+        """text/plain, а если его нет - текст из HTML."""
         return self.text or self.html_text
 
     @property
