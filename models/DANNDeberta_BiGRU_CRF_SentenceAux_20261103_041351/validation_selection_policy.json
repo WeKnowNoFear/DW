@@ -1,0 +1,8 @@
+{
+  "checkpoint_selection_source": "LLMTrace validation only",
+  "threshold_and_postprocessing_selection_source": "LLMTrace validation only",
+  "heterogeneous_validation_role": "external-domain diagnostic only; not used for selection",
+  "selected_threshold": 0.85,
+  "merge_gap_chars": 5,
+  "min_span_length_chars": 20
+}

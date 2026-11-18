@@ -1,0 +1,16 @@
+README.md
+pyproject.toml
+src/email_ai_html/__init__.py
+src/email_ai_html/ai_html_model.py
+src/email_ai_html/email_parser.py
+src/email_ai_html/email_types.py
+src/email_ai_html/feature_descriptions.py
+src/email_ai_html/html_features.py
+src/email_ai_html.egg-info/PKG-INFO
+src/email_ai_html.egg-info/SOURCES.txt
+src/email_ai_html.egg-info/dependency_links.txt
+src/email_ai_html.egg-info/requires.txt
+src/email_ai_html.egg-info/top_level.txt
+src/email_ai_text_detector/__init__.py
+src/email_ai_text_detector/inference.py
+src/email_ai_text_detector/model.py
