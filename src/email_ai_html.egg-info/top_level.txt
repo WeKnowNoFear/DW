@@ -1,0 +1,2 @@
+email_ai_html
+email_ai_text_detector
