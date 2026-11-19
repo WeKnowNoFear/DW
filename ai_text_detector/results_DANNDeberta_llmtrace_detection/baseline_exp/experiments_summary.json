@@ -1,0 +1,23 @@
+[
+  {
+    "name": "baseline",
+    "learning_rate": 5e-06,
+    "domain_weight": 0.5,
+    "doc_aux_weight": 0.25,
+    "bio_class_weights": [
+      1.0,
+      3.0,
+      1.0
+    ],
+    "grl_gamma": 10.0,
+    "max_steps": 3000,
+    "selected_threshold": 0.9,
+    "selection_score": 0.5846937938431227,
+    "mixed_boundary_f1_macro": 0.47324236009461906,
+    "mixed_ai_char_f1_macro": 0.6336814932313667,
+    "clean_ai_char_recall_macro": 0.9252593304436005,
+    "human_false_positive_document_rate": 0.18513853904282115,
+    "validation_metrics_file": "/kaggle/working/DANNDeberta_hparam_search_20261028_061429/experiments/baseline/validation_metrics.json",
+    "threshold_scan_file": "/kaggle/working/DANNDeberta_hparam_search_20261028_061429/experiments/baseline/threshold_scan.json"
+  }
+]

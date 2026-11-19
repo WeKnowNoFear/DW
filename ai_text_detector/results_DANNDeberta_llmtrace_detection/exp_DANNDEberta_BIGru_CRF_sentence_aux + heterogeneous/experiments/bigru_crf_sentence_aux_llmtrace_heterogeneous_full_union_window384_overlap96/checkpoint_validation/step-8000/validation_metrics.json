@@ -1,0 +1,52 @@
+{
+  "threshold": 0.95,
+  "n_documents": 11441,
+  "n_human": 4764,
+  "n_clean_ai": 2807,
+  "n_mixed": 3870,
+  "n_boundary_eligible_mixed": 1846,
+  "mixed_ai_char_precision_macro": 0.7318977963024518,
+  "mixed_ai_char_recall_macro": 0.8205764215141436,
+  "mixed_ai_char_f1_macro": 0.7477911294195441,
+  "mixed_boundary_precision_macro": 0.6221153616063243,
+  "mixed_boundary_recall_macro": 0.6129710727557424,
+  "mixed_boundary_f1_macro": 0.5942411194542745,
+  "clean_ai_char_precision_macro": 0.9793373708585679,
+  "clean_ai_char_f1_macro": 0.9524946649554963,
+  "clean_ai_char_recall_macro": 0.9368291595507718,
+  "human_false_positive_document_rate": 0.3545340050377834,
+  "human_predicted_ai_char_fraction": 0.0894053334961493,
+  "by_language": {
+    "eng": {
+      "n_human": 2056,
+      "n_clean_ai": 1352,
+      "n_mixed": 2126,
+      "human_false_positive_document_rate": 0.38035019455252916,
+      "human_predicted_ai_char_fraction": 0.09173411091330021,
+      "clean_ai_char_f1_macro": 0.9504119199211261,
+      "clean_ai_char_recall_macro": 0.9372419017230893,
+      "mixed_ai_char_precision_macro": 0.692628782464609,
+      "mixed_ai_char_recall_macro": 0.755023210024638,
+      "mixed_ai_char_f1_macro": 0.6941080164930953,
+      "mixed_boundary_precision_macro": 0.6149669056286703,
+      "mixed_boundary_recall_macro": 0.6040921415921415,
+      "mixed_boundary_f1_macro": 0.5868266227252911
+    },
+    "ru": {
+      "n_human": 2708,
+      "n_clean_ai": 1455,
+      "n_mixed": 1744,
+      "human_false_positive_document_rate": 0.3349335302806499,
+      "human_predicted_ai_char_fraction": 0.08833028817755535,
+      "clean_ai_char_f1_macro": 0.9544299716815914,
+      "clean_ai_char_recall_macro": 0.9364456355528521,
+      "mixed_ai_char_precision_macro": 0.7797681652355102,
+      "mixed_ai_char_recall_macro": 0.9004881919422908,
+      "mixed_ai_char_f1_macro": 0.813232814099378,
+      "mixed_boundary_precision_macro": 0.6328963210291451,
+      "mixed_boundary_recall_macro": 0.626361852092151,
+      "mixed_boundary_f1_macro": 0.6054233088145617
+    }
+  },
+  "selection_score": 0.6643324130077723
+}

@@ -1,0 +1,128 @@
+[
+  {
+    "name": "domain_low_025",
+    "learning_rate": 5e-06,
+    "domain_weight": 0.25,
+    "doc_aux_weight": 0.25,
+    "bio_class_weights": [
+      1.0,
+      3.0,
+      1.0
+    ],
+    "grl_gamma": 10.0,
+    "max_steps": 3000,
+    "selected_threshold": 0.85,
+    "selection_score": 0.5951036662406894,
+    "mixed_boundary_f1_macro": 0.4859528468516757,
+    "mixed_ai_char_f1_macro": 0.6604768305119757,
+    "clean_ai_char_recall_macro": 0.9368680193492955,
+    "human_false_positive_document_rate": 0.2225020990764064,
+    "validation_metrics_file": "/kaggle/working/DANNDeberta_hparam_search_20261028_070323/experiments/domain_low_025/validation_metrics.json",
+    "threshold_scan_file": "/kaggle/working/DANNDeberta_hparam_search_20261028_070323/experiments/domain_low_025/threshold_scan.json"
+  },
+  {
+    "name": "domain_high_100",
+    "learning_rate": 5e-06,
+    "domain_weight": 1.0,
+    "doc_aux_weight": 0.25,
+    "bio_class_weights": [
+      1.0,
+      3.0,
+      1.0
+    ],
+    "grl_gamma": 10.0,
+    "max_steps": 3000,
+    "selected_threshold": 0.85,
+    "selection_score": 0.5762374767652627,
+    "mixed_boundary_f1_macro": 0.4591796713987066,
+    "mixed_ai_char_f1_macro": 0.6525051531848797,
+    "clean_ai_char_recall_macro": 0.9434703119838275,
+    "human_false_positive_document_rate": 0.241183879093199,
+    "validation_metrics_file": "/kaggle/working/DANNDeberta_hparam_search_20261028_070323/experiments/domain_high_100/validation_metrics.json",
+    "threshold_scan_file": "/kaggle/working/DANNDeberta_hparam_search_20261028_070323/experiments/domain_high_100/threshold_scan.json"
+  },
+  {
+    "name": "doc_aux_high_050",
+    "learning_rate": 5e-06,
+    "domain_weight": 0.5,
+    "doc_aux_weight": 0.5,
+    "bio_class_weights": [
+      1.0,
+      3.0,
+      1.0
+    ],
+    "grl_gamma": 10.0,
+    "max_steps": 3000,
+    "selected_threshold": 0.85,
+    "selection_score": 0.5753183436949107,
+    "mixed_boundary_f1_macro": 0.45848488919298513,
+    "mixed_ai_char_f1_macro": 0.6483117876891306,
+    "clean_ai_char_recall_macro": 0.9394876380838003,
+    "human_false_positive_document_rate": 0.23383711167086482,
+    "validation_metrics_file": "/kaggle/working/DANNDeberta_hparam_search_20261028_070323/experiments/doc_aux_high_050/validation_metrics.json",
+    "threshold_scan_file": "/kaggle/working/DANNDeberta_hparam_search_20261028_070323/experiments/doc_aux_high_050/threshold_scan.json"
+  },
+  {
+    "name": "boundary_B_weight_4",
+    "learning_rate": 5e-06,
+    "domain_weight": 0.5,
+    "doc_aux_weight": 0.25,
+    "bio_class_weights": [
+      1.0,
+      4.0,
+      1.0
+    ],
+    "grl_gamma": 10.0,
+    "max_steps": 3000,
+    "selected_threshold": 0.85,
+    "selection_score": 0.5884238509909535,
+    "mixed_boundary_f1_macro": 0.47622226456274597,
+    "mixed_ai_char_f1_macro": 0.6600471921086611,
+    "clean_ai_char_recall_macro": 0.9410674652678782,
+    "human_false_positive_document_rate": 0.23425692695214106,
+    "validation_metrics_file": "/kaggle/working/DANNDeberta_hparam_search_20261028_070323/experiments/boundary_B_weight_4/validation_metrics.json",
+    "threshold_scan_file": "/kaggle/working/DANNDeberta_hparam_search_20261028_070323/experiments/boundary_B_weight_4/threshold_scan.json"
+  },
+  {
+    "name": "learning_rate_3e-6",
+    "learning_rate": 3e-06,
+    "domain_weight": 0.5,
+    "doc_aux_weight": 0.25,
+    "bio_class_weights": [
+      1.0,
+      3.0,
+      1.0
+    ],
+    "grl_gamma": 10.0,
+    "max_steps": 3000,
+    "selected_threshold": 0.85,
+    "selection_score": 0.5478756734436541,
+    "mixed_boundary_f1_macro": 0.41791834750646273,
+    "mixed_ai_char_f1_macro": 0.6336337200855858,
+    "clean_ai_char_recall_macro": 0.9462126265229823,
+    "human_false_positive_document_rate": 0.24223341729638959,
+    "validation_metrics_file": "/kaggle/working/DANNDeberta_hparam_search_20261028_070323/experiments/learning_rate_3e-6/validation_metrics.json",
+    "threshold_scan_file": "/kaggle/working/DANNDeberta_hparam_search_20261028_070323/experiments/learning_rate_3e-6/threshold_scan.json"
+  },
+  {
+    "name": "grl_gamma_5",
+    "learning_rate": 5e-06,
+    "domain_weight": 0.5,
+    "doc_aux_weight": 0.25,
+    "bio_class_weights": [
+      1.0,
+      3.0,
+      1.0
+    ],
+    "grl_gamma": 5.0,
+    "max_steps": 3000,
+    "selected_threshold": 0.85,
+    "selection_score": 0.5846435912512067,
+    "mixed_boundary_f1_macro": 0.4721250287608725,
+    "mixed_ai_char_f1_macro": 0.6525061051307577,
+    "clean_ai_char_recall_macro": 0.9372629503402287,
+    "human_false_positive_document_rate": 0.22858942065491183,
+    "validation_metrics_file": "/kaggle/working/DANNDeberta_hparam_search_20261028_070323/experiments/grl_gamma_5/validation_metrics.json",
+    "threshold_scan_file": "/kaggle/working/DANNDeberta_hparam_search_20261028_070323/experiments/grl_gamma_5/threshold_scan.json"
+  }
+]

@@ -1,0 +1,5 @@
+{
+  "selection_score": 0.6852489035967899,
+  "experiment": "bigru_crf_sentence_aux_window384_overlap96",
+  "checkpoint_step": 17805
+}

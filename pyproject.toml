@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "email-ai-html"
+version = "0.2.0"
+description = "Parser of .eml files and detectors of AI-generated content in emails"
+requires-python = ">=3.10"
+dependencies = [
+    "beautifulsoup4>=4.12",
+    "catboost>=1.2",
+    "joblib",
+    "pandas",
+    "scikit-learn>=1.5",
+    "requests",
+    "fastapi",
+    "uvicorn",
+    "python-multipart",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+text-detector = [
+    "numpy>=1.26",
+    "torch>=2.2",
+    "transformers>=4.45",
+    "sentencepiece>=0.2",
+    "safetensors>=0.4",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

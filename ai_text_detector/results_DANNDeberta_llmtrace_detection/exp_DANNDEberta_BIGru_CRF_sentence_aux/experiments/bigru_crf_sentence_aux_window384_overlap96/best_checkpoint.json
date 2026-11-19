@@ -1,0 +1,59 @@
+{
+  "experiment": "bigru_crf_sentence_aux_window384_overlap96",
+  "best_checkpoint_step": 17805,
+  "checkpoint_path": "/kaggle/working/DANNDeberta_BiGRU_CRF_SentenceAux_20261101_073515/experiments/bigru_crf_sentence_aux_window384_overlap96/best_checkpoint",
+  "selection_score": 0.6852489035967899,
+  "selected_validation_operating_point": {
+    "threshold": 0.8,
+    "n_documents": 11441,
+    "n_human": 4764,
+    "n_clean_ai": 2807,
+    "n_mixed": 3870,
+    "n_boundary_eligible_mixed": 1846,
+    "mixed_ai_char_precision_macro": 0.760114305738605,
+    "mixed_ai_char_recall_macro": 0.850241476415584,
+    "mixed_ai_char_f1_macro": 0.7782889063086517,
+    "mixed_boundary_precision_macro": 0.6642511090862855,
+    "mixed_boundary_recall_macro": 0.6234269337059153,
+    "mixed_boundary_f1_macro": 0.6230153216200011,
+    "clean_ai_char_precision_macro": 0.9796936230851443,
+    "clean_ai_char_f1_macro": 0.961912128934854,
+    "clean_ai_char_recall_macro": 0.952235750389615,
+    "human_false_positive_document_rate": 0.39441645675902604,
+    "human_predicted_ai_char_fraction": 0.12736817218541976,
+    "by_language": {
+      "eng": {
+        "n_human": 2056,
+        "n_clean_ai": 1352,
+        "n_mixed": 2126,
+        "human_false_positive_document_rate": 0.5272373540856031,
+        "human_predicted_ai_char_fraction": 0.17498998289534137,
+        "clean_ai_char_f1_macro": 0.9646912850005964,
+        "clean_ai_char_recall_macro": 0.9581444048686487,
+        "mixed_ai_char_precision_macro": 0.725934063655125,
+        "mixed_ai_char_recall_macro": 0.819954543667686,
+        "mixed_ai_char_f1_macro": 0.740411748044225,
+        "mixed_boundary_precision_macro": 0.6611957482545717,
+        "mixed_boundary_recall_macro": 0.6349851224851225,
+        "mixed_boundary_f1_macro": 0.6280763416205989
+      },
+      "ru": {
+        "n_human": 2708,
+        "n_clean_ai": 1455,
+        "n_mixed": 1744,
+        "human_false_positive_document_rate": 0.2935745937961595,
+        "human_predicted_ai_char_fraction": 0.10538427441587557,
+        "clean_ai_char_f1_macro": 0.9593297103775454,
+        "clean_ai_char_recall_macro": 0.9467453717946643,
+        "mixed_ai_char_precision_macro": 0.8017812751591772,
+        "mixed_ai_char_recall_macro": 0.8871623588823451,
+        "mixed_ai_char_f1_macro": 0.8244625522204467,
+        "mixed_boundary_precision_macro": 0.6688590581667233,
+        "mixed_boundary_recall_macro": 0.6059954261720566,
+        "mixed_boundary_f1_macro": 0.615382533303882
+      }
+    },
+    "selection_score": 0.6852489035967899
+  },
+  "retention_note": "Only this checkpoint's weights are retained; every scheduled checkpoint was validated and is listed in checkpoint_comparison.json."
+}

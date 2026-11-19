@@ -1,0 +1,62 @@
+[
+  {
+    "name": "mdeberta_bigru_crf_window384_overlap96",
+    "checkpoint_step": 3000,
+    "epoch": 1,
+    "selection_score": 0.624278553971019,
+    "selected_threshold": 0.5,
+    "mixed_boundary_f1_macro": 0.5290207671362356,
+    "mixed_ai_char_f1_macro": 0.6953866389398242,
+    "clean_ai_char_recall_macro": 0.9337650729509955,
+    "human_false_positive_document_rate": 0.25587741393786734,
+    "validation_metrics_file": "/kaggle/working/DANNDeberta_BiGRU_CRF_20261031_062053/experiments/mdeberta_bigru_crf_window384_overlap96/checkpoint_validation/step-3000/validation_metrics.json",
+    "threshold_scan_file": "/kaggle/working/DANNDeberta_BiGRU_CRF_20261031_062053/experiments/mdeberta_bigru_crf_window384_overlap96/checkpoint_validation/step-3000/threshold_scan.json",
+    "new_best_at_step": true,
+    "is_selected_checkpoint": false
+  },
+  {
+    "name": "mdeberta_bigru_crf_window384_overlap96",
+    "checkpoint_step": 6000,
+    "epoch": 2,
+    "selection_score": 0.6224016339110805,
+    "selected_threshold": 0.2,
+    "mixed_boundary_f1_macro": 0.523757346006299,
+    "mixed_ai_char_f1_macro": 0.7010426011455745,
+    "clean_ai_char_recall_macro": 0.9264483538129279,
+    "human_false_positive_document_rate": 0.24706129303106633,
+    "validation_metrics_file": "/kaggle/working/DANNDeberta_BiGRU_CRF_20261031_062053/experiments/mdeberta_bigru_crf_window384_overlap96/checkpoint_validation/step-6000/validation_metrics.json",
+    "threshold_scan_file": "/kaggle/working/DANNDeberta_BiGRU_CRF_20261031_062053/experiments/mdeberta_bigru_crf_window384_overlap96/checkpoint_validation/step-6000/threshold_scan.json",
+    "new_best_at_step": false,
+    "is_selected_checkpoint": false
+  },
+  {
+    "name": "mdeberta_bigru_crf_window384_overlap96",
+    "checkpoint_step": 9000,
+    "epoch": 2,
+    "selection_score": 0.6594979501513745,
+    "selected_threshold": 0.8,
+    "mixed_boundary_f1_macro": 0.5815890527549865,
+    "mixed_ai_char_f1_macro": 0.7409454908204696,
+    "clean_ai_char_recall_macro": 0.9392552948626172,
+    "human_false_positive_document_rate": 0.3157010915197313,
+    "validation_metrics_file": "/kaggle/working/DANNDeberta_BiGRU_CRF_20261031_062053/experiments/mdeberta_bigru_crf_window384_overlap96/checkpoint_validation/step-9000/validation_metrics.json",
+    "threshold_scan_file": "/kaggle/working/DANNDeberta_BiGRU_CRF_20261031_062053/experiments/mdeberta_bigru_crf_window384_overlap96/checkpoint_validation/step-9000/threshold_scan.json",
+    "new_best_at_step": true,
+    "is_selected_checkpoint": true
+  },
+  {
+    "name": "mdeberta_bigru_crf_window384_overlap96",
+    "checkpoint_step": 11870,
+    "epoch": 2,
+    "selection_score": 0.6520804441372315,
+    "selected_threshold": 0.65,
+    "mixed_boundary_f1_macro": 0.5740628115813328,
+    "mixed_ai_char_f1_macro": 0.743629889881718,
+    "clean_ai_char_recall_macro": 0.9369847526582469,
+    "human_false_positive_document_rate": 0.34781696053736355,
+    "validation_metrics_file": "/kaggle/working/DANNDeberta_BiGRU_CRF_20261031_062053/experiments/mdeberta_bigru_crf_window384_overlap96/checkpoint_validation/step-11870/validation_metrics.json",
+    "threshold_scan_file": "/kaggle/working/DANNDeberta_BiGRU_CRF_20261031_062053/experiments/mdeberta_bigru_crf_window384_overlap96/checkpoint_validation/step-11870/threshold_scan.json",
+    "new_best_at_step": false,
+    "is_selected_checkpoint": false
+  }
+]
