@@ -1,0 +1,8 @@
+{
+  "step": 17805,
+  "epoch": 3,
+  "max_steps": 17805,
+  "num_epochs": 3,
+  "experiment": "bigru_crf_sentence_aux_window384_overlap96",
+  "architecture": "mDeBERTa + BiGRU + BIO-CRF + sentence auxiliary head + DANN heads"
+}

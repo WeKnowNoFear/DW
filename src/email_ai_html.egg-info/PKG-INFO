@@ -1,0 +1,27 @@
+Metadata-Version: 2.4
+Name: email-ai-html
+Version: 0.2.0
+Summary: Parser of .eml files and detectors of AI-generated content in emails
+Requires-Python: >=3.10
+Requires-Dist: beautifulsoup4>=4.12
+Requires-Dist: catboost>=1.2
+Requires-Dist: joblib
+Requires-Dist: pandas
+Requires-Dist: scikit-learn>=1.5
+Requires-Dist: requests
+Requires-Dist: fastapi
+Requires-Dist: uvicorn
+Requires-Dist: python-multipart
+Provides-Extra: dev
+Requires-Dist: pytest>=8; extra == "dev"
+Provides-Extra: text-detector
+Requires-Dist: numpy>=1.26; extra == "text-detector"
+Requires-Dist: torch>=2.2; extra == "text-detector"
+Requires-Dist: transformers>=4.45; extra == "text-detector"
+Requires-Dist: sentencepiece>=0.2; extra == "text-detector"
+Requires-Dist: safetensors>=0.4; extra == "text-detector"
+Provides-Extra: image-detector
+Requires-Dist: torch>=2.2; extra == "image-detector"
+Requires-Dist: transformers>=4.45; extra == "image-detector"
+Requires-Dist: pillow>=10.0; extra == "image-detector"
+Requires-Dist: safetensors>=0.4; extra == "image-detector"

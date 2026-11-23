@@ -1,0 +1,29 @@
+{
+  "model_name": "microsoft/mdeberta-v3-base",
+  "source_checkpoint": "/kaggle/input/models/ilyanikitin333/danndeberta-clasificator/transformers/default/1",
+  "max_length": 384,
+  "content_length": 382,
+  "window_overlap": 96,
+  "window_step": 286,
+  "batch_size": 8,
+  "gradient_accumulation_steps": 2,
+  "max_steps": 5000,
+  "learning_rate": 5e-06,
+  "weight_decay": 0.01,
+  "warmup_ratio": 0.1,
+  "max_grad_norm": 1.0,
+  "domain_weight": 0.5,
+  "doc_aux_weight": 0.25,
+  "grl_gamma": 10.0,
+  "bio_class_weights": [
+    1.0,
+    3.0,
+    1.0
+  ],
+  "max_windows_per_document": 32,
+  "seed": 42,
+  "use_fp16": true,
+  "boundary_tolerance_chars": 40,
+  "postprocess_merge_gap": 5,
+  "postprocess_min_span_length": 30
+}

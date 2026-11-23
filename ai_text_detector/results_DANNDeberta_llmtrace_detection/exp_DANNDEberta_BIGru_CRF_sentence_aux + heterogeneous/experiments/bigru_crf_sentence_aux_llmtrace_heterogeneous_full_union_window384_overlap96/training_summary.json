@@ -1,0 +1,28 @@
+{
+  "training_mode": "epochs",
+  "num_epochs_requested": 3,
+  "full_epochs_completed": 3,
+  "epoch_equivalent_progress": 3.0,
+  "steps_per_epoch": 8841,
+  "total_optimizer_steps": 26523,
+  "best_checkpoint_step": 20000,
+  "best_validation_selection_score": 0.7187138340456097,
+  "elapsed_seconds": 39944.9,
+  "checkpoint_steps_evaluated": [
+    2000,
+    4000,
+    6000,
+    8000,
+    10000,
+    12000,
+    14000,
+    16000,
+    18000,
+    20000,
+    22000,
+    24000,
+    26000,
+    26523
+  ],
+  "retention_policy": "keep only selected best checkpoint weights; save metrics for every evaluated checkpoint"
+}

@@ -1,0 +1,19 @@
+{
+  "llmtrace_train_path": "/kaggle/input/datasets/ilyanikitin333/llmtrace-detection/train.parquet",
+  "llmtrace_validation_path": "/kaggle/input/datasets/ilyanikitin333/llmtrace-detection/val.parquet",
+  "heterogeneous_repo": "open-text-detector/heterogeneous-ai-spans",
+  "heterogeneous_revision": "c8a59b1",
+  "heterogeneous_config": "all",
+  "heterogeneous_train_documents": 7018,
+  "heterogeneous_validation_documents": 594,
+  "heterogeneous_test_documents": 1188,
+  "training_policy": "full concatenation of all prepared train windows from LLMTrace and Heterogeneous; no source sampling or replacement",
+  "heterogeneous_labels": "construction provenance; human spans are not individually human-verified",
+  "heterogeneous_model_identity_status_train": {
+    "": 3509,
+    "reported": 2062,
+    "requested_only": 1359,
+    "ui_label_only": 88
+  },
+  "domain_identity_policy": "reported_model preferred; requested-only values are prefixed requested_only::"
+}
