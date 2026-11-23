@@ -28,6 +28,12 @@ text-detector = [
     "sentencepiece>=0.2",
     "safetensors>=0.4",
 ]
+image-detector = [
+    "torch>=2.2",
+    "transformers>=4.45",
+    "pillow>=10.0",
+    "safetensors>=0.4",
+]
 
 [tool.setuptools.packages.find]
 where = ["src"]

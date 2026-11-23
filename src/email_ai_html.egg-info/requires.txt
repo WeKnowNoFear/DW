@@ -11,6 +11,12 @@ python-multipart
 [dev]
 pytest>=8
 
+[image-detector]
+torch>=2.2
+transformers>=4.45
+pillow>=10.0
+safetensors>=0.4
+
 [text-detector]
 numpy>=1.26
 torch>=2.2
