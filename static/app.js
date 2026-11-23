@@ -148,6 +148,28 @@ function renderOtherDetectors(payload) {
     } else {
         host.append(makeDetectorCard("HTML-детектор", "—", "В письме нет HTML для анализа"));
     }
+    const images = payload.images;
+    if (images?.available) {
+        host.append(makeDetectorCard(
+            "AI-детектор изображений",
+            `${(Number(images.ai_probability) * 100).toFixed(1)}%`,
+            `Проанализировано ${images.images_analyzed} из ${images.images_total} · порог ${(Number(images.threshold) * 100).toFixed(0)}%`
+        ));
+        for (const item of (images.items || [])) {
+            host.append(makeDetectorCard(
+                `Изображение: ${item.name}`,
+                `${(Number(item.ai_probability) * 100).toFixed(1)}%`,
+                `${item.kind} · ${item.is_ai ? "модель отнесла к AI" : "модель отнесла к real"}`
+            ));
+        }
+    } else {
+        host.append(makeDetectorCard(
+            "AI-детектор изображений",
+            "—",
+            images?.reason || "В письме нет изображений для анализа"
+        ));
+    }
+
     const overall = payload.result;
     if (overall) {
         host.append(makeDetectorCard(
