@@ -1,0 +1,25 @@
+services:
+  app:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - type: bind
+        source: ./models
+        target: /app/models
+        read_only: true
+        bind:
+          create_host_path: false
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - >-
+          import json, urllib.request;
+          status = json.load(urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=3));
+          assert all(status[f'{kind}_detector_loaded'] for kind in ('html', 'text', 'image')), status
+      interval: 10s
+      timeout: 5s
+      start_period: 90s
+      retries: 6

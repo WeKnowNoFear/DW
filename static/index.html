@@ -24,7 +24,7 @@
       <section class="hero">
         <div class="eyebrow">EMAIL FORENSICS · TEXT ANALYSIS</div>
         <h1>Проверьте происхождение<br><span>текста письма</span></h1>
-        <p>Загрузите письмо в формате .eml. Детектор выделит фрагменты, которые с высокой вероятностью были сгенерированы ИИ, и покажет вероятность для каждого токена.</p>
+        <p>Загрузите письма в формате .eml. Для каждого письма детектор выделит вероятные AI-фрагменты и покажет вероятность для каждого токена.</p>
       </section>
 
       <section class="upload-card" id="uploadCard">
@@ -32,25 +32,31 @@
           <svg viewBox="0 0 24 24" fill="none"><path d="M12 16V4m0 0L7.5 8.5M12 4l4.5 4.5M4 15.5v2A2.5 2.5 0 006.5 20h11a2.5 2.5 0 002.5-2.5v-2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </div>
         <div class="upload-copy">
-          <h2>Загрузите письмо</h2>
-          <p>Перетащите .eml сюда или выберите файл на компьютере</p>
-          <div class="file-name" id="fileName">Файл не выбран</div>
+          <h2>Загрузите письма</h2>
+          <p>Перетащите или выберите до <span id="batchLimit"></span> файлов .eml</p>
+          <div class="file-name" id="selectionSummary" role="status">Файлы не выбраны</div>
         </div>
         <div class="upload-actions">
-          <input type="file" id="fileInput" accept=".eml,message/rfc822" hidden>
-          <button class="button button-secondary" id="chooseButton" type="button">Выбрать файл</button>
+          <input type="file" id="fileInput" accept=".eml,message/rfc822" multiple hidden>
+          <button class="button button-secondary" id="chooseButton" type="button">Выбрать файлы</button>
           <button class="button button-primary" id="analyzeButton" type="button" disabled>Анализировать <span aria-hidden="true">→</span></button>
         </div>
       </section>
 
-      <div class="loading hidden" id="loading"><span class="spinner"></span> Анализируем письмо…</div>
       <div class="alert hidden" id="errorBox" role="alert"></div>
+      <section class="batch-card hidden" id="batchCard" aria-labelledby="batchHeading">
+        <div class="batch-heading">
+          <h2 id="batchHeading">Письма</h2>
+          <div class="batch-progress" id="batchProgress" role="status"></div>
+        </div>
+        <ul class="batch-list" id="batchList"></ul>
+      </section>
 
       <section class="results hidden" id="results">
         <div class="result-heading">
           <div>
             <div class="eyebrow">ANALYSIS REPORT</div>
-            <h2>Результаты анализа</h2>
+            <h2 id="reportHeading" tabindex="-1">Результаты анализа</h2>
           </div>
           <div class="result-actions">
             <button class="button button-secondary" id="toggleJson" type="button">Показать JSON</button>
