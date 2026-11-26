@@ -1,0 +1,10 @@
+**
+!api.py
+!pyproject.toml
+!src/
+!src/**
+!static/
+!static/**
+**/__pycache__
+**/*.py[cod]
+**/*.egg-info

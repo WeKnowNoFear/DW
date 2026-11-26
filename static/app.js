@@ -1,9 +1,12 @@
+const MAX_BATCH_FILES = 25;
 const fileInput = document.getElementById("fileInput");
 const chooseButton = document.getElementById("chooseButton");
 const analyzeButton = document.getElementById("analyzeButton");
 const uploadCard = document.getElementById("uploadCard");
-const fileName = document.getElementById("fileName");
-const loading = document.getElementById("loading");
+const selectionSummary = document.getElementById("selectionSummary");
+const batchCard = document.getElementById("batchCard");
+const batchProgress = document.getElementById("batchProgress");
+const batchList = document.getElementById("batchList");
 const errorBox = document.getElementById("errorBox");
 const results = document.getElementById("results");
 const textResults = document.getElementById("textResults");
@@ -14,26 +17,36 @@ const annotatedText = document.getElementById("annotatedText");
 const fragmentsList = document.getElementById("fragmentsList");
 const jsonCard = document.getElementById("jsonCard");
 const jsonOutput = document.getElementById("jsonOutput");
+const toggleJson = document.getElementById("toggleJson");
+const copyJsonButton = document.getElementById("copyJson");
 
-let selectedFile = null;
-let currentResponse = null;
+let batch = [];
+let analyzing = false;
+let activeEntry = null;
 let displayedResponse = null;
 
+document.getElementById("batchLimit").textContent = MAX_BATCH_FILES;
 chooseButton.addEventListener("click", () => fileInput.click());
-fileInput.addEventListener("change", () => setSelectedFile(fileInput.files[0] || null));
-analyzeButton.addEventListener("click", analyzeFile);
-thresholdSlider.addEventListener("input", updateThresholdView);
-document.getElementById("toggleJson").addEventListener("click", () => {
+fileInput.addEventListener("change", () => {
+    selectFiles(Array.from(fileInput.files));
+    fileInput.value = "";
+});
+analyzeButton.addEventListener("click", analyzeBatch);
+thresholdSlider.addEventListener("input", () => {
+    activeEntry.threshold = Number(thresholdSlider.value);
+    updateThresholdView();
+});
+toggleJson.addEventListener("click", () => {
     jsonCard.classList.toggle("hidden");
-    document.getElementById("toggleJson").textContent = jsonCard.classList.contains("hidden") ? "Показать JSON" : "Скрыть JSON";
+    toggleJson.textContent = jsonCard.classList.contains("hidden") ? "Показать JSON" : "Скрыть JSON";
 });
 document.getElementById("downloadJson").addEventListener("click", downloadJson);
-document.getElementById("copyJson").addEventListener("click", copyJson);
+copyJsonButton.addEventListener("click", copyJson);
 
 for (const eventName of ["dragenter", "dragover"]) {
     uploadCard.addEventListener(eventName, (event) => {
         event.preventDefault();
-        uploadCard.classList.add("dragover");
+        if (!analyzing) uploadCard.classList.add("dragover");
     });
 }
 for (const eventName of ["dragleave", "drop"]) {
@@ -43,74 +56,154 @@ for (const eventName of ["dragleave", "drop"]) {
     });
 }
 uploadCard.addEventListener("drop", (event) => {
-    const file = event.dataTransfer?.files?.[0];
-    if (file) setSelectedFile(file);
+    if (event.dataTransfer) selectFiles(Array.from(event.dataTransfer.files));
 });
 
-function setSelectedFile(file) {
-    selectedFile = file;
-    if (!file) {
-        fileName.textContent = "Файл не выбран";
-        analyzeButton.disabled = true;
+function selectFiles(files) {
+    if (analyzing || !files.length) return;
+    if (files.length > MAX_BATCH_FILES) {
+        showError(`За один раз можно выбрать до ${MAX_BATCH_FILES} файлов .eml. Уменьшите количество файлов и повторите выбор.`);
         return;
     }
-    if (!file.name.toLowerCase().endsWith(".eml")) {
-        showError("Поддерживаются файлы .eml.");
-        selectedFile = null;
-        fileName.textContent = "Файл не выбран";
-        analyzeButton.disabled = true;
+    if (files.some((file) => !/\.eml$/i.test(file.name))) {
+        showError("Поддерживаются файлы .eml. Выберите письма в этом формате.");
         return;
     }
     hideError();
-    fileName.textContent = `${file.name} · ${formatBytes(file.size)}`;
+    resetReport();
+    batch = files.map(createBatchEntry);
+    batchList.replaceChildren(...batch.map((entry) => entry.row));
+    batchProgress.textContent = "";
+    batchCard.classList.remove("hidden");
+    selectionSummary.textContent = `Выбрано файлов: ${batch.length} из ${MAX_BATCH_FILES}`;
     analyzeButton.disabled = false;
 }
 
-async function analyzeFile() {
-    if (!selectedFile) return;
+function createBatchEntry(file) {
+    const row = document.createElement("li");
+    row.className = "batch-row";
+    const info = document.createElement("div");
+    const name = document.createElement("strong");
+    name.className = "batch-file";
+    name.textContent = file.name;
+    const status = document.createElement("span");
+    status.className = "batch-status";
+    status.textContent = formatBytes(file.size);
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "button button-secondary hidden";
+    button.textContent = "Открыть отчёт";
+    button.setAttribute("aria-label", `Открыть отчёт по письму ${file.name}`);
+    button.setAttribute("aria-controls", "results");
+    button.setAttribute("aria-pressed", "false");
+    info.append(name, status);
+    row.append(info, button);
+
+    const entry = {file, row, status, button, response: null, threshold: null};
+    button.addEventListener("click", () => {
+        openReport(entry);
+        document.getElementById("reportHeading").focus();
+    });
+    return entry;
+}
+
+async function analyzeBatch() {
+    if (analyzing || !batch.length) return;
+    analyzing = true;
     hideError();
-    results.classList.add("hidden");
-    loading.classList.remove("hidden");
+    resetReport();
+    chooseButton.disabled = true;
+    fileInput.disabled = true;
     analyzeButton.disabled = true;
 
-    try {
-        const formData = new FormData();
-        formData.append("file", selectedFile);
-        const response = await fetch("/analyze", {method: "POST", body: formData});
-        const payload = await response.json();
-        if (!response.ok) throw new Error(payload.detail || `Ошибка API: ${response.status}`);
+    for (const entry of batch) {
+        entry.response = null;
+        entry.threshold = null;
+        entry.button.classList.add("hidden");
+        entry.row.dataset.state = "waiting";
+        entry.status.textContent = "В очереди";
+    }
 
-        currentResponse = payload;
-        displayResponse(payload);
-    } catch (error) {
-        showError(error.message || "Не удалось выполнить анализ.");
+    let processed = 0;
+    let failed = 0;
+    try {
+        for (const entry of batch) {
+            batchProgress.textContent = `Обработано: ${processed} из ${batch.length}`;
+            entry.row.dataset.state = "running";
+            entry.status.textContent = "Анализируем…";
+            try {
+                entry.response = await requestAnalysis(entry.file);
+                if (!activeEntry) openReport(entry);
+                entry.button.classList.remove("hidden");
+                entry.row.dataset.state = "done";
+                entry.status.textContent = "Готово";
+            } catch (error) {
+                if (activeEntry === entry) resetReport();
+                entry.response = null;
+                entry.row.dataset.state = "error";
+                entry.status.textContent = `Ошибка: ${error.message || "Не удалось выполнить анализ."}`;
+                failed += 1;
+            }
+            processed += 1;
+        }
+        batchProgress.textContent = `Обработано: ${processed} из ${batch.length}${failed ? ` · с ошибкой: ${failed}` : ""}`;
     } finally {
-        loading.classList.add("hidden");
-        analyzeButton.disabled = !selectedFile;
+        analyzing = false;
+        chooseButton.disabled = false;
+        fileInput.disabled = false;
+        analyzeButton.disabled = false;
     }
 }
 
-function displayResponse(payload) {
-    results.classList.remove("hidden");
+async function requestAnalysis(file) {
+    const formData = new FormData();
+    formData.append("file", file);
+    const response = await fetch("/analyze", {method: "POST", body: formData});
+    const payload = await response.json().catch(() => null);
+    if (!response.ok) {
+        throw new Error(typeof payload?.detail === "string" ? payload.detail : `Сервер вернул код ${response.status}.`);
+    }
+    if (!payload?.email) throw new Error("Не удалось прочитать отчёт от сервера.");
+    return payload;
+}
+
+function resetReport() {
+    activeEntry?.row.classList.remove("active");
+    activeEntry?.button.setAttribute("aria-pressed", "false");
+    activeEntry = null;
+    displayedResponse = null;
+    results.classList.add("hidden");
+    jsonCard.classList.add("hidden");
+    jsonOutput.textContent = "";
+    toggleJson.textContent = "Показать JSON";
+    copyJsonButton.textContent = "Копировать";
+}
+
+function openReport(entry) {
+    if (entry === activeEntry) return;
+    resetReport();
+    activeEntry = entry;
+    const payload = entry.response;
     renderMetadata(payload.email || {}, payload.file || "", payload.text || {});
     renderOtherDetectors(payload);
 
     const analysis = payload.text;
-    if (!analysis || !analysis.available) {
+    if (analysis?.available) {
+        textUnavailable.classList.add("hidden");
+        textResults.classList.remove("hidden");
+        thresholdSlider.value = Number(entry.threshold ?? analysis.threshold ?? 0.85).toFixed(2);
+        updateThresholdView();
+    } else {
         textResults.classList.add("hidden");
         textUnavailable.classList.remove("hidden");
         textUnavailable.textContent = analysis?.reason || "Текстовая модель пока недоступна.";
-        displayedResponse = JSON.parse(JSON.stringify(payload));
+        displayedResponse = payload;
         renderJson();
-        return;
     }
 
-    textUnavailable.classList.add("hidden");
-    textResults.classList.remove("hidden");
-    thresholdSlider.value = Number(analysis.threshold || 0.85).toFixed(2);
-    updateThresholdView();
-    jsonCard.classList.add("hidden");
-    document.getElementById("toggleJson").textContent = "Показать JSON";
+    entry.row.classList.add("active");
+    entry.button.setAttribute("aria-pressed", "true");
+    results.classList.remove("hidden");
 }
 
 function renderMetadata(email, filename, textAnalysis) {
@@ -194,10 +287,10 @@ function makeDetectorCard(title, value, description) {
 }
 
 function updateThresholdView() {
-    if (!currentResponse?.text?.available) return;
+    const payload = activeEntry.response;
     const threshold = Number(thresholdSlider.value);
     thresholdValue.textContent = threshold.toFixed(2);
-    const base = currentResponse.text;
+    const base = payload.text;
     const fragments = buildFragments(base.tokens, threshold, base.merge_gap_chars, base.min_span_length_chars);
     const textLength = Array.from(base.content).length;
     const aiCharacters = fragments.reduce((sum, item) => sum + item.end - item.start, 0);
@@ -217,7 +310,7 @@ function updateThresholdView() {
     renderAnnotatedText(base.content, base.tokens, threshold);
     renderFragments(base.content, fragments);
 
-    displayedResponse = JSON.parse(JSON.stringify(currentResponse));
+    displayedResponse = {...payload, text: {...base}};
     displayedResponse.text.threshold = threshold;
     displayedResponse.text.mean_token_ai_probability = Number(meanProbability.toFixed(5));
     displayedResponse.text.predicted_ai_characters = aiCharacters;
@@ -390,21 +483,23 @@ function downloadJson() {
     const url = URL.createObjectURL(blob);
     const link = document.createElement("a");
     link.href = url;
-    link.download = "email-analysis.json";
+    link.download = `${activeEntry.file.name.replace(/\.eml$/i, "")}-analysis.json`;
     link.click();
     URL.revokeObjectURL(url);
 }
 
 async function copyJson() {
     if (!displayedResponse) return;
+    const entry = activeEntry;
     try {
         await navigator.clipboard.writeText(JSON.stringify(displayedResponse, null, 2));
-        document.getElementById("copyJson").textContent = "Скопировано";
+        if (activeEntry !== entry) return;
+        copyJsonButton.textContent = "Скопировано";
         setTimeout(() => {
-            document.getElementById("copyJson").textContent = "Копировать";
+            if (activeEntry === entry) copyJsonButton.textContent = "Копировать";
         }, 1300);
     } catch {
-        document.getElementById("copyJson").textContent = "Не удалось";
+        if (activeEntry === entry) copyJsonButton.textContent = "Не удалось";
     }
 }
 

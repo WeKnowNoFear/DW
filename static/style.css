@@ -47,10 +47,22 @@ h1 span { color: var(--blue); }
 .button-primary:hover:not(:disabled) { background: var(--blue-dark); transform: translateY(-1px); }
 .button-secondary { color: #3d4960; background: #fff; border-color: #dce2ec; }
 .button-secondary:hover { background: #f5f7fb; border-color: #cbd3e1; }
-.loading { display: flex; align-items: center; gap: 10px; color: var(--muted); font-size: 13px; padding: 18px 4px; }
-.spinner { width: 17px; height: 17px; border: 2px solid #dbe1f7; border-top-color: var(--blue); border-radius: 50%; animation: spin .8s linear infinite; }
-@keyframes spin { to { transform: rotate(360deg); } }
 .alert { margin-top: 16px; padding: 13px 15px; color: #8c2e37; border: 1px solid #f1c6c8; border-radius: 10px; background: #fff1f1; font-size: 13px; }
+.batch-card { margin-top: 16px; padding: 16px; border: 1px solid var(--line); border-radius: 13px; background: var(--paper); }
+.batch-heading, .batch-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.batch-heading { flex-wrap: wrap; margin-bottom: 10px; }
+.batch-heading h2 { margin: 0; font-size: 16px; }
+.batch-progress, .batch-status { color: var(--muted); font-size: 12px; }
+.batch-list { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.batch-row { min-width: 0; padding: 8px 10px; min-height: 52px; border: 1px solid var(--line); border-radius: 8px; }
+.batch-row.active { border-color: #c5cdf5; background: #f7f8ff; }
+.batch-file, .batch-status { display: block; overflow-wrap: anywhere; }
+.batch-file { font-size: 13px; }
+.batch-status { margin-top: 3px; }
+.batch-row[data-state="running"] .batch-status { color: var(--blue-dark); }
+.batch-row[data-state="done"] .batch-status { color: var(--green-ink); }
+.batch-row[data-state="error"] .batch-status { color: var(--red-ink); }
+.batch-row .button { padding: 7px 10px; }
 .hidden { display: none !important; }
 .results { margin-top: 44px; }
 .result-heading { display: flex; justify-content: space-between; align-items: end; gap: 16px; margin-bottom: 18px; }
@@ -128,6 +140,7 @@ footer span { padding: 0 5px; }
   h1 { font-size: 36px; }
   .upload-actions { flex-wrap: wrap; }
   .upload-actions .button { flex: 1; }
+  .batch-row { align-items: flex-start; flex-wrap: wrap; }
   .metadata-card { grid-template-columns: 1fr; }
   .model-tag { display: none; }
   .text-panel-header { align-items: flex-start; flex-direction: column; }
