@@ -1,0 +1,635 @@
+12.0s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+12.0s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+12.0s 3 0.00s - to python to disable frozen modules.
+12.0s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+12.8s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+12.8s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+12.8s 7 0.00s - to python to disable frozen modules.
+12.8s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+29.8s 9 PyTorch: 2.11.0+cu128
+29.8s 10 Устройство: cuda
+29.8s 11 GPU: Tesla T4
+29.8s 12 Папка результатов: /kaggle/working/vit_experiment
+33.1s 13 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+33.1s 14 
+33.1s 15 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+120.2s 16 DatasetDict({
+120.2s 17 validation: Dataset({
+120.2s 18 features: ['Caption', 'Image', 'Label_A', 'Label_B'],
+120.2s 19 num_rows: 9000
+120.2s 20 })
+120.2s 21 train: Dataset({
+120.2s 22 features: ['Caption', 'Image', 'Label_A', 'Label_B'],
+120.2s 23 num_rows: 42000
+120.2s 24 })
+120.2s 25 test: Dataset({
+120.2s 26 features: ['Caption', 'Image', 'Label_A', 'Label_B'],
+120.2s 27 num_rows: 45000
+120.2s 28 })
+120.2s 29 })
+121.2s 30 
+121.2s 31 TRAIN
+121.2s 32 Всего изображений: 42000
+121.2s 33 Распределение Label_A: {0: 7000, 1: 35000}
+121.2s 34 
+121.2s 35 VALIDATION
+121.2s 36 Всего изображений: 9000
+121.2s 37 Распределение Label_A: {0: 1500, 1: 7500}
+124.4s 38 
+124.4s 39 TEST
+124.4s 40 Всего изображений: 45000
+124.4s 41 Распределение Label_A: {0: 7500, 1: 37500}
+124.4s 42 
+124.4s 43 Поля записи: dict_keys(['Caption', 'Image', 'Label_A', 'Label_B'])
+124.4s 44 Label_A: 0
+124.4s 45 Label_B: 0
+124.4s 46 Caption: Two tall giraffe standing next to each other on a  field.
+124.4s 47 Размер изображения: (640, 480)
+124.4s 48 Режим изображения: RGB
+157.5s 49 Train batches: 2625
+157.5s 50 Validation batches: 563
+157.5s 51 Test batches: 2813
+158.3s 52 Форма изображений: torch.Size([16, 3, 224, 224])
+158.3s 53 Форма меток: torch.Size([16])
+158.3s 54 Метки в батче: [1, 1, 1, 1, 0, 1, 0, 1, 1, 1, 1, 0, 0, 1, 1, 1]
+160.9s 55 [transformers] [1mViTForImageClassification LOAD REPORT[0m from: google/vit-base-patch16-224-in21k
+160.9s 56 Key                 | Status     |
+160.9s 57 --------------------+------------+-
+160.9s 58 pooler.dense.weight | UNEXPECTED |
+160.9s 59 pooler.dense.bias   | UNEXPECTED |
+160.9s 60 classifier.bias     | MISSING    |
+160.9s 61 classifier.weight   | MISSING    |
+160.9s 62 
+160.9s 63 Notes:
+160.9s 64 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+160.9s 65 - MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+160.9s 66 
+160.9s 67 [transformers] [1mViTForImageClassification LOAD REPORT[0m from: google/vit-base-patch16-224-in21k
+160.9s 68 Key                 | Status     |
+160.9s 69 --------------------+------------+-
+160.9s 70 pooler.dense.weight | UNEXPECTED |
+160.9s 71 pooler.dense.bias   | UNEXPECTED |
+160.9s 72 classifier.bias     | MISSING    |
+160.9s 73 classifier.weight   | MISSING    |
+160.9s 74 
+160.9s 75 Notes:
+160.9s 76 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+160.9s 77 - MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+161.0s 78 Модель загружена!
+161.0s 79 Устройство: cuda:0
+161.0s 80 Количество параметров: 85800194
+161.1s 81 Тип модели: <class 'transformers.models.vit.modeling_vit.ViTModel'>
+161.1s 82 
+161.1s 83 Компоненты ViT:
+161.1s 84 embeddings -> ViTEmbeddings
+161.1s 85 layers -> ModuleList
+161.1s 86 layernorm -> LayerNorm
+161.1s 87 
+161.1s 88 Компоненты верхнего уровня:
+161.1s 89 vit -> ViTModel
+161.1s 90 classifier -> Linear
+161.1s 91 Обучаемых параметров: 14,178,818 из 85,800,194
+161.1s 92 Доля обучаемых параметров: 16.53%
+161.1s 93 Обучаемых параметров: 14,178,818 из 85,800,194
+161.1s 94 Доля обучаемых параметров: 16.53%
+171.1s 95 Эпоха 1/3: батч 100/2625
+177.1s 96 Эпоха 1/3: батч 200/2625
+183.1s 97 Эпоха 1/3: батч 300/2625
+189.5s 98 Эпоха 1/3: батч 400/2625
+195.8s 99 Эпоха 1/3: батч 500/2625
+201.9s 100 Эпоха 1/3: батч 600/2625
+208.1s 101 Эпоха 1/3: батч 700/2625
+214.3s 102 Эпоха 1/3: батч 800/2625
+220.5s 103 Эпоха 1/3: батч 900/2625
+226.6s 104 Эпоха 1/3: батч 1000/2625
+232.9s 105 Эпоха 1/3: батч 1100/2625
+239.1s 106 Эпоха 1/3: батч 1200/2625
+245.4s 107 Эпоха 1/3: батч 1300/2625
+251.7s 108 Эпоха 1/3: батч 1400/2625
+258.0s 109 Эпоха 1/3: батч 1500/2625
+264.3s 110 Эпоха 1/3: батч 1600/2625
+270.9s 111 Эпоха 1/3: батч 1700/2625
+277.3s 112 Эпоха 1/3: батч 1800/2625
+283.8s 113 Эпоха 1/3: батч 1900/2625
+290.4s 114 Эпоха 1/3: батч 2000/2625
+296.8s 115 Эпоха 1/3: батч 2100/2625
+303.3s 116 Эпоха 1/3: батч 2200/2625
+309.7s 117 Эпоха 1/3: батч 2300/2625
+316.2s 118 Эпоха 1/3: батч 2400/2625
+322.5s 119 Эпоха 1/3: батч 2500/2625
+328.7s 120 Эпоха 1/3: батч 2600/2625
+363.7s 121 
+363.7s 122 Эпоха 1:
+363.7s 123 Train loss: 0.3059
+363.7s 124 Train accuracy: 0.8991
+363.7s 125 Validation accuracy: 0.9363
+363.7s 126 Validation ROC-AUC: 0.9823
+363.7s 127 Время: 202.5 сек.
+364.1s 128 Сохранена новая лучшая модель: /kaggle/working/vit_experiment/best_model
+371.1s 129 Эпоха 2/3: батч 100/2625
+377.5s 130 Эпоха 2/3: батч 200/2625
+383.9s 131 Эпоха 2/3: батч 300/2625
+390.3s 132 Эпоха 2/3: батч 400/2625
+396.8s 133 Эпоха 2/3: батч 500/2625
+403.3s 134 Эпоха 2/3: батч 600/2625
+409.6s 135 Эпоха 2/3: батч 700/2625
+415.9s 136 Эпоха 2/3: батч 800/2625
+422.3s 137 Эпоха 2/3: батч 900/2625
+428.7s 138 Эпоха 2/3: батч 1000/2625
+435.0s 139 Эпоха 2/3: батч 1100/2625
+441.2s 140 Эпоха 2/3: батч 1200/2625
+447.6s 141 Эпоха 2/3: батч 1300/2625
+454.0s 142 Эпоха 2/3: батч 1400/2625
+460.4s 143 Эпоха 2/3: батч 1500/2625
+466.8s 144 Эпоха 2/3: батч 1600/2625
+473.2s 145 Эпоха 2/3: батч 1700/2625
+479.7s 146 Эпоха 2/3: батч 1800/2625
+486.1s 147 Эпоха 2/3: батч 1900/2625
+492.6s 148 Эпоха 2/3: батч 2000/2625
+498.8s 149 Эпоха 2/3: батч 2100/2625
+505.4s 150 Эпоха 2/3: батч 2200/2625
+511.7s 151 Эпоха 2/3: батч 2300/2625
+518.0s 152 Эпоха 2/3: батч 2400/2625
+524.5s 153 Эпоха 2/3: батч 2500/2625
+530.8s 154 Эпоха 2/3: батч 2600/2625
+565.6s 155 
+565.6s 156 Эпоха 2:
+565.6s 157 Train loss: 0.1087
+565.6s 158 Train accuracy: 0.9614
+565.6s 159 Validation accuracy: 0.9497
+565.6s 160 Validation ROC-AUC: 0.9879
+565.6s 161 Время: 201.5 сек.
+566.1s 162 Сохранена новая лучшая модель: /kaggle/working/vit_experiment/best_model
+572.9s 163 Эпоха 3/3: батч 100/2625
+579.2s 164 Эпоха 3/3: батч 200/2625
+585.8s 165 Эпоха 3/3: батч 300/2625
+592.1s 166 Эпоха 3/3: батч 400/2625
+598.5s 167 Эпоха 3/3: батч 500/2625
+604.7s 168 Эпоха 3/3: батч 600/2625
+611.1s 169 Эпоха 3/3: батч 700/2625
+617.5s 170 Эпоха 3/3: батч 800/2625
+623.9s 171 Эпоха 3/3: батч 900/2625
+630.5s 172 Эпоха 3/3: батч 1000/2625
+636.9s 173 Эпоха 3/3: батч 1100/2625
+643.3s 174 Эпоха 3/3: батч 1200/2625
+649.7s 175 Эпоха 3/3: батч 1300/2625
+656.0s 176 Эпоха 3/3: батч 1400/2625
+662.4s 177 Эпоха 3/3: батч 1500/2625
+668.6s 178 Эпоха 3/3: батч 1600/2625
+675.0s 179 Эпоха 3/3: батч 1700/2625
+681.3s 180 Эпоха 3/3: батч 1800/2625
+687.9s 181 Эпоха 3/3: батч 1900/2625
+694.3s 182 Эпоха 3/3: батч 2000/2625
+700.8s 183 Эпоха 3/3: батч 2100/2625
+707.2s 184 Эпоха 3/3: батч 2200/2625
+713.6s 185 Эпоха 3/3: батч 2300/2625
+719.9s 186 Эпоха 3/3: батч 2400/2625
+726.4s 187 Эпоха 3/3: батч 2500/2625
+732.6s 188 Эпоха 3/3: батч 2600/2625
+767.3s 189 
+767.3s 190 Эпоха 3:
+767.3s 191 Train loss: 0.0556
+767.3s 192 Train accuracy: 0.9816
+767.3s 193 Validation accuracy: 0.9656
+767.3s 194 Validation ROC-AUC: 0.9888
+767.3s 195 Время: 201.2 сек.
+767.7s 196 Сохранена новая лучшая модель: /kaggle/working/vit_experiment/best_model
+767.7s 197 
+767.7s 198 Обучение завершено.
+767.7s 199 Лучший validation ROC-AUC: 0.9888
+767.7s 200 Файлы: ['config.json', 'model.safetensors', 'preprocessor_config.json']
+801.2s 201 Validation ROC-AUC: 0.9888
+801.2s 202 Validation Average Precision: 0.9972
+801.3s 203 
+801.3s 204 Лучший порог по balanced accuracy:
+801.3s 205 {
+801.3s 206 "threshold": 0.8100000000000002,
+801.3s 207 "balanced_accuracy": 0.9519333333333333,
+801.3s 208 "macro_f1": 0.9310765284098032,
+801.3s 209 "accuracy": 0.9598888888888889
+801.3s 210 }
+801.3s 211 
+801.3s 212 Confusion matrix (validation):
+801.3s 213 [[1410   90]
+801.3s 214 [ 271 7229]]
+801.3s 215 
+801.3s 216 Classification report (validation):
+801.3s 217 precision    recall  f1-score   support
+801.3s 218 
+801.3s 219 REAL       0.84      0.94      0.89      1500
+801.3s 220 AI-generated       0.99      0.96      0.98      7500
+801.3s 221 
+801.3s 222 accuracy                           0.96      9000
+801.3s 223 macro avg       0.91      0.95      0.93      9000
+801.3s 224 weighted avg       0.96      0.96      0.96      9000
+801.3s 225 
+801.3s 226 
+801.3s 227 Порог сохранён в: /kaggle/working/vit_experiment/threshold.json
+801.3s 228 Выбранный порог: 0.8100000000000002
+801.3s 229 Начинаем финальную оценку на test...
+968.0s 230 
+968.0s 231 ИТОГОВЫЕ МЕТРИКИ TEST
+968.0s 232 threshold: 0.8100
+968.0s 233 accuracy: 0.8889
+968.0s 234 balanced_accuracy: 0.9146
+968.0s 235 roc_auc: 0.9762
+968.0s 236 average_precision: 0.9949
+968.0s 237 macro_f1: 0.8351
+968.0s 238 real_precision: 0.6060
+968.0s 239 real_recall: 0.9531
+968.0s 240 ai_precision: 0.9894
+968.0s 241 ai_recall: 0.8761
+968.0s 242 
+968.0s 243 Матрица ошибок:
+968.0s 244 [[ 7148   352]
+968.0s 245 [ 4648 32852]]
+968.0s 246 
+968.0s 247 Отчёт по классам:
+968.0s 248 precision    recall  f1-score   support
+968.0s 249 
+968.0s 250 REAL       0.61      0.95      0.74      7500
+968.0s 251 AI-generated       0.99      0.88      0.93     37500
+968.0s 252 
+968.0s 253 accuracy                           0.89     45000
+968.0s 254 macro avg       0.80      0.91      0.84     45000
+968.0s 255 weighted avg       0.93      0.89      0.90     45000
+968.0s 256 
+968.0s 257 
+968.0s 258 Результаты сохранены в: /kaggle/working/vit_experiment/test_metrics.json
+983.3s 259 Архив создан: /kaggle/working/vit_experiment_artifacts.zip
+983.3s 260 Размер: 303.82 МБ
+983.3s 261 
+983.3s 262 Файлы в архиве:
+983.3s 263 vit_experiment/training_history.json
+983.3s 264 vit_experiment/threshold.json
+983.3s 265 vit_experiment/manifest.json
+983.3s 266 vit_experiment/test_metrics.json
+983.3s 267 vit_experiment/best_model/config.json
+983.3s 268 vit_experiment/best_model/model.safetensors
+983.3s 269 vit_experiment/best_model/preprocessor_config.json
+983.5s 270 
+983.5s 271 ==================================================
+983.5s 272 Разбиение: train
+983.5s 273 Всего изображений: 42000
+983.5s 274 Поля: ['Caption', 'Image', 'Label_A', 'Label_B']
+984.1s 275 
+984.1s 276 Распределение Label_A:
+984.1s 277 0: 7000 (16.7%)
+984.1s 278 1: 35000 (83.3%)
+984.6s 279 
+984.6s 280 Распределение Label_B:
+984.6s 281 0: 7000 (16.7%)
+984.6s 282 1: 7000 (16.7%)
+984.6s 283 2: 7000 (16.7%)
+984.6s 284 3: 7000 (16.7%)
+984.6s 285 4: 7000 (16.7%)
+984.6s 286 5: 7000 (16.7%)
+985.1s 287 
+985.1s 288 Подписей с текстом: 42000
+985.1s 289 Уникальных подписей: 6945
+985.1s 290 Доля уникальных подписей: 16.5%
+985.1s 291 
+985.1s 292 Примеры подписей:
+985.1s 293 - A man that is holding an umbrella in the grass.
+985.1s 294 - Four jets flying in formation in a blue sky.
+985.1s 295 - A red and white bus sits in front of a large, stone house.
+985.1s 296 - Two giraffes looking in opposite directions and crossing necks.
+985.1s 297 - Two airplanes flying in tandem leave a smoky contrail in the sky.
+985.1s 298 - A bird themed clock sitting inside of a green box.
+985.1s 299 - Two giraffes in a room with people looking at them.
+985.1s 300 - Several hoofed animals much on hay in the stable.
+985.1s 301 - people riding bikes near a beach and others swimming
+985.1s 302 - A red double decker bus driving past a river.
+985.1s 303 
+985.1s 304 ==================================================
+985.1s 305 Разбиение: validation
+985.1s 306 Всего изображений: 9000
+985.1s 307 Поля: ['Caption', 'Image', 'Label_A', 'Label_B']
+985.1s 308 
+985.1s 309 Распределение Label_A:
+985.1s 310 0: 1500 (16.7%)
+985.1s 311 1: 7500 (83.3%)
+985.3s 312 
+985.3s 313 Распределение Label_B:
+985.3s 314 0: 1500 (16.7%)
+985.3s 315 1: 1500 (16.7%)
+985.3s 316 2: 1500 (16.7%)
+985.3s 317 3: 1500 (16.7%)
+985.3s 318 4: 1500 (16.7%)
+985.3s 319 5: 1500 (16.7%)
+985.3s 320 
+985.3s 321 Подписей с текстом: 9000
+985.3s 322 Уникальных подписей: 1495
+985.3s 323 Доля уникальных подписей: 16.6%
+985.3s 324 
+985.3s 325 Примеры подписей:
+985.3s 326 - A bathroom filled with a bath tub and his and her sinks.
+985.3s 327 - A yellow scooter bike is by a fire hydrant.
+985.3s 328 - A blue turboprop airplane races across the blue sky.
+985.3s 329 - There is a classic, black automobile sitting in a showroom. There are people looking at it in the background.
+985.3s 330 - A close up image of a street sign letting people know where they are.
+985.3s 331 - A bicycle on a road with a motor bike at the front
+985.3s 332 - there is a bench on a very high hill or mountain
+985.3s 333 - The men are working on the yellow fire hydrant.
+985.3s 334 - A herd of sheep grazing in a pasture.
+985.3s 335 - This but has a movie advertisement on the back.
+985.3s 336 
+985.3s 337 Распределение Label_B внутри Label_A на train:
+986.4s 338 Label_B     0     1     2     3     4     5    All
+986.4s 339 Label_A
+986.4s 340 0        7000     0     0     0     0     0   7000
+986.4s 341 1           0  7000  7000  7000  7000  7000  35000
+986.4s 342 All      7000  7000  7000  7000  7000  7000  42000
+987.0s 343 Уникальных подписей в train: 6945
+987.0s 344 Уникальных подписей в validation: 1495
+987.0s 345 Общих подписей: 26
+987.0s 346 Доля подписей validation, встречающихся в train: 1.7%
+987.0s 347 
+987.0s 348 Сколько раз встречается подпись в train:
+987.0s 349 6 раз: 6902 подписей
+987.0s 350 12 раз: 37 подписей
+987.0s 351 18 раз: 3 подписей
+987.0s 352 24 раз: 1 подписей
+987.0s 353 30 раз: 1 подписей
+987.0s 354 36 раз: 1 подписей
+987.0s 355 
+987.0s 356 Примеры подписей, повторяющихся в train:
+987.0s 357 36 раз — A couple of giraffe standing next to each other.
+987.0s 358 30 раз — A large jetliner sitting on top of an airport tarmac.
+987.0s 359 24 раз — A large long train on a steel track.
+987.0s 360 18 раз — A giraffe that is standing in the grass.
+987.0s 361 18 раз — A white toilet sitting next to a bathroom sink.
+987.0s 362 18 раз — A herd of sheep walking across a lush green field.
+987.0s 363 12 раз — A bathroom with a white toilet next to a shower.
+987.0s 364 12 раз — A man standing next to a parked motorcycle.
+987.0s 365 12 раз — A man riding on the back of a motorcycle down a street.
+987.0s 366 12 раз — A red double decker bus driving past a tall building.
+1002.1s 367 Проверено изображений: 2000
+1002.1s 368 Уникальных хешей: 2000
+1002.1s 369 Групп точных дубликатов: 0
+1002.1s 370 Лишних копий: 0
+1002.3s 371 Порог модели: 0.8100000000000002
+1002.3s 372 
+1002.3s 373 Label_B = 0 (REAL)
+1002.3s 374 Всего изображений: 1500
+1002.3s 375 Правильно распознано как REAL: 94.00%
+1002.3s 376 Ошибочно распознано как AI:    6.00%
+1002.3s 377 
+1002.3s 378 Label_B = 1 (AI-подгруппа)
+1002.3s 379 Всего изображений: 1500
+1002.3s 380 Распознано как AI:  93.87%
+1002.3s 381 Ошибочно как REAL:  6.13%
+1002.3s 382 
+1002.3s 383 Label_B = 2 (AI-подгруппа)
+1002.3s 384 Всего изображений: 1500
+1002.3s 385 Распознано как AI:  99.00%
+1002.3s 386 Ошибочно как REAL:  1.00%
+1002.3s 387 
+1002.3s 388 Label_B = 3 (AI-подгруппа)
+1002.3s 389 Всего изображений: 1500
+1002.3s 390 Распознано как AI:  94.67%
+1002.3s 391 Ошибочно как REAL:  5.33%
+1002.3s 392 
+1002.3s 393 Label_B = 4 (AI-подгруппа)
+1002.3s 394 Всего изображений: 1500
+1002.3s 395 Распознано как AI:  98.73%
+1002.3s 396 Ошибочно как REAL:  1.27%
+1002.3s 397 
+1002.3s 398 Label_B = 5 (AI-подгруппа)
+1002.3s 399 Всего изображений: 1500
+1002.3s 400 Распознано как AI:  95.67%
+1002.3s 401 Ошибочно как REAL:  4.33%
+1002.3s 402 
+1017.9s 403 Архив создан: /kaggle/working/vit_experiment_artifacts.zip
+1017.9s 404 Размер архива: 303.82 МБ
+1017.9s 405 Файлы внутри:
+1017.9s 406 - vit_experiment/training_history.json
+1017.9s 407 - vit_experiment/threshold.json
+1017.9s 408 - vit_experiment/manifest.json
+1017.9s 409 - vit_experiment/test_metrics.json
+1017.9s 410 - vit_experiment/best_model/config.json
+1017.9s 411 - vit_experiment/best_model/model.safetensors
+1017.9s 412 - vit_experiment/best_model/preprocessor_config.json
+1135.5s 413 Найденные папки:
+1135.5s 414 /kaggle/input/datasets/yangsangtai/tiny-genimage/imagenet_ai_0424_wukong
+1135.9s 415 
+1135.9s 416 /kaggle/input/datasets/yangsangtai/tiny-genimage/imagenet_ai_0424_wukong/val
+1135.9s 417 ai: 500 изображений
+1135.9s 418 nature: 500 изображений
+1135.9s 419 
+1135.9s 420 /kaggle/input/datasets/yangsangtai/tiny-genimage/imagenet_ai_0424_wukong/train
+1135.9s 421 ai: 2000 изображений
+1135.9s 422 nature: 2000 изображений
+1136.0s 423 Папка модели существует: True
+1136.0s 424 Файл весов существует: True
+1136.3s 425 Устройство: cuda
+1136.3s 426 Количество параметров: 85800194
+1136.3s 427 Метки модели: {0: 'real', 1: 'ai_generated'}
+1136.8s 428 Всего изображений: 1000
+1136.8s 429 Реальных: 500
+1136.8s 430 AI: 500
+1164.2s 431 
+1164.2s 432 --- РЕЗУЛЬТАТЫ ВНЕШНЕГО ТЕСТА ---
+1164.2s 433 Порог: 0.81
+1164.2s 434 Accuracy:          0.7680
+1164.2s 435 Balanced accuracy: 0.7680
+1164.2s 436 ROC-AUC:           0.8489
+1164.2s 437 Average precision: 0.8444
+1164.2s 438 
+1164.2s 439 Матрица ошибок:
+1164.2s 440 Строки — настоящий класс [REAL, AI]
+1164.2s 441 Столбцы — предсказанный класс [REAL, AI]
+1164.2s 442 [[397 103]
+1164.2s 443 [129 371]]
+1164.2s 444 
+1164.2s 445 Отчёт по классам:
+1164.2s 446 precision    recall  f1-score   support
+1164.2s 447 
+1164.2s 448 REAL     0.7548    0.7940    0.7739       500
+1164.2s 449 AI-generated     0.7827    0.7420    0.7618       500
+1164.2s 450 
+1164.2s 451 accuracy                         0.7680      1000
+1164.2s 452 macro avg     0.7687    0.7680    0.7678      1000
+1164.2s 453 weighted avg     0.7687    0.7680    0.7678      1000
+1164.2s 454 
+1164.3s 455 
+1164.3s 456 --- Порог 0.50 ---
+1164.3s 457 Accuracy: 0.7690
+1164.3s 458 Balanced accuracy: 0.7690
+1164.3s 459 precision    recall  f1-score   support
+1164.3s 460 
+1164.3s 461 REAL     0.8195    0.6900    0.7492       500
+1164.3s 462 AI-generated     0.7323    0.8480    0.7859       500
+1164.3s 463 
+1164.3s 464 accuracy                         0.7690      1000
+1164.3s 465 macro avg     0.7759    0.7690    0.7675      1000
+1164.3s 466 weighted avg     0.7759    0.7690    0.7675      1000
+1164.3s 467 
+1164.3s 468 
+1164.3s 469 --- Порог 0.81 ---
+1164.3s 470 Accuracy: 0.7680
+1164.3s 471 Balanced accuracy: 0.7680
+1164.3s 472 precision    recall  f1-score   support
+1164.3s 473 
+1164.3s 474 REAL     0.7548    0.7940    0.7739       500
+1164.3s 475 AI-generated     0.7827    0.7420    0.7618       500
+1164.3s 476 
+1164.3s 477 accuracy                         0.7680      1000
+1164.3s 478 macro avg     0.7687    0.7680    0.7678      1000
+1164.3s 479 weighted avg     0.7687    0.7680    0.7678      1000
+1164.3s 480 
+1164.3s 481 ROC-AUC: 0.8489
+1164.7s 482 
+1164.7s 483 imagenet_ai_0424_wukong: НАЙДЕН
+1164.7s 484 val:
+1164.7s 485 ai: 500
+1165.1s 486 nature: 500
+1165.1s 487 train:
+1166.2s 488 ai: 2000
+1167.4s 489 nature: 2000
+1167.4s 490 
+1167.4s 491 imagenet_glide: НАЙДЕН
+1167.4s 492 val:
+1167.6s 493 ai: 500
+1167.9s 494 nature: 500
+1167.9s 495 train:
+1169.2s 496 ai: 2000
+1170.6s 497 nature: 2000
+1170.6s 498 
+1170.6s 499 imagenet_ai_0419_biggan: НАЙДЕН
+1170.6s 500 val:
+1170.9s 501 ai: 500
+1171.3s 502 nature: 500
+1171.3s 503 train:
+1172.6s 504 ai: 2000
+1173.9s 505 nature: 2000
+1173.9s 506 
+1173.9s 507 imagenet_ai_0419_vqdm: НАЙДЕН
+1173.9s 508 val:
+1174.2s 509 ai: 500
+1174.5s 510 nature: 500
+1174.5s 511 train:
+1175.8s 512 ai: 2000
+1177.0s 513 nature: 2000
+1177.0s 514 
+1177.0s 515 imagenet_midjourney: НАЙДЕН
+1177.0s 516 val:
+1177.3s 517 ai: 500
+1177.6s 518 nature: 500
+1177.6s 519 train:
+1178.8s 520 ai: 2000
+1180.0s 521 nature: 2000
+1180.0s 522 
+1180.0s 523 imagenet_ai_0424_sdv5: НАЙДЕН
+1180.0s 524 val:
+1180.3s 525 ai: 500
+1180.7s 526 nature: 500
+1180.7s 527 train:
+1182.0s 528 ai: 2000
+1183.3s 529 nature: 2000
+1183.3s 530 
+1183.3s 531 imagenet_ai_0508_adm: НАЙДЕН
+1183.3s 532 val:
+1183.5s 533 ai: 500
+1183.8s 534 nature: 500
+1183.8s 535 train:
+1185.1s 536 ai: 2000
+1186.1s 537 nature: 2000
+1187.0s 538 
+1187.0s 539 Тестируем imagenet_ai_0424_wukong (1000 изображений)...
+1206.1s 540 Accuracy: 0.7680 | Balanced accuracy: 0.7680 | ROC-AUC: 0.8489
+1206.8s 541 
+1206.8s 542 Тестируем imagenet_glide (1000 изображений)...
+1227.8s 543 Accuracy: 0.7400 | Balanced accuracy: 0.7400 | ROC-AUC: 0.8099
+1228.5s 544 
+1228.5s 545 Тестируем imagenet_ai_0419_biggan (1000 изображений)...
+1249.8s 546 Accuracy: 0.6480 | Balanced accuracy: 0.6480 | ROC-AUC: 0.7129
+1250.4s 547 
+1250.4s 548 Тестируем imagenet_ai_0419_vqdm (1000 изображений)...
+1272.5s 549 Accuracy: 0.5050 | Balanced accuracy: 0.5050 | ROC-AUC: 0.5111
+1273.0s 550 
+1273.0s 551 Тестируем imagenet_midjourney (1000 изображений)...
+1310.0s 552 Accuracy: 0.7950 | Balanced accuracy: 0.7950 | ROC-AUC: 0.8762
+1310.7s 553 
+1310.7s 554 Тестируем imagenet_ai_0424_sdv5 (1000 изображений)...
+1339.3s 555 Accuracy: 0.7920 | Balanced accuracy: 0.7920 | ROC-AUC: 0.8725
+1340.0s 556 
+1340.0s 557 Тестируем imagenet_ai_0508_adm (1000 изображений)...
+1361.1s 558 Accuracy: 0.5090 | Balanced accuracy: 0.5090 | ROC-AUC: 0.4972
+1361.1s 559 
+1361.1s 560 ========== СРАВНЕНИЕ ПОДНАБОРОВ ==========
+1361.1s 561 
+1361.1s 562 ========== ОБЩИЙ РЕЗУЛЬТАТ ==========
+1361.1s 563 Количество изображений: 7000
+1361.1s 564 Порог: 0.81
+1361.1s 565 Accuracy: 0.6796
+1361.1s 566 Balanced accuracy: 0.6796
+1361.1s 567 ROC-AUC: 0.7339
+1361.1s 568 Average precision: 0.7523
+1361.1s 569 
+1361.1s 570 Таблица сохранена: /kaggle/working/tinygenimage_results.csv
+1378.7s 571 ОБУЧАЮЩАЯ ВЫБОРКА
+1378.7s 572 imagenet_ai_0424_wukong: REAL=2000, AI=2000
+1378.7s 573 imagenet_glide: REAL=2000, AI=2000
+1378.7s 574 imagenet_ai_0419_biggan: REAL=2000, AI=2000
+1378.7s 575 imagenet_midjourney: REAL=2000, AI=2000
+1378.7s 576 imagenet_ai_0424_sdv5: REAL=2000, AI=2000
+1378.7s 577 
+1378.7s 578 Всего изображений: 20000
+1378.7s 579 REAL: 10000
+1378.7s 580 AI: 10000
+1378.7s 581 
+1378.7s 582 ПОДНАБОРЫ, ОСТАВЛЕННЫЕ ВНЕ ОБУЧЕНИЯ
+1378.7s 583 imagenet_ai_0508_adm: папка train существует — True
+1378.7s 584 imagenet_ai_0419_vqdm: папка train существует — True
+1382.4s 585 Проверочная выборка:
+1382.4s 586 Всего изображений: 5000
+1382.4s 587 REAL: 2500
+1382.4s 588 AI: 2500
+1382.4s 589 
+1382.4s 590 По генераторам:
+1382.4s 591 imagenet_ai_0424_wukong: REAL=500, AI=500
+1382.4s 592 imagenet_glide: REAL=500, AI=500
+1382.4s 593 imagenet_ai_0419_biggan: REAL=500, AI=500
+1382.4s 594 imagenet_midjourney: REAL=500, AI=500
+1382.4s 595 imagenet_ai_0424_sdv5: REAL=500, AI=500
+1382.4s 596 
+1382.4s 597 DataLoader готовы
+1382.4s 598 Обучающих батчей: 625
+1382.4s 599 Проверочных батчей: 157
+1382.4s 600 Устройство: cuda
+1386.3s 601 Traceback (most recent call last):
+1386.3s 602 File "<string>", line 1, in <module>
+1386.3s 603 import sys;import papermill as pm;pm.execute_notebook("__notebook__.ipynb","__notebook__.ipynb",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)
+1386.3s 604 ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+1386.3s 605 File "/usr/local/lib/python3.13/dist-packages/papermill/execute.py", line 131, in execute_notebook
+1386.3s 606 raise_for_execution_errors(nb, output_path)
+1386.3s 607 ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+1386.3s 608 File "/usr/local/lib/python3.13/dist-packages/papermill/execute.py", line 251, in raise_for_execution_errors
+1386.3s 609 raise error
+1386.3s 610 papermill.exceptions.PapermillExecutionError:
+1386.3s 611 ---------------------------------------------------------------------------
+1386.3s 612 Exception encountered at "In [29]":
+1386.3s 613 ---------------------------------------------------------------------------
+1386.3s 614 NameError                                 Traceback (most recent call last)
+1386.3s 615 /tmp/ipykernel_23/3286864201.py in <cell line: 0>()
+1386.3s 616 ----> 1 print(improved_model.vit)
+1386.3s 617 
+1386.3s 618 NameError: name 'improved_model' is not defined
+1386.3s 619 
+1389.0s 620 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+1389.0s 621 cells[i][c] = re.sub('\\\\\|', '|', cell)
+1389.3s 622 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+1389.3s 623 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+1390.1s 624 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+1390.4s 625 [NbConvertApp] Writing 6391367 bytes to __notebook__.ipynb
+1392.9s 626 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+1393.8s 627 [NbConvertApp] Support files will be in __results___files/
+1393.8s 628 [NbConvertApp] Making directory __results___files
+1393.8s 629 [NbConvertApp] Making directory __results___files
+1393.8s 630 [NbConvertApp] Making directory __results___files
+1393.8s 631 [NbConvertApp] Making directory __results___files
+1393.8s 632 [NbConvertApp] Making directory __results___files
+1393.8s 633 [NbConvertApp] Making directory __results___files
+1393.8s 634 [NbConvertApp] Making directory __results___files
+1393.8s 635 [NbConvertApp] Writing 1029706 bytes to __results__.html
